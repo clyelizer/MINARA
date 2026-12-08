@@ -48,7 +48,7 @@ Les étapes de test, de mise à jour, de désinstallation et de nettoyage des id
 | notes -v | Affiche les champs bruts non confirmés et récupère le détail de chaque module |
 | notes --no-copy | N'utilise pas le presse-papiers |
 | notes --debug | Active les journaux techniques, sans afficher le mot de passe |
-| notes --forget-credentials | Supprime les identifiants enregistrés dans le trousseau |
+| notes --forget | Supprime les identifiants enregistrés dans le trousseau (alias : --forget-credentials) |
 | notes --version | Affiche la version installée |
 
 Le mode -v effectue une requête API supplémentaire par module. Il peut donc être sensiblement plus lent que le mode standard.

@@ -55,7 +55,7 @@ Le flux de connexion reproduit le formulaire ASP.NET WebForms observé dans l'an
 Si le portail refuse les identifiants et conserve le formulaire de connexion, supprimer les identifiants sauvegardés et recommencer :
 
 ~~~bash
-notes --forget-credentials
+notes --forget
 notes --no-copy --debug
 ~~~
 
@@ -73,7 +73,7 @@ Le mode -v déclenche une requête de détail par module. Il est préférable de
 Avant de désinstaller l'application, exécuter :
 
 ~~~bash
-notes --forget-credentials
+notes --forget
 ~~~
 
 Cette commande supprime les entrées associées au service proes-notes dans le trousseau natif reconnu par l'application. Désinstaller le paquet ne supprime pas automatiquement ces entrées.
@@ -118,3 +118,6 @@ type -a notes
 ~~~
 
 Après une installation pipx correcte, notes doit être résolu depuis le répertoire des exécutables pipx (généralement ~/.local/bin/notes), et non depuis un ancien dossier de projet.
+
+
+L'option `--forget-credentials` reste disponible comme alias long pour compatibilité ; `--forget` est la forme recommandée.

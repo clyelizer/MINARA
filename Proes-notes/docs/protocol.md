@@ -43,7 +43,7 @@ Les noms de champs envoyés sont donc :
 | Password | Mot de passe saisi sans écho dans le terminal |
 | Button1 | Valeur observée : Connecter |
 
-Le client Python reproduit cette séquence au moyen de HTMLParser, sans ajouter BeautifulSoup comme dépendance. Les champs cachés et la langue sont extraits du HTML à chaque connexion ; ils ne sont jamais conservés dans le code source.
+Le client Python reproduit désormais l'extraction de l'ancienne CLI avec BeautifulSoup : il sélectionne explicitement le formulaire dont l'action est `./PC_MV_login.aspx`, collecte ses champs cachés, parcourt ses listes `select` et utilise l'option sélectionnée ou la première option, puis envoie `Username`, `Password` et `Button1=Connecter`. `beautifulsoup4` est donc une dépendance d'exécution. Les valeurs dynamiques du formulaire sont extraites à chaque connexion ; elles ne sont pas conservées dans le code source.
 
 **État de validation :** l'ancienne application avait obtenu une réponse finale K8_Accueil.aspx. La nouvelle version reproduit le même schéma et ses tests automatisés vérifient l'URL, les champs et la détection d'un retour au formulaire ; un nouvel essai sur le portail depuis la distribution pipx reste nécessaire pour valider l'intégration complète.
 
