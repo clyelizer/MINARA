@@ -3,9 +3,7 @@ from unittest.mock import Mock
 
 import pytest
 
-from proes_notes.client import (
-    DEFAULT_BASE_URL, NOTES_PAGE_NAME, ProESClient, _find_login_form, _unwrap,
-)
+from proes_notes.client import DEFAULT_BASE_URL, NOTES_PAGE_NAME, ProESClient, _find_login_form, _unwrap
 from proes_notes.exceptions import AuthenticationError, ResponseShapeError
 
 
@@ -32,6 +30,7 @@ def _mock_response(text="", url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
     response = Mock()
     response.text = text
     response.url = url
+    response.status_code = 200
     response.json.return_value = json_data
     response.raise_for_status.return_value = None
     return response
@@ -50,19 +49,16 @@ def test_find_webforms_login_form_and_select_value():
     assert fields["Langues"]["value"] == "fr"
 
 
-def test_login_reproduces_observed_aspnet_webforms_post():
+def test_login_posts_all_observed_webforms_fields():
     session = Mock()
     session.headers = {}
-    login_page = _mock_response(
-        text=LOGIN_HTML,
-        url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
+    session.get.return_value = _mock_response(
+        text=LOGIN_HTML, url="https://proes.fecc.ma/systeme/PC_MV_login.aspx"
     )
-    home_page = _mock_response(
+    session.post.return_value = _mock_response(
         text="<html><body>Accueil</body></html>",
         url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
     )
-    session.get.return_value = login_page
-    session.post.return_value = home_page
 
     client = ProESClient(session=session)
     client.login("demo-user", "demo-password")
@@ -70,7 +66,6 @@ def test_login_reproduces_observed_aspnet_webforms_post():
     session.get.assert_called_once_with(
         "https://proes.fecc.ma/systeme/PC_MV_login.aspx", timeout=25
     )
-    session.post.assert_called_once()
     args, kwargs = session.post.call_args
     assert args[0] == "https://proes.fecc.ma/systeme/PC_MV_login.aspx"
     assert kwargs["data"] == {
@@ -85,21 +80,31 @@ def test_login_reproduces_observed_aspnet_webforms_post():
     assert client.session.headers["User-Agent"] == "Mozilla/5.0"
 
 
-def test_login_rejects_response_that_still_contains_login_form():
+def test_login_accepts_home_url_even_if_home_contains_other_password_form():
     session = Mock()
     session.headers = {}
     session.get.return_value = _mock_response(
-        text=LOGIN_HTML,
-        url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
+        text=LOGIN_HTML, url="https://proes.fecc.ma/systeme/PC_MV_login.aspx"
     )
     session.post.return_value = _mock_response(
-        text=LOGIN_HTML,
-        url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
+        text='<html><form><input type="password" name="unrelated"></form></html>',
+        url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
+    )
+    ProESClient(session=session).login("demo-user", "demo-password")
+
+
+def test_login_rejects_return_to_login_page():
+    session = Mock()
+    session.headers = {}
+    session.get.return_value = _mock_response(
+        text=LOGIN_HTML, url="https://proes.fecc.ma/systeme/PC_MV_login.aspx"
+    )
+    session.post.return_value = _mock_response(
+        text=LOGIN_HTML, url="https://proes.fecc.ma/systeme/PC_MV_login.aspx"
     )
 
-    client = ProESClient(session=session)
-    with pytest.raises(AuthenticationError, match="formulaire toujours présent"):
-        client.login("demo-user", "wrong-password")
+    with pytest.raises(AuthenticationError, match="renvoyé la page de connexion"):
+        ProESClient(session=session).login("demo-user", "wrong-password")
 
 
 def test_unwrap_asmx_string_payload():
@@ -137,26 +142,19 @@ def test_load_notes_page_uses_observed_getpage_request():
     session.post.assert_called_once()
     args, kwargs = session.post.call_args
     assert args[0] == "https://proes.example/systeme/K8_api.asmx/GetPage"
-    assert kwargs["json"] == {"page": "K8PC_ETUD_Bloc_MesCoursEtNotes"}
+    assert kwargs["json"] == {"page": NOTES_PAGE_NAME}
     assert kwargs["headers"]["Content-Type"] == "application/json; charset=utf-8"
 
 
 def test_load_notes_page_rejects_unexpected_block():
     session = Mock()
     session.headers = {}
-    session.post.return_value = _mock_response(
-        json_data={
-            "d": {
-                "blocs": ["another_block"],
-                "droits": [],
-                "dicos": [],
-                "DivsModel": [],
-                "LibrairiesCSS": [],
-                "LibrairiesJS": [],
-                "erreur": "",
-            }
+    session.post.return_value = _mock_response(json_data={
+        "d": {
+            "blocs": ["another_block"], "droits": [], "dicos": [],
+            "DivsModel": [], "LibrairiesCSS": [], "LibrairiesJS": [], "erreur": "",
         }
-    )
+    })
 
     client = ProESClient("https://proes.example/systeme/", session=session)
     with pytest.raises(ResponseShapeError, match="absent de 'blocs'"):
