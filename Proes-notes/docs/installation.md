@@ -38,7 +38,7 @@ Commencer sans le mode détaillé :
 notes --no-copy --debug
 ~~~
 
-La commande demande l'identifiant puis le mot de passe si aucun identifiant n'est déjà enregistré. Le mot de passe est saisi sans être affiché. Lorsque le trousseau natif est disponible, l'application propose d'enregistrer les identifiants dans ce trousseau.
+La commande demande l'identifiant puis le mot de passe si aucun identifiant n'est déjà enregistré. Le mot de passe est saisi sans être affiché. Lorsque le trousseau natif est disponible, les identifiants saisis sont enregistrés dans ce trousseau. Si la connexion échoue à cause d'un identifiant ou d'un mot de passe erroné, exécuter `notes --forget-credentials` avant de recommencer avec les bons identifiants.
 
 Le flux HTTP de connexion n'ayant pas encore été validé sur une session réelle, le programme peut échouer avant d'atteindre les endpoints de consultation. Un tel échec ne signifie pas que l'installation `pipx` est incorrecte. Ne partage pas de mot de passe, cookie, jeton ou réponse contenant des notes personnelles pour diagnostiquer le problème.
 
@@ -90,7 +90,7 @@ Ne supprime pas le dossier parent `MINARA` s'il contient d'autres projets que tu
 Si une installation manuelle précédente avait ajouté un alias, une fonction ou un `PATH` dans `~/.bashrc`, inspecter les lignes concernées :
 
 ~~~bash
-grep -nEi 'proes|proes-notes|MINARA|alias notes|notes\\(\\)' ~/.bashrc
+grep -nEi 'proes|proes-notes|MINARA|alias notes|notes\(\)' ~/.bashrc
 ~~~
 
 Faire une sauvegarde avant modification :
