@@ -27,7 +27,8 @@ def build_parser():
                         help="désactiver la copie dans le presse-papiers")
     parser.add_argument("--debug", action="store_true",
                         help="journaux techniques, sans mot de passe")
-    parser.add_argument("--forget-credentials", action="store_true",
+    parser.add_argument("--forget", "--forget-credentials", dest="forget_credentials",
+                        action="store_true",
                         help="supprimer les identifiants enregistrés dans le trousseau")
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     return parser
