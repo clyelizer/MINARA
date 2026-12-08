@@ -1,13 +1,12 @@
-"""Client HTTP ProES ; le chargement GetPage reste à intégrer après observation réseau."""
+"""Client HTTP ProES pour le portail et ses endpoints ASMX."""
 import json
 import logging
 from html.parser import HTMLParser
-from typing import Any
 from urllib.parse import urljoin
 
 import requests
 
-from proes_notes.exceptions import AuthenticationError, PortalError
+from proes_notes.exceptions import AuthenticationError, PortalError, ResponseShapeError
 from proes_notes.models import parse_note_details, parse_note_rows, parse_sessions
 
 LOGGER = logging.getLogger(__name__)
@@ -106,8 +105,8 @@ class ProESClient:
             raise AuthenticationError("Le formulaire est toujours présent après la connexion.")
 
     def _post(self, route, payload):
-        name = payload.get("_fonction", "inconnue")
-        LOGGER.debug("Appel fonction ProES : %s", name)
+        operation = payload.get("_fonction") or payload.get("page") or route
+        LOGGER.debug("Appel ProES : %s", operation)
         try:
             response = self.session.post(
                 urljoin(self.base_url, route), json=payload,
@@ -118,9 +117,9 @@ class ProESClient:
             response.raise_for_status()
             return _unwrap(response.json())
         except requests.RequestException as exc:
-            raise PortalError(f"Erreur HTTP pendant {name}.") from exc
+            raise PortalError(f"Erreur HTTP pendant {operation}.") from exc
         except ValueError as exc:
-            raise PortalError(f"Réponse JSON invalide pendant {name}.") from exc
+            raise PortalError(f"Réponse JSON invalide pendant {operation}.") from exc
 
     def call_function(self, name):
         return self._post("K8_api.asmx/ExecuteFonction", {"_fonction": name})
@@ -129,11 +128,25 @@ class ProESClient:
         return self._post("K8_api.asmx/ExecuteFonctionParams",
                           {"_fonction": name, "Params": params})
 
-    def load_notes_page(self):
-        raise PortalError(
-            "Chargement du bloc non implémenté : la requête exacte de "
-            "GetPage(K8PC_ETUD_Bloc_MesCoursEtNotes) doit être relevée dans Network."
-        )
+    def load_notes_page(self, page=NOTES_PAGE_NAME):
+        """Charge la page du bloc via GetPage, selon le wrapper JavaScript observé."""
+        payload = self._post("K8_api.asmx/GetPage", {"page": page})
+        if not isinstance(payload, dict):
+            raise ResponseShapeError("Réponse GetPage invalide : objet ReponsePage attendu.")
+        error = payload.get("erreur")
+        if error:
+            raise PortalError(f"Erreur retournée par GetPage : {error}")
+        blocks = payload.get("blocs")
+        if not isinstance(blocks, list) or page not in blocks:
+            raise ResponseShapeError(
+                f"Réponse GetPage inattendue : le bloc {page!r} est absent de 'blocs'."
+            )
+        for key in ("droits", "dicos", "DivsModel", "LibrairiesCSS", "LibrairiesJS"):
+            if not isinstance(payload.get(key), list):
+                raise ResponseShapeError(
+                    f"Réponse GetPage incomplète : propriété {key!r} absente ou invalide."
+                )
+        return payload
 
     def get_sessions(self):
         self.call_function("ERP_k8_retourne_idannee_activeAnneeScolaire")
