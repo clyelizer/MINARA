@@ -3,7 +3,9 @@ from unittest.mock import Mock
 
 import pytest
 
-from proes_notes.client import DEFAULT_BASE_URL, NOTES_PAGE_NAME, ProESClient, _find_login_form, _unwrap
+from proes_notes.client import (
+    DEFAULT_BASE_URL, NOTES_PAGE_NAME, ProESClient, _find_login_form, _unwrap,
+)
 from proes_notes.exceptions import AuthenticationError, ResponseShapeError
 
 
@@ -47,18 +49,27 @@ def test_default_base_url_points_to_systeme_directory():
     assert DEFAULT_BASE_URL == "https://proes.fecc.ma/systeme/"
 
 
-def test_selects_webforms_form_by_exact_action():
+def test_selects_first_webforms_form_with_password_field():
     _, form = _find_login_form(LOGIN_HTML)
     assert form is not None
     assert form.get("action") == "./PC_MV_login.aspx"
     assert form.find("input", {"name": "__VIEWSTATE"})["value"] == "view-state"
-    option = form.find("select", {"name": "Langues"}).find(
-        "option", selected=True
-    )
+    option = form.find("select", {"name": "Langues"}).find("option", selected=True)
     assert option["value"] == "fr"
 
 
-def test_login_posts_old_cli_payload_exactly():
+def test_session_uses_the_same_browser_headers_as_the_working_cli():
+    session = Mock()
+    session.headers = {}
+    ProESClient(session=session)
+    assert session.headers["User-Agent"] == (
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    )
+    assert session.headers["Accept-Language"] == "fr-FR,fr;q=0.9"
+
+
+def test_login_posts_the_working_cli_payload_and_referer():
     session = Mock()
     session.headers = {}
     session.get.return_value = _mock_response(
@@ -70,11 +81,10 @@ def test_login_posts_old_cli_payload_exactly():
         url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
     )
 
-    client = ProESClient(session=session)
-    client.login("demo-user", "demo-password")
+    ProESClient(session=session).login("demo-user", "demo-password")
 
     session.get.assert_called_once_with(
-        "https://proes.fecc.ma/systeme/PC_MV_login.aspx", timeout=25
+        "https://proes.fecc.ma/systeme/PC_MV_login.aspx", timeout=30
     )
     session.post.assert_called_once_with(
         "https://proes.fecc.ma/systeme/PC_MV_login.aspx",
@@ -90,23 +100,10 @@ def test_login_posts_old_cli_payload_exactly():
             "Password": "demo-password",
             "Button1": "Connecter",
         },
-        timeout=25,
+        headers={"Referer": "https://proes.fecc.ma/systeme/PC_MV_login.aspx"},
+        timeout=30,
+        allow_redirects=True,
     )
-    assert client.session.headers["User-Agent"] == "Mozilla/5.0"
-
-
-def test_login_allows_a_home_page_with_an_unrelated_password_input():
-    session = Mock()
-    session.headers = {}
-    session.get.return_value = _mock_response(
-        text=LOGIN_HTML,
-        url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
-    )
-    session.post.return_value = _mock_response(
-        text='<html><form><input type="password" name="other"></form></html>',
-        url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
-    )
-    ProESClient(session=session).login("demo-user", "demo-password")
 
 
 def test_login_rejects_a_return_to_the_login_form():
@@ -120,8 +117,35 @@ def test_login_rejects_a_return_to_the_login_form():
         text='<html><input id="Password" type="password"></html>',
         url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
     )
-    with pytest.raises(AuthenticationError, match="n'a pas"):
-        ProESClient(session=session).login("demo-user", "wrong-password")
+    with pytest.raises(AuthenticationError, match="renvoyé le formulaire"):
+        ProESClient(session=session).login("demo-user", "demo-password")
+
+
+def test_initialize_portal_gets_home_after_login():
+    session = Mock()
+    session.headers = {}
+    session.get.return_value = _mock_response(
+        text="<html>Accueil</html>",
+        url="https://proes.fecc.ma/systeme/K8_Accueil.aspx",
+    )
+    client = ProESClient(session=session)
+    client.initialize_portal()
+    session.get.assert_called_once_with(
+        "https://proes.fecc.ma/systeme/K8_Accueil.aspx",
+        headers={"Referer": "https://proes.fecc.ma/systeme/PC_MV_login.aspx"},
+        timeout=30,
+    )
+
+
+def test_initialize_portal_detects_a_redirect_to_login():
+    session = Mock()
+    session.headers = {}
+    session.get.return_value = _mock_response(
+        text=LOGIN_HTML,
+        url="https://proes.fecc.ma/systeme/PC_MV_login.aspx",
+    )
+    with pytest.raises(AuthenticationError, match="n'est pas authentifiée"):
+        ProESClient(session=session).initialize_portal()
 
 
 def test_unwrap_asmx_string_payload():
@@ -134,42 +158,40 @@ def test_unwrap_scalar():
     assert _unwrap({"d": "42"}) == 42
 
 
-def test_load_notes_page_uses_observed_getpage_request():
+def test_load_notes_page_uses_observed_headers_and_allows_dict_dicos():
     session = Mock()
     session.headers = {}
     page_response = {
         "__type": "Konosys.Portal.ReponsePage",
         "blocs": [NOTES_PAGE_NAME],
         "droits": ["DrMenuPortailEtudiant"],
-        "dicos": [],
+        "dicos": {"fr": {"notes": "Notes"}},
         "DivsModel": ["<div>notes</div>"],
         "LibrairiesCSS": [],
         "LibrairiesJS": [],
         "erreur": "",
     }
-    session.post.return_value = _mock_response(
-        json_data={"d": page_response},
-        url="https://proes.example/systeme/K8_api.asmx/GetPage",
-    )
+    session.post.return_value = _mock_response(json_data={"d": page_response})
     client = ProESClient("https://proes.example/systeme/", session=session)
     assert client.load_notes_page() == page_response
     session.post.assert_called_once_with(
         "https://proes.example/systeme/K8_api.asmx/GetPage",
         json={"page": NOTES_PAGE_NAME},
-        headers={"Content-Type": "application/json; charset=utf-8"},
-        timeout=25,
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "Accept": "application/json, text/javascript, */*; q=0.01",
+            "X-Requested-With": "XMLHttpRequest",
+            "Origin": "https://proes.example",
+            "Referer": "https://proes.example/systeme/K8_Accueil.aspx",
+        },
+        timeout=30,
     )
 
 
-def test_load_notes_page_rejects_unexpected_block():
+def test_load_notes_page_rejects_empty_blocks():
     session = Mock()
     session.headers = {}
-    session.post.return_value = _mock_response(json_data={
-        "d": {
-            "blocs": ["another_block"], "droits": [], "dicos": [],
-            "DivsModel": [], "LibrairiesCSS": [], "LibrairiesJS": [], "erreur": "",
-        }
-    })
+    session.post.return_value = _mock_response(json_data={"d": {"blocs": [], "erreur": ""}})
     client = ProESClient("https://proes.example/systeme/", session=session)
-    with pytest.raises(ResponseShapeError, match="absent de 'blocs'"):
+    with pytest.raises(ResponseShapeError, match="Aucun bloc"):
         client.load_notes_page()

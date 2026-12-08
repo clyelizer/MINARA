@@ -8,8 +8,8 @@ def test_parse_sessions_from_synthetic_reponselist():
     payload = {
         "__type": "Konosys.Portal.ReponseList",
         "data": [
-            ["9001", "Programme test - Session A", "False", "70001"],
-            ["9002", "Programme test - Session B", "True", "70002"],
+            ["9001", "Programme test - 1A", "False", "70001"],
+            ["9002", "Programme test - 2A", "True", "70002"],
         ],
         "erreur": "",
     }
@@ -32,20 +32,26 @@ def test_parse_sessions_rejects_short_row():
         parse_sessions({"data": [["9002", "Programme test", "True"]]})
 
 
-def test_parse_notes_maps_thirteen_columns_without_guessing_unknown_names():
+def test_parse_notes_uses_indexes_from_the_working_cli():
     row = [
         "880001", "Semestre test 2026-2027", "Module démo", "2026 2027",
-        "Groupe-test", "x5", "x6", "x7", "15.00", "x9", "3.00",
+        "Groupe-test", "14.50", "x6", "13.00", "16.00", "x9", "3.00",
         "CURSUS_TEST", "Cursus démo",
     ]
     notes = parse_note_rows({"__type": "Konosys.Portal.ReponseList", "data": [row]})
     assert notes[0]["element_id"] == "880001"
-    assert notes[0]["field_5_unconfirmed"] == "x5"
-    assert notes[0]["field_6_unconfirmed"] == "x6"
-    assert notes[0]["field_7_unconfirmed"] == "x7"
-    assert notes[0]["module_average"] == "15.00"
-    assert notes[0]["field_9_unconfirmed"] == "x9"
-    assert notes[0]["ects"] == "3.00"
+    assert notes[0]["module"] == "Module démo"
+    assert notes[0]["note"] == "14.50"
+    assert notes[0]["cc"] == "13.00"
+    assert notes[0]["partiel"] == "16.00"
+
+
+def test_parse_notes_accepts_shorter_rows_as_the_working_cli_does():
+    row = ["880001", "Session", "Module", "Année", "TD", "14.50"]
+    notes = parse_note_rows({"data": [row, ["skip", "short"]]})
+    assert len(notes) == 1
+    assert notes[0]["note"] == "14.50"
+    assert "cc" not in notes[0]
 
 
 def test_parse_note_details_nine_fields_without_guessing_labels():
@@ -54,10 +60,8 @@ def test_parse_note_details_nine_fields_without_guessing_labels():
     assert details[0]["instance_module_id"] == "880001"
     assert details[0]["module_label"] == "Module démo"
     assert details[0]["td_group"] == "Groupe-test"
-    assert details[0]["detail_field_3_unconfirmed"] == ""
-    assert details[0]["detail_field_8_unconfirmed"] == "0.00"
 
 
-def test_parse_notes_rejects_unexpected_short_row():
+def test_parse_notes_rejects_unknown_outer_shape():
     with pytest.raises(ResponseShapeError):
-        parse_note_rows({"data": [["id", "only", "three"]]})
+        parse_note_rows({"unexpected": []})

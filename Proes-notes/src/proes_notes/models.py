@@ -1,7 +1,7 @@
 """Modèles ProES et parseurs des réponses ReponseList."""
-
 from dataclasses import dataclass
 from typing import Any
+import json
 
 from proes_notes.exceptions import ResponseShapeError
 
@@ -14,17 +14,12 @@ class AcademicSession:
     program_session_id: str | None = None
 
 
-# Les valeurs 5, 6, 7 et 9 sont conservées par index : leur sens métier
-# n'a pas encore été confirmé par le JavaScript du bloc étudiant.
 NOTE_ROW_FIELDS = (
     "element_id", "programme_session", "module", "study_year", "td_group",
-    "field_5_unconfirmed", "field_6_unconfirmed", "field_7_unconfirmed",
-    "module_average", "field_9_unconfirmed", "ects", "curriculum_code",
-    "curriculum_label",
+    "note", "field_6_unconfirmed", "cc", "partiel", "field_9_unconfirmed",
+    "ects", "curriculum_code", "curriculum_label",
 )
 
-# Pour ERP_K8_Notes_Etudiant_Detail : seuls les trois premiers champs
-# sont identifiés avec certitude à partir de l'appel et de la réponse observés.
 NOTE_DETAIL_FIELDS = (
     "instance_module_id", "module_label", "td_group",
     "detail_field_3_unconfirmed", "detail_field_4_unconfirmed",
@@ -38,8 +33,13 @@ def _extract_rows(payload: Any, context: str) -> list[Any]:
     for _ in range(5):
         if isinstance(current, dict) and "d" in current:
             current = current["d"]
-            continue
-        break
+        elif isinstance(current, str):
+            try:
+                current = json.loads(current)
+            except json.JSONDecodeError:
+                break
+        else:
+            break
 
     if isinstance(current, dict):
         error = current.get("erreur")
@@ -91,22 +91,7 @@ def _as_bool(value: Any) -> bool | None:
     return None
 
 
-def _map_fixed_row(row: Any, fields: tuple[str, ...], context: str, index: int):
-    if isinstance(row, dict):
-        return row
-    if not isinstance(row, list) or len(row) < len(fields):
-        received = len(row) if isinstance(row, list) else "non tabulaire"
-        raise ResponseShapeError(
-            f"Ligne {context} {index + 1} : {len(fields)} champs attendus, {received} reçus."
-        )
-    record = dict(zip(fields, row[:len(fields)]))
-    for extra_index, value in enumerate(row[len(fields):], start=len(fields)):
-        record[f"extra_{extra_index}"] = value
-    return record
-
-
 def parse_sessions(payload: Any) -> list[AcademicSession]:
-    """Parse les 4 colonnes observées : id programme, libellé, actif, id inscription."""
     rows = _extract_rows(payload, "sessions")
     result: list[AcademicSession] = []
 
@@ -151,16 +136,32 @@ def parse_sessions(payload: Any) -> list[AcademicSession]:
 
 def parse_note_rows(payload: Any) -> list[dict[str, Any]]:
     rows = _extract_rows(payload, "notes")
-    return [
-        _map_fixed_row(row, NOTE_ROW_FIELDS, "notes", index)
-        for index, row in enumerate(rows)
-    ]
+    result = []
+    for row in rows:
+        if isinstance(row, dict):
+            result.append(dict(row))
+            continue
+        if not isinstance(row, list) or len(row) < 6:
+            continue
+        result.append({
+            field: row[index]
+            for index, field in enumerate(NOTE_ROW_FIELDS)
+            if index < len(row)
+        })
+    return result
 
 
 def parse_note_details(payload: Any) -> list[dict[str, Any]]:
-    """Parse les 9 champs du détail ; les champs 3 à 8 restent non interprétés."""
     rows = _extract_rows(payload, "détail des notes")
-    return [
-        _map_fixed_row(row, NOTE_DETAIL_FIELDS, "détail des notes", index)
-        for index, row in enumerate(rows)
-    ]
+    result = []
+    for index, row in enumerate(rows):
+        if isinstance(row, dict):
+            result.append(dict(row))
+        elif isinstance(row, list) and len(row) >= len(NOTE_DETAIL_FIELDS):
+            result.append(dict(zip(NOTE_DETAIL_FIELDS, row)))
+        else:
+            received = len(row) if isinstance(row, list) else "non tabulaire"
+            raise ResponseShapeError(
+                f"Ligne détail {index + 1} : {len(NOTE_DETAIL_FIELDS)} champs attendus, {received} reçus."
+            )
+    return result
