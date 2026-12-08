@@ -1,45 +1,76 @@
-"""Rendu texte des notes."""
+"""Rendu lisible des données de notes ProES."""
+
 from typing import Any
 
 
-def _norm(value):
-    return "".join(c for c in str(value).lower() if c.isalnum())
+DEFAULT_COLUMNS = (
+    ("programme_session", "Session"),
+    ("curriculum_label", "Cursus"),
+    ("module", "Module"),
+    ("study_year", "Année"),
+    ("td_group", "Groupe TD"),
+    ("module_average", "Moyenne module"),
+    ("ects", "ECTS"),
+)
+
+VERBOSE_LABELS = {
+    "element_id": "ID élément",
+    "programme_session": "Session",
+    "module": "Module",
+    "study_year": "Année d'étude",
+    "td_group": "Groupe TD",
+    "note_cc": "Note CC*",
+    "not_counted_status": "Note non prise en compte ?",
+    "note_partiel": "Note partiel*",
+    "module_average": "Moyenne module",
+    "field_9_unconfirmed": "Champ 9 (à identifier)",
+    "ects": "ECTS",
+    "curriculum_code": "Code cursus",
+    "curriculum_label": "Cursus",
+}
+
+
+def _display(value: Any) -> str:
+    return "" if value is None else str(value).replace("\n", " ")
+
+
+def _format_table(headers: list[str], rows: list[list[str]]) -> str:
+    values = [headers, *rows]
+    widths = [
+        min(42, max(len(row[index]) for row in values))
+        for index in range(len(headers))
+    ]
+
+    def render(row: list[str]) -> str:
+        cells = []
+        for index, value in enumerate(row):
+            if len(value) > widths[index]:
+                value = value[: max(1, widths[index] - 1)] + "…"
+            cells.append(value.ljust(widths[index]))
+        return "  ".join(cells).rstrip()
+
+    return "\n".join(
+        [render(headers), "  ".join("-" * width for width in widths)]
+        + [render(row) for row in rows]
+    )
 
 
 def render_notes(rows: list[dict[str, Any]], verbose: bool = False) -> str:
     if not rows:
         return "Aucune note n'est retournée pour cette session."
-    columns = list(rows[0])
-    if not verbose:
-        aliases = (
-            {"module", "matiere", "nommodule", "libellemodule", "intitulemodule", "element"},
-            {"note", "moyenne", "moyennemodule", "notefinale", "resultat"},
-            {"statut", "validation", "decision", "resultatvalidation"},
-        )
-        normalized = {_norm(name): name for name in columns}
-        chosen = []
-        for group in aliases:
-            match = next((normalized[key] for key in group if key in normalized), None)
-            if match and match not in chosen:
-                chosen.append(match)
-        columns = chosen or columns
 
-    def display(value):
-        return str(value).replace("\n", " ") if value is not None else ""
+    if verbose:
+        keys = list(rows[0].keys())
+        headers = [VERBOSE_LABELS.get(key, key) for key in keys]
+    else:
+        keys = [key for key, _ in DEFAULT_COLUMNS if key in rows[0]]
+        headers = [label for key, label in DEFAULT_COLUMNS if key in rows[0]]
+        if not keys:
+            keys = list(rows[0].keys())
+            headers = keys
 
-    data = [[str(name) for name in columns]]
-    data.extend([[display(row.get(name)) for name in columns] for row in rows])
-    widths = [min(42, max(len(row[i]) for row in data)) for i in range(len(columns))]
-
-    def format_row(row):
-        parts = []
-        for i, value in enumerate(row):
-            if len(value) > widths[i]:
-                value = value[:max(1, widths[i] - 1)] + "…"
-            parts.append(value.ljust(widths[i]))
-        return "  ".join(parts).rstrip()
-
-    return "\n".join(
-        [format_row(data[0]), "  ".join("-" * width for width in widths)]
-        + [format_row(row) for row in data[1:]]
-    )
+    values = [[_display(row.get(key, "")) for key in keys] for row in rows]
+    table = _format_table(headers, values)
+    if verbose:
+        table += "\n\n* Libellés provisoires à confirmer avec le JavaScript de détail."
+    return table
