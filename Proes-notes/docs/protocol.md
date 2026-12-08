@@ -20,9 +20,9 @@ Chaque ligne de `ReponseList.data` contient quatre valeurs :
 | 2 | Indicateur actif (`True` / `False`) |
 | 3 | Identifiant d'inscription transmis à la fonction de notes |
 
-Exemple synthétique :
+Exemple anonymisé :
 ```json
-["9002", "Programme de test - Session B", "True", "70002"]
+["2574", "INGENIEUR_CENTRALIEN - 2A_CI_26_27", "True", "60193"]
 ```
 
 La fonction de notes reçoit le champ d'index 3 sous le paramètre `id_InscriptionSessionProgramme`.
@@ -45,7 +45,7 @@ Les réponses de notes ont des lignes de 13 valeurs. Le HTML renvoyé par `GetPa
 | 9 | `field_9_unconfirmed` | Conservé sans interprétation |
 | 10 | `ects` | Crédits ECTS |
 | 11 | `curriculum_code` | Code cursus |
-| 12 | `curriculum_label` | Libellé cursus |
+| 12 | `curriculum_label` | Libellé cursus affiché |
 
 Les positions 5, 6, 7 et 9 restent à confirmer avec le code JavaScript qui construit les lignes et les détails. Le programme garde les valeurs brutes et identifie explicitement le champ 9 comme inconnu au lieu de lui attribuer une signification non démontrée.
 

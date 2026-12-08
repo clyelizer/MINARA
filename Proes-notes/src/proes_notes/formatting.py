@@ -19,14 +19,20 @@ VERBOSE_LABELS = {
     "module": "Module",
     "study_year": "Année d'étude",
     "td_group": "Groupe TD",
-    "note_cc": "Note CC*",
-    "not_counted_status": "Note non prise en compte ?",
-    "note_partiel": "Note partiel*",
+    "note_cc": "Champ 5 (à confirmer)",
+    "not_counted_status": "Champ 6 (à confirmer)",
+    "note_partiel": "Champ 7 (à confirmer)",
     "module_average": "Moyenne module",
     "field_9_unconfirmed": "Champ 9 (à identifier)",
     "ects": "ECTS",
     "curriculum_code": "Code cursus",
     "curriculum_label": "Cursus",
+}
+
+DETAIL_LABELS = {
+    "instance_module_id": "ID instance module",
+    "module_label": "Module",
+    "td_group": "Groupe TD",
 }
 
 
@@ -35,6 +41,8 @@ def _display(value: Any) -> str:
 
 
 def _format_table(headers: list[str], rows: list[list[str]]) -> str:
+    if not headers:
+        return ""
     values = [headers, *rows]
     widths = [
         min(42, max(len(row[index]) for row in values))
@@ -70,7 +78,16 @@ def render_notes(rows: list[dict[str, Any]], verbose: bool = False) -> str:
             headers = keys
 
     values = [[_display(row.get(key, "")) for key in keys] for row in rows]
-    table = _format_table(headers, values)
-    if verbose:
-        table += "\n\n* Libellés provisoires à confirmer avec le JavaScript de détail."
-    return table
+    return _format_table(headers, values)
+
+
+def render_note_details(details: list[dict[str, Any]]) -> str:
+    if not details:
+        return "Aucun détail retourné."
+    keys = list(details[0].keys())
+    headers = [
+        DETAIL_LABELS.get(key, f"Champ {index + 1} (à identifier)")
+        for index, key in enumerate(keys)
+    ]
+    values = [[_display(row.get(key, "")) for key in keys] for row in details]
+    return _format_table(headers, values)

@@ -14,27 +14,23 @@ class AcademicSession:
     program_session_id: str | None = None
 
 
-# Indices observés dans ReponseList.data pour les notes.
-# Le champ 9 reste volontairement non interprété jusqu'à vérification du JS.
 NOTE_ROW_FIELDS = (
-    "element_id",                 # 0
-    "programme_session",          # 1
-    "module",                     # 2
-    "study_year",                 # 3
-    "td_group",                   # 4
-    "note_cc",                    # 5 : mapping provisoire, à confirmer dans le JS
-    "not_counted_status",         # 6 : libellé « Non / No » dans l'échantillon
-    "note_partiel",               # 7 : mapping provisoire, à confirmer dans le JS
-    "module_average",             # 8 : colonne « Moyenne module » du HTML
-    "field_9_unconfirmed",        # 9 : conservé sans interprétation
-    "ects",                       # 10 : crédits ECTS
-    "curriculum_code",            # 11
-    "curriculum_label",           # 12 : « Cursus » dans le HTML
+    "element_id", "programme_session", "module", "study_year", "td_group",
+    "note_cc", "not_counted_status", "note_partiel", "module_average",
+    "field_9_unconfirmed", "ects", "curriculum_code", "curriculum_label",
+)
+
+# Pour ERP_K8_Notes_Etudiant_Detail : seuls les trois premiers champs
+# sont identifiés avec certitude à partir de l'appel et de la réponse observés.
+NOTE_DETAIL_FIELDS = (
+    "instance_module_id", "module_label", "td_group",
+    "detail_field_3_unconfirmed", "detail_field_4_unconfirmed",
+    "detail_field_5_unconfirmed", "detail_field_6_unconfirmed",
+    "detail_field_7_unconfirmed", "detail_field_8_unconfirmed",
 )
 
 
 def _extract_rows(payload: Any, context: str) -> list[Any]:
-    """Extrait ReponseList.data sans perdre les valeurs ni deviner les colonnes."""
     current = payload
     for _ in range(5):
         if isinstance(current, dict) and "d" in current:
@@ -43,6 +39,9 @@ def _extract_rows(payload: Any, context: str) -> list[Any]:
         break
 
     if isinstance(current, dict):
+        error = current.get("erreur")
+        if error:
+            raise ResponseShapeError(f"Erreur retournée par ProES ({context}) : {error}")
         if isinstance(current.get("data"), list):
             return current["data"]
         for key in ("rows", "result", "results", "items", "table", "tables"):
@@ -89,8 +88,22 @@ def _as_bool(value: Any) -> bool | None:
     return None
 
 
+def _map_fixed_row(row: Any, fields: tuple[str, ...], context: str, index: int):
+    if isinstance(row, dict):
+        return row
+    if not isinstance(row, list) or len(row) < len(fields):
+        received = len(row) if isinstance(row, list) else "non tabulaire"
+        raise ResponseShapeError(
+            f"Ligne {context} {index + 1} : {len(fields)} champs attendus, {received} reçus."
+        )
+    record = dict(zip(fields, row[:len(fields)]))
+    for extra_index, value in enumerate(row[len(fields):], start=len(fields)):
+        record[f"extra_{extra_index}"] = value
+    return record
+
+
 def parse_sessions(payload: Any) -> list[AcademicSession]:
-    """Parse les 4 colonnes observées : id programme, libellé, active, id inscription."""
+    """Parse les 4 colonnes observées : id programme, libellé, actif, id inscription."""
     rows = _extract_rows(payload, "sessions")
     result: list[AcademicSession] = []
 
@@ -124,38 +137,27 @@ def parse_sessions(payload: Any) -> list[AcademicSession]:
         else:
             raise ResponseShapeError(f"Ligne de session {index + 1} invalide.")
 
-        result.append(
-            AcademicSession(
-                inscription_id=str(inscription_id),
-                label=str(label),
-                active=_as_bool(active_value),
-                program_session_id=str(program_session_id),
-            )
-        )
+        result.append(AcademicSession(
+            inscription_id=str(inscription_id),
+            label=str(label),
+            active=_as_bool(active_value),
+            program_session_id=str(program_session_id),
+        ))
     return result
 
 
 def parse_note_rows(payload: Any) -> list[dict[str, Any]]:
-    """Convertit les lignes notes à 13 champs en dictionnaires nommés.
-
-    Les champs dont l'intitulé exact n'est pas démontré restent identifiés
-    explicitement comme provisoires ou non interprétés.
-    """
     rows = _extract_rows(payload, "notes")
-    result: list[dict[str, Any]] = []
+    return [
+        _map_fixed_row(row, NOTE_ROW_FIELDS, "notes", index)
+        for index, row in enumerate(rows)
+    ]
 
-    for index, row in enumerate(rows):
-        if isinstance(row, dict):
-            result.append(row)
-            continue
-        if not isinstance(row, list) or len(row) < len(NOTE_ROW_FIELDS):
-            received = len(row) if isinstance(row, list) else "non tabulaire"
-            raise ResponseShapeError(
-                f"Ligne de notes {index + 1} : 13 champs attendus, {received} reçus."
-            )
-        record = dict(zip(NOTE_ROW_FIELDS, row[:len(NOTE_ROW_FIELDS)]))
-        for extra_index, value in enumerate(row[len(NOTE_ROW_FIELDS):], start=13):
-            record[f"extra_{extra_index}"] = value
-        result.append(record)
 
-    return result
+def parse_note_details(payload: Any) -> list[dict[str, Any]]:
+    """Parse les 9 champs du détail ; les champs 3 à 8 restent non interprétés."""
+    rows = _extract_rows(payload, "détail des notes")
+    return [
+        _map_fixed_row(row, NOTE_DETAIL_FIELDS, "détail des notes", index)
+        for index, row in enumerate(rows)
+    ]

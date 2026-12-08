@@ -10,7 +10,7 @@ from proes_notes.client import DEFAULT_BASE_URL, ProESClient
 from proes_notes.clipboard import copy_text
 from proes_notes.credentials import CredentialStore, Credentials
 from proes_notes.exceptions import ProESNotesError
-from proes_notes.formatting import render_notes
+from proes_notes.formatting import render_note_details, render_notes
 
 
 def build_parser():
@@ -18,7 +18,7 @@ def build_parser():
     parser.add_argument("-a", "--annee", type=int, metavar="N",
                         help="session N dans la liste retournée (à partir de 1)")
     parser.add_argument("-v", "--verbose", action="store_true",
-                        help="afficher les champs détaillés")
+                        help="afficher les champs détaillés et appeler l'API de détail par module")
     parser.add_argument("--no-copy", action="store_true",
                         help="désactiver la copie dans le presse-papiers")
     parser.add_argument("--debug", action="store_true",
@@ -94,6 +94,25 @@ def main(argv=None):
         session = _select_session(client.get_sessions(), args.annee)
         rows = client.get_notes(session.inscription_id)
         report = f"ProES Notes — {session.label}\n{'=' * 72}\n{render_notes(rows, args.verbose)}"
+
+        if args.verbose:
+            detail_sections = []
+            for row in rows:
+                instance_id = row.get("element_id")
+                if instance_id in (None, ""):
+                    continue
+                details = client.get_note_detail(instance_id)
+                detail_sections.append(
+                    f"{row.get('module', 'Module')} — détail\n"
+                    f"{render_note_details(details)}"
+                )
+            if detail_sections:
+                report += "\n\nDÉTAILS DES MODULES\n" + "\n\n".join(detail_sections)
+            report += (
+                "\n\nNote : les intitulés des colonnes de détail restent à confirmer "
+                "avec le JavaScript du portail."
+            )
+
         print(report)
         if rows and not args.no_copy:
             print("\nRelevé copié." if copy_text(report) else

@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 import requests
 
 from proes_notes.exceptions import AuthenticationError, PortalError
-from proes_notes.models import parse_note_rows, parse_sessions
+from proes_notes.models import parse_note_details, parse_note_rows, parse_sessions
 
 LOGGER = logging.getLogger(__name__)
 DEFAULT_BASE_URL = "https://proes.fecc.ma"
@@ -150,3 +150,12 @@ class ProESClient:
               "contenu": str(inscription_id), "sortie": "False"}],
         )
         return parse_note_rows(payload)
+
+    def get_note_detail(self, instance_module_id):
+        """Récupère le détail d'un module (appel API et paramètre observés)."""
+        payload = self.call_function_with_params(
+            "ERP_K8_Notes_Etudiant_Detail",
+            [{"code": "id_inscriptioninstancemodule",
+              "contenu": str(instance_module_id), "sortie": "False"}],
+        )
+        return parse_note_details(payload)
