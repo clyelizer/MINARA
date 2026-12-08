@@ -30,7 +30,7 @@ def test_verbose_render_contains_unconfirmed_columns():
     assert "Champ 9 (à identifier)" in rendered
 
 
-def test_render_note_details_marks_unknown_fields():
+def test_render_note_details_preserves_original_indexes():
     rendered = render_note_details([{
         "instance_module_id": "880001",
         "module_label": "Module démo",
@@ -39,4 +39,5 @@ def test_render_note_details_marks_unknown_fields():
         "detail_field_8_unconfirmed": "0.00",
     }])
     assert "ID instance module" in rendered
-    assert "Champ 5 (à identifier)" in rendered
+    assert "Champ 3 (à identifier)" in rendered
+    assert "Champ 8 (à identifier)" in rendered

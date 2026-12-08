@@ -81,13 +81,19 @@ def render_notes(rows: list[dict[str, Any]], verbose: bool = False) -> str:
     return _format_table(headers, values)
 
 
+def _detail_label(key: str) -> str:
+    if key in DETAIL_LABELS:
+        return DETAIL_LABELS[key]
+    if key.startswith("detail_field_") and key.endswith("_unconfirmed"):
+        field_index = key.removeprefix("detail_field_").removesuffix("_unconfirmed")
+        return f"Champ {field_index} (à identifier)"
+    return key
+
+
 def render_note_details(details: list[dict[str, Any]]) -> str:
     if not details:
         return "Aucun détail retourné."
     keys = list(details[0].keys())
-    headers = [
-        DETAIL_LABELS.get(key, f"Champ {index + 1} (à identifier)")
-        for index, key in enumerate(keys)
-    ]
+    headers = [_detail_label(key) for key in keys]
     values = [[_display(row.get(key, "")) for key in keys] for row in details]
     return _format_table(headers, values)
