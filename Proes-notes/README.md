@@ -2,70 +2,78 @@
 
 CLI Python non officielle pour consulter ses notes sur le portail ProES de l'École Centrale Casablanca.
 
-> **État : intégration des endpoints de consultation en cours de validation réelle.** Les appels de chargement de page (GetPage), sessions, notes et détail par module sont maintenant implémentés à partir du JavaScript et des réponses observés. Le flux HTTP de connexion reste à valider sur un compte de test ; ne considère pas encore cette version comme garantie opérationnelle.
+[![ProES Notes checks](https://github.com/clyelizer/MINARA/actions/workflows/proes-notes.yml/badge.svg)](https://github.com/clyelizer/MINARA/actions/workflows/proes-notes.yml)
 
-## Utilisation visée
+> **État du projet : prototype de consultation, intégration réelle encore à valider.** Les endpoints de consultation (chargement du bloc, sessions, notes et détail par module) sont implémentés à partir du JavaScript et des réponses du portail observés. En revanche, le flux HTTP de connexion n'a pas encore été validé sur une session réelle. L'installation et les tests automatisés réussis ne garantissent donc pas encore que la connexion au portail fonctionnera.
 
-~~~bash
-notes
-notes -a 1
-notes -a 2
-notes -v
-notes -a 1 -v
-notes --no-copy
-notes --debug
-notes --forget-credentials
-notes -h
-~~~
+## Fonctionnalités
 
-L'option -a N sélectionne la N-ième session retournée par le portail (numérotation à partir de 1). Sans cette option, seule une session explicitement marquée active est sélectionnée.
+- Appel de `GetPage` pour le bloc étudiant `K8PC_ETUD_Bloc_MesCoursEtNotes`.
+- Récupération des sessions, sélection de la session active ou sélection explicite avec `-a N`.
+- Récupération et affichage des notes dans un tableau texte.
+- Mode détaillé `-v`, qui interroge l'API de détail pour chaque module.
+- Copie facultative du relevé dans le presse-papiers.
+- Stockage des identifiants dans le trousseau natif du système, jamais dans un fichier du projet.
 
-Le mode -v récupère en plus le détail de chaque module via ERP_K8_Notes_Etudiant_Detail. Cela implique une requête API supplémentaire par module ; le mode normal ne fait pas ces appels.
+## Installation depuis GitHub
 
-## Installation
-
-Python 3.10+ et [pipx](https://pipx.pypa.io/) :
+Prérequis : Python 3.10 ou supérieur et `pipx`.
 
 ~~~bash
 pipx install "git+https://github.com/clyelizer/MINARA.git#subdirectory=Proes-notes"
 ~~~
 
-Puis lancer notes.
+Puis vérifier l'installation :
 
-Pour contribuer :
+~~~bash
+notes --version
+notes --help
+~~~
+
+Les étapes de test, de mise à jour, de désinstallation et de nettoyage des identifiants sont détaillées dans [docs/installation.md](docs/installation.md).
+
+## Utilisation
+
+| Commande | Effet |
+|---|---|
+| `notes` | Utilise la session marquée active par le portail |
+| `notes -a 1` ou `notes --session 1` | Sélectionne la première session retournée |
+| `notes -v` | Affiche les champs bruts non confirmés et récupère le détail de chaque module |
+| `notes --no-copy` | N'utilise pas le presse-papiers |
+| `notes --debug` | Active les journaux techniques, sans afficher le mot de passe |
+| `notes --forget-credentials` | Supprime les identifiants enregistrés dans le trousseau |
+| `notes --version` | Affiche la version installée |
+
+Le mode `-v` effectue une requête API supplémentaire par module. Il peut donc être sensiblement plus lent que le mode standard.
+
+## Protocole et limites connues
+
+Le détail des endpoints, des payloads et des structures de données observés est dans [docs/protocol.md](docs/protocol.md). Les champs dont la signification n'est pas confirmée restent identifiés par leur index ; aucune interprétation n'est déduite de leur seule valeur.
+
+Le client de connexion actuel recherche un formulaire HTML standard et tente de le soumettre. Ce mécanisme n'a pas été confirmé avec le flux réel du portail. Le portail peut utiliser un traitement complémentaire que cette première version ne reproduit pas encore. Ne considère donc pas le programme comme opérationnel avant un test réel réussi.
+
+## Développement et tests
 
 ~~~bash
 git clone https://github.com/clyelizer/MINARA.git
 cd MINARA/Proes-notes
 python -m venv .venv
-~~~
-
-Activation : Linux/macOS . .venv/bin/activate ; Windows PowerShell .venv\Scripts\Activate.ps1.
-
-~~~bash
+# Linux/macOS :
+. .venv/bin/activate
+# Windows PowerShell :
+# .venv\\Scripts\\Activate.ps1
 python -m pip install -e ".[dev]"
 python -m pytest
 ~~~
 
-## Sécurité
+La CI GitHub Actions vérifie la compilation et les tests sur Ubuntu, Windows et macOS avec Python 3.10, 3.11, 3.12 et 3.13.
 
-Les identifiants ne sont jamais écrits dans un fichier du projet. keyring utilise un backend natif reconnu : macOS Keychain, Windows Credential Locker, Secret Service ou KWallet. Si aucun backend reconnu n'est accessible, les identifiants sont demandés pour cette exécution et ne sont pas sauvegardés. Sous Linux, un service de trousseau peut être requis.
+## Sécurité et portabilité
 
-Le presse-papiers utilise pyperclip. Sous Linux, installer éventuellement wl-clipboard, xclip ou xsel. L'option --no-copy désactive la copie.
+- Le trousseau système est utilisé via `keyring` : Keychain, Windows Credential Locker, Secret Service ou KWallet, selon l'environnement.
+- Si aucun backend natif reconnu n'est disponible, les identifiants ne sont pas enregistrés.
+- Sous Linux, `pyperclip` peut nécessiter `wl-clipboard`, `xclip` ou `xsel`.
+- `--no-copy` désactive explicitement la copie du relevé.
+- Ne partage jamais de mot de passe, cookie, jeton, réponse contenant des notes personnelles ou capture d'écran exposant ces informations.
 
-## Fonctions ProES identifiées
-
-La page de notes est chargée par K8_api.asmx/GetPage avec le corps JSON {"page": "K8PC_ETUD_Bloc_MesCoursEtNotes"}. Les fonctions métier repérées dans le JavaScript du portail sont :
-
-- ERP_k8_retourne_idannee_activeAnneeScolaire
-- ERP_K8_Remplire_DropDown_SessionProgrammeNotesEtudiants avec DebutAnnee=0
-- ERP_K8_Remplire_Notes_Etudiant_isp avec id_InscriptionSessionProgramme
-- ERP_K8_Notes_Etudiant_Detail avec id_inscriptioninstancemodule
-
-Les wrappers ASMX utilisés sont K8_api.asmx/GetPage, K8_api.asmx/ExecuteFonction et K8_api.asmx/ExecuteFonctionParams. Voir docs/protocol.md.
-
-## Plateformes
-
-Le code source est commun à Windows, macOS et Linux. La CI teste ces systèmes. Cela ne garantit pas qu'un environnement Linux dispose d'un trousseau ou d'un presse-papiers graphique.
-
-Projet indépendant, non officiel et non affilié à l'établissement. Ne publie jamais de cookies, jetons, identifiants ou réponses contenant des données personnelles. Aucune licence open source n'est encore déclarée : dépôt public ne signifie pas licence de réutilisation.
+Projet indépendant, non officiel et non affilié à l'établissement. Le dépôt ne déclare actuellement aucune licence open source : sa visibilité publique ne vaut pas autorisation de réutilisation.

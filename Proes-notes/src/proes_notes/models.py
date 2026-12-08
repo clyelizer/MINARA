@@ -14,10 +14,13 @@ class AcademicSession:
     program_session_id: str | None = None
 
 
+# Les valeurs 5, 6, 7 et 9 sont conservées par index : leur sens métier
+# n'a pas encore été confirmé par le JavaScript du bloc étudiant.
 NOTE_ROW_FIELDS = (
     "element_id", "programme_session", "module", "study_year", "td_group",
-    "note_cc", "not_counted_status", "note_partiel", "module_average",
-    "field_9_unconfirmed", "ects", "curriculum_code", "curriculum_label",
+    "field_5_unconfirmed", "field_6_unconfirmed", "field_7_unconfirmed",
+    "module_average", "field_9_unconfirmed", "ects", "curriculum_code",
+    "curriculum_label",
 )
 
 # Pour ERP_K8_Notes_Etudiant_Detail : seuls les trois premiers champs

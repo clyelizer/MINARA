@@ -10,23 +10,25 @@ def test_default_render_uses_portal_columns():
         "td_group": "Groupe-test",
         "module_average": "15.00",
         "ects": "3.00",
-        "note_cc": "",
+        "field_5_unconfirmed": "",
     }])
     assert "Session" in rendered
     assert "Moyenne module" in rendered
-    assert "note_cc" not in rendered
+    assert "field_5_unconfirmed" not in rendered
 
 
-def test_verbose_render_contains_unconfirmed_columns():
+def test_verbose_render_labels_unknown_fields_by_index():
     rendered = render_notes([{
         "module": "Module démo",
-        "note_cc": "14.00",
-        "not_counted_status": "Non / No",
-        "note_partiel": "",
+        "field_5_unconfirmed": "14.00",
+        "field_6_unconfirmed": "Non / No",
+        "field_7_unconfirmed": "",
         "module_average": "15.00",
         "field_9_unconfirmed": "",
     }], True)
-    assert "Champ 5 (à confirmer)" in rendered
+    assert "Champ 5 (à identifier)" in rendered
+    assert "Champ 6 (à identifier)" in rendered
+    assert "Champ 7 (à identifier)" in rendered
     assert "Champ 9 (à identifier)" in rendered
 
 

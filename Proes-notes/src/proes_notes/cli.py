@@ -15,16 +15,20 @@ from proes_notes.formatting import render_note_details, render_notes
 
 def build_parser():
     parser = argparse.ArgumentParser(prog="notes", description="Consulter ses notes ProES.")
-    parser.add_argument("-a", "--annee", type=int, metavar="N",
-                        help="session N dans la liste retournée (à partir de 1)")
-    parser.add_argument("-v", "--verbose", action="store_true",
-                        help="afficher les champs détaillés et appeler l'API de détail par module")
+    parser.add_argument(
+        "-a", "--session", "--annee", dest="annee", type=int, metavar="N",
+        help="session N dans la liste retournée (à partir de 1)",
+    )
+    parser.add_argument(
+        "-v", "--verbose", action="store_true",
+        help="afficher les champs bruts et appeler l'API de détail pour chaque module",
+    )
     parser.add_argument("--no-copy", action="store_true",
                         help="désactiver la copie dans le presse-papiers")
     parser.add_argument("--debug", action="store_true",
                         help="journaux techniques, sans mot de passe")
     parser.add_argument("--forget-credentials", action="store_true",
-                        help="supprimer les identifiants enregistrés")
+                        help="supprimer les identifiants enregistrés dans le trousseau")
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     return parser
 
@@ -40,12 +44,14 @@ def _credentials():
         saved = None
     if saved:
         return saved
+
     username = input("Identifiant ProES : ").strip()
     if not username:
         raise ProESNotesError("Identifiant vide.")
     password = getpass.getpass("Mot de passe ProES : ")
     if not password:
         raise ProESNotesError("Mot de passe vide.")
+
     credentials = Credentials(username, password)
     if store is not None:
         try:
@@ -84,8 +90,11 @@ def main(argv=None):
         except ProESNotesError as exc:
             print(f"Erreur : {exc}", file=sys.stderr)
             return 1
-    logging.basicConfig(level=logging.DEBUG if args.debug else logging.WARNING,
-                        format="%(levelname)s: %(message)s")
+
+    logging.basicConfig(
+        level=logging.DEBUG if args.debug else logging.WARNING,
+        format="%(levelname)s: %(message)s",
+    )
     try:
         credentials = _credentials()
         client = ProESClient(os.environ.get("PROES_BASE_URL", DEFAULT_BASE_URL))
@@ -93,7 +102,11 @@ def main(argv=None):
         client.load_notes_page()
         session = _select_session(client.get_sessions(), args.annee)
         rows = client.get_notes(session.inscription_id)
-        report = f"ProES Notes — {session.label}\n{'=' * 72}\n{render_notes(rows, args.verbose)}"
+        report = (
+            f"ProES Notes — {session.label}\n"
+            f"{'=' * 72}\n"
+            f"{render_notes(rows, args.verbose)}"
+        )
 
         if args.verbose:
             detail_sections = []
@@ -109,14 +122,14 @@ def main(argv=None):
             if detail_sections:
                 report += "\n\nDÉTAILS DES MODULES\n" + "\n\n".join(detail_sections)
             report += (
-                "\n\nNote : les intitulés des colonnes de détail restent à confirmer "
-                "avec le JavaScript du portail."
+                "\n\nNote : les intitulés des champs non confirmés restent à identifier "
+                "dans le JavaScript du bloc étudiant."
             )
 
         print(report)
         if rows and not args.no_copy:
             print("\nRelevé copié." if copy_text(report) else
-                  "\nPresse-papiers indisponible ; voir README.", file=sys.stderr)
+                  "\nPresse-papiers indisponible ; voir la documentation.", file=sys.stderr)
         return 0
     except ProESNotesError as exc:
         print(f"Erreur : {exc}", file=sys.stderr)

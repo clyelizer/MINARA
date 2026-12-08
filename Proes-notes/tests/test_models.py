@@ -32,17 +32,19 @@ def test_parse_sessions_rejects_short_row():
         parse_sessions({"data": [["9002", "Programme test", "True"]]})
 
 
-def test_parse_notes_maps_thirteen_columns():
+def test_parse_notes_maps_thirteen_columns_without_guessing_unknown_names():
     row = [
         "880001", "Semestre test 2026-2027", "Module démo", "2026 2027",
-        "Groupe-test", "14.00", "Non / No", "", "15.00", "", "3.00",
+        "Groupe-test", "x5", "x6", "x7", "15.00", "x9", "3.00",
         "CURSUS_TEST", "Cursus démo",
     ]
     notes = parse_note_rows({"__type": "Konosys.Portal.ReponseList", "data": [row]})
     assert notes[0]["element_id"] == "880001"
-    assert notes[0]["note_cc"] == "14.00"
+    assert notes[0]["field_5_unconfirmed"] == "x5"
+    assert notes[0]["field_6_unconfirmed"] == "x6"
+    assert notes[0]["field_7_unconfirmed"] == "x7"
     assert notes[0]["module_average"] == "15.00"
-    assert notes[0]["field_9_unconfirmed"] == ""
+    assert notes[0]["field_9_unconfirmed"] == "x9"
     assert notes[0]["ects"] == "3.00"
 
 
