@@ -2,7 +2,7 @@
 
 CLI Python non officielle pour consulter ses notes sur le portail ProES de l'École Centrale Casablanca.
 
-> **État : socle initial, intégration portail à valider.** L'architecture Python, la CLI, le stockage sécurisé, le presse-papiers, les tests et la CI sont préparés. Le flux HTTP exact de `GetPage("K8PC_ETUD_Bloc_MesCoursEtNotes")` et les schémas réels des réponses restent à confirmer. Ne considère pas cette version comme pleinement opérationnelle avant validation.
+> **État : socle initial, intégration portail à valider.** Le décodage des sessions, des notes et l'appel API de détail par module sont implémentés à partir des réponses observées. Le flux HTTP exact de `GetPage("K8PC_ETUD_Bloc_MesCoursEtNotes")` reste à intégrer. Ne considère pas cette version comme pleinement opérationnelle avant validation du chargement de page et du flux de connexion.
 
 ## Utilisation visée
 
@@ -18,7 +18,9 @@ notes --forget-credentials
 notes -h
 ```
 
-`-a N` sélectionne la N-ième session retournée par le portail (numérotation à partir de 1). Sans cette option, seule une session explicitement marquée active sera sélectionnée.
+`-a N` sélectionne la N-ième session retournée par le portail (numérotation à partir de 1). Sans cette option, seule une session explicitement marquée active est sélectionnée.
+
+Le mode `-v` récupère en plus le détail de chaque module via `ERP_K8_Notes_Etudiant_Detail`. Cela implique une requête API supplémentaire par module ; le mode normal ne fait pas ces appels.
 
 ## Installation
 
@@ -51,14 +53,16 @@ Les identifiants ne sont jamais écrits dans un fichier du projet. `keyring` uti
 
 Le presse-papiers utilise `pyperclip`. Sous Linux, installer éventuellement `wl-clipboard`, `xclip` ou `xsel`. `--no-copy` désactive la copie.
 
-## Protocole connu
+## Fonctions ProES identifiées
 
-Les fonctions identifiées dans le JavaScript ProES sont :
+Les fonctions métier repérées dans le JavaScript du portail sont :
+
 - `ERP_k8_retourne_idannee_activeAnneeScolaire`
 - `ERP_K8_Remplire_DropDown_SessionProgrammeNotesEtudiants` avec `DebutAnnee=0`
 - `ERP_K8_Remplire_Notes_Etudiant_isp` avec `id_InscriptionSessionProgramme`
+- `ERP_K8_Notes_Etudiant_Detail` avec `id_inscriptioninstancemodule`
 
-Les wrappers observés utilisent `POST K8_api.asmx/ExecuteFonction` et `POST K8_api.asmx/ExecuteFonctionParams`. Voir [docs/protocol.md](docs/protocol.md).
+Les deux wrappers ASMX connus sont `K8_api.asmx/ExecuteFonction` et `K8_api.asmx/ExecuteFonctionParams`. Voir [docs/protocol.md](docs/protocol.md).
 
 ## Plateformes
 
