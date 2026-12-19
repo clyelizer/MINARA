@@ -1,0 +1,41 @@
+name: Sirakoura
+on:
+  push:
+    branches: [main]
+    paths: ["Sirakoura/**", ".github/workflows/sirakoura.yml"]
+  pull_request:
+    paths: ["Sirakoura/**", ".github/workflows/sirakoura.yml"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: Sirakoura }
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_DB: sirakoura, POSTGRES_USER: sirakoura, POSTGRES_PASSWORD: ci-only }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U sirakoura" --health-interval 5s --health-retries 10
+    env:
+      POSTGRES_PASSWORD: ci-only
+      POSTGRES_HOST: localhost
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: { python-version: "3.13", working-directory: Sirakoura }
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run python manage.py makemigrations --check --dry-run
+        env: { DJANGO_SETTINGS_MODULE: config.settings.test }
+      - run: uv run pytest -q
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with: { context: Sirakoura, platforms: "linux/amd64,linux/arm64", push: false }
