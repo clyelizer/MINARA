@@ -1,0 +1,14 @@
+/* Design Tokens — Minara */
+:root {
+  /* Couleurs */
+  --minara-color-primary: #2857EC;      /* Bleu Cobalt */
+  --minara-color-accent: #F06647;       /* Orange Accent */
+  --minara-color-background: #F3EFE6;   /* Crème */
+  --minara-color-text: #1C1E25;         /* Navy Profond */
+
+  /* Typographie */
+  --minara-font-heading: 'Plus Jakarta Sans', sans-serif;
+  --minara-font-heading-weight: 700;
+  --minara-font-body: 'Plus Jakarta Sans', sans-serif;
+  --minara-font-body-weight: 400;
+}
