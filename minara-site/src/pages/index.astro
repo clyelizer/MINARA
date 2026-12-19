@@ -11,6 +11,7 @@ const icones: Record<string, string> = {
   concevoir: 'M8 8l-4 4 4 4m8-8 4 4-4 4M14 5l-4 14',
 };
 const annee = new Date().getFullYear();
+const mailto = `mailto:${contact.email}?subject=${encodeURIComponent("Contact depuis le site Minara")}`;
 ---
 <Base>
   <Header />
@@ -153,10 +154,13 @@ const annee = new Date().getFullYear();
           <h2 id="t-contact">Une idée, un besoin, un projet ?</h2>
         </div>
         <div class="c-lines rv">
-          <div class="c-line">
+          <div class="c-line c-line--pile">
             <small>E-mail</small>
-            <a href={`mailto:${contact.email}`}>{contact.email}</a>
-            <button class="copy" data-copy={contact.email}>Copier</button>
+            <a href={mailto}>{contact.email}</a>
+            <span class="c-acts">
+              <a class="copy" href={mailto}>Écrire</a>
+              <button class="copy copy-2" data-copy={contact.email} aria-label="Copier l’adresse e-mail">Copier</button>
+            </span>
           </div>
           <div class="c-line">
             <small>WhatsApp</small>
