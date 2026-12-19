@@ -2,16 +2,16 @@ name: Sirakoura
 on:
   push:
     branches: [main]
-    paths: ["Sirakoura/**", ".github/workflows/sirakoura.yml"]
+    paths: ["PROJECTS/Sirakoura/**", ".github/workflows/sirakoura.yml"]
   pull_request:
-    paths: ["Sirakoura/**", ".github/workflows/sirakoura.yml"]
+    paths: ["PROJECTS/Sirakoura/**", ".github/workflows/sirakoura.yml"]
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
     defaults:
-      run: { working-directory: Sirakoura }
+      run: { working-directory: PROJECTS/Sirakoura }
     services:
       postgres:
         image: postgres:17
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
-        with: { python-version: "3.13", working-directory: Sirakoura }
+        with: { python-version: "3.13", working-directory: PROJECTS/Sirakoura }
       - run: uv sync --frozen
       - run: uv run ruff check .
       - run: uv run ruff format --check .
@@ -38,4 +38,4 @@ jobs:
       - uses: docker/setup-qemu-action@v3
       - uses: docker/setup-buildx-action@v3
       - uses: docker/build-push-action@v6
-        with: { context: Sirakoura, platforms: "linux/amd64,linux/arm64", push: false }
+        with: { context: PROJECTS/Sirakoura, platforms: "linux/amd64,linux/arm64", push: false }
