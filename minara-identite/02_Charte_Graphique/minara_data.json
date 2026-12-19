@@ -1,0 +1,93 @@
+{
+  "collection_id": "e1267f05-a7cc-4c0d-980a-c3d063e5911f",
+  "display_name": "Minara",
+  "handle": "minara",
+  "create_time": "2026-12-13T23:56:37.342Z",
+  "update_time": "2026-12-14T00:02:58.589Z",
+  "aesthetic_guidelines": {
+    "description": "Identité visuelle moderne, humaine et lumineuse de Minara, associant courbes fluides en bleu cobalt et orange accent sur fonds clairs crème, avec une typographie sans-serif géométrique en navy profond et une iconographie épurée aux lignes douces.",
+    "do": [
+      "Utiliser le Bleu Cobalt (#2857EC) comme couleur dominante et l'Orange Accent (#F06647) en touches dynamiques (points, soulignements, courbes d'accent)",
+      "Privilégier des fonds clairs Crème (#F3EFE6) ou blancs lumineux avec des formes courbes et vagues douces",
+      "Utiliser la typographie Plus Jakarta Sans en Navy Profond (#1C1E25) et des icônes épurées au trait fin et arrondi",
+      "Toujours écrire « Minara » avec une majuscule initiale"
+    ],
+    "dont": [
+      "Ne pas copier littéralement les blocs de texte ou la grille de la planche de référence",
+      "Ne pas utiliser de polices à empattements, de textures rugueuses ou de rendus 3D lourds"
+    ],
+    "ai_rationale": "Extrait directement du guide de style Minara Brand Identity Style Guide.png."
+  },
+  "color_palette": [
+    {
+      "display_name": "Bleu Cobalt",
+      "role": "primary",
+      "hex_code": "#2857EC"
+    },
+    {
+      "display_name": "Orange Accent",
+      "role": "secondary",
+      "hex_code": "#F06647"
+    },
+    {
+      "display_name": "Crème",
+      "role": "background",
+      "hex_code": "#F3EFE6"
+    },
+    {
+      "display_name": "Navy Profond",
+      "role": "secondary",
+      "hex_code": "#1C1E25"
+    }
+  ],
+  "typography": [
+    {
+      "display_name": "Heading Font",
+      "font_family": "Plus Jakarta Sans",
+      "role": "heading",
+      "font_weight": "700"
+    },
+    {
+      "display_name": "Body Font",
+      "font_family": "Plus Jakarta Sans",
+      "role": "body",
+      "font_weight": "400"
+    }
+  ],
+  "visual_assets_metadata": [
+    {
+      "display_name": "Logo Minara (sans signature)",
+      "role_tag": "logo",
+      "asset_type": "MEDIA_ASSET_TYPE_LOGO",
+      "local_path": "03_Logos/logo_minara_principal.jpg",
+      "original_filename": "ref_2933f61f.jpg",
+      "mime_type": "image/jpeg",
+      "description": "Logo officiel Minara (symbole M ruban bleu cobalt avec point orange + nom Minara) sans signature, sur fond blanc.",
+      "status": "inclus"
+    },
+    {
+      "display_name": "Logo Minara (avec signature)",
+      "role_tag": "logo",
+      "asset_type": "MEDIA_ASSET_TYPE_LOGO",
+      "local_path": "03_Logos/logo_minara_avec_signature.jpg",
+      "original_filename": "ref_e3bf4322.jpg",
+      "mime_type": "image/jpeg",
+      "description": "Logo officiel Minara avec la signature institutionnelle « Des idées aux possibilités. », sur fond blanc.",
+      "status": "inclus"
+    },
+    {
+      "display_name": "Guide de style Minara",
+      "role_tag": "style_reference",
+      "asset_type": "MEDIA_ASSET_TYPE_REFERENCE_IMAGE",
+      "original_filename": "ref_279f5ec5.png",
+      "mime_type": "image/png",
+      "description": "Guide de style Minara présentant le logo M ruban bleu cobalt avec point orange, la palette (#2857EC, #F06647, #F3EFE6, #1C1E25), la police Plus Jakarta Sans, les icônes fines et les vagues graphiques.",
+      "status": "absent_de_l_archive_source"
+    }
+  ],
+  "documents_identite": [
+    "01_Identite_et_Strategie/Fiche_identite_Minara_v1.0.md",
+    "01_Identite_et_Strategie/Minara_Digital_Plateforme_de_marque_V1.docx",
+    "01_Identite_et_Strategie/Minara_Digital_Plateforme_de_marque_V1.pdf"
+  ]
+}

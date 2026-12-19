@@ -1,0 +1,30 @@
+{
+  "color": {
+    "primary": {
+      "value": "#2857EC",
+      "name": "Bleu Cobalt"
+    },
+    "accent": {
+      "value": "#F06647",
+      "name": "Orange Accent"
+    },
+    "background": {
+      "value": "#F3EFE6",
+      "name": "Crème"
+    },
+    "text": {
+      "value": "#1C1E25",
+      "name": "Navy Profond"
+    }
+  },
+  "typography": {
+    "heading": {
+      "fontFamily": "Plus Jakarta Sans",
+      "fontWeight": "700"
+    },
+    "body": {
+      "fontFamily": "Plus Jakarta Sans",
+      "fontWeight": "400"
+    }
+  }
+}
