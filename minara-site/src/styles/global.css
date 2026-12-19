@@ -209,6 +209,12 @@ img { max-width: 100%; display: block; }
 .c-line > a:not(.copy) { grid-column: 1; font-weight: 700; font-size: clamp(18px, 2vw, 24px); text-decoration: none; overflow-wrap: anywhere; }
 .copy { grid-column: 2; grid-row: 1 / span 2; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--orange); color: #fff; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; white-space: nowrap; }
 .copy:hover { background: var(--navy); }
+.c-acts { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.c-acts .copy { grid-column: auto; grid-row: auto; }
+.c-line--pile > a:not(.copy) { font-size: clamp(16px, 4.4vw, 24px); }
+.c-line--pile .c-acts { grid-column: 1 / -1; grid-row: auto; justify-content: flex-start; margin-top: 10px; }
+.copy-2 { background: transparent; color: var(--navy); box-shadow: inset 0 0 0 2px var(--navy); cursor: pointer; }
+.copy-2:hover { background: var(--navy); color: #fff; }
 
 /* Pied de page */
 .ft { background: var(--navy); color: #b9bcc6; padding: 32px max(5vw, 16px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; font-size: 14px; }
