@@ -54,7 +54,7 @@ Hébergement gratuit, HTTPS compris, indépendant du serveur de Sirakoura.
 Activation, une seule fois : dépôt › **Settings › Pages › Build and deployment › Source : GitHub Actions**,
 puis relancer le workflow « Site Minara » (onglet Actions › Run workflow) ou fusionner une modification.
 
-Adresse provisoire : `https://samson9344.github.io/Sirakoura/` (les chemins relatifs du build
+Adresse provisoire : `https://clyelizer.github.io/minara/` (les chemins relatifs du build
 fonctionnent dans ce sous-dossier). Le build s'ouvre toujours aussi en double-clic, sans serveur.
 
 ### Brancher le domaine, une fois choisi
@@ -63,7 +63,7 @@ fonctionnent dans ce sous-dossier). Le build s'ouvre toujours aussi en double-cl
 2. Renseigner `site` dans `astro.config.mjs` avec `https://` + ce domaine.
 3. Chez le fournisseur DNS : pour le domaine nu, quatre enregistrements A vers
    185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 ; pour `www`, un CNAME vers
-   `samson9344.github.io`.
+   `clyelizer.github.io`.
 4. Settings › Pages : saisir le domaine, attendre la vérification, cocher **Enforce HTTPS**.
 5. Conseillé : vérifier le domaine dans les réglages Pages du compte GitHub, pour qu'il ne puisse
    pas être repris par un autre dépôt.
