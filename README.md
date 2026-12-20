@@ -25,16 +25,19 @@ Fiche complète : [minara-identite/01_Identite_et_Strategie/Fiche_identite_Minar
 
 ## Organisation du dépôt
 
-```text
-MINARA/
-├── minara-identite/   dossier de marque : fiche d'identité, plateforme de marque, charte, logos, design tokens
-├── minara-site/       site institutionnel (Astro), publié sur https://clyelizer.github.io/MINARA/
-└── PROJECTS/          les projets portés par Minara, un dossier chacun
-    ├── Sirakoura/
-    ├── Liseuse/
-    ├── Partial Captioning/
-    └── WAY/
-```
+    MINARA/
+    ├── minara-identite/
+    ├── minara-site/
+    └── PROJECTS/
+        ├── Sirakoura/
+        ├── Liseuse/
+        ├── Partial Captioning/
+        └── WAY/
+            ├── README.md
+            └── learning/
+                ├── README.md
+                ├── chapters/
+                └── assets/
 
 ## Projets
 
@@ -43,6 +46,6 @@ MINARA/
 | [Sirakoura](PROJECTS/Sirakoura/README.md) | Application (PWA) d'information sur les admissions parallèles au Maroc : opportunités documentées, conditions, échéances. Django + PostgreSQL. | Développé, mise en ligne en préparation |
 | [Liseuse](PROJECTS/Liseuse/README.md) | Liseuse de fichiers Markdown : expose un dossier sur internet avec une interface moderne, en thème sombre. | Documenté |
 | [Partial Captioning](PROJECTS/Partial%20Captioning/README.md) | Sous-titres d'aide à la compréhension des vidéos en anglais : seuls les passages difficiles sont affichés. | Documenté |
-| [WAY](PROJECTS/WAY) | — | Dossier réservé |
+| [WAY](PROJECTS/WAY/README.md) | Projet d'apprentissage et de développement autour de la vision par ordinateur et de la reconnaissance faciale. | Fondements théoriques étudiés ; évaluation et TP à réaliser |
 
-Chaque projet a sa propre CI dans `.github/workflows/`, déclenchée seulement quand son dossier change.
+Chaque projet a sa propre CI dans .github/workflows/, déclenchée seulement quand son dossier change.
