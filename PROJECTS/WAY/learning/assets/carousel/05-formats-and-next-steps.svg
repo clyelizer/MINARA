@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#1d3553"/></linearGradient><linearGradient id="line"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+ <rect width="1080" height="1350" fill="url(#bg)"/><circle cx="950" cy="180" r="250" fill="#60a5fa" opacity=".08"/><circle cx="120" cy="1170" r="280" fill="#67e8f9" opacity=".06"/>
+ <text x="78" y="92" fill="#93c5fd" font-family="Arial,sans-serif" font-size="28" letter-spacing="6">WAY / PROOF OF WORK</text>
+ <text x="78" y="166" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="27">04 — FORMATS & SUITE</text>
+ <text x="78" y="275" fill="#ffffff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Encoder, stocker, expérimenter</text>
+ <rect x="78" y="324" width="170" height="8" rx="4" fill="url(#line)"/>
+ <rect x="78" y="470" width="924" height="164" rx="24" fill="#ffffff" opacity=".075"/>
+  <text x="122" y="527" fill="#67e8f9" font-family="Arial,sans-serif" font-size="31" font-weight="700">JPEG / PNG / RAW</text>
+  <text x="122" y="582" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="27">Des compromis différents entre compression et données conservées.</text>
+<rect x="78" y="675" width="924" height="164" rx="24" fill="#ffffff" opacity=".075"/>
+  <text x="122" y="732" fill="#60a5fa" font-family="Arial,sans-serif" font-size="31" font-weight="700">ÉVALUATION & TP</text>
+  <text x="122" y="787" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="27">À réaliser : structure, caméra, niveaux de gris, filtres et éclairage.</text>
+<rect x="78" y="880" width="924" height="164" rx="24" fill="#ffffff" opacity=".075"/>
+  <text x="122" y="937" fill="#67e8f9" font-family="Arial,sans-serif" font-size="31" font-weight="700">LIVRABLE PÉDAGOGIQUE</text>
+  <text x="122" y="992" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="27">Image Processing Laboratory — prochaine étape pratique.</text>
+ <text x="78" y="1242" fill="#94a3b8" font-family="Arial,sans-serif" font-size="24">Étude théorique couverte • validation pratique en attente</text>
+ <text x="1000" y="1242" text-anchor="end" fill="#93c5fd" font-family="Arial,sans-serif" font-size="28">5/05</text>
+</svg>
