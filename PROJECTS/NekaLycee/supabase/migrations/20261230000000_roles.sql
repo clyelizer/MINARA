@@ -1,6 +1,5 @@
 -- Trois rôles : étudiant (automatique à l'inscription), contributeur, administrateur.
 -- Un contributeur n'a que les permissions données une par une par un administrateur.
-begin;
 
 insert into roles values ('student','Étudiant');
 insert into permissions values ('course.create','Créer des cours'),('exercise.create','Créer des exercices'),('exam.create','Créer des examens');
@@ -82,4 +81,3 @@ create policy assign_upd on user_permissions for update to authenticated using (
   with check (has_permission('role.assign', country_code) and user_id <> (select auth.uid()) and exists (select 1 from permissions p where p.code = permission_code and p.delegable));
 grant select, insert on user_permissions to authenticated; grant update (revoked_at) on user_permissions to authenticated;
 
-commit;

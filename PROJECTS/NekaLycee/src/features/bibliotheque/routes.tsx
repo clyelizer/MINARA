@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, Route, Routes, useParams, useSearchParams } from 'react-router-dom'
-import { classe, matiere, matieresDe, pluriel, ressource, TYPES, type Bloc, type Fiche, type Ressource } from '@/data'
+import { classe, matiere, matieresDe, normaliser, pluriel, ressource, TYPES, type Bloc, type Fiche, type Ressource } from '@/data'
 import { chargerFiche } from '@/data/fiches'
 import { RESSOURCES } from '@/data/ressources'
 import { db } from '@/store/db'
@@ -12,6 +12,7 @@ import { Telecharger } from '@/ui/Telecharger'
 import { FormuleBloc, Texte } from '@/ui/Texte'
 import { useClasseVue, VoirClasse } from '@/ui/VoirClasse'
 import { alterner } from '../examens/Liste'
+import { useAjouts } from './equipe'
 import { depuisUrl, rayons, RAYONS, trier, versUrl, type Element, type Filtres, type Rayon } from './recherche'
 
 const ANCIENS: Record<string, Rayon> = { video: 'videos', course: 'cours', exam: 'bac', platform: 'sites' }
@@ -30,6 +31,7 @@ function Liste() {
   const noms = Object.keys(RAYONS) as Rayon[]
   const vus = noms.filter((k) => !rayon || k === rayon).map((k) => ({ k, l: trier(tout[k], f, dl) })).filter((x) => x.l.length)
   const matieres = matieresDe(c.id).filter((m) => noms.some((k) => tout[k].some((x) => x.matiere === m.id)))
+  const ajouts = useAjouts(c.id).filter((x) => !rayon && !f.hors && (!f.matiere || x.matiere === f.matiere) && normaliser(x.titre).includes(normaliser(f.q)))
   const b = brouillon ?? f
   const effacer = { q: '', matiere: '', type: '', source: '', corrige: false, hors: false }
   const compte = noms.filter((k) => !b.type || k === (b.type in RAYONS ? b.type : ANCIENS[b.type])).reduce((s, k) => s + trier(tout[k], b, dl).length, 0)
@@ -41,7 +43,8 @@ function Liste() {
       <div className="puces-mat" role="group" aria-label="Matière">{[{ id: '', nom: 'Toutes' }, ...matieres].map((m) => <button key={m.id} type="button" className="btn" aria-pressed={f.matiere === m.id} onClick={() => appliquer({ matiere: m.id })}>{m.nom}</button>)}</div>
       {f.hors && <div><button type="button" className="btn" aria-label="Retirer le filtre Sans connexion" onClick={() => appliquer({ hors: false })}>Sans connexion<Icone nom="x" /></button></div>}
     </div>
-    {!vus.length ? <Vide action={<button type="button" className="btn" onClick={() => appliquer(effacer)}>Effacer la recherche et les filtres</button>}>Rien ne correspond{f.q ? ` à « ${f.q} »` : ''} pour {c.nom}.</Vide>
+    {ajouts.length > 0 && <Rail titre="Ajoutés par l’équipe" sous="Relus avant publication, sur le site d’origine" quoi="Ajouts">{ajouts.map((x) => <CarteElement key={x.id} x={{ ...x, icone: x.genre === 'video' ? 'play' : 'arrow-square-out', ids: [] }} />)}</Rail>}
+    {!vus.length ? !ajouts.length && <Vide action={<button type="button" className="btn" onClick={() => appliquer(effacer)}>Effacer la recherche et les filtres</button>}>Rien ne correspond{f.q ? ` à « ${f.q} »` : ''} pour {c.nom}.</Vide>
       : rayon ? vus.map(({ k, l }) => <section key={k} className="pile" aria-labelledby="res"><h2 id="res" role="status">{pluriel(l.length, 'résultat')}</h2><ul className="bib-grille">{l.slice(0, n).map((x) => <CarteElement key={x.id} x={x} />)}</ul>
         {l.length > n && <button type="button" className="btn" onClick={() => setN(n + 12)}>Voir plus, {l.length - n} restants</button>}</section>)
         : vus.map(({ k, l }) => <Rail key={k} titre={RAYONS[k].titre} sous={RAYONS[k].sous} quoi={RAYONS[k].quoi} tout={l.length > 3 ? { vers: adresse({ type: k }), texte: `Voir plus (${l.length})` } : undefined}>{melange(l).slice(0, 12).map((x) => <CarteElement key={x.id} x={x} />)}</Rail>)}

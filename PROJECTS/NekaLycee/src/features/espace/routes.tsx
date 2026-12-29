@@ -30,5 +30,5 @@ export default function Espace() {
       })}</ul> : <Vide action={<Link className="btn" to="/cours">Ouvrir un chapitre</Link>}>Tu n’as pas encore de note. Tu peux en écrire dans chaque chapitre.</Vide>)}
       {o === 'favoris' && (favoris.length ? <div className="pile">{favoris.map((f) => { const r = ressource(f.ressource); return r && <CarteRessource key={r.id} r={r} /> })}</div> : <Vide action={<Link className="btn" to="/bibliotheque">Ouvrir la bibliothèque</Link>}>Aucun favori. Appuie sur le marque-page d’un document pour le retrouver ici.</Vide>)}
     </Onglets></div>
-    <ul className="lignes"><li className="ligne"><Link to="/equipe"><Icone nom="users-three" /><span className="txt"><strong>Espace de l’équipe</strong><span>Administrateur et contributeurs : créer, relire, publier</span></span><Icone nom="caret-right" /></Link></li></ul></div></>
+    <ul className="lignes"><li className="ligne"><Link to="/compte"><Icone nom="user" /><span className="txt"><strong>Mon compte</strong><span>Facultatif : créer un compte ou se connecter</span></span><Icone nom="caret-right" /></Link></li><li className="ligne"><Link to="/equipe"><Icone nom="users-three" /><span className="txt"><strong>Espace de l’équipe</strong><span>Administrateur et contributeurs : créer, relire, publier</span></span><Icone nom="caret-right" /></Link></li></ul></div></>
 }

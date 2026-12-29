@@ -34,7 +34,7 @@ export const DROITS = {
 export type Droits = keyof typeof DROITS
 const REDISTRIBUABLE: Droits[] = ['permission_granted', 'open_licence', 'public_domain', 'minara_owned']
 
-export interface Personne { id: string; nom: string; role: Role; permissions: Permission[] }
+export interface Personne { id: string; nom: string; role: Role; permissions: Permission[]; email?: string }
 export interface Saisie {
   titre: string; type: TypeRessource; classe: string; matiere: string; chapitre?: string
   sourceTitre: string; organisme: string; sourceClasse: SourceClasse; url: string

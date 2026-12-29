@@ -1,6 +1,6 @@
 -- Données fictives et contraintes de base
-insert into auth.users select ('00000000-0000-0000-0000-00000000000'||n)::uuid from generate_series(1,6) n;
-insert into countries(code,name,is_open) values('ML','Mali',true),('SN','Sénégal',false);
+insert into auth.users(id,email,raw_user_meta_data) select ('00000000-0000-0000-0000-00000000000'||n)::uuid, n||'@exemple.test', jsonb_build_object('nom','Compte '||n) from generate_series(1,6) n;
+insert into countries(code,name,is_open) values('SN','Sénégal',false);
 insert into academies(id,country_code,code,name) values('a0000000-0000-0000-0000-000000000001','ML','A','AE fictive A'),('a0000000-0000-0000-0000-000000000002','SN','A','IA fictive');
 insert into sources(id,country_code,source_class,title) values('50000000-0000-0000-0000-000000000001','ML','official','Source fictive');
 insert into education_systems(id,country_code,code,name) values('e0000000-0000-0000-0000-000000000001','ML','ESG','ESG');

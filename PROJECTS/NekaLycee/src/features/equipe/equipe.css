@@ -10,3 +10,4 @@
 .eq-fichier input{position:absolute;opacity:0;inline-size:1px;block-size:1px}.eq-fichier:has(:focus-visible){outline:3px solid var(--action);outline-offset:2px}
 @media (min-width:600px){.eq-infos{grid-template-columns:200px minmax(0,1fr);gap:8px 16px;align-items:baseline}.eq-infos dd{margin:0}.eq-lycees>li{grid-template-columns:120px 100px minmax(0,1fr)}}
 .eq-legende{font-weight:600;margin-block-end:8px}fieldset:has(>.eq-legende)+fieldset{margin-block-start:20px}.ligne .eq-fixe{padding:10px 14px;flex-wrap:nowrap;flex:1;min-block-size:60px}
+.eq-moi{margin-block-end:20px}

@@ -1,0 +1,10 @@
+-- Empreinte de la structure : à exécuter en local et sur le vrai projet, les deux résultats doivent être identiques.
+select 'colonnes', count(*)||' '||md5(string_agg(table_name||column_name||data_type||is_nullable||coalesce(column_default,''),'|' order by table_name collate "C",column_name collate "C")) from information_schema.columns where table_schema='public';
+select 'règles', count(*)||' '||md5(string_agg(tablename||policyname||cmd||roles::text||coalesce(qual,'')||coalesce(with_check,''),'|' order by tablename collate "C",policyname collate "C")) from pg_policies where schemaname='public';
+select 'fonctions', count(*)||' '||md5(string_agg(proname||regexp_replace(prosrc,'\s+','','g')||prosecdef||coalesce(proconfig::text,''),'|' order by proname collate "C")) from pg_proc where pronamespace='public'::regnamespace;
+select 'contraintes', count(*)||' '||md5(string_agg(conrelid::regclass::text||contype::text||pg_get_constraintdef(oid),'|' order by conrelid::regclass::text collate "C",pg_get_constraintdef(oid) collate "C")) from pg_constraint where connamespace='public'::regnamespace and contype<>'n';
+select 'index', count(*)||' '||md5(string_agg(replace(indexdef,'extensions.',''),'|' order by indexdef collate "C")) from pg_indexes where schemaname='public';
+select 'déclencheurs', count(*)||' '||md5(string_agg(pg_get_triggerdef(oid),'|' order by pg_get_triggerdef(oid) collate "C")) from pg_trigger where not tgisinternal and tgrelid in (select oid from pg_class where relnamespace='public'::regnamespace);
+select 'droits', count(*)||' '||md5(string_agg(table_name||grantee||privilege_type,'|' order by table_name collate "C",grantee collate "C",privilege_type collate "C")) from information_schema.role_table_grants where table_schema='public' and grantee in ('anon','authenticated');
+select 'vues', md5(string_agg(pg_get_viewdef(oid),'|' order by relname collate "C")) from pg_class where relkind='v' and relnamespace='public'::regnamespace;
+select 'permissions', md5(string_agg(code||label||delegable,'|' order by code collate "C")) from permissions;

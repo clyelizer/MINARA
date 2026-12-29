@@ -8,9 +8,14 @@
 --   3. Ce qui est inconnu vaut NULL et s'affiche « À vérifier », jamais 0.
 --   4. RLS active sur toutes les tables ; les écritures d'équipe exigent une permission ET une session MFA (aal2).
 
-begin;
-create extension if not exists pg_trgm;
-create extension if not exists unaccent;
+create schema if not exists extensions;
+create extension if not exists pg_trgm schema extensions;
+create extension if not exists unaccent schema extensions;
+-- Supabase donne par défaut tous les droits à anon et authenticated : ici, chaque droit est accordé explicitement.
+alter default privileges in schema public revoke all on tables from anon, authenticated;
+alter default privileges in schema public revoke all on sequences from anon, authenticated;
+alter default privileges in schema public revoke execute on functions from anon, authenticated;
+alter default privileges revoke execute on functions from public;
 
 -- resource_kind : 'assignment' = devoir ou composition de classe (10e, 11e, Terminale) ; 'exam' = sujet d'examen national
 -- ───────────────────────── Types ─────────────────────────
@@ -29,9 +34,9 @@ create type sync_op             as enum ('opened','completed','reopened');
 
 -- ───────────────────────── Fonctions utilitaires ─────────────────────────
 create function f_unaccent(t text) returns text language sql immutable parallel safe strict
-  set search_path = public, extensions as $$ select lower(unaccent('unaccent'::regdictionary, t)) $$;
+  set search_path = '' as $$ select lower(extensions.unaccent('extensions.unaccent'::regdictionary, t)) $$;
 
-create function touch_updated_at() returns trigger language plpgsql as
+create function touch_updated_at() returns trigger language plpgsql set search_path = '' as
 $$ begin new.updated_at := now(); return new; end $$;
 
 -- ───────────────────────── Pays et géographie ─────────────────────────
@@ -312,7 +317,7 @@ create table schools (
   check ((latitude is null) = (longitude is null)),
   check (latitude is null or location_source_id is not null)
 );
-create index schools_name_trgm on schools using gin (f_unaccent(official_name || ' ' || coalesce(acronym,'') || ' ' || coalesce(commune,'')) gin_trgm_ops);
+create index schools_name_trgm on schools using gin (f_unaccent(official_name || ' ' || coalesce(acronym,'') || ' ' || coalesce(commune,'')) extensions.gin_trgm_ops);
 create index schools_filter_idx on schools (country_code, academy_id, status);
 create trigger schools_touch before update on schools for each row execute function touch_updated_at();
 
@@ -528,7 +533,7 @@ begin
   values (auth.uid(), tg_op, tg_table_name, coalesce(n ->> 'id', o ->> 'id'), o, n);
   return null;
 end $$;
-create function forbid_change() returns trigger language plpgsql as $$ begin raise exception 'Le journal est en ajout seul'; end $$;
+create function forbid_change() returns trigger language plpgsql set search_path = '' as $$ begin raise exception 'Le journal est en ajout seul'; end $$;
 create trigger audit_append_only before update or delete or truncate on audit_log for each statement execute function forbid_change();
 do $$ declare t text; begin
   foreach t in array array['resources','reviews','sources','curriculum_versions','track_subjects','modules','chapters','user_roles','schools',
@@ -639,4 +644,3 @@ create policy team_read on role_permissions for select to authenticated using (t
 grant select on roles, permissions, role_permissions to authenticated;
 create policy read_audit on audit_log for select to authenticated using (has_permission('audit.read')); grant select on audit_log to authenticated;
 
-commit;

@@ -4,8 +4,9 @@ import { CLASSES, SOURCES, TYPES, chapitre, classe, matiere, matieresDe, type So
 import { nouvelId } from '@/store/db'
 import { Avis, Etiquette, Icone, Vide } from '@/ui'
 import { Champ, ETATS, LienExterne, Page, TiroirMotif, dateHeure, nomDe, tonEtat, useOperation, type Contexte } from './commun'
-import { ACTIONS, DROITS, actionsPossibles, agir, creer, erreursSaisie, modifier, peutCreer, type Action, type Droits, type RessourceEquipe, type Saisie } from './regles'
-import { executer } from './store'
+import { ACTIONS, DROITS, actionsPossibles, erreursSaisie, peutCreer, type Action, type Droits, type RessourceEquipe, type Saisie } from './regles'
+import { SERVEUR } from '@/store/serveur'
+import { agirSur, enregistrer } from './store'
 
 const LISTE = { vers: '/equipe/ressources', texte: 'Ressources' }
 export const Lignes = ({ l, etat }: { l: RessourceEquipe[]; etat: Contexte['etat'] }) => (
@@ -51,7 +52,7 @@ function Formulaire({ moi, r, types }: { moi: string; r?: RessourceEquipe; types
     setTente(true)
     if (Object.keys(erreursSaisie(s)).length) { requestAnimationFrame(() => f.querySelector<HTMLElement>('[aria-invalid=true]')?.focus()); return }
     const id = r?.id ?? nouvelId()
-    if (await lancer(() => executer((e) => (r ? modifier(e, moi, id, s, Date.now()) : creer(e, moi, id, s, Date.now()))))) aller(`/equipe/ressources/${id}`, { replace: true })
+    if (await lancer(() => enregistrer(moi, id, s, !r))) aller(`/equipe/ressources/${id}`, { replace: true })
   }
   return (
     <form className="eq-form" noValidate onSubmit={(e) => { e.preventDefault(); void envoyer(e.currentTarget) }}>
@@ -68,7 +69,7 @@ function Formulaire({ moi, r, types }: { moi: string; r?: RessourceEquipe; types
       <Champ nom="Adresse web" erreur={err.url}>{texte('url', { type: 'url', placeholder: 'https://' })}</Champ>
       <Champ nom="Classe de source" aide="Une copie sur un autre site n’est pas une source officielle."><select className="saisie" value={s.sourceClasse} onChange={(e) => maj({ sourceClasse: e.target.value as SourceClasse })}>{Object.entries(SOURCES).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></Champ>
       <h2>Droits</h2>
-      <Champ nom="Diffusion" aide={s.diffusion === 'fichier' ? 'Le dépôt du fichier viendra avec le serveur : cet essai enregistre seulement la fiche.' : undefined}><select className="saisie" value={s.diffusion} onChange={(e) => maj({ diffusion: e.target.value as Saisie['diffusion'] })}><option value="lien">Lien vers le site d’origine</option><option value="fichier">Fichier hébergé par NekaLycee</option></select></Champ>
+      <Champ nom="Diffusion" aide={s.diffusion === 'fichier' ? 'Le dépôt du fichier viendra avec le serveur : cet essai enregistre seulement la fiche.' : undefined}><select className="saisie" value={s.diffusion} onChange={(e) => maj({ diffusion: e.target.value as Saisie['diffusion'] })}><option value="lien">Lien vers le site d’origine</option><option value="fichier" disabled={SERVEUR}>Fichier hébergé par NekaLycee</option></select></Champ>
       <Champ nom="Statut des droits" erreur={err.droits}><select className="saisie" value={s.droits} aria-invalid={!!err.droits} onChange={(e) => maj({ droits: e.target.value as Droits })}>{Object.entries(DROITS).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></Champ>
       <Champ nom={s.diffusion === 'fichier' ? 'Preuve du droit' : 'Preuve du droit, facultative'} erreur={err.preuve}>{texte('preuve')}</Champ>
       {retour}
@@ -85,7 +86,7 @@ export function Fiche() {
     const r = etat.ressources.find((x) => x.id === id)
     if (!r) return <Vide>Cette ressource n’existe pas.</Vide>
     const possibles = actionsPossibles(etat, moi.id, id)
-    const faire = (a: Action, motif?: string) => lancer(() => executer((e) => agir(e, moi.id, id, a, Date.now(), motif)))
+    const faire = (a: Action, motif?: string) => lancer(() => agirSur(moi.id, id, a, motif))
     const positives = possibles.filter((a) => a !== 'refuser' && a !== 'retirer')
     const enCorrection = r.auteur === moi.id && (r.etat === 'draft' || r.etat === 'rejected') && peutCreer(moi, r.type)
     const refus = r.etat === 'rejected' ? r.relectures.findLast((x) => x.avis === 'refuse') : undefined
@@ -100,7 +101,7 @@ export function Fiche() {
       <section className="pile"><div className="rangee"><Etiquette ton={tonEtat(r.etat)}>{ETATS[r.etat]}</Etiquette></div><h2>{r.titre}</h2>
         {refus && <Avis ton="at" icone="warning-circle">Correction demandée par {nomDe(etat, refus.par)} : {refus.motif}</Avis>}
         {r.retrait && <Avis ton="at" icone="warning-circle">Retirée : {r.retrait}</Avis>}
-        {r.etat === 'published' && <Avis icone="check-circle">Publiée dans cette démonstration. La bibliothèque des élèves ne change pas.</Avis>}
+        {r.etat === 'published' && <Avis icone="check-circle">{SERVEUR ? 'Publiée : elle est visible dans la bibliothèque des élèves de cette classe.' : 'Publiée dans cette démonstration. La bibliothèque des élèves ne change pas.'}</Avis>}
       </section>
       <dl className="eq-infos">
         <dt>Type</dt><dd>{TYPES[r.type]}</dd><dt>Place</dt><dd>{classe(r.classe)?.nom}, {matiere(r.matiere)?.nom}{r.chapitre && `, ${chapitre(r.chapitre)?.chapitre.titre}`}</dd>

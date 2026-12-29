@@ -14,6 +14,7 @@ const Reglages = lazy(() => import('@/features/espace/Reglages'))
 const Telechargements = lazy(() => import('@/features/espace/Telechargements'))
 const Numeriser = lazy(() => import('@/features/numeriser/routes'))
 const Equipe = lazy(() => import('@/features/equipe/routes'))
+const Compte = lazy(() => import('@/features/compte/routes'))
 const Apropos = lazy(() => import('@/features/accueil/Apropos'))
 
 const PRINCIPAL: [string, string, NomIcone, string][] = [['/', 'Accueil', 'house', 'Accueil'], ['/cours', 'Mes cours', 'book-open', 'Cours'], ['/bibliotheque', 'Bibliothèque', 'books', 'Bibliothèque'], ['/examens', 'Examens', 'exam', 'Examens']]
@@ -52,7 +53,7 @@ export function App() {
     contenu.current?.querySelector('h1')?.focus({ preventScroll: true })
   }, [pathname]) // un filtre dans l'URL ne doit ni remonter la page ni déplacer le focus
 
-  const publique = /^\/(palmares|a-propos|equipe)/.test(pathname)
+  const publique = /^\/(palmares|a-propos|equipe|compte)/.test(pathname)
   // L'examen en cours masque la navigation.
   const plein = /^\/examens\/[^/]+\/composer/.test(pathname)
   const premiereVisite = !c && !publique
@@ -72,6 +73,7 @@ export function App() {
           <Route path="/telechargements" element={<Telechargements />} />
           <Route path="/numeriser/*" element={<Numeriser />} />
           <Route path="/equipe/*" element={<Equipe />} />
+          <Route path="/compte" element={<Compte />} />
           <Route path="/a-propos" element={<Apropos />} />
           <Route path="/index.html" element={<Navigate to="/" replace />} />
           <Route path="*" element={<><EnTete titre="Page introuvable" /><Vide action={<Link className="btn" to="/">Aller à l’accueil</Link>}>Cette adresse ne correspond à aucun écran.</Vide></>} />
@@ -80,7 +82,7 @@ export function App() {
     </Barriere>
   )
   if (plein || premiereVisite) return <main id="contenu" ref={contenu} style={{ marginInline: 'auto' }}>{ecran}</main>
-  const dansMenu = AUTRES.some(([v]) => pathname.startsWith(v))
+  const dansMenu = AUTRES.some(([v]) => pathname.startsWith(v)) || pathname === '/compte'
   return (
     <div className="cadre">
       <a className="evitement" href="#contenu" onClick={(e) => { e.preventDefault(); contenu.current?.focus() }}>Aller au contenu</a>

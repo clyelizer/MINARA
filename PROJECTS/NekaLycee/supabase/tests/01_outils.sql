@@ -11,3 +11,4 @@ begin
   end;
   raise exception 'ECHEC : % aurait dû être refusé', l;
 end $$;
+grant execute on all functions in schema tests to public;

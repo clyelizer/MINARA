@@ -1,7 +1,7 @@
 {
   "name": "nekalycee",
   "private": true,
-  "version": "0.9.0",
+  "version": "0.10.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@fontsource-variable/radio-canada": "^6.0.1",
+    "@supabase/supabase-js": "^2.121.0",
     "idb": "^8.0.4",
     "katex": "^0.19.4",
     "react": "^19.3.1",

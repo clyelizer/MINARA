@@ -29,7 +29,7 @@ export default function Reglages() {
   return <><EnTete titre="Réglages" /><div className="pile-l" style={{ maxInlineSize: 640 }}>
     <LigneClasse />
     <fieldset className="pile"><legend style={{ marginBlockEnd: 12 }}><h2>Affichage</h2></legend>{THEMES.map(([v, t]) => <label key={v} className="choix"><input type="radio" name="theme" checked={theme === v} onChange={() => modifierProfil({ theme: v })} /><strong>{t}</strong></label>)}</fieldset>
-    <section className="pile"><h2>Mes données</h2><p className="second">Progression, notes, favoris et réponses aux examens. Rien n’est envoyé. Tes documents numérisés ne sont pas dans cet export : enregistre leur PDF depuis Numériser.</p>
+    <section className="pile"><h2>Mes données</h2><p className="second">Progression, notes, favoris et réponses aux examens. Elles ne quittent pas cet appareil. Tes documents numérisés ne sont pas dans cet export : enregistre leur PDF depuis Numériser.</p>
       <div className="rangee"><button className="btn" onClick={() => void exporter()}><Icone nom="download-simple" />Exporter mes données</button>{!demande && <button className="btn danger" onClick={() => setDemande(true)}><Icone nom="trash" />Tout effacer</button>}</div>
       {demande && <div className="vide" role="alert"><p>Effacer ta progression, tes notes, tes favoris, tes réponses, tes téléchargements et tes documents numérisés, pour toutes les classes ? Cette action est définitive.</p><div className="rangee"><button className="btn danger" onClick={() => void effacer()}>Tout effacer</button><button className="btn" onClick={() => setDemande(false)}>Annuler</button></div></div>}
       {echec && <Avis ton="erreur" icone="warning-circle">{echec}</Avis>}</section>

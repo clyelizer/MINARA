@@ -1,0 +1,5 @@
+.cpt{max-inline-size:480px}
+.cpt [role=status]:empty{display:none}
+.cpt-infos{display:grid;gap:8px}.cpt-infos dt{font-size:.875rem;color:var(--encre-2)}.cpt-infos dd{overflow-wrap:anywhere}
+.cpt-qr{background:#fff;padding:8px;border:1px solid var(--reglure);border-radius:var(--r-s)}
+.cpt code{overflow-wrap:anywhere;font-size:1rem}
