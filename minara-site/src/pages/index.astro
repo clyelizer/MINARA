@@ -109,24 +109,37 @@ const mailto = `mailto:${contact.email}?subject=${encodeURIComponent("Contact de
         <h2 id="t-prod" class="rv">Chaque produit a son identité, tous restent liés à Minara.</h2>
         <div class="prod-grid">
           {produits.map((p) => (
-            <details class={`prod ${p.id} rv`}>
-              <summary>
-                <svg class="prod-wave" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220C150 160 280 280 420 220C500 186 560 150 600 160"/><path class="o" d="M0 260C160 210 300 300 440 250C520 222 570 200 600 205"/></svg>
-                <span class="prod-tag">Produit Minara</span>
-                <h3>{p.nom}</h3>
-                <p>{p.resume}</p>
-                <span class="prod-more"><span class="o">Voir le descriptif</span><span class="f">Fermer</span></span>
-              </summary>
-              <div class="prod-body">
-                <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
-                <p>{p.etat}</p>
-                {p.url
-                  ? <a class="btn btn-white" href={p.url}>Découvrir {p.nom}</a>
-                  : <span class="pill-soon">Lien bientôt disponible</span>}
+            <article class={`prod ${p.id} rv`}>
+              <div class="prod-head">
+                <img src={`/produits/${p.icone}`} alt="" width="52" height="52">
+                <p>Produit Minara, {p.lieu}</p>
               </div>
-            </details>
+              <h3>{p.nom}</h3>
+              <p class="prod-resume">{p.resume}</p>
+              <button type="button" class="prod-open" data-fiche={`fiche-${p.id}`} aria-haspopup="dialog">Découvrir {p.nom}</button>
+              <div class="phones" aria-hidden="true">
+                {p.ecrans.slice(0, 2).map(([f]) => <img src={`/produits/${f}.webp`} alt="" width="520" height="1040" loading="lazy">)}
+              </div>
+            </article>
           ))}
         </div>
+        {produits.map((p) => (
+          <dialog class={`fiche ${p.id}`} id={`fiche-${p.id}`} aria-labelledby={`t-${p.id}`}>
+            <form method="dialog"><button class="fiche-x" aria-label="Fermer">×</button></form>
+            <h3 id={`t-${p.id}`}>{p.nom}</h3>
+            <p class="prod-resume">{p.resume}</p>
+            <ul class="fiche-points">{p.points.map((x) => <li>{x}</li>)}</ul>
+            <div class="fiche-ecrans" tabindex="0" role="group" aria-label={`Captures de ${p.nom}`}>
+              {p.ecrans.map(([f, legende]) => (
+                <figure><img src={`/produits/${f}.webp`} alt={legende} width="520" height="1040" loading="lazy"><figcaption>{legende}</figcaption></figure>
+              ))}
+            </div>
+            <p class="fiche-etat">{p.etat}</p>
+            {p.url
+              ? <a class="prod-open" href={p.url}>Ouvrir {p.nom}</a>
+              : <span class="pill-soon">Lien bientôt disponible</span>}
+          </dialog>
+        ))}
         <p class="note">D'autres initiatives rejoindront Minara, chacune avec son nom et son public.</p>
       </div>
     </section>
@@ -239,6 +252,13 @@ const mailto = `mailto:${contact.email}?subject=${encodeURIComponent("Contact de
       catch { b.textContent = 'Sélectionnez l’adresse'; }
       setTimeout(() => (b.textContent = 'Copier'), 2000);
     });
+  }
+
+  // Fiches produits : toute la carte ouvre la fiche ; un clic hors de la fiche la ferme.
+  for (const b of document.querySelectorAll<HTMLElement>('[data-fiche]')) {
+    const d = document.getElementById(b.dataset.fiche!) as HTMLDialogElement;
+    b.closest('.prod')!.addEventListener('click', () => { d.showModal(); d.scrollTop = 0; });
+    d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   }
 
   // Apparition au défilement
