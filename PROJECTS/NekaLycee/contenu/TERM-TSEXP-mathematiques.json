@@ -8700,5 +8700,444 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSEXP-mathematiques--s-sujet-1",
+   "titre": "Population, triangle complexe et exponentielle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Des poissons dans une mare",
+     "enonce": "Données fictives. Une mare d’élevage contient 200 poissons. Chaque mois, on en retire 20 % puis on en ajoute 100. On note $u_n$ le nombre de poissons après $n$ mois, avec $u_0 = 200$. On admet que la suite peut prendre des valeurs non entières.",
+     "questions": [
+      {
+       "enonce": "Justifie que $u_{n+1} = 0{,}8\\,u_n + 100$ et calcule $u_1$ et $u_2$.",
+       "corrige": [
+        "Retirer 20 % revient à multiplier par $0{,}8$, puis on ajoute 100.",
+        "$u_1 = 160 + 100 = 260$ et $u_2 = 208 + 100 = 308$."
+       ]
+      },
+      {
+       "enonce": "On pose $v_n = u_n - 500$. Montre que $(v_n)$ est géométrique.",
+       "corrige": [
+        "$v_{n+1} = 0{,}8u_n + 100 - 500 = 0{,}8(u_n - 500) = 0{,}8\\,v_n$.",
+        "$(v_n)$ est géométrique de raison $0{,}8$ et $v_0 = -300$."
+       ]
+      },
+      {
+       "enonce": "Exprime $u_n$ en fonction de $n$ et donne sa limite.",
+       "corrige": [
+        "$v_n = -300 \\times 0{,}8^n$, donc $u_n = 500 - 300 \\times 0{,}8^n$.",
+        "$0{,}8^n \\to 0$ : la population se rapproche de 500 poissons."
+       ]
+      },
+      {
+       "enonce": "À partir de combien de mois la population dépasse-t-elle 450 poissons ?",
+       "corrige": [
+        "$500 - 300 \\times 0{,}8^n > 450 \\iff 0{,}8^n < \\dfrac16$.",
+        "En prenant le logarithme : $n \\ln 0{,}8 < -\\ln 6$.",
+        "Comme $\\ln 0{,}8 < 0$, on change le sens : $n > \\dfrac{-\\ln 6}{\\ln 0{,}8} \\approx 8{,}03$.",
+        "Il faut 9 mois."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un triangle dans le plan complexe",
+     "enonce": "On considère l’équation $z^2 - 2z + 4 = 0$. On note $A$ et $B$ les points dont les affixes sont ses solutions, avec $A$ de partie imaginaire positive, et $C$ le point d’affixe 4.",
+     "questions": [
+      {
+       "enonce": "Résous l’équation.",
+       "corrige": [
+        "$\\Delta = 4 - 16 = -12 = (2i\\sqrt3)^2$.",
+        "$z_A = 1 + i\\sqrt3$ et $z_B = 1 - i\\sqrt3$."
+       ]
+      },
+      {
+       "enonce": "Écris $z_A$ sous forme exponentielle et calcule $z_A^6$.",
+       "corrige": [
+        "$|z_A| = 2$, $\\cos\\theta = \\dfrac12$ et $\\sin\\theta = \\dfrac{\\sqrt3}{2}$ : $z_A = 2e^{i\\pi/3}$.",
+        "$z_A^6 = 2^6 e^{2i\\pi} = 64$."
+       ]
+      },
+      {
+       "enonce": "Détermine la nature du triangle $ABC$.",
+       "corrige": [
+        "$AB = |z_B - z_A| = 2\\sqrt3$.",
+        "$AC = |3 - i\\sqrt3| = \\sqrt{12} = 2\\sqrt3$ et $BC = |3 + i\\sqrt3| = 2\\sqrt3$.",
+        "Le triangle est équilatéral."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : étude d’une fonction",
+     "enonce": "La fonction $f$ est définie sur $\\mathbb{R}$ par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule les limites de $f$ en $-\\infty$ et en $+\\infty$.",
+       "corrige": [
+        "En $-\\infty$ : $x \\to -\\infty$ et $e^{-x} \\to +\\infty$, donc $f(x) \\to -\\infty$.",
+        "En $+\\infty$ : $f(x) = \\dfrac{x}{e^x} \\to 0$ par croissances comparées. La droite $y = 0$ est asymptote."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x) = e^{-x} - xe^{-x} = (1 - x)e^{-x}$.",
+        "$f$ croît sur $]-\\infty ; 1]$ et décroît sur $[1 ; +\\infty[$. Maximum : $f(1) = e^{-1}$."
+       ]
+      },
+      {
+       "enonce": "Calcule $f''(x)$ et trouve le point où elle change de signe.",
+       "corrige": [
+        "$f''(x) = -e^{-x} - (1-x)e^{-x} = (x - 2)e^{-x}$.",
+        "Elle change de signe en $x = 2$, où $f(2) = 2e^{-2} \\approx 0{,}27$."
+       ]
+      },
+      {
+       "enonce": "Avec une intégration par parties, calcule $\\displaystyle\\int_0^2 f(x)\\,dx$.",
+       "corrige": [
+        "$u = x$, $v' = e^{-x}$, donc $u' = 1$ et $v = -e^{-x}$.",
+        "$\\displaystyle\\int_0^2 xe^{-x}\\,dx = \\left[-xe^{-x}\\right]_0^2 + \\int_0^2 e^{-x}\\,dx$.",
+        "$= -2e^{-2} + (1 - e^{-2}) = 1 - 3e^{-2} \\approx 0{,}59$."
+       ]
+      }
+     ],
+     "formule": "f(x) = x\\,e^{-x}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-sujet-2",
+   "titre": "Croissance d’un arbre, génétique et logarithme",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Croissance d’un arbre",
+     "enonce": "Données fictives. La hauteur $y$, en décimètres, d’un jeune manguier a été mesurée aux mois $x$. Les couples $(x ; y)$ sont : $(1 ; 12)$ ; $(2 ; 15)$ ; $(3 ; 19)$ ; $(4 ; 21)$ ; $(5 ; 23)$.",
+     "questions": [
+      {
+       "enonce": "Calcule les coordonnées du point moyen $G$.",
+       "corrige": [
+        "$\\bar{x} = \\dfrac{15}{5} = 3$ et $\\bar{y} = \\dfrac{90}{5} = 18$. Donc $G(3 ; 18)$."
+       ]
+      },
+      {
+       "enonce": "Détermine la droite de Mayer avec les groupes des mois $\\{1 ; 2\\}$ et $\\{3 ; 4 ; 5\\}$.",
+       "corrige": [
+        "$G_1(1{,}5 ; 13{,}5)$ et $G_2(4 ; 21)$.",
+        "Coefficient directeur : $\\dfrac{21 - 13{,}5}{4 - 1{,}5} = 3$. La droite est $y = 3x + 9$.",
+        "Elle passe bien par $G$ : $3 \\times 3 + 9 = 18$."
+       ]
+      },
+      {
+       "enonce": "Détermine la droite des moindres carrés de $y$ en $x$.",
+       "corrige": [
+        "$\\text{cov} = \\dfrac{298}{5} - 3 \\times 18 = 5{,}6$.",
+        "$V(x) = \\dfrac{55}{5} - 9 = 2$.",
+        "$a = \\dfrac{5{,}6}{2} = 2{,}8$ et $b = 18 - 2{,}8 \\times 3 = 9{,}6$. La droite est $y = 2{,}8x + 9{,}6$."
+       ]
+      },
+      {
+       "enonce": "Calcule le coefficient de corrélation et estime la hauteur au mois 7.",
+       "corrige": [
+        "$V(y) = \\dfrac{1700}{5} - 324 = 16$.",
+        "$r = \\dfrac{5{,}6}{\\sqrt2 \\times 4} \\approx 0{,}99$ : l’ajustement affine est très bon.",
+        "Au mois 7 : $2{,}8 \\times 7 + 9{,}6 = 29{,}2$ dm. C’est une prévision hors des mesures, à prendre avec prudence."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un croisement",
+     "enonce": "Chez une plante, l’allèle $L$ (graine lisse) domine l’allèle $r$ (graine ridée). Une graine est ridée seulement si elle est $rr$. On croise deux plantes $Lr$. Les descendants sont indépendants les uns des autres.",
+     "questions": [
+      {
+       "enonce": "Quelle est la probabilité qu’un descendant soit à graine ridée ?",
+       "corrige": [
+        "Chaque parent transmet $r$ avec la probabilité $\\dfrac12$.",
+        "$P(rr) = \\dfrac12 \\times \\dfrac12 = \\dfrac14$."
+       ]
+      },
+      {
+       "enonce": "On observe 3 descendants. Quelle est la probabilité d’en avoir au moins un ridé ?",
+       "corrige": [
+        "Le contraire est « aucun ridé » : $\\left(\\dfrac34\\right)^3 = \\dfrac{27}{64}$.",
+        "$P = 1 - \\dfrac{27}{64} = \\dfrac{37}{64}$."
+       ]
+      },
+      {
+       "enonce": "Soit $X$ le nombre de ridés parmi ces 3. Calcule $P(X = 1)$ et $E(X)$.",
+       "corrige": [
+        "$X$ suit $\\mathcal{B}\\left(3 ; \\dfrac14\\right)$.",
+        "$P(X=1) = 3 \\times \\dfrac14 \\times \\left(\\dfrac34\\right)^2 = \\dfrac{27}{64}$.",
+        "$E(X) = np = \\dfrac34$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : étude avec le logarithme",
+     "enonce": "On définit $g$ et $f$ sur $]0 ; +\\infty[$ par $g(x) = x^2 - 2\\ln x$ et par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Étudie les variations de $g$ et déduis-en que $g(x) > 0$.",
+       "corrige": [
+        "$g'(x) = 2x - \\dfrac2x = \\dfrac{2(x-1)(x+1)}{x}$.",
+        "$g$ décroît sur $]0 ; 1]$ puis croît. Son minimum est $g(1) = 1 > 0$.",
+        "Donc $g(x) > 0$ pour tout $x > 0$."
+       ]
+      },
+      {
+       "enonce": "Montre que $f'(x) = \\dfrac{g(x)}{2x^2}$ et donne les variations de $f$.",
+       "corrige": [
+        "La dérivée de $\\dfrac{1 + \\ln x}{x}$ est $\\dfrac{-\\ln x}{x^2}$.",
+        "$f'(x) = \\dfrac12 - \\dfrac{\\ln x}{x^2} = \\dfrac{x^2 - 2\\ln x}{2x^2}$.",
+        "Comme $g > 0$, $f$ est strictement croissante."
+       ]
+      },
+      {
+       "enonce": "Calcule les limites de $f$ et montre que $y = \\dfrac{x}{2}$ est une asymptote en $+\\infty$.",
+       "corrige": [
+        "En $0^+$, $\\dfrac{1 + \\ln x}{x} \\to -\\infty$, donc $f(x) \\to -\\infty$.",
+        "En $+\\infty$, $f(x) \\to +\\infty$.",
+        "$f(x) - \\dfrac x2 = \\dfrac1x + \\dfrac{\\ln x}{x} \\to 0$."
+       ]
+      },
+      {
+       "enonce": "Montre que $f(x) = 0$ a une seule solution $\\alpha$ et que $0{,}34 < \\alpha < 0{,}35$.",
+       "corrige": [
+        "$f$ est continue, strictement croissante, de $-\\infty$ à $+\\infty$ : il y a une seule solution.",
+        "$f(0{,}34) \\approx -0{,}06 < 0$ et $f(0{,}35) \\approx 0{,}03 > 0$."
+       ]
+      },
+      {
+       "enonce": "Écris la tangente à la courbe au point d’abscisse 1.",
+       "corrige": [
+        "$f(1) = \\dfrac32$ et $f'(1) = \\dfrac12$.",
+        "$y = \\dfrac12(x - 1) + \\dfrac32$, soit $y = \\dfrac x2 + 1$."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{x}{2} + \\dfrac{1 + \\ln x}{x}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-sujet-3",
+   "titre": "Un médicament, des intégrales et une fraction rationnelle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Élimination d’un produit",
+     "enonce": "Données fictives. On injecte un produit dans le sang d’un animal de laboratoire. La concentration $C(t)$, en mg par litre, après $t$ heures, vérifie $C'(t) = -0{,}2\\,C(t)$ avec $C(0) = 10$.",
+     "questions": [
+      {
+       "enonce": "Exprime $C(t)$.",
+       "corrige": [
+        "Les solutions de $y' = -0{,}2y$ sont $Ke^{-0{,}2t}$.",
+        "$C(0) = 10$ donne $C(t) = 10e^{-0{,}2t}$."
+       ]
+      },
+      {
+       "enonce": "Au bout de combien de temps la concentration est-elle divisée par 2 ?",
+       "corrige": [
+        "$10e^{-0{,}2t} = 5 \\iff e^{-0{,}2t} = \\dfrac12$.",
+        "$t = 5\\ln 2 \\approx 3{,}47$ heures. C’est la demi-vie."
+       ]
+      },
+      {
+       "enonce": "Quand la concentration devient-elle inférieure à 2 mg par litre ?",
+       "corrige": [
+        "$10e^{-0{,}2t} < 2 \\iff -0{,}2t < \\ln 0{,}2$.",
+        "$t > 5\\ln 5 \\approx 8{,}05$ heures."
+       ]
+      },
+      {
+       "enonce": "Calcule la concentration moyenne sur les 5 premières heures.",
+       "corrige": [
+        "$\\dfrac15 \\displaystyle\\int_0^5 10e^{-0{,}2t}\\,dt = \\dfrac15 \\left[-50e^{-0{,}2t}\\right]_0^5$.",
+        "$= 10(1 - e^{-1}) \\approx 6{,}32$ mg par litre."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Deux intégrales",
+     "enonce": "Calcule les intégrales suivantes.",
+     "questions": [
+      {
+       "enonce": "$I = \\displaystyle\\int_0^1 \\dfrac{2x}{x^2+1}\\,dx$",
+       "corrige": [
+        "On reconnaît $\\dfrac{u'}{u}$ avec $u = x^2 + 1 > 0$.",
+        "$I = \\left[\\ln(x^2+1)\\right]_0^1 = \\ln 2$."
+       ]
+      },
+      {
+       "enonce": "$J = \\displaystyle\\int_1^e x\\ln x\\,dx$",
+       "corrige": [
+        "On intègre par parties avec $u = \\ln x$ et $v' = x$ : $v = \\dfrac{x^2}{2}$.",
+        "$J = \\left[\\dfrac{x^2}{2}\\ln x\\right]_1^e - \\displaystyle\\int_1^e \\dfrac x2\\,dx = \\dfrac{e^2}{2} - \\dfrac{e^2 - 1}{4} = \\dfrac{e^2+1}{4}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : coût d’un traitement de l’eau",
+     "enonce": "Données fictives. Le coût d’un traitement, en milliers de F, pour un réglage $x \\ge 0$ est donné par $f(x)$ ci-dessous. On étudie $f$ sur $[0 ; +\\infty[$.",
+     "questions": [
+      {
+       "enonce": "Montre que $f(x) = x - 1 + \\dfrac{4}{x+1}$.",
+       "corrige": [
+        "$x - 1 + \\dfrac{4}{x+1} = \\dfrac{(x-1)(x+1) + 4}{x+1} = \\dfrac{x^2+3}{x+1}$."
+       ]
+      },
+      {
+       "enonce": "Étudie les asymptotes en $+\\infty$.",
+       "corrige": [
+        "$f(x) - (x - 1) = \\dfrac{4}{x+1} \\to 0$ : la droite $y = x - 1$ est asymptote.",
+        "La courbe est au-dessus, car $\\dfrac{4}{x+1} > 0$."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x) = 1 - \\dfrac{4}{(x+1)^2} = \\dfrac{(x-1)(x+3)}{(x+1)^2}$.",
+        "Sur $[0 ; +\\infty[$, $f'$ a le signe de $x - 1$ : $f$ décroît sur $[0 ; 1]$ puis croît."
+       ]
+      },
+      {
+       "enonce": "Quel réglage rend le coût le plus faible ?",
+       "corrige": [
+        "Le minimum est $f(1) = 2$ : il faut $x = 1$, pour un coût de 2 000 F."
+       ]
+      },
+      {
+       "enonce": "Calcule le coût moyen quand $x$ varie de 0 à 3.",
+       "corrige": [
+        "$\\displaystyle\\int_0^3 f = \\left[\\dfrac{x^2}{2} - x + 4\\ln(x+1)\\right]_0^3 = \\dfrac32 + 4\\ln 4$.",
+        "La moyenne est $\\dfrac13\\left(\\dfrac32 + 4\\ln 4\\right) \\approx 2{,}35$, soit environ 2 350 F."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{x^2+3}{x+1}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-sujet-4",
+   "titre": "Racines complexes, urne, suite et concentration",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Racines quatrièmes",
+     "enonce": "On considère l’équation $z^4 = -4$ dans les nombres complexes.",
+     "questions": [
+      {
+       "enonce": "Écris $-4$ sous forme exponentielle, puis résous l’équation.",
+       "corrige": [
+        "$-4 = 4e^{i\\pi}$.",
+        "$z_k = \\sqrt2\\,e^{i(\\pi/4 + k\\pi/2)}$ pour $k = 0, 1, 2, 3$.",
+        "Les solutions sont $1+i$, $-1+i$, $-1-i$ et $1-i$."
+       ]
+      },
+      {
+       "enonce": "Quelle figure forment les images de ces solutions ?",
+       "corrige": [
+        "Elles sont sur le cercle de centre $O$ et de rayon $\\sqrt2$, séparées par un angle de $\\dfrac{\\pi}{2}$.",
+        "Elles forment un carré de côté 2."
+       ]
+      },
+      {
+       "enonce": "Quelle rotation de centre $O$ envoie le point d’affixe $1+i$ sur le point d’affixe $-1+i$ ?",
+       "corrige": [
+        "$-1+i = i(1+i)$.",
+        "La rotation cherchée est donc celle de centre $O$ et d’angle $\\dfrac{\\pi}{2}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une urne",
+     "enonce": "Une urne contient 5 jetons rouges et 3 jetons verts. On tire 3 jetons en même temps. $X$ est le nombre de jetons rouges tirés.",
+     "questions": [
+      {
+       "enonce": "Donne la loi de $X$.",
+       "corrige": [
+        "Il y a $\\binom83 = 56$ tirages.",
+        "$P(X=k) = \\dfrac{\\binom5k \\binom{3}{3-k}}{56}$.",
+        "$P(0) = \\dfrac{1}{56}$ ; $P(1) = \\dfrac{15}{56}$ ; $P(2) = \\dfrac{30}{56}$ ; $P(3) = \\dfrac{10}{56}$."
+       ]
+      },
+      {
+       "enonce": "Calcule $E(X)$.",
+       "corrige": [
+        "$E(X) = \\dfrac{0 + 15 + 60 + 30}{56} = \\dfrac{105}{56} = \\dfrac{15}{8}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une suite définie par une racine",
+     "enonce": "On pose $u_0 = 1$ et $u_{n+1} = \\sqrt{u_n + 6}$.",
+     "questions": [
+      {
+       "enonce": "Montre par récurrence que $0 \\le u_n \\le u_{n+1} \\le 3$.",
+       "corrige": [
+        "Au rang 0 : $u_1 = \\sqrt7$ et $0 \\le 1 \\le \\sqrt7 \\le 3$.",
+        "Si $0 \\le u_n \\le u_{n+1} \\le 3$, on ajoute 6 puis on prend la racine, fonction croissante.",
+        "On obtient $\\sqrt6 \\le u_{n+1} \\le u_{n+2} \\le \\sqrt9 = 3$."
+       ]
+      },
+      {
+       "enonce": "Montre que la suite converge et trouve sa limite.",
+       "corrige": [
+        "Elle est croissante et majorée par 3 : elle converge vers $\\ell$.",
+        "La fonction racine est continue, donc $\\ell = \\sqrt{\\ell + 6}$, soit $\\ell^2 - \\ell - 6 = 0$.",
+        "Les racines sont $3$ et $-2$. Comme $\\ell \\ge 0$, $\\ell = 3$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : concentration d’un produit",
+     "enonce": "Données fictives. La concentration d’un produit dans une cuve, en mg par litre, au bout de $t$ heures ($t \\ge 0$), est donnée ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule $f(0)$ et la limite de $f$ en $+\\infty$.",
+       "corrige": [
+        "$f(0) = 8(1 - 1) = 0$.",
+        "Les deux exponentielles tendent vers 0, donc $f(t) \\to 0$."
+       ]
+      },
+      {
+       "enonce": "Calcule $f'(t)$ et trouve l’instant du maximum.",
+       "corrige": [
+        "$f'(t) = 8\\left(e^{-t} - \\dfrac14 e^{-t/4}\\right) = 2e^{-t}\\left(4 - e^{3t/4}\\right)$.",
+        "$f'(t) \\ge 0$ si $e^{3t/4} \\le 4$, soit $t \\le \\dfrac{4\\ln 4}{3}$.",
+        "Le maximum est atteint pour $t = \\dfrac{4\\ln 4}{3} \\approx 1{,}85$ heure."
+       ]
+      },
+      {
+       "enonce": "Quelle est la concentration maximale ?",
+       "corrige": [
+        "À cet instant, $e^{-t/4} = 4^{-1/3}$ et $e^{-t} = 4^{-4/3} = \\dfrac14 \\times 4^{-1/3}$.",
+        "Le maximum vaut $8 \\times \\dfrac34 \\times 4^{-1/3} = 6 \\times 4^{-1/3} \\approx 3{,}78$ mg par litre."
+       ]
+      },
+      {
+       "enonce": "Calcule $\\displaystyle\\int_0^4 f(t)\\,dt$.",
+       "corrige": [
+        "Une primitive est $F(t) = -32e^{-t/4} + 8e^{-t}$.",
+        "$F(4) - F(0) = -32e^{-1} + 8e^{-4} + 24$.",
+        "L’intégrale vaut $24 - 32e^{-1} + 8e^{-4} \\approx 12{,}37$."
+       ]
+      }
+     ],
+     "formule": "f(t) = 8\\left(e^{-t/4} - e^{-t}\\right)"
+    }
+   ]
+  }
+ ]
 }

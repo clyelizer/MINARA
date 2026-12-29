@@ -20,4 +20,4 @@ await Promise.all(Array.from({ length: 10 }, async () => {
     if (process.argv[3]) await g.screenshot({ path: `${DOS}/${id}.png`, fullPage: true })
   }
 }))
-await b.close(); srv && srv.kill(); console.log(`${ids.length} cours ouverts, ${ko} en défaut`); process.exit(ko ? 1 : 0)
+await b.close(); if (srv) { srv.kill(); await new Promise((r) => srv.once('exit', r)) }; console.log(`${ids.length} cours ouverts, ${ko} en défaut`); process.exit(ko ? 1 : 0)

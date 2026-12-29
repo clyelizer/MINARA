@@ -3362,5 +3362,214 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "10E-COM-physique--s-d-mouvement-forces",
+   "titre": "Mouvement, vitesse et forces",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Un car entre Bamako et une ville voisine",
+     "enonce": "Données fictives. Un car parcourt 45 km en 45 minutes sur une route droite.",
+     "questions": [
+      {
+       "enonce": "Précise un référentiel dans lequel un passager assis est au repos et un autre dans lequel il est en mouvement.",
+       "corrige": [
+        "Par rapport au car, le passager assis ne change pas de position : il est au repos.",
+        "Par rapport à la route, sa position change : il est en mouvement."
+       ]
+      },
+      {
+       "enonce": "Calcule la vitesse moyenne du car en km/h.",
+       "corrige": [
+        "$45$ min $= 0{,}75$ h.",
+        "$v = \\dfrac{d}{t} = \\dfrac{45}{0{,}75} = 60$ km/h."
+       ]
+      },
+      {
+       "enonce": "Convertis cette vitesse en m/s.",
+       "corrige": [
+        "On divise par 3,6 : $60 / 3{,}6 \\approx 16{,}7$ m/s."
+       ]
+      },
+      {
+       "enonce": "En arrivant à un village, le car passe de 15 m/s à 5 m/s en 20 s. Calcule son accélération moyenne et qualifie le mouvement.",
+       "corrige": [
+        "$a = \\dfrac{v_2 - v_1}{\\Delta t} = \\dfrac{5 - 15}{20} = -0{,}5$ m/s².",
+        "La valeur est négative et la vitesse diminue : le mouvement est retardé."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une lampe suspendue",
+     "enonce": "Une lampe de masse $1{,}5$ kg est suspendue au plafond par un fil vertical. Elle est immobile. On prendra $g = 10$ N/kg.",
+     "questions": [
+      {
+       "enonce": "Calcule le poids de la lampe.",
+       "corrige": [
+        "$P = m g = 1{,}5 \\times 10 = 15$ N."
+       ]
+      },
+      {
+       "enonce": "Fais le bilan des forces qui agissent sur la lampe et donne les caractéristiques de la tension du fil.",
+       "corrige": [
+        "La lampe subit son poids $\\vec{P}$, vertical vers le bas, et la tension $\\vec{T}$ du fil.",
+        "À l’équilibre sous deux forces, elles ont la même droite d’action, des sens contraires et la même intensité.",
+        "$\\vec{T}$ est verticale, vers le haut, appliquée au point d’attache, d’intensité 15 N."
+       ]
+      },
+      {
+       "enonce": "On représente les forces à l’échelle 1 cm pour 5 N. Quelle longueur aura chaque flèche ?",
+       "corrige": [
+        "$15 / 5 = 3$ cm pour chacune."
+       ]
+      },
+      {
+       "enonce": "On remplace le fil par un ressort de raideur 300 N/m. De combien le ressort s’allonge-t-il ?",
+       "corrige": [
+        "À l’équilibre, $T = k x = 15$ N.",
+        "$x = \\dfrac{15}{300} = 0{,}05$ m, soit 5 cm."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la rencontre de deux motos",
+     "enonce": "Données fictives. Deux villages, A et B, sont distants de 9 km sur une route droite. À 8 h, Awa part de A vers B à 18 km/h et Sidiki part de B vers A à 12 km/h. Les deux vitesses sont constantes.",
+     "questions": [
+      {
+       "enonce": "Comment appelle-t-on un tel mouvement ?",
+       "corrige": [
+        "La trajectoire est une droite et la vitesse est constante : c’est un mouvement rectiligne uniforme."
+       ]
+      },
+      {
+       "enonce": "En prenant A pour origine et le temps en heures à partir de 8 h, écris les équations des deux mouvements.",
+       "corrige": [
+        "Pour Awa : $x_1 = 18t$.",
+        "Pour Sidiki, qui va vers l’origine : $x_2 = 9 - 12t$."
+       ]
+      },
+      {
+       "enonce": "À quelle heure et à quelle distance de A se rencontrent-ils ?",
+       "corrige": [
+        "Ils se rencontrent quand $x_1 = x_2$ : $18t = 9 - 12t$, donc $30t = 9$ et $t = 0{,}3$ h.",
+        "$0{,}3$ h $= 18$ min : la rencontre a lieu à 8 h 18.",
+        "$x = 18 \\times 0{,}3 = 5{,}4$ km de A."
+       ]
+      },
+      {
+       "enonce": "À quelle heure Awa arrive-t-elle au village B ?",
+       "corrige": [
+        "$t = \\dfrac{d}{v} = \\dfrac{9}{18} = 0{,}5$ h.",
+        "Awa arrive à 8 h 30."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--s-c-electricite-archimede",
+   "titre": "Circuits électriques et poussée d’Archimède",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Un circuit à trois résistances",
+     "enonce": "Un générateur de tension 6 V alimente un montage : une résistance $R_1 = 10\\ \\Omega$ est en série avec l’ensemble formé de $R_2 = 30\\ \\Omega$ et $R_3 = 60\\ \\Omega$ montées en dérivation.",
+     "questions": [
+      {
+       "enonce": "Calcule la résistance équivalente à $R_2$ et $R_3$.",
+       "corrige": [
+        "$\\dfrac{1}{R} = \\dfrac{1}{30} + \\dfrac{1}{60} = \\dfrac{3}{60}$, donc $R = 20\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "Calcule la résistance équivalente du montage, puis l’intensité débitée par le générateur.",
+       "corrige": [
+        "$R_{eq} = 10 + 20 = 30\\ \\Omega$.",
+        "Loi d’Ohm : $I = \\dfrac{U}{R_{eq}} = \\dfrac{6}{30} = 0{,}2$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule la tension aux bornes de $R_1$ puis aux bornes de $R_2$.",
+       "corrige": [
+        "$U_1 = R_1 I = 10 \\times 0{,}2 = 2$ V.",
+        "Loi des mailles : $U_2 = 6 - 2 = 4$ V."
+       ]
+      },
+      {
+       "enonce": "Calcule les intensités dans $R_2$ et $R_3$ et vérifie la loi des nœuds.",
+       "corrige": [
+        "$I_2 = \\dfrac{4}{30} \\approx 0{,}133$ A et $I_3 = \\dfrac{4}{60} \\approx 0{,}067$ A.",
+        "$I_2 + I_3 = \\dfrac{2}{15} + \\dfrac{1}{15} = 0{,}2$ A, qui est bien l’intensité $I$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "L’énergie à la maison",
+     "enonce": "Données fictives. Une famille de Koutiala utilise un ventilateur de 75 W pendant 5 h par jour, sous 220 V.",
+     "questions": [
+      {
+       "enonce": "Calcule l’intensité du courant dans le ventilateur, arrondie au centième.",
+       "corrige": [
+        "$P = U I$, donc $I = \\dfrac{75}{220} \\approx 0{,}34$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie consommée en 30 jours, en kWh.",
+       "corrige": [
+        "$E = P \\times t = 75 \\times 5 \\times 30 = 11\\,250$ Wh.",
+        "$E = 11{,}25$ kWh."
+       ]
+      },
+      {
+       "enonce": "Cite deux règles de sécurité à respecter avec les appareils électriques.",
+       "corrige": [
+        "Ne jamais toucher un appareil ou une prise avec les mains mouillées.",
+        "Ne pas utiliser un fil dénudé, et couper le courant avant toute réparation."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un flotteur sur le fleuve",
+     "enonce": "Données fictives. Un flotteur en bois a un volume de $2$ L et une masse volumique de $800$ kg/m³. On le met dans l’eau, de masse volumique $1\\,000$ kg/m³. On prendra $g = 10$ N/kg.",
+     "questions": [
+      {
+       "enonce": "Calcule la masse et le poids du flotteur.",
+       "corrige": [
+        "$V = 2$ L $= 0{,}002$ m³.",
+        "$m = \\rho V = 800 \\times 0{,}002 = 1{,}6$ kg.",
+        "$P = m g = 16$ N."
+       ]
+      },
+      {
+       "enonce": "Calcule la densité du bois et dis si le flotteur coule ou flotte.",
+       "corrige": [
+        "$d = \\dfrac{800}{1\\,000} = 0{,}8$.",
+        "$d$ est inférieure à 1 : le flotteur flotte."
+       ]
+      },
+      {
+       "enonce": "Calcule le volume immergé quand le flotteur est en équilibre.",
+       "corrige": [
+        "La poussée égale le poids : $1\\,000 \\times V_i \\times 10 = 16$.",
+        "$V_i = 0{,}0016$ m³, soit $1{,}6$ L."
+       ]
+      },
+      {
+       "enonce": "Quelle force verticale faut-il ajouter pour maintenir le flotteur entièrement sous l’eau ?",
+       "corrige": [
+        "Entièrement immergé, il reçoit une poussée $F_A = 1\\,000 \\times 0{,}002 \\times 10 = 20$ N.",
+        "Son poids vaut 16 N. Il faut ajouter vers le bas $20 - 16 = 4$ N."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

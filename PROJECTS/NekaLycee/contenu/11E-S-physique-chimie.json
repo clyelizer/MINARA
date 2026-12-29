@@ -5025,5 +5025,324 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "11E-S-physique-chimie--s-d-travail-energie",
+   "titre": "Travail, puissance et énergie",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Tirer une charge",
+     "enonce": "Un manœuvre tire une caisse sur un sol horizontal avec une corde qui fait un angle de $60^\\circ$ avec le sol. La tension vaut 200 N et la caisse avance de 25 m à vitesse constante.",
+     "questions": [
+      {
+       "enonce": "Calcule le travail de la tension de la corde.",
+       "corrige": [
+        "$W = F \\times AB \\times \\cos\\alpha = 200 \\times 25 \\times 0{,}5 = 2\\,500$ J.",
+        "Il est positif : la force est motrice."
+       ]
+      },
+      {
+       "enonce": "Que valent les travaux du poids et de la réaction normale du sol ? Justifie.",
+       "corrige": [
+        "Ces deux forces sont perpendiculaires au déplacement : leurs travaux sont nuls."
+       ]
+      },
+      {
+       "enonce": "Déduis-en le travail de la force de frottement et sa valeur, supposée constante.",
+       "corrige": [
+        "La vitesse est constante : d’après le théorème de l’énergie cinétique, la somme des travaux est nulle.",
+        "$W_f = -2\\,500$ J.",
+        "$f \\times 25 = 2\\,500$, donc $f = 100$ N."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une pompe de puits",
+     "enonce": "Données fictives. Une pompe élève 200 kg d’eau d’une profondeur de 12 m en 20 s. Elle reçoit une puissance électrique de $1\\,600$ W. On prendra $g = 10$ N/kg.",
+     "questions": [
+      {
+       "enonce": "Calcule le travail du poids de l’eau pendant la montée.",
+       "corrige": [
+        "L’eau monte : $W(\\vec{P}) = -mgh = -200 \\times 10 \\times 12 = -24\\,000$ J."
+       ]
+      },
+      {
+       "enonce": "Calcule la puissance utile de la pompe, en supposant la vitesse de l’eau négligeable.",
+       "corrige": [
+        "La pompe doit fournir $24\\,000$ J en 20 s.",
+        "$P_u = \\dfrac{24\\,000}{20} = 1\\,200$ W."
+       ]
+      },
+      {
+       "enonce": "Calcule le rendement de la pompe.",
+       "corrige": [
+        "$\\eta = \\dfrac{1\\,200}{1\\,600} = 0{,}75$, soit 75 %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un lanceur à ressort",
+     "enonce": "Sur un banc horizontal, un ressort de raideur $k = 400$ N/m est comprimé de 10 cm. Il lance une bille de masse 0,10 kg. Les frottements sont négligés. On prendra $g = 10$ N/kg.",
+     "questions": [
+      {
+       "enonce": "Calcule la force exercée par le ressort au début et l’énergie potentielle élastique emmagasinée.",
+       "corrige": [
+        "$F = k|x| = 400 \\times 0{,}10 = 40$ N.",
+        "$E_{pe} = \\dfrac{1}{2}kx^2 = 0{,}5 \\times 400 \\times 0{,}01 = 2$ J."
+       ]
+      },
+      {
+       "enonce": "Calcule la vitesse de la bille quand elle quitte le ressort.",
+       "corrige": [
+        "L’énergie mécanique se conserve : $\\dfrac{1}{2}mv^2 = 2$ J.",
+        "$v^2 = \\dfrac{4}{0{,}10} = 40$, donc $v \\approx 6{,}3$ m/s."
+       ]
+      },
+      {
+       "enonce": "La bille monte ensuite sur une pente sans frottement. Quelle hauteur maximale atteint-elle ?",
+       "corrige": [
+        "Au point le plus haut la vitesse est nulle : $mgh = 2$ J.",
+        "$h = \\dfrac{2}{0{,}10 \\times 10} = 2$ m."
+       ]
+      },
+      {
+       "enonce": "En réalité la bille ne monte que de 1,6 m. Calcule le travail des frottements.",
+       "corrige": [
+        "$W_{nc} = E_m(B) - E_m(A)$.",
+        "$E_m(B) = 0{,}10 \\times 10 \\times 1{,}6 = 1{,}6$ J.",
+        "$W_{nc} = 1{,}6 - 2 = -0{,}4$ J."
+       ]
+      },
+      {
+       "enonce": "De quelle compression du ressort aurait-on besoin, sans frottement, pour atteindre 8 m ?",
+       "corrige": [
+        "Il faut $E_{pe} = 0{,}10 \\times 10 \\times 8 = 8$ J.",
+        "$x^2 = \\dfrac{2 \\times 8}{400} = 0{,}04$, donc $x = 0{,}20$ m.",
+        "L’énergie est quatre fois plus grande, la compression seulement deux fois."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-physique-chimie--s-d-electrostatique-circuits",
+   "titre": "Champ électrostatique et circuits électriques",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Deux charges ponctuelles",
+     "enonce": "Dans l’air, deux charges $q_A = +2\\ \\mu\\text{C}$ et $q_B = -3\\ \\mu\\text{C}$ sont placées à 30 cm l’une de l’autre. On prendra $k = 9 \\times 10^9$ SI.",
+     "questions": [
+      {
+       "enonce": "Calcule la valeur de la force entre les deux charges et précise si elle est attractive ou répulsive.",
+       "corrige": [
+        "$F = k\\,\\dfrac{|q_A q_B|}{r^2} = \\dfrac{9 \\times 10^9 \\times 6 \\times 10^{-12}}{0{,}09}$.",
+        "$F = 0{,}6$ N.",
+        "Les charges sont de signes contraires : elles s’attirent."
+       ]
+      },
+      {
+       "enonce": "Calcule le champ créé par chaque charge au milieu M de [AB].",
+       "corrige": [
+        "La distance est 0,15 m.",
+        "$E_A = \\dfrac{9 \\times 10^9 \\times 2 \\times 10^{-6}}{0{,}0225} = 8 \\times 10^5$ N/C.",
+        "$E_B = \\dfrac{9 \\times 10^9 \\times 3 \\times 10^{-6}}{0{,}0225} = 1{,}2 \\times 10^6$ N/C."
+       ]
+      },
+      {
+       "enonce": "Donne le champ total en M : valeur et sens.",
+       "corrige": [
+        "$\\vec{E}_A$ s’éloigne de la charge positive A : il va vers B.",
+        "$\\vec{E}_B$ est dirigé vers la charge négative B : il va aussi vers B.",
+        "Les champs s’ajoutent : $E = 2 \\times 10^6$ N/C, de A vers B."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un proton accéléré",
+     "enonce": "Entre deux plaques distantes de 5 cm, la tension vaut $500$ V. Un proton, de charge $1{,}6 \\times 10^{-19}$ C et de masse $1{,}67 \\times 10^{-27}$ kg, part de la plaque positive sans vitesse.",
+     "questions": [
+      {
+       "enonce": "Calcule la valeur du champ uniforme entre les plaques.",
+       "corrige": [
+        "$E = \\dfrac{U}{d} = \\dfrac{500}{0{,}05} = 1{,}0 \\times 10^4$ V/m."
+       ]
+      },
+      {
+       "enonce": "Calcule le travail de la force électrique sur le proton, en joules et en électronvolts.",
+       "corrige": [
+        "$W = qU = 1{,}6 \\times 10^{-19} \\times 500 = 8{,}0 \\times 10^{-17}$ J.",
+        "$W = 500$ eV."
+       ]
+      },
+      {
+       "enonce": "Calcule la vitesse du proton à l’arrivée sur la plaque négative, en négligeant son poids.",
+       "corrige": [
+        "$\\dfrac{1}{2}mv^2 = qU$.",
+        "$v = \\sqrt{\\dfrac{2 \\times 8{,}0 \\times 10^{-17}}{1{,}67 \\times 10^{-27}}}$.",
+        "$v \\approx 3{,}1 \\times 10^5$ m/s."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : une installation sur batterie",
+     "enonce": "Données fictives. Une batterie de f.é.m. $E = 12$ V et de résistance interne $r = 0{,}5\\ \\Omega$ alimente, en série, un moteur ($E' = 3$ V, $r' = 1{,}5\\ \\Omega$) et une résistance $R = 4\\ \\Omega$.",
+     "questions": [
+      {
+       "enonce": "Calcule l’intensité du courant.",
+       "corrige": [
+        "Loi de Pouillet : $I = \\dfrac{E - E'}{R + r + r'} = \\dfrac{12 - 3}{4 + 0{,}5 + 1{,}5}$.",
+        "$I = 1{,}5$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule la tension aux bornes de la batterie et aux bornes du moteur.",
+       "corrige": [
+        "$U_{PN} = E - rI = 12 - 0{,}75 = 11{,}25$ V.",
+        "$U_M = E' + r'I = 3 + 2{,}25 = 5{,}25$ V.",
+        "Contrôle : $U_{PN} - RI = 11{,}25 - 6 = 5{,}25$ V."
+       ]
+      },
+      {
+       "enonce": "Fais le bilan des puissances.",
+       "corrige": [
+        "Puissance fournie par la f.é.m. : $EI = 18$ W.",
+        "Effet Joule : $(R + r + r')I^2 = 6 \\times 2{,}25 = 13{,}5$ W.",
+        "Puissance utile du moteur : $E'I = 4{,}5$ W. On a bien $13{,}5 + 4{,}5 = 18$ W."
+       ]
+      },
+      {
+       "enonce": "Calcule le rendement du moteur.",
+       "corrige": [
+        "$\\eta = \\dfrac{E'}{U_M} = \\dfrac{3}{5{,}25} \\approx 0{,}57$, soit 57 %."
+       ]
+      },
+      {
+       "enonce": "Le moteur se bloque : il ne transforme plus d’énergie en mouvement. Que devient l’intensité et quel est le risque ?",
+       "corrige": [
+        "La f.c.é.m. devient nulle : $I = \\dfrac{12}{6} = 2$ A.",
+        "Toute l’énergie reçue par le moteur devient chaleur : il peut s’échauffer et se détériorer."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-physique-chimie--s-c-hydrocarbures-piles",
+   "titre": "Hydrocarbures, oxydoréduction et piles",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Les alcanes",
+     "enonce": "Un alcane à chaîne ouverte a pour masse molaire 58 g/mol. Masses molaires en g/mol : C 12 ; H 1.",
+     "questions": [
+      {
+       "enonce": "Trouve sa formule brute.",
+       "corrige": [
+        "La formule est $\\text{C}_n\\text{H}_{2n+2}$, donc $M = 14n + 2$.",
+        "$14n + 2 = 58$ donne $n = 4$ : $\\text{C}_4\\text{H}_{10}$."
+       ]
+      },
+      {
+       "enonce": "Écris et nomme ses deux isomères.",
+       "corrige": [
+        "Chaîne droite : $\\text{CH}_3\\text{-CH}_2\\text{-CH}_2\\text{-CH}_3$, le butane.",
+        "Chaîne ramifiée : $\\text{CH}_3\\text{-CH(CH}_3\\text{)-CH}_3$, le méthylpropane."
+       ]
+      },
+      {
+       "enonce": "Écris l’équation de sa combustion complète.",
+       "corrige": [
+        "$2\\,\\text{C}_4\\text{H}_{10} + 13\\,\\text{O}_2 \\rightarrow 8\\,\\text{CO}_2 + 10\\,\\text{H}_2\\text{O}$."
+       ]
+      },
+      {
+       "enonce": "Calcule le volume de dioxygène nécessaire pour brûler $5{,}8$ g de ce gaz. Volume molaire : 24 L/mol.",
+       "corrige": [
+        "$n = \\dfrac{5{,}8}{58} = 0{,}10$ mol.",
+        "$n(\\text{O}_2) = \\dfrac{13}{2} \\times 0{,}10 = 0{,}65$ mol.",
+        "$V = 0{,}65 \\times 24 = 15{,}6$ L."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Alcènes et benzène",
+     "enonce": "On compare l’éthylène et le benzène.",
+     "questions": [
+      {
+       "enonce": "Écris la réaction de l’éthylène $\\text{C}_2\\text{H}_4$ avec le dibrome et donne son type.",
+       "corrige": [
+        "$\\text{C}_2\\text{H}_4 + \\text{Br}_2 \\rightarrow \\text{C}_2\\text{H}_4\\text{Br}_2$.",
+        "C’est une addition : la double liaison devient une liaison simple."
+       ]
+      },
+      {
+       "enonce": "Écris la réaction du benzène avec le dibrome donnant le bromobenzène et explique pourquoi le benzène préfère ce type de réaction.",
+       "corrige": [
+        "$\\text{C}_6\\text{H}_6 + \\text{Br}_2 \\rightarrow \\text{C}_6\\text{H}_5\\text{Br} + \\text{HBr}$.",
+        "C’est une substitution : elle conserve le cycle, très stable grâce à la délocalisation des électrons."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la pile Daniell",
+     "enonce": "La pile réunit les couples $\\text{Zn}^{2+}/\\text{Zn}$ ($E^\\circ = -0{,}76$ V) et $\\text{Cu}^{2+}/\\text{Cu}$ ($E^\\circ = +0{,}34$ V). Elle débite $0{,}50$ A pendant $3\\,860$ s. Données : $F = 96\\,500$ C/mol ; masses molaires en g/mol : Cu 63,5 ; Zn 65.",
+     "questions": [
+      {
+       "enonce": "Écris les demi-équations à chaque borne et l’équation bilan.",
+       "corrige": [
+        "Borne négative, oxydation : $\\text{Zn} \\rightarrow \\text{Zn}^{2+} + 2\\,e^-$.",
+        "Borne positive, réduction : $\\text{Cu}^{2+} + 2\\,e^- \\rightarrow \\text{Cu}$.",
+        "Bilan : $\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$."
+       ]
+      },
+      {
+       "enonce": "Calcule la force électromotrice standard de la pile.",
+       "corrige": [
+        "$E^\\circ_{pile} = E^\\circ_+ - E^\\circ_- = 0{,}34 - (-0{,}76) = 1{,}10$ V."
+       ]
+      },
+      {
+       "enonce": "Dans quel sens circulent les électrons et à quoi sert le pont salin ?",
+       "corrige": [
+        "Dans le fil, les électrons vont du zinc vers le cuivre.",
+        "Le pont salin laisse passer des ions : il ferme le circuit et garde les solutions électriquement neutres."
+       ]
+      },
+      {
+       "enonce": "Calcule la quantité de matière d’électrons échangée.",
+       "corrige": [
+        "$Q = I\\,\\Delta t = 0{,}50 \\times 3\\,860 = 1\\,930$ C.",
+        "$n(e^-) = \\dfrac{1\\,930}{96\\,500} = 0{,}020$ mol."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de cuivre déposée et la masse de zinc consommée.",
+       "corrige": [
+        "Il faut 2 électrons par atome : $n(\\text{Cu}) = n(\\text{Zn}) = 0{,}010$ mol.",
+        "$m(\\text{Cu}) = 0{,}010 \\times 63{,}5 = 0{,}635$ g.",
+        "$m(\\text{Zn}) = 0{,}010 \\times 65 = 0{,}65$ g."
+       ]
+      },
+      {
+       "enonce": "Explique, avec les potentiels standard, pourquoi le zinc protège le fer (couple à −0,44 V) contre la corrosion.",
+       "corrige": [
+        "$E^\\circ$ du zinc, $-0{,}76$ V, est inférieur à celui du fer : le zinc est un réducteur plus fort.",
+        "C’est donc le zinc qui est oxydé en premier, à la place du fer."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

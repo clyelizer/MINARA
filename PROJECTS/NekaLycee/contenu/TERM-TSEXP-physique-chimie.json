@@ -11018,5 +11018,741 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-chimie-alcools-vinaigre",
+   "titre": "De la fermentation au vinaigre",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La fermentation",
+     "enonce": "Au laboratoire, on fait fermenter 1,0 L d’un jus contenant 180 g de glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ (données fictives). On donne les masses molaires : glucose 180 g/mol ; éthanol 46 g/mol. Masse volumique de l’éthanol : 0,789 g/mL. Volume molaire des gaz dans les conditions de l’expérience : 24 L/mol.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la fermentation alcoolique.",
+       "corrige": [
+        "$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$.",
+        "On vérifie : 6 carbones, 12 hydrogènes et 6 oxygènes de chaque côté."
+       ]
+      },
+      {
+       "enonce": "La fermentation est totale. Calcule la masse et le volume d’éthanol formé, puis le volume de dioxyde de carbone dégagé.",
+       "corrige": [
+        "$n = \\dfrac{180}{180} = 1{,}0$ mol de glucose, donc 2,0 mol d’éthanol et 2,0 mol de dioxyde de carbone.",
+        "$m = 2{,}0 \\times 46 = 92$ g et $V = \\dfrac{92}{0{,}789} \\approx 117$ mL.",
+        "Volume de gaz : $2{,}0 \\times 24 = 48$ L."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Identifier des alcools isomères",
+     "enonce": "Trois flacons A, B et C contiennent des alcools de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ à chaîne linéaire ou ramifiée. A est linéaire et son oxydation ménagée par un excès de permanganate en milieu acide donne un acide carboxylique. B donne un produit qui réagit avec la 2,4-dinitrophénylhydrazine mais pas avec la liqueur de Fehling. C n’est pas oxydé de façon ménagée.",
+     "questions": [
+      {
+       "enonce": "Donne la formule semi-développée, le nom et la classe de A, B et C.",
+       "corrige": [
+        "A est un alcool primaire linéaire : butan-1-ol, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$.",
+        "B donne une cétone, c’est donc un alcool secondaire : butan-2-ol, $\\text{CH}_3\\text{CHOHCH}_2\\text{CH}_3$.",
+        "C n’est pas oxydé, c’est un alcool tertiaire : méthylpropan-2-ol, $(\\text{CH}_3)_3\\text{COH}$."
+       ]
+      },
+      {
+       "enonce": "Nomme le produit obtenu à partir de B et explique les deux tests.",
+       "corrige": [
+        "Le produit est la butanone, $\\text{CH}_3\\text{COCH}_2\\text{CH}_3$.",
+        "La 2,4-dinitrophénylhydrazine donne un précipité jaune orangé avec le groupe carbonyle, aldéhyde ou cétone.",
+        "La liqueur de Fehling ne réagit qu’avec les aldéhydes : le produit est donc une cétone."
+       ]
+      },
+      {
+       "enonce": "Écris l’équation de l’oxydation de l’éthanol en acide éthanoïque par les ions permanganate en milieu acide.",
+       "corrige": [
+        "Demi-équation de l’alcool : $\\text{C}_2\\text{H}_5\\text{OH} + \\text{H}_2\\text{O} \\rightarrow \\text{CH}_3\\text{COOH} + 4\\,\\text{H}^+ + 4\\,e^-$.",
+        "Demi-équation du permanganate : $\\text{MnO}_4^- + 8\\,\\text{H}^+ + 5\\,e^- \\rightarrow \\text{Mn}^{2+} + 4\\,\\text{H}_2\\text{O}$.",
+        "En multipliant par 5 et par 4 : $5\\,\\text{C}_2\\text{H}_5\\text{OH} + 4\\,\\text{MnO}_4^- + 12\\,\\text{H}^+ \\rightarrow 5\\,\\text{CH}_3\\text{COOH} + 4\\,\\text{Mn}^{2+} + 11\\,\\text{H}_2\\text{O}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : doser un vinaigre",
+     "enonce": "Un vinaigre fabriqué à Koutiala est dilué 10 fois. On dose 10,0 mL de la solution diluée par de la soude à 0,100 mol/L. L’équivalence est obtenue pour 11,4 mL de soude. On donne : pKa du couple acide éthanoïque / ion éthanoate 4,8 ; masse molaire de l’acide 60 g/mol ; zones de virage : hélianthine 3,1 à 4,4 ; bleu de bromothymol 6,0 à 7,6 ; phénolphtaléine 8,2 à 10,0. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation du dosage et explique comment préparer la solution diluée à partir de 10,0 mL de vinaigre.",
+       "corrige": [
+        "$\\text{CH}_3\\text{COOH} + \\text{OH}^- \\rightarrow \\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O}$.",
+        "On prélève 10,0 mL de vinaigre à la pipette jaugée, on les verse dans une fiole jaugée de 100 mL et on complète au trait avec de l’eau distillée, puis on homogénéise."
+       ]
+      },
+      {
+       "enonce": "Calcule la concentration de la solution diluée, celle du vinaigre et la masse d’acide par litre de vinaigre.",
+       "corrige": [
+        "À l’équivalence : $c_A V_A = c_B V_{BE}$, donc $c_A = \\dfrac{0{,}100 \\times 11{,}4}{10{,}0} = 0{,}114$ mol/L.",
+        "Vinaigre : $c = 10 \\times 0{,}114 = 1{,}14$ mol/L.",
+        "Masse par litre : $1{,}14 \\times 60 = 68{,}4$ g/L."
+       ]
+      },
+      {
+       "enonce": "Calcule le pH à l’équivalence.",
+       "corrige": [
+        "La solution contient des ions éthanoate à la concentration $c' = \\dfrac{0{,}100 \\times 11{,}4}{21{,}4} = 0{,}0533$ mol/L.",
+        "Base faible : $\\text{pH} = 7 + \\dfrac{1}{2}(\\text{pK}_a + \\log c') \\approx 8{,}8$."
+       ]
+      },
+      {
+       "enonce": "Quel indicateur choisir ? Que vaut le pH quand on a versé 5,7 mL de soude ?",
+       "corrige": [
+        "La phénolphtaléine convient : sa zone de virage contient 8,8.",
+        "5,7 mL est la moitié du volume d’équivalence : la moitié de l’acide est devenue ion éthanoate.",
+        "Les deux formes ont la même quantité, donc $\\text{pH} = \\text{pK}_a = 4{,}8$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-chimie-savon-amines",
+   "titre": "Le savon au beurre de karité et les amines",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Problème : fabriquer un savon",
+     "enonce": "Une coopérative de femmes de Sikasso fabrique du savon. On modélise le beurre de karité par un seul triglycéride, la stéarine $\\text{C}_{57}\\text{H}_{110}\\text{O}_6$, triester du glycérol et de l’acide stéarique $\\text{C}_{17}\\text{H}_{35}\\text{COOH}$. On traite 1,78 kg de stéarine par la soude. Masses molaires en g/mol : stéarine 890 ; soude 40 ; stéarate de sodium 306 ; glycérol 92. Modèle et données simplifiés.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la saponification. En quoi diffère-t-elle de l’hydrolyse du triester par l’eau ?",
+       "corrige": [
+        "$\\text{C}_{57}\\text{H}_{110}\\text{O}_6 + 3\\,\\text{NaOH} \\rightarrow 3\\,\\text{C}_{17}\\text{H}_{35}\\text{COONa} + \\text{C}_3\\text{H}_8\\text{O}_3$.",
+        "L’hydrolyse par l’eau est lente et limitée par l’estérification inverse. La saponification se fait avec les ions hydroxyde et elle est totale."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de soude juste nécessaire.",
+       "corrige": [
+        "$n = \\dfrac{1\\,780}{890} = 2{,}00$ mol de stéarine.",
+        "Il faut $3 \\times 2{,}00 = 6{,}00$ mol de soude, soit $6{,}00 \\times 40 = 240$ g."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de savon obtenue avec un rendement de 90 %, et la masse de glycérol si la réaction est totale.",
+       "corrige": [
+        "Savon maximal : $6{,}00 \\times 306 = 1\\,836$ g.",
+        "Avec 90 % : $0{,}90 \\times 1\\,836 \\approx 1{,}65 \\times 10^3$ g.",
+        "Glycérol : $2{,}00 \\times 92 = 184$ g."
+       ]
+      },
+      {
+       "enonce": "Dans une eau dure, riche en ions calcium, ce savon mousse mal. Explique avec une équation et précise les parties hydrophile et hydrophobe de l’ion stéarate.",
+       "corrige": [
+        "$2\\,\\text{C}_{17}\\text{H}_{35}\\text{COO}^- + \\text{Ca}^{2+} \\rightarrow (\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$.",
+        "Le stéarate de calcium précipite : une partie du savon est perdue.",
+        "Le groupe $\\text{COO}^-$ est hydrophile. La longue chaîne $\\text{C}_{17}\\text{H}_{35}$ est hydrophobe et se lie aux graisses."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La méthanamine, une base faible",
+     "enonce": "On dispose d’une solution de méthanamine $\\text{CH}_3\\text{NH}_2$ à 0,10 mol/L. Le pKa du couple ion méthylammonium / méthanamine vaut 10,7. On donne la zone de virage du rouge de méthyle : 4,2 à 6,2.",
+     "questions": [
+      {
+       "enonce": "Quelle est la classe de cette amine ? Écris sa réaction avec l’eau.",
+       "corrige": [
+        "Un seul groupe carboné est lié à l’azote : amine primaire.",
+        "$\\text{CH}_3\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{NH}_3^+ + \\text{OH}^-$."
+       ]
+      },
+      {
+       "enonce": "Calcule le pH de la solution et vérifie que la formule employée est valable.",
+       "corrige": [
+        "Base faible : $\\text{pH} = 7 + \\dfrac{1}{2}(\\text{pK}_a + \\log c) = 7 + \\dfrac{1}{2}(10{,}7 - 1{,}0)$.",
+        "$\\text{pH} = 11{,}85$, soit environ 11,9.",
+        "Ce pH dépasse le pKa de plus d’une unité : la base est peu protonée, la formule convient."
+       ]
+      },
+      {
+       "enonce": "On dose 20,0 mL de cette solution par l’acide chlorhydrique à 0,10 mol/L. Trouve le volume à l’équivalence, le pH à ce point et justifie le choix du rouge de méthyle.",
+       "corrige": [
+        "$V_E = \\dfrac{0{,}10 \\times 20{,}0}{0{,}10} = 20{,}0$ mL.",
+        "À l’équivalence, l’ion méthylammonium est à 0,050 mol/L : $\\text{pH} = \\dfrac{1}{2}(\\text{pK}_a - \\log c') = 6{,}0$.",
+        "6,0 est dans la zone de virage du rouge de méthyle."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La méthanamine, un nucléophile",
+     "enonce": "On fait réagir 6,2 g de méthanamine (31 g/mol) avec un excès de chlorure d’éthanoyle, sans ajouter d’autre base : la méthanamine capte donc aussi les ions hydrogène libérés. La masse molaire de l’amide formé, la N-méthyléthanamide, est 73 g/mol.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la réaction.",
+       "corrige": [
+        "$2\\,\\text{CH}_3\\text{NH}_2 + \\text{CH}_3\\text{COCl} \\rightarrow \\text{CH}_3\\text{CONHCH}_3 + \\text{CH}_3\\text{NH}_3^+ + \\text{Cl}^-$.",
+        "Une molécule d’amine attaque le carbone du chlorure d’acyle ; une autre capte l’ion hydrogène libéré."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse maximale d’amide.",
+       "corrige": [
+        "$n = \\dfrac{6{,}2}{31} = 0{,}20$ mol d’amine.",
+        "Il faut 2 moles d’amine pour 1 mole d’amide : on obtient 0,10 mol.",
+        "$m = 0{,}10 \\times 73 = 7{,}3$ g."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-chimie-acides-amines-tampon-vitesse",
+   "titre": "Acides aminés, solution tampon et vitesse de réaction",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La glycine et l’alanine",
+     "enonce": "La glycine a pour formule $\\text{H}_2\\text{N-CH}_2\\text{-COOH}$ et l’alanine $\\text{H}_2\\text{N-CH(CH}_3)\\text{-COOH}$. Pour la glycine, les pKa valent 2,34 (groupe carboxyle) et 9,60 (groupe ammonium). Masses molaires : glycine 75 g/mol ; alanine 89 g/mol ; eau 18 g/mol.",
+     "questions": [
+      {
+       "enonce": "Laquelle de ces deux molécules est chirale ? Justifie.",
+       "corrige": [
+        "Dans l’alanine, le carbone alpha porte quatre groupes différents : H, un méthyle, le groupe amine et le groupe carboxyle. Elle est chirale.",
+        "Dans la glycine, ce carbone porte deux atomes H : elle ne l’est pas."
+       ]
+      },
+      {
+       "enonce": "Calcule le point isoélectrique de la glycine et donne sa forme dominante à pH 1, à ce point et à pH 12.",
+       "corrige": [
+        "$\\text{pHi} = \\dfrac{2{,}34 + 9{,}60}{2} = 5{,}97$.",
+        "À pH 1 : $\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COOH}$.",
+        "Au pHi : l’ion dipolaire $\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COO}^-$.",
+        "À pH 12 : $\\text{H}_2\\text{NCH}_2\\text{COO}^-$."
+       ]
+      },
+      {
+       "enonce": "On chauffe un mélange de glycine et d’alanine sans protéger aucun groupe. Quels dipeptides peut-on obtenir ? Calcule la masse molaire de Gly-Ala.",
+       "corrige": [
+        "Chaque acide aminé peut fournir le carboxyle ou le groupe amine.",
+        "On obtient quatre dipeptides : Gly-Gly, Ala-Ala, Gly-Ala et Ala-Gly.",
+        "$M = 75 + 89 - 18 = 146$ g/mol."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une solution tampon",
+     "enonce": "On mélange 200 mL d’acide éthanoïque à 0,20 mol/L et 100 mL de soude à 0,20 mol/L. Le pKa du couple vaut 4,8.",
+     "questions": [
+      {
+       "enonce": "Détermine la composition et le pH du mélange.",
+       "corrige": [
+        "Au départ : $0{,}040$ mol d’acide et $0{,}020$ mol d’ions hydroxyde.",
+        "La réaction totale laisse $0{,}020$ mol d’acide et forme $0{,}020$ mol d’ions éthanoate.",
+        "$\\text{pH} = \\text{pK}_a + \\log\\dfrac{[\\text{A}^-]}{[\\text{AH}]} = 4{,}8$."
+       ]
+      },
+      {
+       "enonce": "On ajoute 0,0010 mol d’acide chlorhydrique, sans changement notable de volume. Calcule le nouveau pH.",
+       "corrige": [
+        "Les ions oxonium réagissent avec les ions éthanoate : il reste 0,019 mol d’ions éthanoate et on a 0,021 mol d’acide.",
+        "$\\text{pH} = 4{,}8 + \\log\\dfrac{0{,}019}{0{,}021} \\approx 4{,}76$."
+       ]
+      },
+      {
+       "enonce": "Compare avec le même ajout dans 300 mL d’eau pure et conclus.",
+       "corrige": [
+        "$[\\text{H}_3\\text{O}^+] = \\dfrac{0{,}0010}{0{,}300} \\approx 3{,}3 \\times 10^{-3}$ mol/L, soit $\\text{pH} = 2{,}48$.",
+        "Le pH de l’eau chute de 7 à 2,48, celui du tampon ne bouge presque pas."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : décomposition de l’eau oxygénée",
+     "enonce": "En présence d’ions fer III, l’eau oxygénée se décompose selon $2\\,\\text{H}_2\\text{O}_2 \\rightarrow 2\\,\\text{H}_2\\text{O} + \\text{O}_2$. On mesure $[\\text{H}_2\\text{O}_2]$ en mol/L : à 0 min, 0,080 ; à 10 min, 0,057 ; à 20 min, 0,040 ; à 40 min, 0,020. Le volume de solution est de 100 mL et le volume molaire des gaz 24 L/mol. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Comment suivre la concentration par des prélèvements ? Quel est le rôle des ions fer III ?",
+       "corrige": [
+        "On prélève un échantillon, on le refroidit dans l’eau glacée pour bloquer la réaction, puis on le dose.",
+        "Les ions fer III sont un catalyseur : ils accélèrent la réaction sans figurer dans son équation."
+       ]
+      },
+      {
+       "enonce": "Calcule la vitesse moyenne de disparition entre 0 et 20 min et donne le temps de demi-réaction.",
+       "corrige": [
+        "$v_m = \\dfrac{0{,}080 - 0{,}040}{20} = 2{,}0 \\times 10^{-3}$ mol/(L.min).",
+        "La concentration est divisée par 2 à 20 min : le temps de demi-réaction vaut 20 min."
+       ]
+      },
+      {
+       "enonce": "Montre que les mesures sont compatibles avec une réaction d’ordre 1, puis calcule la constante et la vitesse de disparition à la date 0.",
+       "corrige": [
+        "De 0 à 20 min puis de 20 à 40 min, la concentration est divisée par 2 : le temps de demi-réaction ne dépend pas de la concentration de départ.",
+        "$k = \\dfrac{\\ln 2}{20} = 0{,}0347\\ \\text{min}^{-1}$.",
+        "On vérifie à 10 min : $0{,}080\\,e^{-0{,}347} \\approx 0{,}057$ mol/L.",
+        "$v(0) = k[\\text{H}_2\\text{O}_2]_0 \\approx 2{,}8 \\times 10^{-3}$ mol/(L.min)."
+       ]
+      },
+      {
+       "enonce": "Calcule le volume de dioxygène dégagé à la fin et la date à laquelle il reste 0,010 mol/L.",
+       "corrige": [
+        "$n(\\text{H}_2\\text{O}_2) = 0{,}080 \\times 0{,}100 = 8{,}0 \\times 10^{-3}$ mol, donc $4{,}0 \\times 10^{-3}$ mol de dioxygène.",
+        "$V = 4{,}0 \\times 10^{-3} \\times 24 = 0{,}096$ L, soit 96 mL.",
+        "0,010 est le huitième de 0,080 : il faut trois temps de demi-réaction, soit 60 min."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-physique-lumiere-ballon",
+   "titre": "Lumière, électrons et mouvement d’un ballon",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "L’effet photoélectrique",
+     "enonce": "Au laboratoire d’un lycée de Bamako, on éclaire un métal avec une lumière de longueur d’onde $\\lambda = 400$ nm. Le travail d’extraction du métal est $W_0 = 2{,}30$ eV (données fictives). On donne $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^8$ m/s ; $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J ; masse de l’électron $9{,}11 \\times 10^{-31}$ kg.",
+     "questions": [
+      {
+       "enonce": "Calcule l’énergie d’un photon de cette lumière, en joules puis en électronvolts.",
+       "corrige": [
+        "$E = \\dfrac{hc}{\\lambda} = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{400 \\times 10^{-9}}$.",
+        "$E = 4{,}97 \\times 10^{-19}$ J.",
+        "En divisant par $1{,}60 \\times 10^{-19}$ J/eV : $E = 3{,}11$ eV."
+       ]
+      },
+      {
+       "enonce": "Y a-t-il émission d’électrons ? Calcule l’énergie cinétique maximale puis la vitesse maximale des électrons.",
+       "corrige": [
+        "$E = 3{,}11$ eV est supérieure à $W_0 = 2{,}30$ eV : des électrons sont émis.",
+        "$E_{c,max} = E - W_0 = 3{,}11 - 2{,}30 = 0{,}81$ eV, soit $1{,}30 \\times 10^{-19}$ J.",
+        "$v = \\sqrt{\\dfrac{2E_{c,max}}{m}}$, ce qui donne $v \\approx 5{,}3 \\times 10^5$ m/s."
+       ]
+      },
+      {
+       "enonce": "Calcule la longueur d’onde seuil du métal. Que se passe-t-il avec une lumière rouge de 650 nm, même très intense ?",
+       "corrige": [
+        "$\\lambda_0 = \\dfrac{hc}{W_0} = 5{,}40 \\times 10^{-7}$ m, soit 540 nm.",
+        "650 nm est supérieure à 540 nm : chaque photon a moins d’énergie que $W_0$.",
+        "Aucun électron n’est émis. Augmenter l’intensité donne plus de photons, mais pas des photons plus énergétiques."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Les fentes d’Young",
+     "enonce": "Deux fentes distantes de $a = 0{,}50$ mm sont éclairées par une lumière de longueur d’onde $\\lambda = 600$ nm. L’écran est à $D = 2{,}0$ m des fentes.",
+     "questions": [
+      {
+       "enonce": "Calcule l’interfrange.",
+       "corrige": [
+        "$i = \\dfrac{\\lambda D}{a} = \\dfrac{600 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}}$.",
+        "$i = 2{,}4 \\times 10^{-3}$ m, soit 2,4 mm."
+       ]
+      },
+      {
+       "enonce": "Un point M est à 6,0 mm de la frange centrale. La frange en M est-elle brillante ou sombre ?",
+       "corrige": [
+        "$\\delta = \\dfrac{ax}{D} = \\dfrac{0{,}50 \\times 10^{-3} \\times 6{,}0 \\times 10^{-3}}{2{,}0} = 1{,}5 \\times 10^{-6}$ m.",
+        "$\\dfrac{\\delta}{\\lambda} = 2{,}5$. La différence de marche est un nombre impair de demi-longueurs d’onde.",
+        "Les ondes arrivent en opposition de phase : la frange est sombre."
+       ]
+      },
+      {
+       "enonce": "On plonge tout le montage dans l’eau, d’indice 1,33. Que devient l’interfrange ?",
+       "corrige": [
+        "La longueur d’onde est divisée par l’indice : $i' = \\dfrac{i}{n}$.",
+        "$i' = \\dfrac{2{,}4}{1{,}33} \\approx 1{,}8$ mm. Les franges se resserrent."
+       ]
+      },
+      {
+       "enonce": "Dans l’air, on place devant une fente une lame mince d’indice 1,50 et d’épaisseur 10 µm. De combien se déplace la frange centrale, et de quel côté ?",
+       "corrige": [
+        "$x_0 = \\dfrac{(n-1)eD}{a} = \\dfrac{0{,}50 \\times 10 \\times 10^{-6} \\times 2{,}0}{0{,}50 \\times 10^{-3}}$.",
+        "$x_0 = 2{,}0 \\times 10^{-2}$ m, soit 2,0 cm.",
+        "La frange centrale se déplace du côté de la fente couverte par la lame."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un coup franc au stade de Sikasso",
+     "enonce": "Une joueuse frappe un ballon posé au sol avec une vitesse $v_0 = 20{,}0$ m/s faisant un angle de 45° avec l’horizontale. Le ballon a une masse de 0,43 kg. On néglige l’air et on prend $g = 9{,}8$ m/s². Données fictives.",
+     "questions": [
+      {
+       "enonce": "Établis les équations horaires du mouvement puis l’équation de la trajectoire.",
+       "corrige": [
+        "La seule force est le poids. D’après la deuxième loi de Newton, $m\\vec{a} = m\\vec{g}$, donc $a_x = 0$ et $a_y = -g$.",
+        "En intégrant : $v_x = v_0\\cos 45°$ et $v_y = -gt + v_0\\sin 45°$.",
+        "Puis $x = v_0 t\\cos 45°$ et $y = -\\dfrac{1}{2}gt^2 + v_0 t\\sin 45°$.",
+        "On tire $t = \\dfrac{x}{v_0\\cos 45°}$ et on remplace : $y = -\\dfrac{g x^2}{2v_0^2\\cos^2 45°} + x\\tan 45°$.",
+        "Numériquement : $y = -0{,}0245\\,x^2 + x$."
+       ]
+      },
+      {
+       "enonce": "Calcule la hauteur maximale, la durée du vol et la portée.",
+       "corrige": [
+        "Au sommet $v_y = 0$, d’où $H = \\dfrac{(v_0\\sin 45°)^2}{2g} \\approx 10{,}2$ m.",
+        "Retour au sol : $y = 0$ avec $t > 0$, d’où $t = \\dfrac{2v_0\\sin 45°}{g} \\approx 2{,}89$ s.",
+        "Portée : $d = \\dfrac{v_0^2\\sin 90°}{g} \\approx 40{,}8$ m."
+       ]
+      },
+      {
+       "enonce": "Le but est à 30 m et sa barre transversale à 2,4 m de haut. Le ballon entre-t-il dans le but ?",
+       "corrige": [
+        "$y(30) = -0{,}0245 \\times 900 + 30$, soit environ 7,95 m.",
+        "7,95 m est plus haut que 2,4 m : le ballon passe au-dessus de la barre."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie cinétique au départ et au sommet. Explique la différence avec l’énergie potentielle.",
+       "corrige": [
+        "Au départ : $E_c = \\dfrac{1}{2} \\times 0{,}43 \\times 20{,}0^2 = 86$ J.",
+        "Au sommet, la vitesse vaut $v_0\\cos 45° \\approx 14{,}1$ m/s, donc $E_c = 43$ J.",
+        "L’énergie potentielle au sommet vaut $mgH = 43$ J. On a bien $43 + 43 = 86$ J : sans frottement, l’énergie mécanique se conserve."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-physique-induction-datation",
+   "titre": "Induction, bobine et datation au carbone 14",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La tige sur des rails",
+     "enonce": "Deux rails horizontaux distants de 0,20 m sont reliés par une résistance de 0,50 Ω. Une tige conductrice glisse sur les rails, perpendiculairement à eux, sans frottement. Le champ magnétique, vertical et uniforme, vaut 0,50 T. La résistance des rails et de la tige est négligeable.",
+     "questions": [
+      {
+       "enonce": "La tige avance à 4,0 m/s. Calcule la force électromotrice induite et l’intensité du courant.",
+       "corrige": [
+        "Pendant $dt$, la surface du circuit augmente de $\\ell v\\,dt$, donc la variation de flux a pour valeur $B\\ell v\\,dt$.",
+        "$|e| = B\\ell v = 0{,}50 \\times 0{,}20 \\times 4{,}0 = 0{,}40$ V.",
+        "$i = \\dfrac{|e|}{R} = 0{,}80$ A."
+       ]
+      },
+      {
+       "enonce": "Donne la valeur et le sens de la force de Laplace sur la tige. Justifie le sens avec la loi de Lenz.",
+       "corrige": [
+        "$F = Bi\\ell = 0{,}50 \\times 0{,}80 \\times 0{,}20 = 0{,}080$ N.",
+        "D’après la loi de Lenz, le courant induit s’oppose à la cause qui le produit, ici le déplacement de la tige.",
+        "La force est donc opposée à la vitesse : elle freine la tige."
+       ]
+      },
+      {
+       "enonce": "La tige, de masse 50 g, est maintenant tirée par une force constante de 0,10 N à partir du repos. Établis l’équation différentielle de la vitesse, puis calcule la vitesse limite.",
+       "corrige": [
+        "La deuxième loi de Newton donne $m\\dfrac{dv}{dt} = F_0 - \\dfrac{B^2\\ell^2}{R}v$.",
+        "À la vitesse limite, $\\dfrac{dv}{dt} = 0$, donc $v_{\\ell} = \\dfrac{F_0 R}{B^2\\ell^2}$.",
+        "$v_{\\ell} = \\dfrac{0{,}10 \\times 0{,}50}{0{,}010} = 5{,}0$ m/s."
+       ]
+      },
+      {
+       "enonce": "Calcule la constante de temps du mouvement.",
+       "corrige": [
+        "L’équation s’écrit $\\tau\\dfrac{dv}{dt} + v = v_{\\ell}$ avec $\\tau = \\dfrac{mR}{B^2\\ell^2}$.",
+        "$\\tau = \\dfrac{0{,}050 \\times 0{,}50}{0{,}010} = 2{,}5$ s."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une bobine qui s’oppose au courant",
+     "enonce": "Un générateur de force électromotrice $E = 12{,}0$ V alimente une bobine d’inductance $L = 0{,}20$ H. La résistance totale du circuit est $R = 40$ Ω. On ferme l’interrupteur à $t = 0$.",
+     "questions": [
+      {
+       "enonce": "Établis l’équation différentielle de l’intensité et donne sa solution.",
+       "corrige": [
+        "La loi des tensions donne $E = Ri + L\\dfrac{di}{dt}$.",
+        "Avec $i(0) = 0$, la solution est $i(t) = \\dfrac{E}{R}\\left(1 - e^{-t/\\tau}\\right)$, avec $\\tau = \\dfrac{L}{R}$.",
+        "On vérifie que cette expression est nulle à la date 0 et satisfait l’équation."
+       ]
+      },
+      {
+       "enonce": "Calcule l’intensité en régime permanent, la constante de temps et l’intensité à la date égale à la constante de temps.",
+       "corrige": [
+        "$I = \\dfrac{E}{R} = 0{,}30$ A.",
+        "$\\tau = \\dfrac{0{,}20}{40} = 5{,}0 \\times 10^{-3}$ s, soit 5,0 ms.",
+        "$i(\\tau) = 0{,}30 \\times (1 - e^{-1}) \\approx 0{,}19$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie emmagasinée dans la bobine en régime permanent. Que devient-elle à l’ouverture du circuit ?",
+       "corrige": [
+        "$W = \\dfrac{1}{2}LI^2 = 0{,}5 \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}$ J.",
+        "La bobine s’oppose à la coupure brusque du courant : une tension élevée apparaît et l’énergie est libérée, souvent sous forme d’étincelle à l’interrupteur."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : dater un foyer ancien",
+     "enonce": "Sur un site de fouilles près de Djenné, on trouve du charbon de bois (situation et données fictives). Son activité due au carbone 14 vaut 70 % de celle d’un bois récent de même masse. La demi-vie du carbone 14 est de 5 730 ans. Une année compte $3{,}156 \\times 10^7$ s.",
+     "questions": [
+      {
+       "enonce": "Le carbone 14, de numéro atomique 6, se désintègre en émettant un électron. Écris l’équation et cite les lois utilisées.",
+       "corrige": [
+        "On applique les lois de Soddy : conservation du nombre de nucléons et de la charge.",
+        "$^{14}_{6}\\text{C} \\to {}^{14}_{7}\\text{N} + {}^{0}_{-1}e$, avec en plus une particule neutre très légère, l’antineutrino."
+       ]
+      },
+      {
+       "enonce": "Explique pourquoi l’activité d’un morceau de bois diminue après la mort de l’arbre.",
+       "corrige": [
+        "Vivant, l’arbre échange du carbone avec l’air : la proportion de carbone 14 y reste à peu près constante.",
+        "Après sa mort, il n’en reçoit plus. Les noyaux de carbone 14 se désintègrent sans être remplacés, donc l’activité décroît."
+       ]
+      },
+      {
+       "enonce": "Calcule l’âge du charbon.",
+       "corrige": [
+        "$A(t) = A_0 e^{-\\lambda t}$ avec $\\lambda = \\dfrac{\\ln 2}{T}$.",
+        "$\\dfrac{A}{A_0} = 0{,}70$, donc $t = \\dfrac{T}{\\ln 2}\\ln\\dfrac{1}{0{,}70}$.",
+        "$t \\approx 2{,}9 \\times 10^3$ ans."
+       ]
+      },
+      {
+       "enonce": "L’échantillon a une activité de 5,0 Bq. Combien de noyaux de carbone 14 contient-il ?",
+       "corrige": [
+        "$\\lambda = \\dfrac{\\ln 2}{5\\,730 \\times 3{,}156 \\times 10^7} \\approx 3{,}83 \\times 10^{-12}\\ \\text{s}^{-1}$.",
+        "$N = \\dfrac{A}{\\lambda} \\approx 1{,}3 \\times 10^{12}$ noyaux."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-physique-oscillations-gaz",
+   "titre": "Oscillateurs, gaz parfait et circuit RLC",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Deux oscillateurs",
+     "enonce": "Un condensateur de capacité $C = 10$ µF, chargé sous 6,0 V, est relié à une bobine idéale d’inductance $L = 0{,}10$ H. D’autre part, un solide de masse 0,20 kg attaché à un ressort de raideur 20 N/m oscille sans frottement sur un plan horizontal avec une amplitude de 5,0 cm.",
+     "questions": [
+      {
+       "enonce": "Pour le circuit, établis l’équation différentielle de la charge et calcule la période et la fréquence propres.",
+       "corrige": [
+        "La loi des tensions donne $\\dfrac{q}{C} + L\\dfrac{di}{dt} = 0$ avec $i = \\dfrac{dq}{dt}$, donc $\\ddot{q} + \\dfrac{1}{LC}q = 0$.",
+        "$T_0 = 2\\pi\\sqrt{LC} = 6{,}28 \\times 10^{-3}$ s.",
+        "$f_0 = \\dfrac{1}{T_0} = 159$ Hz."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie du circuit et l’intensité maximale.",
+       "corrige": [
+        "$E = \\dfrac{1}{2}CU^2 = 1{,}8 \\times 10^{-4}$ J.",
+        "$I_m = Q_m\\omega_0$ avec $Q_m = CU = 60$ µC et $\\omega_0 = 1\\,000$ rad/s.",
+        "$I_m = 0{,}060$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule la période, l’énergie mécanique et la vitesse maximale du solide. Quelle grandeur électrique joue le rôle de la masse ?",
+       "corrige": [
+        "$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 0{,}628$ s.",
+        "$E_m = \\dfrac{1}{2}kX_m^2 = 0{,}025$ J.",
+        "$\\omega_0 = 10$ rad/s, donc $v_{max} = X_m\\omega_0 = 0{,}50$ m/s.",
+        "L’inductance L joue le rôle de la masse, et l’inverse de la capacité joue le rôle de la raideur."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un cycle de gaz parfait",
+     "enonce": "Une quantité $n = 0{,}50$ mol de gaz parfait monoatomique est d’abord dans l’état A : pression $1{,}0 \\times 10^5$ Pa et température 300 K. Il subit : AB, chauffage à volume constant jusqu’à 600 K ; BC, détente isotherme réversible jusqu’à la pression de départ ; CA, refroidissement à pression constante jusqu’à l’état A. On donne $R = 8{,}314$ J/(mol.K).",
+     "questions": [
+      {
+       "enonce": "Calcule le volume en A, la pression en B et le volume en C.",
+       "corrige": [
+        "$V_A = \\dfrac{nRT_A}{p_A} = 1{,}25 \\times 10^{-2}\\ \\text{m}^3$, soit 12,5 L.",
+        "À volume constant, la pression est proportionnelle à la température : la pression en B est de $2{,}0 \\times 10^5$ Pa.",
+        "À 600 K et à la pression de départ, le volume double : $V_C = 24{,}9$ L."
+       ]
+      },
+      {
+       "enonce": "Calcule le travail et la chaleur reçus au cours de chaque transformation.",
+       "corrige": [
+        "AB : $W = 0$ et $Q = nC_V\\Delta T$ avec $C_V = \\dfrac{3}{2}R$, soit $Q = 1{,}87 \\times 10^3$ J.",
+        "BC : $T$ constante, donc $\\Delta U = 0$. $W = -nRT\\ln 2 = -1{,}73 \\times 10^3$ J et $Q = +1{,}73 \\times 10^3$ J.",
+        "CA : $W = -p\\Delta V = +1{,}25 \\times 10^3$ J et $Q = nC_p\\Delta T = -3{,}12 \\times 10^3$ J, avec $C_p = \\dfrac{5}{2}R$."
+       ]
+      },
+      {
+       "enonce": "Calcule le travail total sur le cycle. Le gaz est-il moteur ? Calcule le rendement, c’est-à-dire le travail fourni divisé par la chaleur reçue.",
+       "corrige": [
+        "$W = 0 - 1\\,729 + 1\\,247 = -482$ J.",
+        "Le travail reçu est négatif : le gaz fournit du travail, le cycle est moteur.",
+        "La chaleur reçue vaut $1\\,871 + 1\\,729 = 3\\,600$ J, donc le rendement est $\\dfrac{482}{3\\,600} = 0{,}134$, soit 13,4 %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : accorder un circuit RLC",
+     "enonce": "On alimente un circuit série formé de $R = 50$ Ω, $L = 0{,}20$ H et $C = 20$ µF avec une tension sinusoïdale de valeur efficace 12 V et de fréquence réglable.",
+     "questions": [
+      {
+       "enonce": "Calcule la fréquence de résonance et l’intensité efficace à la résonance.",
+       "corrige": [
+        "$f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}} = 79{,}6$ Hz.",
+        "À la résonance $Z = R$, donc $I_0 = \\dfrac{U}{R} = 0{,}24$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule le facteur de qualité, la bande passante et la tension efficace aux bornes du condensateur à la résonance.",
+       "corrige": [
+        "$Q = \\dfrac{L\\omega_0}{R} = 2{,}0$ avec $\\omega_0 = 500$ rad/s.",
+        "$\\Delta f = \\dfrac{f_0}{Q} = 39{,}8$ Hz.",
+        "$U_C = \\dfrac{I_0}{C\\omega_0} = 24$ V, soit deux fois la tension d’alimentation : c’est la surtension."
+       ]
+      },
+      {
+       "enonce": "À 100 Hz, calcule l’impédance, l’intensité efficace et le déphasage entre la tension et l’intensité.",
+       "corrige": [
+        "$L\\omega = 126$ Ω et $\\dfrac{1}{C\\omega} = 79{,}6$ Ω.",
+        "$Z = \\sqrt{R^2 + \\left(L\\omega - \\dfrac{1}{C\\omega}\\right)^2} = 68{,}0$ Ω.",
+        "$I = \\dfrac{12}{68{,}0} = 0{,}176$ A.",
+        "$\\tan\\varphi = \\dfrac{L\\omega - 1/(C\\omega)}{R}$ donne $\\varphi \\approx 43°$ : la tension est en avance sur l’intensité."
+       ]
+      },
+      {
+       "enonce": "Calcule la puissance moyenne consommée à 100 Hz et compare-la à celle de la résonance.",
+       "corrige": [
+        "$P = RI^2 = 50 \\times 0{,}176^2 \\approx 1{,}6$ W.",
+        "À la résonance, $P_0 = RI_0^2 = 2{,}9$ W.",
+        "La puissance est maximale à la résonance."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-physique-atome-reseau-noyau",
+   "titre": "De l’atome d’hydrogène à l’énergie des noyaux",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Une raie de l’hydrogène",
+     "enonce": "Les niveaux de l’atome d’hydrogène sont $E_n = -\\dfrac{13{,}6}{n^2}$ eV. On donne $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^8$ m/s ; $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J.",
+     "questions": [
+      {
+       "enonce": "Calcule l’énergie et la longueur d’onde du photon émis lors de la transition du niveau 3 au niveau 2.",
+       "corrige": [
+        "$E_3 = -1{,}51$ eV et $E_2 = -3{,}40$ eV, donc $\\Delta E = 1{,}89$ eV.",
+        "$\\lambda = \\dfrac{hc}{\\Delta E} = 6{,}58 \\times 10^{-7}$ m, soit 658 nm : une radiation rouge."
+       ]
+      },
+      {
+       "enonce": "Quelle énergie minimale faut-il pour ioniser un atome déjà au niveau 2 ?",
+       "corrige": [
+        "Ioniser, c’est amener l’électron à $E = 0$. Il faut $0 - E_2 = 3{,}40$ eV."
+       ]
+      },
+      {
+       "enonce": "Cette radiation rouge traverse une fente de largeur 0,10 mm. Calcule la largeur de la tache centrale sur un écran à 2,0 m.",
+       "corrige": [
+        "La diffraction donne $\\ell = \\dfrac{2\\lambda D}{a}$.",
+        "$\\ell = \\dfrac{2 \\times 658 \\times 10^{-9} \\times 2{,}0}{1{,}0 \\times 10^{-4}} \\approx 2{,}6 \\times 10^{-2}$ m, soit 2,6 cm."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Produire et transporter l’électricité",
+     "enonce": "Une bobine de 200 spires, chacune de 50 cm², tourne à 50 tours par seconde dans un champ magnétique uniforme de 0,10 T.",
+     "questions": [
+      {
+       "enonce": "Exprime la force électromotrice induite et calcule ses valeurs maximale et efficace.",
+       "corrige": [
+        "Le flux total est $NBS\\cos\\omega t$, donc $e = -\\dfrac{d\\Phi}{dt} = NBS\\omega\\sin\\omega t$.",
+        "$\\omega = 2\\pi \\times 50 = 314$ rad/s.",
+        "$E_m = 200 \\times 0{,}10 \\times 50 \\times 10^{-4} \\times 314 = 31{,}4$ V et $E = \\dfrac{E_m}{\\sqrt{2}} = 22{,}2$ V."
+       ]
+      },
+      {
+       "enonce": "Un transformateur idéal, de primaire 100 spires, doit donner 220 V à partir de cette tension. Combien de spires au secondaire ?",
+       "corrige": [
+        "$\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$, donc $N_2 = 100 \\times \\dfrac{220}{22{,}2}$.",
+        "$N_2 \\approx 990$ spires."
+       ]
+      },
+      {
+       "enonce": "Une ligne de résistance 2,0 Ω transporte 10 kW. Compare les pertes sous 220 V et sous 15 kV (facteur de puissance égal à 1).",
+       "corrige": [
+        "Sous 220 V : $I = \\dfrac{10\\,000}{220} = 45{,}5$ A et les pertes valent $rI^2 \\approx 4{,}1 \\times 10^3$ W.",
+        "Sous 15 kV : $I = 0{,}667$ A et les pertes valent environ 0,89 W.",
+        "La haute tension réduit énormément les pertes, d’où l’intérêt des transformateurs."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une charrette sur la tôle ondulée",
+     "enonce": "Sur une piste en tôle ondulée, les bosses sont espacées de 0,80 m. La caisse d’une petite remorque, de masse 200 kg, repose sur des ressorts de raideur équivalente $8{,}0 \\times 10^3$ N/m (données fictives).",
+     "questions": [
+      {
+       "enonce": "Calcule la fréquence propre de la caisse.",
+       "corrige": [
+        "$f_0 = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}} = \\dfrac{1}{2\\pi}\\sqrt{40} = 1{,}01$ Hz."
+       ]
+      },
+      {
+       "enonce": "À quelle vitesse la caisse secoue-t-elle le plus ? Nomme le phénomène et dis comment le limiter.",
+       "corrige": [
+        "La piste excite la caisse à la fréquence $f = \\dfrac{v}{d}$.",
+        "La résonance a lieu pour $f = f_0$, soit $v = f_0 d \\approx 0{,}81$ m/s, environ 2,9 km/h.",
+        "Des amortisseurs diminuent l’amplitude à la résonance."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : fission et fusion",
+     "enonce": "On étudie la réaction $^{235}_{92}\\text{U} + {}^1_0n \\to {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^1_0n$. Masses en unité u : uranium 235,0439 ; baryum 140,9144 ; krypton 91,9262 ; neutron 1,0087. On donne $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ ; $1\\ \\text{MeV} = 1{,}6 \\times 10^{-13}$ J ; nombre d’Avogadro $6{,}02 \\times 10^{23}\\ \\text{mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "Vérifie les lois de Soddy puis calcule l’énergie libérée par une fission.",
+       "corrige": [
+        "Nucléons : $235 + 1 = 141 + 92 + 3 = 236$. Charges : $92 = 56 + 36$.",
+        "$\\Delta m = 236{,}0526 - 235{,}8667 = 0{,}1859$ u.",
+        "$Q = \\Delta m \\times 931{,}5 \\approx 173$ MeV."
+       ]
+      },
+      {
+       "enonce": "Quelle énergie libère la fission de 1,0 kg d’uranium 235 (masse molaire 235 g/mol) ?",
+       "corrige": [
+        "$N = \\dfrac{1\\,000}{235} \\times 6{,}02 \\times 10^{23} = 2{,}56 \\times 10^{24}$ noyaux.",
+        "$E = N \\times 173 \\times 1{,}6 \\times 10^{-13} \\approx 7{,}1 \\times 10^{13}$ J."
+       ]
+      },
+      {
+       "enonce": "Une centrale fournit 1 000 MW électriques avec un rendement de 33 %. Quelle masse d’uranium 235 consomme-t-elle par jour ?",
+       "corrige": [
+        "Énergie électrique par jour : $1{,}0 \\times 10^9 \\times 86\\,400 = 8{,}64 \\times 10^{13}$ J.",
+        "Énergie nucléaire nécessaire : $\\dfrac{8{,}64 \\times 10^{13}}{0{,}33} = 2{,}62 \\times 10^{14}$ J.",
+        "Masse : $\\dfrac{2{,}62 \\times 10^{14}}{7{,}1 \\times 10^{13}} \\approx 3{,}7$ kg."
+       ]
+      },
+      {
+       "enonce": "La fusion d’un deutérium (2,01410 u) et d’un tritium (3,01605 u) donne un hélium 4 (4,00260 u) et un neutron (1,00866 u). Calcule l’énergie libérée et compare, par nucléon, avec la fission.",
+       "corrige": [
+        "$^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0n$.",
+        "$\\Delta m = 0{,}01889$ u, donc $Q \\approx 17{,}6$ MeV.",
+        "Par nucléon : $\\dfrac{17{,}6}{5} \\approx 3{,}5$ MeV pour la fusion et $\\dfrac{173}{236} \\approx 0{,}73$ MeV pour la fission.",
+        "À masse égale de combustible, la fusion libère donc plus d’énergie."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

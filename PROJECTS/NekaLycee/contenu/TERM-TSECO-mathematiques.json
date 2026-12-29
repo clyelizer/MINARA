@@ -4396,6 +4396,445 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-sujet-3",
+   "titre": "Matrices, placements et coût de production",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Deux prix à retrouver",
+     "enonce": "Données fictives. Au marché de Kayes, 3 kg d’oignons et 2 kg de tomates coûtent 12 000 F. Une autre commande, de 5 kg d’oignons et 4 kg de tomates, coûte 22 000 F. On note $x$ le prix du kilo d’oignons et $y$ celui du kilo de tomates.",
+     "questions": [
+      {
+       "enonce": "Écris le problème sous la forme $AX = B$ avec des matrices.",
+       "corrige": [
+        "On a $3x + 2y = 12\\,000$ et $5x + 4y = 22\\,000$.",
+        "$A = \\begin{pmatrix} 3 & 2 \\\\ 5 & 4 \\end{pmatrix}$, $X = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$, $B = \\begin{pmatrix} 12\\,000 \\\\ 22\\,000 \\end{pmatrix}$."
+       ]
+      },
+      {
+       "enonce": "Calcule $\\det A$ puis $A^{-1}$.",
+       "corrige": [
+        "$\\det A = 3 \\times 4 - 2 \\times 5 = 2 \\ne 0$ : $A$ est inversible.",
+        "$A^{-1} = \\dfrac12 \\begin{pmatrix} 4 & -2 \\\\ -5 & 3 \\end{pmatrix}$."
+       ]
+      },
+      {
+       "enonce": "Trouve les deux prix.",
+       "corrige": [
+        "$X = A^{-1}B$.",
+        "$x = \\dfrac{4 \\times 12\\,000 - 2 \\times 22\\,000}{2} = 2\\,000$.",
+        "$y = \\dfrac{-5 \\times 12\\,000 + 3 \\times 22\\,000}{2} = 3\\,000$.",
+        "Les oignons coûtent 2 000 F le kilo et les tomates 3 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Deux façons de placer",
+     "enonce": "Données fictives. Une association place 500 000 F au taux annuel de 8 %.",
+     "questions": [
+      {
+       "enonce": "Quelle est la valeur acquise après 3 ans à intérêts simples ?",
+       "corrige": [
+        "$C_3 = 500\\,000 \\times (1 + 3 \\times 0{,}08) = 620\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Quelle est la valeur acquise après 3 ans à intérêts composés ? Compare.",
+       "corrige": [
+        "$C_3 = 500\\,000 \\times 1{,}08^3 = 629\\,856$ F.",
+        "Les intérêts composés rapportent 9 856 F de plus."
+       ]
+      },
+      {
+       "enonce": "À intérêts composés, au bout de combien d’années entières le capital a-t-il plus que doublé ?",
+       "corrige": [
+        "$1{,}08^n > 2 \\iff n > \\dfrac{\\ln 2}{\\ln 1{,}08} \\approx 9{,}01$.",
+        "Il faut 10 ans."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : du coût marginal au bénéfice",
+     "enonce": "Données fictives. Un atelier fabrique $x$ centaines de sandales, avec $x \\ge 0$. Son coût marginal, en milliers de F, est donné ci-dessous. Les coûts fixes, à production nulle, sont de 36 milliers de F. Chaque centaine de sandales est vendue 29 milliers de F.",
+     "questions": [
+      {
+       "enonce": "Détermine le coût total $C(x)$.",
+       "corrige": [
+        "$C$ est la primitive de $C_m$ qui vaut 36 en 0.",
+        "$C(x) = \\dfrac{x^3}{3} - 4x^2 + 20x + 36$."
+       ]
+      },
+      {
+       "enonce": "Montre que $C$ est croissante.",
+       "corrige": [
+        "$C'(x) = x^2 - 8x + 20 = (x-4)^2 + 4 > 0$.",
+        "Donc $C$ est strictement croissante."
+       ]
+      },
+      {
+       "enonce": "Étudie la convexité de $C$ et le point d’inflexion.",
+       "corrige": [
+        "$C''(x) = 2x - 8$.",
+        "$C$ est concave sur $[0 ; 4]$ et convexe sur $[4 ; +\\infty[$.",
+        "Point d’inflexion à $x = 4$ : le coût marginal y est le plus petit, égal à 4."
+       ]
+      },
+      {
+       "enonce": "On note $P(x) = 29x - C(x)$ le bénéfice. Calcule $P'(x)$ et factorise.",
+       "corrige": [
+        "$P'(x) = 29 - C'(x) = -x^2 + 8x + 9$.",
+        "$P'(x) = -(x-9)(x+1)$."
+       ]
+      },
+      {
+       "enonce": "Quelle production donne le plus grand bénéfice ?",
+       "corrige": [
+        "Pour $x \\ge 0$, $x + 1 > 0$ : $P'$ est positif avant 9 et négatif après.",
+        "Le maximum est à $x = 9$, soit 900 sandales.",
+        "$P(9) = 261 - 135 = 126$ : le bénéfice est de 126 000 F."
+       ]
+      }
+     ],
+     "formule": "C_m(x) = x^2 - 8x + 20"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-sujet-4",
+   "titre": "Proportions, épargne et bénéfice avec ln",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Au marché",
+     "enonce": "Données fictives. Un commerçant de Koutiala vend un pagne 25 000 F. Il augmente son prix de 20 %, puis fait une remise de 15 % sur le nouveau prix.",
+     "questions": [
+      {
+       "enonce": "Quel est le prix après l’augmentation ?",
+       "corrige": [
+        "$25\\,000 \\times 1{,}20 = 30\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Quel est le prix final ?",
+       "corrige": [
+        "$30\\,000 \\times 0{,}85 = 25\\,500$ F."
+       ]
+      },
+      {
+       "enonce": "Quel est le pourcentage global d’évolution ?",
+       "corrige": [
+        "Le coefficient global est $1{,}20 \\times 0{,}85 = 1{,}02$.",
+        "Le prix a augmenté de 2 % en tout."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un chantier",
+     "enonce": "Données fictives. 6 ouvriers travaillant 8 heures par jour construisent 240 m de clôture en 10 jours. Tous travaillent au même rythme.",
+     "questions": [
+      {
+       "enonce": "En combien de jours 9 ouvriers travaillant 6 heures par jour construiront-ils 324 m ?",
+       "corrige": [
+        "Longueur par ouvrier et par heure : $\\dfrac{240}{6 \\times 8 \\times 10} = 0{,}5$ m.",
+        "Chaque jour, l’équipe fait $9 \\times 6 \\times 0{,}5 = 27$ m.",
+        "Il faut $\\dfrac{324}{27} = 12$ jours."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une épargne régulière",
+     "enonce": "Données fictives. Aminata met de côté 25 000 F le premier mois, puis chaque mois 5 000 F de plus que le mois précédent. On note $u_1 = 25\\,000$ et $u_n$ la somme mise de côté le mois $n$.",
+     "questions": [
+      {
+       "enonce": "Justifie la nature de la suite et calcule $u_{12}$.",
+       "corrige": [
+        "$u_{n+1} = u_n + 5\\,000$ : la suite est arithmétique de raison 5 000.",
+        "$u_{12} = u_1 + 11 \\times 5\\,000 = 80\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Quelle somme a-t-elle épargnée en 12 mois ?",
+       "corrige": [
+        "$S = 12 \\times \\dfrac{25\\,000 + 80\\,000}{2} = 630\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Au bout de combien de mois le total épargné atteint-il 1 000 000 F ?",
+       "corrige": [
+        "On note $S_n$ le total des $n$ premiers mois.",
+        "$S_n = n \\times \\dfrac{50\\,000 + 5\\,000(n-1)}{2} = 2\\,500n^2 + 22\\,500n$.",
+        "$S_n \\ge 1\\,000\\,000 \\iff n^2 + 9n - 400 \\ge 0$.",
+        "$\\Delta = 81 + 1\\,600 = 1\\,681 = 41^2$, la racine positive est $16$.",
+        "Elle atteint exactement 1 000 000 F au bout de 16 mois."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un bénéfice avec le logarithme",
+     "enonce": "Données fictives. Le bénéfice d’un atelier, en milliers de F, pour $x$ dizaines d’articles, avec $x \\ge 1$, est donné ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule $f(1)$ et la limite de $f$ en $+\\infty$.",
+       "corrige": [
+        "$f(1) = 10 \\times 0 - 2 + 4 = 2$.",
+        "$f(x) = x\\left(10\\dfrac{\\ln x}{x} - 2 + \\dfrac4x\\right)$. La parenthèse tend vers $-2$, donc $f(x) \\to -\\infty$."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $f$ sur $[1 ; +\\infty[$.",
+       "corrige": [
+        "$f'(x) = \\dfrac{10}{x} - 2 = \\dfrac{2(5-x)}{x}$.",
+        "$f$ croît sur $[1 ; 5]$ et décroît sur $[5 ; +\\infty[$."
+       ]
+      },
+      {
+       "enonce": "Quel est le bénéfice maximal et pour quelle production ?",
+       "corrige": [
+        "Le maximum est $f(5) = 10\\ln 5 - 6 \\approx 10{,}09$.",
+        "Pour 50 articles, le bénéfice est d’environ 10 090 F."
+       ]
+      },
+      {
+       "enonce": "Montre que $f(x) = 0$ a une solution unique sur $[5 ; +\\infty[$, située entre 15 et 16.",
+       "corrige": [
+        "$f$ est continue et strictement décroissante sur cet intervalle, de $f(5) > 0$ vers $-\\infty$.",
+        "$f(15) = 10\\ln 15 - 26 \\approx 1{,}08 > 0$ et $f(16) = 10\\ln 16 - 28 \\approx -0{,}27 < 0$.",
+        "La solution est bien entre 15 et 16."
+       ]
+      }
+     ],
+     "formule": "f(x) = 10\\ln x - 2x + 4"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-sujet-5",
+   "titre": "Pivot de Gauss, versements et fonction rationnelle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Trois céréales",
+     "enonce": "Données fictives. On note $x$, $y$ et $z$ les prix en F d’un sac de riz, d’un sac de mil et d’un sac de maïs. Trois commandes donnent : $2x + y + z = 83\\,000$ ; $x + 3y + z = 94\\,000$ ; $x + y + 2z = 73\\,000$.",
+     "questions": [
+      {
+       "enonce": "Par la méthode du pivot, élimine $x$ de la première et de la troisième équation, en prenant la deuxième comme pivot.",
+       "corrige": [
+        "On note $L_1, L_2, L_3$ les équations.",
+        "$L_1 - 2L_2$ : $-5y - z = -105\\,000$, soit $5y + z = 105\\,000$.",
+        "$L_3 - L_2$ : $-2y + z = -21\\,000$."
+       ]
+      },
+      {
+       "enonce": "Trouve $y$ puis $z$.",
+       "corrige": [
+        "En soustrayant les deux équations obtenues : $7y = 126\\,000$, donc $y = 18\\,000$.",
+        "$z = 105\\,000 - 5 \\times 18\\,000 = 15\\,000$."
+       ]
+      },
+      {
+       "enonce": "Donne les trois prix et vérifie.",
+       "corrige": [
+        "$x = 94\\,000 - 3 \\times 18\\,000 - 15\\,000 = 25\\,000$.",
+        "Vérification avec $L_1$ : $50\\,000 + 18\\,000 + 15\\,000 = 83\\,000$.",
+        "Le riz coûte 25 000 F, le mil 18 000 F et le maïs 15 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une épargne qui grandit",
+     "enonce": "Données fictives. Une coopérative a 200 000 F sur un compte à 10 % par an. À la fin de chaque année, après les intérêts, elle ajoute 50 000 F. On note $u_n$ le solde après $n$ années.",
+     "questions": [
+      {
+       "enonce": "Écris la relation entre $u_{n+1}$ et $u_n$, puis calcule $u_1$ et $u_2$.",
+       "corrige": [
+        "$u_{n+1} = 1{,}1\\,u_n + 50\\,000$.",
+        "$u_1 = 270\\,000$ F et $u_2 = 347\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "On pose $v_n = u_n + 500\\,000$. Montre que $(v_n)$ est géométrique et exprime $u_n$.",
+       "corrige": [
+        "$v_{n+1} = 1{,}1u_n + 550\\,000 = 1{,}1(u_n + 500\\,000) = 1{,}1\\,v_n$.",
+        "$v_0 = 700\\,000$, donc $u_n = 700\\,000 \\times 1{,}1^n - 500\\,000$."
+       ]
+      },
+      {
+       "enonce": "Au bout de combien d’années le solde dépasse-t-il 800 000 F ?",
+       "corrige": [
+        "$700\\,000 \\times 1{,}1^n > 1\\,300\\,000 \\iff 1{,}1^n > \\dfrac{13}{7}$.",
+        "$n > \\dfrac{\\ln(13/7)}{\\ln 1{,}1} \\approx 6{,}49$.",
+        "Il faut 7 ans."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : étude d’une fraction rationnelle",
+     "enonce": "La fonction $f$ est définie sur $]1 ; +\\infty[$ par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Montre que $f(x) = x - 2 + \\dfrac{4}{x-1}$.",
+       "corrige": [
+        "$(x-2)(x-1) + 4 = x^2 - 3x + 6$, ce qui donne l’égalité."
+       ]
+      },
+      {
+       "enonce": "Détermine les limites aux bornes et les asymptotes.",
+       "corrige": [
+        "En $1^+$, $f(x) \\to +\\infty$ : la droite $x = 1$ est asymptote.",
+        "En $+\\infty$, $f(x) \\to +\\infty$ et $f(x) - (x - 2) \\to 0$ : $y = x - 2$ est asymptote oblique."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x) = 1 - \\dfrac{4}{(x-1)^2} = \\dfrac{(x-3)(x+1)}{(x-1)^2}$.",
+        "$f$ décroît sur $]1 ; 3]$ et croît sur $[3 ; +\\infty[$. Minimum : $f(3) = 3$."
+       ]
+      },
+      {
+       "enonce": "Calcule $f''(x)$ et étudie la convexité.",
+       "corrige": [
+        "$f''(x) = \\dfrac{8}{(x-1)^3} > 0$ sur $]1 ; +\\infty[$.",
+        "$f$ est convexe."
+       ]
+      },
+      {
+       "enonce": "Écris la tangente au point d’abscisse 2.",
+       "corrige": [
+        "$f(2) = 4$ et $f'(2) = -3$.",
+        "$y = -3(x - 2) + 4$, soit $y = -3x + 10$."
+       ]
+      },
+      {
+       "enonce": "Calcule $\\displaystyle\\int_2^5 f(x)\\,dx$.",
+       "corrige": [
+        "Une primitive est $F(x) = \\dfrac{x^2}{2} - 2x + 4\\ln(x-1)$.",
+        "$F(5) - F(2) = \\left(\\dfrac52 + 4\\ln 4\\right) - (-2) = \\dfrac92 + 4\\ln 4 \\approx 10{,}05$."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{x^2 - 3x + 6}{x - 1}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-sujet-6",
+   "titre": "Partages, matrices et demande exponentielle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Deux partages",
+     "enonce": "Données fictives.",
+     "questions": [
+      {
+       "enonce": "Une prime de 120 000 F est partagée entre trois ouvriers, en parts inversement proportionnelles à leurs jours d’absence : 2, 3 et 6 jours. Calcule les parts.",
+       "corrige": [
+        "Les parts sont proportionnelles à $\\dfrac12$, $\\dfrac13$, $\\dfrac16$, c’est-à-dire à $3$, $2$ et $1$.",
+        "Une part de base vaut $\\dfrac{120\\,000}{6} = 20\\,000$.",
+        "Les parts sont 60 000 F, 40 000 F et 20 000 F."
+       ]
+      },
+      {
+       "enonce": "Un salaire de 270 000 F est partagé entre trois personnes, proportionnellement à leur temps de travail : la première personne a travaillé 10 jours de 8 heures, la deuxième 12 jours de 5 heures, la troisième 8 jours de 5 heures. Calcule les parts.",
+       "corrige": [
+        "Les nombres d’heures sont $80$, $60$ et $40$, de somme $180$.",
+        "Une heure vaut $\\dfrac{270\\,000}{180} = 1\\,500$ F.",
+        "Les parts sont 120 000 F, 90 000 F et 60 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Ventes de deux boutiques",
+     "enonce": "Données fictives. La boutique 1 vend 10 savons et 5 litres d’huile ; la boutique 2 vend 6 savons et 8 litres d’huile. Un savon est vendu 500 F et acheté 400 F. Un litre d’huile est vendu 1 200 F et acheté 900 F.",
+     "questions": [
+      {
+       "enonce": "Calcule la recette de chaque boutique avec un produit de matrices.",
+       "corrige": [
+        "$\\begin{pmatrix} 10 & 5 \\\\ 6 & 8 \\end{pmatrix} \\begin{pmatrix} 500 \\\\ 1\\,200 \\end{pmatrix} = \\begin{pmatrix} 11\\,000 \\\\ 12\\,600 \\end{pmatrix}$.",
+        "La boutique 1 encaisse 11 000 F et la boutique 2 encaisse 12 600 F."
+       ]
+      },
+      {
+       "enonce": "Calcule de même le bénéfice de chaque boutique.",
+       "corrige": [
+        "Le bénéfice par article est $\\begin{pmatrix} 100 \\\\ 300 \\end{pmatrix}$.",
+        "$\\begin{pmatrix} 10 & 5 \\\\ 6 & 8 \\end{pmatrix} \\begin{pmatrix} 100 \\\\ 300 \\end{pmatrix} = \\begin{pmatrix} 2\\,500 \\\\ 3\\,000 \\end{pmatrix}$, en F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Préparer un achat",
+     "enonce": "Données fictives. Les intérêts sont composés.",
+     "questions": [
+      {
+       "enonce": "Quelle somme faut-il placer aujourd’hui à 5 % par an pour avoir 1 000 000 F dans 4 ans ?",
+       "corrige": [
+        "$C_0 = \\dfrac{1\\,000\\,000}{1{,}05^4} \\approx 822\\,702$ F."
+       ]
+      },
+      {
+       "enonce": "Un capital de 400 000 F devient 484 000 F en 2 ans. Quel est le taux annuel ?",
+       "corrige": [
+        "$(1 + i)^2 = \\dfrac{484\\,000}{400\\,000} = 1{,}21$.",
+        "$1 + i = 1{,}1$, donc $i = 10$ %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la demande d’un produit",
+     "enonce": "Données fictives. À un prix de $p$ centaines de F, avec $p \\ge 0$, la demande en sachets est $D(p) = 100e^{-0{,}2p}$. La recette, en centaines de F, est donnée ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule $D(0)$ et montre que la demande diminue quand le prix monte.",
+       "corrige": [
+        "$D(0) = 100$.",
+        "$D'(p) = -20e^{-0{,}2p} < 0$ : $D$ est décroissante."
+       ]
+      },
+      {
+       "enonce": "Pour quel prix la demande est-elle de 50 sachets ?",
+       "corrige": [
+        "$100e^{-0{,}2p} = 50 \\iff -0{,}2p = -\\ln 2$.",
+        "$p = 5\\ln 2 \\approx 3{,}47$, soit environ 347 F."
+       ]
+      },
+      {
+       "enonce": "Calcule $R'(p)$ et trouve le prix qui rend la recette maximale.",
+       "corrige": [
+        "$R'(p) = 100e^{-0{,}2p} - 20p\\,e^{-0{,}2p} = 20(5 - p)e^{-0{,}2p}$.",
+        "$R'$ est positive avant 5 et négative après : le maximum est à $p = 5$, soit 500 F.",
+        "$R(5) = 500e^{-1} \\approx 183{,}94$, soit environ 18 394 F."
+       ]
+      },
+      {
+       "enonce": "Quelle est la limite de $R$ en $+\\infty$ ?",
+       "corrige": [
+        "$R(p) = 100p\\,e^{-0{,}2p} = 500 \\times \\dfrac{0{,}2p}{e^{0{,}2p}} \\to 0$ par croissances comparées."
+       ]
+      },
+      {
+       "enonce": "Calcule la demande moyenne quand le prix varie de 0 à 5.",
+       "corrige": [
+        "$\\dfrac15 \\displaystyle\\int_0^5 D = \\dfrac15 \\left[-500e^{-0{,}2p}\\right]_0^5$.",
+        "$= 100(1 - e^{-1}) \\approx 63{,}21$ sachets."
+       ]
+      }
+     ],
+     "formule": "R(p) = 100\\,p\\,e^{-0{,}2p}"
+    }
+   ]
   }
  ]
 }

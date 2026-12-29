@@ -2817,5 +2817,218 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "11E-S-svt--s-d-digestion-respiration",
+   "titre": "Digestion, absorption et respiration",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "La digestion de l’amidon",
+     "enonce": "Données fictives. On prépare quatre tubes avec de l’empois d’amidon. Tube 1 : avec de l’eau, à 37 °C. Tube 2 : avec de la salive, à 37 °C. Tube 3 : avec de la salive bouillie, à 37 °C. Tube 4 : avec de la salive, à 0 °C. Après 30 minutes, l’eau iodée donne une couleur bleue dans les tubes 1, 3 et 4, mais pas dans le tube 2.",
+     "questions": [
+      {
+       "enonce": "À quoi sert le tube 1 ?",
+       "corrige": [
+        "C’est le témoin : il montre que l’amidon ne disparaît pas tout seul à 37 °C."
+       ]
+      },
+      {
+       "enonce": "Que montre le tube 2 ?",
+       "corrige": [
+        "La coloration bleue a disparu : l’amidon a été transformé en molécules plus petites.",
+        "La salive contient une enzyme qui agit sur l’amidon."
+       ]
+      },
+      {
+       "enonce": "Explique les résultats des tubes 3 et 4.",
+       "corrige": [
+        "Tube 3 : l’ébullition détruit l’enzyme, définitivement.",
+        "Tube 4 : le froid ralentit beaucoup l’action de l’enzyme sans la détruire."
+       ]
+      },
+      {
+       "enonce": "Quelle expérience proposer pour vérifier que le froid n’a pas détruit l’enzyme ?",
+       "corrige": [
+        "Replacer le tube 4 à 37 °C et attendre.",
+        "Si l’eau iodée ne donne plus de couleur bleue, l’amidon a été transformé : l’enzyme était seulement ralentie."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "L’absorption",
+     "enonce": "Les nutriments traversent la paroi de l’intestin grêle.",
+     "questions": [
+      {
+       "enonce": "Nomme les nutriments obtenus à partir de l’amidon, des protéines et des lipides.",
+       "corrige": [
+        "Amidon : glucose. Protéines : acides aminés. Lipides : acides gras et monoglycérides."
+       ]
+      },
+      {
+       "enonce": "Cite trois caractères de l’intestin grêle qui facilitent l’absorption.",
+       "corrige": [
+        "Une très grande surface.",
+        "Une paroi mince.",
+        "Une riche circulation sanguine et lymphatique."
+       ]
+      },
+      {
+       "enonce": "Quelle voie empruntent le glucose et la plupart des graisses ?",
+       "corrige": [
+        "Le glucose passe dans le sang.",
+        "La plupart des graisses passent dans la lymphe, qui rejoint ensuite le sang."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la respiration à l’effort",
+     "enonce": "Données fictives. Au repos, Moussa fait 14 cycles par minute avec un volume courant de 500 mL. En courant, il fait 25 cycles par minute de 600 mL.",
+     "questions": [
+      {
+       "enonce": "Calcule le débit ventilatoire au repos et à l’effort, en litres par minute.",
+       "corrige": [
+        "Repos : $0{,}5 \\times 14 = 7$ L/min.",
+        "Effort : $0{,}6 \\times 25 = 15$ L/min."
+       ]
+      },
+      {
+       "enonce": "Quel volume d’air Moussa renouvelle-t-il en une heure au repos ?",
+       "corrige": [
+        "$7 \\times 60 = 420$ L."
+       ]
+      },
+      {
+       "enonce": "Compare l’air inspiré et l’air expiré pour le dioxygène et le dioxyde de carbone. Comment montrer la différence pour ce dernier ?",
+       "corrige": [
+        "L’air expiré contient moins de dioxygène et plus de dioxyde de carbone.",
+        "L’eau de chaux se trouble rapidement quand on y souffle de l’air expiré."
+       ]
+      },
+      {
+       "enonce": "Explique comment le dioxygène passe des alvéoles au sang.",
+       "corrige": [
+        "Par diffusion : sa pression partielle est plus forte dans l’air des alvéoles que dans le sang qui arrive.",
+        "La paroi est très mince et la surface d’échange très grande.",
+        "L’hémoglobine des globules rouges le fixe et le transporte."
+       ]
+      },
+      {
+       "enonce": "Pourquoi la ventilation augmente-t-elle pendant la course ? Écris le bilan de la respiration cellulaire.",
+       "corrige": [
+        "Les muscles ont besoin de plus d’énergie, donc de plus de dioxygène, et produisent plus de dioxyde de carbone.",
+        "$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\rightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O}$, avec libération d’énergie."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--s-c-rein",
+   "titre": "Le rein et l’équilibre du milieu intérieur",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "L’appareil urinaire",
+     "enonce": "On étudie le trajet de l’urine et la structure du rein.",
+     "questions": [
+      {
+       "enonce": "Définis l’excrétion.",
+       "corrige": [
+        "C’est l’élimination des déchets produits par les cellules et des substances en excès dans le sang."
+       ]
+      },
+      {
+       "enonce": "Indique dans l’ordre les organes traversés par l’urine depuis sa fabrication.",
+       "corrige": [
+        "Rein, uretère, vessie, urètre."
+       ]
+      },
+      {
+       "enonce": "Qu’est-ce qu’un néphron ? Cite les trois étapes de la formation de l’urine.",
+       "corrige": [
+        "C’est l’unité du rein qui fabrique l’urine ; chaque rein en contient environ un million.",
+        "Filtration au glomérule, réabsorption et sécrétion dans le tube."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Comparer le plasma et l’urine",
+     "enonce": "Données fictives, en grammes par litre. Plasma : protéines 75 ; glucose 1 ; urée 0,3. Urine : protéines 0 ; glucose 0 ; urée 20.",
+     "questions": [
+      {
+       "enonce": "Pourquoi ne trouve-t-on pas de protéines dans l’urine ?",
+       "corrige": [
+        "Ce sont de grosses molécules : elles ne passent pas à travers la paroi du glomérule lors de la filtration."
+       ]
+      },
+      {
+       "enonce": "Le glucose est filtré. Pourquoi est-il absent de l’urine ?",
+       "corrige": [
+        "Il est entièrement réabsorbé : il retourne du tube vers le sang."
+       ]
+      },
+      {
+       "enonce": "Calcule par combien l’urée est concentrée. Que peux-tu en conclure ?",
+       "corrige": [
+        "$\\dfrac{20}{0{,}3} \\approx 67$ fois.",
+        "Le rein élimine l’urée en la concentrant, surtout parce que l’eau est très largement réabsorbée."
+       ]
+      },
+      {
+       "enonce": "Chez une personne, on trouve du glucose dans l’urine. Que doit-elle faire ?",
+       "corrige": [
+        "Ce résultat peut être un signe de diabète, mais il ne suffit pas à le dire.",
+        "Elle doit aller dans un centre de santé."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : le bilan d’une journée",
+     "enonce": "Données fictives. En une journée, les deux reins d’une personne filtrent 180 L de plasma et elle élimine $1{,}5$ L d’urine. On utilise les concentrations de l’exercice 2.",
+     "questions": [
+      {
+       "enonce": "Quel volume de liquide est réabsorbé ? Quel pourcentage du volume filtré cela représente-t-il, au dixième ?",
+       "corrige": [
+        "$180 - 1{,}5 = 178{,}5$ L.",
+        "$\\dfrac{178{,}5}{180} \\times 100 \\approx 99{,}2$ %."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse d’urée filtrée et la masse d’urée éliminée en un jour.",
+       "corrige": [
+        "Filtrée : $180 \\times 0{,}3 = 54$ g.",
+        "Éliminée : $1{,}5 \\times 20 = 30$ g."
+       ]
+      },
+      {
+       "enonce": "Que devient la différence ?",
+       "corrige": [
+        "$54 - 30 = 24$ g d’urée retournent dans le sang : une partie de l’urée est réabsorbée."
+       ]
+      },
+      {
+       "enonce": "Un jour de forte chaleur, la personne transpire beaucoup et boit peu. Comment le rein s’adapte-t-il ?",
+       "corrige": [
+        "L’hypophyse libère davantage d’hormone antidiurétique (ADH).",
+        "L’ADH augmente la réabsorption de l’eau dans les canaux collecteurs.",
+        "L’urine est moins abondante et plus concentrée."
+       ]
+      },
+      {
+       "enonce": "Ce jour-là, elle élimine 30 g d’urée dans 1,2 L d’urine. Calcule la concentration de l’urée.",
+       "corrige": [
+        "$\\dfrac{30}{1{,}2} = 25$ g/L."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

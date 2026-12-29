@@ -17,6 +17,9 @@ export function Liste() {
   const vue = trouver(params.get('classe')) ?? profil ?? CLASSES[0]
   const terminale = vue.niveau === 'TERM'
   const sujets = sujetsDe(vue.id)
+  const matieresNotres = [...new Set(sujets.map((x) => x.matiere))].sort((a, b) => a.localeCompare(b, 'fr'))
+  const [notre, setNotre] = useState(''), [n2, setN2] = useState(8)
+  const affiches = sujets.filter((x) => !matieresNotres.includes(notre) || x.matiere === notre)
   const [choix, setChoix] = useState('')
   const [n, setN] = useState(12)
   const tous = terminale ? ressourcesDeClasse(vue.id).filter((r) => r.type === 'exam' && r.url) : []
@@ -38,21 +41,22 @@ export function Liste() {
       {ouvertes.length > 0 && <section className="exa-bloc" aria-labelledby="exa-cours"><h2 id="exa-cours">En cours</h2>
         <ul className="lignes">{ouvertes.map((t) => <LigneOuverte key={t.id} t={t} s={sujet(t.examen)!} />)}</ul></section>}
 
+      <section className="exa-bloc" aria-labelledby="exa-sujets"><h2 id="exa-sujets">{terminale ? 'Composer dans l’application' : 'Devoirs et compositions'}</h2>
+        {matieresNotres.length > 1 && <label className="champ exa-selecteur"><span>Matière</span><select className="saisie" value={notre} onChange={(e) => { setNotre(e.target.value); setN2(8) }}><option value="">Toutes</option>{matieresNotres.map((m) => <option key={m}>{m}</option>)}</select></label>}
+        {sujets.length ? <><ul className="exa-cartes">{affiches.slice(0, n2).map((s) => <li key={s.id}><article className="a-marge">
+          <div className="marge"><strong>{etapes(s).length}</strong>questions</div>
+          <div className="corps"><h3 className="titre-2l">{s.titre}</h3><p className="petit second">{s.type}, {s.matiere.toLowerCase()}</p><Demo />
+            <Link className="btn" to={`/examens/${s.id}`} aria-label={`Voir le sujet : ${s.titre}`}>Voir le sujet</Link></div>
+        </article></li>)}</ul>
+          {affiches.length > n2 && <button type="button" className="btn" onClick={() => setN2(n2 + 8)}>Voir la suite, {affiches.length - n2} de plus</button>}</> : <Vide>{terminale ? `Pas encore de sujet à composer dans l’application pour ${vue.nom}.${annales.length ? ' Entraîne-toi avec les sujets du bac ci-dessous.' : ''}` : `Aucun devoir disponible pour ${vue.nom}. Tu peux afficher une autre classe avec le menu ci-dessus.`}</Vide>}
+      </section>
+
       {terminale && <section className="exa-bloc" aria-labelledby="exa-annales"><div><h2 id="exa-annales">Sujets du bac</h2><p className="second petit">De vrais sujets, hébergés par d’autres sites. Une connexion est nécessaire.</p></div>
         {matieresSujets.length > 1 && <label className="champ exa-selecteur"><span>Matière</span><select className="saisie" value={choix} onChange={(e) => { setChoix(e.target.value); setN(12) }}><option value="">Toutes</option>{matieresSujets.map((m) => <option key={m.id} value={m.id}>{m.nom}</option>)}</select></label>}
         {annales.length ? <><ul className="exa-cartes">{annales.slice(0, n).map((r) => <Annale key={r.id} r={r} classe={vue.id} />)}</ul>
           {annales.length > n && <button type="button" className="btn" onClick={() => setN(n + 12)}>Voir la suite, {annales.length - n} de plus</button>}</> : <Vide>Aucun sujet recensé pour {vue.nom}.</Vide>}
         <Link to={`/examens/regles?classe=${vue.id}`}>Coefficients, durées et règles d’admission</Link>
       </section>}
-
-      <section className="exa-bloc" aria-labelledby="exa-sujets"><h2 id="exa-sujets">{terminale ? 'Composer dans l’application' : 'Devoirs et compositions'}</h2>
-        {sujets.length ? <ul className="exa-cartes">{sujets.map((s) => <li key={s.id}><article className="a-marge">
-          <div className="marge"><strong>{etapes(s).length}</strong>questions</div>
-          <div className="corps"><h3 className="titre-2l">{s.titre}</h3><p className="petit second">{s.type}, {s.matiere.toLowerCase()}</p><Demo />
-            <Link className="btn" to={`/examens/${s.id}`} aria-label={`Voir le sujet : ${s.titre}`}>Voir le sujet</Link></div>
-        </article></li>)}</ul> : <Vide>{terminale ? `Pas encore de sujet à composer dans l’application pour ${vue.nom}.${annales.length ? ' Entraîne-toi avec les sujets du bac ci-dessus.' : ''}` : `Aucun devoir disponible pour ${vue.nom}. Tu peux afficher une autre classe avec le menu ci-dessus.`}</Vide>}
-      </section>
-
 
       {rendues.length > 0 && <section className="exa-bloc" aria-labelledby="exa-hist"><h2 id="exa-hist">Copies rendues</h2>
         <ul className="lignes">{rendues.map((t) => { const s = sujet(t.examen)!; const revoir = Object.values(t.autoevaluation ?? {}).filter((v) => v === 'a_revoir').length; return (

@@ -4058,5 +4058,303 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSECO-economie--s-circuit-pib",
+   "titre": "Du circuit au PIB",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Le circuit",
+     "enonce": "Données fictives, en milliards de F : épargne 60 ; impôts 45 ; importations 50 ; investissement 70 ; dépenses publiques 55 ; exportations 40.",
+     "questions": [
+      {
+       "enonce": "Classe ces six flux en fuites et injections.",
+       "corrige": [
+        "Fuites : épargne, impôts, importations.",
+        "Injections : investissement, dépenses publiques, exportations."
+       ]
+      },
+      {
+       "enonce": "Calcule les deux totaux. Que peut-on attendre de l’activité ?",
+       "corrige": [
+        "Fuites : $60 + 45 + 50 = 155$. Injections : $70 + 55 + 40 = 165$.",
+        "Les injections dépassent les fuites de 10 : l’activité tend à augmenter."
+       ]
+      },
+      {
+       "enonce": "Distingue flux réel et flux monétaire à partir d’un salaire.",
+       "corrige": [
+        "Le ménage fournit du travail : flux réel.",
+        "L’entreprise verse le salaire : flux monétaire en sens inverse."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une filière",
+     "enonce": "Données fictives. Des cueilleuses vendent des amandes de karité 150 000 F à un atelier sans rien acheter. L’atelier vend le beurre 400 000 F à une savonnerie, qui vend ses savons 700 000 F aux ménages.",
+     "questions": [
+      {
+       "enonce": "Calcule les trois valeurs ajoutées.",
+       "corrige": [
+        "Cueilleuses : 150 000 F.",
+        "Atelier : $400\\,000 - 150\\,000 = 250\\,000$ F.",
+        "Savonnerie : $700\\,000 - 400\\,000 = 300\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Vérifie leur somme et explique pourquoi on n’additionne pas les ventes.",
+       "corrige": [
+        "$150\\,000 + 250\\,000 + 300\\,000 = 700\\,000$ F, valeur du produit final.",
+        "Additionner les ventes donnerait 1 250 000 F et compterait les amandes trois fois."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la richesse d’un pays",
+     "enonce": "Données fictives, en milliards de F : C = 5 200 ; I = 1 100 ; G = 900 ; X = 1 500 ; M = 1 900. La population est de 17 millions. L’indice des prix vaut 104 et le PIB réel de l’année précédente était de 6 400.",
+     "questions": [
+      {
+       "enonce": "Calcule le PIB par les dépenses.",
+       "corrige": [
+        "$5\\,200 + 1\\,100 + 900 + 1\\,500 - 1\\,900 = 6\\,800$ milliards de F.",
+        "On retire les importations, car C, I et G contiennent des produits fabriqués ailleurs."
+       ]
+      },
+      {
+       "enonce": "Calcule le PIB par habitant.",
+       "corrige": [
+        "$6\\,800$ milliards divisés par 17 millions donnent 400 000 F par habitant et par an."
+       ]
+      },
+      {
+       "enonce": "Calcule le PIB réel et le taux de croissance.",
+       "corrige": [
+        "PIB réel : $6\\,800 \\div 104 \\times 100 \\approx 6\\,538{,}5$ milliards de F.",
+        "Croissance : $(6\\,538{,}5 - 6\\,400) \\div 6\\,400 \\times 100 \\approx 2{,}2$ %."
+       ]
+      },
+      {
+       "enonce": "L’année précédente, l’indice des prix valait 100 et le PIB en valeur 6 400. Calcule la hausse du PIB en valeur et explique pourquoi elle diffère de la croissance.",
+       "corrige": [
+        "Hausse en valeur : $(6\\,800 - 6\\,400) \\div 6\\,400 \\times 100 = 6{,}25$ %.",
+        "La hausse en valeur mélange les quantités et les prix.",
+        "Les prix ont monté de 4 % : une fois leur effet retiré, la production n’a augmenté que d’environ 2,2 %."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe : « Une hausse du PIB par habitant signifie-t-elle que chacun vit mieux ? »",
+       "corrige": [
+        "Pas nécessairement. Le PIB par habitant est une moyenne : il ne dit pas comment la richesse est partagée.",
+        "Si une seule personne d’un village gagne beaucoup plus et les autres rien de plus, la moyenne monte. Le PIB ignore aussi le travail domestique non payé et les dégâts sur la nature.",
+        "Il faut donc le compléter par la répartition des revenus et des indicateurs de santé et d’éducation."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-marche-oignon",
+   "titre": "Le marché de l’oignon",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Demande et offre",
+     "enonce": "Données fictives. Sur un marché, la demande d’oignons en kg est $Q_d = 900 - 3p$ et l’offre $Q_o = 2p - 100$, où p est le prix du kilo en francs.",
+     "questions": [
+      {
+       "enonce": "Calcule les quantités demandée et offerte pour p = 170.",
+       "corrige": [
+        "$Q_d = 900 - 3 \\times 170 = 390$ kg.",
+        "$Q_o = 2 \\times 170 - 100 = 240$ kg."
+       ]
+      },
+      {
+       "enonce": "Trouve le prix et la quantité d’équilibre.",
+       "corrige": [
+        "$900 - 3p = 2p - 100$, donc $5p = 1\\,000$ et $p = 200$ F.",
+        "$Q = 900 - 600 = 300$ kg. Vérification : $400 - 100 = 300$ kg."
+       ]
+      },
+      {
+       "enonce": "Que se passe-t-il au prix de 170 F s’il est imposé comme plafond ?",
+       "corrige": [
+        "La demande (390 kg) dépasse l’offre (240 kg) : il manque 150 kg.",
+        "Seuls 240 kg sont échangés, avec un risque de files d’attente et de vente cachée."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Élasticité et recette",
+     "enonce": "Le prix du kilo passe du prix d’équilibre trouvé à l’exercice 1 à 220 F.",
+     "questions": [
+      {
+       "enonce": "Calcule l’élasticité-prix de la demande.",
+       "corrige": [
+        "Le prix d’équilibre est 200 F. La quantité demandée passe de 300 à 240 kg, soit $-20$ %. Le prix monte de 10 %.",
+        "$e = -20 \\div 10 = -2$ : la demande est élastique."
+       ]
+      },
+      {
+       "enonce": "Calcule la recette avant et après la hausse, puis conclus.",
+       "corrige": [
+        "Avant : $200 \\times 300 = 60\\,000$ F. Après : $220 \\times 240 = 52\\,800$ F.",
+        "La recette baisse : avec une demande élastique, la hausse du prix fait fuir beaucoup d’acheteurs."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un choc et une politique",
+     "enonce": "Une très bonne récolte change l’offre : $Q_o = 2p + 150$. La demande ne change pas.",
+     "questions": [
+      {
+       "enonce": "Trouve le nouvel équilibre.",
+       "corrige": [
+        "$900 - 3p = 2p + 150$, donc $5p = 750$ et $p = 150$ F.",
+        "$Q = 900 - 450 = 450$ kg."
+       ]
+      },
+      {
+       "enonce": "La courbe d’offre s’est-elle déplacée ou s’est-on déplacé dessus ? Et pour la demande ?",
+       "corrige": [
+        "La courbe d’offre s’est déplacée : à chaque prix, on propose plus.",
+        "La courbe de demande n’a pas bougé : on s’est déplacé le long d’elle."
+       ]
+      },
+      {
+       "enonce": "L’État garantit alors 200 F le kilo aux producteurs et achète le surplus. Calcule le surplus et la dépense.",
+       "corrige": [
+        "Offre à 200 F : $2 \\times 200 + 150 = 550$ kg. Demande : 300 kg.",
+        "Surplus : 250 kg. Dépense : $250 \\times 200 = 50\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe : « Le prix garanti est-il une bonne mesure ? »",
+       "corrige": [
+        "Il protège le revenu des producteurs quand une récolte abondante fait tomber le prix.",
+        "Mais les acheteurs paient 200 F au lieu de 150 F, et l’État doit acheter puis stocker ou écouler 250 kg, ce qui coûte de l’argent public.",
+        "La mesure se juge donc en comparant la protection obtenue à ses coûts et au stockage possible des oignons."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-monnaie-inflation",
+   "titre": "Monnaie, crédit et prix",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La monnaie et les banques",
+     "enonce": "Réponds et calcule. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Cite les trois fonctions de la monnaie avec un exemple pour chacune.",
+       "corrige": [
+        "Unité de compte : afficher le prix d’un sac de riz.",
+        "Intermédiaire des échanges : payer ce sac.",
+        "Réserve de valeur : garder une somme pour plus tard."
+       ]
+      },
+      {
+       "enonce": "On prête 250 000 F à 8 % pendant 2 ans. Compare intérêts simples et composés.",
+       "corrige": [
+        "Simples : $250\\,000 \\times 0{,}08 \\times 2 = 40\\,000$ F, soit 290 000 F à rendre.",
+        "Composés : $250\\,000 \\times 1{,}08^2 = 291\\,600$ F.",
+        "La différence, 1 600 F, est l’intérêt sur l’intérêt."
+       ]
+      },
+      {
+       "enonce": "Dépôt de 400 000 F, taux de réserve 20 %. Donne les trois premiers prêts successifs.",
+       "corrige": [
+        "$400\\,000 \\times 0{,}8 = 320\\,000$ F ; puis 256 000 F ; puis 204 800 F."
+       ]
+      },
+      {
+       "enonce": "Quel est le maximum de dépôts, et la monnaie créée en plus ? Pourquoi est-ce théorique ?",
+       "corrige": [
+        "Maximum : $400\\,000 \\div 0{,}2 = 2\\,000\\,000$ F, dont 1 600 000 F en plus du dépôt initial.",
+        "En réalité, des gens gardent des billets, les banques ne prêtent pas tout et il faut des emprunteurs solvables."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Mesurer les prix",
+     "enonce": "Données fictives. Panier d’une famille : 30 kg de riz, 4 L d’huile et 10 savons. Année de base : riz 400 F, huile 1 000 F, savon 250 F. Année suivante : riz 460 F, huile 1 100 F, savon 250 F.",
+     "questions": [
+      {
+       "enonce": "Calcule le coût du panier pour les deux années.",
+       "corrige": [
+        "Base : $12\\,000 + 4\\,000 + 2\\,500 = 18\\,500$ F.",
+        "Suivante : $13\\,800 + 4\\,400 + 2\\,500 = 20\\,700$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule l’indice et l’inflation de ce panier.",
+       "corrige": [
+        "Indice : $20\\,700 \\div 18\\,500 \\times 100 \\approx 111{,}9$.",
+        "Inflation du panier : environ 11,9 %."
+       ]
+      },
+      {
+       "enonce": "Le revenu passe de 150 000 à 159 000 F. Calcule le revenu réel et la variation du pouvoir d’achat.",
+       "corrige": [
+        "Revenu réel : $159\\,000 \\times 18\\,500 \\div 20\\,700 \\approx 142\\,101$ F.",
+        "Variation : $(142\\,101 - 150\\,000) \\div 150\\,000 \\approx -5{,}3$ %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Faut-il toujours freiner le crédit pour combattre l’inflation ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "Freiner le crédit peut ralentir la hausse des prix, mais toutes les inflations ne viennent pas du crédit.",
+        "Quand ce frein est-il adapté, et à quel coût ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Le frein est utile quand le crédit va plus vite que la production : taux directeur, réserves obligatoires.",
+        "II. Il est mal adapté à d’autres causes : mauvaise récolte, carburant ou prix étrangers plus chers.",
+        "III. Il faut combiner et arbitrer : production, transport, stockage ; risque pour l’activité et l’emploi."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Quand le prix des céréales monte, les familles demandent que l’on agisse.",
+        "L’inflation est une hausse générale et durable des prix. Faut-il toujours, pour la combattre, rendre le crédit plus difficile ?",
+        "Nous verrons l’utilité du frein, ses limites, puis les réponses à combiner."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Le frein du crédit n’agit pas sur toutes les causes. Si une mauvaise récolte rend les aliments rares, un taux directeur plus élevé ne fait pas pousser une céréale de plus. Il peut même gêner un producteur qui voulait emprunter pour s’équiper. Dans ce cas, améliorer la production, le transport et le stockage répond mieux à la rareté."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Freiner le crédit aide lorsque la demande financée par le crédit dépasse la production.",
+        "Ce n’est pas une réponse automatique : il faut d’abord identifier la cause et peser les effets sur l’activité et l’emploi."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

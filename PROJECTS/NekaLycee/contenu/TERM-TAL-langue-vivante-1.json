@@ -8264,5 +8264,323 @@
    "groupe": "Topics"
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TAL-langue-vivante-1--s-anglais-radio-phone",
+   "titre": "News, phones and a growing town",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Reading comprehension",
+     "enonce": "Texte écrit pour l’exercice. « The radio in the yard. Every morning, Nana’s grandfather switches on a small radio in the yard. Neighbours come with their tea and listen to the news together. Nana, who is seventeen, prefers her phone: she receives messages from her friends before the radio says anything. Last month, a message announced that the market would be closed. Nana told everybody. Her grandfather asked who had said it, and she could not answer. He waited for the local broadcast, and the market was open as usual. Since that day, Nana still reads her messages, but she checks surprising news before sharing it. Her grandfather, for his part, has asked her to send a voice note to his brother, who lives far away. Each of them has found something useful in the other’s tool. » Answer in English with complete sentences.",
+     "questions": [
+      {
+       "enonce": "Where do the neighbours listen to the news?",
+       "corrige": [
+        "They listen to it in the yard, around the grandfather’s small radio.",
+        "Le verbe de la réponse reste au présent, comme celui de la question."
+       ]
+      },
+      {
+       "enonce": "Why does Nana prefer her phone?",
+       "corrige": [
+        "She prefers it because she receives messages from her friends before the radio gives the news."
+       ]
+      },
+      {
+       "enonce": "What mistake did Nana make, and what has she changed?",
+       "corrige": [
+        "She repeated a piece of news without checking it: the market was not closed.",
+        "Now she checks surprising news before sharing it."
+       ]
+      },
+      {
+       "enonce": "True or false? Justify: « The grandfather refuses to use any modern tool. »",
+       "corrige": [
+        "False. He has asked Nana to send a voice note to his brother."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Language",
+     "enonce": "Answer each question and justify your choice.",
+     "questions": [
+      {
+       "enonce": "Complete with some, any or no: a) There is ... network here, I cannot call. b) Have you got ... airtime? c) Would you like ... tea?",
+       "corrige": [
+        "a) no : le verbe est affirmatif et le sens négatif.",
+        "b) any : question ordinaire.",
+        "c) some : c’est une offre."
+       ]
+      },
+      {
+       "enonce": "Put into the passive: « Many people share false information. » Then: « The radio announced the news. »",
+       "corrige": [
+        "False information is shared by many people. (present simple ; information est indénombrable, verbe au singulier)",
+        "The news was announced by the radio. (past simple ; news est suivi d’un singulier)"
+       ]
+      },
+      {
+       "enonce": "Compare the radio and the phone in two sentences, using a comparative and « than ».",
+       "corrige": [
+        "A phone is faster than a small radio for personal messages.",
+        "A voice note is more personal than a radio broadcast. (Autres réponses possibles.)"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A growing town",
+     "enonce": "Données fictives. Ten years ago, a town had 12,000 inhabitants and 2 health centres. Today it has 15,000 inhabitants and still 2 health centres.",
+     "questions": [
+      {
+       "enonce": "Calculate the increase in per cent and write one sentence with the present perfect.",
+       "corrige": [
+        "$(15\\,000 - 12\\,000) \\div 12\\,000 = 25$ %.",
+        "The population has risen by 25 per cent in ten years."
+       ]
+      },
+      {
+       "enonce": "Write two sentences: one problem and one solution.",
+       "corrige": [
+        "The health centres are probably more crowded.",
+        "One solution would be to build a third health centre. (Après « would be to », base verbale.)"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Writing",
+     "enonce": "« How should young people use their phones to get the news? » Write about 100 words.",
+     "questions": [
+      {
+       "enonce": "Prepare a plan of four steps.",
+       "corrige": [
+        "Opinion ; advantages ; dangers ; conclusion with a rule."
+       ]
+      },
+      {
+       "enonce": "Write the composition.",
+       "corrige": [
+        "In my opinion, phones are useful to get the news, but they must be used carefully. First, a message arrives in a few seconds and can warn a family quickly. Moreover, young people can listen to broadcasts in other languages. However, rumours also spread fast, and many people share them without checking. Before repeating surprising news, we should ask who said it and how that person knows. It is also wise to wait for a reliable source. To conclude, a phone is a good tool when its owner takes time to think."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-langue-vivante-1--s-anglais-trade-farming",
+   "titre": "A farmer, a buyer and a deal",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Reading comprehension",
+     "enonce": "Texte écrit pour l’exercice. « Seydou’s first season. Seydou grows tomatoes on a small field near the river. Last year he sold everything on the same day as his neighbours, when the market was full, and he earned very little. This year, he went to see Mrs Cissé, who runs a small restaurant. She needs tomatoes every Monday, even when they are rare. They agreed that Seydou would deliver one basket a week. In return, she pays a deposit at the start of each month. If he cannot come, he must warn her two days before. Seydou has also started to prepare compost, and his cousin helps him to water the plants. He is not rich, but he now knows that part of his harvest has a buyer. » Answer in English.",
+     "questions": [
+      {
+       "enonce": "Why did Seydou earn very little last year?",
+       "corrige": [
+        "Because he sold everything on the same day as his neighbours, when the market was full."
+       ]
+      },
+      {
+       "enonce": "What does each side get from the agreement?",
+       "corrige": [
+        "Mrs Cissé gets a regular supply, one basket every Monday.",
+        "Seydou gets a buyer and a deposit at the start of each month."
+       ]
+      },
+      {
+       "enonce": "What must Seydou do if he cannot come?",
+       "corrige": [
+        "He must warn her two days before."
+       ]
+      },
+      {
+       "enonce": "Find in the text the words that mean: « acompte », « récolte », « prévenir ».",
+       "corrige": [
+        "a deposit ; harvest ; to warn."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Language",
+     "enonce": "Answer each question and justify your choice.",
+     "questions": [
+      {
+       "enonce": "Complete: If it (not rain), Seydou (water) the plants every day.",
+       "corrige": [
+        "If it does not rain, Seydou will water the plants every day. Ou, pour une habitude : If it does not rain, Seydou waters the plants every day.",
+        "Après « if », présent ; dans l’autre partie, « will » pour l’avenir, ou le présent pour ce qui se répète."
+       ]
+      },
+      {
+       "enonce": "Rewrite as gentle advice: « Make compost. » Use two different structures.",
+       "corrige": [
+        "If I were you, I would make compost.",
+        "Have you thought about making compost? (Après « thought about », forme en -ing.)"
+       ]
+      },
+      {
+       "enonce": "Report: « You should find a regular buyer », his cousin said to him.",
+       "corrige": [
+        "His cousin advised him to find a regular buyer."
+       ]
+      },
+      {
+       "enonce": "Join with a purpose: « Seydou prepares compost. He wants to keep the soil fertile. »",
+       "corrige": [
+        "Seydou prepares compost to keep the soil fertile. Ou : in order to keep the soil fertile."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A negotiation",
+     "enonce": "Données fictives. Seydou asks 400 francs for a kilo. Mrs Cissé would like to pay less if she buys 40 kilos instead of 25. They agree on 350 francs for 40 kilos.",
+     "questions": [
+      {
+       "enonce": "Calculate the two totals and the difference.",
+       "corrige": [
+        "25 kilos at 400 francs: $25 \\times 400 = 10\\,000$ francs.",
+        "40 kilos at 350 francs: $40 \\times 350 = 14\\,000$ francs.",
+        "The second sale brings Seydou 4,000 francs more, for 15 extra kilos."
+       ]
+      },
+      {
+       "enonce": "Write a dialogue of six lines: the price, an objection, a condition and an agreement.",
+       "corrige": [
+        "Buyer: How much are you asking for a kilo? Seller: 400 francs.",
+        "Buyer: That is more than I can afford. Seller: How many kilos do you need?",
+        "Buyer: If I buy 40 kilos, will you give me a better price? Seller: All right, 350 francs. It’s a deal."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Writing",
+     "enonce": "« Should farmers sell to regular buyers rather than at the market? » Write about 120 words.",
+     "questions": [
+      {
+       "enonce": "Give one argument for and one argument against.",
+       "corrige": [
+        "For: the farmer knows that part of the harvest will be bought.",
+        "Against: if the farmer cannot deliver, the buyer may reduce or stop the orders."
+       ]
+      },
+      {
+       "enonce": "Write the composition.",
+       "corrige": [
+        "A regular buyer can be a great help to a farmer. To begin with, part of the harvest is sold before it is ready, so the farmer worries less. Furthermore, a deposit can pay for seeds or tools. Nevertheless, an agreement is also a duty. The farmer must deliver on time, even when the harvest is poor. In addition, market prices are sometimes higher than the price agreed. On balance, I think farmers should do both. They can promise a reasonable quantity to one or two buyers and sell the rest at the market. In this way, they have some security and they can still profit when prices rise. Trust is built slowly, so both sides must respect their word."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-langue-vivante-1--s-anglais-workshop-rights",
+   "titre": "A workshop and a well",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Reading comprehension",
+     "enonce": "Texte écrit pour l’exercice. « The dye workshop. In the village of Dembabougou, a small workshop dyes cloth. It employs nine women and it has brought new money to many families. Unfortunately, the used water was thrown behind the building, and it ran towards a well. Some neighbours wanted the workshop to close. The women refused: their children’s school fees depended on it. The village head organised a meeting. A health worker explained that dirty water should never reach drinking water. After a long discussion, everyone agreed on a plan. The workshop would dig a covered pit, far from the well, and the women would wear gloves. In return, the neighbours would help to carry the stones. A committee will check the pit every month. » Answer in English.",
+     "questions": [
+      {
+       "enonce": "What good does the workshop bring to the village?",
+       "corrige": [
+        "It employs nine women and brings money to many families."
+       ]
+      },
+      {
+       "enonce": "What problem did it create?",
+       "corrige": [
+        "The used water was thrown behind the building and ran towards a well."
+       ]
+      },
+      {
+       "enonce": "Did the neighbours and the women agree at first? Justify.",
+       "corrige": [
+        "No. Some neighbours wanted the workshop to close, and the women refused."
+       ]
+      },
+      {
+       "enonce": "Give the duty of the women and the duty of the neighbours in the plan.",
+       "corrige": [
+        "The workshop must dig a covered pit far from the well, and the women must wear gloves.",
+        "The neighbours must help to carry the stones."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Vocabulary and language",
+     "enonce": "Answer each question.",
+     "questions": [
+      {
+       "enonce": "Give the English for: un droit ; un devoir ; la loi ; les biens publics.",
+       "corrige": [
+        "a right ; a duty ; the law ; public property."
+       ]
+      },
+      {
+       "enonce": "Complete with must or mustn’t: a) Workers ... wear gloves. b) People ... throw dirty water near a well.",
+       "corrige": [
+        "a) must : c’est une obligation.",
+        "b) mustn’t : c’est une interdiction."
+       ]
+      },
+      {
+       "enonce": "Put into the passive: « They will check the pit every month. »",
+       "corrige": [
+        "The pit will be checked every month.",
+        "« will be » suivi du participe passé."
+       ]
+      },
+      {
+       "enonce": "Complete with unless or on condition that: a) We accept the workshop ... the water is kept away from the well. b) We will say no ... the pit is covered.",
+       "corrige": [
+        "a) on condition that : à condition que.",
+        "b) unless : à moins que ; le verbe qui suit est à la forme affirmative."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Debate",
+     "enonce": "You are an inhabitant of Dembabougou.",
+     "questions": [
+      {
+       "enonce": "Write three expressions to give your view, to disagree politely and to suggest a vote.",
+       "corrige": [
+        "In my view... ; I see your point, but... ; Let’s take a vote."
+       ]
+      },
+      {
+       "enonce": "Write your speech at the meeting (about 100 words).",
+       "corrige": [
+        "Good morning, everyone. I understand that the workshop helps our families, and I do not want it to close. However, we all have a right to clean water. I would accept it on three conditions. First, the used water must be poured into a covered pit far from the well. Second, every worker should wear gloves. Third, a committee should check the pit every month and tell us what it finds. We also have duties: we can help to carry stones and we should not blame anyone before we know the facts. Thank you."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Writing",
+     "enonce": "« A citizen has rights but also duties. » Explain with examples (about 100 words).",
+     "questions": [
+      {
+       "enonce": "Write the composition.",
+       "corrige": [
+        "A right is something that a person is entitled to have or to do, while a duty is something that he or she is expected to do. The two go together. For example, everybody has the right to use the village well. This right brings a duty: nobody is allowed to dirty the water. In the same way, pupils have a right to education, but they must respect their teachers and take care of their desks. When one person forgets a duty, another person may lose a right. To conclude, good citizens do not only ask; they also help to protect what belongs to all."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

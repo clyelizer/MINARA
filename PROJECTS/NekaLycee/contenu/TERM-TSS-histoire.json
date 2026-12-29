@@ -9717,5 +9717,314 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSS-histoire--s-decolonisation-voies",
+   "titre": "La décolonisation : causes et voies",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Définis colonisation, métropole et décolonisation.",
+       "corrige": [
+        "Colonisation : domination d’un territoire et de ses habitants par un État étranger.",
+        "Métropole : le pays colonisateur.",
+        "Décolonisation : processus par lequel les peuples colonisés obtiennent leur indépendance."
+       ]
+      },
+      {
+       "enonce": "Classe dans l’ordre chronologique et date : indépendance du Ghana ; conférence de Bandung ; indépendance de l’Inde ; accords d’Évian.",
+       "corrige": [
+        "Indépendance de l’Inde : 1947.",
+        "Conférence de Bandung : avril 1955.",
+        "Indépendance du Ghana : 1957.",
+        "Accords d’Évian : 18 mars 1962."
+       ]
+      },
+      {
+       "enonce": "Donne deux causes internes et deux causes externes de la remise en cause du système colonial.",
+       "corrige": [
+        "Internes : les syndicats et les partis organisent les populations ; des élites formées à l’école coloniale réclament la liberté et l’égalité qu’on leur a enseignées.",
+        "Externes : la Deuxième Guerre mondiale affaiblit les métropoles ; la Charte de l’ONU affirme le droit des peuples à disposer d’eux-mêmes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Tract d’un comité de cheminots : « Camarades, nous posons les mêmes rails que les Européens et nous ne recevons ni le même salaire ni les mêmes droits. Nos frères ont combattu pendant la guerre. La Charte des Nations Unies parle du droit des peuples. Réunissons-nous, organisons-nous et exigeons l’égalité. »",
+     "questions": [
+      {
+       "enonce": "Présente le document : nature, auteur, destinataire et sujet.",
+       "corrige": [
+        "Nature : un tract, texte court distribué pour convaincre et mobiliser.",
+        "Auteur : un comité de cheminots ; destinataires : leurs camarades.",
+        "Sujet : la demande d’égalité dans un système colonial. C’est un document fabriqué : il ne prouve aucun fait, il sert à s’exercer."
+       ]
+      },
+      {
+       "enonce": "Relève deux arguments du tract et explique-les avec tes connaissances.",
+       "corrige": [
+        "À travail égal, droits inégaux : les colonisés n’ont pas les mêmes droits que les Européens. Les cheminots du Dakar-Niger ont mené une grande grève en 1947 et 1948 pour l’égalité de traitement.",
+        "La guerre et la Charte : des colonisés ont combattu et attendent des droits ; la Charte de l’ONU affirme le droit des peuples à disposer d’eux-mêmes."
+       ]
+      },
+      {
+       "enonce": "Le tract réclame-t-il l’indépendance ? Quelle limite en tires-tu ?",
+       "corrige": [
+        "Non : il exige l’égalité, pas un État indépendant.",
+        "Limite : un tract défend un point de vue et ne dit ni la réponse des autorités ni l’avis de toute la population."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Négocier ou combattre : par quelles voies l’Afrique s’est-elle décolonisée ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "L’Afrique a obtenu son indépendance par des discussions et des votes dans certains pays, par la guerre dans d’autres.",
+        "Pourquoi des voies si différentes, et ont-elles quelque chose en commun ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Des indépendances surtout négociées : Maroc et Tunisie en 1956, Ghana en 1957, Sénégal, Mali, Côte d’Ivoire et Niger en 1960.",
+        "II. Des ruptures et des guerres : le non de la Guinée en 1958 ; l’Algérie de 1954 à 1962 ; les colonies portugaises jusqu’en 1975.",
+        "III. Des différences expliquées par la métropole et le peuplement, mais un point commun : des peuples organisés, acteurs de leur libération."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Au début du 20e siècle, des puissances européennes dominent presque toute l’Afrique. Quelques décennies plus tard, la carte du continent est faite d’États indépendants.",
+        "La décolonisation est le processus par lequel les peuples colonisés obtiennent leur indépendance. Par quelles voies l’Afrique y est-elle parvenue ?",
+        "Nous verrons les indépendances négociées, puis les ruptures et les guerres, avant d’expliquer ces différences."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Là où la métropole refuse tout départ, la lutte devient armée. En Algérie, où de nombreux Européens sont installés, la France refuse longtemps l’indépendance. Le Front de libération nationale déclenche la lutte le 1er novembre 1954. La guerre fait, selon les estimations, des centaines de milliers de morts, en grande majorité algériens. Les accords d’Évian du 18 mars 1962 conduisent à l’indépendance en juillet. La liberté a donc été ici obtenue au prix d’un conflit très violent."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "L’Afrique s’est décolonisée par la négociation, par la rupture du vote et par les armes, selon l’attitude des métropoles et la situation de chaque territoire.",
+        "Dans tous les cas, les Africains ont agi. L’indépendance politique n’a cependant pas tout réglé : les économies restaient souvent tournées vers un ou deux produits d’exportation."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSS-histoire--s-oua-ua",
+   "titre": "De l’OUA à l’Union africaine",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Donne la date et le lieu : création de l’OUA ; adoption de l’Acte constitutif de l’Union ; lancement de l’Union.",
+       "corrige": [
+        "OUA : 25 mai 1963, à Addis-Abeba.",
+        "Acte constitutif : juillet 2000, à Lomé.",
+        "Lancement de l’Union africaine : juillet 2002, à Durban."
+       ]
+      },
+      {
+       "enonce": "Qu’est-ce que la non-ingérence ? Pourquoi a-t-elle été critiquée ?",
+       "corrige": [
+        "C’est le refus d’intervenir dans les affaires intérieures d’un État.",
+        "Elle a empêché l’OUA d’agir contre des violences graves, comme lors du génocide des Tutsi au Rwanda en 1994."
+       ]
+      },
+      {
+       "enonce": "Distingue la Conférence de l’Union et la Commission.",
+       "corrige": [
+        "La Conférence réunit les chefs d’État et de gouvernement : c’est l’organe suprême, qui prend les grandes décisions.",
+        "La Commission est l’administration : elle prépare et exécute."
+       ]
+      },
+      {
+       "enonce": "Quel est le rôle du Conseil de paix et de sécurité ?",
+       "corrige": [
+        "Prévenir, gérer et régler les conflits.",
+        "Il compte 15 États élus, peut envoyer des médiateurs, proposer des missions de paix et suspendre un État après un changement anticonstitutionnel."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Intervention d’un étudiant à un débat : « L’Union africaine ne sert à rien. Les guerres continuent et les coups d’État aussi. C’est l’OUA avec un autre nom. »",
+     "questions": [
+      {
+       "enonce": "Quelle est la thèse de l’étudiant et quels arguments donne-t-il ?",
+       "corrige": [
+        "Thèse : l’Union africaine est inutile et ne diffère pas de l’OUA.",
+        "Arguments : la persistance des guerres et des coups d’État."
+       ]
+      },
+      {
+       "enonce": "Qu’y a-t-il de juste dans ces arguments ?",
+       "corrige": [
+        "Des conflits persistent, par exemple au Sahel, au Soudan ou dans l’est de la République démocratique du Congo.",
+        "Des coups d’État se sont répétés, et les règles sont jugées par certains appliquées de façon inégale."
+       ]
+      },
+      {
+       "enonce": "Corrige ce qui est excessif avec deux faits.",
+       "corrige": [
+        "L’Union peut intervenir en cas de crimes de guerre, de génocide ou de crimes contre l’humanité, ce que l’OUA ne prévoyait pas.",
+        "Elle a déployé des missions, notamment en Somalie à partir de 2007, et elle est devenue membre permanent du G20 en 2023."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « L’Union africaine a-t-elle rompu avec l’OUA ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : l’Union est-elle une organisation nouvelle ou la continuation de l’OUA sous une autre forme ?",
+        "I. Une continuité : siège à Addis-Abeba, idéal panafricain, respect des frontières héritées, Journée de l’Afrique.",
+        "II. Des changements : droit d’intervention, condamnation des changements anticonstitutionnels, Conseil de paix et de sécurité, ZLECAf.",
+        "III. Une rupture limitée dans les faits : financement extérieur, décisions peu appliquées, souveraineté des États."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "En 2002, à Durban, l’Union africaine prend la suite de l’Organisation de l’unité africaine, créée en 1963.",
+        "Cette succession marque-t-elle une rupture ? L’OUA visait d’abord la libération du continent ; l’Union met en avant la paix et l’intégration.",
+        "Nous verrons ce qui continue, puis ce qui change, enfin les limites de ce changement."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "La principale nouveauté concerne l’intervention. L’OUA s’en tenait à la non-ingérence. L’Acte constitutif de l’Union garde ce principe entre États membres, mais il permet à l’Union, sur décision de sa Conférence, d’intervenir en cas de crimes de guerre, de génocide ou de crimes contre l’humanité. Il prévoit aussi de rejeter les changements anticonstitutionnels de gouvernement. Sur le papier, les États ne sont donc plus seuls maîtres face aux violences les plus graves."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "L’Union africaine hérite de l’OUA mais se donne des règles et des outils que celle-ci n’avait pas.",
+        "La rupture est réelle dans les textes et partielle dans les faits : l’Union agit quand ses membres le veulent et lui en donnent les moyens."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSS-histoire--s-guerre-colonies",
+   "titre": "La Deuxième Guerre mondiale et l’Afrique",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Distingue causes profondes et cause immédiate, avec un exemple de chacune.",
+       "corrige": [
+        "Les causes profondes préparent le conflit pendant des années : la crise commencée en 1929, par exemple.",
+        "La cause immédiate le déclenche : l’invasion de la Pologne le 1er septembre 1939."
+       ]
+      },
+      {
+       "enonce": "Date : entrée en guerre des États-Unis ; capitulation allemande à Stalingrad ; fin de la guerre en Europe ; fin de la guerre dans le monde.",
+       "corrige": [
+        "États-Unis : décembre 1941, après Pearl Harbor le 7.",
+        "Stalingrad : 2 février 1943.",
+        "Europe : 8 mai 1945. Monde : 2 septembre 1945."
+       ]
+      },
+      {
+       "enonce": "Qu’appelle-t-on une guerre totale ?",
+       "corrige": [
+        "Une guerre où un pays engage toutes ses forces (soldats, usines, science, propagande) et où les civils deviennent aussi des cibles."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Lettre d’un habitant du Soudan français, 1943 : « Trois jeunes du village sont partis soldats. On nous demande du mil et des bœufs. Ceux qui restent travaillent sur les chantiers. Au marché, le tissu est devenu introuvable. »",
+     "questions": [
+      {
+       "enonce": "Présente le document et son sujet.",
+       "corrige": [
+        "Une lettre privée d’un habitant, datée de 1943, fabriquée pour l’exercice.",
+        "Sujet : le poids de la guerre sur un village."
+       ]
+      },
+      {
+       "enonce": "Relève quatre formes de l’effort de guerre.",
+       "corrige": [
+        "Le recrutement de soldats ; les réquisitions de mil et de bœufs ; le travail forcé sur les chantiers ; la rareté des produits importés comme le tissu."
+       ]
+      },
+      {
+       "enonce": "Quel effet ces charges peuvent-elles avoir pendant la soudure ?",
+       "corrige": [
+        "La soudure est la période difficile avant la nouvelle récolte.",
+        "Avec moins de bras et des greniers vidés par les réquisitions, les villages la traversent plus difficilement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « En quoi la Deuxième Guerre mondiale a-t-elle préparé la remise en cause de la colonisation ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : comment une guerre commencée loin du Mali a-t-elle affaibli l’ordre colonial ?",
+        "I. L’Afrique a fourni des hommes, des produits et du travail.",
+        "II. Les métropoles sortent affaiblies et leur prestige est atteint : la France est vaincue en 1940.",
+        "III. Les revendications grandissent et obtiennent des réformes, sans indépendance immédiate."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "De 1939 à 1945, un conflit mondial mobilise aussi les colonies.",
+        "La colonisation est la domination d’un territoire par un État étranger. En quoi la guerre a-t-elle préparé sa remise en cause ?",
+        "Nous verrons la contribution africaine, puis l’affaiblissement des métropoles, enfin les revendications et les réformes."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la troisième partie.",
+       "corrige": [
+        "Après la guerre, les attentes deviennent des demandes. En janvier et février 1944, la conférence de Brazzaville promet des réformes, mais écarte l’indépendance. Le 1er décembre 1944, à Thiaroye, l’armée coloniale tire sur d’anciens prisonniers qui réclament leur dû. En 1946, le travail forcé est aboli dans les colonies françaises, la citoyenneté est accordée à leurs habitants et le Rassemblement démocratique africain naît à Bamako. Des droits nouveaux et une organisation politique apparaissent ainsi."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "La guerre a demandé beaucoup à l’Afrique, a montré que les métropoles n’étaient pas invincibles et a renforcé les demandes de droits.",
+        "Elle n’a pas donné les indépendances, mais elle a créé des conditions dans lesquelles les peuples colonisés ont pu les réclamer avec plus de force."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -7371,5 +7371,296 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TLL-philosophie--s-outils-reflexion",
+   "titre": "Les outils et la réflexion",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Comprendre le sujet",
+     "enonce": "Sujet de dissertation : « Le progrès des outils nous dispense-t-il de réfléchir ? » Les trois premiers exercices préparent le devoir, puis tu le rédiges.",
+     "questions": [
+      {
+       "enonce": "Donne le sens des mots « progrès », « outil » et « réfléchir » dans ce sujet.",
+       "corrige": [
+        "Progrès : changement vers quelque chose de meilleur, ici des moyens plus efficaces ou plus rapides. Le mot suppose déjà un jugement : meilleur pour quoi, et pour qui ?",
+        "Outil : ce que l’on emploie pour obtenir un résultat. Il fait partie de la technique, l’ensemble des procédés et des outils.",
+        "Réfléchir : ce n’est pas seulement trouver une réponse, c’est examiner des raisons et juger avant d’agir."
+       ]
+      },
+      {
+       "enonce": "Que veut dire « dispenser » ici, et quel est le présupposé de la question ?",
+       "corrige": [
+        "Dispenser, c’est libérer d’une tâche : la question demande si l’on peut désormais se passer de réfléchir.",
+        "Présupposé : réfléchir serait un travail, une peine, qu’un outil pourrait prendre à notre place comme le moulin prend la place du pilon.",
+        "Il faut discuter ce présupposé : toute peine épargnée n’est pas une pensée épargnée."
+       ]
+      },
+      {
+       "enonce": "Formule la problématique en montrant la tension.",
+       "corrige": [
+        "Réponse spontanée : oui en partie, car un appareil qui calcule ou qui guide évite bien des efforts.",
+        "Raison de refuser : l’outil ne choisit pas les fins auxquelles il sert, et il faut juger ses résultats.",
+        "Problématique : en nous épargnant des opérations, les outils nous retirent-ils la charge de juger, ou rendent-ils ce jugement encore plus nécessaire ?"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Construire le plan",
+     "enonce": "Appuie-toi sur des notions vues en cours : la technique, la science, l’esprit scientifique, la conscience.",
+     "questions": [
+      {
+       "enonce": "Propose un plan dialectique détaillé, avec deux arguments par partie.",
+       "corrige": [
+        "I. Les outils nous épargnent une part du travail de l’esprit. a) Certaines opérations sont confiées à un appareil : compter, garder en mémoire, mesurer. b) L’effort gagné peut servir à autre chose ; Descartes espérait une connaissance pratique qui allège la peine des hommes.",
+        "II. Ils ne nous dispensent pas de juger. a) Un résultat peut être faux : il faut se demander d’où il vient et le comparer. b) L’outil répond à la question posée, mais ne dit pas si elle était la bonne ; Bachelard rappelle que la science commence par transformer une impression en problème.",
+        "III. Plus l’outil est puissant, plus la réflexion doit porter sur les fins. a) Distinguer « pouvoir faire » et « devoir faire ». b) La phrase que Rabelais prête à Gargantua, « science sans conscience n’est que ruine de l’âme », n’attaque pas le savoir : elle demande de le guider."
+       ]
+      },
+      {
+       "enonce": "Rédige la transition entre la première et la deuxième partie.",
+       "corrige": [
+        "Il est donc vrai que les outils prennent en charge bien des opérations qui occupaient notre esprit. Mais exécuter un calcul est-il la même chose que savoir lequel il fallait faire, et ce que vaut son résultat ?"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédiger la dissertation",
+     "enonce": "Rédige les passages demandés. Évite « depuis la nuit des temps » et n’ouvre des guillemets que pour une phrase dont tu es sûr.",
+     "questions": [
+      {
+       "enonce": "Rédige l’introduction complète.",
+       "corrige": [
+        "Un commerçant qui tenait autrefois ses comptes de tête peut aujourd’hui les confier à son téléphone, qui additionne sans se fatiguer. Il semble alors que l’outil pense à sa place.",
+        "Le progrès des outils nous dispense-t-il de réfléchir ?",
+        "Un outil est un moyen d’obtenir un résultat ; réfléchir, c’est examiner des raisons avant de juger. En nous épargnant des opérations, les outils nous retirent-ils la charge de juger, ou la rendent-ils plus nécessaire ?",
+        "Nous verrons d’abord ce que les outils nous épargnent, puis pourquoi ils ne jugent pas à notre place, enfin pourquoi leur puissance demande de réfléchir aux fins."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Un outil ne nous dispense pas de réfléchir, parce qu’il ne sait pas si ce qu’on lui donne est juste. En effet, il applique une procédure à des données qu’il reçoit. Qu’un commerçant saisisse 5 000 F au lieu de 50 000 F, et l’appareil fera une addition exacte sur un nombre faux. Seul celui qui connaît sa boutique peut s’étonner d’un total trop faible. Certes, l’appareil se trompe moins qu’un homme fatigué dans l’opération elle-même. Mais s’étonner, vérifier et décider restent à notre charge : l’outil déplace la réflexion sans la supprimer."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Les outils épargnent des efforts réels, y compris des efforts de l’esprit. Mais ils ne vérifient pas seuls ce qu’on leur confie et ils ne choisissent pas les buts.",
+        "Ils ne nous dispensent donc pas de réfléchir : ils nous dispensent de certaines opérations, et nous laissent la tâche de juger leurs résultats et leurs usages. Cette tâche est d’autant plus lourde que l’outil est puissant."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--s-commentaire-responsable",
+   "titre": "Commentaire : se protéger des abus",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Lire et découper le texte",
+     "enonce": "Texte écrit pour l’exercice. « (1) Quand un groupe choisit un responsable, il cherche d’ordinaire une personne honnête, puis il lui confie tout. (2) Il croit ainsi s’être protégé. (3) Mais l’honnêteté d’aujourd’hui ne promet pas celle de demain, et même un cœur droit peut se tromper sans que personne ose le lui dire. (4) La prudence n’est donc pas de chercher un maître parfait ; elle est d’organiser les choses de sorte qu’aucun maître n’ait besoin de l’être. (5) Il faut que celui qui décide ne soit pas celui qui compte l’argent, et que celui qui compte puisse être interrogé. (6) Se méfier d’une place n’est pas insulter celui qui l’occupe : c’est le protéger lui aussi contre la tentation et contre le soupçon. »",
+     "questions": [
+      {
+       "enonce": "Quel est le thème du texte, et à quel problème répond-il ?",
+       "corrige": [
+        "Thème : le pouvoir confié à un responsable et les moyens d’en éviter l’abus.",
+        "Problème : suffit-il de choisir une personne honnête pour être à l’abri des abus ?"
+       ]
+      },
+      {
+       "enonce": "Formule la thèse en une phrase.",
+       "corrige": [
+        "Non : la protection ne vient pas seulement des qualités de la personne, mais d’une organisation qui sépare les rôles et permet d’interroger ceux qui les exercent."
+       ]
+      },
+      {
+       "enonce": "Découpe le texte en trois moments et dis ce que fait l’auteur dans chacun.",
+       "corrige": [
+        "Phrases 1 à 3 : il critique l’opinion courante, qui fait tout reposer sur l’honnêteté.",
+        "Phrase 4 : il propose sa propre règle de prudence.",
+        "Phrases 5 et 6 : il l’applique, puis répond à une objection, celle de l’insulte faite à la personne."
+       ]
+      },
+      {
+       "enonce": "Quel est le présupposé de la phrase 6 ?",
+       "corrige": [
+        "L’auteur suppose que toute personne, même honnête, peut être tentée ou soupçonnée quand personne ne peut vérifier ses actes.",
+        "Il ne le démontre pas ici : on pourra le discuter."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Expliquer",
+     "enonce": "Cite brièvement les mots que tu expliques.",
+     "questions": [
+      {
+       "enonce": "Explique la phrase 3 et montre pourquoi elle est nécessaire au raisonnement.",
+       "corrige": [
+        "« Ne promet pas » : un caractère peut changer, on ne peut pas juger l’avenir sur le présent.",
+        "« Se tromper » : le danger n’est pas seulement la malhonnêteté, c’est aussi l’erreur de bonne foi.",
+        "« Sans que personne ose le lui dire » : sans contrôle, l’erreur n’est pas corrigée. La phrase ruine ainsi la sécurité annoncée à la phrase 2 et prépare la phrase 4."
+       ]
+      },
+      {
+       "enonce": "Rapproche les phrases 4 et 5 de la pensée de Montesquieu, en disant ce qui se ressemble et ce qui diffère.",
+       "corrige": [
+        "Ressemblance : Montesquieu soutient qu’il faut que, par la disposition des choses, le pouvoir arrête le pouvoir, et que la vertu elle-même a besoin de limites.",
+        "Différence : il pense à l’État et à la distribution des puissances législative, exécutive et judiciaire ; le texte parle d’un groupe, où l’on sépare la décision et la tenue de l’argent."
+       ]
+      },
+      {
+       "enonce": "Rédige la discussion : un apport, une objection et la réponse possible.",
+       "corrige": [
+        "Apport : le texte évite de faire dépendre le bien commun d’une seule qualité morale, que personne ne peut garantir.",
+        "Objection : à force de contrôles, on ralentit l’action et l’on décourage les bonnes volontés. Dans une petite association, chaque dépense discutée peut bloquer tout le monde.",
+        "Réponse possible : le texte ne demande pas de tout contrôler, mais que celui qui compte « puisse être interrogé ». Le contrôle peut rester léger et régulier.",
+        "Bilan : la thèse est solide, à condition de compléter l’organisation par l’honnêteté, car des contrôleurs qui s’entendent pour tricher rendraient les rôles séparés inutiles."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédiger le commentaire",
+     "enonce": "Rédige les passages demandés en disant « l’auteur », puisque ce texte, écrit pour l’exercice, ne porte pas de nom d’auteur.",
+     "questions": [
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Lorsqu’un groupe désigne un responsable, il se rassure souvent en choisissant une personne de confiance. Le texte met en doute cette sécurité.",
+        "Il demande si l’honnêteté d’un chef suffit à protéger ceux qui lui confient leurs affaires. L’auteur soutient que la prudence consiste plutôt à organiser les rôles pour limiter chacun.",
+        "Il critique d’abord l’opinion courante (phrases 1 à 3), énonce ensuite sa règle (phrase 4), puis l’applique et la défend (phrases 5 et 6)."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe d’explication sur le deuxième moment.",
+       "corrige": [
+        "Après avoir montré la faiblesse de la confiance seule, l’auteur conclut avec « donc ». Il ne demande pas de renoncer à l’honnêteté, mais de ne plus chercher « un maître parfait », c’est-à-dire un responsable dont la qualité dispenserait de toute règle. La formule « qu’aucun maître n’ait besoin de l’être » renverse l’attente : la sécurité ne dépend plus de ce que vaut un individu, mais de la façon dont les rôles sont disposés. Une trésorière et un président distincts, qui rendent des comptes, protègent le groupe même si l’un d’eux faiblit."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Le texte montre que choisir une personne honnête ne suffit pas, parce qu’un caractère peut changer et qu’une erreur sans contrôle demeure.",
+        "Il propose de séparer les rôles et de permettre les questions. Cette organisation ne remplace pas l’honnêteté, mais elle évite de tout lui demander."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--s-science-evidence",
+   "titre": "La science face à ce que l’on voit",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Questions de cours",
+     "enonce": "Réponds par des phrases complètes.",
+     "questions": [
+      {
+       "enonce": "Qu’est-ce qu’un obstacle épistémologique selon Bachelard ? Donne un exemple de ton choix.",
+       "corrige": [
+        "C’est une habitude de pensée qui empêche de connaître : évidence, préjugé ou savoir ancien que l’on ne questionne plus.",
+        "Exemple : croire qu’un produit est la cause d’une bonne récolte parce qu’on l’a employé une fois cette année-là."
+       ]
+      },
+      {
+       "enonce": "Que demande Popper à une théorie scientifique ? « Réfutable » veut-il dire « faux » ?",
+       "corrige": [
+        "Une théorie scientifique doit pouvoir être réfutée : elle interdit certains résultats, de sorte qu’on puisse en principe la mettre en défaut.",
+        "Réfutable ne veut pas dire faux : une bonne théorie prend le risque d’être contredite et résiste aux essais."
+       ]
+      },
+      {
+       "enonce": "Quelle différence fait-on entre expliquer par des causes et comprendre ?",
+       "corrige": [
+        "Expliquer, c’est chercher des relations générales entre des phénomènes.",
+        "Comprendre, c’est chercher le sens qu’une action a pour ceux qui la font ; Dilthey insiste sur cette compréhension dans les sciences de l’esprit.",
+        "Les deux se complètent : on peut compter des départs et écouter les raisons des personnes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Mettre une idée à l’épreuve",
+     "enonce": "Données fictives. Un jardinier dit : « Mes plants poussent mieux quand je les arrose le soir. » Il l’a remarqué cette année.",
+     "questions": [
+      {
+       "enonce": "Pourquoi cette remarque ne suffit-elle pas ?",
+       "corrige": [
+        "Il n’a pas de comparaison : on ignore comment les plants auraient poussé avec un arrosage du matin.",
+        "D’autres facteurs ont pu agir : la pluie, le sol, la qualité des semences."
+       ]
+      },
+      {
+       "enonce": "Propose un essai avec un témoin.",
+       "corrige": [
+        "Prendre deux rangées de plants semblables, sur le même sol, avec la même quantité d’eau.",
+        "Arroser l’une le soir et l’autre, le témoin, le matin : un seul facteur change, l’heure.",
+        "Mesurer la hauteur des plants à dates fixes, puis recommencer."
+       ]
+      },
+      {
+       "enonce": "Les plants du soir poussent mieux dans cet essai. Que peux-tu affirmer ?",
+       "corrige": [
+        "L’hypothèse est soutenue dans les conditions de l’essai.",
+        "Elle n’est pas démontrée pour toutes les plantes, tous les sols ni toutes les saisons : on l’accepte provisoirement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Dissertation",
+     "enonce": "Sujet : « Faut-il se méfier de ce que l’on voit pour connaître ? »",
+     "questions": [
+      {
+       "enonce": "Analyse le sujet et formule la problématique.",
+       "corrige": [
+        "« Se méfier » n’est pas rejeter : c’est ne pas accorder sa confiance sans examen. « Ce que l’on voit » : l’apparence donnée par les sens. « Connaître » : savoir avec des raisons contrôlables.",
+        "Sans les sens, pas d’observation ; mais le Soleil semble tourner autour de nous.",
+        "Problématique : comment les sens peuvent-ils être à la fois une source de la connaissance et une cause d’erreur ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé en trois parties.",
+       "corrige": [
+        "I. Voir est un point de départ : l’observation pose les problèmes et contrôle les hypothèses ; Ibn al-Haytham soumet des questions d’optique à des expériences.",
+        "II. Voir peut tromper : le mouvement apparent du Soleil ne donne pas sa cause ; l’opinion confond l’utile et le vrai.",
+        "III. Il faut donc voir avec méthode : choisir une question, des instruments, des témoins, et laisser d’autres refaire l’essai."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Chaque matin, nous voyons le Soleil se lever d’un côté et, le soir, se coucher de l’autre. Rien ne paraît plus sûr, et pourtant la science explique ce mouvement par le mouvement de la Terre.",
+        "Faut-il se méfier de ce que l’on voit pour connaître ?",
+        "Connaître, c’est savoir avec des raisons que d’autres peuvent contrôler. Comment les sens peuvent-ils à la fois nous instruire et nous égarer ?",
+        "Nous verrons que voir est un point de départ, puis qu’il peut tromper, enfin qu’il faut observer avec méthode."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la troisième partie.",
+       "corrige": [
+        "La bonne réponse à l’erreur des sens n’est pas de fermer les yeux, mais de mieux regarder. En effet, une observation devient une preuve quand on sait quelle question elle tranche et dans quelles conditions elle a été faite. Galilée observe le ciel à la lunette et mathématise le mouvement : l’instrument et le calcul donnent au regard ce que l’œil seul ne donnait pas. De plus, une autre personne peut refaire l’observation et signaler une erreur. La méfiance utile porte donc moins sur les yeux que sur les conclusions trop rapides."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Ce que nous voyons nous instruit, mais n’indique pas toujours la cause de ce que nous voyons.",
+        "Il faut donc se méfier non de l’observation elle-même, mais de l’évidence qui prétend se passer d’examen. Observer, comparer et faire contrôler permet à la vue de servir la connaissance."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

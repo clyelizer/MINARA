@@ -3732,5 +3732,219 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "11E-SES-economie--s-d-production-entreprise",
+   "titre": "Produire : facteurs, coûts et valeur ajoutée",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Les notions",
+     "enonce": "Réponds avec précision et donne un exemple pris autour de toi.",
+     "questions": [
+      {
+       "enonce": "Définis la production et distingue production marchande et non marchande.",
+       "corrige": [
+        "La production est l’activité qui crée des biens ou des services avec du travail et des moyens, pour satisfaire des besoins.",
+        "Marchande : vendue sur un marché à un prix qui couvre une bonne partie du coût, comme le pain.",
+        "Non marchande : fournie gratuitement ou presque, comme une vaccination publique."
+       ]
+      },
+      {
+       "enonce": "Distingue capital fixe et capital circulant.",
+       "corrige": [
+        "Le capital fixe sert pendant plusieurs périodes : un four.",
+        "Le capital circulant est transformé ou détruit : la farine."
+       ]
+      },
+      {
+       "enonce": "Distingue un coût fixe et un coût variable.",
+       "corrige": [
+        "Le coût fixe ne dépend pas de la quantité à court terme : un loyer.",
+        "Le coût variable change avec la quantité : les matières premières."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "L’atelier de jus",
+     "enonce": "Données fictives. À Sikasso, un atelier vend 150 bouteilles de jus par jour à 600 F. Les consommations intermédiaires (fruits, sucre, bouteilles) coûtent 30 000 F. Deux personnes travaillent chacune 6 heures.",
+     "questions": [
+      {
+       "enonce": "Calcule la recette et la valeur ajoutée de la journée.",
+       "corrige": [
+        "Recette : $150 \\times 600 = 90\\,000$ F.",
+        "Valeur ajoutée : $90\\,000 - 30\\,000 = 60\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule la productivité du travail en bouteilles par heure.",
+       "corrige": [
+        "Heures de travail : $2 \\times 6 = 12$.",
+        "$\\dfrac{150}{12} = 12{,}5$ bouteilles par heure."
+       ]
+      },
+      {
+       "enonce": "Indique à qui peut être distribuée la valeur ajoutée.",
+       "corrige": [
+        "Aux travailleurs (salaires), à l’État (impôts), aux prêteurs (intérêts).",
+        "Le reste rémunère le propriétaire ou finance l’investissement."
+       ]
+      },
+      {
+       "enonce": "Avec un pressoir, les mêmes personnes produisent 240 bouteilles dans le même temps. Calcule la hausse de productivité en pourcentage.",
+       "corrige": [
+        "Nouvelle productivité : $\\dfrac{240}{12} = 20$ bouteilles par heure.",
+        "$\\dfrac{20 - 12{,}5}{12{,}5} \\times 100 = 60$ %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : faut-il ouvrir un second stand ?",
+     "enonce": "Données fictives. Un stand a un coût fixe de 40 000 F par jour. Chaque bouteille coûte 200 F à produire et se vend 600 F.",
+     "questions": [
+      {
+       "enonce": "Exprime le coût total et la recette en fonction de la quantité q.",
+       "corrige": [
+        "Coût total : $40\\,000 + 200q$.",
+        "Recette : $600q$."
+       ]
+      },
+      {
+       "enonce": "Calcule le seuil de rentabilité.",
+       "corrige": [
+        "On résout $600q = 40\\,000 + 200q$, soit $400q = 40\\,000$.",
+        "$q = 100$ bouteilles."
+       ]
+      },
+      {
+       "enonce": "Calcule le résultat pour 150 bouteilles.",
+       "corrige": [
+        "$600 \\times 150 - (40\\,000 + 200 \\times 150) = 90\\,000 - 70\\,000 = 20\\,000$ F de bénéfice."
+       ]
+      },
+      {
+       "enonce": "Rédige une réponse argumentée : le second stand, avec les mêmes coûts, pourrait vendre 80 bouteilles par jour. Faut-il l’ouvrir ?",
+       "corrige": [
+        "À 80 bouteilles : $600 \\times 80 - (40\\,000 + 200 \\times 80) = 48\\,000 - 56\\,000 = -8\\,000$ F.",
+        "La quantité est sous le seuil de 100 : le stand perdrait de l’argent.",
+        "Il ne faut l’ouvrir que si les ventes peuvent dépasser 100 bouteilles ou si le coût fixe peut baisser. L’entreprise doit aussi penser à l’emploi et à l’évolution de la demande."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-SES-economie--s-c-marche-circuit",
+   "titre": "Marché, prix et circuit économique",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Le marché de l’oignon",
+     "enonce": "Données fictives. Au marché de Kati, pour un kilogramme d’oignons : à 200 F, la demande est de 90 kg et l’offre de 30 kg ; à 300 F, la demande est de 60 kg et l’offre de 60 kg ; à 400 F, la demande est de 40 kg et l’offre de 80 kg.",
+     "questions": [
+      {
+       "enonce": "Énonce la loi de la demande et la loi de l’offre et vérifie-les ici.",
+       "corrige": [
+        "Quand le prix monte, la quantité demandée baisse en général : 90, puis 60, puis 40.",
+        "Quand le prix monte, la quantité offerte augmente : 30, puis 60, puis 80."
+       ]
+      },
+      {
+       "enonce": "Quel est le prix d’équilibre ?",
+       "corrige": [
+        "300 F : l’offre et la demande valent toutes deux 60 kg."
+       ]
+      },
+      {
+       "enonce": "Que se passe-t-il au prix de 200 F et au prix de 400 F ?",
+       "corrige": [
+        "À 200 F : pénurie de $90 - 30 = 60$ kg.",
+        "À 400 F : excédent de $80 - 40 = 40$ kg."
+       ]
+      },
+      {
+       "enonce": "Une mauvaise récolte réduit l’offre à chaque prix. Que prévoit-on pour le prix et la quantité ?",
+       "corrige": [
+        "L’offre se déplace vers moins de quantité.",
+        "Toutes choses égales par ailleurs, le prix d’équilibre monte et la quantité échangée baisse."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Le pouvoir d’achat",
+     "enonce": "Données fictives. Le panier d’un ménage coûtait 30 000 F une année et 33 000 F l’année suivante.",
+     "questions": [
+      {
+       "enonce": "Calcule l’indice des prix de la seconde année, base 100.",
+       "corrige": [
+        "$\\dfrac{33\\,000}{30\\,000} \\times 100 = 110$.",
+        "Les prix du panier ont augmenté de 10 %."
+       ]
+      },
+      {
+       "enonce": "Le revenu du ménage a augmenté de 5 % sur la même période. Que devient son pouvoir d’achat, au dixième près ?",
+       "corrige": [
+        "Coefficient : $\\dfrac{1{,}05}{1{,}10} \\approx 0{,}955$.",
+        "Le pouvoir d’achat baisse d’environ $4{,}5$ %."
+       ]
+      },
+      {
+       "enonce": "Une seule hausse de prix suffit-elle pour parler d’inflation ?",
+       "corrige": [
+        "Non : l’inflation est une hausse durable et générale du niveau des prix."
+       ]
+      },
+      {
+       "enonce": "Cite les trois fonctions de la monnaie.",
+       "corrige": [
+        "Intermédiaire des échanges, unité de compte, réserve de valeur."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition : le circuit économique",
+     "enonce": "Rédige une réponse organisée à la question : « Comment l’argent circule-t-il entre les agents économiques ? »",
+     "questions": [
+      {
+       "enonce": "Nomme les principaux agents et leur rôle.",
+       "corrige": [
+        "Les ménages consomment, épargnent et fournissent du travail.",
+        "Les entreprises produisent.",
+        "Les banques financent ; les administrations publiques prélèvent et redistribuent ; le reste du monde échange avec le pays."
+       ]
+      },
+      {
+       "enonce": "Rédige une introduction avec problématique et annonce du plan.",
+       "corrige": [
+        "« Chaque jour, un salaire est versé, un achat est fait, un impôt est payé. Ces opérations ne sont pas isolées. Comment l’argent circule-t-il entre les agents ? Nous verrons d’abord les échanges entre ménages et entreprises, puis le rôle des banques, de l’État et du reste du monde. »"
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe sur le circuit entre ménages et entreprises.",
+       "corrige": [
+        "« Les ménages offrent leur travail aux entreprises : c’est un flux réel. En échange, ils reçoivent un salaire : c’est un flux monétaire de sens contraire. Ils achètent ensuite des biens aux entreprises et paient ce qu’ils consomment. L’argent versé en salaires revient ainsi en partie aux producteurs. »"
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe sur les fuites et les injections.",
+       "corrige": [
+        "« Tout revenu n’est pas dépensé aussitôt. L’épargne, les impôts et les achats à l’étranger sont des fuites du circuit. Les banques peuvent prêter l’épargne à une entreprise qui investit : c’est une injection. De même, les dépenses de l’État et les exportations sont des injections : elles ajoutent de la dépense. »"
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "« L’argent circule donc en boucle entre les agents, avec des sorties et des entrées. Comprendre ce circuit aide à voir qu’une décision d’un agent touche les autres. On peut alors se demander ce qui se passe quand l’épargne n’est pas prêtée. »"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

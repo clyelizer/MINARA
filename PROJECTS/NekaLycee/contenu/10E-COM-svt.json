@@ -2550,5 +2550,219 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "10E-COM-svt--s-d-ecosystemes",
+   "titre": "Autour d’une mare : écosystème et chaînes alimentaires",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Décrire un écosystème",
+     "enonce": "Une mare près d’un village contient de l’eau, de la vase, des algues, des plantes, des insectes, des grenouilles, des poissons et des hérons. La lumière du soleil l’éclaire.",
+     "questions": [
+      {
+       "enonce": "Définis un écosystème, un biotope et une biocénose.",
+       "corrige": [
+        "Un écosystème est formé d’un milieu de vie et des êtres vivants qui l’occupent, avec leurs relations.",
+        "Le biotope est le milieu ; la biocénose est l’ensemble des êtres vivants."
+       ]
+      },
+      {
+       "enonce": "Range les éléments cités dans le biotope ou dans la biocénose.",
+       "corrige": [
+        "Biotope : eau, vase, lumière du soleil.",
+        "Biocénose : algues, plantes, insectes, grenouilles, poissons, hérons."
+       ]
+      },
+      {
+       "enonce": "Donne un facteur abiotique et un facteur biotique qui agissent sur les grenouilles.",
+       "corrige": [
+        "Abiotique, non vivant : la quantité d’eau ou la température.",
+        "Biotique, dû aux êtres vivants : le héron qui les mange, ou les insectes qu’elles mangent."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Qui mange qui ?",
+     "enonce": "Données fictives. Les élèves ont noté : les insectes mangent les plantes ; les grenouilles mangent les insectes ; les poissons mangent les algues et des insectes ; le héron mange les grenouilles et les poissons.",
+     "questions": [
+      {
+       "enonce": "Écris deux chaînes alimentaires de cette mare.",
+       "corrige": [
+        "$\\text{plantes} \\rightarrow \\text{insectes} \\rightarrow \\text{grenouilles} \\rightarrow \\text{héron}$.",
+        "$\\text{algues} \\rightarrow \\text{poissons} \\rightarrow \\text{héron}$."
+       ]
+      },
+      {
+       "enonce": "Que signifie la flèche ?",
+       "corrige": [
+        "Elle signifie « est mangé par » : elle indique le sens du passage de la matière."
+       ]
+      },
+      {
+       "enonce": "Quels sont les producteurs ? Pourquoi les appelle-t-on ainsi ?",
+       "corrige": [
+        "Les algues et les plantes.",
+        "Ils fabriquent leur matière organique à partir de matière minérale grâce à la lumière."
+       ]
+      },
+      {
+       "enonce": "Si les grenouilles disparaissent, que peut-on prévoir pour les insectes et pour le héron ?",
+       "corrige": [
+        "Les insectes, moins mangés, peuvent devenir plus nombreux et manger davantage de plantes.",
+        "Le héron perd une partie de sa nourriture et chasse plus de poissons, ou devient moins nombreux.",
+        "Ce sont des prévisions : l’équilibre réel dépend aussi d’autres facteurs."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : matière et énergie",
+     "enonce": "Données fictives. Sur une surface de la mare, la biomasse est de $12\\,000$ kg pour les producteurs, $1\\,200$ kg pour les consommateurs de premier rang et $120$ kg pour ceux de second rang.",
+     "questions": [
+      {
+       "enonce": "Que signifie le mot biomasse ? Décris la pyramide correspondante.",
+       "corrige": [
+        "La biomasse est la masse de matière vivante d’un niveau sur une surface donnée.",
+        "La pyramide a trois étages : les producteurs, large base, puis deux étages de plus en plus étroits."
+       ]
+      },
+      {
+       "enonce": "Calcule quel pourcentage de la biomasse d’un niveau se retrouve au niveau suivant.",
+       "corrige": [
+        "$\\dfrac{1\\,200}{12\\,000} \\times 100 = 10$ %.",
+        "$\\dfrac{120}{1\\,200} \\times 100 = 10$ %."
+       ]
+      },
+      {
+       "enonce": "Explique pourquoi la biomasse diminue d’un niveau à l’autre.",
+       "corrige": [
+        "Tout n’est pas mangé, et tout ce qui est mangé n’est pas transformé en matière vivante.",
+        "Une grande partie sert à fournir de l’énergie par la respiration, et une partie est rejetée dans les excréments."
+       ]
+      },
+      {
+       "enonce": "Quel est le rôle des décomposeurs dans cette mare ?",
+       "corrige": [
+        "Des bactéries et des champignons transforment cadavres, feuilles mortes et excréments en matière minérale.",
+        "Les plantes et les algues peuvent réutiliser cette matière : elle est recyclée. L’énergie, elle, doit être renouvelée par le Soleil."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--s-c-sol-plantes",
+   "titre": "Nourrir les plantes et protéger le sol",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "La photosynthèse",
+     "enonce": "On étudie la manière dont une plante verte fabrique sa matière organique.",
+     "questions": [
+      {
+       "enonce": "Écris le bilan de la photosynthèse et précise ses conditions.",
+       "corrige": [
+        "$6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2$.",
+        "Elle a lieu à la lumière, dans les parties vertes qui contiennent la chlorophylle."
+       ]
+      },
+      {
+       "enonce": "Une feuille en partie cachée par du papier noir reste plusieurs heures au soleil, puis on la teste à l’eau iodée. Qu’observe-t-on et que conclut-on ?",
+       "corrige": [
+        "Après décoloration, la partie éclairée devient bleu foncé, la partie cachée ne le devient pas.",
+        "La lumière est nécessaire à la fabrication de l’amidon.",
+        "La partie éclairée sert de témoin : on ne change qu’une condition."
+       ]
+      },
+      {
+       "enonce": "Comment l’eau du sol arrive-t-elle aux feuilles ?",
+       "corrige": [
+        "Les poils absorbants des racines font entrer l’eau et les sels minéraux.",
+        "La sève brute les transporte jusqu’aux feuilles ; la transpiration par les stomates aide à la montée."
+       ]
+      },
+      {
+       "enonce": "Compare photosynthèse et respiration.",
+       "corrige": [
+        "La photosynthèse fabrique de la matière organique à la lumière, consomme du dioxyde de carbone et rejette du dioxygène.",
+        "La respiration utilise de la matière organique avec du dioxygène pour libérer de l’énergie et rejette du dioxyde de carbone ; la plante respire jour et nuit."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Trois sols à comparer",
+     "enonce": "Données fictives. Dans trois pots percés, on verse 200 mL d’eau sur la même quantité de sol sec. Après une heure, il s’est écoulé : 150 mL pour le sol A ; 40 mL pour le sol B ; 100 mL pour le sol C.",
+     "questions": [
+      {
+       "enonce": "Quel volume d’eau chaque sol a-t-il retenu ?",
+       "corrige": [
+        "A : $200 - 150 = 50$ mL.",
+        "B : $200 - 40 = 160$ mL.",
+        "C : $200 - 100 = 100$ mL."
+       ]
+      },
+      {
+       "enonce": "Lequel est sableux, argileux ou limoneux ? Justifie.",
+       "corrige": [
+        "A est très perméable et retient peu : il est sableux.",
+        "B retient beaucoup et laisse peu passer : il est argileux.",
+        "C est intermédiaire : il est limoneux."
+       ]
+      },
+      {
+       "enonce": "Pourquoi faut-il verser la même quantité d’eau et de sol dans les trois pots ?",
+       "corrige": [
+        "Pour comparer, on ne doit changer qu’un facteur : la nature du sol. Sinon, on ne saurait pas d’où vient la différence."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : le champ de mil de Fatou",
+     "enonce": "Données fictives. Fatou cultive une parcelle de $0{,}5$ ha en pente près de Ségou. Elle y récolte 450 kg de mil. La pluie emporte la terre et le rendement baisse.",
+     "questions": [
+      {
+       "enonce": "Calcule le rendement en kg par hectare.",
+       "corrige": [
+        "$\\text{rendement} = \\dfrac{450}{0{,}5} = 900$ kg/ha."
+       ]
+      },
+      {
+       "enonce": "Nomme le phénomène qui emporte la terre et explique pourquoi il appauvrit le sol.",
+       "corrige": [
+        "C’est l’érosion par l’eau.",
+        "Elle emporte d’abord la couche de surface, la plus riche en humus et en sels minéraux."
+       ]
+      },
+      {
+       "enonce": "Propose trois actions à Fatou et justifie chacune.",
+       "corrige": [
+        "Placer des obstacles le long des courbes de niveau : ils freinent l’eau.",
+        "Apporter du compost ou du fumier : il rend de la matière organique et des sels au sol.",
+        "Alterner le mil avec une légumineuse et garder le sol couvert : cela entretient la fertilité et protège la surface."
+       ]
+      },
+      {
+       "enonce": "Après ces actions, la récolte passe à 700 kg. Calcule le nouveau rendement et le pourcentage d’augmentation, arrondi à l’unité.",
+       "corrige": [
+        "$\\dfrac{700}{0{,}5} = 1\\,400$ kg/ha.",
+        "$\\dfrac{1\\,400 - 900}{900} \\times 100 \\approx 56$ %."
+       ]
+      },
+      {
+       "enonce": "Fatou peut-elle affirmer que seules ses actions expliquent la hausse ?",
+       "corrige": [
+        "Non : la pluie ou les parasites ont pu changer d’une année à l’autre.",
+        "Il faudrait comparer, la même année, avec une parcelle témoin voisine cultivée comme avant."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

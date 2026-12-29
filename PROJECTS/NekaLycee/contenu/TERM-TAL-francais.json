@@ -10153,5 +10153,299 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TAL-francais--s-francais-poeme-puits",
+   "titre": "Commentaire : « Le puits »",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Étudier la forme",
+     "enonce": "Texte écrit pour l’exercice, intitulé « Le puits ». « Le vieux puits se souvient des femmes du matin, / Des seaux qui remontaient en pleurant goutte à goutte, / Des rires que le vent emportait sur la route. / Il est seul à présent au fond du vieux jardin. »",
+     "questions": [
+      {
+       "enonce": "Compte les syllabes du premier vers et donne son nom.",
+       "corrige": [
+        "Le / vieux / puits / se / sou / vient // des / fem / mes / du / ma / tin : 12 syllabes.",
+        "Le e de « femmes » est à l’intérieur du vers, suivi d’une consonne : il compte.",
+        "C’est un alexandrin, avec la césure après la sixième syllabe."
+       ]
+      },
+      {
+       "enonce": "Comment les rimes sont-elles disposées ? Quelle est la qualité de la rime « matin » et « jardin » ?",
+       "corrige": [
+        "Matin (A), goutte (B), route (B), jardin (A) : des rimes embrassées, ABBA.",
+        "Matin et jardin n’ont en commun que le son in : la rime est pauvre. Goutte et route partagent ou puis t : la rime est suffisante."
+       ]
+      },
+      {
+       "enonce": "Nomme deux figures de style et explique leur effet.",
+       "corrige": [
+        "« Le vieux puits se souvient » : personnification. Le puits reçoit une mémoire, il devient le témoin de la vie passée.",
+        "« Des seaux qui remontaient en pleurant goutte à goutte » : personnification encore. Les gouttes deviennent des larmes et annoncent la tristesse."
+       ]
+      },
+      {
+       "enonce": "Quel autre procédé relie les vers 1 à 3, et que produit-il ?",
+       "corrige": [
+        "La reprise de « des » en tête des vers 2 et 3, après « des femmes » au vers 1, forme une énumération : femmes, seaux, rires.",
+        "Elle accumule les souvenirs et rend plus brutal le vers 4, où il ne reste que le puits."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Interpréter",
+     "enonce": "Relie toujours la forme au sens.",
+     "questions": [
+      {
+       "enonce": "Qu’est-ce qui change entre les trois premiers vers et le dernier ?",
+       "corrige": [
+        "Les vers 2 et 3 évoquent le passé à l’imparfait (« remontaient », « emportait ») : ils sont pleins de mouvement.",
+        "Le vers 4 quitte les souvenirs pour la situation actuelle, avec « à présent », et ne garde qu’un état : « il est seul ».",
+        "La tonalité est mélancolique : le poème oppose la vie d’hier au silence d’aujourd’hui."
+       ]
+      },
+      {
+       "enonce": "Propose deux axes de commentaire.",
+       "corrige": [
+        "Axe 1 : un lieu vivant que la mémoire fait revivre.",
+        "Axe 2 : un abandon qui fait du puits une figure de la solitude."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédiger le commentaire",
+     "enonce": "Rédige les passages demandés. Ne prête au poète aucun fait de sa vie.",
+     "questions": [
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Certains lieux gardent pour nous le souvenir de ceux qui les fréquentaient. Le poème Le puits, écrit pour l’exercice, met en scène cette mémoire en quatre alexandrins.",
+        "Comment ces vers font-ils d’un objet ordinaire le témoin d’une vie disparue ?",
+        "Nous étudierons d’abord la vie que le puits se rappelle, puis la solitude où il se trouve."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe du premier axe.",
+       "corrige": [
+        "Le puits apparaît d’abord comme un être qui se souvient. Dès le premier vers, « Le vieux puits se souvient des femmes du matin », la personnification lui prête une mémoire. L’énumération qui suit fait revenir les gestes et les voix : les seaux, puis « des rires que le vent emportait ». Les verbes à l’imparfait, « remontaient » et « emportait », montrent des scènes qui se répétaient. Ainsi, avant même de dire l’abandon, le poème nous fait aimer ce qui a été perdu."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "En rappelant les femmes, les seaux et les rires avant de montrer le puits resté seul, le poème fait d’un puits le gardien d’une vie passée.",
+        "Le dernier vers, simple et calme, transforme ce souvenir en solitude : la mélancolie naît du contraste entre hier et aujourd’hui."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-francais--s-francais-resume-metiers",
+   "titre": "Résumé et discussion : les métiers",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Comprendre le texte",
+     "enonce": "Texte écrit pour l’exercice (250 mots). « On dit volontiers qu’il y a de grands et de petits métiers. Le premier serait celui qu’on exerce assis, avec un dossier et une signature. Le second salit les mains. Cette opinion passe pour du bon sens, et beaucoup de familles la transmettent à leurs enfants. Elle mérite pourtant qu’on l’examine. Un métier rend d’abord un service. Qu’une ville reste une semaine sans ceux qui ramassent les ordures, et chacun mesurera ce qu’il leur doit. L’utilité d’un travail ne se lit donc pas sur le costume de celui qui l’accomplit. Elle se lit dans les besoins auxquels il répond. Un métier demande ensuite un savoir. Le maçon juge la solidité d’un mur, la teinturière dose ses couleurs, le mécanicien reconnaît une panne au bruit du moteur. Ces connaissances s’acquièrent lentement, par l’observation, les essais et les erreurs. Les appeler simples, c’est avouer qu’on ne les a jamais essayées. Il ne faut pas pour autant embellir la réalité. Certains travaux usent le corps, rapportent peu et ne protègent personne en cas de maladie. Celui qui les fait n’est pas moins digne, mais les conditions qu’on lui impose peuvent l’être. Honorer un métier ne consiste donc pas à le célébrer dans les discours. Cela consiste à le payer justement, à le rendre plus sûr et à permettre de s’y former. Alors seulement, un jeune pourra choisir son activité sans honte et sans illusion. »",
+     "questions": [
+      {
+       "enonce": "Quel est le thème du texte, et quelle est la thèse de l’auteur ?",
+       "corrige": [
+        "Thème : la valeur des métiers.",
+        "Thèse : on a tort de classer les métiers en grands et petits selon leur apparence ; il faut les juger sur leur utilité et leur savoir, et améliorer leurs conditions."
+       ]
+      },
+      {
+       "enonce": "Dégage les étapes du raisonnement avec leurs liens logiques.",
+       "corrige": [
+        "1. Une opinion courante est exposée, puis mise en doute (« pourtant »).",
+        "2. Premier argument : l’utilité (« d’abord », « donc »). 3. Deuxième argument : le savoir (« ensuite »).",
+        "4. Concession sur les conditions de travail (« pour autant »), puis conséquence : ce qu’honorer veut dire. 5. Résultat attendu."
+       ]
+      },
+      {
+       "enonce": "Explique avec tes mots « L’utilité d’un travail ne se lit donc pas sur le costume de celui qui l’accomplit ».",
+       "corrige": [
+        "L’importance d’une activité ne se juge pas à l’allure de celui qui l’exerce, mais à ce qu’elle apporte aux autres."
+       ]
+      },
+      {
+       "enonce": "Relève les trois exemples de métiers qui suivent la phrase « Un métier demande ensuite un savoir » et dis quelle idée ils illustrent.",
+       "corrige": [
+        "Le maçon, la teinturière et le mécanicien.",
+        "Ils illustrent une seule idée : les métiers manuels demandent des connaissances. Dans le résumé, on garde l’idée et l’on supprime les exemples."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Résumer",
+     "enonce": "Résume le texte en environ 63 mots, avec une marge de 10 % (de 57 à 69 mots). Indique ton nombre de mots. Règle de compte du cours : un article élidé compte pour un mot, un mot à trait d’union aussi.",
+     "questions": [
+      {
+       "enonce": "Rédige le résumé.",
+       "corrige": [
+        "Garder l’ordre des idées, supprimer les exemples, ne pas donner son avis et ne pas écrire « l’auteur dit que ».",
+        "On place souvent le travail de bureau au-dessus du travail manuel. Cette hiérarchie est discutable. La valeur d’une activité tient aux besoins qu’elle satisfait, non à l’apparence du travailleur. Elle suppose aussi des compétences lentement acquises. Cependant, plusieurs métiers restent pénibles, mal payés et sans protection. Les respecter exige donc un salaire juste, la sécurité et la formation, pour permettre un choix libre. (66 mots)"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Discuter",
+     "enonce": "Sujet : « Choisir son métier, est-ce seulement choisir un revenu ? »",
+     "questions": [
+      {
+       "enonce": "Analyse le sujet et formule la problématique.",
+       "corrige": [
+        "« Seulement » : le revenu compte, mais la question demande s’il épuise le choix.",
+        "Problématique : un métier n’est-il qu’un moyen de gagner sa vie, ou engage-t-il aussi la personne, ses capacités et sa place parmi les autres ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan dialectique.",
+       "corrige": [
+        "I. Le revenu est premier : se nourrir, se loger, se soigner, aider les siens.",
+        "II. Mais un métier donne aussi un savoir-faire, une autonomie, des liens, et il peut user le corps : le salaire ne dit pas tout.",
+        "III. Bien choisir, c’est peser plusieurs critères : utilité, compétence, revenu, conditions et liberté de refuser."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Devant un jeune qui cherche sa voie, la famille demande souvent d’abord combien il gagnera.",
+        "Choisir son métier, est-ce seulement choisir un revenu ?",
+        "Un métier est un savoir-faire qui s’apprend et dont on espère vivre. N’est-il qu’un moyen de gagner de l’argent, ou engage-t-il toute la personne ?",
+        "Nous verrons la place du revenu, puis ce qui le dépasse, enfin comment peser les deux."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Un métier apporte pourtant plus qu’une somme d’argent. En effet, celui qui l’exerce y développe des capacités et se rend utile à d’autres. Imaginons deux emplois payés de la même façon : dans l’un, on apprend à réparer des motos et l’on connaît ses clients ; dans l’autre, on répète un seul geste sans rien décider. Le revenu est égal, la vie ne l’est pas. Choisir un métier, c’est donc aussi choisir ce que l’on va devenir en travaillant."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Le revenu est une condition nécessaire, car sans lui le métier ne fait pas vivre. Il n’est pas la seule : le savoir, les conditions et la liberté comptent aussi.",
+        "Choisir son métier n’est donc pas seulement choisir un revenu, même si celui qui a peu de ressources a souvent moins de choix que les autres."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-francais--s-francais-theatre-scene",
+   "titre": "Le théâtre : lire une scène et disserter",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Analyser la scène",
+     "enonce": "Texte écrit pour l’exercice. La scène se passe dans une cour, le soir. MADOU (entrant, un grand sac à la main) : « Grand-mère, ne demande rien. Tout va très bien. » LA GRAND-MÈRE (sans lever les yeux de son coton) : « Je n’ai rien demandé. » MADOU : « La ville m’adore. Mon patron pleure quand je m’absente. » LA GRAND-MÈRE : « Il doit pleurer beaucoup, puisque te voilà avec toutes tes affaires. » MADOU (après un silence, à part) : « Elle a compté les chemises. » LA GRAND-MÈRE (lui approchant une calebasse) : « Assieds-toi. Le mensonge donne faim. »",
+     "questions": [
+      {
+       "enonce": "Qui est là, et que veut chacun ?",
+       "corrige": [
+        "Madou veut faire croire à sa réussite alors qu’il rentre avec toutes ses affaires.",
+        "La grand-mère veut lui faire comprendre qu’elle a vu la vérité, puis l’accueillir."
+       ]
+      },
+      {
+       "enonce": "Relève les didascalies et dis ce qu’elles apprennent.",
+       "corrige": [
+        "« Un grand sac à la main » : indice visible du départ de la ville, qui contredit ses paroles.",
+        "« Sans lever les yeux » : la grand-mère semble ne rien voir, et pourtant elle a tout vu.",
+        "« Après un silence, à part » : le masque tombe. « Lui approchant une calebasse » : le geste d’accueil."
+       ]
+      },
+      {
+       "enonce": "Explique la double énonciation dans la réplique « Elle a compté les chemises ».",
+       "corrige": [
+        "La parole est un aparté : la grand-mère est censée ne pas l’entendre, mais le public l’entend.",
+        "Le spectateur devient complice : il sait que Madou se sait découvert."
+       ]
+      },
+      {
+       "enonce": "D’où vient le comique de la scène ?",
+       "corrige": [
+        "De l’exagération de Madou : un patron qui pleure.",
+        "De la réplique de la grand-mère, qui feint de le croire pour retourner son mensonge contre lui."
+       ]
+      },
+      {
+       "enonce": "Quel est le ton de la dernière réplique ? Justifie.",
+       "corrige": [
+        "Il mêle le comique et la tendresse : elle dit clairement le mensonge, mais elle offre à manger au lieu d’humilier.",
+        "La scène fait rire d’un défaut sans rejeter la personne."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Commenter",
+     "enonce": "Appuie-toi sur tes réponses précédentes.",
+     "questions": [
+      {
+       "enonce": "Propose deux axes et un titre pour chacun.",
+       "corrige": [
+        "Axe 1 : un jeune homme joue la réussite (paroles exagérées, sac qui le trahit).",
+        "Axe 2 : une grand-mère qui voit tout et accueille (réplique ironique, geste de la calebasse)."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe du premier axe.",
+       "corrige": [
+        "Madou construit un personnage à l’intérieur même de la scène. Avant toute question, il affirme : « Tout va très bien. » Cette défense sans attaque éveille le soupçon. Il en ajoute ensuite trop : « Mon patron pleure quand je m’absente. » L’exagération fait rire, d’autant que le grand sac montre au public qu’il n’est pas en simple visite. Le comique naît ainsi de l’écart entre ce que l’on entend et ce que l’on voit."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Dissertation",
+     "enonce": "Sujet : « Une pièce de théâtre a-t-elle besoin d’être jouée pour être comprise ? »",
+     "questions": [
+      {
+       "enonce": "Définis les mots et formule la problématique.",
+       "corrige": [
+        "Jouée : dite et mise en scène par des acteurs devant un public. Comprise : saisie dans son sens et ses effets.",
+        "Le théâtre est écrit pour être joué, mais on lit aussi des pièces en classe.",
+        "Problématique : le sens d’une pièce est-il tout entier dans le texte, ou naît-il de la représentation ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. La lecture permet de comprendre : les répliques et les didascalies donnent le conflit ; on peut relire et analyser.",
+        "II. La représentation ajoute ce que le texte suggère : voix, gestes, silences, rire du public ; le kotèba mêle musique, danse et saynètes.",
+        "III. Lire, c’est déjà mettre en scène dans sa tête : le bon lecteur imagine le jeu."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Sur une place, des villageois rient ensemble devant des acteurs, tandis qu’un élève lit seul une comédie à sa table.",
+        "Une pièce de théâtre a-t-elle besoin d’être jouée pour être comprise ?",
+        "Comprendre, c’est saisir un conflit, des personnages et leurs effets. Le sens est-il dans le texte, ou naît-il sur la scène ?",
+        "Nous verrons ce que la lecture permet, puis ce que le jeu ajoute, enfin comment lire en imaginant la scène."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "La lecture donne accès au conflit et permet de revenir sur les mots ; le jeu fait entendre et voir ce que le texte laisse à deviner.",
+        "Une pièce peut donc être comprise à la lecture, à condition de la lire comme un texte fait pour la scène : la représentation l’accomplit sans rendre la lecture inutile."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

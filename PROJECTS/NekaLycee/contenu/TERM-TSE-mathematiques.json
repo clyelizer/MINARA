@@ -11628,5 +11628,570 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSE-mathematiques--s-sujet-1",
+   "titre": "Similitude, congruences et logarithme",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Une similitude dans le plan complexe",
+     "enonce": "Le plan est rapporté à un repère orthonormé direct. On considère l’application $s$ qui, au point $M$ d’affixe $z$, associe le point $M'$ d’affixe $z'$ définie par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Donne le module et un argument de $1 + i$, puis précise la nature de $s$.",
+       "corrige": [
+        "$|1+i| = \\sqrt{2}$ et $1+i = \\sqrt{2}\\,e^{i\\pi/4}$.",
+        "L’écriture est de la forme $z' = az + b$ avec $a \\ne 0$ et $a \\ne 1$ : $s$ est une similitude directe de rapport $\\sqrt{2}$ et d’angle $\\dfrac{\\pi}{4}$."
+       ]
+      },
+      {
+       "enonce": "Détermine l’affixe du centre $\\Omega$ de $s$.",
+       "corrige": [
+        "Le centre vérifie $\\omega = (1+i)\\omega + 2 - i$, soit $-i\\,\\omega = 2 - i$.",
+        "Donc $\\omega = \\dfrac{2-i}{-i} = \\dfrac{(2-i)\\,i}{1} = 1 + 2i$."
+       ]
+      },
+      {
+       "enonce": "Calcule l’affixe de l’image $A'$ du point $A$ d’affixe $2 + 2i$, puis vérifie que $\\Omega A' = \\sqrt{2}\\,\\Omega A$.",
+       "corrige": [
+        "$z_{A'} = (1+i)(2+2i) + 2 - i = 4i + 2 - i = 2 + 3i$.",
+        "$\\Omega A = |2+2i - (1+2i)| = 1$ et $\\Omega A' = |2+3i - (1+2i)| = |1+i| = \\sqrt{2}$.",
+        "On a bien $\\Omega A' = \\sqrt{2}\\,\\Omega A$."
+       ]
+      }
+     ],
+     "formule": "z' = (1+i)z + 2 - i"
+    },
+    {
+     "titre": "Congruences",
+     "enonce": "On travaille avec les entiers.",
+     "questions": [
+      {
+       "enonce": "Calcule les restes de $7$, $7^2$, $7^3$ et $7^4$ dans la division par $10$.",
+       "corrige": [
+        "$7 \\equiv 7$, $7^2 = 49 \\equiv 9$, $7^3 \\equiv 9 \\times 7 = 63 \\equiv 3$, $7^4 \\equiv 3 \\times 7 = 21 \\equiv 1 \\pmod{10}$."
+       ]
+      },
+      {
+       "enonce": "Quel est le dernier chiffre de $7^{2026}$ ?",
+       "corrige": [
+        "$2026 = 4 \\times 506 + 2$.",
+        "$7^{2026} = (7^4)^{506} \\times 7^2 \\equiv 1 \\times 9 \\pmod{10}$.",
+        "Le dernier chiffre est 9."
+       ]
+      },
+      {
+       "enonce": "Calcule $\\text{PGCD}(143 ; 91)$ par l’algorithme d’Euclide.",
+       "corrige": [
+        "$143 = 91 \\times 1 + 52$ ; $91 = 52 \\times 1 + 39$ ; $52 = 39 \\times 1 + 13$ ; $39 = 13 \\times 3 + 0$.",
+        "Le dernier reste non nul est 13 : le PGCD vaut 13."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : étude d’une fonction avec ln",
+     "enonce": "La fonction $f$ est définie sur $]0 ; +\\infty[$ par la formule ci-dessous. On note $C$ sa courbe dans un repère orthonormé.",
+     "questions": [
+      {
+       "enonce": "Détermine les limites de $f$ en $0^+$ et en $+\\infty$. Interprète-les.",
+       "corrige": [
+        "En $0^+$ : $1 + \\ln x \\to -\\infty$ et $\\dfrac1x \\to +\\infty$, donc $f(x) \\to -\\infty$. La droite $x = 0$ est asymptote.",
+        "En $+\\infty$ : $f(x) = \\dfrac1x + \\dfrac{\\ln x}{x} \\to 0$ par croissances comparées. La droite $y = 0$ est asymptote."
+       ]
+      },
+      {
+       "enonce": "Calcule $f'(x)$ et dresse le tableau de variation en le décrivant par des phrases.",
+       "corrige": [
+        "$f'(x) = \\dfrac{\\frac1x \\times x - (1 + \\ln x)}{x^2} = \\dfrac{-\\ln x}{x^2}$.",
+        "$f'(x)$ est positif sur $]0 ; 1[$, nul en $1$ et négatif sur $]1 ; +\\infty[$.",
+        "$f$ croît sur $]0 ; 1]$, atteint le maximum $f(1) = 1$, puis décroît sur $[1 ; +\\infty[$."
+       ]
+      },
+      {
+       "enonce": "Résous $f(x) = 0$ et donne le signe de $f(x)$.",
+       "corrige": [
+        "$f(x) = 0 \\iff \\ln x = -1 \\iff x = e^{-1}$.",
+        "Comme $x > 0$, le signe de $f(x)$ est celui de $1 + \\ln x$ : négatif sur $]0 ; e^{-1}[$, positif après."
+       ]
+      },
+      {
+       "enonce": "Écris une équation de la tangente à $C$ au point d’abscisse $e^{-1}$.",
+       "corrige": [
+        "$f'(e^{-1}) = \\dfrac{-\\ln(e^{-1})}{e^{-2}} = e^2$ et $f(e^{-1}) = 0$.",
+        "La tangente a pour équation $y = e^2\\left(x - e^{-1}\\right)$, soit $y = e^2 x - e$."
+       ]
+      },
+      {
+       "enonce": "Montre que $F(x) = \\ln x + \\dfrac{(\\ln x)^2}{2}$ est une primitive de $f$.",
+       "corrige": [
+        "$F'(x) = \\dfrac1x + \\dfrac{2\\ln x}{2x} = \\dfrac{1 + \\ln x}{x} = f(x)$."
+       ]
+      },
+      {
+       "enonce": "Calcule, en unités d’aire, l’aire du domaine limité par $C$, l’axe des abscisses et les droites $x = 1$ et $x = e$.",
+       "corrige": [
+        "Sur $[1 ; e]$, $f$ est positive, donc l’aire vaut $F(e) - F(1)$.",
+        "$F(e) = 1 + \\dfrac12$ et $F(1) = 0$ : l’aire vaut $\\dfrac32$ unités d’aire."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{1 + \\ln x}{x}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-sujet-2",
+   "titre": "Tirages, ellipse et refroidissement",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Tirages dans un sac",
+     "enonce": "Un sac contient 7 boules blanches et 5 boules noires, indiscernables au toucher. On tire au hasard 3 boules en même temps.",
+     "questions": [
+      {
+       "enonce": "Combien de tirages différents sont possibles ?",
+       "corrige": [
+        "L’ordre ne compte pas : $\\binom{12}{3} = \\dfrac{12 \\times 11 \\times 10}{6} = 220$."
+       ]
+      },
+      {
+       "enonce": "Calcule la probabilité d’obtenir exactement 2 boules blanches.",
+       "corrige": [
+        "On choisit 2 blanches parmi 7 et 1 noire parmi 5 : $\\binom72 \\times \\binom51 = 21 \\times 5 = 105$.",
+        "$P = \\dfrac{105}{220} = \\dfrac{21}{44}$."
+       ]
+      },
+      {
+       "enonce": "Calcule la probabilité d’obtenir au moins une boule noire.",
+       "corrige": [
+        "L’événement contraire est « trois boules blanches » : $\\binom73 = 35$ tirages.",
+        "$P = 1 - \\dfrac{35}{220} = \\dfrac{37}{44}$."
+       ]
+      },
+      {
+       "enonce": "Dans un autre sac, la proportion de boules rouges est $0{,}2$. On y tire une boule, on la remet, et on recommence jusqu’à 4 tirages en tout. Soit $X$ le nombre de rouges obtenues. Calcule $P(X = 2)$ et $P(X \\ge 1)$.",
+       "corrige": [
+        "Les 4 épreuves sont identiques et indépendantes : $X$ suit la loi $\\mathcal{B}(4 ; 0{,}2)$.",
+        "$P(X=2) = \\binom42 \\times 0{,}2^2 \\times 0{,}8^2 = 6 \\times 0{,}04 \\times 0{,}64 = 0{,}1536$.",
+        "$P(X \\ge 1) = 1 - 0{,}8^4 = 1 - 0{,}4096 = 0{,}5904$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une ellipse",
+     "enonce": "Dans un repère orthonormé, on considère l’ellipse $E$ d’équation ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Donne les sommets, les foyers et l’excentricité de $E$.",
+       "corrige": [
+        "Ici $a = 5$ et $b = 4$. Les sommets sont $(\\pm 5 ; 0)$ et $(0 ; \\pm 4)$.",
+        "$c = \\sqrt{a^2 - b^2} = \\sqrt{9} = 3$ : les foyers sont $(3 ; 0)$ et $(-3 ; 0)$.",
+        "$e = \\dfrac{c}{a} = \\dfrac35$."
+       ]
+      },
+      {
+       "enonce": "Vérifie que le point $M_0\\left(3 ; \\dfrac{16}{5}\\right)$ est sur $E$, puis écris la tangente à $E$ en $M_0$.",
+       "corrige": [
+        "$\\dfrac{9}{25} + \\dfrac{(16/5)^2}{16} = \\dfrac{9}{25} + \\dfrac{16}{25} = 1$ : $M_0$ est sur $E$.",
+        "La tangente est $\\dfrac{3x}{25} + \\dfrac{(16/5)\\,y}{16} = 1$, soit $\\dfrac{3x}{25} + \\dfrac{y}{5} = 1$.",
+        "Elle s’écrit aussi $3x + 5y = 25$."
+       ]
+      }
+     ],
+     "formule": "\\dfrac{x^2}{25} + \\dfrac{y^2}{16} = 1"
+    },
+    {
+     "titre": "Problème : le refroidissement d’un plat",
+     "enonce": "Données fictives. À Ségou, un plat sorti du feu a une température de 80 °C. L’air est à 20 °C. On note $T(t)$ sa température en degrés au bout de $t$ minutes. On admet que $T$ vérifie l’équation ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Résous l’équation différentielle.",
+       "corrige": [
+        "Elle s’écrit $T' = -0{,}1\\,T + 2$, de la forme $y' = ay + b$ avec $a = -0{,}1$ et $b = 2$.",
+        "Les solutions sont $T(t) = C e^{-0{,}1t} - \\dfrac{b}{a} = Ce^{-0{,}1t} + 20$."
+       ]
+      },
+      {
+       "enonce": "Détermine $T(t)$ avec la condition initiale.",
+       "corrige": [
+        "$T(0) = 80$ donne $C + 20 = 80$, donc $C = 60$.",
+        "$T(t) = 20 + 60e^{-0{,}1t}$."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $T$ sur $[0 ; +\\infty[$ et sa limite en $+\\infty$.",
+       "corrige": [
+        "$T'(t) = -6e^{-0{,}1t} < 0$ : $T$ est décroissante.",
+        "$e^{-0{,}1t} \\to 0$, donc $T(t) \\to 20$. Le plat prend peu à peu la température de l’air."
+       ]
+      },
+      {
+       "enonce": "Au bout de combien de temps la température est-elle de 40 °C ?",
+       "corrige": [
+        "$20 + 60e^{-0{,}1t} = 40 \\iff e^{-0{,}1t} = \\dfrac13$.",
+        "$-0{,}1t = -\\ln 3$, donc $t = 10\\ln 3 \\approx 10{,}99$ minutes, soit environ 11 minutes."
+       ]
+      },
+      {
+       "enonce": "Calcule la température moyenne pendant les 10 premières minutes.",
+       "corrige": [
+        "La moyenne vaut $\\dfrac{1}{10}\\displaystyle\\int_0^{10} T(t)\\,dt$.",
+        "Une primitive de $T$ est $20t - 600e^{-0{,}1t}$.",
+        "$\\displaystyle\\int_0^{10} T = 200 - 600e^{-1} + 600 = 800 - 600e^{-1}$.",
+        "La moyenne est $80 - 60e^{-1} \\approx 57{,}93$ °C."
+       ]
+      }
+     ],
+     "formule": "T' = -0{,}1\\,(T - 20)"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-sujet-3",
+   "titre": "Barycentres, oscillations et fonction x puissance x",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Lignes de niveau",
+     "enonce": "Le plan est rapporté à un repère orthonormé. On donne $A(0 ; 0)$, $B(6 ; 0)$ et $C(0 ; 6)$. On note $G$ le barycentre de $(A ; 1)$, $(B ; 2)$, $(C ; 3)$.",
+     "questions": [
+      {
+       "enonce": "Calcule les coordonnées de $G$.",
+       "corrige": [
+        "$x_G = \\dfrac{0 + 2 \\times 6 + 3 \\times 0}{6} = 2$ et $y_G = \\dfrac{0 + 2 \\times 0 + 3 \\times 6}{6} = 3$.",
+        "$G(2 ; 3)$."
+       ]
+      },
+      {
+       "enonce": "On pose $f(M) = MA^2 + 2MB^2 + 3MC^2$. Calcule $f(G)$.",
+       "corrige": [
+        "$GA^2 = 4 + 9 = 13$ ; $GB^2 = 16 + 9 = 25$ ; $GC^2 = 4 + 9 = 13$.",
+        "$f(G) = 13 + 2 \\times 25 + 3 \\times 13 = 102$."
+       ]
+      },
+      {
+       "enonce": "Détermine l’ensemble des points $M$ tels que $f(M) = 198$.",
+       "corrige": [
+        "La somme des coefficients est 6, donc $f(M) = 6\\,MG^2 + f(G)$.",
+        "$6\\,MG^2 + 102 = 198$ donne $MG^2 = 16$.",
+        "L’ensemble est le cercle de centre $G$ et de rayon 4."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un oscillateur",
+     "enonce": "On considère l’équation différentielle $y'' + 4y = 0$.",
+     "questions": [
+      {
+       "enonce": "Donne les solutions, puis celle qui vérifie $y(0) = 2$ et $y'(0) = 3$.",
+       "corrige": [
+        "C’est $y'' + \\omega^2 y = 0$ avec $\\omega = 2$ : $y = A\\cos 2t + B\\sin 2t$.",
+        "$y(0) = A = 2$.",
+        "$y'(t) = -2A\\sin 2t + 2B\\cos 2t$, donc $y'(0) = 2B = 3$ et $B = \\dfrac32$.",
+        "$y(t) = 2\\cos 2t + \\dfrac32 \\sin 2t$."
+       ]
+      },
+      {
+       "enonce": "Donne l’amplitude et la période de cette solution.",
+       "corrige": [
+        "L’amplitude est $\\sqrt{A^2 + B^2} = \\sqrt{4 + \\dfrac94} = \\dfrac52$.",
+        "La période est $\\dfrac{2\\pi}{2} = \\pi$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la fonction x puissance x",
+     "enonce": "La fonction $f$ est définie sur $]0 ; +\\infty[$ par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Écris $f(x)$ avec l’exponentielle et calcule sa limite en $0^+$.",
+       "corrige": [
+        "Pour $x > 0$, $x^x = e^{x\\ln x}$.",
+        "$x\\ln x \\to 0$ en $0^+$, donc $f(x) \\to e^0 = 1$."
+       ]
+      },
+      {
+       "enonce": "Calcule la limite de $f$ en $+\\infty$.",
+       "corrige": [
+        "$x\\ln x \\to +\\infty$, donc $f(x) \\to +\\infty$."
+       ]
+      },
+      {
+       "enonce": "Calcule $f'(x)$ et étudie les variations de $f$.",
+       "corrige": [
+        "$(e^u)' = u' e^u$ avec $u = x\\ln x$ et $u' = \\ln x + 1$.",
+        "$f'(x) = (\\ln x + 1)\\,x^x$, du signe de $\\ln x + 1$.",
+        "$f$ décroît sur $]0 ; e^{-1}]$ puis croît sur $[e^{-1} ; +\\infty[$."
+       ]
+      },
+      {
+       "enonce": "Donne le minimum de $f$ avec une valeur approchée.",
+       "corrige": [
+        "Le minimum est $f(e^{-1}) = e^{-1/e}$.",
+        "$e^{-1/e} \\approx 0{,}692$."
+       ]
+      },
+      {
+       "enonce": "Écris la tangente à la courbe au point d’abscisse 1.",
+       "corrige": [
+        "$f(1) = 1$ et $f'(1) = (0 + 1) \\times 1 = 1$.",
+        "La tangente est $y = (x - 1) + 1$, soit $y = x$."
+       ]
+      },
+      {
+       "enonce": "Montre que l’équation $f(x) = 4$ a une seule solution et trouve-la.",
+       "corrige": [
+        "Sur $]0 ; e^{-1}]$, $f(x) < 1$ : pas de solution.",
+        "Sur $[e^{-1} ; +\\infty[$, $f$ est continue, strictement croissante et va de $e^{-1/e}$ à $+\\infty$ : il y a une seule solution.",
+        "Comme $2^2 = 4$, la solution est $x = 2$."
+       ]
+      }
+     ],
+     "formule": "f(x) = x^x"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-sujet-4",
+   "titre": "Équations en nombres entiers, complexes et réciproque",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Une équation en nombres entiers",
+     "enonce": "On cherche les entiers relatifs $x$ et $y$ tels que $7x + 5y = 3$.",
+     "questions": [
+      {
+       "enonce": "Trouve deux entiers $u$ et $v$ tels que $7u + 5v = 1$, puis une solution de l’équation.",
+       "corrige": [
+        "$7 = 5 + 2$ et $5 = 2 \\times 2 + 1$, donc $1 = 5 - 2 \\times 2 = 5 - 2(7 - 5) = 3 \\times 5 - 2 \\times 7$.",
+        "On prend $u = -2$ et $v = 3$. En multipliant par 3 : $x_0 = -6$, $y_0 = 9$."
+       ]
+      },
+      {
+       "enonce": "Trouve toutes les solutions.",
+       "corrige": [
+        "On a $7(x + 6) = 5(9 - y)$.",
+        "5 divise $7(x+6)$ et est premier avec 7 : d’après Gauss, 5 divise $x + 6$. Donc $x = -6 + 5k$.",
+        "En remplaçant, $y = 9 - 7k$, avec $k$ entier relatif."
+       ]
+      },
+      {
+       "enonce": "Données fictives. Une vendeuse de Mopti a encaissé 11 000 F en vendant des sachets à 500 F et des sachets à 700 F. Quelles sont les possibilités, sachant qu’elle a pu ne vendre qu’une seule sorte de sachets ?",
+       "corrige": [
+        "$500a + 700b = 11\\,000$ équivaut à $5a + 7b = 110$.",
+        "$5a = 110 - 7b$, donc 5 divise $7b$ ; d’après Gauss, 5 divise $b$.",
+        "Avec $a \\ge 0$ et $b \\ge 0$ : $b = 0, 5, 10$ ou $15$.",
+        "Les couples $(a ; b)$ sont $(22 ; 0)$, $(15 ; 5)$, $(8 ; 10)$ et $(1 ; 15)$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Équations dans les complexes",
+     "enonce": "On résout dans l’ensemble des nombres complexes.",
+     "questions": [
+      {
+       "enonce": "Résous $z^2 - 4z + 13 = 0$.",
+       "corrige": [
+        "$\\Delta = 16 - 52 = -36 = (6i)^2$.",
+        "Les solutions sont $2 + 3i$ et $2 - 3i$."
+       ]
+      },
+      {
+       "enonce": "Trouve les racines carrées de $3 + 4i$.",
+       "corrige": [
+        "On cherche $\\delta = x + iy$ avec $x^2 - y^2 = 3$, $2xy = 4$ et $x^2 + y^2 = |3+4i| = 5$.",
+        "On obtient $x^2 = 4$ et $y^2 = 1$, avec $xy > 0$.",
+        "Les racines sont $2 + i$ et $-2 - i$."
+       ]
+      },
+      {
+       "enonce": "Résous $z^3 = 8i$.",
+       "corrige": [
+        "$8i = 8e^{i\\pi/2}$. Les solutions sont $z_k = 2e^{i(\\pi/6 + 2k\\pi/3)}$, pour $k = 0, 1, 2$.",
+        "On obtient $z_0 = \\sqrt3 + i$, $z_1 = -\\sqrt3 + i$ et $z_2 = -2i$.",
+        "Leurs images forment un triangle équilatéral de centre $O$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : une fonction et sa réciproque",
+     "enonce": "La fonction $f$ est définie sur $[0 ; +\\infty[$ par la formule ci-dessous. On note $C$ sa courbe.",
+     "questions": [
+      {
+       "enonce": "Calcule $f'(x)$ et la limite de $f$ en $+\\infty$.",
+       "corrige": [
+        "$f'(x) = \\dfrac{2(x+1) - (2x+1)}{(x+1)^2} = \\dfrac{1}{(x+1)^2} > 0$.",
+        "$f(x) \\to \\dfrac{2x}{x} = 2$ en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "Montre que $f$ est une bijection de $[0 ; +\\infty[$ sur un intervalle $J$ à préciser.",
+       "corrige": [
+        "$f$ est continue et strictement croissante, avec $f(0) = 1$ et une limite égale à 2.",
+        "$f$ est donc une bijection de $[0 ; +\\infty[$ sur $J = [1 ; 2[$."
+       ]
+      },
+      {
+       "enonce": "Exprime $f^{-1}(y)$ pour $y$ dans $J$.",
+       "corrige": [
+        "$y = \\dfrac{2x+1}{x+1} \\iff y x + y = 2x + 1 \\iff x(y - 2) = 1 - y$.",
+        "$f^{-1}(y) = \\dfrac{y-1}{2-y}$."
+       ]
+      },
+      {
+       "enonce": "Calcule $(f^{-1})'\\left(\\dfrac32\\right)$ sans dériver $f^{-1}$.",
+       "corrige": [
+        "$f(1) = \\dfrac32$ et $f'(1) = \\dfrac14 \\ne 0$.",
+        "$(f^{-1})'\\left(\\dfrac32\\right) = \\dfrac{1}{f'(1)} = 4$."
+       ]
+      },
+      {
+       "enonce": "Résous $f(x) = x$ sur $[0 ; +\\infty[$.",
+       "corrige": [
+        "$2x + 1 = x(x+1) \\iff x^2 - x - 1 = 0$.",
+        "Les racines sont $\\dfrac{1 \\pm \\sqrt5}{2}$. Seule $\\dfrac{1 + \\sqrt5}{2}$ est positive."
+       ]
+      },
+      {
+       "enonce": "Calcule l’aire, en unités d’aire, comprise entre $C$, l’axe des abscisses et les droites $x = 0$ et $x = 1$.",
+       "corrige": [
+        "$f(x) = 2 - \\dfrac{1}{x+1}$, et $f > 0$.",
+        "$\\displaystyle\\int_0^1 f = \\left[2x - \\ln(x+1)\\right]_0^1 = 2 - \\ln 2 \\approx 1{,}31$."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{2x+1}{x+1}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-sujet-5",
+   "titre": "Choix, hyperbole et fonction exponentielle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Former une équipe",
+     "enonce": "Données fictives. Un club de Sikasso compte 6 filles et 4 garçons. On choisit 3 personnes pour le représenter.",
+     "questions": [
+      {
+       "enonce": "Combien d’équipes de 3 personnes peut-on former ?",
+       "corrige": [
+        "L’ordre ne compte pas : $\\binom{10}{3} = 120$."
+       ]
+      },
+      {
+       "enonce": "Combien d’équipes comptent exactement 2 filles et 1 garçon ?",
+       "corrige": [
+        "$\\binom62 \\times \\binom41 = 15 \\times 4 = 60$."
+       ]
+      },
+      {
+       "enonce": "On choisit une équipe au hasard. Quelle est la probabilité qu’elle compte au moins une fille ?",
+       "corrige": [
+        "Le contraire est « trois garçons » : $\\binom43 = 4$ équipes.",
+        "$P = 1 - \\dfrac{4}{120} = \\dfrac{29}{30}$."
+       ]
+      },
+      {
+       "enonce": "On désigne une présidente ou un président, une ou un secrétaire et une trésorière ou un trésorier, tous différents. Combien de bureaux sont possibles ?",
+       "corrige": [
+        "L’ordre compte : $A_{10}^3 = 10 \\times 9 \\times 8 = 720$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une hyperbole",
+     "enonce": "Dans un repère orthonormé, $H$ a pour équation $\\dfrac{x^2}{9} - \\dfrac{y^2}{16} = 1$.",
+     "questions": [
+      {
+       "enonce": "Donne les sommets et les foyers de $H$.",
+       "corrige": [
+        "$a = 3$ et $b = 4$. Les sommets sont $(\\pm 3 ; 0)$.",
+        "$c^2 = a^2 + b^2 = 25$ : les foyers sont $(\\pm 5 ; 0)$."
+       ]
+      },
+      {
+       "enonce": "Donne l’excentricité et les asymptotes.",
+       "corrige": [
+        "$e = \\dfrac{c}{a} = \\dfrac53$.",
+        "Les asymptotes sont $y = \\dfrac43 x$ et $y = -\\dfrac43 x$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une équation différentielle",
+     "enonce": "On considère l’équation $(E)$ : $y' + y = x$.",
+     "questions": [
+      {
+       "enonce": "Vérifie que $g(x) = x - 1$ est solution de $(E)$.",
+       "corrige": [
+        "$g'(x) + g(x) = 1 + x - 1 = x$."
+       ]
+      },
+      {
+       "enonce": "Donne toutes les solutions, puis celle qui vérifie $y(0) = 2$.",
+       "corrige": [
+        "On écrit $y' = -y + x$. Les solutions sont $y = x - 1 + Ce^{-x}$.",
+        "$y(0) = -1 + C = 2$ donne $C = 3$.",
+        "$y = x - 1 + 3e^{-x}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : une fonction avec exponentielle",
+     "enonce": "La fonction $f$ est définie sur $\\mathbb{R}$ par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule les limites de $f$ en $-\\infty$ et en $+\\infty$.",
+       "corrige": [
+        "En $-\\infty$ : $f(x) = xe^x - 2e^x + 2$, avec $xe^x \\to 0$ et $e^x \\to 0$, donc $f(x) \\to 2$. La droite $y = 2$ est asymptote.",
+        "En $+\\infty$ : $(x-2)e^x \\to +\\infty$, donc $f(x) \\to +\\infty$."
+       ]
+      },
+      {
+       "enonce": "Calcule $f'(x)$ et étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x) = e^x + (x-2)e^x = (x-1)e^x$, du signe de $x - 1$.",
+        "$f$ décroît sur $]-\\infty ; 1]$ et croît sur $[1 ; +\\infty[$.",
+        "Minimum : $f(1) = 2 - e \\approx -0{,}72$."
+       ]
+      },
+      {
+       "enonce": "Montre que $f(x) = 0$ a exactement deux solutions, l’une évidente, l’autre entre $1{,}5$ et $2$.",
+       "corrige": [
+        "$f(0) = -2 + 2 = 0$ : $0$ est solution. Sur $]-\\infty ; 1]$, $f$ est strictement décroissante : c’est la seule.",
+        "Sur $[1 ; +\\infty[$, $f$ est continue et strictement croissante.",
+        "$f(1{,}5) = 2 - 0{,}5\\,e^{1{,}5} \\approx -0{,}24 < 0$ et $f(2) = 2 > 0$ : il y a une seule solution $\\alpha$, entre $1{,}5$ et $2$."
+       ]
+      },
+      {
+       "enonce": "À l’aide d’une intégration par parties, calcule $I = \\displaystyle\\int_0^1 (x-2)e^x\\,dx$.",
+       "corrige": [
+        "On pose $u = x - 2$ et $v' = e^x$, donc $u' = 1$ et $v = e^x$.",
+        "$I = \\left[(x-2)e^x\\right]_0^1 - \\displaystyle\\int_0^1 e^x\\,dx = (-e + 2) - (e - 1) = 3 - 2e$."
+       ]
+      },
+      {
+       "enonce": "Déduis-en l’aire du domaine compris entre la courbe, l’axe des abscisses et les droites $x = 0$ et $x = 1$.",
+       "corrige": [
+        "Sur $[0 ; 1]$, $f$ décroît à partir de $f(0) = 0$, donc $f(x) \\le 0$.",
+        "L’aire vaut $-\\displaystyle\\int_0^1 f = -(I + 2) = 2e - 5 \\approx 0{,}44$ unité d’aire."
+       ]
+      }
+     ],
+     "formule": "f(x) = (x-2)e^x + 2"
+    }
+   ]
+  }
+ ]
 }

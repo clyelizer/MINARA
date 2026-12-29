@@ -3438,5 +3438,216 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "11E-L-philosophie--s-d-philosopher-opinion",
+   "titre": "Qu’est-ce que philosopher ?",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Questions de cours",
+     "enonce": "Réponds en quelques phrases, avec des mots précis.",
+     "questions": [
+      {
+       "enonce": "D’où vient le mot philosophie et que signifie-t-il ?",
+       "corrige": [
+        "Il vient du grec : « philo » exprime l’amour ou l’amitié, « sophia » la sagesse ou le savoir.",
+        "Le philosophe est celui qui aime la sagesse et la cherche, sans prétendre la posséder."
+       ]
+      },
+      {
+       "enonce": "Distingue l’opinion de la réflexion.",
+       "corrige": [
+        "L’opinion est un avis qu’on tient sans l’avoir examiné.",
+        "La réflexion l’examine : elle demande des définitions et des raisons."
+       ]
+      },
+      {
+       "enonce": "Qu’appelle-t-on la maïeutique de Socrate ?",
+       "corrige": [
+        "C’est l’art d’accoucher les esprits : par des questions, Socrate aide l’interlocuteur à faire naître une idée et à voir ses contradictions."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Expliquer une image",
+     "enonce": "Dans La République, Platon imagine des prisonniers enchaînés dans une caverne, qui prennent des ombres pour les choses mêmes. L’un d’eux est libéré, sort, puis revient et est mal reçu.",
+     "questions": [
+      {
+       "enonce": "Que représentent les ombres et la sortie ?",
+       "corrige": [
+        "Les ombres représentent les apparences et les opinions reçues.",
+        "La sortie représente l’effort pour chercher ce qui est vraiment, au prix d’une gêne au début."
+       ]
+      },
+      {
+       "enonce": "Pourquoi le retour est-il difficile ?",
+       "corrige": [
+        "Celui qui revient distingue d’abord mal les ombres, car ses yeux se sont habitués à la lumière : les autres se moquent de lui. Habitués aux ombres, ils n’aiment pas qu’on remette en cause ce qu’ils croient.",
+        "Celui qui revient doit expliquer avec patience et ne pas mépriser."
+       ]
+      },
+      {
+       "enonce": "Donne un exemple actuel d’une « ombre » et de la façon d’en sortir.",
+       "corrige": [
+        "Exemple : une rumeur reçue sur un téléphone et crue aussitôt.",
+        "En sortir : chercher la source, interroger des témoins, comparer."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Dissertation : « La philosophie est-elle inutile ? »",
+     "enonce": "Construis ton devoir étape par étape.",
+     "questions": [
+      {
+       "enonce": "Analyse les mots du sujet.",
+       "corrige": [
+        "« Inutile » : qui ne sert à rien. Mais servir peut vouloir dire produire un objet ou de l’argent, ou bien aider à mieux penser et à mieux vivre.",
+        "« Philosophie » : examen par la raison des idées tenues pour évidentes."
+       ]
+      },
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "La philosophie ne fabrique rien ; pourtant elle examine ce qui guide nos choix. Une activité qui ne produit aucun objet est-elle pour autant sans utilité ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé en trois parties.",
+       "corrige": [
+        "I. Elle semble inutile : pas de récolte, pas d’outil, des questions qui restent ouvertes.",
+        "II. Elle est utile autrement : définir, repérer les mauvais arguments, juger avant de suivre.",
+        "III. Sa valeur dépasse l’utilité immédiate : elle aide à penser par soi-même, sans penser seul."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "« Devant un élève qui lit un texte de philosophie, on entend parfois : à quoi cela te sert-il ? La question vise une matière qui ne cultive aucun champ et ne répare aucun moteur. La philosophie est-elle donc inutile ? Elle ne produit rien de visible, mais elle examine les raisons de ce que nous faisons. Nous verrons d’abord pourquoi elle paraît sans usage, puis ce qu’elle apporte, enfin pourquoi sa valeur dépasse le seul profit. »"
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "« La philosophie sert d’abord à ne pas se laisser conduire sans raison. En effet, elle apprend à définir les mots et à demander des preuves. Par exemple, quand on répète que les études ne mènent à rien parce qu’un voisin diplômé cherche du travail, elle demande si un seul cas permet de conclure. Ainsi, elle ne donne pas un métier, mais elle protège le jugement qui guide le choix d’un métier. »"
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "« La philosophie paraît inutile à qui n’appelle utile que ce qui produit un objet. Elle rend pourtant un service réel : elle éclaire nos jugements. Elle n’est donc pas inutile, à condition qu’on la pratique au lieu de répéter des noms d’auteurs. Reste à savoir si l’école donne à chacun le temps de cet exercice. »"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--s-c-sagesse-science",
+   "titre": "Parole, mythe et raison",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "La parole et la tradition",
+     "enonce": "Ces questions portent sur la sagesse et la parole en Afrique.",
+     "questions": [
+      {
+       "enonce": "Que désigne le mot « Kuma » dans la tradition bambara décrite par Amadou Hampâté Bâ ?",
+       "corrige": [
+        "La Parole, présentée comme une force fondamentale qui vient de l’Être suprême.",
+        "Elle peut arranger les choses, mais aussi les détruire : il faut donc la maîtriser."
+       ]
+      },
+      {
+       "enonce": "Qu’appelle-t-on ethnophilosophie et que lui reproche Paulin Hountondji ?",
+       "corrige": [
+        "C’est la démarche qui tire des langues, des mythes et des coutumes une philosophie attribuée à tout un peuple.",
+        "Hountondji reproche de supposer que tous pensent de même, et de confondre une vision reconstruite avec une philosophie faite d’auteurs, d’arguments et de discussion."
+       ]
+      },
+      {
+       "enonce": "Pourquoi faut-il critiquer un témoignage transmis sans pour autant le mépriser ?",
+       "corrige": [
+        "Un récit oral peut avoir changé au fil des générations : il faut comparer les versions et chercher qui parle, à qui et pourquoi.",
+        "Cet examen vaut aussi pour les écrits ; il ne signifie pas que la tradition ne contient aucun savoir."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Mythe, science et philosophie",
+     "enonce": "Ces questions portent sur les types de discours.",
+     "questions": [
+      {
+       "enonce": "Définis le mythe et la science.",
+       "corrige": [
+        "Un mythe est un récit transmis par une communauté qui raconte l’origine du monde, des humains ou d’une coutume par l’action d’êtres extraordinaires.",
+        "La science est un ensemble de connaissances obtenues par des méthodes contrôlables : observation, mesure, expérience, démonstration."
+       ]
+      },
+      {
+       "enonce": "Énonce la loi des trois états d’Auguste Comte.",
+       "corrige": [
+        "L’esprit passerait par l’état théologique, puis métaphysique, puis positif, où l’on cherche des lois à partir des faits."
+       ]
+      },
+      {
+       "enonce": "Présente une objection à cette loi.",
+       "corrige": [
+        "Les trois façons d’expliquer peuvent coexister dans une même société et chez une même personne.",
+        "De plus, la science des lois ne répond pas à toutes les questions, par exemple celle du bien à faire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Dissertation : « Un proverbe suffit-il pour penser ? »",
+     "enonce": "Construis ton devoir étape par étape.",
+     "questions": [
+      {
+       "enonce": "Analyse le sujet.",
+       "corrige": [
+        "Un proverbe est une formule brève, transmise, qui donne un conseil ou un constat.",
+        "« Suffire » : est-ce assez, sans autre chose ? « Penser » : juger par des raisons, avec des objections."
+       ]
+      },
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "Le proverbe condense l’expérience de nombreuses générations ; mais deux proverbes peuvent se contredire. Reçoit-on avec lui une pensée achevée, ou seulement un point de départ ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Le proverbe porte une pensée : expérience, image, prudence.",
+        "II. Il ne suffit pas : il est général, peut se contredire et peut servir à faire taire.",
+        "III. Il devient matière à philosopher quand on l’explique, qu’on cherche ses limites et qu’on juge le cas."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "« Dans une discussion, il arrive qu’un proverbe mette fin au débat : après lui, personne n’ose parler. Cette formule courte contient une expérience ancienne. Mais suffit-elle pour penser ? Elle donne une direction, sans dire quand elle vaut. Nous verrons sa richesse, puis ses limites, enfin comment elle peut ouvrir une réflexion. »"
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "« Un proverbe ne dit pas dans quel cas il s’applique. En effet, l’un conseille la patience, un autre invite à agir vite. Par exemple, devant un champ menacé par les criquets, répéter qu’il faut savoir attendre serait dangereux. Il faut donc une raison pour choisir entre les formules, et cette raison n’est pas donnée par le proverbe lui-même. »"
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "« Le proverbe aide à penser, car il rassemble une expérience dans une image. Il ne dispense pourtant pas de réfléchir : il faut l’interpréter, le confronter au cas et entendre les objections. Il est une porte d’entrée plus qu’un point d’arrivée. Qui, alors, a le droit de le discuter dans l’assemblée ? »"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

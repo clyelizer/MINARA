@@ -3892,5 +3892,209 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "10E-COM-chimie--s-d-atomes-molecules",
+   "titre": "Atomes, ions et molécules",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "La composition des atomes",
+     "enonce": "On considère les atomes $^{35}_{17}\\text{Cl}$ et $^{37}_{17}\\text{Cl}$, puis l’atome $^{23}_{11}\\text{Na}$.",
+     "questions": [
+      {
+       "enonce": "Donne le nombre de protons, de neutrons et d’électrons de chaque atome de chlore.",
+       "corrige": [
+        "$Z = 17$ : 17 protons et 17 électrons dans les deux atomes.",
+        "$N = A - Z$ : 18 neutrons pour le premier et 20 pour le second."
+       ]
+      },
+      {
+       "enonce": "Comment appelle-t-on ces deux atomes l’un par rapport à l’autre ? Justifie.",
+       "corrige": [
+        "Ce sont des isotopes : même numéro atomique, mais des nombres de masse différents."
+       ]
+      },
+      {
+       "enonce": "Écris la structure électronique du sodium ($Z = 11$) et du chlore ($Z = 17$).",
+       "corrige": [
+        "Sodium : K2 L8 M1.",
+        "Chlore : K2 L8 M7."
+       ]
+      },
+      {
+       "enonce": "Quels ions ces deux atomes forment-ils ? Justifie.",
+       "corrige": [
+        "Le sodium perd son électron externe et obtient un octet : il donne $\\text{Na}^+$.",
+        "Le chlore gagne un électron et obtient un octet : il donne $\\text{Cl}^-$."
+       ]
+      },
+      {
+       "enonce": "Écris la formule du composé ionique formé par ces deux ions.",
+       "corrige": [
+        "Le composé est neutre : une charge positive compense une charge négative.",
+        "La formule est $\\text{NaCl}$, le chlorure de sodium."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La classification",
+     "enonce": "On considère l’élément magnésium, de numéro atomique $Z = 12$.",
+     "questions": [
+      {
+       "enonce": "Donne sa structure électronique et la ligne (période) où il se trouve.",
+       "corrige": [
+        "K2 L8 M2.",
+        "Trois couches sont occupées : il est dans la troisième période."
+       ]
+      },
+      {
+       "enonce": "Quel ion forme-t-il ? Écris la formule du composé formé avec l’ion chlorure.",
+       "corrige": [
+        "Il perd deux électrons : $\\text{Mg}^{2+}$.",
+        "Il faut deux ions $\\text{Cl}^-$ pour compenser : $\\text{MgCl}_2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : des molécules autour de nous",
+     "enonce": "On étudie l’eau $\\text{H}_2\\text{O}$, le méthane $\\text{CH}_4$, le dioxyde de carbone $\\text{CO}_2$ et le dioxygène $\\text{O}_2$. Numéros atomiques : H 1 ; C 6 ; O 8.",
+     "questions": [
+      {
+       "enonce": "Classe ces substances en corps simples et corps composés.",
+       "corrige": [
+        "Corps simple : $\\text{O}_2$, formé d’un seul élément.",
+        "Corps composés : $\\text{H}_2\\text{O}$, $\\text{CH}_4$ et $\\text{CO}_2$."
+       ]
+      },
+      {
+       "enonce": "Donne la valence de H, de C et de O.",
+       "corrige": [
+        "H forme 1 liaison, O en forme 2 et C en forme 4 : c’est le nombre d’électrons qui manquent à la couche externe."
+       ]
+      },
+      {
+       "enonce": "Écris la formule développée du méthane et du dioxyde de carbone.",
+       "corrige": [
+        "Méthane : un carbone au centre, lié par une liaison simple à chacun des quatre hydrogènes.",
+        "Dioxyde de carbone : $\\text{O=C=O}$, avec deux liaisons doubles."
+       ]
+      },
+      {
+       "enonce": "Dans la représentation de Lewis de l’eau, combien y a-t-il de doublets liants et de doublets non liants ?",
+       "corrige": [
+        "Il y a $1 + 1 + 6 = 8$ électrons externes, soit 4 doublets.",
+        "Deux doublets liants (les deux liaisons entre O et H) et deux doublets non liants sur l’oxygène."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-chimie--s-c-mole-equations",
+   "titre": "La mole et les bilans de matière",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Équilibrer des équations",
+     "enonce": "Recopie chaque équation et ajuste les coefficients.",
+     "questions": [
+      {
+       "enonce": "Équilibre : $\\text{H}_2 + \\text{O}_2 \\rightarrow \\text{H}_2\\text{O}$.",
+       "corrige": [
+        "Deux O à gauche : il faut $2\\,\\text{H}_2\\text{O}$, puis $2\\,\\text{H}_2$.",
+        "$2\\,\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\,\\text{H}_2\\text{O}$."
+       ]
+      },
+      {
+       "enonce": "Équilibre la combustion : $\\text{CH}_4 + \\text{O}_2 \\rightarrow \\text{CO}_2 + \\text{H}_2\\text{O}$.",
+       "corrige": [
+        "Carbone : 1 de chaque côté. Hydrogène : $2\\,\\text{H}_2\\text{O}$.",
+        "Oxygène : $2 + 2 = 4$ à droite, donc $2\\,\\text{O}_2$.",
+        "$\\text{CH}_4 + 2\\,\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$."
+       ]
+      },
+      {
+       "enonce": "Équilibre : $\\text{Al} + \\text{O}_2 \\rightarrow \\text{Al}_2\\text{O}_3$.",
+       "corrige": [
+        "On cherche un nombre pair de O des deux côtés : 6, avec $3\\,\\text{O}_2$ et $2\\,\\text{Al}_2\\text{O}_3$.",
+        "$4\\,\\text{Al} + 3\\,\\text{O}_2 \\rightarrow 2\\,\\text{Al}_2\\text{O}_3$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une solution d’eau salée",
+     "enonce": "Données : masses molaires en g/mol, Na : 23 ; Cl : 35,5.",
+     "questions": [
+      {
+       "enonce": "Calcule la masse molaire du chlorure de sodium NaCl.",
+       "corrige": [
+        "$M = 23 + 35{,}5 = 58{,}5$ g/mol."
+       ]
+      },
+      {
+       "enonce": "On dissout $5{,}85$ g de NaCl et on complète avec de l’eau jusqu’à 500 mL. Calcule la quantité de matière et la concentration.",
+       "corrige": [
+        "$n = \\dfrac{5{,}85}{58{,}5} = 0{,}10$ mol.",
+        "$C = \\dfrac{n}{V} = \\dfrac{0{,}10}{0{,}500} = 0{,}20$ mol/L."
+       ]
+      },
+      {
+       "enonce": "On prélève 50 mL de cette solution et on ajoute de l’eau jusqu’à 200 mL. Calcule la nouvelle concentration.",
+       "corrige": [
+        "$C_1 V_1 = C_2 V_2$ : $0{,}20 \\times 50 = C_2 \\times 200$.",
+        "$C_2 = 0{,}050$ mol/L."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : le gaz d’un réchaud",
+     "enonce": "Données fictives. Un réchaud brûle $8{,}0$ g de méthane selon $\\text{CH}_4 + 2\\,\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$. Masses molaires en g/mol : C : 12 ; H : 1 ; O : 16. Volume molaire : 24 L/mol.",
+     "questions": [
+      {
+       "enonce": "Calcule la quantité de méthane brûlée.",
+       "corrige": [
+        "$M(\\text{CH}_4) = 16$ g/mol.",
+        "$n = \\dfrac{8{,}0}{16} = 0{,}50$ mol."
+       ]
+      },
+      {
+       "enonce": "Calcule le volume de dioxygène nécessaire.",
+       "corrige": [
+        "Il faut 2 mol de $\\text{O}_2$ pour 1 mol de méthane : $1{,}0$ mol.",
+        "$V = 1{,}0 \\times 24 = 24$ L."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de dioxyde de carbone et la masse d’eau formées.",
+       "corrige": [
+        "$n(\\text{CO}_2) = 0{,}50$ mol, donc $m = 0{,}50 \\times 44 = 22$ g.",
+        "$n(\\text{H}_2\\text{O}) = 1{,}0$ mol, donc $m = 18$ g."
+       ]
+      },
+      {
+       "enonce": "Vérifie la conservation de la masse.",
+       "corrige": [
+        "Masse de dioxygène : $1{,}0 \\times 32 = 32$ g.",
+        "Réactifs : $8 + 32 = 40$ g. Produits : $22 + 18 = 40$ g."
+       ]
+      },
+      {
+       "enonce": "On fait réagir $5{,}4$ g d’aluminium (M = 27 g/mol) avec $9{,}6$ g de dioxygène selon $4\\,\\text{Al} + 3\\,\\text{O}_2 \\rightarrow 2\\,\\text{Al}_2\\text{O}_3$. Trouve le réactif limitant et la masse d’oxyde formée.",
+       "corrige": [
+        "$n(\\text{Al}) = 0{,}20$ mol et $n(\\text{O}_2) = 0{,}30$ mol.",
+        "On compare $\\dfrac{0{,}20}{4} = 0{,}05$ et $\\dfrac{0{,}30}{3} = 0{,}10$ : l’aluminium est limitant.",
+        "Il se forme $0{,}10$ mol de $\\text{Al}_2\\text{O}_3$, de masse molaire 102 g/mol, soit $10{,}2$ g."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

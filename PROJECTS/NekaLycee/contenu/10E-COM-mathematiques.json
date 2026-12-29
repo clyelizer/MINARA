@@ -8271,5 +8271,450 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "10E-COM-mathematiques--s-d-calcul-equations",
+   "titre": "Calcul dans R, équations et systèmes",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Calculs sur les réels",
+     "enonce": "Dans cet exercice, tu calculeras sans calculatrice et tu donneras des valeurs exactes.",
+     "questions": [
+      {
+       "enonce": "Calcule $A = \\dfrac{3}{4} - \\dfrac{5}{6} \\times \\dfrac{3}{10}$.",
+       "corrige": [
+        "La multiplication est prioritaire : $\\dfrac{5}{6} \\times \\dfrac{3}{10} = \\dfrac{15}{60} = \\dfrac{1}{4}$.",
+        "Donc $A = \\dfrac{3}{4} - \\dfrac{1}{4} = \\dfrac{1}{2}$."
+       ]
+      },
+      {
+       "enonce": "Écris $B = \\sqrt{50} - \\sqrt{18} + \\sqrt{8}$ sous la forme $a\\sqrt{2}$.",
+       "corrige": [
+        "$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$ et $\\sqrt{8} = 2\\sqrt{2}$.",
+        "$B = (5 - 3 + 2)\\sqrt{2} = 4\\sqrt{2}$."
+       ]
+      },
+      {
+       "enonce": "Écris $C = \\dfrac{6}{3 - \\sqrt{3}}$ sans racine au dénominateur.",
+       "corrige": [
+        "On multiplie en haut et en bas par la quantité conjuguée $3 + \\sqrt{3}$.",
+        "Le dénominateur devient $(3 - \\sqrt{3})(3 + \\sqrt{3}) = 9 - 3 = 6$.",
+        "$C = \\dfrac{6(3 + \\sqrt{3})}{6} = 3 + \\sqrt{3}$."
+       ]
+      },
+      {
+       "enonce": "Résous l’inéquation $|x - 3| \\le 2$ et écris l’ensemble des solutions sous forme d’intervalle.",
+       "corrige": [
+        "$|x - 3|$ est la distance entre $x$ et 3. Elle doit être au plus égale à 2.",
+        "$3 - 2 \\le x \\le 3 + 2$, donc $S = [1 ; 5]$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Factoriser puis résoudre",
+     "enonce": "On considère $E(x) = (2x - 1)^2 - (x + 4)^2$.",
+     "questions": [
+      {
+       "enonce": "Factorise E(x).",
+       "corrige": [
+        "C’est une différence de deux carrés : $a^2 - b^2 = (a - b)(a + b)$ avec $a = 2x - 1$ et $b = x + 4$.",
+        "$a - b = x - 5$ et $a + b = 3x + 3$.",
+        "$E(x) = (x - 5)(3x + 3)$."
+       ]
+      },
+      {
+       "enonce": "Résous $E(x) = 0$.",
+       "corrige": [
+        "Un produit est nul si l’un de ses facteurs est nul : $x - 5 = 0$ ou $3x + 3 = 0$.",
+        "$S = \\{-1 ; 5\\}$."
+       ]
+      },
+      {
+       "enonce": "Résous $E(x) < 0$.",
+       "corrige": [
+        "$E(x) = 3(x - 5)(x + 1)$. Les racines sont $-1$ et $5$.",
+        "Entre les racines, $x + 1$ est positif et $x - 5$ est négatif : le produit est négatif.",
+        "$S = ]-1 ; 5[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la sortie au marché de Sikasso",
+     "enonce": "Données fictives. Une coopérative scolaire de Sikasso achète 60 objets pour sa kermesse : des cahiers à 500 F et des stylos à 300 F. La dépense totale est de 23 000 F.",
+     "questions": [
+      {
+       "enonce": "On note x le nombre de cahiers et y le nombre de stylos. Écris le système vérifié par x et y.",
+       "corrige": [
+        "Le nombre d’objets donne $x + y = 60$.",
+        "La dépense donne $500x + 300y = 23\\,000$."
+       ]
+      },
+      {
+       "enonce": "Résous ce système.",
+       "corrige": [
+        "En divisant la deuxième équation par 100 : $5x + 3y = 230$.",
+        "De la première, $y = 60 - x$. Donc $5x + 180 - 3x = 230$, soit $2x = 50$ et $x = 25$.",
+        "$y = 60 - 25 = 35$. La coopérative achète 25 cahiers et 35 stylos.",
+        "Contrôle : $25 \\times 500 + 35 \\times 300 = 12\\,500 + 10\\,500 = 23\\,000$."
+       ]
+      },
+      {
+       "enonce": "Le prix d’un cahier augmente de 10 % et celui d’un stylo baisse de 10 %. Calcule la nouvelle dépense pour les mêmes quantités.",
+       "corrige": [
+        "Nouveau prix du cahier : $500 \\times 1{,}1 = 550$ F. Nouveau prix du stylo : $300 \\times 0{,}9 = 270$ F.",
+        "Dépense : $25 \\times 550 + 35 \\times 270 = 13\\,750 + 9\\,450 = 23\\,200$ F."
+       ]
+      },
+      {
+       "enonce": "Deux loueurs de chaises proposent : A, 2 000 F de frais fixes puis 150 F par chaise ; B, 500 F de frais fixes puis 200 F par chaise. À partir de combien de chaises le loueur A est-il strictement moins cher ?",
+       "corrige": [
+        "Pour $n$ chaises, A coûte $2\\,000 + 150n$ et B coûte $500 + 200n$.",
+        "$2\\,000 + 150n < 500 + 200n$ équivaut à $1\\,500 < 50n$, soit $n > 30$.",
+        "A est strictement moins cher à partir de 31 chaises. Pour 30 chaises, les deux coûtent 6 500 F."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--s-d-vecteurs-geometrie",
+   "titre": "Vecteurs, droites et produit scalaire",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Un triangle dans un repère",
+     "enonce": "Dans un repère orthonormé, on donne les points $A(1 ; 1)$, $B(5 ; 3)$ et $C(3 ; 7)$.",
+     "questions": [
+      {
+       "enonce": "Calcule les coordonnées des vecteurs $\\overrightarrow{AB}$, $\\overrightarrow{AC}$ et $\\overrightarrow{BC}$.",
+       "corrige": [
+        "$\\overrightarrow{AB}(5 - 1 ; 3 - 1)$, soit $(4 ; 2)$.",
+        "$\\overrightarrow{AC}(2 ; 6)$ et $\\overrightarrow{BC}(-2 ; 4)$."
+       ]
+      },
+      {
+       "enonce": "Démontre que le triangle ABC est rectangle et isocèle en B.",
+       "corrige": [
+        "$\\overrightarrow{BA} \\cdot \\overrightarrow{BC} = (-4)(-2) + (-2)(4) = 8 - 8 = 0$ : l’angle en $B$ est droit.",
+        "$AB = \\sqrt{16 + 4} = 2\\sqrt{5}$ et $BC = \\sqrt{4 + 16} = 2\\sqrt{5}$.",
+        "Le triangle est rectangle et isocèle en $B$."
+       ]
+      },
+      {
+       "enonce": "Calcule l’aire du triangle ABC.",
+       "corrige": [
+        "Les côtés de l’angle droit sont $[BA]$ et $[BC]$.",
+        "Aire $= \\dfrac{2\\sqrt{5} \\times 2\\sqrt{5}}{2} = \\dfrac{20}{2} = 10$ unités d’aire."
+       ]
+      },
+      {
+       "enonce": "Calcule les coordonnées du point D tel que ABCD soit un carré.",
+       "corrige": [
+        "$ABCD$ est un parallélogramme si $\\overrightarrow{AD} = \\overrightarrow{BC} = (-2 ; 4)$.",
+        "$D(1 - 2 ; 1 + 4)$, soit $D(-1 ; 5)$.",
+        "C’est un parallélogramme avec un angle droit et deux côtés consécutifs égaux : un carré."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Droites",
+     "enonce": "On garde les points A, B et C de l’exercice 1.",
+     "questions": [
+      {
+       "enonce": "Trouve une équation de la droite (AC).",
+       "corrige": [
+        "Le coefficient directeur est $m = \\dfrac{7 - 1}{3 - 1} = 3$.",
+        "$y - 1 = 3(x - 1)$, soit $y = 3x - 2$."
+       ]
+      },
+      {
+       "enonce": "Trouve une équation de la droite (d) perpendiculaire à (AC) qui passe par B.",
+       "corrige": [
+        "Un point $M(x ; y)$ est sur $(d)$ si $\\overrightarrow{BM} \\cdot \\overrightarrow{AC} = 0$.",
+        "$2(x - 5) + 6(y - 3) = 0$, soit $x + 3y - 14 = 0$."
+       ]
+      },
+      {
+       "enonce": "Calcule les coordonnées du point H, intersection de (AC) et (d). Que remarques-tu ?",
+       "corrige": [
+        "On remplace $y$ par $3x - 2$ : $x + 9x - 6 - 14 = 0$, donc $x = 2$ et $y = 4$.",
+        "$H(2 ; 4)$ est aussi le milieu de $[AC]$ : la hauteur issue de $B$ est aussi la médiane, car le triangle est isocèle en $B$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un terrain à clôturer",
+     "enonce": "Données fictives. Près de Kati, un terrain a la forme d’un triangle $EFG$ avec $EF = 80$ m, $EG = 50$ m et $\\widehat{FEG} = 60^\\circ$. On prendra $\\sqrt{3} \\approx 1{,}732$.",
+     "questions": [
+      {
+       "enonce": "Calcule la longueur FG.",
+       "corrige": [
+        "D’après Al-Kashi : $FG^2 = EF^2 + EG^2 - 2 \\times EF \\times EG \\times \\cos 60^\\circ$.",
+        "$FG^2 = 6\\,400 + 2\\,500 - 4\\,000 = 4\\,900$.",
+        "$FG = 70$ m."
+       ]
+      },
+      {
+       "enonce": "Calcule l’aire du terrain, arrondie au mètre carré.",
+       "corrige": [
+        "$S = \\dfrac{1}{2} \\times 80 \\times 50 \\times \\sin 60^\\circ = 1\\,000\\sqrt{3}$.",
+        "$S \\approx 1\\,732$ m²."
+       ]
+      },
+      {
+       "enonce": "Le grillage coûte 1 500 F le mètre et on laisse une entrée de 4 m. Calcule le coût de la clôture.",
+       "corrige": [
+        "Périmètre : $80 + 50 + 70 = 200$ m.",
+        "Longueur de grillage : $200 - 4 = 196$ m.",
+        "Coût : $196 \\times 1\\,500 = 294\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "On note I le milieu de [FG]. Calcule la longueur EI, arrondie au dixième de mètre.",
+       "corrige": [
+        "Théorème de la médiane : $EF^2 + EG^2 = 2EI^2 + \\dfrac{FG^2}{2}$.",
+        "$8\\,900 = 2EI^2 + 2\\,450$, donc $EI^2 = 3\\,225$.",
+        "$EI = \\sqrt{3\\,225} \\approx 56{,}8$ m."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--s-c-fonctions-polynomes",
+   "titre": "Polynômes, fonction homographique et bénéfice",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Un polynôme de degré 3",
+     "enonce": "On considère le polynôme $P(x) = x^3 - 4x^2 + x + 6$.",
+     "questions": [
+      {
+       "enonce": "Vérifie que $-1$ est une racine de $P$.",
+       "corrige": [
+        "$P(-1) = -1 - 4 - 1 + 6 = 0$. Donc $-1$ est une racine."
+       ]
+      },
+      {
+       "enonce": "Trouve les réels $a$, $b$, $c$ tels que $P(x) = (x + 1)(ax^2 + bx + c)$.",
+       "corrige": [
+        "On développe : $(x + 1)(ax^2 + bx + c) = ax^3 + (a + b)x^2 + (b + c)x + c$.",
+        "En identifiant : $a = 1$, $a + b = -4$, $c = 6$.",
+        "Donc $b = -5$. On contrôle : $b + c = 1$. Ainsi $P(x) = (x + 1)(x^2 - 5x + 6)$."
+       ]
+      },
+      {
+       "enonce": "Factorise complètement P(x).",
+       "corrige": [
+        "Pour $x^2 - 5x + 6$ : $\\Delta = 25 - 24 = 1$, les racines sont 2 et 3.",
+        "$P(x) = (x + 1)(x - 2)(x - 3)$."
+       ]
+      },
+      {
+       "enonce": "Résous $P(x) \\ge 0$.",
+       "corrige": [
+        "On étudie le signe de chaque facteur sur les intervalles séparés par $-1$, 2 et 3.",
+        "Avant $-1$ : trois facteurs négatifs, produit négatif. Entre $-1$ et 2 : produit positif. Entre 2 et 3 : négatif. Après 3 : positif.",
+        "$S = [-1 ; 2] \\cup [3 ; +\\infty[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une fonction homographique",
+     "enonce": "Soit $f(x) = \\dfrac{2x + 1}{x - 1}$.",
+     "questions": [
+      {
+       "enonce": "Donne l’ensemble de définition de f.",
+       "corrige": [
+        "Le dénominateur ne doit pas être nul : $x \\ne 1$.",
+        "$D_f = \\mathbb{R} \\setminus \\{1\\}$."
+       ]
+      },
+      {
+       "enonce": "Montre que $f(x) = 2 + \\dfrac{3}{x - 1}$.",
+       "corrige": [
+        "$2 + \\dfrac{3}{x - 1} = \\dfrac{2(x - 1) + 3}{x - 1} = \\dfrac{2x + 1}{x - 1}$."
+       ]
+      },
+      {
+       "enonce": "Donne le sens de variation de f sur chacun des intervalles de son ensemble de définition.",
+       "corrige": [
+        "La fonction $x \\mapsto \\dfrac{1}{x - 1}$ est décroissante sur $]-\\infty ; 1[$ et sur $]1 ; +\\infty[$.",
+        "On multiplie par 3, positif, puis on ajoute 2 : le sens ne change pas.",
+        "$f$ est décroissante sur $]-\\infty ; 1[$ et sur $]1 ; +\\infty[$."
+       ]
+      },
+      {
+       "enonce": "Résous l’équation $f(x) = 5$.",
+       "corrige": [
+        "Avec $x \\ne 1$ : $2x + 1 = 5(x - 1)$.",
+        "$-3x = -6$, donc $x = 2$. La valeur 2 est autorisée : $S = \\{2\\}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : le bénéfice d’un atelier de teinture",
+     "enonce": "Données fictives. Un atelier de teinture de Bamako produit $x$ pagnes par semaine, avec $0 \\le x \\le 40$. Son bénéfice, en centaines de francs, est $B(x) = -2x^2 + 80x - 600$.",
+     "questions": [
+      {
+       "enonce": "Calcule B(0) et B(20), puis donne leur sens en francs.",
+       "corrige": [
+        "$B(0) = -600$ : sans production, l’atelier perd 60 000 F.",
+        "$B(20) = -800 + 1\\,600 - 600 = 200$ : avec 20 pagnes, il gagne 20 000 F."
+       ]
+      },
+      {
+       "enonce": "Montre que $B(x) = -2(x - 20)^2 + 200$.",
+       "corrige": [
+        "$(x - 20)^2 = x^2 - 40x + 400$.",
+        "$-2(x^2 - 40x + 400) + 200 = -2x^2 + 80x - 600$."
+       ]
+      },
+      {
+       "enonce": "Pour combien de pagnes le bénéfice est-il maximal ?",
+       "corrige": [
+        "$-2(x - 20)^2 \\le 0$, donc $B(x) \\le 200$, avec égalité pour $x = 20$.",
+        "Le maximum est atteint pour 20 pagnes et vaut 20 000 F."
+       ]
+      },
+      {
+       "enonce": "Pour quelles productions l’atelier ne perd-il pas d’argent ?",
+       "corrige": [
+        "On résout $B(x) \\ge 0$, soit $200 \\ge 2(x - 20)^2$, donc $(x - 20)^2 \\le 100$.",
+        "$|x - 20| \\le 10$, soit $10 \\le x \\le 30$.",
+        "L’atelier ne perd rien s’il produit entre 10 et 30 pagnes."
+       ]
+      },
+      {
+       "enonce": "Quelles productions donnent un bénéfice d’au moins 15 000 F ?",
+       "corrige": [
+        "15 000 F correspondent à 150 centaines de francs.",
+        "$-2(x - 20)^2 + 200 \\ge 150$ donne $(x - 20)^2 \\le 25$.",
+        "Il faut produire entre 15 et 25 pagnes."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--s-c-trigo-espace-transformations",
+   "titre": "Trigonométrie, transformations et espace",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Trigonométrie",
+     "enonce": "On travaille avec les angles remarquables.",
+     "questions": [
+      {
+       "enonce": "Convertis $150^\\circ$ en radians et donne la mesure principale de $\\dfrac{19\\pi}{6}$.",
+       "corrige": [
+        "$150^\\circ = 150 \\times \\dfrac{\\pi}{180} = \\dfrac{5\\pi}{6}$ rad.",
+        "$\\dfrac{19\\pi}{6} - 4\\pi = -\\dfrac{5\\pi}{6}$, qui appartient à $]-\\pi ; \\pi]$. La mesure principale est $-\\dfrac{5\\pi}{6}$."
+       ]
+      },
+      {
+       "enonce": "Donne $\\cos\\dfrac{5\\pi}{6}$ et $\\sin\\dfrac{5\\pi}{6}$.",
+       "corrige": [
+        "$\\dfrac{5\\pi}{6} = \\pi - \\dfrac{\\pi}{6}$.",
+        "$\\cos\\dfrac{5\\pi}{6} = -\\dfrac{\\sqrt{3}}{2}$ et $\\sin\\dfrac{5\\pi}{6} = \\dfrac{1}{2}$."
+       ]
+      },
+      {
+       "enonce": "Résous $2\\cos x - 1 = 0$ dans $]-\\pi ; \\pi]$.",
+       "corrige": [
+        "$\\cos x = \\dfrac{1}{2} = \\cos\\dfrac{\\pi}{3}$.",
+        "$S = \\left\\{-\\dfrac{\\pi}{3} ; \\dfrac{\\pi}{3}\\right\\}$."
+       ]
+      },
+      {
+       "enonce": "Résous $\\sin x = \\dfrac{\\sqrt{2}}{2}$ dans $[0 ; 2\\pi[$.",
+       "corrige": [
+        "$\\sin x = \\sin\\dfrac{\\pi}{4}$ donne $x = \\dfrac{\\pi}{4} + 2k\\pi$ ou $x = \\dfrac{3\\pi}{4} + 2k\\pi$.",
+        "$S = \\left\\{\\dfrac{\\pi}{4} ; \\dfrac{3\\pi}{4}\\right\\}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Transformations dans un repère",
+     "enonce": "On donne $A(2 ; 1)$, $B(4 ; 5)$ et $O$ l’origine du repère.",
+     "questions": [
+      {
+       "enonce": "Calcule les coordonnées des images $A_1$ et $B_1$ de $A$ et $B$ par la translation de vecteur $\\vec{u}(3 ; -2)$.",
+       "corrige": [
+        "La translation donne $x' = x + 3$ et $y' = y - 2$.",
+        "$A_1(5 ; -1)$ et $B_1(7 ; 3)$."
+       ]
+      },
+      {
+       "enonce": "Calcule les images $A_2$ et $B_2$ de $A$ et $B$ par l’homothétie de centre $O$ et de rapport $-2$.",
+       "corrige": [
+        "$\\overrightarrow{OM'} = -2\\,\\overrightarrow{OM}$.",
+        "$A_2(-4 ; -2)$ et $B_2(-8 ; -10)$."
+       ]
+      },
+      {
+       "enonce": "Compare les longueurs $AB$ et $A_2B_2$.",
+       "corrige": [
+        "$AB = \\sqrt{2^2 + 4^2} = 2\\sqrt{5}$.",
+        "$A_2B_2 = \\sqrt{4^2 + 8^2} = 4\\sqrt{5}$.",
+        "$A_2B_2 = 2\\,AB$ : les longueurs sont multipliées par $|-2| = 2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un réservoir d’eau",
+     "enonce": "Données fictives. Dans un village près de Ségou, on construit un réservoir en forme de pavé droit de longueur 3 m, de largeur 2 m et de hauteur 1,5 m. On y puise avec des seaux de 15 L.",
+     "questions": [
+      {
+       "enonce": "Calcule le volume du réservoir en mètres cubes puis en litres.",
+       "corrige": [
+        "$V = 3 \\times 2 \\times 1{,}5 = 9$ m³.",
+        "$9$ m³ $= 9\\,000$ L."
+       ]
+      },
+      {
+       "enonce": "Combien de seaux de 15 L peut-on remplir avec le réservoir plein ?",
+       "corrige": [
+        "$\\dfrac{9\\,000}{15} = 600$ seaux."
+       ]
+      },
+      {
+       "enonce": "On peint les quatre parois et le fond à l’intérieur. Calcule l’aire à peindre.",
+       "corrige": [
+        "Fond : $3 \\times 2 = 6$ m².",
+        "Parois : $2 \\times (3 \\times 1{,}5) + 2 \\times (2 \\times 1{,}5) = 9 + 6 = 15$ m².",
+        "Aire totale : $21$ m²."
+       ]
+      },
+      {
+       "enonce": "Calcule la longueur de la plus grande diagonale du réservoir, arrondie au centimètre.",
+       "corrige": [
+        "$d = \\sqrt{3^2 + 2^2 + 1{,}5^2} = \\sqrt{15{,}25}$.",
+        "$d \\approx 3{,}91$ m."
+       ]
+      },
+      {
+       "enonce": "Un second réservoir est un agrandissement du premier de rapport 2. Par combien le volume et l’aire à peindre sont-ils multipliés ?",
+       "corrige": [
+        "Les volumes sont multipliés par $k^3 = 8$ : le volume devient $72$ m³.",
+        "Les aires sont multipliées par $k^2 = 4$ : l’aire à peindre devient $84$ m²."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

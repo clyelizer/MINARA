@@ -1941,5 +1941,253 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--s-amortissements",
+   "titre": "Amortir, céder, prévoir",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Plan d’amortissement linéaire",
+     "enonce": "Données fictives. Une menuiserie achète une machine 2 300 000 F, avec 80 000 F de transport et 120 000 F d’installation. Valeur résiduelle : 100 000 F. Durée : 5 ans, en linéaire. Mise en service le 1er avril 2025. On compte en mois entiers.",
+     "questions": [
+      {
+       "enonce": "Calcule le coût d’entrée et la base amortissable.",
+       "corrige": [
+        "Coût d’entrée : $2\\,300\\,000 + 80\\,000 + 120\\,000 = 2\\,500\\,000$ F.",
+        "Base : $2\\,500\\,000 - 100\\,000 = 2\\,400\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule l’annuité pleine et la dotation de 2025.",
+       "corrige": [
+        "Annuité : $2\\,400\\,000 \\div 5 = 480\\,000$ F.",
+        "2025, 9 mois : $480\\,000 \\times 9 \\div 12 = 360\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Donne les dotations des années suivantes et contrôle le total.",
+       "corrige": [
+        "2026 à 2029 : 480 000 F par an. 2030 : 3 mois, soit 120 000 F.",
+        "Total : $360\\,000 + 4 \\times 480\\,000 + 120\\,000 = 2\\,400\\,000$ F, égal à la base."
+       ]
+      },
+      {
+       "enonce": "Présente la machine au bilan au 31 décembre 2026.",
+       "corrige": [
+        "Brut : 2 500 000 F.",
+        "Amortissements : $360\\,000 + 480\\,000 = 840\\,000$ F.",
+        "Net : 1 660 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La cession",
+     "enonce": "La machine est vendue le 30 juin 2027 pour 1 500 000 F, encaissés par banque. On suppose par convention que la cession est hors activités ordinaires (HAO).",
+     "questions": [
+      {
+       "enonce": "Calcule la dotation de 2027 et passe l’écriture.",
+       "corrige": [
+        "6 mois : $480\\,000 \\times 6 \\div 12 = 240\\,000$ F.",
+        "Débit 681 : 240 000 F ; crédit 28 : 240 000 F."
+       ]
+      },
+      {
+       "enonce": "Calcule la valeur nette comptable et le résultat de cession.",
+       "corrige": [
+        "Cumul : $360\\,000 + 480\\,000 + 240\\,000 = 1\\,080\\,000$ F.",
+        "VNC : $2\\,500\\,000 - 1\\,080\\,000 = 1\\,420\\,000$ F.",
+        "Résultat : $1\\,500\\,000 - 1\\,420\\,000 = 80\\,000$ F, une plus-value."
+       ]
+      },
+      {
+       "enonce": "Passe les écritures de sortie et de vente.",
+       "corrige": [
+        "Sortie : débit 28 pour 1 080 000 F et débit 81 pour 1 420 000 F ; crédit 24 pour 2 500 000 F.",
+        "Vente : débit 52 pour 1 500 000 F ; crédit 82 pour 1 500 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Comparer les modes",
+     "enonce": "Un véhicule de base 2 100 000 F, mis en service un 1er janvier, a une durée de 6 ans.",
+     "questions": [
+      {
+       "enonce": "Dresse les dotations du mode dégressif à taux décroissant.",
+       "corrige": [
+        "Somme des chiffres : $1+2+3+4+5+6 = 21$, et $2\\,100\\,000 \\div 21 = 100\\,000$ F.",
+        "Dotations : 600 000 ; 500 000 ; 400 000 ; 300 000 ; 200 000 ; 100 000 F. Total : 2 100 000 F."
+       ]
+      },
+      {
+       "enonce": "Compare avec le linéaire la première année.",
+       "corrige": [
+        "Linéaire : $2\\,100\\,000 \\div 6 = 350\\,000$ F.",
+        "Le dégressif charge 250 000 F de plus la première année ; sur 6 ans, les deux totaux sont égaux."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème de clôture",
+     "enonce": "Au 31 décembre, avant ces écritures : un client doit 700 000 F hors taxe, on pense récupérer 65 % ; des marchandises ont coûté 1 200 000 F, leur valeur de vente nette de frais est 1 050 000 F et une dépréciation de 90 000 F est déjà inscrite ; un procès, dont le jugement est attendu dans plus d’un an, conduira probablement à payer 600 000 F, montant estimé de façon fiable et né d’un fait passé.",
+     "questions": [
+      {
+       "enonce": "Calcule la dépréciation de la créance et passe l’écriture.",
+       "corrige": [
+        "Perte probable : $35$ % de $700\\,000 = 245\\,000$ F.",
+        "Débit 659 : 245 000 F ; crédit 49 : 245 000 F."
+       ]
+      },
+      {
+       "enonce": "Ajuste la dépréciation du stock.",
+       "corrige": [
+        "Nécessaire : $1\\,200\\,000 - 1\\,050\\,000 = 150\\,000$ F.",
+        "Ajustement : $150\\,000 - 90\\,000 = 60\\,000$ F. Débit 659 : 60 000 F ; crédit 39 : 60 000 F."
+       ]
+      },
+      {
+       "enonce": "Peut-on provisionner le procès ? Passe l’écriture.",
+       "corrige": [
+        "Oui : obligation actuelle née d’un événement passé, sortie probable, estimation fiable.",
+        "Débit 691 : 600 000 F ; crédit 19 : 600 000 F."
+       ]
+      },
+      {
+       "enonce": "De combien ces trois écritures diminuent-elles le résultat ? La trésorerie change-t-elle ?",
+       "corrige": [
+        "$245\\,000 + 60\\,000 + 600\\,000 = 905\\,000$ F.",
+        "La trésorerie ne change pas : aucun argent ne sort."
+       ]
+      },
+      {
+       "enonce": "L’année suivante, on pense récupérer 80 % de la même créance, toujours de 700 000 F. Que fait-on ?",
+       "corrige": [
+        "Nécessaire : $20$ % de $700\\,000 = 140\\,000$ F.",
+        "Ajustement : $140\\,000 - 245\\,000 = -105\\,000$ F : reprise. Débit 49 : 105 000 F ; crédit 759 : 105 000 F."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--s-bilan-soldes",
+   "titre": "Du bilan aux soldes de gestion",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Le bilan",
+     "enonce": "Données fictives. Au 31 décembre, une entreprise de commerce possède : matériel brut 4 000 000 F, amorti de 1 200 000 F ; terrain 1 500 000 F ; marchandises 1 700 000 F ; créances clients 900 000 F ; banque 1 400 000 F ; caisse 200 000 F. Elle a : capital 5 000 000 F ; réserves 600 000 F ; emprunt 1 500 000 F ; dettes fournisseurs 900 000 F. Le résultat de l’année est à trouver.",
+     "questions": [
+      {
+       "enonce": "Calcule la valeur nette du matériel et le total de l’actif.",
+       "corrige": [
+        "Matériel net : $4\\,000\\,000 - 1\\,200\\,000 = 2\\,800\\,000$ F.",
+        "Total : $2{,}8 + 1{,}5 + 1{,}7 + 0{,}9 + 1{,}4 + 0{,}2 = 8{,}5$ millions, soit 8 500 000 F."
+       ]
+      },
+      {
+       "enonce": "Déduis le résultat de l’égalité du bilan.",
+       "corrige": [
+        "Passif connu : $5\\,000\\,000 + 600\\,000 + 1\\,500\\,000 + 900\\,000 = 8\\,000\\,000$ F.",
+        "Résultat : $8\\,500\\,000 - 8\\,000\\,000 = 500\\,000$ F, un bénéfice."
+       ]
+      },
+      {
+       "enonce": "Calcule les ressources stables et compare-les à l’actif immobilisé.",
+       "corrige": [
+        "Ressources stables : $5\\,000\\,000 + 600\\,000 + 500\\,000 + 1\\,500\\,000 = 7\\,600\\,000$ F.",
+        "Actif immobilisé net : $2\\,800\\,000 + 1\\,500\\,000 = 4\\,300\\,000$ F.",
+        "Les ressources stables couvrent les biens durables, avec 3 300 000 F de plus."
+       ]
+      },
+      {
+       "enonce": "Le 2 janvier, un client paie 300 000 F par banque et l’entreprise achète à crédit 500 000 F de marchandises. Quel est le nouveau total du bilan ?",
+       "corrige": [
+        "Le paiement du client échange une créance contre de la banque : le total ne change pas.",
+        "L’achat à crédit augmente le stock et les dettes fournisseurs de 500 000 F.",
+        "Nouveau total : 9 000 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Les soldes de l’année",
+     "enonce": "Données fictives d’une autre entreprise. Ventes de marchandises 15 000 000 F ; achats 9 200 000 F ; stock initial 1 100 000 F ; stock final 1 700 000 F ; services extérieurs 1 100 000 F ; transports 350 000 F ; impôts et taxes (hors impôt sur le résultat) 250 000 F ; charges de personnel 2 600 000 F.",
+     "questions": [
+      {
+       "enonce": "Calcule le coût des marchandises vendues et la marge commerciale.",
+       "corrige": [
+        "Coût des ventes : $9\\,200\\,000 + 1\\,100\\,000 - 1\\,700\\,000 = 8\\,600\\,000$ F.",
+        "Marge : $15\\,000\\,000 - 8\\,600\\,000 = 6\\,400\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule le taux de marge et le taux de marque.",
+       "corrige": [
+        "Taux de marge : $6\\,400\\,000 \\div 8\\,600\\,000 \\approx 74{,}4$ %.",
+        "Taux de marque : $6\\,400\\,000 \\div 15\\,000\\,000 \\approx 42{,}7$ %."
+       ]
+      },
+      {
+       "enonce": "Calcule la valeur ajoutée.",
+       "corrige": [
+        "$6\\,400\\,000 - 1\\,100\\,000 - 350\\,000 - 250\\,000 = 4\\,700\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule l’excédent brut d’exploitation.",
+       "corrige": [
+        "$4\\,700\\,000 - 2\\,600\\,000 = 2\\,100\\,000$ F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : jusqu’au résultat net",
+     "enonce": "On ajoute : dotations d’exploitation 600 000 F ; reprises d’exploitation 100 000 F ; produits financiers 50 000 F ; charges financières 250 000 F ; un matériel cédé hors activités ordinaires au prix de 900 000 F, pour une VNC de 700 000 F ; impôt sur le résultat supposé de 480 000 F ; aucune participation.",
+     "questions": [
+      {
+       "enonce": "Calcule le résultat d’exploitation et le résultat financier.",
+       "corrige": [
+        "Exploitation : $2\\,100\\,000 + 100\\,000 - 600\\,000 = 1\\,600\\,000$ F.",
+        "Financier : $50\\,000 - 250\\,000 = -200\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule le résultat des activités ordinaires et le résultat HAO.",
+       "corrige": [
+        "Ordinaire : $1\\,600\\,000 - 200\\,000 = 1\\,400\\,000$ F.",
+        "HAO : $900\\,000 - 700\\,000 = 200\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "Calcule le résultat net.",
+       "corrige": [
+        "$1\\,400\\,000 + 200\\,000 - 480\\,000 = 1\\,120\\,000$ F, un bénéfice."
+       ]
+      },
+      {
+       "enonce": "Vérifie par le total des produits moins le total des charges.",
+       "corrige": [
+        "Produits : $15\\,000\\,000 + 100\\,000 + 50\\,000 + 900\\,000 = 16\\,050\\,000$ F.",
+        "Charges : $8\\,600\\,000 + 1\\,700\\,000 + 2\\,600\\,000 + 600\\,000 + 250\\,000 + 700\\,000 + 480\\,000 = 14\\,930\\,000$ F.",
+        "Différence : 1 120 000 F."
+       ]
+      },
+      {
+       "enonce": "Commente en quelques phrases, en précisant si ce bénéfice est de l’argent disponible.",
+       "corrige": [
+        "L’activité dégage une valeur ajoutée qui couvre le personnel ; les intérêts réduisent le résultat.",
+        "Le résultat n’est pas la trésorerie : les ventes à crédit et les achats de biens durables font que l’argent en banque peut être très différent."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

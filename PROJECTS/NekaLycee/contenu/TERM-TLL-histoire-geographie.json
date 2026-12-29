@@ -15557,5 +15557,621 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TLL-histoire-geographie--s-geographie-mali-population",
+   "titre": "Le Mali : nombre, âge et répartition des habitants",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Lire les recensements",
+     "enonce": "Selon l’INSTAT, le Mali comptait 14 528 662 habitants en 2009 et 22 395 489 en 2022, dont 4 227 569 dans le district de Bamako, 2 455 263 dans la région de Ségou et 83 192 dans celle de Kidal. En 2022, 47,2 % des habitants avaient moins de 15 ans.",
+     "questions": [
+      {
+       "enonce": "Calcule la hausse du nombre d’habitants entre 2009 et 2022.",
+       "corrige": [
+        "$22\\,395\\,489 - 14\\,528\\,662 = 7\\,866\\,827$ habitants."
+       ]
+      },
+      {
+       "enonce": "Calcule la part de Bamako et celle de la région de Ségou en 2022, à un chiffre après la virgule.",
+       "corrige": [
+        "Bamako : $4\\,227\\,569 \\div 22\\,395\\,489 \\times 100 \\approx 18{,}9$ %.",
+        "Ségou : $2\\,455\\,263 \\div 22\\,395\\,489 \\times 100 \\approx 11{,}0$ %."
+       ]
+      },
+      {
+       "enonce": "Combien de fois le district de Bamako est-il plus peuplé que la région de Kidal ?",
+       "corrige": [
+        "$4\\,227\\,569 \\div 83\\,192 \\approx 51$ : environ cinquante fois plus."
+       ]
+      },
+      {
+       "enonce": "Estime le nombre de moins de 15 ans en 2022, en millions.",
+       "corrige": [
+        "$0{,}472 \\times 22\\,395\\,489 \\approx 10{,}6$ millions de personnes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une commune",
+     "enonce": "Données fictives. La commune de Sirakoro compte 54 000 habitants. Elle a enregistré en un an 2 100 naissances et 450 décès. On suppose ensuite une croissance de 3 % par an.",
+     "questions": [
+      {
+       "enonce": "Calcule l’accroissement naturel en nombre de personnes, puis en ‰ de la population de 54 000.",
+       "corrige": [
+        "$2\\,100 - 450 = 1\\,650$ personnes.",
+        "$1\\,650 \\div 54\\,000 \\times 1\\,000 \\approx 30{,}6$ ‰."
+       ]
+      },
+      {
+       "enonce": "Quelle sera la population après deux ans de croissance à 3 % ?",
+       "corrige": [
+        "Après un an : $54\\,000 \\times 1{,}03 = 55\\,620$.",
+        "Après deux ans : $55\\,620 \\times 1{,}03 \\approx 57\\,289$ habitants. La deuxième hausse porte sur une population déjà plus grande."
+       ]
+      },
+      {
+       "enonce": "Cite deux besoins qui augmentent avec cette croissance et une condition pour que la jeunesse devienne une chance.",
+       "corrige": [
+        "Des classes et des maîtres ; des maternités, des vaccins et des soignants.",
+        "La jeunesse devient une chance si les futurs adultes sont soignés, formés et employés."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Le Mali est-il un pays où la place manque ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "La densité moyenne est faible, 18 habitants par km² en 2022, mais certains lieux sont très chargés.",
+        "Le problème du Mali est-il le manque de place ou l’inégale répartition des habitants et des ressources ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Une densité moyenne faible : de vastes espaces au nord, peu arrosés.",
+        "II. Des lieux très sollicités : sud, centre, vallées, Bamako ; terre, eau, logements et services sous pression.",
+        "III. Des réponses différentes : protéger les sols dans les zones pleines, rapprocher les services dans les zones peu peuplées, développer les villes moyennes."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "En 2022, le Mali comptait environ 22,4 millions d’habitants sur un vaste territoire.",
+        "La densité est le nombre moyen d’habitants par km². Cette moyenne suffit-elle à dire si la place manque ?",
+        "Nous verrons la faiblesse de la densité, puis les zones sous pression, enfin les réponses possibles."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Une faible moyenne n’empêche pas la pression locale. Le district de Bamako réunit à lui seul près d’un Malien sur cinq. La ville grandit par les naissances et par l’arrivée de ruraux et de déplacés. Des quartiers se construisent sans plan, l’eau et l’électricité manquent, les caniveaux bouchés aggravent les inondations. La place manque donc dans certains lieux, même si elle ne manque pas en moyenne."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Le Mali a une faible densité moyenne et des zones très chargées.",
+        "La question principale est donc moins la place que sa répartition : il faut des réponses adaptées à chaque milieu et de meilleurs liens entre ville et campagne."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie--s-geographie-mondialisation-coton",
+   "titre": "La mondialisation : échanges et dépendance",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Le commerce d’un pays",
+     "enonce": "Données fictives. Un pays exporte pour 600 milliards de F d’or, 180 milliards de coton et 120 milliards d’autres produits. Il importe pour 1 150 milliards de F.",
+     "questions": [
+      {
+       "enonce": "Calcule les exportations totales et le solde commercial.",
+       "corrige": [
+        "Exportations : $600 + 180 + 120 = 900$ milliards de F.",
+        "Solde : $900 - 1\\,150 = -250$ milliards de F. C’est un déficit."
+       ]
+      },
+      {
+       "enonce": "Calcule le taux de couverture.",
+       "corrige": [
+        "$900 \\div 1\\,150 \\times 100 \\approx 78{,}3$ %."
+       ]
+      },
+      {
+       "enonce": "Quelle est la part de l’or dans les exportations ? Quel risque révèle-t-elle ?",
+       "corrige": [
+        "$600 \\div 900 \\times 100 \\approx 66{,}7$ %.",
+        "Le pays est dépendant : une baisse du prix de l’or réduirait fortement ses revenus."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Volume et valeur",
+     "enonce": "Données fictives. Un autre pays a vendu 80 000 tonnes de coton à 1 000 000 F la tonne, puis, l’année suivante, 90 000 tonnes à 850 000 F la tonne.",
+     "questions": [
+      {
+       "enonce": "Calcule la valeur des deux ventes.",
+       "corrige": [
+        "Première année : $80\\,000 \\times 1\\,000\\,000 = 80$ milliards de F.",
+        "Deuxième année : $90\\,000 \\times 850\\,000 = 76{,}5$ milliards de F."
+       ]
+      },
+      {
+       "enonce": "Calcule la variation du volume et celle de la valeur en pourcentage.",
+       "corrige": [
+        "Volume : $(90\\,000 - 80\\,000) \\div 80\\,000 = +12{,}5$ %.",
+        "Valeur : $(76{,}5 - 80) \\div 80 \\approx -4{,}4$ %."
+       ]
+      },
+      {
+       "enonce": "Explique ce résultat.",
+       "corrige": [
+        "Le pays vend plus de tonnes mais reçoit moins d’argent, car le prix a baissé de 15 %.",
+        "Le volume mesure les quantités, la valeur mesure l’argent : les deux peuvent évoluer en sens contraire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « La mondialisation est-elle une chance pour les producteurs maliens ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "La mondialisation offre des débouchés et expose aux chocs venus d’ailleurs.",
+        "À quelles conditions les producteurs peuvent-ils gagner à ces échanges ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Des chances : marchés plus larges, produits et techniques disponibles, informations par téléphone.",
+        "II. Des risques : prix mondiaux, concurrence, faible part dans la chaîne de valeur, mauvaises routes.",
+        "III. Des conditions : transformer sur place, diversifier, se regrouper pour négocier."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Le coton récolté près de Sikasso peut finir en chemise dans un pays lointain.",
+        "La mondialisation est la multiplication des échanges et des liens entre les parties du monde. Est-elle une chance pour les producteurs maliens ?",
+        "Nous verrons les chances, les risques, puis les conditions pour en tirer profit."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Le producteur dépend d’un prix qu’il ne fixe pas. Quand le prix mondial du coton baisse, des familles de la région de Sikasso gagnent moins sans avoir changé leur travail. De plus, celui qui vend la matière première reçoit la part la plus faible de la chaîne de valeur, tandis que la marque et la vente en gardent davantage. L’ouverture des marchés peut donc devenir une source de fragilité."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "La mondialisation apporte des débouchés mais aussi des chocs et des inégalités.",
+        "Elle est une chance sous conditions : transformer, diversifier, s’organiser et disposer de routes et d’informations."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie--s-geographie-integration-ouest",
+   "titre": "L’Afrique de l’Ouest : s’unir pour échanger",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Connaître l’espace",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Qu’est-ce qu’un pays enclavé ? Cite les trois pays du Sahel intérieur et trois ports qu’ils peuvent utiliser.",
+       "corrige": [
+        "Un pays sans accès direct à la mer.",
+        "Mali, Burkina Faso et Niger.",
+        "Par exemple Dakar, Abidjan et Lomé."
+       ]
+      },
+      {
+       "enonce": "Donne la date de création de la CEDEAO et de l’AES, et la date du retrait effectif des trois pays de la CEDEAO.",
+       "corrige": [
+        "CEDEAO : 28 mai 1975, à Lagos.",
+        "AES : 16 septembre 2023, charte du Liptako-Gourma.",
+        "Retrait effectif : 29 janvier 2025."
+       ]
+      },
+      {
+       "enonce": "Cite deux organisations spécialisées et leur domaine.",
+       "corrige": [
+        "OMVS : la mise en valeur du fleuve Sénégal.",
+        "CILSS : la lutte contre la sécheresse au Sahel."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une importation",
+     "enonce": "Données fictives. Un commerçant achète hors de la région une machine à 800 euros. On compte 1 euro = 655,957 F. Arrivée au port, elle paie un droit de douane de 20 % sur sa valeur. Un modèle semblable, fabriqué dans la région et exempté de ce droit, coûte 600 000 F.",
+     "questions": [
+      {
+       "enonce": "Convertis le prix en francs CFA.",
+       "corrige": [
+        "$800 \\times 655{,}957 = 524\\,765{,}6$ F, soit environ 524 766 F."
+       ]
+      },
+      {
+       "enonce": "Calcule le droit de douane et le prix après taxe.",
+       "corrige": [
+        "Droit : $524\\,765{,}6 \\times 0{,}20 \\approx 104\\,953$ F.",
+        "Prix après taxe : environ 629 719 F."
+       ]
+      },
+      {
+       "enonce": "Compare les deux machines avant et après la taxe.",
+       "corrige": [
+        "Avant la taxe, la machine importée est moins chère : 524 766 F contre 600 000 F.",
+        "Après la taxe, elle devient plus chère d’environ 29 719 F : le droit avantage le producteur de la région, et l’acheteur paie davantage."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Pourquoi les États d’Afrique de l’Ouest ont-ils intérêt à coopérer, et qu’est-ce qui les freine ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : des pays complémentaires parviennent-ils à transformer cette complémentarité en coopération durable ?",
+        "I. Des raisons de coopérer : fleuves partagés, pays enclavés, bétail du nord et ports du sud.",
+        "II. Des outils : CEDEAO, UEMOA, AES, OMVS, ABN.",
+        "III. Des freins : contrôles sur les routes, crises politiques, infrastructures insuffisantes, insécurité."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Un camion qui va d’Abidjan à Bamako traverse une frontière et dépend des accords entre deux États.",
+        "L’intégration régionale est le rapprochement progressif des économies et des sociétés. Pourquoi coopérer, et qu’est-ce qui freine ?",
+        "Nous verrons les intérêts communs, les organisations, puis les obstacles."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la première partie.",
+       "corrige": [
+        "La géographie pousse les États à s’entendre. Le Niger naît en Guinée, traverse le Mali et le Niger, longe le Bénin et finit au Nigeria : l’eau retenue en amont manque en aval. De même, le Mali, sans accès à la mer, passe par les ports de ses voisins, qui trouvent chez lui des marchandises à transporter. Aucun de ces pays ne peut donc régler seul toutes ses questions."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Les fleuves, les corridors et les échanges rendent la coopération utile ; les contrôles, les désaccords et l’insécurité la freinent.",
+        "La sortie de trois États de la CEDEAO montre que l’intégration n’est jamais acquise, alors que les liens entre voisins demeurent."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie--s-histoire-decolonisation-voies",
+   "titre": "La décolonisation : causes et voies",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Définis colonisation, métropole et décolonisation.",
+       "corrige": [
+        "Colonisation : domination d’un territoire et de ses habitants par un État étranger.",
+        "Métropole : le pays colonisateur.",
+        "Décolonisation : processus par lequel les peuples colonisés obtiennent leur indépendance."
+       ]
+      },
+      {
+       "enonce": "Classe dans l’ordre chronologique et date : indépendance du Ghana ; conférence de Bandung ; indépendance de l’Inde ; accords d’Évian.",
+       "corrige": [
+        "Indépendance de l’Inde : 1947.",
+        "Conférence de Bandung : avril 1955.",
+        "Indépendance du Ghana : 1957.",
+        "Accords d’Évian : 18 mars 1962."
+       ]
+      },
+      {
+       "enonce": "Donne deux causes internes et deux causes externes de la remise en cause du système colonial.",
+       "corrige": [
+        "Internes : les syndicats et les partis organisent les populations ; des élites formées à l’école coloniale réclament la liberté et l’égalité qu’on leur a enseignées.",
+        "Externes : la Deuxième Guerre mondiale affaiblit les métropoles ; la Charte de l’ONU affirme le droit des peuples à disposer d’eux-mêmes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Tract d’un comité de cheminots : « Camarades, nous posons les mêmes rails que les Européens et nous ne recevons ni le même salaire ni les mêmes droits. Nos frères ont combattu pendant la guerre. La Charte des Nations Unies parle du droit des peuples. Réunissons-nous, organisons-nous et exigeons l’égalité. »",
+     "questions": [
+      {
+       "enonce": "Présente le document : nature, auteur, destinataire et sujet.",
+       "corrige": [
+        "Nature : un tract, texte court distribué pour convaincre et mobiliser.",
+        "Auteur : un comité de cheminots ; destinataires : leurs camarades.",
+        "Sujet : la demande d’égalité dans un système colonial. C’est un document fabriqué : il ne prouve aucun fait, il sert à s’exercer."
+       ]
+      },
+      {
+       "enonce": "Relève deux arguments du tract et explique-les avec tes connaissances.",
+       "corrige": [
+        "À travail égal, droits inégaux : les colonisés n’ont pas les mêmes droits que les Européens. Les cheminots du Dakar-Niger ont mené une grande grève en 1947 et 1948 pour l’égalité de traitement.",
+        "La guerre et la Charte : des colonisés ont combattu et attendent des droits ; la Charte de l’ONU affirme le droit des peuples à disposer d’eux-mêmes."
+       ]
+      },
+      {
+       "enonce": "Le tract réclame-t-il l’indépendance ? Quelle limite en tires-tu ?",
+       "corrige": [
+        "Non : il exige l’égalité, pas un État indépendant.",
+        "Limite : un tract défend un point de vue et ne dit ni la réponse des autorités ni l’avis de toute la population."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Négocier ou combattre : par quelles voies l’Afrique s’est-elle décolonisée ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique.",
+       "corrige": [
+        "L’Afrique a obtenu son indépendance par des discussions et des votes dans certains pays, par la guerre dans d’autres.",
+        "Pourquoi des voies si différentes, et ont-elles quelque chose en commun ?"
+       ]
+      },
+      {
+       "enonce": "Propose un plan détaillé.",
+       "corrige": [
+        "I. Des indépendances surtout négociées : Maroc et Tunisie en 1956, Ghana en 1957, Sénégal, Mali, Côte d’Ivoire et Niger en 1960.",
+        "II. Des ruptures et des guerres : le non de la Guinée en 1958 ; l’Algérie de 1954 à 1962 ; les colonies portugaises jusqu’en 1975.",
+        "III. Des différences expliquées par la métropole et le peuplement, mais un point commun : des peuples organisés, acteurs de leur libération."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Au début du 20e siècle, des puissances européennes dominent presque toute l’Afrique. Quelques décennies plus tard, la carte du continent est faite d’États indépendants.",
+        "La décolonisation est le processus par lequel les peuples colonisés obtiennent leur indépendance. Par quelles voies l’Afrique y est-elle parvenue ?",
+        "Nous verrons les indépendances négociées, puis les ruptures et les guerres, avant d’expliquer ces différences."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Là où la métropole refuse tout départ, la lutte devient armée. En Algérie, où de nombreux Européens sont installés, la France refuse longtemps l’indépendance. Le Front de libération nationale déclenche la lutte le 1er novembre 1954. La guerre fait, selon les estimations, des centaines de milliers de morts, en grande majorité algériens. Les accords d’Évian du 18 mars 1962 conduisent à l’indépendance en juillet. La liberté a donc été ici obtenue au prix d’un conflit très violent."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "L’Afrique s’est décolonisée par la négociation, par la rupture du vote et par les armes, selon l’attitude des métropoles et la situation de chaque territoire.",
+        "Dans tous les cas, les Africains ont agi. L’indépendance politique n’a cependant pas tout réglé : les économies restaient souvent tournées vers un ou deux produits d’exportation."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie--s-histoire-oua-ua",
+   "titre": "De l’OUA à l’Union africaine",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Donne la date et le lieu : création de l’OUA ; adoption de l’Acte constitutif de l’Union ; lancement de l’Union.",
+       "corrige": [
+        "OUA : 25 mai 1963, à Addis-Abeba.",
+        "Acte constitutif : juillet 2000, à Lomé.",
+        "Lancement de l’Union africaine : juillet 2002, à Durban."
+       ]
+      },
+      {
+       "enonce": "Qu’est-ce que la non-ingérence ? Pourquoi a-t-elle été critiquée ?",
+       "corrige": [
+        "C’est le refus d’intervenir dans les affaires intérieures d’un État.",
+        "Elle a empêché l’OUA d’agir contre des violences graves, comme lors du génocide des Tutsi au Rwanda en 1994."
+       ]
+      },
+      {
+       "enonce": "Distingue la Conférence de l’Union et la Commission.",
+       "corrige": [
+        "La Conférence réunit les chefs d’État et de gouvernement : c’est l’organe suprême, qui prend les grandes décisions.",
+        "La Commission est l’administration : elle prépare et exécute."
+       ]
+      },
+      {
+       "enonce": "Quel est le rôle du Conseil de paix et de sécurité ?",
+       "corrige": [
+        "Prévenir, gérer et régler les conflits.",
+        "Il compte 15 États élus, peut envoyer des médiateurs, proposer des missions de paix et suspendre un État après un changement anticonstitutionnel."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Intervention d’un étudiant à un débat : « L’Union africaine ne sert à rien. Les guerres continuent et les coups d’État aussi. C’est l’OUA avec un autre nom. »",
+     "questions": [
+      {
+       "enonce": "Quelle est la thèse de l’étudiant et quels arguments donne-t-il ?",
+       "corrige": [
+        "Thèse : l’Union africaine est inutile et ne diffère pas de l’OUA.",
+        "Arguments : la persistance des guerres et des coups d’État."
+       ]
+      },
+      {
+       "enonce": "Qu’y a-t-il de juste dans ces arguments ?",
+       "corrige": [
+        "Des conflits persistent, par exemple au Sahel, au Soudan ou dans l’est de la République démocratique du Congo.",
+        "Des coups d’État se sont répétés, et les règles sont jugées par certains appliquées de façon inégale."
+       ]
+      },
+      {
+       "enonce": "Corrige ce qui est excessif avec deux faits.",
+       "corrige": [
+        "L’Union peut intervenir en cas de crimes de guerre, de génocide ou de crimes contre l’humanité, ce que l’OUA ne prévoyait pas.",
+        "Elle a déployé des missions, notamment en Somalie à partir de 2007, et elle est devenue membre permanent du G20 en 2023."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « L’Union africaine a-t-elle rompu avec l’OUA ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : l’Union est-elle une organisation nouvelle ou la continuation de l’OUA sous une autre forme ?",
+        "I. Une continuité : siège à Addis-Abeba, idéal panafricain, respect des frontières héritées, Journée de l’Afrique.",
+        "II. Des changements : droit d’intervention, condamnation des changements anticonstitutionnels, Conseil de paix et de sécurité, ZLECAf.",
+        "III. Une rupture limitée dans les faits : financement extérieur, décisions peu appliquées, souveraineté des États."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "En 2002, à Durban, l’Union africaine prend la suite de l’Organisation de l’unité africaine, créée en 1963.",
+        "Cette succession marque-t-elle une rupture ? L’OUA visait d’abord la libération du continent ; l’Union met en avant la paix et l’intégration.",
+        "Nous verrons ce qui continue, puis ce qui change, enfin les limites de ce changement."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "La principale nouveauté concerne l’intervention. L’OUA s’en tenait à la non-ingérence. L’Acte constitutif de l’Union garde ce principe entre États membres, mais il permet à l’Union, sur décision de sa Conférence, d’intervenir en cas de crimes de guerre, de génocide ou de crimes contre l’humanité. Il prévoit aussi de rejeter les changements anticonstitutionnels de gouvernement. Sur le papier, les États ne sont donc plus seuls maîtres face aux violences les plus graves."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "L’Union africaine hérite de l’OUA mais se donne des règles et des outils que celle-ci n’avait pas.",
+        "La rupture est réelle dans les textes et partielle dans les faits : l’Union agit quand ses membres le veulent et lui en donnent les moyens."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie--s-histoire-guerre-colonies",
+   "titre": "La Deuxième Guerre mondiale et l’Afrique",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Repères et notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Distingue causes profondes et cause immédiate, avec un exemple de chacune.",
+       "corrige": [
+        "Les causes profondes préparent le conflit pendant des années : la crise commencée en 1929, par exemple.",
+        "La cause immédiate le déclenche : l’invasion de la Pologne le 1er septembre 1939."
+       ]
+      },
+      {
+       "enonce": "Date : entrée en guerre des États-Unis ; capitulation allemande à Stalingrad ; fin de la guerre en Europe ; fin de la guerre dans le monde.",
+       "corrige": [
+        "États-Unis : décembre 1941, après Pearl Harbor le 7.",
+        "Stalingrad : 2 février 1943.",
+        "Europe : 8 mai 1945. Monde : 2 septembre 1945."
+       ]
+      },
+      {
+       "enonce": "Qu’appelle-t-on une guerre totale ?",
+       "corrige": [
+        "Une guerre où un pays engage toutes ses forces (soldats, usines, science, propagande) et où les civils deviennent aussi des cibles."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Étude de document",
+     "enonce": "Document fabriqué pour l’exercice, données fictives. Lettre d’un habitant du Soudan français, 1943 : « Trois jeunes du village sont partis soldats. On nous demande du mil et des bœufs. Ceux qui restent travaillent sur les chantiers. Au marché, le tissu est devenu introuvable. »",
+     "questions": [
+      {
+       "enonce": "Présente le document et son sujet.",
+       "corrige": [
+        "Une lettre privée d’un habitant, datée de 1943, fabriquée pour l’exercice.",
+        "Sujet : le poids de la guerre sur un village."
+       ]
+      },
+      {
+       "enonce": "Relève quatre formes de l’effort de guerre.",
+       "corrige": [
+        "Le recrutement de soldats ; les réquisitions de mil et de bœufs ; le travail forcé sur les chantiers ; la rareté des produits importés comme le tissu."
+       ]
+      },
+      {
+       "enonce": "Quel effet ces charges peuvent-elles avoir pendant la soudure ?",
+       "corrige": [
+        "La soudure est la période difficile avant la nouvelle récolte.",
+        "Avec moins de bras et des greniers vidés par les réquisitions, les villages la traversent plus difficilement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « En quoi la Deuxième Guerre mondiale a-t-elle préparé la remise en cause de la colonisation ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : comment une guerre commencée loin du Mali a-t-elle affaibli l’ordre colonial ?",
+        "I. L’Afrique a fourni des hommes, des produits et du travail.",
+        "II. Les métropoles sortent affaiblies et leur prestige est atteint : la France est vaincue en 1940.",
+        "III. Les revendications grandissent et obtiennent des réformes, sans indépendance immédiate."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "De 1939 à 1945, un conflit mondial mobilise aussi les colonies.",
+        "La colonisation est la domination d’un territoire par un État étranger. En quoi la guerre a-t-elle préparé sa remise en cause ?",
+        "Nous verrons la contribution africaine, puis l’affaiblissement des métropoles, enfin les revendications et les réformes."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la troisième partie.",
+       "corrige": [
+        "Après la guerre, les attentes deviennent des demandes. En janvier et février 1944, la conférence de Brazzaville promet des réformes, mais écarte l’indépendance. Le 1er décembre 1944, à Thiaroye, l’armée coloniale tire sur d’anciens prisonniers qui réclament leur dû. En 1946, le travail forcé est aboli dans les colonies françaises, la citoyenneté est accordée à leurs habitants et le Rassemblement démocratique africain naît à Bamako. Des droits nouveaux et une organisation politique apparaissent ainsi."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "La guerre a demandé beaucoup à l’Afrique, a montré que les métropoles n’étaient pas invincibles et a renforcé les demandes de droits.",
+        "Elle n’a pas donné les indépendances, mais elle a créé des conditions dans lesquelles les peuples colonisés ont pu les réclamer avec plus de force."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

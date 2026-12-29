@@ -1,0 +1,3565 @@
+{
+ "matiere": "TERM-TLL-education-civique-et-morale",
+ "fiches": [
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-biens-communs-1",
+   "groupe": "Biens communs : environnement, santé, argent public",
+   "titre": "Leçon 1 : biens communs et environnement",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Après une forte pluie, une rue est inondée. Le caniveau est bouché par des sachets en plastique. Personne ne se sent responsable : « La rue n’est pas à moi. » Justement, elle est à tous."
+    },
+    {
+     "t": "titre",
+     "texte": "Biens communs, biens publics"
+    },
+    {
+     "t": "definition",
+     "texte": "Un bien commun est une ressource ou un bien dont l’usage profite à la communauté et que tous ont intérêt à préserver, comme l’air, l’eau ou une forêt. Un bien public appartient à l’État ou à une collectivité et sert à l’intérêt général, comme une école ou un pont."
+    },
+    {
+     "t": "p",
+     "texte": "Les deux notions se recouvrent en partie. Ce qui les rapproche : quand une personne abîme ce bien, les autres en paient le prix."
+    },
+    {
+     "t": "titre",
+     "texte": "L’environnement"
+    },
+    {
+     "t": "definition",
+     "texte": "L’environnement est l’ensemble des éléments naturels et aménagés qui entourent les êtres vivants et influencent leur vie : air, eau, sol, plantes, animaux, habitat."
+    },
+    {
+     "t": "p",
+     "texte": "La Constitution du Mali de 2023 dit à son article 22 que « Toute personne a droit à un environnement sain et durable », et à son article 25 que la protection de l’environnement est un devoir pour tout citoyen et pour l’État. Son article 28 ajoute le devoir d’œuvrer pour le bien commun et de respecter et protéger le bien public. Durable signifie que l’on répond aux besoins d’aujourd’hui sans priver ceux qui viendront après de la possibilité de répondre aux leurs."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Problème",
+      "Une cause",
+      "Un geste utile"
+     ],
+     "lignes": [
+      [
+       "Caniveaux bouchés",
+       "Déchets jetés",
+       "Trier et déposer au bon endroit"
+      ],
+      [
+       "Sol emporté",
+       "Perte du couvert végétal",
+       "Planter et protéger les arbres"
+      ],
+      [
+       "Eau polluée",
+       "Rejets près du puits",
+       "Éloigner déchets et lavage"
+      ],
+      [
+       "Air enfumé",
+       "Ordures brûlées",
+       "Ne pas les brûler dans le quartier"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Construire une action pour l’environnement",
+     "etapes": [
+      "Décris le problème : où, depuis quand, qui est touché.",
+      "Cherche les causes avant de proposer un remède.",
+      "Choisis un but précis et réaliste.",
+      "Répartis les tâches et demande l’accord des responsables.",
+      "Contrôle les résultats après quelques semaines."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode à la rue inondée.",
+     "corrige": [
+      "Problème : la rue est inondée après la pluie et les élèves ne peuvent plus passer.",
+      "Causes : caniveau bouché, absence de lieu pour les déchets.",
+      "But : un caniveau dégagé avant la prochaine saison des pluies.",
+      "Tâches : prévenir la mairie, organiser le curage avec des adultes équipés, placer des bacs avec accord.",
+      "Suivi : observer l’écoulement après les premières pluies."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Nettoyer une fois ne suffit pas. Si les déchets continuent d’être jetés, le caniveau se bouche à nouveau. Agis sur la cause."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui peut agir ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Acteur",
+      "Exemple d’action"
+     ],
+     "lignes": [
+      [
+       "La famille",
+       "Trier et ne pas jeter dans la rue"
+      ],
+      [
+       "L’école",
+       "Entretenir la cour, planter des arbres"
+      ],
+      [
+       "La commune",
+       "Organiser la collecte des ordures"
+      ],
+      [
+       "L’État",
+       "Fixer des règles et les faire appliquer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les gestes individuels comptent, mais ils ne suffisent pas toujours. Sans lieu où déposer les ordures, une famille a du mal à bien faire. Il faut donc relier les comportements et les services."
+    },
+    {
+     "t": "titre",
+     "texte": "L’eau, un bien à partager"
+    },
+    {
+     "t": "p",
+     "texte": "L’eau sert à boire, à cuisiner, à se laver, à arroser et à abreuver les animaux. Une eau qui paraît claire n’est pas forcément propre à la consommation : des microbes invisibles peuvent s’y trouver. Protéger un point d’eau, c’est empêcher les déchets et les eaux sales de l’approcher, réparer les fuites et respecter les règles d’usage."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un robinet de l’école fuit et perd 2 litres par heure. Quelle quantité est perdue en 10 jours ?",
+     "corrige": [
+      "Par jour : 24 fois 2 litres, soit 48 litres.",
+      "En 10 jours : 10 fois 48 litres, soit 480 litres.",
+      "Le geste civique : signaler la fuite au responsable dès qu’on la voit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux biens communs et deux biens publics de ton environnement.",
+     "corrige": [
+      "Biens communs : l’eau d’une rivière, l’air.",
+      "Biens publics : l’école, le pont."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi le droit à un environnement sain suppose-t-il un devoir de protection ?",
+     "corrige": [
+      "Si chacun pollue, personne ne peut jouir d’un environnement sain.",
+      "Le droit de chacun dépend donc de la conduite de tous et de l’action de l’État."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Définition de la santé comme bien-être physique, mental et social (formule de l’Organisation mondiale de la santé, non citée nommément).",
+    "Vérificateur Général : loi du 25 août 2003 remplacée par la loi du 8 février 2012, d’après un rapport de 2018 ; contrôler qu’aucun texte plus récent ne la remplace.",
+    "Constitution de 2023, articles 22, 25, 28 et 36 (Cour des Comptes) : contrôler qu’aucune révision ne les change et si la Cour des Comptes est installée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-biens-communs-2",
+   "groupe": "Biens communs : environnement, santé, argent public",
+   "titre": "Leçon 2 : la santé, un bien à protéger",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un quartier, plusieurs enfants ont des maux de ventre et la diarrhée. Une voisine propose un remède qu’elle a reçu par message. Que doit faire un citoyen responsable ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La santé, affaire de chacun et de tous"
+    },
+    {
+     "t": "definition",
+     "texte": "La santé est un état de bien-être physique, mental et social, et pas seulement l’absence de maladie. La santé publique est l’ensemble des actions qui protègent et améliorent la santé de la population."
+    },
+    {
+     "t": "p",
+     "texte": "Quand une personne est malade, on consulte un agent de santé dans un centre de santé. Ce cours ne donne aucun traitement. Un remède reçu par message peut être inutile ou dangereux."
+    },
+    {
+     "t": "titre",
+     "texte": "La prévention"
+    },
+    {
+     "t": "definition",
+     "texte": "La prévention est l’ensemble des mesures qui évitent une maladie ou un accident, ou qui les repèrent tôt."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Geste",
+      "Contre quoi il protège"
+     ],
+     "lignes": [
+      [
+       "Se laver les mains au savon",
+       "Des microbes transmis par les mains"
+      ],
+      [
+       "Couvrir l’eau de boisson",
+       "La contamination de l’eau"
+      ],
+      [
+       "Vider les eaux stagnantes",
+       "La reproduction des moustiques"
+      ],
+      [
+       "Suivre le calendrier de vaccination",
+       "Certaines maladies"
+      ],
+      [
+       "Porter un casque à moto",
+       "Des blessures à la tête"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La vaccination protège la personne et, quand beaucoup sont vaccinés, limite la circulation de certaines maladies. Pour savoir quels vaccins faire et quand, renseigne-toi au centre de santé."
+    },
+    {
+     "t": "methode",
+     "titre": "Juger une information sur la santé",
+     "etapes": [
+      "Demande qui l’affirme : un centre de santé, un service officiel, ou un inconnu ?",
+      "Cherche la date.",
+      "Méfie-toi des promesses : « guérit tout », « à partager vite ».",
+      "Avant d’agir, demande l’avis d’un agent de santé."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode au message de la voisine.",
+     "corrige": [
+      "L’auteur n’est pas identifié et le message n’est pas daté.",
+      "Il ne faut pas donner le remède aux enfants.",
+      "On conduit les enfants au centre de santé et on signale que plusieurs cas sont apparus, car une cause commune, comme l’eau, est possible."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les règles collectives de santé"
+    },
+    {
+     "t": "p",
+     "texte": "La santé dépend aussi des lieux et des services : une eau saine, des latrines entretenues, un marché propre, des routes sûres. Une latrine est un lieu aménagé pour faire ses besoins sans salir le sol et l’eau."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lieu",
+      "Risque",
+      "Règle utile"
+     ],
+     "lignes": [
+      [
+       "Cantine",
+       "Aliments souillés",
+       "Couvrir les plats, se laver les mains"
+      ],
+      [
+       "Route",
+       "Accidents",
+       "Casque, vitesse réduite"
+      ],
+      [
+       "Maison",
+       "Moustiques",
+       "Moustiquaire, pas d’eau stagnante"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Devant une école, une vendeuse laisse ses plats découverts près d’un tas d’ordures. Que proposer ?",
+     "corrige": [
+      "Le risque : poussière et mouches peuvent souiller les aliments.",
+      "Proposer avec politesse de couvrir les plats et de changer de place.",
+      "Demander aux responsables de faire enlever le tas d’ordures, qui est la cause du problème.",
+      "Ne pas humilier la vendeuse, dont le travail fait vivre une famille."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La solidarité face à la maladie"
+    },
+    {
+     "t": "p",
+     "texte": "Une personne malade garde ses droits et sa dignité. La moquerie et le rejet poussent à cacher la maladie et à consulter trop tard. Respecter le secret, c’est ne pas révéler l’état de santé de quelqu’un sans son accord."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois gestes de prévention.",
+     "corrige": [
+      "Se laver les mains au savon.",
+      "Couvrir l’eau de boisson.",
+      "Vider les récipients où l’eau stagne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Des élèves évitent un camarade dont ils ont entendu qu’il est malade. Analyse.",
+     "corrige": [
+      "Ils se fondent sur une rumeur et portent atteinte à sa vie privée et à sa dignité.",
+      "Il faut arrêter de propager l’information, l’inclure normalement et demander à un adulte de santé une information exacte."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Définition de la santé comme bien-être physique, mental et social (formule de l’Organisation mondiale de la santé, non citée nommément).",
+    "Vérificateur Général : loi du 25 août 2003 remplacée par la loi du 8 février 2012, d’après un rapport de 2018 ; contrôler qu’aucun texte plus récent ne la remplace.",
+    "Constitution de 2023, articles 22, 25, 28 et 36 (Cour des Comptes) : contrôler qu’aucune révision ne les change et si la Cour des Comptes est installée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-biens-communs-3",
+   "groupe": "Biens communs : environnement, santé, argent public",
+   "titre": "Leçon 3 : l’argent public",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "La mairie annonce la construction de salles de classe. Un habitant dit : « C’est l’État qui offre. » Un autre répond : « C’est notre argent. » D’où vient l’argent public et à quoi sert-il ?"
+    },
+    {
+     "t": "titre",
+     "texte": "L’argent public"
+    },
+    {
+     "t": "definition",
+     "texte": "L’argent public est l’argent de l’État, des collectivités et des organismes publics. Il sert à l’intérêt général. Le budget est le document qui prévoit les recettes et les dépenses d’une période, en général une année."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ressources possibles",
+      "Dépenses possibles"
+     ],
+     "lignes": [
+      [
+       "Impôts",
+       "Écoles, santé"
+      ],
+      [
+       "Taxes et droits de douane",
+       "Routes, eau"
+      ],
+      [
+       "Emprunts et dons",
+       "Sécurité, justice"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un impôt est une contribution obligatoire sans contrepartie directe pour celui qui la paie. Une taxe est en général liée à un service ou à une opération, comme une taxe de marché."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une commune prévoit 8 000 000 F de recettes. Elle prévoit 3 500 000 F pour l’école, 2 500 000 F pour l’eau et 1 500 000 F pour la propreté. Que reste-t-il ?",
+     "corrige": [
+      "Total des dépenses : 3 500 000 F plus 2 500 000 F plus 1 500 000 F, soit 7 500 000 F.",
+      "Reste : 8 000 000 F moins 7 500 000 F, soit 500 000 F.",
+      "Ce reste peut servir à une autre dépense votée ou à un imprévu, selon les règles du budget."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le budget, un choix"
+    },
+    {
+     "t": "p",
+     "texte": "Les ressources sont limitées : ce qui est dépensé d’un côté ne peut pas l’être d’un autre. Un budget traduit donc des priorités. Il est en équilibre quand les dépenses ne dépassent pas les recettes, et en déficit quand elles les dépassent. L’État ou la collectivité doit alors trouver un financement, par exemple un emprunt, dans les conditions prévues par la loi."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Recettes d’une commune : 9 000 000 F. Dépenses prévues : 10 200 000 F. Décris la situation.",
+     "corrige": [
+      "Les dépenses dépassent les recettes.",
+      "Déficit : 10 200 000 F moins 9 000 000 F, soit 1 200 000 F.",
+      "Il faut réduire des dépenses ou trouver un financement autorisé."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La corruption et le détournement"
+    },
+    {
+     "t": "definition",
+     "texte": "La corruption consiste à offrir, demander ou accepter un avantage pour qu’une personne agisse, ou n’agisse pas, en violation de son devoir. Le détournement consiste à utiliser pour soi un bien ou de l’argent que l’on devait gérer pour d’autres."
+    },
+    {
+     "t": "p",
+     "texte": "Conséquences : des travaux mal faits, des services qui manquent, des usagers pauvres écartés, une perte de confiance. La corruption est une infraction punie par la loi. Celui qui donne et celui qui reçoit ont chacun une responsabilité."
+    },
+    {
+     "t": "titre",
+     "texte": "Prendre soin du matériel public"
+    },
+    {
+     "t": "p",
+     "texte": "Une table cassée par jeu, des manuels perdus ou une lampe laissée allumée le jour coûtent aussi de l’argent public. Ce qui sert à réparer ne sert pas à acheter autre chose. Signaler une panne tôt évite souvent une dépense plus forte."
+    },
+    {
+     "t": "titre",
+     "texte": "Contrôler l’argent public"
+    },
+    {
+     "t": "definition",
+     "texte": "La transparence consiste à rendre les informations accessibles pour qu’on puisse comprendre les décisions. Rendre des comptes, c’est justifier ce qu’on a fait de l’argent ou du pouvoir reçu."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, la Constitution de 2023 cite la Cour des Comptes parmi les institutions de la République (article 36). Un Vérificateur Général a été institué par une loi du 25 août 2003, remplacée par une loi du 8 février 2012. D’après cette loi de 2012, il contrôle notamment la régularité des recettes et des dépenses publiques et la qualité des services."
+    },
+    {
+     "t": "methode",
+     "titre": "Protéger l’argent public à son niveau",
+     "etapes": [
+      "Paie ce qui est dû et demande toujours un reçu.",
+      "Demande quel est le tarif officiel d’un service.",
+      "Refuse de payer un « arrangement » pour passer avant les autres.",
+      "Informe-toi sur les projets de la commune et assiste aux réunions ouvertes.",
+      "Signale les faits précis à l’autorité compétente, sans accuser sur une rumeur."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un agent demande 5 000 F sans reçu pour un document dont le tarif affiché est 1 000 F.",
+     "corrige": [
+      "La différence est de 4 000 F et aucun reçu ne la justifie.",
+      "L’usager demande le reçu et le texte du tarif, refuse le supplément et s’adresse au responsable du service.",
+      "Il note la date et le lieu, sans insulter l’agent ni publier une accusation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle est la différence entre un impôt et une taxe, au sens du cours ?",
+     "corrige": [
+      "L’impôt n’a pas de contrepartie directe pour celui qui paie.",
+      "La taxe est en général liée à un service ou à une opération."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi un reçu protège-t-il à la fois l’usager et la commune ?",
+     "corrige": [
+      "Il prouve que l’usager a payé.",
+      "Il permet de comparer l’argent encaissé avec celui qui est enregistré, donc de repérer un détournement."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Définition de la santé comme bien-être physique, mental et social (formule de l’Organisation mondiale de la santé, non citée nommément).",
+    "Vérificateur Général : loi du 25 août 2003 remplacée par la loi du 8 février 2012, d’après un rapport de 2018 ; contrôler qu’aucun texte plus récent ne la remplace.",
+    "Constitution de 2023, articles 22, 25, 28 et 36 (Cour des Comptes) : contrôler qu’aucune révision ne les change et si la Cour des Comptes est installée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-biens-communs-4",
+   "groupe": "Biens communs : environnement, santé, argent public",
+   "titre": "Exercices corrigés : les biens communs",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour chaque exercice, cherche d’abord le bien à protéger et les personnes concernées."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis « bien commun » et donne un exemple.",
+     "corrige": [
+      "C’est un bien dont l’usage profite à la communauté et que tous ont intérêt à préserver, par exemple l’eau d’un puits partagé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Un marché compte 40 commerçants qui paient chacun 200 F par jour. Quelle somme est encaissée en 30 jours ?",
+     "corrige": [
+      "Par jour : 40 fois 200 F, soit 8 000 F.",
+      "En 30 jours : 30 fois 8 000 F, soit 240 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel geste évite la reproduction des moustiques près de la maison ?",
+     "corrige": [
+      "Vider les récipients et les flaques où l’eau stagne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Des habitants coupent du bois autour d’un puits et une forêt du village recule. Propose une solution équilibrée.",
+     "corrige": [
+      "Reconnaître le besoin : le bois sert à cuisiner et à gagner un revenu.",
+      "Protéger la ressource : fixer des zones et des quantités, interdire la coupe des jeunes arbres, replanter.",
+      "Décider avec les habitants et le service chargé des forêts, et respecter la loi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Sur un budget de 600 000 F, une association en dépense 150 000 F pour la santé. Quelle part cela représente-t-il ?",
+     "corrige": [
+      "On divise 150 000 par 600 000, ce qui donne un quart.",
+      "Cela représente 25 %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la transparence limite-t-elle la corruption ?",
+     "corrige": [
+      "Quand les tarifs, les budgets et les résultats sont connus, les écarts se voient plus facilement.",
+      "Elle ne suffit pas seule : il faut aussi des contrôles et des sanctions prévues par la loi."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « L’argent public n’est-il l’argent de personne ? » Rédige une introduction et un plan.",
+     "corrige": [
+      "Introduction : certains gaspillent le matériel public en disant qu’il n’est à personne. Pourtant, cet argent vient en partie des impôts et il finance des services pour tous. Est-il vraiment sans propriétaire ? Nous verrons d’où il vient, à quoi il sert, puis comment le protéger.",
+      "Partie 1 : des impôts, des taxes, des emprunts et des dons, donc un effort collectif présent ou futur.",
+      "Partie 2 : des écoles, des centres de santé, des routes, au service de l’intérêt général.",
+      "Partie 3 : le budget, les reçus, les contrôles, la justice et la vigilance des citoyens.",
+      "Conclusion : l’argent public appartient à la collectivité ; il appelle l’honnêteté de ceux qui le gèrent comme de ceux qui le paient."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe montrant que la santé est aussi un devoir envers les autres.",
+     "corrige": [
+      "Prendre soin de sa santé n’est pas seulement une affaire privée. Plusieurs maladies se transmettent d’une personne à l’autre. Celui qui se lave les mains, qui suit les conseils du centre de santé et qui ne jette pas d’eaux sales dans la rue protège sa famille et ses voisins. La prévention est donc une forme de solidarité. Elle n’autorise pas pour autant à rejeter les malades, qui gardent leur dignité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document fabriqué pour l’exercice. Panneau d’une commune imaginaire : « Construction de deux salles de classe. Coût prévu : 12 000 000 F. Travaux de janvier à juin. » Présente le document, son intérêt et ses limites.",
+     "corrige": [
+      "Présentation : panneau fabriqué pour l’exercice, qui informe les habitants d’un projet.",
+      "Intérêt : il rend publics l’objet, le coût et le calendrier ; les habitants peuvent suivre les travaux.",
+      "Limites : il ne dit ni l’origine de l’argent, ni l’entreprise, ni les dépenses réelles.",
+      "Démarche : demander ces informations à la mairie et comparer à la fin des travaux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de terminer"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer bien commun et bien public.",
+      "Je sais construire une action pour l’environnement à partir des causes.",
+      "Je sais juger une information sur la santé et orienter vers un centre de santé.",
+      "Je sais expliquer le budget, l’impôt et la taxe.",
+      "Je sais reconnaître la corruption et agir sans accuser à tort."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Définition de la santé comme bien-être physique, mental et social (formule de l’Organisation mondiale de la santé, non citée nommément).",
+    "Vérificateur Général : loi du 25 août 2003 remplacée par la loi du 8 février 2012, d’après un rapport de 2018 ; contrôler qu’aucun texte plus récent ne la remplace.",
+    "Constitution de 2023, articles 22, 25, 28 et 36 (Cour des Comptes) : contrôler qu’aucune révision ne les change et si la Cour des Comptes est installée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-citoyen-1",
+   "groupe": "Le citoyen, ses droits et ses devoirs",
+   "titre": "Leçon 1 : qui est citoyen ?",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Awa vient d’avoir 18 ans. Son oncle lui dit : « Maintenant tu es une citoyenne à part entière. » Awa se demande ce qui change vraiment. Elle était déjà malienne hier. Elle respectait déjà les règles de l’école et du quartier. Pour répondre, il faut distinguer plusieurs mots que l’on mélange souvent : personne, habitant, national, citoyen."
+    },
+    {
+     "t": "titre",
+     "texte": "Personne, national, citoyen"
+    },
+    {
+     "t": "definition",
+     "texte": "La nationalité est le lien juridique qui rattache une personne à un État. On l’obtient selon les règles fixées par la loi, par exemple par la naissance de parents nationaux ou par une demande acceptée."
+    },
+    {
+     "t": "definition",
+     "texte": "Le citoyen est le membre d’un État qui jouit des droits civiques et politiques et qui est tenu par les devoirs correspondants. Il participe, directement ou par des représentants, à la vie de la cité."
+    },
+    {
+     "t": "p",
+     "texte": "Le mot « cité » désigne ici la communauté organisée : la commune, la région, le pays. Les droits civiques et politiques sont ceux qui permettent de prendre part aux décisions : voter, se présenter à une élection, adhérer à un parti."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Ce qu’il est",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Habitant",
+       "Il vit sur un territoire",
+       "Un commerçant étranger installé à Sikasso"
+      ],
+      [
+       "National",
+       "Il a la nationalité de l’État",
+       "Un enfant malien de 5 ans"
+      ],
+      [
+       "Citoyen électeur",
+       "National qui exerce ses droits politiques",
+       "Une Malienne adulte inscrite pour voter"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Tout habitant, national ou étranger, a des droits comme personne humaine et doit respecter la loi du pays où il vit. Mais les droits politiques, comme le vote aux élections nationales, sont en principe réservés aux nationaux."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Jean, de nationalité étrangère, tient une boutique à Ségou depuis dix ans. Doit-il respecter les lois maliennes ? Peut-il voter à une élection nationale au Mali ?",
+     "corrige": [
+      "Première question : la loi d’un pays s’applique à ceux qui s’y trouvent. Jean doit donc la respecter et payer les impôts liés à son activité.",
+      "Deuxième question : le vote à une élection nationale est un droit politique réservé en principe aux nationaux. Jean ne peut donc pas voter tant qu’il n’a pas la nationalité malienne.",
+      "Conclusion : habiter un pays ne suffit pas pour en être citoyen."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La majorité"
+    },
+    {
+     "t": "definition",
+     "texte": "La majorité est l’âge à partir duquel la loi considère qu’une personne peut agir seule et répondre de ses actes. Avant cet âge, elle est mineure et ses parents ou un tuteur la représentent pour beaucoup d’actes."
+    },
+    {
+     "t": "p",
+     "texte": "Il faut distinguer la majorité civile, qui permet par exemple de signer un contrat, et la majorité électorale, qui permet de voter. Chaque pays fixe ces âges par la loi, et ils ne sont pas toujours les mêmes. Au Mali, on vote à partir de 18 ans, dans les conditions fixées par la loi. Pour les autres actes, il faut consulter la loi qui les concerne."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas qu’un mineur n’a pas de droits. Un enfant a des droits dès sa naissance : droit au nom, à la santé, à l’instruction, à la protection. Il n’exerce simplement pas encore tous les droits politiques."
+    },
+    {
+     "t": "titre",
+     "texte": "Civisme, civilité, incivisme"
+    },
+    {
+     "t": "definition",
+     "texte": "Le civisme est l’attitude du citoyen qui respecte la loi et qui agit pour l’intérêt de tous. La civilité est la politesse et la courtoisie dans la vie de chaque jour. L’incivisme est le comportement contraire au civisme."
+    },
+    {
+     "t": "p",
+     "texte": "Céder sa place à une personne âgée relève de la civilité. Payer sa taxe de marché et ne pas jeter les ordures dans le caniveau relèvent du civisme. Les deux se complètent : une société où chacun est poli mais où personne ne respecte les règles communes fonctionne mal."
+    },
+    {
+     "t": "methode",
+     "titre": "Classer un comportement",
+     "etapes": [
+      "Demande-toi qui est concerné : une personne en face de toi, ou toute la communauté.",
+      "Demande-toi si une loi ou un règlement est en jeu.",
+      "S’il s’agit de politesse entre personnes, parle de civilité. S’il s’agit du respect des règles et du bien de tous, parle de civisme."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Classe ces trois actes : saluer ses voisins ; détruire un panneau de signalisation ; participer au nettoyage du quartier.",
+     "corrige": [
+      "Saluer ses voisins est un acte de civilité.",
+      "Détruire un panneau est un acte d’incivisme : on abîme un bien qui sert à tous et la loi peut le punir.",
+      "Participer au nettoyage est un acte de civisme : on agit volontairement pour la communauté."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Explique la différence entre nationalité et citoyenneté à partir du cas d’un bébé né de parents maliens.",
+     "corrige": [
+      "Le bébé a la nationalité malienne selon les règles de la loi : un lien juridique le rattache à l’État.",
+      "Il ne peut pas encore voter ni se présenter à une élection. Il n’exerce donc pas la citoyenneté politique.",
+      "La nationalité est le lien avec l’État. La citoyenneté ajoute la participation à la vie publique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Moussa, 19 ans, dit : « La politique ne me regarde pas, je ne suis qu’un élève. » Réponds-lui en trois arguments.",
+     "corrige": [
+      "Premier argument : Moussa est majeur. S’il remplit les conditions, il peut s’inscrire et voter.",
+      "Deuxième argument : les décisions publiques touchent sa vie, par exemple l’école, l’eau, les routes ou la santé.",
+      "Troisième argument : la citoyenneté ne se limite pas au vote. Il peut adhérer à une association, donner son avis avec respect ou rendre service à son quartier."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Au Mali, le droit de vote s’exerce à partir de 18 ans (gardé sans texte électoral lu).",
+    "Constitution du 22 juillet 2023 (articles 1, 2, 15, 22 à 29) : présentée comme texte de référence daté ; une révision en 2025 n’a pas pu être contrôlée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-citoyen-2",
+   "groupe": "Le citoyen, ses droits et ses devoirs",
+   "titre": "Leçon 2 : les droits et leurs limites",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un quartier, une famille veut organiser une fête avec une sonorisation toute la nuit. Elle dit : « C’est mon droit, je suis chez moi. » Les voisins répondent : « Nous avons le droit de dormir. » Qui a raison ? Cette scène montre qu’un droit n’est pas un pouvoir de tout faire."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’un droit ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Un droit est une possibilité reconnue à une personne, garantie par des règles, d’agir ou d’obtenir quelque chose. Une liberté est le droit d’agir sans en être empêché, dans les limites de la loi."
+    },
+    {
+     "t": "p",
+     "texte": "La Constitution du Mali du 22 juillet 2023 s’ouvre sur les droits et les devoirs. Son article 1 dit : « Tous les Maliens naissent et demeurent libres et égaux en droits et en devoirs. » Son article 2 dit : « La personne humaine est sacrée et inviolable. » La Constitution est le texte le plus élevé de l’État."
+    },
+    {
+     "t": "titre",
+     "texte": "Les familles de droits"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Famille",
+      "Exemples",
+      "Ce qu’on attend de l’État"
+     ],
+     "lignes": [
+      [
+       "Droits civils",
+       "Vie, sûreté, propriété, procès équitable",
+       "Ne pas y porter atteinte et protéger"
+      ],
+      [
+       "Droits politiques",
+       "Voter, être élu, s’associer",
+       "Organiser la participation"
+      ],
+      [
+       "Droits économiques et sociaux",
+       "Travail, santé, instruction",
+       "Agir et créer des services"
+      ],
+      [
+       "Droits collectifs",
+       "Environnement sain, paix",
+       "Agir avec toute la société"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La Constitution de 2023 reconnaît par exemple la liberté de la presse et le droit d’accès à l’information (article 15), ainsi que le droit de toute personne à un environnement sain et durable (article 22)."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Range ces droits dans une famille : se présenter à une élection ; être soigné ; ne pas être arrêté arbitrairement.",
+     "corrige": [
+      "Se présenter à une élection est un droit politique.",
+      "Être soigné renvoie au droit à la santé, un droit économique et social.",
+      "Ne pas être arrêté arbitrairement, c’est-à-dire sans raison prévue par la loi, est un droit civil."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’égalité et la non-discrimination"
+    },
+    {
+     "t": "definition",
+     "texte": "L’égalité devant la loi signifie que la même règle s’applique à tous ceux qui sont dans la même situation. La discrimination consiste à traiter moins bien une personne à cause de son origine, de son sexe, de sa religion ou d’une autre caractéristique sans rapport avec la situation."
+    },
+    {
+     "t": "p",
+     "texte": "Égalité ne veut pas dire que tout le monde reçoit toujours la même chose. Une rampe d’accès construite pour les personnes qui utilisent un fauteuil roulant leur permet d’entrer comme les autres. On traite une situation différente de manière adaptée pour rendre le droit réel."
+    },
+    {
+     "t": "titre",
+     "texte": "Les limites des droits"
+    },
+    {
+     "t": "retenir",
+     "texte": "La liberté de chacun s’arrête là où elle porte atteinte aux droits des autres, à l’ordre public ou à la santé de tous. Ces limites doivent être prévues par la loi."
+    },
+    {
+     "t": "p",
+     "texte": "L’ordre public désigne ici la sécurité, la tranquillité et la salubrité, c’est-à-dire la propreté qui protège la santé. Une limite n’est pas une interdiction au hasard : elle a une raison, elle est fixée par une règle et elle doit rester proportionnée, c’est-à-dire pas plus forte que nécessaire."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un conflit entre deux droits",
+     "etapes": [
+      "Nomme le droit que chaque personne invoque.",
+      "Cherche la règle qui encadre la situation : loi, arrêté de la commune, règlement.",
+      "Regarde qui subit un dommage et lequel.",
+      "Propose une solution qui respecte les deux droits autant que possible."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reprends le cas de la fête avec la sonorisation toute la nuit.",
+     "corrige": [
+      "La famille invoque le droit de disposer de son domicile et de se réunir. Les voisins invoquent leur droit au repos, à la santé et à la tranquillité.",
+      "La règle à consulter est celle qui concerne le bruit et l’ordre public dans la commune.",
+      "Le dommage est le manque de sommeil, surtout pour les enfants, les malades et ceux qui travaillent tôt.",
+      "Solution : garder la fête, mais baisser le son à partir d’une heure convenue et prévenir les voisins."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "« J’ai le droit » n’est pas un argument complet. Il faut dire quel droit, où il est reconnu et quelles sont ses limites."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une radio diffuse une fausse accusation contre un commerçant. La liberté de la presse permet-elle tout ?",
+     "corrige": [
+      "Non. La liberté de la presse est garantie, mais elle n’autorise pas à porter atteinte à l’honneur d’une personne par des accusations fausses.",
+      "La personne visée peut demander une réponse ou une correction et saisir la justice selon la loi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un employeur refuse d’embaucher Fanta seulement parce qu’elle est une femme, alors qu’elle a le diplôme demandé. Analyse la situation.",
+     "corrige": [
+      "Le droit en cause est le droit au travail et à l’égalité.",
+      "Le motif du refus, le sexe, n’a pas de rapport avec la capacité de faire le travail : c’est une discrimination.",
+      "Fanta peut garder les preuves, demander conseil à un service compétent, par exemple l’inspection du travail, et saisir la justice."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Au Mali, le droit de vote s’exerce à partir de 18 ans (gardé sans texte électoral lu).",
+    "Constitution du 22 juillet 2023 (articles 1, 2, 15, 22 à 29) : présentée comme texte de référence daté ; une révision en 2025 n’a pas pu être contrôlée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-citoyen-3",
+   "groupe": "Le citoyen, ses droits et ses devoirs",
+   "titre": "Leçon 3 : les devoirs et la participation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un village, le forage est tombé en panne. Certains disent : « C’est à l’État de réparer. » D’autres proposent de se cotiser et de prévenir la mairie. Le citoyen n’est pas seulement quelqu’un qui réclame. Il a aussi des devoirs et il peut agir."
+    },
+    {
+     "t": "titre",
+     "texte": "Droits et devoirs vont ensemble"
+    },
+    {
+     "t": "definition",
+     "texte": "Un devoir est une obligation imposée par la loi ou par la morale. Le devoir légal peut être sanctionné par la justice ou l’administration. Le devoir moral est dicté par la conscience."
+    },
+    {
+     "t": "p",
+     "texte": "Ton droit de circuler suppose que les autres respectent le code de la route, et toi aussi. Le droit à l’instruction suppose que des impôts financent des écoles et que les élèves respectent le matériel. Chaque droit s’appuie sur des devoirs."
+    },
+    {
+     "t": "titre",
+     "texte": "Les devoirs prévus par la Constitution de 2023"
+    },
+    {
+     "t": "p",
+     "texte": "Selon la Constitution de 2023, les devoirs sont énoncés aux articles 23 à 29. On y trouve notamment le respect de la Constitution (article 23), la défense de la Patrie (article 24), la protection de l’environnement (article 25), les devoirs civiques comme le paiement des impôts (article 27) et le souci du bien commun (article 28). Les personnes qui exercent un mandat ou un emploi public ont en plus un devoir de probité, c’est-à-dire d’honnêteté (article 29)."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Devoir",
+      "Comment un élève peut l’exercer"
+     ],
+     "lignes": [
+      [
+       "Respecter la loi",
+       "Suivre les règles de circulation"
+      ],
+      [
+       "Protéger l’environnement",
+       "Ne pas jeter d’ordures dans la rue"
+      ],
+      [
+       "Respecter le bien commun",
+       "Prendre soin des tables et des livres"
+      ],
+      [
+       "Contribuer aux charges publiques",
+       "Demander un reçu, encourager à payer les taxes"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas devoir légal et devoir moral. Aider une personne à porter un sac lourd est d’abord un devoir moral. Payer un impôt dû est un devoir légal. Certains devoirs sont les deux à la fois, comme porter secours à une personne en danger."
+    },
+    {
+     "t": "titre",
+     "texte": "Participer à la vie publique"
+    },
+    {
+     "t": "definition",
+     "texte": "Le suffrage est le vote. Il est universel quand tous les citoyens majeurs qui remplissent les conditions de la loi peuvent voter, sans condition de richesse ni de sexe. Il est secret quand personne ne peut savoir, contre la volonté de l’électeur, ce qu’il a choisi."
+    },
+    {
+     "t": "p",
+     "texte": "Voter est une façon importante de participer, mais il y en a d’autres : assister à une réunion publique, adhérer à une association, écrire à un responsable, signer une demande collective, rendre un service bénévole, c’est-à-dire sans être payé."
+    },
+    {
+     "t": "methode",
+     "titre": "Voter de façon responsable",
+     "etapes": [
+      "Vérifie que tu es inscrit et que tu connais la date et le lieu du vote.",
+      "Renseigne-toi sur les projets proposés auprès de plusieurs sources.",
+      "Refuse tout cadeau ou argent donné en échange de ta voix.",
+      "Vote librement et respecte le choix des autres.",
+      "Accepte le résultat proclamé ; toute contestation passe par les voies prévues par la loi."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La morale du citoyen"
+    },
+    {
+     "t": "p",
+     "texte": "La morale réfléchit à ce qui est bien ou mal. La loi fixe un minimum commun, mais elle ne dit pas tout. Un commerçant peut respecter les prix autorisés et tromper pourtant un client sur la qualité. La morale demande l’honnêteté, la solidarité et le respect de la parole donnée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un élève trouve dans la cour un portefeuille avec 15 000 F. Que doit-il faire ?",
+     "corrige": [
+      "L’argent ne lui appartient pas. Le garder serait injuste et pourrait être puni.",
+      "Il le remet à la surveillance ou à la direction, de préférence devant un témoin.",
+      "Raisonnement moral : il agit comme il voudrait qu’on agisse s’il avait perdu son propre argent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux formes de participation citoyenne ouvertes à un élève mineur.",
+     "corrige": [
+      "Il peut adhérer à un club ou à une association scolaire et participer au nettoyage de son quartier.",
+      "Il peut aussi donner son avis au délégué de classe. La participation commence avant l’âge du vote."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Avant un vote pour le bureau d’une association, un candidat propose 2 000 F à chaque membre. Pourquoi est-ce un problème ?",
+     "corrige": [
+      "La voix n’est plus donnée librement : elle est achetée.",
+      "Les membres risquent de choisir celui qui paie et non celui qui servira le mieux l’association.",
+      "Il faut refuser, signaler le fait à la commission qui organise le vote et rappeler la règle avant le scrutin."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Au Mali, le droit de vote s’exerce à partir de 18 ans (gardé sans texte électoral lu).",
+    "Constitution du 22 juillet 2023 (articles 1, 2, 15, 22 à 29) : présentée comme texte de référence daté ; une révision en 2025 n’a pas pu être contrôlée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-citoyen-4",
+   "groupe": "Le citoyen, ses droits et ses devoirs",
+   "titre": "Exercices corrigés : le citoyen",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche chaque réponse avant de lire le corrigé. Écris des phrases complètes et justifie toujours."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis les mots « citoyen » et « civisme », puis donne un exemple pour chacun.",
+     "corrige": [
+      "Le citoyen est le membre d’un État qui jouit des droits civiques et politiques et assume les devoirs correspondants. Exemple : un électeur.",
+      "Le civisme est le respect de la loi et le souci de l’intérêt de tous. Exemple : ne pas boucher un caniveau avec des ordures."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Vrai ou faux, avec justification : « Un étranger n’a aucun droit au Mali. »",
+     "corrige": [
+      "Faux. Comme toute personne humaine, il a des droits, par exemple le droit à la vie et à un procès équitable.",
+      "Il n’a pas en principe les droits politiques réservés aux nationaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe en droit ou en devoir : être instruit, payer ses impôts, s’exprimer, respecter la Constitution.",
+     "corrige": [
+      "Droits : être instruit, s’exprimer.",
+      "Devoirs : payer ses impôts, respecter la Constitution."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un groupe de jeunes bloque une rue pour jouer au football, et une charrette transportant un malade ne peut pas passer. Analyse.",
+     "corrige": [
+      "Les jeunes invoquent le droit aux loisirs. Le malade a droit à la santé et à la vie, et chacun a le droit de circuler.",
+      "La rue est un bien commun destiné d’abord à la circulation. Le passage d’un malade est urgent.",
+      "Les jeunes doivent libérer la voie. Une solution durable est de demander à la mairie ou à l’école un terrain."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi l’article 1 de la Constitution de 2023 associe l’égalité en droits et l’égalité en devoirs.",
+     "corrige": [
+      "Si tous ont les mêmes droits, il est juste que tous respectent les mêmes obligations.",
+      "Une personne qui réclame un droit tout en refusant tout devoir ferait porter sa part aux autres.",
+      "L’égalité vaut donc dans les deux sens."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Dans une classe, le délégué est choisi sans vote par les trois élèves les plus âgés. Propose une procédure plus juste.",
+     "corrige": [
+      "Annoncer à l’avance la date et le rôle du délégué.",
+      "Permettre à tout élève de la classe de se présenter.",
+      "Organiser un vote secret, compter les voix devant tous et noter le résultat.",
+      "Cette procédure respecte l’égalité et le libre choix."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Le citoyen a-t-il seulement des droits ? » Rédige une introduction et un plan.",
+     "corrige": [
+      "Introduction : chacun parle volontiers de ses droits, à l’école, au marché ou dans la rue. Le citoyen est pourtant membre d’une communauté qui ne vit que si chacun y contribue. Peut-on alors se dire citoyen en ne réclamant que des droits ? Nous verrons les droits reconnus au citoyen, puis les devoirs qui les rendent possibles, enfin la participation qui unit les deux.",
+      "Partie 1 : les droits civils, politiques, économiques et sociaux, avec l’égalité devant la loi.",
+      "Partie 2 : les devoirs légaux et moraux ; sans impôts ni respect des règles, les droits restent des mots.",
+      "Partie 3 : le citoyen actif, qui vote, s’informe et s’engage ; il défend ses droits en respectant ceux des autres.",
+      "Conclusion : droits et devoirs sont les deux faces de la citoyenneté."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe argumenté montrant que la liberté n’est pas le droit de tout faire.",
+     "corrige": [
+      "La liberté n’est pas le pouvoir de faire tout ce que l’on veut. En effet, chacun vit avec d’autres personnes qui sont libres elles aussi. Si un motocycliste roule à toute vitesse devant une école au nom de sa liberté, il met en danger les élèves, qui ont droit à la sécurité. La loi limite donc sa vitesse. Cette limite ne supprime pas la liberté de circuler : elle permet à tous de l’exercer. La liberté s’exerce ainsi dans le respect des droits d’autrui et de la loi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document fabriqué pour l’exercice. Affiche d’une commune imaginaire : « La propreté est l’affaire de tous. La mairie ramasse les ordures le lundi et le jeudi. Chaque famille garde ses déchets dans une poubelle fermée et paie sa redevance. » Présente le document et montre les droits et devoirs qu’il contient.",
+     "corrige": [
+      "Présentation : c’est une affiche fabriquée pour l’exercice, qui émane d’une commune imaginaire et s’adresse aux habitants. Son sujet est la propreté.",
+      "Droit : les habitants peuvent attendre le ramassage les jours annoncés et vivre dans un environnement sain.",
+      "Devoirs : garder les déchets dans une poubelle fermée et payer la redevance, c’est-à-dire la somme due pour le service.",
+      "Portée : le service public et le comportement des familles se complètent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer habitant, national et citoyen.",
+      "Je sais classer les droits en familles et expliquer leurs limites.",
+      "Je sais distinguer devoir légal et devoir moral.",
+      "Je sais analyser un conflit entre deux droits.",
+      "Je sais rédiger un paragraphe argumenté sur la citoyenneté."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Au Mali, le droit de vote s’exerce à partir de 18 ans (gardé sans texte électoral lu).",
+    "Constitution du 22 juillet 2023 (articles 1, 2, 15, 22 à 29) : présentée comme texte de référence daté ; une révision en 2025 n’a pas pu être contrôlée."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-droits-humains-1",
+   "groupe": "Les droits humains et les droits de l’enfant",
+   "titre": "Leçon 1 : la dignité et les droits humains",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux voyageurs se disputent dans un car. L’un dit : « Une personne pauvre et sans papiers ne peut rien réclamer. » L’autre répond : « Elle reste un être humain. » Toute la question des droits humains est là."
+    },
+    {
+     "t": "titre",
+     "texte": "Que sont les droits humains ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Les droits humains sont les droits reconnus à toute personne parce qu’elle est un être humain, sans distinction d’origine, de sexe, de couleur, de langue, de religion ou de richesse."
+    },
+    {
+     "t": "definition",
+     "texte": "La dignité est la valeur propre à chaque personne, qui interdit de la traiter comme une chose ou un simple moyen."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Caractère",
+      "Signification"
+     ],
+     "lignes": [
+      [
+       "Universels",
+       "Ils concernent tous les êtres humains"
+      ],
+      [
+       "Inaliénables",
+       "On ne peut ni les vendre ni les céder"
+      ],
+      [
+       "Indivisibles",
+       "On ne choisit pas les uns contre les autres"
+      ],
+      [
+       "Interdépendants",
+       "Chacun aide à réaliser les autres"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’interdépendance se comprend par un exemple. Un enfant qui n’est pas soigné manque l’école. Une personne qui ne sait pas lire a du mal à défendre ses droits devant une administration. La santé, l’instruction et la justice se tiennent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un homme propose à un voisin endetté de travailler pour lui sans salaire et sans pouvoir partir, « puisqu’il a accepté ». Est-ce acceptable ?",
+     "corrige": [
+      "Non. La liberté et la dignité sont inaliénables : on ne peut pas y renoncer par un accord.",
+      "Une dette peut être remboursée, mais elle ne donne aucun droit sur la personne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les familles de droits humains"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Famille",
+      "Exemples"
+     ],
+     "lignes": [
+      [
+       "Droits civils et politiques",
+       "Vie, liberté, procès équitable, vote"
+      ],
+      [
+       "Droits économiques, sociaux et culturels",
+       "Travail, santé, instruction, culture"
+      ],
+      [
+       "Droits des peuples ou collectifs",
+       "Paix, environnement, développement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Certains droits demandent surtout à l’État de s’abstenir, par exemple ne pas torturer. D’autres demandent surtout qu’il agisse, par exemple ouvrir des écoles et des centres de santé. En réalité, presque tous demandent les deux."
+    },
+    {
+     "t": "p",
+     "texte": "Les droits ont aussi des limites prévues par la loi, pour protéger les droits d’autrui. Quelques interdictions, comme celle de la torture ou de l’esclavage, n’admettent aucune exception."
+    },
+    {
+     "t": "methode",
+     "titre": "Reconnaître une atteinte à un droit",
+     "etapes": [
+      "Décris les faits sans ajouter de jugement : qui, quoi, quand.",
+      "Nomme le droit concerné.",
+      "Cherche qui est responsable de l’atteinte : un particulier, un groupe, une autorité.",
+      "Vérifie si une limite prévue par la loi peut expliquer l’acte et si elle est proportionnée.",
+      "Propose une voie de protection."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un propriétaire ouvre sans permission les lettres d’un locataire. Applique la méthode.",
+     "corrige": [
+      "Faits : le propriétaire ouvre des lettres qui ne lui sont pas adressées.",
+      "Droit concerné : le respect de la vie privée et du secret de la correspondance.",
+      "Responsable : un particulier. Les droits doivent aussi être respectés entre particuliers.",
+      "Aucune raison liée au logement ne donne au propriétaire le droit de lire ce courrier.",
+      "Protection : demander l’arrêt, garder les preuves, saisir l’autorité compétente."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les grands textes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Texte",
+      "Année",
+      "Portée"
+     ],
+     "lignes": [
+      [
+       "Déclaration universelle des droits de l’homme",
+       "1948",
+       "Mondiale"
+      ],
+      [
+       "Deux Pactes internationaux",
+       "1966",
+       "Traités des Nations unies"
+      ],
+      [
+       "Charte africaine des droits de l’homme et des peuples",
+       "1981",
+       "Africaine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La Déclaration universelle a été adoptée le 10 décembre 1948 par l’Assemblée générale des Nations unies. Une déclaration affirme des principes. Un traité, comme un pacte ou une charte, engage juridiquement les États qui l’ont ratifié. Les deux Pactes de 1966 portent l’un sur les droits civils et politiques, l’autre sur les droits économiques, sociaux et culturels."
+    },
+    {
+     "t": "p",
+     "texte": "La Charte africaine reprend les droits de la personne et insiste aussi sur les droits des peuples et sur les devoirs de l’individu envers la famille et la société."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, la Constitution du 22 juillet 2023 affirme à son article 1 : « Tous les Maliens naissent et demeurent libres et égaux en droits et en devoirs. » Son article 2 affirme : « La personne humaine est sacrée et inviolable. »"
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas la date de la Déclaration universelle (1948) avec celle de la Convention relative aux droits de l’enfant (1989)."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que signifie « universels » ? Donne un exemple.",
+     "corrige": [
+      "Cela signifie que ces droits concernent tous les êtres humains, partout.",
+      "Exemple : un étranger de passage a le droit de ne pas subir de torture, comme un national."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dit-on que les droits sont interdépendants ? Utilise le droit à l’instruction.",
+     "corrige": [
+      "L’instruction aide à comprendre une ordonnance, à lire un contrat et à connaître ses droits.",
+      "Elle favorise donc la santé, le travail et la défense des autres droits. Inversement, la pauvreté ou la maladie peuvent empêcher d’étudier."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Déclaration universelle des droits de l’homme adoptée le 10 décembre 1948.",
+    "Pactes internationaux adoptés en 1966.",
+    "Charte africaine des droits de l’homme et des peuples : 1981.",
+    "Convention relative aux droits de l’enfant adoptée le 20 novembre 1989 ; définition de l’enfant et quatre principes.",
+    "Charte africaine des droits et du bien-être de l’enfant : 1990 ; elle prévoit des devoirs de l’enfant.",
+    "Le Code de protection de l’enfant (ordonnance du 5 juin 2002) est présenté comme en vigueur : contrôler qu’il n’a pas été remplacé ou modifié."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-droits-humains-2",
+   "groupe": "Les droits humains et les droits de l’enfant",
+   "titre": "Leçon 2 : les droits de l’enfant",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sira, 12 ans, devait entrer au collège. Sa famille envisage de la garder à la maison pour les travaux, tandis que son frère continue ses études. Sira peut-elle avoir un avis ? Quels droits sont en jeu ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Qui est un enfant ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Au sens de la Convention relative aux droits de l’enfant, un enfant est un être humain âgé de moins de 18 ans, sauf si la majorité est atteinte plus tôt selon la loi qui lui est applicable."
+    },
+    {
+     "t": "p",
+     "texte": "Le Code de protection de l’enfant du Mali, pris par une ordonnance du 5 juin 2002, définit lui aussi l’enfant comme la personne de moins de 18 ans, sauf majorité atteinte par des dispositions spéciales (article 2). Une ordonnance est un texte pris par le pouvoir exécutif dans un domaine qui relève normalement de la loi."
+    },
+    {
+     "t": "titre",
+     "texte": "La Convention et la Charte africaine de l’enfant"
+    },
+    {
+     "t": "p",
+     "texte": "La Convention relative aux droits de l’enfant a été adoptée par les Nations unies le 20 novembre 1989. L’Afrique a adopté en 1990 la Charte africaine des droits et du bien-être de l’enfant, qui tient compte des réalités du continent et mentionne aussi des devoirs de l’enfant."
+    },
+    {
+     "t": "titre",
+     "texte": "Quatre principes à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Principe",
+      "Question à se poser"
+     ],
+     "lignes": [
+      [
+       "Non-discrimination",
+       "Cet enfant est-il traité comme les autres ?"
+      ],
+      [
+       "Intérêt supérieur de l’enfant",
+       "Qu’est-ce qui est le meilleur pour lui ?"
+      ],
+      [
+       "Vie, survie, développement",
+       "Peut-il grandir en bonne santé ?"
+      ],
+      [
+       "Participation",
+       "A-t-on écouté son avis ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’intérêt supérieur signifie que, dans les décisions qui concernent un enfant, son bien doit être une considération primordiale, c’est-à-dire parmi les toutes premières. La participation ne signifie pas que l’enfant décide seul : on l’écoute et on tient compte de son avis selon son âge et sa maturité."
+    },
+    {
+     "t": "titre",
+     "texte": "Les familles de droits de l’enfant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Droits liés à l’identité : un nom, une nationalité, un acte de naissance.",
+      "Droits à la survie et au développement : nourriture, santé, instruction, repos et jeu.",
+      "Droits à la protection : contre les violences, l’exploitation et l’abandon.",
+      "Droits de participation : s’exprimer et être écouté."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’acte de naissance est une preuve de l’âge et de l’identité. Sans lui, un enfant peut rencontrer des difficultés pour un examen ou pour faire reconnaître sa protection. La déclaration se fait à l’état civil, dans le délai fixé par la loi."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser la situation d’un enfant",
+     "etapes": [
+      "Repère l’âge de la personne.",
+      "Liste les droits en jeu.",
+      "Applique les quatre principes.",
+      "Cherche les adultes et les services qui peuvent agir : famille, école, centre de santé, services sociaux, justice."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode au cas de Sira.",
+     "corrige": [
+      "Sira a 12 ans : c’est une enfant.",
+      "Droits en jeu : instruction, égalité, participation, repos et jeu.",
+      "Traiter Sira autrement que son frère à cause de son sexe est une discrimination. Son intérêt est de poursuivre sa formation, et son avis doit être écouté.",
+      "On peut dialoguer avec la famille avec l’aide d’un enseignant, d’un responsable de confiance ou d’un service social, et organiser les travaux de la maison entre tous les enfants."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’enfant a aussi des devoirs"
+    },
+    {
+     "t": "p",
+     "texte": "Le Code de 2002 consacre son article 21 aux devoirs de l’enfant, et la Charte africaine de 1990 en prévoit aussi, par exemple envers la famille et la société, selon l’âge et les capacités. Ces devoirs ne sont jamais une condition pour avoir des droits : un enfant désobéissant reste protégé."
+    },
+    {
+     "t": "attention",
+     "texte": "Aider sa famille n’est pas la même chose qu’être exploité. Une aide adaptée à l’âge, qui laisse le temps d’étudier et de se reposer, diffère d’un travail dangereux ou qui empêche l’école."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les quatre principes de la Convention relative aux droits de l’enfant présentés dans la leçon.",
+     "corrige": [
+      "La non-discrimination ; l’intérêt supérieur de l’enfant ; le droit à la vie, à la survie et au développement ; la participation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un garçon de 10 ans porte des charges lourdes toute la journée au marché et ne va plus à l’école. Analyse.",
+     "corrige": [
+      "C’est un enfant : il a moins de 18 ans.",
+      "Ses droits à l’instruction, à la santé, au repos et à la protection contre l’exploitation sont atteints.",
+      "Un adulte doit signaler la situation à un service social ou à une autorité compétente, et aider la famille à chercher une solution."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Déclaration universelle des droits de l’homme adoptée le 10 décembre 1948.",
+    "Pactes internationaux adoptés en 1966.",
+    "Charte africaine des droits de l’homme et des peuples : 1981.",
+    "Convention relative aux droits de l’enfant adoptée le 20 novembre 1989 ; définition de l’enfant et quatre principes.",
+    "Charte africaine des droits et du bien-être de l’enfant : 1990 ; elle prévoit des devoirs de l’enfant.",
+    "Le Code de protection de l’enfant (ordonnance du 5 juin 2002) est présenté comme en vigueur : contrôler qu’il n’a pas été remplacé ou modifié."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-droits-humains-3",
+   "groupe": "Les droits humains et les droits de l’enfant",
+   "titre": "Leçon 3 : protéger les droits",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un élève remarque qu’une camarade arrive souvent blessée et qu’elle a peur de rentrer chez elle. Elle lui demande de ne rien dire. Que faire ? Connaître un droit ne suffit pas : il faut savoir le protéger."
+    },
+    {
+     "t": "titre",
+     "texte": "Violation et protection"
+    },
+    {
+     "t": "definition",
+     "texte": "Une violation d’un droit est un acte, ou un refus d’agir, qui empêche une personne de jouir d’un droit reconnu."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Acteur",
+      "Ce qu’il peut faire"
+     ],
+     "lignes": [
+      [
+       "Famille",
+       "Nourrir, soigner, éduquer, écouter"
+      ],
+      [
+       "École",
+       "Enseigner, repérer, alerter"
+      ],
+      [
+       "Services sociaux et de santé",
+       "Accompagner et soigner"
+      ],
+      [
+       "Police et justice",
+       "Protéger, enquêter, juger"
+      ],
+      [
+       "Associations",
+       "Informer et soutenir les personnes"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Réagir quand un enfant est en danger"
+    },
+    {
+     "t": "methode",
+     "titre": "Aider sans aggraver",
+     "etapes": [
+      "Écoute calmement. Crois que la peine est sérieuse, sans forcer la personne à tout raconter.",
+      "Ne promets pas le secret quand il y a un danger : dis que tu vas chercher l’aide d’un adulte sûr.",
+      "Parle rapidement à un adulte de confiance : enseignant, proviseur, agent de santé, parent protecteur.",
+      "En cas de blessure, orienter vers un centre de santé ; en cas de danger immédiat, prévenir les forces de sécurité.",
+      "Garde la discrétion : n’en parle pas aux camarades et ne publie rien."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode au cas de la camarade blessée.",
+     "corrige": [
+      "L’élève l’écoute et lui dit que ce n’est pas sa faute.",
+      "Il lui explique qu’il ne peut pas garder seul ce secret, parce qu’elle est en danger.",
+      "Il en parle à un enseignant de confiance ou à la direction, sans détails donnés aux autres élèves.",
+      "Il n’affronte pas lui-même l’adulte soupçonné."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les recours"
+    },
+    {
+     "t": "p",
+     "texte": "Selon la situation, on peut saisir une autorité administrative, un juge, ou une institution nationale chargée des droits de l’homme. Au niveau africain et international, des organes suivent le respect des traités par les États, selon des règles précises. La première démarche reste souvent locale : rassembler les faits et demander conseil."
+    },
+    {
+     "t": "p",
+     "texte": "Une preuve est un élément qui permet d’établir un fait : document, certificat médical, témoignage. Garde les documents en lieu sûr et ne diffuse pas l’image d’une victime."
+    },
+    {
+     "t": "titre",
+     "texte": "Droits et respect des autres"
+    },
+    {
+     "t": "retenir",
+     "texte": "Défendre ses droits ne permet pas de violer ceux des autres. La liberté d’expression n’autorise ni l’insulte, ni l’appel à la violence, ni la publication de la vie privée d’autrui."
+    },
+    {
+     "t": "titre",
+     "texte": "Informer sur les droits"
+    },
+    {
+     "t": "p",
+     "texte": "On protège mieux un droit que l’on connaît. Une causerie, une affiche dans la langue comprise par les familles, un club à l’école sont des moyens simples. Le message doit être exact, respectueux et utile : il dit quel droit, pour qui, et où aller."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Rédige le message d’une affiche sur l’inscription à l’école.",
+     "corrige": [
+      "Droit : « Chaque enfant, fille ou garçon, a droit à l’instruction. »",
+      "Action : « Parents, renseignez-vous sur les dates d’inscription auprès de l’école la plus proche. »",
+      "Pièces : « Demandez la liste des documents à fournir. »",
+      "Le message n’accuse personne et donne un geste à faire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Erreurs fréquentes"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Croire que les droits sont des faveurs accordées aux personnes bien élevées.",
+      "Croire qu’une coutume ou une habitude suffit à justifier une violence.",
+      "Croire qu’il faut mener l’enquête soi-même avant d’alerter un adulte.",
+      "Croire que publier une accusation protège la victime."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les pratiques qui mettent en danger"
+    },
+    {
+     "t": "p",
+     "texte": "Certaines situations exposent fortement les enfants : violences, abandon, travail dangereux, retrait de l’école, mariage avant que la personne soit assez mûre pour donner un consentement libre. Un consentement est un accord donné en connaissant la situation et sans contrainte. Chaque fois, on regarde l’âge, la santé, l’avis de l’enfant et la loi, et l’on cherche une protection, sans humilier la famille."
+    },
+    {
+     "t": "p",
+     "texte": "Pour toute question de santé liée à ces situations, il faut s’adresser à un centre de santé : ce cours ne donne aucun conseil de traitement."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi ne faut-il pas promettre le secret à une personne en danger ?",
+     "corrige": [
+      "Parce que garder le silence peut laisser le danger continuer.",
+      "On peut promettre la discrétion : n’en parler qu’aux personnes capables d’aider."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Des élèves filment un camarade qu’on frappe et veulent publier la vidéo « pour dénoncer ». Que leur conseiller ?",
+     "corrige": [
+      "Ne pas publier : la victime serait exposée une seconde fois et sa vie privée atteinte.",
+      "Alerter tout de suite un adulte et transmettre l’élément seulement aux responsables qui en ont besoin."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Déclaration universelle des droits de l’homme adoptée le 10 décembre 1948.",
+    "Pactes internationaux adoptés en 1966.",
+    "Charte africaine des droits de l’homme et des peuples : 1981.",
+    "Convention relative aux droits de l’enfant adoptée le 20 novembre 1989 ; définition de l’enfant et quatre principes.",
+    "Charte africaine des droits et du bien-être de l’enfant : 1990 ; elle prévoit des devoirs de l’enfant.",
+    "Le Code de protection de l’enfant (ordonnance du 5 juin 2002) est présenté comme en vigueur : contrôler qu’il n’a pas été remplacé ou modifié."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-droits-humains-4",
+   "groupe": "Les droits humains et les droits de l’enfant",
+   "titre": "Exercices corrigés : droits humains et droits de l’enfant",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche d’abord seul. Pour chaque cas, nomme le droit, puis justifie."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe chaque texte à son année : Déclaration universelle, Convention de l’enfant, Charte africaine des droits de l’homme et des peuples.",
+     "corrige": [
+      "Déclaration universelle : 1948.",
+      "Charte africaine des droits de l’homme et des peuples : 1981.",
+      "Convention relative aux droits de l’enfant : 1989."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la dignité ? Donne un exemple d’atteinte.",
+     "corrige": [
+      "C’est la valeur propre à chaque personne, qui interdit de la traiter comme une chose.",
+      "Exemple d’atteinte : humilier publiquement une personne à cause de sa pauvreté."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un enfant de 9 ans n’a pas d’acte de naissance. Quel droit est concerné et que faire ?",
+     "corrige": [
+      "Le droit à l’identité.",
+      "Les parents doivent s’adresser au service de l’état civil, qui indiquera la procédure, parfois avec une décision du juge quand le délai est passé."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la différence entre une déclaration et une convention ratifiée.",
+     "corrige": [
+      "Une déclaration affirme des principes qui ont une grande autorité morale.",
+      "Une convention est un traité : l’État qui la ratifie s’engage juridiquement à l’appliquer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une école n’accepte pas un enfant parce qu’il a un handicap, sans chercher de solution. Analyse.",
+     "corrige": [
+      "Le droit à l’instruction et la non-discrimination sont en jeu.",
+      "L’intérêt de l’enfant exige de chercher une adaptation : place accessible, aide, orientation vers un service spécialisé.",
+      "Les parents peuvent saisir le responsable de l’école puis l’autorité scolaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un père décide seul du métier de sa fille de 16 ans, sans l’écouter. Quel principe est en cause ?",
+     "corrige": [
+      "La participation : l’enfant a le droit de donner son avis sur ce qui la concerne.",
+      "Le père garde sa responsabilité, mais il doit écouter sa fille et tenir compte de son âge et de ses capacités."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Les droits de l’enfant suppriment-ils l’autorité des parents ? » Rédige une introduction et un plan.",
+     "corrige": [
+      "Introduction : certains pensent qu’un enfant qui connaît ses droits n’écoutera plus. La Convention de 1989 reconnaît pourtant le rôle des parents. Les droits de l’enfant affaiblissent-ils l’autorité ou l’orientent-ils ? Nous verrons la responsabilité des parents, les limites de leur pouvoir, puis le dialogue et les devoirs de l’enfant.",
+      "Partie 1 : les parents ont la première responsabilité d’élever et de guider l’enfant.",
+      "Partie 2 : l’autorité ne permet ni violence, ni exploitation, ni privation d’école.",
+      "Partie 3 : écouter l’enfant et lui apprendre ses devoirs renforce la confiance.",
+      "Conclusion : les droits de l’enfant ne suppriment pas l’autorité ; ils la placent au service de son intérêt."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe montrant que la pauvreté ne supprime pas les droits.",
+     "corrige": [
+      "Les droits humains sont universels : ils ne dépendent pas de la richesse. Une personne pauvre garde sa dignité, le droit d’être jugée équitablement et celui d’envoyer ses enfants à l’école. La pauvreté peut cependant rendre ces droits difficiles à exercer, par exemple quand une famille ne peut payer les fournitures. C’est pourquoi reconnaître un droit ne suffit pas : l’État et la société doivent agir pour le rendre réel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document fabriqué pour l’exercice. Message d’un club d’élèves imaginaire : « Dans notre quartier, plusieurs enfants n’ont pas d’acte de naissance. Aidons leurs parents à se renseigner à la mairie. » Présente le document, ses objectifs et ses limites.",
+     "corrige": [
+      "Présentation : message fabriqué pour l’exercice, écrit par un club d’élèves à l’intention des habitants.",
+      "Objectif : protéger le droit à l’identité en informant les familles.",
+      "Actions possibles : une causerie avec un agent d’état civil, une affiche indiquant les pièces à demander.",
+      "Limites : les élèves ne délivrent aucun acte et ne doivent pas publier les noms des enfants."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais définir les droits humains et leurs caractères.",
+      "Je connais les grands textes et leurs années.",
+      "Je sais utiliser les quatre principes des droits de l’enfant.",
+      "Je sais distinguer aide familiale et exploitation.",
+      "Je sais à qui m’adresser quand un enfant est en danger."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Déclaration universelle des droits de l’homme adoptée le 10 décembre 1948.",
+    "Pactes internationaux adoptés en 1966.",
+    "Charte africaine des droits de l’homme et des peuples : 1981.",
+    "Convention relative aux droits de l’enfant adoptée le 20 novembre 1989 ; définition de l’enfant et quatre principes.",
+    "Charte africaine des droits et du bien-être de l’enfant : 1990 ; elle prévoit des devoirs de l’enfant.",
+    "Le Code de protection de l’enfant (ordonnance du 5 juin 2002) est présenté comme en vigueur : contrôler qu’il n’a pas été remplacé ou modifié."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-etat-loi-1",
+   "groupe": "L’État et la loi",
+   "titre": "Leçon 1 : l’État et ses missions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le matin, Issa va au lycée sur une route entretenue avec de l’argent public. Il présente sa carte d’identité à un contrôle. Il entend à la radio qu’une nouvelle règle vient d’être adoptée. Derrière ces trois scènes, on retrouve une même organisation : l’État."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’un État ?"
+    },
+    {
+     "t": "definition",
+     "texte": "L’État est une organisation politique qui exerce le pouvoir sur une population établie sur un territoire déterminé. Il fait des règles, les fait appliquer et représente le pays à l’extérieur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Ce que c’est"
+     ],
+     "lignes": [
+      [
+       "Territoire",
+       "L’espace délimité par des frontières"
+      ],
+      [
+       "Population",
+       "L’ensemble des personnes qui y vivent"
+      ],
+      [
+       "Pouvoir organisé",
+       "Des institutions qui décident et agissent"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La souveraineté est le pouvoir d’un État de décider pour lui-même, sans être soumis à un autre État. Elle n’empêche pas de signer librement des accords avec d’autres."
+    },
+    {
+     "t": "p",
+     "texte": "Ne confonds pas État et nation. La nation est une communauté de personnes unies par une histoire, des liens et la volonté de vivre ensemble. L’État est l’organisation qui gouverne. Ne confonds pas non plus l’État et le gouvernement : le gouvernement est une équipe qui dirige pour un temps, alors que l’État continue."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une équipe gouvernementale est remplacée par une autre. L’État disparaît-il ? Justifie.",
+     "corrige": [
+      "Non. Le territoire et la population restent les mêmes et les institutions continuent.",
+      "Seules les personnes qui dirigent changent. L’administration poursuit son travail : les écoles restent ouvertes et les actes d’état civil sont toujours délivrés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les missions de l’État"
+    },
+    {
+     "t": "p",
+     "texte": "L’État assure des missions que les particuliers ne peuvent pas remplir seuls ou pas pour tous. Il protège les personnes et le territoire, rend la justice, gère la monnaie avec les organismes compétents, organise l’instruction et la santé, construit des équipements."
+    },
+    {
+     "t": "definition",
+     "texte": "Un service public est une activité d’intérêt général assurée par une autorité publique ou sous son contrôle. Son but est de répondre à un besoin de la population."
+    },
+    {
+     "t": "p",
+     "texte": "Un service public suit en principe trois règles. La continuité : il doit fonctionner sans interruption injustifiée. L’égalité : les usagers placés dans la même situation sont traités de la même façon. L’adaptation : il évolue avec les besoins. Un usager est une personne qui utilise le service."
+    },
+    {
+     "t": "titre",
+     "texte": "La forme de l’État du Mali"
+    },
+    {
+     "t": "p",
+     "texte": "La Constitution du 22 juillet 2023 présente le Mali comme un État laïc. Son article 32 précise : « La laïcité ne s’oppose pas à la religion et aux croyances. » En général, la laïcité signifie que l’État ne se confond avec aucune religion et que les personnes sont libres de croire ou de ne pas croire, dans le respect de la loi."
+    },
+    {
+     "t": "p",
+     "texte": "La même Constitution fait des langues nationales les langues officielles du Mali, et du français la langue de travail (article 31). Le Mali est une République : le pouvoir n’y est pas la propriété d’une famille, et les fonctions publiques sont exercées au nom du peuple."
+    },
+    {
+     "t": "titre",
+     "texte": "D’où vient le pouvoir ?"
+    },
+    {
+     "t": "definition",
+     "texte": "La démocratie est un régime dans lequel le pouvoir est exercé par le peuple, directement ou par des représentants, dans le respect des droits de chacun. Un référendum est un vote par lequel les citoyens répondent à une question ou approuvent un texte."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Élection",
+      "Référendum"
+     ],
+     "lignes": [
+      [
+       "On choisit",
+       "Des personnes",
+       "Une réponse à un texte"
+      ],
+      [
+       "Exemple",
+       "Des conseillers communaux",
+       "Une Constitution"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, la Constitution de 2023 a été soumise au référendum le 18 juin 2023, puis promulguée le 22 juillet 2023. Cet exemple montre deux moments différents : les citoyens votent, puis le texte est officiellement mis en vigueur."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une association demande à ses membres d’accepter ou de refuser un nouveau règlement, puis de choisir un trésorier. Quel vote ressemble à un référendum ?",
+     "corrige": [
+      "Le premier : on répond par oui ou par non à un texte.",
+      "Le second ressemble à une élection : on choisit une personne pour une fonction."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois éléments d’un État et donne pour chacun un exemple tiré du Mali.",
+     "corrige": [
+      "Le territoire : l’espace du Mali, avec ses frontières.",
+      "La population : les personnes qui vivent au Mali.",
+      "Le pouvoir organisé : par exemple le Gouvernement et les tribunaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un guichet public sert rapidement les amis d’un agent et fait attendre les autres toute la journée. Quelle règle du service public est violée ?",
+     "corrige": [
+      "La règle d’égalité : des usagers dans la même situation doivent être traités de la même façon.",
+      "L’usager peut demander l’application de l’ordre d’arrivée et s’adresser poliment au responsable du service."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Constitution de 2023 : référendum du 18 juin 2023, promulgation le 22 juillet 2023.",
+    "Constitution de 2023, articles 36, 59, 95, 115, 119, 123, 124 et rôle de la Cour constitutionnelle : lus sous forme de résumé ; contrôler qu’aucune révision postérieure ne les change (dont les délais de promulgation de 15 et 8 jours).",
+    "Le Médiateur de la République a été institué au Mali par une loi de 1997 (seul le titre d’un résultat de recherche a été vu : loi 97-022 du 14 mars 1997) ; contrôler qu’il existe toujours sous ce nom.",
+    "Hiérarchie des règles : traités ratifiés placés au-dessus des lois (tableau simplifié)."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-etat-loi-2",
+   "groupe": "L’État et la loi",
+   "titre": "Leçon 2 : la loi et la hiérarchie des règles",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une ville, la mairie annonce qu’il est interdit de brûler des ordures dans la rue. Un habitant demande : « Qui a décidé cela ? Est-ce une loi ? » Toutes les règles publiques ne sont pas des lois. Elles n’ont ni le même auteur ni la même force."
+    },
+    {
+     "t": "titre",
+     "texte": "La loi"
+    },
+    {
+     "t": "definition",
+     "texte": "Au sens strict, la loi est une règle générale votée par le Parlement, ou par l’organe qui exerce le pouvoir législatif, puis promulguée. Elle s’applique à tous ceux qui sont dans la situation qu’elle vise."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Elle est générale : elle ne vise pas une personne choisie pour la favoriser ou la punir.",
+      "Elle est obligatoire : on doit la respecter.",
+      "Elle est publiée : elle doit pouvoir être connue.",
+      "Elle peut être modifiée ou remplacée selon les formes prévues."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La hiérarchie des règles"
+    },
+    {
+     "t": "definition",
+     "texte": "La hiérarchie des normes est le classement des règles selon leur force. Une règle inférieure doit respecter les règles qui sont au-dessus d’elle. Une norme est une règle."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rang",
+      "Texte",
+      "Auteur habituel"
+     ],
+     "lignes": [
+      [
+       "1",
+       "Constitution",
+       "Le peuple ou un organe constituant"
+      ],
+      [
+       "2",
+       "Traités ratifiés",
+       "Des États"
+      ],
+      [
+       "3",
+       "Lois",
+       "Le Parlement"
+      ],
+      [
+       "4",
+       "Décrets",
+       "Président ou Premier ministre"
+      ],
+      [
+       "5",
+       "Arrêtés",
+       "Ministre, gouverneur, maire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ratifier un traité, c’est confirmer officiellement qu’on s’engage à le respecter. Ce tableau est simplifié. Il suffit pour retenir l’essentiel : un arrêté d’un maire ne peut pas contredire une loi, et une loi ne peut pas contredire la Constitution. Selon la Constitution de 2023, c’est la Cour constitutionnelle qui juge si une loi respecte la Constitution."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un maire prend un arrêté qui interdit aux femmes de circuler à moto dans sa commune. Que penser de ce texte ?",
+     "corrige": [
+      "L’arrêté est au bas de la hiérarchie.",
+      "La Constitution affirme l’égalité en droits. Une interdiction fondée seulement sur le sexe contredit ce principe.",
+      "L’arrêté peut être contesté devant l’autorité ou le juge compétent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Comment naît une loi selon la Constitution de 2023"
+    },
+    {
+     "t": "p",
+     "texte": "Selon la Constitution de 2023, le Parlement est formé de l’Assemblée nationale et du Sénat (article 95). Ce cours décrit ce texte. Il peut être révisé, et les organes réellement en place peuvent différer : regarde toujours la date de ce que tu lis."
+    },
+    {
+     "t": "methode",
+     "titre": "Suivre le chemin d’une loi (texte de 2023)",
+     "etapes": [
+      "Initiative : le texte est proposé par le Président de la République ou par des parlementaires. S’il vient du pouvoir exécutif, on parle de projet de loi. S’il vient du Parlement, de proposition de loi.",
+      "Examen : les deux chambres discutent le texte et peuvent l’amender, c’est-à-dire le modifier.",
+      "Vote : la loi ordinaire est votée à la majorité simple (article 115). Les deux chambres cherchent à adopter un texte identique ; en cas de désaccord, une procédure particulière est prévue.",
+      "Promulgation : le Président signe l’acte qui rend la loi exécutoire, en principe dans les 15 jours, ou 8 jours en cas d’urgence (article 59). Il peut demander une nouvelle délibération.",
+      "Publication : le texte paraît au Journal officiel, le bulletin qui fait connaître les textes de l’État."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La majorité simple signifie que les voix pour sont plus nombreuses que les voix contre. La majorité absolue exige plus de la moitié des membres ou des suffrages, selon ce que dit la règle. Selon la Constitution de 2023, les lois organiques demandent la majorité absolue des membres de chaque chambre, avec une règle particulière si les deux chambres restent en désaccord (article 124). Une loi organique est une loi que la Constitution désigne ainsi pour préciser son application."
+    },
+    {
+     "t": "attention",
+     "texte": "Voter une loi et la promulguer sont deux actes différents. Le Parlement vote. Le Président promulgue. La publication rend le texte connaissable par tous."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un règlement de marché change. Des députés proposent aussi un texte sur la protection des consommateurs. Comment appelle-t-on ce second texte avant son vote ?",
+     "corrige": [
+      "Il vient de parlementaires : c’est une proposition de loi.",
+      "S’il avait été préparé par le Gouvernement, on l’appellerait projet de loi.",
+      "Il ne devient une loi qu’après son adoption et sa promulgation."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Nul n’est censé ignorer la loi"
+    },
+    {
+     "t": "retenir",
+     "texte": "Une fois la loi publiée et entrée en vigueur, on ne peut pas échapper à une sanction en disant seulement qu’on ne la connaissait pas."
+    },
+    {
+     "t": "p",
+     "texte": "Cette règle a une conséquence : le citoyen doit s’informer, et l’État doit rendre les textes accessibles. Elle évite que chacun invente son ignorance pour échapper à ses obligations."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range du plus fort au plus faible : arrêté municipal, loi, Constitution, décret.",
+     "corrige": [
+      "Constitution, loi, décret, arrêté municipal."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi une loi ne doit pas être écrite pour punir une seule personne nommée.",
+     "corrige": [
+      "La loi est une règle générale. Elle fixe à l’avance ce qui vaut pour toute personne dans une situation donnée.",
+      "Viser une seule personne romprait l’égalité. Juger un cas particulier est le rôle du juge, qui applique la règle générale."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Constitution de 2023 : référendum du 18 juin 2023, promulgation le 22 juillet 2023.",
+    "Constitution de 2023, articles 36, 59, 95, 115, 119, 123, 124 et rôle de la Cour constitutionnelle : lus sous forme de résumé ; contrôler qu’aucune révision postérieure ne les change (dont les délais de promulgation de 15 et 8 jours).",
+    "Le Médiateur de la République a été institué au Mali par une loi de 1997 (seul le titre d’un résultat de recherche a été vu : loi 97-022 du 14 mars 1997) ; contrôler qu’il existe toujours sous ce nom.",
+    "Hiérarchie des règles : traités ratifiés placés au-dessus des lois (tableau simplifié)."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-etat-loi-3",
+   "groupe": "L’État et la loi",
+   "titre": "Leçon 3 : l’État de droit et la justice",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un commerçant affirme qu’une administration lui réclame une somme qui n’existe dans aucun texte. Peut-il se défendre contre l’administration elle-même ? Dans un État de droit, oui."
+    },
+    {
+     "t": "titre",
+     "texte": "L’État de droit"
+    },
+    {
+     "t": "definition",
+     "texte": "L’État de droit est un État dans lequel les gouvernants, l’administration et les citoyens sont tous soumis à des règles, et où un juge indépendant peut sanctionner leur violation."
+    },
+    {
+     "t": "p",
+     "texte": "Trois idées le résument : des règles connues à l’avance, l’égalité devant ces règles, des recours possibles. Un recours est une demande pour faire réexaminer une décision."
+    },
+    {
+     "t": "titre",
+     "texte": "La séparation des pouvoirs"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Pouvoir",
+      "Rôle",
+      "Exemple d’organe"
+     ],
+     "lignes": [
+      [
+       "Législatif",
+       "Faire la loi",
+       "Parlement"
+      ],
+      [
+       "Exécutif",
+       "Appliquer la loi et diriger",
+       "Président, Gouvernement"
+      ],
+      [
+       "Judiciaire",
+       "Juger les litiges",
+       "Cours et tribunaux"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un litige est un désaccord porté devant une autorité pour être tranché. Séparer les pouvoirs sert à éviter qu’une même personne fasse la règle, l’applique et juge seule ceux qui la contestent. Les pouvoirs sont séparés mais ils collaborent : par exemple, le Gouvernement propose des textes que le Parlement discute."
+    },
+    {
+     "t": "p",
+     "texte": "Selon son article 36, la Constitution de 2023 cite comme institutions de la République le Président de la République, le Gouvernement, le Parlement, la Cour suprême, la Cour constitutionnelle, la Cour des Comptes et le Conseil économique, social, environnemental et culturel."
+    },
+    {
+     "t": "exemple",
+     "enonce": "À quel pouvoir rattaches-tu ces actes : voter le budget, construire une route prévue au budget, condamner un voleur ?",
+     "corrige": [
+      "Voter le budget relève du pouvoir législatif.",
+      "Faire construire la route relève du pouvoir exécutif.",
+      "Condamner un voleur relève du pouvoir judiciaire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La justice"
+    },
+    {
+     "t": "p",
+     "texte": "La justice tranche les litiges et punit les infractions, c’est-à-dire les actes interdits par la loi sous peine de sanction. Un procès équitable suppose que chacun soit entendu, puisse se défendre et soit jugé sans parti pris. La présomption d’innocence veut qu’une personne soit considérée comme innocente tant que sa culpabilité n’a pas été établie par la justice."
+    },
+    {
+     "t": "attention",
+     "texte": "Se faire justice soi-même est interdit et dangereux. Une foule peut se tromper de personne, et même un coupable a droit à un jugement."
+    },
+    {
+     "t": "titre",
+     "texte": "Le juge n’écrit pas la loi"
+    },
+    {
+     "t": "p",
+     "texte": "Le juge applique la règle générale à un cas particulier. Il écoute les parties, examine les preuves, puis rend une décision motivée, c’est-à-dire accompagnée de ses raisons. Une personne non satisfaite peut, dans les cas et les délais prévus, demander qu’une autre juridiction réexamine l’affaire. Une juridiction est un organe qui juge."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Affaire",
+      "De quoi s’agit-il"
+     ],
+     "lignes": [
+      [
+       "Civile",
+       "Un désaccord entre personnes, par exemple sur une dette"
+      ],
+      [
+       "Pénale",
+       "Une infraction, par exemple un vol"
+      ],
+      [
+       "Administrative",
+       "Un désaccord avec une administration"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Classe ces situations : un héritage disputé ; des coups portés à un passant ; le refus d’un permis par un service public.",
+     "corrige": [
+      "L’héritage disputé est une affaire civile.",
+      "Les coups relèvent d’abord du pénal, car ils sont interdits par la loi ; la victime peut aussi demander réparation.",
+      "La contestation du refus est une affaire administrative."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’État près du citoyen"
+    },
+    {
+     "t": "p",
+     "texte": "L’État ne décide pas tout depuis la capitale. La décentralisation confie des compétences à des collectivités territoriales, comme la commune, qui ont des conseils et des responsables propres. La déconcentration place dans les régions des représentants de l’État qui agissent en son nom."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Décentralisation",
+      "Déconcentration"
+     ],
+     "lignes": [
+      [
+       "Qui agit",
+       "Une collectivité",
+       "Un agent de l’État"
+      ],
+      [
+       "Exemple",
+       "Le conseil communal",
+       "Un service régional d’un ministère"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Régler un problème avec une administration",
+     "etapes": [
+      "Note les faits : date, lieu, service, somme ou décision.",
+      "Demande poliment le texte qui fonde la décision et un reçu pour toute somme payée.",
+      "Adresse une réclamation écrite au responsable du service et garde une copie.",
+      "Sans réponse satisfaisante, renseigne-toi sur le médiateur ou le juge compétent et sur les délais."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un médiateur est une personne ou une institution qui aide à trouver une solution entre un usager et une administration. Le Mali a institué un Médiateur de la République par une loi de 1997."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la présomption d’innocence ? Donne un exemple de comportement qui la respecte.",
+     "corrige": [
+      "C’est le principe selon lequel une personne est considérée comme innocente tant que la justice n’a pas établi sa culpabilité.",
+      "Exemple : ne pas traiter un élève de voleur sur une simple rumeur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une foule veut frapper un jeune soupçonné d’un vol au marché. Que doit faire un citoyen ?",
+     "corrige": [
+      "Ne pas participer et appeler à laisser la personne indemne.",
+      "Prévenir les forces de sécurité ou un responsable capable de la protéger, sans se mettre en danger.",
+      "Justification : la culpabilité n’est pas établie et seul un juge peut prononcer une peine."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Constitution de 2023 : référendum du 18 juin 2023, promulgation le 22 juillet 2023.",
+    "Constitution de 2023, articles 36, 59, 95, 115, 119, 123, 124 et rôle de la Cour constitutionnelle : lus sous forme de résumé ; contrôler qu’aucune révision postérieure ne les change (dont les délais de promulgation de 15 et 8 jours).",
+    "Le Médiateur de la République a été institué au Mali par une loi de 1997 (seul le titre d’un résultat de recherche a été vu : loi 97-022 du 14 mars 1997) ; contrôler qu’il existe toujours sous ce nom.",
+    "Hiérarchie des règles : traités ratifiés placés au-dessus des lois (tableau simplifié)."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-etat-loi-4",
+   "groupe": "L’État et la loi",
+   "titre": "Exercices corrigés : l’État et la loi",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Réponds par des phrases complètes, puis compare avec le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis l’État, puis distingue-le du gouvernement.",
+     "corrige": [
+      "L’État est l’organisation politique qui exerce le pouvoir sur une population et un territoire.",
+      "Le gouvernement est l’équipe qui dirige pendant un temps. L’État demeure quand le gouvernement change."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qui fait quoi ? Associe : voter, promulguer, publier, avec : Journal officiel, Parlement, Président.",
+     "corrige": [
+      "Le Parlement vote.",
+      "Le Président promulgue.",
+      "La publication se fait au Journal officiel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Vrai ou faux : « Un arrêté peut modifier la Constitution. » Justifie.",
+     "corrige": [
+      "Faux. L’arrêté est une règle inférieure : il doit respecter la Constitution. Celle-ci ne se révise que selon une procédure spéciale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Kadia dit : « Je n’ai pas lu cette loi, donc elle ne me concerne pas. » Réponds.",
+     "corrige": [
+      "Une loi publiée et en vigueur s’impose à tous ceux qu’elle vise, qu’ils l’aient lue ou non.",
+      "Sinon chacun pourrait y échapper en refusant de la lire.",
+      "Kadia doit s’informer, auprès d’un service compétent ou du Journal officiel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique le danger d’un pouvoir qui ferait la loi et jugerait seul.",
+     "corrige": [
+      "Il pourrait écrire la règle à son avantage.",
+      "Il jugerait ensuite ceux qui la contestent, donc il serait juge et partie.",
+      "La séparation des pouvoirs crée des limites et permet un recours devant une autre autorité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Classe en décentralisation ou déconcentration : un conseil communal élu décide de réparer un marché ; un directeur régional nommé par l’État applique les consignes d’un ministère.",
+     "corrige": [
+      "Le conseil communal illustre la décentralisation : la décision vient d’une collectivité.",
+      "Le directeur régional illustre la déconcentration : il agit au nom de l’État."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Pourquoi obéir à la loi ? » Rédige une introduction et un plan.",
+     "corrige": [
+      "Introduction : un motocycliste pressé juge que le feu rouge le retarde. La loi paraît souvent une contrainte. Pourtant, que deviendrait la circulation si chacun choisissait ses règles ? Faut-il obéir à la loi seulement par peur de la sanction ? Nous verrons qu’elle protège, qu’elle tire sa force de sa manière d’être faite, et qu’elle peut être discutée et changée par des voies légales.",
+      "Partie 1 : la loi protège les droits et la sécurité de tous.",
+      "Partie 2 : la loi est générale, votée, publiée et soumise à la Constitution.",
+      "Partie 3 : obéir n’interdit pas de critiquer ; on agit par le vote, le débat, la pétition et le recours.",
+      "Conclusion : l’obéissance à la loi est une condition de la liberté de chacun dans la société."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe sur ce thème : l’État de droit protège aussi contre l’administration.",
+     "corrige": [
+      "Dans un État de droit, l’administration n’est pas au-dessus des règles. Elle ne peut agir que dans les limites fixées par les textes. Ainsi, si un agent réclame à un commerçant une somme qu’aucun texte ne prévoit, celui-ci peut demander un reçu et la base de la demande, adresser une réclamation, puis saisir un juge. La règle protège donc le citoyen contre l’abus, et pas seulement contre les autres citoyens."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document fabriqué pour l’exercice. Lettre d’un habitant d’une commune imaginaire : « On m’a retiré ma place au marché sans m’expliquer pourquoi et sans m’entendre. » Présente le problème et propose une démarche.",
+     "corrige": [
+      "Présentation : la lettre, fabriquée pour l’exercice, est une réclamation d’un usager contre une décision.",
+      "Problème : la décision n’est pas expliquée et l’intéressé n’a pas été entendu, ce qui l’empêche de se défendre.",
+      "Démarche : demander par écrit la décision et ses motifs, joindre les reçus de la place, saisir le responsable de la mairie, puis, si nécessaire, le médiateur ou le juge compétent.",
+      "Limite : une seule lettre ne donne que le point de vue de son auteur ; il faut aussi connaître celui de la commune."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais définir l’État et citer ses trois éléments.",
+      "Je sais classer les textes selon leur force.",
+      "Je sais décrire les étapes d’une loi dans la Constitution de 2023.",
+      "Je sais expliquer la séparation des pouvoirs et l’État de droit.",
+      "Je sais proposer une démarche légale face à une décision."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Constitution de 2023 : référendum du 18 juin 2023, promulgation le 22 juillet 2023.",
+    "Constitution de 2023, articles 36, 59, 95, 115, 119, 123, 124 et rôle de la Cour constitutionnelle : lus sous forme de résumé ; contrôler qu’aucune révision postérieure ne les change (dont les délais de promulgation de 15 et 8 jours).",
+    "Le Médiateur de la République a été institué au Mali par une loi de 1997 (seul le titre d’un résultat de recherche a été vu : loi 97-022 du 14 mars 1997) ; contrôler qu’il existe toujours sous ce nom.",
+    "Hiérarchie des règles : traités ratifiés placés au-dessus des lois (tableau simplifié)."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-vivre-ensemble-1",
+   "groupe": "Vivre ensemble : respect, tolérance, règlement des conflits",
+   "titre": "Leçon 1 : respect, tolérance et diversité",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une classe, les élèves viennent de plusieurs villages. Ils ne parlent pas tous la même langue à la maison, ne prient pas tous de la même façon, et certains ne prient pas. Pourtant, ils doivent partager les mêmes bancs toute l’année. Comment faire pour que ces différences ne deviennent pas des murs ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Le respect"
+    },
+    {
+     "t": "definition",
+     "texte": "Le respect est l’attitude qui consiste à reconnaître la dignité de l’autre et à le traiter avec égard, même quand on n’est pas d’accord avec lui."
+    },
+    {
+     "t": "p",
+     "texte": "Le respect se voit dans des actes : écouter sans couper la parole, appeler chacun par son nom, ne pas toucher aux affaires d’autrui, ne pas se moquer d’un accent, d’un vêtement ou d’un handicap. Respecter une personne n’oblige pas à approuver toutes ses idées ni tous ses actes."
+    },
+    {
+     "t": "titre",
+     "texte": "La tolérance"
+    },
+    {
+     "t": "definition",
+     "texte": "La tolérance consiste à accepter que d’autres pensent, croient et vivent autrement que soi, tant qu’ils respectent la loi et les droits des autres."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Tolérer, c’est",
+      "Ce n’est pas"
+     ],
+     "lignes": [
+      [
+       "Accepter un avis différent",
+       "Être obligé de le partager"
+      ],
+      [
+       "Laisser chacun croire ou non",
+       "Se moquer d’une croyance"
+      ],
+      [
+       "Discuter avec calme",
+       "Accepter la violence"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "La tolérance ne protège pas les actes qui portent atteinte aux personnes. On ne tolère ni les coups, ni les menaces, ni la discrimination."
+    },
+    {
+     "t": "titre",
+     "texte": "Préjugés, stéréotypes, discrimination"
+    },
+    {
+     "t": "definition",
+     "texte": "Un stéréotype est une image toute faite attribuée à tous les membres d’un groupe. Un préjugé est un jugement formé à l’avance, sans connaître la personne. Une discrimination est un acte qui traite moins bien une personne à cause de son appartenance réelle ou supposée à un groupe."
+    },
+    {
+     "t": "p",
+     "texte": "Les trois s’enchaînent souvent. « Les gens de ce village sont tous avares » est un stéréotype. « Je me méfie de ce nouveau parce qu’il en vient » est un préjugé. « Je refuse de le prendre dans mon équipe pour cette raison » est une discrimination."
+    },
+    {
+     "t": "methode",
+     "titre": "Résister à un préjugé",
+     "etapes": [
+      "Repère les mots « tous », « toujours », « ces gens-là ».",
+      "Demande : qui ai-je vraiment rencontré ? Quelle preuve ai-je ?",
+      "Juge la personne sur ses actes, pas sur son groupe.",
+      "Si une plaisanterie blesse, dis-le calmement ou demande de l’aide."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Des élèves disent : « Les filles sont mauvaises en mathématiques. Ne mettons pas Aminata dans le groupe. » Analyse.",
+     "corrige": [
+      "La première phrase est un stéréotype : elle attribue un défaut à toutes les filles.",
+      "Écarter Aminata pour cette raison est une discrimination.",
+      "La réponse juste : juger sur son travail réel, et rappeler que chacun progresse en s’exerçant."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le respect dans l’école"
+    },
+    {
+     "t": "p",
+     "texte": "À l’école, le respect va dans tous les sens : entre élèves, envers les enseignants et le personnel, et des adultes envers les élèves. Il concerne aussi ce que l’on ne voit pas tout de suite : une rumeur, une mise à l’écart, un surnom répété."
+    },
+    {
+     "t": "definition",
+     "texte": "Le harcèlement est une suite de paroles ou d’actes blessants, répétés contre une personne, qui a du mal à se défendre seule."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rôle",
+      "Ce qu’il peut faire"
+     ],
+     "lignes": [
+      [
+       "La personne visée",
+       "En parler, garder les preuves"
+      ],
+      [
+       "Le témoin",
+       "Ne pas rire, soutenir, alerter"
+      ],
+      [
+       "L’adulte",
+       "Écouter, protéger, faire cesser"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Depuis un mois, un groupe cache chaque jour le sac d’Oumar et rit quand il le cherche. « C’est pour jouer », disent-ils.",
+     "corrige": [
+      "Les actes sont répétés, visent la même personne et la font souffrir : ce n’est plus un jeu.",
+      "Un témoin peut refuser de rire, rester près d’Oumar et prévenir un adulte.",
+      "L’établissement doit faire cesser les faits et écouter Oumar, sans l’obliger à affronter seul le groupe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Diversité et laïcité"
+    },
+    {
+     "t": "p",
+     "texte": "La diversité est la présence de personnes différentes dans une même société : langues, cultures, religions, opinions, modes de vie. La Constitution de 2023 fait des langues nationales les langues officielles du Mali et dit que « La laïcité ne s’oppose pas à la religion et aux croyances. » Dans un établissement, chacun doit pouvoir étudier sans être inquiété pour ce qu’il croit ou ne croit pas."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue préjugé et discrimination avec un exemple.",
+     "corrige": [
+      "Le préjugé est une idée formée à l’avance : « il vient d’ailleurs, il doit être malhonnête ».",
+      "La discrimination est un acte : refuser de lui louer une chambre pour ce motif."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève dit : « Je suis tolérant, donc je laisse deux camarades se battre. » Corrige son raisonnement.",
+     "corrige": [
+      "La tolérance porte sur les idées, les croyances et les façons de vivre qui respectent autrui.",
+      "Elle ne couvre pas la violence. Il doit alerter un adulte, sans se mettre en danger."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cousinage à plaisanterie au Mali, appelé sinankuya en bambara : taquineries et devoir d’assistance entre certains groupes ou familles.",
+    "Rôle des anciens, chefs de village ou de quartier et responsables religieux dans l’apaisement des différends (généralité).",
+    "Constitution de 2023, articles 31 et 32 : langues officielles, langue de travail, formule sur la laïcité."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-vivre-ensemble-2",
+   "groupe": "Vivre ensemble : respect, tolérance, règlement des conflits",
+   "titre": "Leçon 2 : comprendre un conflit",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux voisins partagent un passage. L’un y gare sa moto, l’autre ne peut plus sortir sa charrette. Le premier jour, ils se parlent. La semaine suivante, ils s’insultent. Le mois suivant, les familles ne se saluent plus. Un petit désaccord est devenu un grand conflit."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’un conflit ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Un conflit est une opposition entre des personnes ou des groupes qui ont, ou croient avoir, des intérêts, des besoins ou des valeurs incompatibles."
+    },
+    {
+     "t": "p",
+     "texte": "Le conflit n’est pas en soi une violence. Il peut même permettre de corriger une injustice. La violence est une façon dangereuse de le traiter."
+    },
+    {
+     "t": "titre",
+     "texte": "Les causes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cause",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Partage d’une ressource",
+       "Point d’eau, champ, passage"
+      ],
+      [
+       "Malentendu ou rumeur",
+       "Une phrase mal rapportée"
+      ],
+      [
+       "Sentiment d’injustice",
+       "Une règle appliquée à un seul"
+      ],
+      [
+       "Valeurs différentes",
+       "Désaccord sur une coutume"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La montée du conflit"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Étape",
+      "Ce qu’on observe"
+     ],
+     "lignes": [
+      [
+       "Désaccord",
+       "On discute encore du problème"
+      ],
+      [
+       "Tension",
+       "On accuse la personne"
+      ],
+      [
+       "Crise",
+       "Insultes, menaces, clans"
+      ],
+      [
+       "Violence",
+       "Coups ou destructions"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Plus on agit tôt, plus la solution est facile. Quand on attaque la personne au lieu du problème, le conflit monte."
+    },
+    {
+     "t": "titre",
+     "texte": "Position et intérêt"
+    },
+    {
+     "t": "definition",
+     "texte": "La position est ce que la personne réclame. L’intérêt est le besoin qui se cache derrière cette demande."
+    },
+    {
+     "t": "p",
+     "texte": "Dans le cas des voisins, les positions sont : « la moto reste là » et « la moto doit partir ». Les intérêts sont : garder la moto à l’abri des voleurs et pouvoir sortir la charrette tôt le matin. En cherchant les intérêts, on découvre des solutions que les positions cachaient."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Deux élèves veulent le seul livre de la bibliothèque ce soir. Trouve les intérêts et une solution.",
+     "corrige": [
+      "Positions : « je veux le livre » pour chacun.",
+      "Intérêts : l’un a un exercice à recopier, l’autre veut réviser un chapitre entier.",
+      "Solution : le premier recopie l’exercice maintenant, puis l’autre garde le livre pour la soirée."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les façons de réagir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Réaction",
+      "Effet possible"
+     ],
+     "lignes": [
+      [
+       "Éviter",
+       "Calme d’abord, problème qui reste"
+      ],
+      [
+       "Céder",
+       "Paix rapide, frustration possible"
+      ],
+      [
+       "Imposer",
+       "Un gagne, l’autre garde rancune"
+      ],
+      [
+       "Faire un compromis",
+       "Chacun renonce à une partie"
+      ],
+      [
+       "Coopérer",
+       "On cherche à satisfaire les deux"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Aucune réaction n’est bonne partout. Éviter est sage quand la colère est trop forte, à condition de reparler ensuite. Céder convient pour une chose sans importance pour toi. La coopération demande du temps, mais elle est utile quand les personnes doivent continuer à vivre côte à côte."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Deux sœurs se disputent le seul chargeur. Donne un compromis puis une solution de coopération.",
+     "corrige": [
+      "Compromis : chacune l’utilise une heure.",
+      "Coopération : on demande les besoins. L’une attend un appel maintenant, l’autre doit recharger pour le lendemain matin. La première commence, la seconde garde le chargeur la nuit."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La parole qui apaise et la rumeur"
+    },
+    {
+     "t": "definition",
+     "texte": "Une rumeur est une information qui circule sans source sûre."
+    },
+    {
+     "t": "methode",
+     "titre": "Parler sans envenimer",
+     "etapes": [
+      "Attends d’être calme avant de répondre.",
+      "Commence par le fait précis : « Hier, ta moto bloquait le passage. »",
+      "Dis l’effet sur toi avec « je » : « Je n’ai pas pu sortir ma charrette. »",
+      "Formule une demande possible : « Peux-tu la placer près du mur ? »",
+      "Laisse l’autre répondre et répète ce que tu as compris."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Sur un téléphone, un message peut atteindre beaucoup de monde et rester longtemps. Avant de partager, demande qui parle, comment il le sait, et quel tort le message peut causer. Des insultes répétées en ligne contre une personne sont du harcèlement : garde les preuves, ne réponds pas par l’insulte, préviens un adulte."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux causes de conflit dans un établissement scolaire.",
+     "corrige": [
+      "Une rumeur sur un camarade.",
+      "Le partage d’un matériel rare, ou une règle qui paraît injuste."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme « Tu es un égoïste, tu prends toute la place ! » en une phrase qui apaise.",
+     "corrige": [
+      "Exemple : « Il ne me reste pas de place pour écrire. Peux-tu déplacer ton sac, s’il te plaît ? »",
+      "La phrase nomme un fait et une demande, sans juger la personne."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cousinage à plaisanterie au Mali, appelé sinankuya en bambara : taquineries et devoir d’assistance entre certains groupes ou familles.",
+    "Rôle des anciens, chefs de village ou de quartier et responsables religieux dans l’apaisement des différends (généralité).",
+    "Constitution de 2023, articles 31 et 32 : langues officielles, langue de travail, formule sur la laïcité."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-vivre-ensemble-3",
+   "groupe": "Vivre ensemble : respect, tolérance, règlement des conflits",
+   "titre": "Leçon 3 : régler un conflit",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand les deux voisins ne peuvent plus se parler, à qui s’adresser ? À un parent respecté, au chef de quartier, à la mairie, au juge ? Chaque voie a son rôle."
+    },
+    {
+     "t": "titre",
+     "texte": "Les voies de règlement"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Voie",
+      "Qui décide"
+     ],
+     "lignes": [
+      [
+       "Négociation",
+       "Les parties elles-mêmes"
+      ],
+      [
+       "Médiation",
+       "Les parties, aidées par un tiers"
+      ],
+      [
+       "Arbitrage",
+       "Un arbitre choisi par les parties"
+      ],
+      [
+       "Justice",
+       "Un juge, selon la loi"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La médiation est une démarche dans laquelle une personne neutre aide les parties à dialoguer et à trouver elles-mêmes un accord. La conciliation est proche : le conciliateur peut proposer une solution. Une partie est une personne engagée dans le conflit."
+    },
+    {
+     "t": "methode",
+     "titre": "Conduire une médiation simple",
+     "etapes": [
+      "Vérifie que les deux parties acceptent de participer et qu’il n’y a pas de danger.",
+      "Fixez des règles : parler à tour de rôle, sans insultes, avec discrétion.",
+      "Chaque partie raconte les faits ; le médiateur reformule, c’est-à-dire redit avec d’autres mots.",
+      "Cherchez les intérêts et proposez plusieurs solutions.",
+      "Écrivez l’accord : qui fait quoi, quand, et une date pour en reparler."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le médiateur ne prend pas parti et n’impose pas sa décision. S’il défend l’un des deux, il n’est plus médiateur."
+    },
+    {
+     "t": "titre",
+     "texte": "Les ressources de la société"
+    },
+    {
+     "t": "p",
+     "texte": "Dans de nombreuses sociétés africaines, des anciens, des chefs de village ou de quartier et des responsables religieux aident à apaiser les différends. Au Mali, on connaît aussi le cousinage à plaisanterie, appelé sinankuya en bambara : certains groupes ou familles se taquinent librement et se doivent assistance. Ce lien peut aider à détendre une situation."
+    },
+    {
+     "t": "p",
+     "texte": "Ces pratiques ont des limites. L’accord doit respecter la loi et les droits de chacun. Une victime de violence ne doit pas être obligée de se réconcilier en silence. Les faits graves relèvent des autorités et de la justice."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Les voisins acceptent l’aide d’une personne respectée. Rédige leur accord.",
+     "corrige": [
+      "Pendant la journée, la moto est garée le long du mur, en laissant le passage libre.",
+      "La nuit, son propriétaire la range à l’abri des voleurs dans la cour de l’autre voisin, à une place convenue.",
+      "La charrette sort le matin sans obstacle.",
+      "Les deux voisins en reparlent dans un mois avec la même personne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le règlement de la classe et de la cité"
+    },
+    {
+     "t": "p",
+     "texte": "Une règle claire prévient beaucoup de conflits : horaires, propreté, usage du matériel, tour de parole. Une règle est mieux respectée quand on en comprend la raison et quand elle s’applique à tous. La sanction doit être prévue, proportionnée et respecter la dignité : jamais d’humiliation ni de violence."
+    },
+    {
+     "t": "titre",
+     "texte": "Savoir reconnaître ses torts"
+    },
+    {
+     "t": "p",
+     "texte": "Réparer fait souvent partie de la solution. Une excuse utile nomme l’acte, reconnaît le tort et propose une réparation : « J’ai déchiré ton cahier. Tu as perdu tes notes. Je vais les recopier avec toi. » Pardonner est un choix de la personne blessée : on ne peut pas l’y forcer, et le pardon n’efface pas les sanctions prévues pour un acte grave."
+    },
+    {
+     "t": "titre",
+     "texte": "La morale du vivre ensemble"
+    },
+    {
+     "t": "p",
+     "texte": "Une règle de sagesse aide à juger sa conduite : ne fais pas à autrui ce que tu ne voudrais pas qu’il te fasse. On peut aussi la tourner en positif : agis envers l’autre comme tu voudrais être traité. Elle demande de se mettre à la place de l’autre. Elle ne suffit pas toujours, car l’autre n’a pas forcément les mêmes besoins : il faut aussi l’écouter."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qui décide dans la médiation ? Et dans la justice ?",
+     "corrige": [
+      "Dans la médiation, les parties décident elles-mêmes, avec l’aide du médiateur.",
+      "Devant la justice, le juge décide selon la loi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi le médiateur ne doit-il pas être le frère de l’une des parties ?",
+     "corrige": [
+      "L’autre partie risque de le croire partial, c’est-à-dire favorable à un camp.",
+      "La confiance dans sa neutralité est nécessaire pour parler librement."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cousinage à plaisanterie au Mali, appelé sinankuya en bambara : taquineries et devoir d’assistance entre certains groupes ou familles.",
+    "Rôle des anciens, chefs de village ou de quartier et responsables religieux dans l’apaisement des différends (généralité).",
+    "Constitution de 2023, articles 31 et 32 : langues officielles, langue de travail, formule sur la laïcité."
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--f-vivre-ensemble-4",
+   "groupe": "Vivre ensemble : respect, tolérance, règlement des conflits",
+   "titre": "Exercices corrigés : vivre ensemble",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Lis chaque situation deux fois avant de répondre. Nomme la notion, puis explique."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis la tolérance et donne une limite.",
+     "corrige": [
+      "C’est accepter que d’autres pensent, croient et vivent autrement, dans le respect de la loi et des droits.",
+      "Limite : elle n’oblige pas à accepter la violence."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "« Tous les commerçants trichent. » De quoi s’agit-il ?",
+     "corrige": [
+      "D’un stéréotype : un défaut est attribué à tout un groupe.",
+      "Il faut juger chaque personne sur ses actes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range ces voies : un juge tranche un litige ; deux amis discutent seuls ; une personne neutre les aide à trouver un accord.",
+     "corrige": [
+      "Justice ; négociation ; médiation."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un message annonce qu’un élève a volé un téléphone. Rien ne le prouve. Que fais-tu ?",
+     "corrige": [
+      "Je ne le transmets pas : c’est peut-être une rumeur et il peut détruire une réputation.",
+      "Je conseille à celui qui accuse de signaler la perte à la surveillance.",
+      "Je rappelle qu’une personne n’est pas coupable sur un simple bruit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux groupes veulent le terrain le samedi après-midi. Propose deux solutions qui tiennent compte des intérêts.",
+     "corrige": [
+      "Alterner : un groupe les semaines paires, l’autre les semaines impaires.",
+      "Partager l’après-midi en deux créneaux avec des horaires écrits.",
+      "Demander à chacun son besoin réel : un tournoi proche peut justifier un échange ponctuel, rendu plus tard."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi un règlement doit s’appliquer à tous.",
+     "corrige": [
+      "Une règle appliquée à certains seulement crée un sentiment d’injustice, qui est une cause de conflit.",
+      "L’égalité devant la règle renforce la confiance."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « La tolérance consiste-t-elle à tout accepter ? » Rédige une introduction et un plan.",
+     "corrige": [
+      "Introduction : on se dit volontiers tolérant pour éviter les disputes. Mais laisser humilier un camarade, est-ce de la tolérance ? Faut-il tout accepter pour vivre ensemble ? Nous verrons ce que la tolérance exige, ce qu’elle refuse, puis comment tenir les deux dans la vie quotidienne.",
+      "Partie 1 : accepter la diversité des opinions, des croyances et des cultures.",
+      "Partie 2 : refuser la violence, la discrimination et l’atteinte aux droits.",
+      "Partie 3 : dialoguer, appliquer des règles communes, recourir à la médiation et à la justice.",
+      "Conclusion : la tolérance n’est pas l’indifférence ; elle repose sur le respect de chacun."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe montrant qu’un conflit bien traité peut être utile.",
+     "corrige": [
+      "Un conflit n’est pas forcément un mal. Il révèle souvent un problème que personne ne voulait voir. Par exemple, une dispute autour d’un point d’eau peut montrer que les horaires ne sont pas connus. Si les usagers discutent avec un médiateur, ils peuvent fixer un tour clair qui évitera d’autres querelles. Le conflit devient alors l’occasion d’améliorer la règle. Il faut pour cela refuser la violence et écouter les intérêts de chacun."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document fabriqué pour l’exercice. Règlement d’un point d’eau d’un village imaginaire : « On se sert à tour de rôle. Les personnes âgées passent en premier. Celui qui lave du linge au bord du puits le nettoie. Les disputes sont portées au comité. » Analyse.",
+     "corrige": [
+      "Présentation : règlement fabriqué pour l’exercice, destiné aux usagers d’un point d’eau.",
+      "Il prévient les conflits par un tour de rôle et une règle de propreté.",
+      "La priorité aux personnes âgées est une différence de traitement justifiée par leur fragilité.",
+      "Il prévoit un tiers, le comité. On pourrait préciser sa composition et la manière de l’entendre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer respect, tolérance et indifférence.",
+      "Je sais reconnaître stéréotype, préjugé et discrimination.",
+      "Je sais chercher les intérêts derrière les positions.",
+      "Je sais conduire une médiation simple.",
+      "Je sais quand il faut faire appel aux autorités."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cousinage à plaisanterie au Mali, appelé sinankuya en bambara : taquineries et devoir d’assistance entre certains groupes ou familles.",
+    "Rôle des anciens, chefs de village ou de quartier et responsables religieux dans l’apaisement des différends (généralité).",
+    "Constitution de 2023, articles 31 et 32 : langues officielles, langue de travail, formule sur la laïcité."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "TERM-TLL-education-civique-et-morale--q-biens-communs",
+   "groupe": "Biens communs : environnement, santé, argent public",
+   "titre": "Quiz : les biens communs",
+   "questions": [
+    {
+     "q": "Lequel est un bien commun ?",
+     "choix": [
+      "Le téléphone d’un élève",
+      "Sa paire de chaussures",
+      "L’air du quartier",
+      "Son cahier personnel"
+     ],
+     "bonne": 2,
+     "explication": "Tous en profitent et ont intérêt à le préserver."
+    },
+    {
+     "q": "Selon l’article 22 de la Constitution de 2023, toute personne a droit à :",
+     "choix": [
+      "un environnement sain et durable",
+      "une maison gratuite",
+      "un véhicule de service"
+     ],
+     "bonne": 0,
+     "explication": "L’article 25 ajoute un devoir de protection."
+    },
+    {
+     "q": "Pourquoi brûler des ordures dans le quartier est-il nuisible ?",
+     "choix": [
+      "Cela nettoie l’eau",
+      "Cela plante des arbres",
+      "La fumée pollue l’air respiré"
+     ],
+     "bonne": 2,
+     "explication": "La fumée atteint les voisins."
+    },
+    {
+     "q": "La prévention sert à :",
+     "choix": [
+      "cacher une maladie",
+      "éviter ou repérer tôt un problème de santé",
+      "remplacer l’agent de santé"
+     ],
+     "bonne": 1,
+     "explication": "Elle agit avant ou au tout début."
+    },
+    {
+     "q": "Des enfants sont malades et un message propose un remède. Tu :",
+     "choix": [
+      "donnes le remède",
+      "le transmets à tous",
+      "attends un mois",
+      "conseilles d’aller au centre de santé"
+     ],
+     "bonne": 3,
+     "explication": "Seul un agent de santé peut examiner et conseiller."
+    },
+    {
+     "q": "Le budget est :",
+     "choix": [
+      "un reçu de marché",
+      "une prévision des recettes et des dépenses",
+      "une dette d’un particulier",
+      "une loi sur le bruit"
+     ],
+     "bonne": 1,
+     "explication": "Il couvre en général une année."
+    },
+    {
+     "q": "Recettes 900 000 F, dépenses 750 000 F : il reste :",
+     "choix": [
+      "150 000 F",
+      "250 000 F",
+      "1 650 000 F"
+     ],
+     "bonne": 0,
+     "explication": "On soustrait : 900 000 F moins 750 000 F."
+    },
+    {
+     "q": "Un impôt :",
+     "choix": [
+      "est toujours facultatif",
+      "paie un objet choisi par celui qui verse",
+      "ne donne pas de contrepartie directe"
+     ],
+     "bonne": 2,
+     "explication": "Il finance l’ensemble des dépenses publiques."
+    },
+    {
+     "q": "Offrir de l’argent à un agent pour qu’il oublie son devoir est :",
+     "choix": [
+      "un don scolaire",
+      "un reçu",
+      "une taxe",
+      "de la corruption"
+     ],
+     "bonne": 3,
+     "explication": "Celui qui offre est aussi responsable."
+    },
+    {
+     "q": "Selon le cours, le Vérificateur Général du Mali contrôle notamment :",
+     "choix": [
+      "les notes des élèves",
+      "la régularité des recettes et des dépenses publiques",
+      "les mariages"
+     ],
+     "bonne": 1,
+     "explication": "C’est une des missions confiées par la loi."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--q-citoyen",
+   "groupe": "Le citoyen, ses droits et ses devoirs",
+   "titre": "Quiz : le citoyen, ses droits et ses devoirs",
+   "questions": [
+    {
+     "q": "Qu’est-ce que la nationalité ?",
+     "choix": [
+      "Le lieu où l’on dort",
+      "Le lien juridique entre une personne et un État",
+      "Le fait de parler une langue",
+      "Le droit de vendre au marché"
+     ],
+     "bonne": 1,
+     "explication": "La nationalité rattache juridiquement une personne à un État, quel que soit son âge."
+    },
+    {
+     "q": "Qui est national sans pouvoir encore voter ?",
+     "choix": [
+      "Un enfant malien de 6 ans",
+      "Un touriste",
+      "Un commerçant étranger",
+      "Un électeur inscrit"
+     ],
+     "bonne": 0,
+     "explication": "L’enfant a la nationalité, mais il n’a pas l’âge du vote."
+    },
+    {
+     "q": "Lequel de ces droits est un droit politique ?",
+     "choix": [
+      "Le droit à la santé",
+      "Le droit de propriété",
+      "Le droit d’être élu"
+     ],
+     "bonne": 2,
+     "explication": "Les droits politiques permettent de participer au pouvoir : voter et être élu."
+    },
+    {
+     "q": "Que dit l’article 1 de la Constitution du Mali de 2023 sur les Maliens ?",
+     "choix": [
+      "Ils ont des droits mais aucun devoir",
+      "Ils sont égaux à partir de 18 ans",
+      "Certains naissent avec plus de droits",
+      "Ils naissent et demeurent libres et égaux en droits et en devoirs"
+     ],
+     "bonne": 3,
+     "explication": "L’article associe la liberté, l’égalité des droits et l’égalité des devoirs."
+    },
+    {
+     "q": "Quel acte relève de la civilité ?",
+     "choix": [
+      "Payer un impôt",
+      "Saluer poliment un voisin",
+      "Voter",
+      "Respecter un feu de circulation"
+     ],
+     "bonne": 1,
+     "explication": "La civilité est la politesse dans les relations de chaque jour."
+    },
+    {
+     "q": "Une limite à une liberté doit être :",
+     "choix": [
+      "décidée par le plus fort",
+      "secrète",
+      "prévue par la loi et proportionnée"
+     ],
+     "bonne": 2,
+     "explication": "Elle protège les droits des autres et l’intérêt de tous, sans aller au-delà du nécessaire."
+    },
+    {
+     "q": "Refuser un emploi à une personne seulement à cause de son origine est :",
+     "choix": [
+      "une discrimination",
+      "une civilité",
+      "un devoir",
+      "un suffrage"
+     ],
+     "bonne": 0,
+     "explication": "Le motif est sans rapport avec la capacité de faire le travail."
+    },
+    {
+     "q": "Le vote est secret quand :",
+     "choix": [
+      "on ne connaît pas la date",
+      "seuls les riches votent",
+      "personne ne peut savoir contre la volonté de l’électeur ce qu’il a choisi",
+      "le résultat n’est pas publié"
+     ],
+     "bonne": 2,
+     "explication": "Le secret protège la liberté du choix contre les pressions."
+    },
+    {
+     "q": "Lequel est d’abord un devoir moral ?",
+     "choix": [
+      "Payer la patente",
+      "Céder sa place à une personne âgée",
+      "Respecter le code de la route",
+      "Payer une amende due"
+     ],
+     "bonne": 1,
+     "explication": "Céder sa place vient surtout de la conscience et du savoir-vivre. Les autres sont des obligations légales."
+    },
+    {
+     "q": "On propose de l’argent contre ta voix. Que fais-tu ?",
+     "choix": [
+      "Tu acceptes et tu votes pour ce candidat",
+      "Tu vends ta voix plus cher",
+      "Tu refuses et tu votes librement"
+     ],
+     "bonne": 2,
+     "explication": "Acheter les voix fausse le choix et peut être puni."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--q-droits-humains",
+   "groupe": "Les droits humains et les droits de l’enfant",
+   "titre": "Quiz : les droits humains et les droits de l’enfant",
+   "questions": [
+    {
+     "q": "Les droits humains appartiennent :",
+     "choix": [
+      "aux seuls nationaux",
+      "à toute personne",
+      "aux seuls adultes",
+      "aux seules personnes instruites"
+     ],
+     "bonne": 1,
+     "explication": "Ils sont attachés à la qualité d’être humain."
+    },
+    {
+     "q": "« Inaliénable » veut dire :",
+     "choix": [
+      "qu’on peut vendre",
+      "qui dure un an",
+      "qu’on ne peut ni céder ni vendre"
+     ],
+     "bonne": 2,
+     "explication": "Même avec son accord, une personne ne perd pas sa dignité."
+    },
+    {
+     "q": "En quelle année la Déclaration universelle des droits de l’homme a-t-elle été adoptée ?",
+     "choix": [
+      "1948",
+      "1966",
+      "1981",
+      "1989"
+     ],
+     "bonne": 0,
+     "explication": "Elle a été adoptée le 10 décembre 1948."
+    },
+    {
+     "q": "La Convention relative aux droits de l’enfant date de :",
+     "choix": [
+      "1948",
+      "1960",
+      "1981",
+      "1989"
+     ],
+     "bonne": 3,
+     "explication": "Elle a été adoptée le 20 novembre 1989."
+    },
+    {
+     "q": "Selon le Code de protection de l’enfant du Mali de 2002, l’enfant est en principe la personne de moins de :",
+     "choix": [
+      "15 ans",
+      "18 ans",
+      "21 ans"
+     ],
+     "bonne": 1,
+     "explication": "L’article 2 retient 18 ans, sauf majorité atteinte par des dispositions spéciales."
+    },
+    {
+     "q": "Écouter l’avis d’un enfant sur ce qui le concerne correspond au principe de :",
+     "choix": [
+      "propriété",
+      "souveraineté",
+      "participation"
+     ],
+     "bonne": 2,
+     "explication": "L’avis est pris en compte selon l’âge et la maturité."
+    },
+    {
+     "q": "Quel est un droit à la protection ?",
+     "choix": [
+      "Être protégé contre l’exploitation",
+      "Voter",
+      "Signer seul un bail"
+     ],
+     "bonne": 0,
+     "explication": "La protection vise les violences, l’exploitation et l’abandon."
+    },
+    {
+     "q": "Une camarade est en danger et te demande le secret. Tu :",
+     "choix": [
+      "promets le secret absolu",
+      "publies son histoire",
+      "affrontes seul le suspect",
+      "cherches l’aide d’un adulte sûr en restant discret"
+     ],
+     "bonne": 3,
+     "explication": "La discrétion n’est pas le silence face au danger."
+    },
+    {
+     "q": "La Charte africaine des droits de l’homme et des peuples date de :",
+     "choix": [
+      "1948",
+      "1981",
+      "1999",
+      "2016"
+     ],
+     "bonne": 1,
+     "explication": "Elle a été adoptée en 1981."
+    },
+    {
+     "q": "Un enfant qui n’a pas rempli un devoir :",
+     "choix": [
+      "perd ses droits",
+      "perd son nom",
+      "garde ses droits",
+      "ne peut plus aller à l’école"
+     ],
+     "bonne": 2,
+     "explication": "Les droits ne sont pas une récompense."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--q-etat-loi",
+   "groupe": "L’État et la loi",
+   "titre": "Quiz : l’État et la loi",
+   "questions": [
+    {
+     "q": "Quels sont les trois éléments d’un État ?",
+     "choix": [
+      "Un drapeau, un hymne, une monnaie",
+      "Un territoire, une population, un pouvoir organisé",
+      "Une famille, un village, un marché"
+     ],
+     "bonne": 1,
+     "explication": "Sans territoire, population ou pouvoir organisé, il n’y a pas d’État."
+    },
+    {
+     "q": "La souveraineté est :",
+     "choix": [
+      "le droit d’un maire de tout décider",
+      "l’interdiction de signer des traités",
+      "le pouvoir d’un État de décider sans être soumis à un autre",
+      "le vote des mineurs"
+     ],
+     "bonne": 2,
+     "explication": "Signer librement un accord est aussi un acte de souveraineté."
+    },
+    {
+     "q": "Quel texte est au sommet de la hiérarchie dans le tableau du cours ?",
+     "choix": [
+      "La Constitution",
+      "Le décret",
+      "L’arrêté",
+      "La loi ordinaire"
+     ],
+     "bonne": 0,
+     "explication": "Les autres règles doivent la respecter."
+    },
+    {
+     "q": "Selon la Constitution de 2023, qui promulgue la loi ?",
+     "choix": [
+      "Le maire",
+      "Le juge",
+      "Le gouverneur",
+      "Le Président de la République"
+     ],
+     "bonne": 3,
+     "explication": "La promulgation rend la loi exécutoire. L’article 59 fixe les délais."
+    },
+    {
+     "q": "Où paraissent les textes de l’État pour être connus ?",
+     "choix": [
+      "Dans un manuel",
+      "Au Journal officiel",
+      "Sur une affiche de commerçant"
+     ],
+     "bonne": 1,
+     "explication": "Le Journal officiel est le bulletin qui publie les textes."
+    },
+    {
+     "q": "Juger un litige relève du pouvoir :",
+     "choix": [
+      "législatif",
+      "exécutif",
+      "judiciaire"
+     ],
+     "bonne": 2,
+     "explication": "Les cours et tribunaux tranchent les litiges."
+    },
+    {
+     "q": "Dans un État de droit :",
+     "choix": [
+      "l’administration doit respecter les règles",
+      "seuls les citoyens obéissent aux règles",
+      "la loi reste secrète",
+      "la foule juge les suspects"
+     ],
+     "bonne": 0,
+     "explication": "Gouvernants, administration et citoyens sont soumis au droit."
+    },
+    {
+     "q": "La décentralisation consiste à :",
+     "choix": [
+      "supprimer les communes",
+      "concentrer toutes les décisions",
+      "juger deux fois",
+      "confier des compétences à des collectivités territoriales"
+     ],
+     "bonne": 3,
+     "explication": "La commune décide dans les domaines qui lui sont confiés."
+    },
+    {
+     "q": "Un suspect non jugé est :",
+     "choix": [
+      "coupable",
+      "présumé innocent",
+      "déjà condamné",
+      "privé de tout droit"
+     ],
+     "bonne": 1,
+     "explication": "Seule la justice peut établir sa culpabilité."
+    },
+    {
+     "q": "Selon l’article 32 de la Constitution de 2023, la laïcité :",
+     "choix": [
+      "interdit toute croyance",
+      "impose une religion",
+      "ne s’oppose pas à la religion et aux croyances"
+     ],
+     "bonne": 2,
+     "explication": "C’est la formule même de l’article."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale--q-vivre-ensemble",
+   "groupe": "Vivre ensemble : respect, tolérance, règlement des conflits",
+   "titre": "Quiz : vivre ensemble",
+   "questions": [
+    {
+     "q": "La tolérance, c’est :",
+     "choix": [
+      "partager toutes les idées",
+      "accepter des différences dans le respect de la loi et des droits",
+      "laisser faire la violence",
+      "éviter de parler à tout le monde"
+     ],
+     "bonne": 1,
+     "explication": "Elle suppose le respect des droits de chacun."
+    },
+    {
+     "q": "« Les jeunes sont tous paresseux » est :",
+     "choix": [
+      "un accord",
+      "une médiation",
+      "un stéréotype"
+     ],
+     "bonne": 2,
+     "explication": "On attribue un même défaut à tout un groupe."
+    },
+    {
+     "q": "Refuser une place dans une équipe à cause de l’origine est :",
+     "choix": [
+      "une discrimination",
+      "un stéréotype sans acte",
+      "une négociation",
+      "une rumeur"
+     ],
+     "bonne": 0,
+     "explication": "Il y a un acte qui désavantage la personne."
+    },
+    {
+     "q": "Dans un conflit, l’intérêt est :",
+     "choix": [
+      "la somme à payer à un juge",
+      "ce que l’on crie le plus fort",
+      "la décision du plus fort",
+      "le besoin qui se cache derrière la demande"
+     ],
+     "bonne": 3,
+     "explication": "Le découvrir ouvre d’autres solutions."
+    },
+    {
+     "q": "Quelle phrase apaise le mieux ?",
+     "choix": [
+      "Tu es toujours pénible",
+      "Je n’ai pas pu passer, peux-tu déplacer la moto ?",
+      "Tout le monde sait que tu es égoïste"
+     ],
+     "bonne": 1,
+     "explication": "Elle décrit un fait et fait une demande."
+    },
+    {
+     "q": "Le médiateur :",
+     "choix": [
+      "impose sa décision",
+      "défend une partie",
+      "aide les parties à trouver elles-mêmes un accord"
+     ],
+     "bonne": 2,
+     "explication": "Il reste neutre."
+    },
+    {
+     "q": "Dans l’arbitrage, la décision vient :",
+     "choix": [
+      "d’un arbitre choisi par les parties",
+      "d’une rumeur",
+      "du plus âgé des deux adversaires"
+     ],
+     "bonne": 0,
+     "explication": "Les parties choisissent un tiers qui tranche."
+    },
+    {
+     "q": "Que faire d’un message accusant un camarade sans preuve ?",
+     "choix": [
+      "Le partager vite",
+      "Ajouter un commentaire",
+      "L’afficher dans la classe",
+      "Ne pas le transmettre et prévenir un adulte si nécessaire"
+     ],
+     "bonne": 3,
+     "explication": "Transmettre une rumeur peut causer un tort durable."
+    },
+    {
+     "q": "Une sanction juste doit être :",
+     "choix": [
+      "humiliante",
+      "prévue et proportionnée",
+      "choisie selon l’amitié",
+      "secrète et sans motif"
+     ],
+     "bonne": 1,
+     "explication": "Elle respecte la dignité et s’applique à tous."
+    },
+    {
+     "q": "Un conflit est :",
+     "choix": [
+      "toujours une violence",
+      "toujours inutile",
+      "une opposition qui peut se régler sans violence"
+     ],
+     "bonne": 2,
+     "explication": "La violence n’est qu’une mauvaise façon de le traiter."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

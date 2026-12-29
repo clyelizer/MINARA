@@ -18,6 +18,7 @@ function texte(ou, t, mini = 1) {
 const id = (ou, v, prefixe) => { if (typeof v !== 'string' || !v.startsWith(prefixe) || !/^[A-Za-z0-9-]+$/.test(v)) non(ou, `identifiant attendu : ${prefixe}…`); if (ids.has(v)) non(ou, `identifiant en double ${v}`); ids.add(v) }
 const BLOCS = ['titre', 'p', 'formule', 'retenir', 'definition', 'attention', 'liste', 'methode', 'tableau', 'exemple', 'exercice']
 const plusieurs = (o, l, mini = 1) => (Array.isArray(l) && l.length ? l : [undefined]).forEach((t) => texte(o, t, mini))
+// « --sujets --lot fichier… » contrôle des sujets seuls.
 // « --lot fichier… » contrôle des brouillons d'un chapitre avant assemblage : rien n'est écrit, et un volume minimal est exigé.
 const lots = process.argv.includes('--lot') ? process.argv.slice(process.argv.indexOf('--lot') + 1) : null
 const mots = (x) => (typeof x === 'string' ? x.split(/\s+/).length : Array.isArray(x) ? x.reduce((s, y) => s + mots(y), 0) : x && typeof x === 'object' ? Object.values(x).reduce((s, y) => s + mots(y), 0) : 0)
@@ -28,7 +29,7 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
   if (!m || (!lots && f !== `${l.matiere}.json`)) { non(f, 'matière inconnue, ou nom de fichier différent'); continue }
   const chapitres = new Map(m.modules.flatMap((x) => x.chapitres).map((c) => [c.id, c]))
   const place = (ou, c) => { if (c !== undefined && !chapitres.has(c)) non(ou, `chapitre inconnu ${c}`) }
-  if (lots) {
+  if (lots && !process.argv.includes('--sujets')) {
     const n = mots(l.fiches?.map((x) => x.blocs)), ex = l.fiches?.flatMap((x) => x.blocs).filter((b) => b.t === 'exercice').length ?? 0, q = l.quiz?.reduce((s, x) => s + (x.questions?.length ?? 0), 0) ?? 0
     if (n < 2500) non(f, `trop court : ${n} mots, il en faut au moins 2 500`)
     if ((l.fiches?.length ?? 0) < 3) non(f, 'au moins 2 leçons et 1 feuille d’exercices')
@@ -75,10 +76,9 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
       const o = `${ou} exercice ${i + 1}`
       texte(o, e.titre, 3); texte(o, e.enonce, 5); if (e.formule !== undefined) formule(o, e.formule)
       if (!(e.questions?.length >= 1)) return non(o, 'au moins une question')
-      e.questions.forEach((q, j) => { texte(`${o} question ${j + 1}`, q.enonce, 5); if (!(q.corrige?.length >= 1)) return non(`${o} question ${j + 1}`, 'corrigé absent'); q.corrige.forEach((t) => texte(`${o} question ${j + 1}`, t)); q.id = `e${i + 1}q${j + 1}` })
-      e.id = `e${i + 1}`
+      e.questions.forEach((q, j) => { texte(`${o} question ${j + 1}`, q.enonce, 5); if (!(q.corrige?.length >= 1)) return non(`${o} question ${j + 1}`, 'corrigé absent'); q.corrige.forEach((t) => texte(`${o} question ${j + 1}`, t)) })
     })
-    sujets.push({ id: x.id, titre: x.titre, type: x.type, matiere: m.nom, classes: [m.classe], exercices: x.exercices })
+    sujets.push([x.id, x.titre, x.type, x.exercices.map((e) => [e.titre, e.questions.length])])
   }
 }
 if (erreurs.length) { console.error(`${erreurs.length} erreur(s) :\n${erreurs.map((e) => `  ${e}`).join('\n')}`); process.exit(1) }
@@ -86,6 +86,7 @@ if (lots) { console.log('Aucune erreur de forme.'); process.exit(0) }
 // Forme courte, car chaque téléphone charge cet index : voir src/data/ressources.ts.
 const groupes = [...new Set(fiches.map((x) => x.groupe ?? ''))]
 writeFileSync('src/data/contenu.index.json', JSON.stringify({ groupes, fiches: fiches.map((x) => [x.interne, x.titre, groupes.indexOf(x.groupe ?? ''), x.chapitres[0]?.slice(x.matieres[0].length + 1) ?? 0, x.controle, x.octets]), quiz }) + '\n')
+// Seuls les titres et le nombre de questions : les énoncés se chargent avec la matière.
 writeFileSync('src/data/contenu.sujets.json', JSON.stringify(sujets) + '\n')
 const vides = ref.matieres.filter((m) => !fiches.some((x) => x.matieres.includes(m.id)))
 console.log(`${fiches.length} fiches, ${quiz.length} quiz, ${sujets.length} sujets. Matières sans fiche rédigée : ${vides.length} sur ${ref.matieres.length}.`)

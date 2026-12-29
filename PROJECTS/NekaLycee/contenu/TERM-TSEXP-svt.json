@@ -20301,5 +20301,543 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSEXP-svt--s-cellule-energie-brassage",
+   "titre": "La cellule, son énergie et le brassage des gènes",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Observer et échanger",
+     "enonce": "Un élève observe des cellules de pomme de terre avec un oculaire de grossissement 10 et un objectif 40. Sur un dessin fait à ce grossissement, une cellule mesure 24 mm. Ensuite, des bâtonnets de pomme de terre de même taille sont placés une heure dans des solutions de saccharose. La masse varie de +12 % dans l’eau pure, de +6 % à 0,10 mol/L, de -4 % à 0,30 mol/L et de -12 % à 0,50 mol/L. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule le grossissement puis la taille réelle de la cellule.",
+       "corrige": [
+        "$G = 10 \\times 40 = 400$.",
+        "Taille réelle : $\\dfrac{24\\ \\text{mm}}{400} = 0{,}060$ mm, soit 60 µm."
+       ]
+      },
+      {
+       "enonce": "Explique les variations de masse dans l’eau pure et dans la solution à 0,50 mol/L.",
+       "corrige": [
+        "L’eau traverse la membrane par osmose, du milieu le moins concentré en soluté vers le plus concentré.",
+        "Dans l’eau pure, l’eau entre dans les cellules : elles deviennent turgescentes et la masse augmente.",
+        "Dans la solution à 0,50 mol/L, l’eau sort des cellules : elles sont plasmolysées et la masse diminue."
+       ]
+      },
+      {
+       "enonce": "Estime la concentration de saccharose isotonique du suc des cellules.",
+       "corrige": [
+        "La masse ne varie pas quand les deux milieux sont isotoniques. Le changement de signe a lieu entre 0,10 et 0,30 mol/L.",
+        "En supposant une variation régulière entre ces deux points : $0{,}10 + 0{,}20 \\times \\dfrac{6}{10} = 0{,}22$ mol/L."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Respirer ou fermenter",
+     "enonce": "On place des levures dans deux flacons contenant du glucose : le flacon 1 est aéré, le flacon 2 est fermé et privé de dioxygène. On admet 38 ATP par glucose pour la respiration, 30,5 kJ par mole d’ATP et 2 860 kJ par mole de glucose.",
+     "questions": [
+      {
+       "enonce": "Écris le bilan chimique dans chaque flacon.",
+       "corrige": [
+        "Flacon 1, respiration : $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\rightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O}$.",
+        "Flacon 2, fermentation alcoolique : $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$."
+       ]
+      },
+      {
+       "enonce": "Calcule le rendement énergétique dans les deux cas.",
+       "corrige": [
+        "Respiration : $r = \\dfrac{38 \\times 30{,}5}{2\\,860} \\times 100 \\approx 40{,}5$ %.",
+        "Fermentation : $r = \\dfrac{2 \\times 30{,}5}{2\\,860} \\times 100 \\approx 2{,}1$ %."
+       ]
+      },
+      {
+       "enonce": "Explique cette différence et précise les lieux des réactions.",
+       "corrige": [
+        "La glycolyse a lieu dans le hyaloplasme dans les deux cas.",
+        "La respiration se poursuit dans la mitochondrie et dégrade complètement le glucose.",
+        "La fermentation reste dans le hyaloplasme et laisse de l’éthanol, encore riche en énergie."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : deux caractères chez le niébé",
+     "enonce": "Chez une variété fictive de niébé, A (fleur violette) domine a (fleur blanche), B (gousse longue) domine b (gousse courte). Une F1 issue du croisement de deux lignées pures AABB et aabb est croisée avec un individu aabb. On obtient : 428 violettes à gousses longues ; 422 blanches à gousses courtes ; 77 violettes à gousses courtes ; 73 blanches à gousses longues. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Donne le génotype de la F1 et son phénotype. Comment s’appelle le croisement réalisé ?",
+       "corrige": [
+        "Chaque lignée pure donne un seul type de gamète : AB et ab. La F1 est double hétérozygote, à fleurs violettes et gousses longues.",
+        "La croiser avec le double récessif est un croisement-test."
+       ]
+      },
+      {
+       "enonce": "Les gènes sont-ils indépendants ou liés ? Justifie et calcule le pourcentage de recombinaison.",
+       "corrige": [
+        "Des gènes indépendants donneraient quatre phénotypes d’environ 25 %. Ici les types parentaux sont largement majoritaires : les gènes sont liés.",
+        "$p = \\dfrac{77 + 73}{1\\,000} \\times 100 = 15$ %. La distance entre les locus est d’environ 15 cM."
+       ]
+      },
+      {
+       "enonce": "Explique, avec les étapes de la méiose, l’origine des gamètes recombinés de la F1.",
+       "corrige": [
+        "La F1 est AB//ab.",
+        "En prophase 1, les homologues s’apparient et deux chromatides non sœurs peuvent échanger des segments entre les deux locus : c’est le crossing-over.",
+        "Après les deux divisions, on obtient des gamètes Ab et aB en plus des gamètes AB et ab."
+       ]
+      },
+      {
+       "enonce": "On croise deux F1 entre elles. On admet que chacune produit 42,5 % de AB, 42,5 % de ab, 7,5 % de Ab et 7,5 % de aB. Calcule la proportion de chaque phénotype.",
+       "corrige": [
+        "Seule la rencontre de deux gamètes ab donne le double récessif : $0{,}425 \\times 0{,}425 \\approx 18{,}1$ %.",
+        "La proportion de fleurs blanches est 25 %, donc les blanches à gousses longues font $25 - 18{,}1 = 6{,}9$ %.",
+        "De même, violettes à gousses courtes : 6,9 %.",
+        "Violettes à gousses longues : $100 - 18{,}1 - 6{,}9 - 6{,}9$, soit 68,1 %."
+       ]
+      },
+      {
+       "enonce": "Un troisième gène C est étudié avec A par croisement-test d’un double hétérozygote : on compte 252, 248, 247 et 253 descendants dans les quatre phénotypes. Conclus.",
+       "corrige": [
+        "Les quatre phénotypes sont proches de 25 % : les gènes A et C sont indépendants.",
+        "Ils sont sur des paires différentes, ou très éloignés sur la même paire. Dans le premier cas, c’est le brassage interchromosomique à l’anaphase 1."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--s-adn-expression-famille",
+   "titre": "De l’ADN aux familles",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "L’ADN et sa copie",
+     "enonce": "Un gène est formé de 1 200 paires de nucléotides. L’adénine représente 22 % de ses bases. La distance entre deux paires successives est de 0,34 nm.",
+     "questions": [
+      {
+       "enonce": "Calcule le nombre de chacune des quatre bases et la longueur du gène.",
+       "corrige": [
+        "Total : $2\\,400$ bases. $A = T = 0{,}22 \\times 2\\,400 = 528$.",
+        "$G = C = 0{,}28 \\times 2\\,400 = 672$.",
+        "$L = 1\\,200 \\times 0{,}34 = 408$ nm."
+       ]
+      },
+      {
+       "enonce": "Des bactéries dont tout l’ADN est lourd se divisent dans un milieu léger. Quelle part de molécules d’ADN hybrides obtient-on après trois générations ? Quel mécanisme cela illustre-t-il ?",
+       "corrige": [
+        "La réplication est semi-conservative : chaque molécule fille garde un brin ancien.",
+        "Après 3 générations, on a 8 molécules pour une molécule de départ, dont 2 hybrides : $\\dfrac{2}{8} = 25$ %."
+       ]
+      },
+      {
+       "enonce": "Comment la mitose conserve-t-elle l’information après cette réplication ?",
+       "corrige": [
+        "Chaque chromosome a deux chromatides identiques.",
+        "À l’anaphase, les chromatides se séparent et chaque cellule fille reçoit un lot complet et identique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Du gène à la protéine",
+     "enonce": "Le brin transcrit d’un petit gène fictif est : 3’ TAC CTC AAA CCT GGC ATT 5’. Code génétique utile : AUG Met ; GAG et GAA Glu ; GUG Val ; UUU Phe ; GGA Gly ; CCG Pro ; AGU Ser ; UUG Leu ; GAC Asp ; CGU Arg ; UAA stop.",
+     "questions": [
+      {
+       "enonce": "Écris l’ARN messager puis la chaîne d’acides aminés.",
+       "corrige": [
+        "Par complémentarité, avec U à la place de T : 5’ AUG GAG UUU GGA CCG UAA 3’.",
+        "La traduction donne Met, Glu, Phe, Gly, Pro, puis le codon stop arrête la synthèse."
+       ]
+      },
+      {
+       "enonce": "Dans le deuxième triplet du brin transcrit, CTC devient CAC. Puis, dans un autre cas, CTC devient CTT. Compare les conséquences.",
+       "corrige": [
+        "CAC donne le codon GUG : la valine remplace l’acide glutamique. La protéine est modifiée.",
+        "CTT donne le codon GAA, qui désigne encore l’acide glutamique : la mutation est silencieuse."
+       ]
+      },
+      {
+       "enonce": "Le premier C du deuxième triplet est perdu. Écris la nouvelle séquence d’acides aminés et explique pourquoi l’effet est grave.",
+       "corrige": [
+        "Le brin transcrit devient TAC TCA AAC CTG GCA TT.",
+        "L’ARNm devient AUG AGU UUG GAC CGU AA.",
+        "On obtient Met, Ser, Leu, Asp, Arg.",
+        "La délétion décale le cadre de lecture : tous les codons suivants changent et le codon stop disparaît à sa place normale."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : une famille et une maladie héréditaire",
+     "enonce": "Dans une famille fictive, I-1 et I-2 sont sains. Ils ont une fille II-1 atteinte et un fils II-2 sain. II-2 épouse II-3, une femme saine. Les parents de II-3 sont sains, mais son frère II-4 est atteint. II-2 et II-3 attendent un premier enfant. Données fictives.",
+     "questions": [
+      {
+       "enonce": "L’allèle de la maladie est-il dominant ou récessif ? Autosomique ou porté par X ? Justifie.",
+       "corrige": [
+        "I-1 et I-2, sains, ont un enfant atteint : l’allèle est récessif. On le note a.",
+        "II-1 est une fille atteinte. Si le gène était sur X, son père I-1 lui aurait donné un X portant a et serait atteint. Or il est sain : le gène est autosomique."
+       ]
+      },
+      {
+       "enonce": "Donne les génotypes certains de I-1, I-2, II-1 et II-4.",
+       "corrige": [
+        "II-1 et II-4 sont aa.",
+        "I-1 et I-2 sont Aa, de même que les deux parents de II-3."
+       ]
+      },
+      {
+       "enonce": "Calcule la probabilité que II-2 soit porteur, puis celle que II-3 le soit.",
+       "corrige": [
+        "Parents Aa et Aa : descendants AA, Aa, Aa, aa avec la même probabilité.",
+        "II-2 est sain : on écarte aa. La probabilité qu’il soit Aa est $\\dfrac{2}{3}$.",
+        "Même raisonnement pour II-3 : $\\dfrac{2}{3}$."
+       ]
+      },
+      {
+       "enonce": "Calcule le risque que le premier enfant soit atteint. Si cet enfant est atteint, quel est le risque pour le suivant ?",
+       "corrige": [
+        "Il faut deux parents Aa et un enfant aa : $\\dfrac{2}{3} \\times \\dfrac{2}{3} \\times \\dfrac{1}{4} = \\dfrac{1}{9}$.",
+        "Un enfant atteint prouve que les deux parents sont Aa. Le risque pour le suivant est alors $\\dfrac{1}{4}$."
+       ]
+      },
+      {
+       "enonce": "Dans une autre famille, une femme saine dont le père est daltonien a des enfants avec un homme à vision normale. Le daltonisme est récessif et porté par X. Que peut-on prévoir ?",
+       "corrige": [
+        "La femme a reçu le X de son père : elle est $X^DX^d$. L’homme est $X^DY$.",
+        "Enfants possibles, à parts égales : $X^DX^D$, $X^DX^d$, $X^DY$, $X^dY$.",
+        "Aucune fille daltonienne ; un garçon sur deux est daltonien. La probabilité qu’un enfant soit un garçon daltonien est 1/4."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--s-immunite",
+   "titre": "Se défendre : le soi, les anticorps, le vaccin et le VIH",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Groupes sanguins",
+     "enonce": "On teste le sang d’Aminata (personne fictive) : les globules sont agglutinés par le sérum anti-A et par le sérum anti-D, mais pas par le sérum anti-B.",
+     "questions": [
+      {
+       "enonce": "Quel est son groupe sanguin ? Quels anticorps du système ABO son plasma contient-il ?",
+       "corrige": [
+        "La réaction avec anti-A et pas avec anti-B montre l’antigène A seul. La réaction avec anti-D montre qu’elle est Rh positif : A positif.",
+        "Son plasma contient des anticorps anti-B."
+       ]
+      },
+      {
+       "enonce": "Peut-elle recevoir des globules rouges de groupe B ? de groupe O ? Justifie.",
+       "corrige": [
+        "Des globules B seraient agglutinés par ses anticorps anti-B : non.",
+        "Les globules O ne portent ni A ni B : ils conviennent pour le système ABO."
+       ]
+      },
+      {
+       "enonce": "Qu’est-ce que le CMH et pourquoi un greffon non compatible est-il rejeté ?",
+       "corrige": [
+        "Le CMH, appelé HLA chez l’Homme, est un ensemble de gènes qui commandent des protéines de surface, marqueurs du soi.",
+        "Des marqueurs différents sont reconnus comme non-soi, surtout par les lymphocytes T, qui attaquent le greffon."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "L’efficacité d’un vaccin",
+     "enonce": "Dans un essai fictif, on suit 2 000 personnes vaccinées et 2 000 personnes non vaccinées. On compte 12 malades chez les vaccinés et 80 chez les autres. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule la part de malades dans chaque groupe et l’efficacité du vaccin.",
+       "corrige": [
+        "Vaccinés : $\\dfrac{12}{2\\,000} = 0{,}6$ %. Témoins : $\\dfrac{80}{2\\,000} = 4$ %.",
+        "$E = 1 - \\dfrac{0{,}6}{4} = 0{,}85$, soit 85 %."
+       ]
+      },
+      {
+       "enonce": "Pourquoi faut-il un groupe non vacciné et pourquoi la protection n’est-elle pas immédiate ?",
+       "corrige": [
+        "Le groupe témoin permet d’attribuer la différence au vaccin seul.",
+        "Il faut du temps pour sélectionner des lymphocytes, les multiplier et produire anticorps et cellules mémoire."
+       ]
+      },
+      {
+       "enonce": "Compare la vaccination et la sérothérapie.",
+       "corrige": [
+        "Vaccination : on apporte un antigène rendu sans danger ; immunité active, différée et durable, avec mémoire.",
+        "Sérothérapie : on apporte des anticorps tout faits ; immunité passive, immédiate et brève."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Évolution d’une infection par le VIH",
+     "enonce": "Chez une personne non traitée, le taux de lymphocytes T CD4 passe de 800 à 200 par millimètre cube en 8 ans. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule la baisse moyenne annuelle et dis ce que signifie le seuil de 200.",
+       "corrige": [
+        "$\\dfrac{800 - 200}{8} = 75$ CD4 par millimètre cube et par an, en moyenne.",
+        "Sous 200, on parle de maladie avancée : des maladies opportunistes peuvent apparaître."
+       ]
+      },
+      {
+       "enonce": "Comment le VIH pénètre-t-il dans un lymphocyte T CD4 et s’y multiplie-t-il ?",
+       "corrige": [
+        "La protéine gp120 du virus se fixe sur la molécule CD4 et un corécepteur, puis l’enveloppe fusionne avec la membrane.",
+        "La transcriptase inverse copie l’ARN viral en ADN, qui s’intègre dans un chromosome.",
+        "La cellule fabrique alors les constituants de nouveaux virus, qui s’assemblent, bourgeonnent et deviennent matures. Un test de dépistage dans un centre de santé permet de connaître son statut."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédaction : la réponse à une bactérie",
+     "enonce": "Un enfant se blesse avec un objet souillé et des bactéries entrent sous la peau. Rédige un exposé organisé sur la défense de son organisme.",
+     "questions": [
+      {
+       "enonce": "Décris la réponse innée.",
+       "corrige": [
+        "La peau, première barrière, est franchie. Une inflammation apparaît : rougeur, chaleur, gonflement, douleur.",
+        "Les vaisseaux se dilatent et des phagocytes arrivent.",
+        "La phagocytose comprend l’adhésion, l’ingestion, la digestion et le rejet des déchets. Elle agit vite et de la même façon sur de nombreux microbes."
+       ]
+      },
+      {
+       "enonce": "Explique la mise en place de la réponse humorale.",
+       "corrige": [
+        "Des cellules présentatrices portent l’antigène jusqu’aux ganglions et le présentent aux lymphocytes T CD4.",
+        "Les lymphocytes B dont le récepteur reconnaît l’antigène sont sélectionnés.",
+        "Aidés par les cytokines des T CD4, ils se multiplient et se différencient en plasmocytes qui sécrètent des anticorps, et en lymphocytes B mémoire.",
+        "Les anticorps forment des complexes immuns, neutralisent l’antigène et facilitent la phagocytose."
+       ]
+      },
+      {
+       "enonce": "Explique ce qui change lors d’un second contact et conclus.",
+       "corrige": [
+        "Les lymphocytes mémoire, plus nombreux, réagissent plus vite et plus fort : la production d’anticorps est plus précoce et plus abondante.",
+        "Conclusion : la réponse innée agit d’abord, la réponse adaptative ensuite, et la mémoire est le principe de la vaccination. Une plaie souillée doit être montrée à un centre de santé."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--s-nerf-muscle-coeur-glycemie",
+   "titre": "Nerf, muscle, cœur et glycémie",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Le message nerveux et le réflexe",
+     "enonce": "On stimule un nerf à 6,0 cm puis à 14,0 cm d’une électrode réceptrice. Le potentiel d’action arrive après 2,0 ms puis 3,6 ms. Dans un réflexe myotatique, le trajet du message dans les neurones mesure 1,0 m, sa vitesse est de 50 m/s et le message met 20,8 ms pour aller du récepteur à la terminaison du neurone moteur, près du muscle. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule la vitesse de conduction du nerf et explique pourquoi on utilise deux points.",
+       "corrige": [
+        "$v = \\dfrac{0{,}140 - 0{,}060}{(3{,}6 - 2{,}0) \\times 10^{-3}} = 50$ m/s.",
+        "La différence élimine les délais fixes, comme le temps de latence à la stimulation."
+       ]
+      },
+      {
+       "enonce": "Calcule le temps qui ne s’explique pas par la conduction le long des fibres et interprète-le.",
+       "corrige": [
+        "Conduction : $\\dfrac{1{,}0}{50} = 0{,}020$ s, soit 20 ms.",
+        "Il reste 0,8 ms : c’est le délai synaptique dans la moelle, compatible avec une seule synapse entre neurone sensitif et neurone moteur."
+       ]
+      },
+      {
+       "enonce": "Après section de la racine postérieure, on stimule chacun de ses deux bouts. Que se passe-t-il ?",
+       "corrige": [
+        "La racine postérieure conduit les messages sensitifs.",
+        "La stimulation du bout central, relié à la moelle, provoque une réaction. Celle du bout périphérique n’en provoque aucune."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Le sarcomère",
+     "enonce": "Au repos, un sarcomère mesure 2,4 µm, la bande A 1,6 µm et la zone H 0,5 µm. Pendant une contraction, il mesure 2,0 µm. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule la longueur totale de bande I par sarcomère avant et pendant la contraction.",
+       "corrige": [
+        "La bande A, qui correspond aux filaments de myosine, ne change pas.",
+        "Au repos : 2,4 - 1,6 = 0,8 µm. Pendant la contraction : 2,0 - 1,6 = 0,4 µm."
+       ]
+      },
+      {
+       "enonce": "Calcule la nouvelle zone H et explique le mécanisme.",
+       "corrige": [
+        "Chaque filament d’actine mesure $\\dfrac{2{,}4 - 0{,}5}{2} = 0{,}95$ µm, et cette longueur ne change pas.",
+        "Zone H : $2{,}0 - 2 \\times 0{,}95 = 0{,}1$ µm.",
+        "Les filaments ne raccourcissent pas : ils glissent les uns entre les autres. Les têtes de myosine tirent l’actine, avec du calcium et de l’ATP."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Le cœur à l’effort",
+     "enonce": "Au repos, une personne a une fréquence cardiaque de 70 battements par minute et un volume d’éjection systolique de 70 mL. Pendant une course : 150 battements par minute et 110 mL. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule le débit cardiaque dans les deux cas et le facteur d’augmentation.",
+       "corrige": [
+        "$Q = FC \\times VES$. Repos : $70 \\times 0{,}070 = 4{,}9$ L/min.",
+        "Course : $150 \\times 0{,}110 = 16{,}5$ L/min, environ 3,4 fois plus."
+       ]
+      },
+      {
+       "enonce": "Quel nerf freine le cœur au repos ? Comment le prouve-t-on ?",
+       "corrige": [
+        "Le nerf vague, ou pneumogastrique, du système parasympathique.",
+        "Sa section accélère le cœur ; la stimulation de son bout périphérique le ralentit."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : réguler la glycémie",
+     "enonce": "Après un repas de riz, la glycémie d’Oumar (personne fictive), qui a 5,0 L de sang, atteint 1,4 g/L puis revient à 1,0 g/L. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule la masse de glucose dans le sang au pic et la masse retirée ensuite.",
+       "corrige": [
+        "$m = 1{,}4 \\times 5{,}0 = 7{,}0$ g.",
+        "Retrait net : $(1{,}4 - 1{,}0) \\times 5{,}0 = 2{,}0$ g. En réalité il passe bien plus de glucose par le sang, car l’intestin continue d’en apporter."
+       ]
+      },
+      {
+       "enonce": "Décris la régulation qui ramène la glycémie vers sa valeur habituelle.",
+       "corrige": [
+        "Les cellules bêta des îlots de Langerhans détectent la hausse et libèrent de l’insuline.",
+        "Le foie et les muscles stockent du glycogène, le tissu adipeux fabrique des graisses, les cellules absorbent le glucose.",
+        "La baisse de la glycémie freine la sécrétion d’insuline : c’est un rétrocontrôle négatif."
+       ]
+      },
+      {
+       "enonce": "Et pendant un long jeûne de quelques heures ?",
+       "corrige": [
+        "Les cellules alpha libèrent du glucagon.",
+        "Le foie dégrade son glycogène et fabrique du glucose, qu’il libère dans le sang."
+       ]
+      },
+      {
+       "enonce": "Chez une autre personne, la glycémie à jeun vaut 1,40 g/L, puis 1,35 g/L à un second contrôle. Que dire, et que conseiller ?",
+       "corrige": [
+        "Les deux valeurs dépassent 1,26 g/L : elles indiquent un diabète.",
+        "Seul un professionnel de santé peut poser le diagnostic et suivre la personne : il faut aller dans un centre de santé."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--s-hormones-population-motricite",
+   "titre": "Hormones, populations et commande du mouvement",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Les gamètes et la commande hormonale",
+     "enonce": "Chez un animal mâle, l’ablation des testicules fait disparaître les caractères sexuels secondaires et augmente la sécrétion de LH. Des injections de testostérone corrigent ces deux effets.",
+     "questions": [
+      {
+       "enonce": "Interprète l’expérience.",
+       "corrige": [
+        "Le testicule agit par une hormone transportée par le sang, la testostérone, qui entretient les caractères sexuels.",
+        "La testostérone freine la sécrétion de LH par l’hypophyse : c’est un rétrocontrôle négatif sur le complexe hypothalamus et hypophyse."
+       ]
+      },
+      {
+       "enonce": "Quel événement provoque l’ovulation chez la femme ? Quel rétrocontrôle le déclenche ?",
+       "corrige": [
+        "Un pic de LH provoque l’ovulation.",
+        "En fin de phase folliculaire, le taux élevé et prolongé d’œstradiol exerce un rétrocontrôle positif sur l’hypothalamus et l’hypophyse."
+       ]
+      },
+      {
+       "enonce": "Compare le nombre de gamètes obtenus à partir d’un spermatocyte I et d’un ovocyte I. Combien d’assortiments de chromosomes un gamète humain peut-il recevoir ?",
+       "corrige": [
+        "Un spermatocyte I donne 4 spermatozoïdes ; un ovocyte I donne un seul gamète fonctionnel et des globules polaires.",
+        "Avec 23 paires : $2^{23} = 8\\,388\\,608$ assortiments, sans compter les crossing-over."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : les allèles d’une population",
+     "enonce": "Dans une population fictive de 1 000 plantes, un gène a deux allèles codominants R et r. On compte 640 plantes RR, 320 Rr et 40 rr. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Calcule les fréquences des deux allèles.",
+       "corrige": [
+        "$p = \\dfrac{2 \\times 640 + 320}{2 \\times 1\\,000} = 0{,}80$.",
+        "$q = 1 - p = 0{,}20$."
+       ]
+      },
+      {
+       "enonce": "La population est-elle à l’équilibre de Hardy et Weinberg ?",
+       "corrige": [
+        "Effectifs attendus : $p^2 \\times 1\\,000 = 640$ ; $2pq \\times 1\\,000 = 320$ ; $q^2 \\times 1\\,000 = 40$.",
+        "Ils sont identiques aux effectifs observés : les proportions sont celles de l’équilibre."
+       ]
+      },
+      {
+       "enonce": "Quelles hypothèses assurent que ces fréquences restent constantes ?",
+       "corrige": [
+        "Population très grande ; croisements au hasard.",
+        "Ni mutation, ni sélection, ni migration qui modifient les fréquences."
+       ]
+      },
+      {
+       "enonce": "Plusieurs générations plus tard, après des années de sécheresse, on compte de nouveau 1 000 plantes : 500 RR, 200 Rr et 300 rr. Calcule les nouvelles fréquences, puis les proportions attendues à la génération suivante avec croisements au hasard.",
+       "corrige": [
+        "$p = \\dfrac{1\\,000 + 200}{2\\,000} = 0{,}60$ et $q = 0{,}40$.",
+        "Attendu : RR 36 %, Rr 48 %, rr 16 %."
+       ]
+      },
+      {
+       "enonce": "Quel mécanisme peut expliquer ce changement ? Que faudrait-il vérifier avant de conclure ?",
+       "corrige": [
+        "Une sélection naturelle favorisant les plantes rr dans le milieu sec est possible, car leur part a fortement augmenté.",
+        "Il faut vérifier que la différence n’est pas due au hasard (dérive génétique) ou à une migration, par exemple en répétant l’observation sur plusieurs populations et générations."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une paralysie",
+     "enonce": "Après un accident vasculaire dans l’hémisphère cérébral gauche, un patient fictif ne peut plus bouger volontairement son bras droit, mais les réflexes de ce bras existent encore.",
+     "questions": [
+      {
+       "enonce": "Explique pourquoi la lésion à gauche paralyse le côté droit.",
+       "corrige": [
+        "Le mouvement volontaire naît dans le cortex moteur et descend par la voie pyramidale.",
+        "La plupart des fibres croisent au niveau du bulbe rachidien, les autres en grande partie dans la moelle."
+       ]
+      },
+      {
+       "enonce": "Que prouve la persistance des réflexes ?",
+       "corrige": [
+        "Le muscle, les nerfs et le centre réflexe de la moelle sont intacts : l’atteinte concerne la commande venue du cerveau."
+       ]
+      },
+      {
+       "enonce": "Avec de la rééducation, une partie des mouvements peut revenir. Comment l’expliquer ?",
+       "corrige": [
+        "Par la plasticité cérébrale : des connexions se renforcent ou se réorganisent avec l’entraînement, et des zones voisines peuvent prendre en charge une partie de la fonction.",
+        "La récupération varie selon les personnes et doit être suivie par des soignants."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

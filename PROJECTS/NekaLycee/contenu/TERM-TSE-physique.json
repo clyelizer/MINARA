@@ -5322,5 +5322,452 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSE-physique--s-lumiere-ballon",
+   "titre": "Lumière, électrons et mouvement d’un ballon",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "L’effet photoélectrique",
+     "enonce": "Au laboratoire d’un lycée de Bamako, on éclaire un métal avec une lumière de longueur d’onde $\\lambda = 400$ nm. Le travail d’extraction du métal est $W_0 = 2{,}30$ eV (données fictives). On donne $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^8$ m/s ; $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J ; masse de l’électron $9{,}11 \\times 10^{-31}$ kg.",
+     "questions": [
+      {
+       "enonce": "Calcule l’énergie d’un photon de cette lumière, en joules puis en électronvolts.",
+       "corrige": [
+        "$E = \\dfrac{hc}{\\lambda} = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{400 \\times 10^{-9}}$.",
+        "$E = 4{,}97 \\times 10^{-19}$ J.",
+        "En divisant par $1{,}60 \\times 10^{-19}$ J/eV : $E = 3{,}11$ eV."
+       ]
+      },
+      {
+       "enonce": "Y a-t-il émission d’électrons ? Calcule l’énergie cinétique maximale puis la vitesse maximale des électrons.",
+       "corrige": [
+        "$E = 3{,}11$ eV est supérieure à $W_0 = 2{,}30$ eV : des électrons sont émis.",
+        "$E_{c,max} = E - W_0 = 3{,}11 - 2{,}30 = 0{,}81$ eV, soit $1{,}30 \\times 10^{-19}$ J.",
+        "$v = \\sqrt{\\dfrac{2E_{c,max}}{m}}$, ce qui donne $v \\approx 5{,}3 \\times 10^5$ m/s."
+       ]
+      },
+      {
+       "enonce": "Calcule la longueur d’onde seuil du métal. Que se passe-t-il avec une lumière rouge de 650 nm, même très intense ?",
+       "corrige": [
+        "$\\lambda_0 = \\dfrac{hc}{W_0} = 5{,}40 \\times 10^{-7}$ m, soit 540 nm.",
+        "650 nm est supérieure à 540 nm : chaque photon a moins d’énergie que $W_0$.",
+        "Aucun électron n’est émis. Augmenter l’intensité donne plus de photons, mais pas des photons plus énergétiques."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Les fentes d’Young",
+     "enonce": "Deux fentes distantes de $a = 0{,}50$ mm sont éclairées par une lumière de longueur d’onde $\\lambda = 600$ nm. L’écran est à $D = 2{,}0$ m des fentes.",
+     "questions": [
+      {
+       "enonce": "Calcule l’interfrange.",
+       "corrige": [
+        "$i = \\dfrac{\\lambda D}{a} = \\dfrac{600 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}}$.",
+        "$i = 2{,}4 \\times 10^{-3}$ m, soit 2,4 mm."
+       ]
+      },
+      {
+       "enonce": "Un point M est à 6,0 mm de la frange centrale. La frange en M est-elle brillante ou sombre ?",
+       "corrige": [
+        "$\\delta = \\dfrac{ax}{D} = \\dfrac{0{,}50 \\times 10^{-3} \\times 6{,}0 \\times 10^{-3}}{2{,}0} = 1{,}5 \\times 10^{-6}$ m.",
+        "$\\dfrac{\\delta}{\\lambda} = 2{,}5$. La différence de marche est un nombre impair de demi-longueurs d’onde.",
+        "Les ondes arrivent en opposition de phase : la frange est sombre."
+       ]
+      },
+      {
+       "enonce": "On plonge tout le montage dans l’eau, d’indice 1,33. Que devient l’interfrange ?",
+       "corrige": [
+        "La longueur d’onde est divisée par l’indice : $i' = \\dfrac{i}{n}$.",
+        "$i' = \\dfrac{2{,}4}{1{,}33} \\approx 1{,}8$ mm. Les franges se resserrent."
+       ]
+      },
+      {
+       "enonce": "Dans l’air, on place devant une fente une lame mince d’indice 1,50 et d’épaisseur 10 µm. De combien se déplace la frange centrale, et de quel côté ?",
+       "corrige": [
+        "$x_0 = \\dfrac{(n-1)eD}{a} = \\dfrac{0{,}50 \\times 10 \\times 10^{-6} \\times 2{,}0}{0{,}50 \\times 10^{-3}}$.",
+        "$x_0 = 2{,}0 \\times 10^{-2}$ m, soit 2,0 cm.",
+        "La frange centrale se déplace du côté de la fente couverte par la lame."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un coup franc au stade de Sikasso",
+     "enonce": "Une joueuse frappe un ballon posé au sol avec une vitesse $v_0 = 20{,}0$ m/s faisant un angle de 45° avec l’horizontale. Le ballon a une masse de 0,43 kg. On néglige l’air et on prend $g = 9{,}8$ m/s². Données fictives.",
+     "questions": [
+      {
+       "enonce": "Établis les équations horaires du mouvement puis l’équation de la trajectoire.",
+       "corrige": [
+        "La seule force est le poids. D’après la deuxième loi de Newton, $m\\vec{a} = m\\vec{g}$, donc $a_x = 0$ et $a_y = -g$.",
+        "En intégrant : $v_x = v_0\\cos 45°$ et $v_y = -gt + v_0\\sin 45°$.",
+        "Puis $x = v_0 t\\cos 45°$ et $y = -\\dfrac{1}{2}gt^2 + v_0 t\\sin 45°$.",
+        "On tire $t = \\dfrac{x}{v_0\\cos 45°}$ et on remplace : $y = -\\dfrac{g x^2}{2v_0^2\\cos^2 45°} + x\\tan 45°$.",
+        "Numériquement : $y = -0{,}0245\\,x^2 + x$."
+       ]
+      },
+      {
+       "enonce": "Calcule la hauteur maximale, la durée du vol et la portée.",
+       "corrige": [
+        "Au sommet $v_y = 0$, d’où $H = \\dfrac{(v_0\\sin 45°)^2}{2g} \\approx 10{,}2$ m.",
+        "Retour au sol : $y = 0$ avec $t > 0$, d’où $t = \\dfrac{2v_0\\sin 45°}{g} \\approx 2{,}89$ s.",
+        "Portée : $d = \\dfrac{v_0^2\\sin 90°}{g} \\approx 40{,}8$ m."
+       ]
+      },
+      {
+       "enonce": "Le but est à 30 m et sa barre transversale à 2,4 m de haut. Le ballon entre-t-il dans le but ?",
+       "corrige": [
+        "$y(30) = -0{,}0245 \\times 900 + 30$, soit environ 7,95 m.",
+        "7,95 m est plus haut que 2,4 m : le ballon passe au-dessus de la barre."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie cinétique au départ et au sommet. Explique la différence avec l’énergie potentielle.",
+       "corrige": [
+        "Au départ : $E_c = \\dfrac{1}{2} \\times 0{,}43 \\times 20{,}0^2 = 86$ J.",
+        "Au sommet, la vitesse vaut $v_0\\cos 45° \\approx 14{,}1$ m/s, donc $E_c = 43$ J.",
+        "L’énergie potentielle au sommet vaut $mgH = 43$ J. On a bien $43 + 43 = 86$ J : sans frottement, l’énergie mécanique se conserve."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-induction-datation",
+   "titre": "Induction, bobine et datation au carbone 14",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La tige sur des rails",
+     "enonce": "Deux rails horizontaux distants de 0,20 m sont reliés par une résistance de 0,50 Ω. Une tige conductrice glisse sur les rails, perpendiculairement à eux, sans frottement. Le champ magnétique, vertical et uniforme, vaut 0,50 T. La résistance des rails et de la tige est négligeable.",
+     "questions": [
+      {
+       "enonce": "La tige avance à 4,0 m/s. Calcule la force électromotrice induite et l’intensité du courant.",
+       "corrige": [
+        "Pendant $dt$, la surface du circuit augmente de $\\ell v\\,dt$, donc la variation de flux a pour valeur $B\\ell v\\,dt$.",
+        "$|e| = B\\ell v = 0{,}50 \\times 0{,}20 \\times 4{,}0 = 0{,}40$ V.",
+        "$i = \\dfrac{|e|}{R} = 0{,}80$ A."
+       ]
+      },
+      {
+       "enonce": "Donne la valeur et le sens de la force de Laplace sur la tige. Justifie le sens avec la loi de Lenz.",
+       "corrige": [
+        "$F = Bi\\ell = 0{,}50 \\times 0{,}80 \\times 0{,}20 = 0{,}080$ N.",
+        "D’après la loi de Lenz, le courant induit s’oppose à la cause qui le produit, ici le déplacement de la tige.",
+        "La force est donc opposée à la vitesse : elle freine la tige."
+       ]
+      },
+      {
+       "enonce": "La tige, de masse 50 g, est maintenant tirée par une force constante de 0,10 N à partir du repos. Établis l’équation différentielle de la vitesse, puis calcule la vitesse limite.",
+       "corrige": [
+        "La deuxième loi de Newton donne $m\\dfrac{dv}{dt} = F_0 - \\dfrac{B^2\\ell^2}{R}v$.",
+        "À la vitesse limite, $\\dfrac{dv}{dt} = 0$, donc $v_{\\ell} = \\dfrac{F_0 R}{B^2\\ell^2}$.",
+        "$v_{\\ell} = \\dfrac{0{,}10 \\times 0{,}50}{0{,}010} = 5{,}0$ m/s."
+       ]
+      },
+      {
+       "enonce": "Calcule la constante de temps du mouvement.",
+       "corrige": [
+        "L’équation s’écrit $\\tau\\dfrac{dv}{dt} + v = v_{\\ell}$ avec $\\tau = \\dfrac{mR}{B^2\\ell^2}$.",
+        "$\\tau = \\dfrac{0{,}050 \\times 0{,}50}{0{,}010} = 2{,}5$ s."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une bobine qui s’oppose au courant",
+     "enonce": "Un générateur de force électromotrice $E = 12{,}0$ V alimente une bobine d’inductance $L = 0{,}20$ H. La résistance totale du circuit est $R = 40$ Ω. On ferme l’interrupteur à $t = 0$.",
+     "questions": [
+      {
+       "enonce": "Établis l’équation différentielle de l’intensité et donne sa solution.",
+       "corrige": [
+        "La loi des tensions donne $E = Ri + L\\dfrac{di}{dt}$.",
+        "Avec $i(0) = 0$, la solution est $i(t) = \\dfrac{E}{R}\\left(1 - e^{-t/\\tau}\\right)$, avec $\\tau = \\dfrac{L}{R}$.",
+        "On vérifie que cette expression est nulle à la date 0 et satisfait l’équation."
+       ]
+      },
+      {
+       "enonce": "Calcule l’intensité en régime permanent, la constante de temps et l’intensité à la date égale à la constante de temps.",
+       "corrige": [
+        "$I = \\dfrac{E}{R} = 0{,}30$ A.",
+        "$\\tau = \\dfrac{0{,}20}{40} = 5{,}0 \\times 10^{-3}$ s, soit 5,0 ms.",
+        "$i(\\tau) = 0{,}30 \\times (1 - e^{-1}) \\approx 0{,}19$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie emmagasinée dans la bobine en régime permanent. Que devient-elle à l’ouverture du circuit ?",
+       "corrige": [
+        "$W = \\dfrac{1}{2}LI^2 = 0{,}5 \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}$ J.",
+        "La bobine s’oppose à la coupure brusque du courant : une tension élevée apparaît et l’énergie est libérée, souvent sous forme d’étincelle à l’interrupteur."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : dater un foyer ancien",
+     "enonce": "Sur un site de fouilles près de Djenné, on trouve du charbon de bois (situation et données fictives). Son activité due au carbone 14 vaut 70 % de celle d’un bois récent de même masse. La demi-vie du carbone 14 est de 5 730 ans. Une année compte $3{,}156 \\times 10^7$ s.",
+     "questions": [
+      {
+       "enonce": "Le carbone 14, de numéro atomique 6, se désintègre en émettant un électron. Écris l’équation et cite les lois utilisées.",
+       "corrige": [
+        "On applique les lois de Soddy : conservation du nombre de nucléons et de la charge.",
+        "$^{14}_{6}\\text{C} \\to {}^{14}_{7}\\text{N} + {}^{0}_{-1}e$, avec en plus une particule neutre très légère, l’antineutrino."
+       ]
+      },
+      {
+       "enonce": "Explique pourquoi l’activité d’un morceau de bois diminue après la mort de l’arbre.",
+       "corrige": [
+        "Vivant, l’arbre échange du carbone avec l’air : la proportion de carbone 14 y reste à peu près constante.",
+        "Après sa mort, il n’en reçoit plus. Les noyaux de carbone 14 se désintègrent sans être remplacés, donc l’activité décroît."
+       ]
+      },
+      {
+       "enonce": "Calcule l’âge du charbon.",
+       "corrige": [
+        "$A(t) = A_0 e^{-\\lambda t}$ avec $\\lambda = \\dfrac{\\ln 2}{T}$.",
+        "$\\dfrac{A}{A_0} = 0{,}70$, donc $t = \\dfrac{T}{\\ln 2}\\ln\\dfrac{1}{0{,}70}$.",
+        "$t \\approx 2{,}9 \\times 10^3$ ans."
+       ]
+      },
+      {
+       "enonce": "L’échantillon a une activité de 5,0 Bq. Combien de noyaux de carbone 14 contient-il ?",
+       "corrige": [
+        "$\\lambda = \\dfrac{\\ln 2}{5\\,730 \\times 3{,}156 \\times 10^7} \\approx 3{,}83 \\times 10^{-12}\\ \\text{s}^{-1}$.",
+        "$N = \\dfrac{A}{\\lambda} \\approx 1{,}3 \\times 10^{12}$ noyaux."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-oscillations-gaz",
+   "titre": "Oscillateurs, gaz parfait et circuit RLC",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Deux oscillateurs",
+     "enonce": "Un condensateur de capacité $C = 10$ µF, chargé sous 6,0 V, est relié à une bobine idéale d’inductance $L = 0{,}10$ H. D’autre part, un solide de masse 0,20 kg attaché à un ressort de raideur 20 N/m oscille sans frottement sur un plan horizontal avec une amplitude de 5,0 cm.",
+     "questions": [
+      {
+       "enonce": "Pour le circuit, établis l’équation différentielle de la charge et calcule la période et la fréquence propres.",
+       "corrige": [
+        "La loi des tensions donne $\\dfrac{q}{C} + L\\dfrac{di}{dt} = 0$ avec $i = \\dfrac{dq}{dt}$, donc $\\ddot{q} + \\dfrac{1}{LC}q = 0$.",
+        "$T_0 = 2\\pi\\sqrt{LC} = 6{,}28 \\times 10^{-3}$ s.",
+        "$f_0 = \\dfrac{1}{T_0} = 159$ Hz."
+       ]
+      },
+      {
+       "enonce": "Calcule l’énergie du circuit et l’intensité maximale.",
+       "corrige": [
+        "$E = \\dfrac{1}{2}CU^2 = 1{,}8 \\times 10^{-4}$ J.",
+        "$I_m = Q_m\\omega_0$ avec $Q_m = CU = 60$ µC et $\\omega_0 = 1\\,000$ rad/s.",
+        "$I_m = 0{,}060$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule la période, l’énergie mécanique et la vitesse maximale du solide. Quelle grandeur électrique joue le rôle de la masse ?",
+       "corrige": [
+        "$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 0{,}628$ s.",
+        "$E_m = \\dfrac{1}{2}kX_m^2 = 0{,}025$ J.",
+        "$\\omega_0 = 10$ rad/s, donc $v_{max} = X_m\\omega_0 = 0{,}50$ m/s.",
+        "L’inductance L joue le rôle de la masse, et l’inverse de la capacité joue le rôle de la raideur."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Un cycle de gaz parfait",
+     "enonce": "Une quantité $n = 0{,}50$ mol de gaz parfait monoatomique est d’abord dans l’état A : pression $1{,}0 \\times 10^5$ Pa et température 300 K. Il subit : AB, chauffage à volume constant jusqu’à 600 K ; BC, détente isotherme réversible jusqu’à la pression de départ ; CA, refroidissement à pression constante jusqu’à l’état A. On donne $R = 8{,}314$ J/(mol.K).",
+     "questions": [
+      {
+       "enonce": "Calcule le volume en A, la pression en B et le volume en C.",
+       "corrige": [
+        "$V_A = \\dfrac{nRT_A}{p_A} = 1{,}25 \\times 10^{-2}\\ \\text{m}^3$, soit 12,5 L.",
+        "À volume constant, la pression est proportionnelle à la température : la pression en B est de $2{,}0 \\times 10^5$ Pa.",
+        "À 600 K et à la pression de départ, le volume double : $V_C = 24{,}9$ L."
+       ]
+      },
+      {
+       "enonce": "Calcule le travail et la chaleur reçus au cours de chaque transformation.",
+       "corrige": [
+        "AB : $W = 0$ et $Q = nC_V\\Delta T$ avec $C_V = \\dfrac{3}{2}R$, soit $Q = 1{,}87 \\times 10^3$ J.",
+        "BC : $T$ constante, donc $\\Delta U = 0$. $W = -nRT\\ln 2 = -1{,}73 \\times 10^3$ J et $Q = +1{,}73 \\times 10^3$ J.",
+        "CA : $W = -p\\Delta V = +1{,}25 \\times 10^3$ J et $Q = nC_p\\Delta T = -3{,}12 \\times 10^3$ J, avec $C_p = \\dfrac{5}{2}R$."
+       ]
+      },
+      {
+       "enonce": "Calcule le travail total sur le cycle. Le gaz est-il moteur ? Calcule le rendement, c’est-à-dire le travail fourni divisé par la chaleur reçue.",
+       "corrige": [
+        "$W = 0 - 1\\,729 + 1\\,247 = -482$ J.",
+        "Le travail reçu est négatif : le gaz fournit du travail, le cycle est moteur.",
+        "La chaleur reçue vaut $1\\,871 + 1\\,729 = 3\\,600$ J, donc le rendement est $\\dfrac{482}{3\\,600} = 0{,}134$, soit 13,4 %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : accorder un circuit RLC",
+     "enonce": "On alimente un circuit série formé de $R = 50$ Ω, $L = 0{,}20$ H et $C = 20$ µF avec une tension sinusoïdale de valeur efficace 12 V et de fréquence réglable.",
+     "questions": [
+      {
+       "enonce": "Calcule la fréquence de résonance et l’intensité efficace à la résonance.",
+       "corrige": [
+        "$f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}} = 79{,}6$ Hz.",
+        "À la résonance $Z = R$, donc $I_0 = \\dfrac{U}{R} = 0{,}24$ A."
+       ]
+      },
+      {
+       "enonce": "Calcule le facteur de qualité, la bande passante et la tension efficace aux bornes du condensateur à la résonance.",
+       "corrige": [
+        "$Q = \\dfrac{L\\omega_0}{R} = 2{,}0$ avec $\\omega_0 = 500$ rad/s.",
+        "$\\Delta f = \\dfrac{f_0}{Q} = 39{,}8$ Hz.",
+        "$U_C = \\dfrac{I_0}{C\\omega_0} = 24$ V, soit deux fois la tension d’alimentation : c’est la surtension."
+       ]
+      },
+      {
+       "enonce": "À 100 Hz, calcule l’impédance, l’intensité efficace et le déphasage entre la tension et l’intensité.",
+       "corrige": [
+        "$L\\omega = 126$ Ω et $\\dfrac{1}{C\\omega} = 79{,}6$ Ω.",
+        "$Z = \\sqrt{R^2 + \\left(L\\omega - \\dfrac{1}{C\\omega}\\right)^2} = 68{,}0$ Ω.",
+        "$I = \\dfrac{12}{68{,}0} = 0{,}176$ A.",
+        "$\\tan\\varphi = \\dfrac{L\\omega - 1/(C\\omega)}{R}$ donne $\\varphi \\approx 43°$ : la tension est en avance sur l’intensité."
+       ]
+      },
+      {
+       "enonce": "Calcule la puissance moyenne consommée à 100 Hz et compare-la à celle de la résonance.",
+       "corrige": [
+        "$P = RI^2 = 50 \\times 0{,}176^2 \\approx 1{,}6$ W.",
+        "À la résonance, $P_0 = RI_0^2 = 2{,}9$ W.",
+        "La puissance est maximale à la résonance."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-atome-reseau-noyau",
+   "titre": "De l’atome d’hydrogène à l’énergie des noyaux",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Une raie de l’hydrogène",
+     "enonce": "Les niveaux de l’atome d’hydrogène sont $E_n = -\\dfrac{13{,}6}{n^2}$ eV. On donne $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^8$ m/s ; $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J.",
+     "questions": [
+      {
+       "enonce": "Calcule l’énergie et la longueur d’onde du photon émis lors de la transition du niveau 3 au niveau 2.",
+       "corrige": [
+        "$E_3 = -1{,}51$ eV et $E_2 = -3{,}40$ eV, donc $\\Delta E = 1{,}89$ eV.",
+        "$\\lambda = \\dfrac{hc}{\\Delta E} = 6{,}58 \\times 10^{-7}$ m, soit 658 nm : une radiation rouge."
+       ]
+      },
+      {
+       "enonce": "Quelle énergie minimale faut-il pour ioniser un atome déjà au niveau 2 ?",
+       "corrige": [
+        "Ioniser, c’est amener l’électron à $E = 0$. Il faut $0 - E_2 = 3{,}40$ eV."
+       ]
+      },
+      {
+       "enonce": "Cette radiation rouge traverse une fente de largeur 0,10 mm. Calcule la largeur de la tache centrale sur un écran à 2,0 m.",
+       "corrige": [
+        "La diffraction donne $\\ell = \\dfrac{2\\lambda D}{a}$.",
+        "$\\ell = \\dfrac{2 \\times 658 \\times 10^{-9} \\times 2{,}0}{1{,}0 \\times 10^{-4}} \\approx 2{,}6 \\times 10^{-2}$ m, soit 2,6 cm."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Produire et transporter l’électricité",
+     "enonce": "Une bobine de 200 spires, chacune de 50 cm², tourne à 50 tours par seconde dans un champ magnétique uniforme de 0,10 T.",
+     "questions": [
+      {
+       "enonce": "Exprime la force électromotrice induite et calcule ses valeurs maximale et efficace.",
+       "corrige": [
+        "Le flux total est $NBS\\cos\\omega t$, donc $e = -\\dfrac{d\\Phi}{dt} = NBS\\omega\\sin\\omega t$.",
+        "$\\omega = 2\\pi \\times 50 = 314$ rad/s.",
+        "$E_m = 200 \\times 0{,}10 \\times 50 \\times 10^{-4} \\times 314 = 31{,}4$ V et $E = \\dfrac{E_m}{\\sqrt{2}} = 22{,}2$ V."
+       ]
+      },
+      {
+       "enonce": "Un transformateur idéal, de primaire 100 spires, doit donner 220 V à partir de cette tension. Combien de spires au secondaire ?",
+       "corrige": [
+        "$\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$, donc $N_2 = 100 \\times \\dfrac{220}{22{,}2}$.",
+        "$N_2 \\approx 990$ spires."
+       ]
+      },
+      {
+       "enonce": "Une ligne de résistance 2,0 Ω transporte 10 kW. Compare les pertes sous 220 V et sous 15 kV (facteur de puissance égal à 1).",
+       "corrige": [
+        "Sous 220 V : $I = \\dfrac{10\\,000}{220} = 45{,}5$ A et les pertes valent $rI^2 \\approx 4{,}1 \\times 10^3$ W.",
+        "Sous 15 kV : $I = 0{,}667$ A et les pertes valent environ 0,89 W.",
+        "La haute tension réduit énormément les pertes, d’où l’intérêt des transformateurs."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une charrette sur la tôle ondulée",
+     "enonce": "Sur une piste en tôle ondulée, les bosses sont espacées de 0,80 m. La caisse d’une petite remorque, de masse 200 kg, repose sur des ressorts de raideur équivalente $8{,}0 \\times 10^3$ N/m (données fictives).",
+     "questions": [
+      {
+       "enonce": "Calcule la fréquence propre de la caisse.",
+       "corrige": [
+        "$f_0 = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}} = \\dfrac{1}{2\\pi}\\sqrt{40} = 1{,}01$ Hz."
+       ]
+      },
+      {
+       "enonce": "À quelle vitesse la caisse secoue-t-elle le plus ? Nomme le phénomène et dis comment le limiter.",
+       "corrige": [
+        "La piste excite la caisse à la fréquence $f = \\dfrac{v}{d}$.",
+        "La résonance a lieu pour $f = f_0$, soit $v = f_0 d \\approx 0{,}81$ m/s, environ 2,9 km/h.",
+        "Des amortisseurs diminuent l’amplitude à la résonance."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : fission et fusion",
+     "enonce": "On étudie la réaction $^{235}_{92}\\text{U} + {}^1_0n \\to {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^1_0n$. Masses en unité u : uranium 235,0439 ; baryum 140,9144 ; krypton 91,9262 ; neutron 1,0087. On donne $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ ; $1\\ \\text{MeV} = 1{,}6 \\times 10^{-13}$ J ; nombre d’Avogadro $6{,}02 \\times 10^{23}\\ \\text{mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "Vérifie les lois de Soddy puis calcule l’énergie libérée par une fission.",
+       "corrige": [
+        "Nucléons : $235 + 1 = 141 + 92 + 3 = 236$. Charges : $92 = 56 + 36$.",
+        "$\\Delta m = 236{,}0526 - 235{,}8667 = 0{,}1859$ u.",
+        "$Q = \\Delta m \\times 931{,}5 \\approx 173$ MeV."
+       ]
+      },
+      {
+       "enonce": "Quelle énergie libère la fission de 1,0 kg d’uranium 235 (masse molaire 235 g/mol) ?",
+       "corrige": [
+        "$N = \\dfrac{1\\,000}{235} \\times 6{,}02 \\times 10^{23} = 2{,}56 \\times 10^{24}$ noyaux.",
+        "$E = N \\times 173 \\times 1{,}6 \\times 10^{-13} \\approx 7{,}1 \\times 10^{13}$ J."
+       ]
+      },
+      {
+       "enonce": "Une centrale fournit 1 000 MW électriques avec un rendement de 33 %. Quelle masse d’uranium 235 consomme-t-elle par jour ?",
+       "corrige": [
+        "Énergie électrique par jour : $1{,}0 \\times 10^9 \\times 86\\,400 = 8{,}64 \\times 10^{13}$ J.",
+        "Énergie nucléaire nécessaire : $\\dfrac{8{,}64 \\times 10^{13}}{0{,}33} = 2{,}62 \\times 10^{14}$ J.",
+        "Masse : $\\dfrac{2{,}62 \\times 10^{14}}{7{,}1 \\times 10^{13}} \\approx 3{,}7$ kg."
+       ]
+      },
+      {
+       "enonce": "La fusion d’un deutérium (2,01410 u) et d’un tritium (3,01605 u) donne un hélium 4 (4,00260 u) et un neutron (1,00866 u). Calcule l’énergie libérée et compare, par nucléon, avec la fission.",
+       "corrige": [
+        "$^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0n$.",
+        "$\\Delta m = 0{,}01889$ u, donc $Q \\approx 17{,}6$ MeV.",
+        "Par nucléon : $\\dfrac{17{,}6}{5} \\approx 3{,}5$ MeV pour la fusion et $\\dfrac{173}{236} \\approx 0{,}73$ MeV pour la fission.",
+        "À masse égale de combustible, la fusion libère donc plus d’énergie."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { epreuvesDe } from '@/data'
 import { useClasse } from '@/store/profil'
 import { Avis, Chargement, EnTete, Icone, Vide } from '@/ui'
 import { duree } from './chrono'
 import { Demo, etatOuverte } from './Liste'
-import { etapes, sujet } from './sujets.demo'
+import { chargerSujet, etapes, sujet } from './sujets.demo'
 import { commencer, useTentatives } from './tentatives'
 
 const DUREES = [30, 45, 60, 90, 120, 180, 240]
@@ -17,6 +17,7 @@ export function Introuvable() {
 export function FicheSujet() {
   const { id } = useParams()
   const s = sujet(id)
+  useEffect(() => { if (id) void chargerSujet(id).catch(() => {}) }, [id]) // le texte est gardé pour la suite, même hors connexion
   const profil = useClasse()
   const aller = useNavigate()
   const { donnees, erreur } = useTentatives()

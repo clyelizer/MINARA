@@ -2,16 +2,15 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Avis, Chargement, EnTete, Icone, Vide } from '@/ui'
 import { FormuleBloc, Texte } from '@/ui/Texte'
-import { Introuvable } from './FicheSujet'
-import { etapes, sujet } from './sujets.demo'
+import { AvecTexte } from './AvecTexte'
+import { etapes, type Sujet } from './sujets.demo'
 import { cleFeuille, evaluer, useTentative } from './tentatives'
 
-export function Resultat() {
-  const { id, tentative } = useParams()
-  const s = sujet(id)
+export const Resultat = () => <AvecTexte>{(s) => <Corrige key={s.id} s={s} />}</AvecTexte>
+function Corrige({ s }: { s: Sujet }) {
+  const { tentative } = useParams()
   const { donnees: t, erreur } = useTentative(tentative)
   const [echec, setEchec] = useState(false)
-  if (!s) return <Introuvable />
   const retour = { vers: '/examens', texte: 'Examens' }
   if (erreur !== undefined) return <><EnTete titre="Ta copie" retour={retour} /><Avis ton="erreur" icone="warning-circle">Cette copie n’a pas pu être lue sur ce téléphone.</Avis></>
   if (t === undefined) return <Chargement />

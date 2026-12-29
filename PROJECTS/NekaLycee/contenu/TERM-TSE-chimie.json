@@ -5700,5 +5700,295 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSE-chimie--s-alcools-vinaigre",
+   "titre": "De la fermentation au vinaigre",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La fermentation",
+     "enonce": "Au laboratoire, on fait fermenter 1,0 L d’un jus contenant 180 g de glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ (données fictives). On donne les masses molaires : glucose 180 g/mol ; éthanol 46 g/mol. Masse volumique de l’éthanol : 0,789 g/mL. Volume molaire des gaz dans les conditions de l’expérience : 24 L/mol.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la fermentation alcoolique.",
+       "corrige": [
+        "$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$.",
+        "On vérifie : 6 carbones, 12 hydrogènes et 6 oxygènes de chaque côté."
+       ]
+      },
+      {
+       "enonce": "La fermentation est totale. Calcule la masse et le volume d’éthanol formé, puis le volume de dioxyde de carbone dégagé.",
+       "corrige": [
+        "$n = \\dfrac{180}{180} = 1{,}0$ mol de glucose, donc 2,0 mol d’éthanol et 2,0 mol de dioxyde de carbone.",
+        "$m = 2{,}0 \\times 46 = 92$ g et $V = \\dfrac{92}{0{,}789} \\approx 117$ mL.",
+        "Volume de gaz : $2{,}0 \\times 24 = 48$ L."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Identifier des alcools isomères",
+     "enonce": "Trois flacons A, B et C contiennent des alcools de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ à chaîne linéaire ou ramifiée. A est linéaire et son oxydation ménagée par un excès de permanganate en milieu acide donne un acide carboxylique. B donne un produit qui réagit avec la 2,4-dinitrophénylhydrazine mais pas avec la liqueur de Fehling. C n’est pas oxydé de façon ménagée.",
+     "questions": [
+      {
+       "enonce": "Donne la formule semi-développée, le nom et la classe de A, B et C.",
+       "corrige": [
+        "A est un alcool primaire linéaire : butan-1-ol, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$.",
+        "B donne une cétone, c’est donc un alcool secondaire : butan-2-ol, $\\text{CH}_3\\text{CHOHCH}_2\\text{CH}_3$.",
+        "C n’est pas oxydé, c’est un alcool tertiaire : méthylpropan-2-ol, $(\\text{CH}_3)_3\\text{COH}$."
+       ]
+      },
+      {
+       "enonce": "Nomme le produit obtenu à partir de B et explique les deux tests.",
+       "corrige": [
+        "Le produit est la butanone, $\\text{CH}_3\\text{COCH}_2\\text{CH}_3$.",
+        "La 2,4-dinitrophénylhydrazine donne un précipité jaune orangé avec le groupe carbonyle, aldéhyde ou cétone.",
+        "La liqueur de Fehling ne réagit qu’avec les aldéhydes : le produit est donc une cétone."
+       ]
+      },
+      {
+       "enonce": "Écris l’équation de l’oxydation de l’éthanol en acide éthanoïque par les ions permanganate en milieu acide.",
+       "corrige": [
+        "Demi-équation de l’alcool : $\\text{C}_2\\text{H}_5\\text{OH} + \\text{H}_2\\text{O} \\rightarrow \\text{CH}_3\\text{COOH} + 4\\,\\text{H}^+ + 4\\,e^-$.",
+        "Demi-équation du permanganate : $\\text{MnO}_4^- + 8\\,\\text{H}^+ + 5\\,e^- \\rightarrow \\text{Mn}^{2+} + 4\\,\\text{H}_2\\text{O}$.",
+        "En multipliant par 5 et par 4 : $5\\,\\text{C}_2\\text{H}_5\\text{OH} + 4\\,\\text{MnO}_4^- + 12\\,\\text{H}^+ \\rightarrow 5\\,\\text{CH}_3\\text{COOH} + 4\\,\\text{Mn}^{2+} + 11\\,\\text{H}_2\\text{O}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : doser un vinaigre",
+     "enonce": "Un vinaigre fabriqué à Koutiala est dilué 10 fois. On dose 10,0 mL de la solution diluée par de la soude à 0,100 mol/L. L’équivalence est obtenue pour 11,4 mL de soude. On donne : pKa du couple acide éthanoïque / ion éthanoate 4,8 ; masse molaire de l’acide 60 g/mol ; zones de virage : hélianthine 3,1 à 4,4 ; bleu de bromothymol 6,0 à 7,6 ; phénolphtaléine 8,2 à 10,0. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation du dosage et explique comment préparer la solution diluée à partir de 10,0 mL de vinaigre.",
+       "corrige": [
+        "$\\text{CH}_3\\text{COOH} + \\text{OH}^- \\rightarrow \\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O}$.",
+        "On prélève 10,0 mL de vinaigre à la pipette jaugée, on les verse dans une fiole jaugée de 100 mL et on complète au trait avec de l’eau distillée, puis on homogénéise."
+       ]
+      },
+      {
+       "enonce": "Calcule la concentration de la solution diluée, celle du vinaigre et la masse d’acide par litre de vinaigre.",
+       "corrige": [
+        "À l’équivalence : $c_A V_A = c_B V_{BE}$, donc $c_A = \\dfrac{0{,}100 \\times 11{,}4}{10{,}0} = 0{,}114$ mol/L.",
+        "Vinaigre : $c = 10 \\times 0{,}114 = 1{,}14$ mol/L.",
+        "Masse par litre : $1{,}14 \\times 60 = 68{,}4$ g/L."
+       ]
+      },
+      {
+       "enonce": "Calcule le pH à l’équivalence.",
+       "corrige": [
+        "La solution contient des ions éthanoate à la concentration $c' = \\dfrac{0{,}100 \\times 11{,}4}{21{,}4} = 0{,}0533$ mol/L.",
+        "Base faible : $\\text{pH} = 7 + \\dfrac{1}{2}(\\text{pK}_a + \\log c') \\approx 8{,}8$."
+       ]
+      },
+      {
+       "enonce": "Quel indicateur choisir ? Que vaut le pH quand on a versé 5,7 mL de soude ?",
+       "corrige": [
+        "La phénolphtaléine convient : sa zone de virage contient 8,8.",
+        "5,7 mL est la moitié du volume d’équivalence : la moitié de l’acide est devenue ion éthanoate.",
+        "Les deux formes ont la même quantité, donc $\\text{pH} = \\text{pK}_a = 4{,}8$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-savon-amines",
+   "titre": "Le savon au beurre de karité et les amines",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Problème : fabriquer un savon",
+     "enonce": "Une coopérative de femmes de Sikasso fabrique du savon. On modélise le beurre de karité par un seul triglycéride, la stéarine $\\text{C}_{57}\\text{H}_{110}\\text{O}_6$, triester du glycérol et de l’acide stéarique $\\text{C}_{17}\\text{H}_{35}\\text{COOH}$. On traite 1,78 kg de stéarine par la soude. Masses molaires en g/mol : stéarine 890 ; soude 40 ; stéarate de sodium 306 ; glycérol 92. Modèle et données simplifiés.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la saponification. En quoi diffère-t-elle de l’hydrolyse du triester par l’eau ?",
+       "corrige": [
+        "$\\text{C}_{57}\\text{H}_{110}\\text{O}_6 + 3\\,\\text{NaOH} \\rightarrow 3\\,\\text{C}_{17}\\text{H}_{35}\\text{COONa} + \\text{C}_3\\text{H}_8\\text{O}_3$.",
+        "L’hydrolyse par l’eau est lente et limitée par l’estérification inverse. La saponification se fait avec les ions hydroxyde et elle est totale."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de soude juste nécessaire.",
+       "corrige": [
+        "$n = \\dfrac{1\\,780}{890} = 2{,}00$ mol de stéarine.",
+        "Il faut $3 \\times 2{,}00 = 6{,}00$ mol de soude, soit $6{,}00 \\times 40 = 240$ g."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse de savon obtenue avec un rendement de 90 %, et la masse de glycérol si la réaction est totale.",
+       "corrige": [
+        "Savon maximal : $6{,}00 \\times 306 = 1\\,836$ g.",
+        "Avec 90 % : $0{,}90 \\times 1\\,836 \\approx 1{,}65 \\times 10^3$ g.",
+        "Glycérol : $2{,}00 \\times 92 = 184$ g."
+       ]
+      },
+      {
+       "enonce": "Dans une eau dure, riche en ions calcium, ce savon mousse mal. Explique avec une équation et précise les parties hydrophile et hydrophobe de l’ion stéarate.",
+       "corrige": [
+        "$2\\,\\text{C}_{17}\\text{H}_{35}\\text{COO}^- + \\text{Ca}^{2+} \\rightarrow (\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$.",
+        "Le stéarate de calcium précipite : une partie du savon est perdue.",
+        "Le groupe $\\text{COO}^-$ est hydrophile. La longue chaîne $\\text{C}_{17}\\text{H}_{35}$ est hydrophobe et se lie aux graisses."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La méthanamine, une base faible",
+     "enonce": "On dispose d’une solution de méthanamine $\\text{CH}_3\\text{NH}_2$ à 0,10 mol/L. Le pKa du couple ion méthylammonium / méthanamine vaut 10,7. On donne la zone de virage du rouge de méthyle : 4,2 à 6,2.",
+     "questions": [
+      {
+       "enonce": "Quelle est la classe de cette amine ? Écris sa réaction avec l’eau.",
+       "corrige": [
+        "Un seul groupe carboné est lié à l’azote : amine primaire.",
+        "$\\text{CH}_3\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{NH}_3^+ + \\text{OH}^-$."
+       ]
+      },
+      {
+       "enonce": "Calcule le pH de la solution et vérifie que la formule employée est valable.",
+       "corrige": [
+        "Base faible : $\\text{pH} = 7 + \\dfrac{1}{2}(\\text{pK}_a + \\log c) = 7 + \\dfrac{1}{2}(10{,}7 - 1{,}0)$.",
+        "$\\text{pH} = 11{,}85$, soit environ 11,9.",
+        "Ce pH dépasse le pKa de plus d’une unité : la base est peu protonée, la formule convient."
+       ]
+      },
+      {
+       "enonce": "On dose 20,0 mL de cette solution par l’acide chlorhydrique à 0,10 mol/L. Trouve le volume à l’équivalence, le pH à ce point et justifie le choix du rouge de méthyle.",
+       "corrige": [
+        "$V_E = \\dfrac{0{,}10 \\times 20{,}0}{0{,}10} = 20{,}0$ mL.",
+        "À l’équivalence, l’ion méthylammonium est à 0,050 mol/L : $\\text{pH} = \\dfrac{1}{2}(\\text{pK}_a - \\log c') = 6{,}0$.",
+        "6,0 est dans la zone de virage du rouge de méthyle."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La méthanamine, un nucléophile",
+     "enonce": "On fait réagir 6,2 g de méthanamine (31 g/mol) avec un excès de chlorure d’éthanoyle, sans ajouter d’autre base : la méthanamine capte donc aussi les ions hydrogène libérés. La masse molaire de l’amide formé, la N-méthyléthanamide, est 73 g/mol.",
+     "questions": [
+      {
+       "enonce": "Écris l’équation de la réaction.",
+       "corrige": [
+        "$2\\,\\text{CH}_3\\text{NH}_2 + \\text{CH}_3\\text{COCl} \\rightarrow \\text{CH}_3\\text{CONHCH}_3 + \\text{CH}_3\\text{NH}_3^+ + \\text{Cl}^-$.",
+        "Une molécule d’amine attaque le carbone du chlorure d’acyle ; une autre capte l’ion hydrogène libéré."
+       ]
+      },
+      {
+       "enonce": "Calcule la masse maximale d’amide.",
+       "corrige": [
+        "$n = \\dfrac{6{,}2}{31} = 0{,}20$ mol d’amine.",
+        "Il faut 2 moles d’amine pour 1 mole d’amide : on obtient 0,10 mol.",
+        "$m = 0{,}10 \\times 73 = 7{,}3$ g."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-acides-amines-tampon-vitesse",
+   "titre": "Acides aminés, solution tampon et vitesse de réaction",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La glycine et l’alanine",
+     "enonce": "La glycine a pour formule $\\text{H}_2\\text{N-CH}_2\\text{-COOH}$ et l’alanine $\\text{H}_2\\text{N-CH(CH}_3)\\text{-COOH}$. Pour la glycine, les pKa valent 2,34 (groupe carboxyle) et 9,60 (groupe ammonium). Masses molaires : glycine 75 g/mol ; alanine 89 g/mol ; eau 18 g/mol.",
+     "questions": [
+      {
+       "enonce": "Laquelle de ces deux molécules est chirale ? Justifie.",
+       "corrige": [
+        "Dans l’alanine, le carbone alpha porte quatre groupes différents : H, un méthyle, le groupe amine et le groupe carboxyle. Elle est chirale.",
+        "Dans la glycine, ce carbone porte deux atomes H : elle ne l’est pas."
+       ]
+      },
+      {
+       "enonce": "Calcule le point isoélectrique de la glycine et donne sa forme dominante à pH 1, à ce point et à pH 12.",
+       "corrige": [
+        "$\\text{pHi} = \\dfrac{2{,}34 + 9{,}60}{2} = 5{,}97$.",
+        "À pH 1 : $\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COOH}$.",
+        "Au pHi : l’ion dipolaire $\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COO}^-$.",
+        "À pH 12 : $\\text{H}_2\\text{NCH}_2\\text{COO}^-$."
+       ]
+      },
+      {
+       "enonce": "On chauffe un mélange de glycine et d’alanine sans protéger aucun groupe. Quels dipeptides peut-on obtenir ? Calcule la masse molaire de Gly-Ala.",
+       "corrige": [
+        "Chaque acide aminé peut fournir le carboxyle ou le groupe amine.",
+        "On obtient quatre dipeptides : Gly-Gly, Ala-Ala, Gly-Ala et Ala-Gly.",
+        "$M = 75 + 89 - 18 = 146$ g/mol."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Une solution tampon",
+     "enonce": "On mélange 200 mL d’acide éthanoïque à 0,20 mol/L et 100 mL de soude à 0,20 mol/L. Le pKa du couple vaut 4,8.",
+     "questions": [
+      {
+       "enonce": "Détermine la composition et le pH du mélange.",
+       "corrige": [
+        "Au départ : $0{,}040$ mol d’acide et $0{,}020$ mol d’ions hydroxyde.",
+        "La réaction totale laisse $0{,}020$ mol d’acide et forme $0{,}020$ mol d’ions éthanoate.",
+        "$\\text{pH} = \\text{pK}_a + \\log\\dfrac{[\\text{A}^-]}{[\\text{AH}]} = 4{,}8$."
+       ]
+      },
+      {
+       "enonce": "On ajoute 0,0010 mol d’acide chlorhydrique, sans changement notable de volume. Calcule le nouveau pH.",
+       "corrige": [
+        "Les ions oxonium réagissent avec les ions éthanoate : il reste 0,019 mol d’ions éthanoate et on a 0,021 mol d’acide.",
+        "$\\text{pH} = 4{,}8 + \\log\\dfrac{0{,}019}{0{,}021} \\approx 4{,}76$."
+       ]
+      },
+      {
+       "enonce": "Compare avec le même ajout dans 300 mL d’eau pure et conclus.",
+       "corrige": [
+        "$[\\text{H}_3\\text{O}^+] = \\dfrac{0{,}0010}{0{,}300} \\approx 3{,}3 \\times 10^{-3}$ mol/L, soit $\\text{pH} = 2{,}48$.",
+        "Le pH de l’eau chute de 7 à 2,48, celui du tampon ne bouge presque pas."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : décomposition de l’eau oxygénée",
+     "enonce": "En présence d’ions fer III, l’eau oxygénée se décompose selon $2\\,\\text{H}_2\\text{O}_2 \\rightarrow 2\\,\\text{H}_2\\text{O} + \\text{O}_2$. On mesure $[\\text{H}_2\\text{O}_2]$ en mol/L : à 0 min, 0,080 ; à 10 min, 0,057 ; à 20 min, 0,040 ; à 40 min, 0,020. Le volume de solution est de 100 mL et le volume molaire des gaz 24 L/mol. Données fictives.",
+     "questions": [
+      {
+       "enonce": "Comment suivre la concentration par des prélèvements ? Quel est le rôle des ions fer III ?",
+       "corrige": [
+        "On prélève un échantillon, on le refroidit dans l’eau glacée pour bloquer la réaction, puis on le dose.",
+        "Les ions fer III sont un catalyseur : ils accélèrent la réaction sans figurer dans son équation."
+       ]
+      },
+      {
+       "enonce": "Calcule la vitesse moyenne de disparition entre 0 et 20 min et donne le temps de demi-réaction.",
+       "corrige": [
+        "$v_m = \\dfrac{0{,}080 - 0{,}040}{20} = 2{,}0 \\times 10^{-3}$ mol/(L.min).",
+        "La concentration est divisée par 2 à 20 min : le temps de demi-réaction vaut 20 min."
+       ]
+      },
+      {
+       "enonce": "Montre que les mesures sont compatibles avec une réaction d’ordre 1, puis calcule la constante et la vitesse de disparition à la date 0.",
+       "corrige": [
+        "De 0 à 20 min puis de 20 à 40 min, la concentration est divisée par 2 : le temps de demi-réaction ne dépend pas de la concentration de départ.",
+        "$k = \\dfrac{\\ln 2}{20} = 0{,}0347\\ \\text{min}^{-1}$.",
+        "On vérifie à 10 min : $0{,}080\\,e^{-0{,}347} \\approx 0{,}057$ mol/L.",
+        "$v(0) = k[\\text{H}_2\\text{O}_2]_0 \\approx 2{,}8 \\times 10^{-3}$ mol/(L.min)."
+       ]
+      },
+      {
+       "enonce": "Calcule le volume de dioxygène dégagé à la fin et la date à laquelle il reste 0,010 mol/L.",
+       "corrige": [
+        "$n(\\text{H}_2\\text{O}_2) = 0{,}080 \\times 0{,}100 = 8{,}0 \\times 10^{-3}$ mol, donc $4{,}0 \\times 10^{-3}$ mol de dioxygène.",
+        "$V = 4{,}0 \\times 10^{-3} \\times 24 = 0{,}096$ L, soit 96 mL.",
+        "0,010 est le huitième de 0,080 : il faut trois temps de demi-réaction, soit 60 min."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

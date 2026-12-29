@@ -1,20 +1,18 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate } from 'react-router-dom'
 import type { Tentative } from '@/store/db'
 import { Avis, Chargement, EnTete, Icone, Tiroir } from '@/ui'
 import { FormuleBloc, Texte } from '@/ui/Texte'
 import { ecoule, horloge, palier, restant } from './chrono'
-import { Introuvable } from './FicheSujet'
-import { etapes, sujet, type Sujet } from './sujets.demo'
+import { AvecTexte } from './AvecTexte'
+import { etapes, type Sujet } from './sujets.demo'
 import { aRepondu, cleFeuille, ecrireSecours, effacerSecours, enregistrer, rendre, reprendre, type Modifs } from './tentatives'
 
-export function Composer() {
-  const { id } = useParams()
-  const s = sujet(id)
+export const Composer = () => <AvecTexte>{(s) => <Copie key={s.id} s={s} />}</AvecTexte>
+function Copie({ s }: { s: Sujet }) {
   const [t, setT] = useState<Tentative | null | undefined>()
   const [erreur, setErreur] = useState(false)
-  useEffect(() => { let vif = true; if (s) reprendre(s.id).then((x) => { if (vif) setT(x ?? null) }, () => { if (vif) setErreur(true) }); return () => { vif = false } }, [s])
-  if (!s) return <Introuvable />
+  useEffect(() => { let vif = true; reprendre(s.id).then((x) => { if (vif) setT(x ?? null) }, () => { if (vif) setErreur(true) }); return () => { vif = false } }, [s])
   if (erreur) return <><EnTete titre={s.titre} retour={{ vers: `/examens/${s.id}`, texte: 'Quitter' }} /><Avis ton="erreur" icone="warning-circle">Ta copie n’a pas pu être lue sur ce téléphone. Recharge la page pour réessayer.</Avis></>
   if (t === undefined) return <Chargement />
   if (t === null) return <Navigate to={`/examens/${s.id}`} replace />

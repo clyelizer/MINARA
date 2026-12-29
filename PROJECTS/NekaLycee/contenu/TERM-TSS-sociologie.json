@@ -11508,5 +11508,339 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSS-sociologie--s-mariage-alliance",
+   "titre": "Le mariage : une union et une alliance",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Notions",
+     "enonce": "Réponds avec précision.",
+     "questions": [
+      {
+       "enonce": "Définis le mariage et cite trois de ses fonctions.",
+       "corrige": [
+        "Union reconnue par la société, la coutume, la religion ou la loi, qui établit des droits et des devoirs entre les époux et envers leurs enfants.",
+        "Fonctions : alliance entre familles, place reconnue aux enfants (filiation), organisation du travail et des biens."
+       ]
+      },
+      {
+       "enonce": "Distingue endogamie, exogamie et homogamie.",
+       "corrige": [
+        "Endogamie : se marier à l’intérieur d’un groupe. Exogamie : obligation de se marier hors d’un groupe.",
+        "Homogamie : tendance, sans règle écrite, à épouser une personne proche par le milieu, les études, le lieu de vie ou la religion."
+       ]
+      },
+      {
+       "enonce": "Quelle différence y a-t-il entre mariage arrangé et mariage forcé ?",
+       "corrige": [
+        "Dans un mariage arrangé, des proches proposent un conjoint que les intéressés peuvent accepter ou refuser.",
+        "Le mariage forcé est imposé sans libre accord : si le refus est impossible, ce n’est plus un arrangement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Lire une enquête",
+     "enonce": "Données fictives. Une enquête porte sur 150 couples : dans 105, les conjoints ont le même niveau d’études ; 96 ont un acte de mariage. Dans le même lieu, sur 120 hommes mariés, 90 ont une épouse, 24 en ont deux et 6 en ont trois.",
+     "questions": [
+      {
+       "enonce": "Calcule la part des couples de même niveau d’études et nomme le phénomène.",
+       "corrige": [
+        "$105 \\div 150 \\times 100 = 70$ %.",
+        "C’est un indice d’homogamie."
+       ]
+      },
+      {
+       "enonce": "Calcule la part des couples qui ont un acte de mariage. Que ne peut-on pas conclure sur les autres ?",
+       "corrige": [
+        "$96 \\div 150 \\times 100 = 64$ %.",
+        "On ne peut pas dire que les autres ne sont mariés selon aucune forme : l’union peut être coutumière ou religieuse."
+       ]
+      },
+      {
+       "enonce": "Calcule la part des hommes polygynes, puis, parmi les épouses de ces hommes, la part des femmes qui ont au moins une coépouse.",
+       "corrige": [
+        "Hommes polygynes : $24 + 6 = 30$, soit $30 \\div 120 = 25$ %.",
+        "Femmes mariées : $90 + 24 \\times 2 + 6 \\times 3 = 156$.",
+        "Femmes avec coépouse : $48 + 18 = 66$, soit $66 \\div 156 \\times 100 \\approx 42{,}3$ %."
+       ]
+      },
+      {
+       "enonce": "Pourquoi les deux dernières parts sont-elles différentes ?",
+       "corrige": [
+        "Elles ne comptent pas la même population : un homme polygyne a plusieurs épouses.",
+        "Avant de comparer deux chiffres, il faut savoir qui est compté."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Analyser un récit",
+     "enonce": "Texte écrit pour l’exercice. « Kadi et Oumar travaillent dans la même coopérative. Ils se sont choisis. Les familles se sont rencontrées, la dot a été discutée, puis il y a eu une cérémonie religieuse. Ils habitent une maison louée et comptent aller à la mairie. Il a fallu à Oumar 18 mois pour réunir 540 000 F. »",
+     "questions": [
+      {
+       "enonce": "Calcule l’épargne mensuelle moyenne d’Oumar.",
+       "corrige": [
+        "$540\\,000 \\div 18 = 30\\,000$ F par mois."
+       ]
+      },
+      {
+       "enonce": "Repère dans le récit le choix, l’alliance, la forme de célébration et la résidence.",
+       "corrige": [
+        "Choix : les intéressés, avec une proximité de lieu de travail.",
+        "Alliance : les familles se rencontrent et discutent la dot.",
+        "Forme : religieuse ; la forme civile est prévue. Résidence : un nouveau logement, donc néolocale."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Le mariage est-il seulement l’affaire de deux personnes ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : le mariage, choix de deux personnes, n’engage-t-il pas aussi les familles et la société ?",
+        "I. Une union entre deux personnes : consentement, lien affectif, soutien.",
+        "II. Une alliance entre familles : dot, cérémonies, entraide, filiation.",
+        "III. Une institution encadrée : coutume, religion, loi, état civil."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Lorsqu’un mariage se prépare, les tantes, les oncles, les témoins et parfois la mairie s’en mêlent.",
+        "Le mariage est une union reconnue qui crée des droits et des devoirs. Est-il seulement l’affaire de deux personnes ?",
+        "Nous verrons qu’il repose sur deux personnes, qu’il allie des familles et que la société l’encadre."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Le mariage lie aussi deux familles. Les rencontres, la remise de la dot et les cérémonies créent des obligations qui dépassent les époux. Imaginons que, après les noces, les deux familles s’entraident lors d’une maladie : des personnes auparavant séparées ont désormais des devoirs les unes envers les autres. C’est la fonction d’alliance. La dot la marque, sans être le prix d’une personne."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Le mariage demande le consentement de deux personnes, mais il allie des familles et reçoit sa reconnaissance de la société.",
+        "Il n’est donc pas seulement leur affaire, même si rien ne doit se faire sans leur libre accord."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSS-sociologie--s-chomage-mesure",
+   "titre": "Le chômage : mesurer et comprendre",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Classer et calculer",
+     "enonce": "Données fictives. Dans une commune, 2 000 personnes sont en âge de travailler : 1 140 ont un emploi, 60 sont chômeuses et les autres ne sont ni en emploi ni au chômage.",
+     "questions": [
+      {
+       "enonce": "Quelles sont les trois conditions pour être compté comme chômeur au sens du BIT dans l’enquête de l’INSTAT ?",
+       "corrige": [
+        "Être sans emploi pendant la semaine de référence.",
+        "Avoir cherché un emploi dans les 30 derniers jours.",
+        "Être disponible pour commencer dans les deux semaines. Les trois conditions vont ensemble."
+       ]
+      },
+      {
+       "enonce": "Cette semaine, Sali a vendu des beignets pendant deux heures pour gagner de l’argent et cherche un autre poste. Est-elle en emploi, au chômage ou hors de la population active ? Justifie.",
+       "corrige": [
+        "Elle a exercé au moins une heure une activité contre un revenu : elle est comptée en emploi."
+       ]
+      },
+      {
+       "enonce": "Calcule la population active et le taux de chômage.",
+       "corrige": [
+        "Population active : $1\\,140 + 60 = 1\\,200$.",
+        "Taux de chômage : $60 \\div 1\\,200 \\times 100 = 5$ %."
+       ]
+      },
+      {
+       "enonce": "Calcule le taux d’emploi. Pourquoi ne vaut-il pas 95 % ?",
+       "corrige": [
+        "$1\\,140 \\div 2\\,000 \\times 100 = 57$ %.",
+        "Le taux de chômage porte sur la population active seulement ; 800 personnes en âge de travailler sont hors de cette population."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Lire les résultats du Mali",
+     "enonce": "Bulletin 2024 de l’INSTAT, enquête de 2022 : chômage 2,4 % ; chômage des 15 à 35 ans 3,6 % ; taux d’emploi des hommes 76,0 % ; des femmes 40,0 % ; emploi informel 95,5 %. Chômage selon l’instruction : aucune scolarité 1,08 % ; primaire 2,0 % ; secondaire ou plus 12,4 %.",
+     "questions": [
+      {
+       "enonce": "Calcule l’écart d’emploi entre hommes et femmes et interprète-le.",
+       "corrige": [
+        "$76{,}0 - 40{,}0 = 36$ points.",
+        "Cela ne veut pas dire que les femmes ne font rien : le travail domestique n’est pas compté comme emploi."
+       ]
+      },
+      {
+       "enonce": "Compare le chômage des personnes du secondaire ou plus à celui du primaire.",
+       "corrige": [
+        "$12{,}4 \\div 2{,}0 = 6{,}2$ : le taux est plus de six fois plus élevé."
+       ]
+      },
+      {
+       "enonce": "Propose deux explications possibles de cet écart, avec la prudence nécessaire.",
+       "corrige": [
+        "Des diplômés peuvent attendre un emploi qui correspond à leur formation.",
+        "Des personnes non scolarisées ne peuvent souvent pas rester sans activité. Ces explications restent à vérifier par des enquêtes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « Un faible taux de chômage signifie-t-il que chacun a un bon travail ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : que mesure le taux de chômage, et que laisse-t-il de côté ?",
+        "I. Ce qu’il mesure : une définition précise et comparable.",
+        "II. Ce qu’il ignore : sous-emploi, informel, découragement, faibles revenus.",
+        "III. Comment compléter : taux d’emploi, sous-emploi, main-d’œuvre potentielle, revenus."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Avec 2,4 % de chômage en 2022 selon l’INSTAT, le Mali paraît compter très peu de chômeurs.",
+        "Le chômeur, au sens du BIT, est sans emploi, en recherche et disponible. Un taux faible signifie-t-il que chacun a un bon travail ?",
+        "Nous verrons ce que ce taux mesure, ce qu’il ignore, puis comment le compléter."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "Un taux faible peut cacher des emplois fragiles. Dans un pays où l’aide aux chômeurs est très limitée, rester sans aucune activité est difficile. Beaucoup prennent un petit travail : vendre, porter, aider au champ. Dès lors, ils sont comptés en emploi. Or, selon le même bulletin, 95,5 % des emplois sont informels, c’est-à-dire peu ou pas protégés. Avoir un emploi au sens statistique n’est donc pas avoir un revenu sûr."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "Le taux de chômage mesure bien une situation précise, mais il ne dit rien de la qualité des emplois.",
+        "Un faible taux ne prouve donc pas que chacun a un bon travail : il faut le lire avec d’autres indicateurs."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSS-sociologie--s-enquete-socialisation",
+   "titre": "Enquêter sur la socialisation",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Préparer l’enquête",
+     "enonce": "Données fictives. Un lycée compte 1 200 élèves, dont 660 filles et 540 garçons. On veut savoir si les filles aident plus souvent que les garçons aux tâches de la maison. On interroge 120 élèves par quotas selon le sexe.",
+     "questions": [
+      {
+       "enonce": "Formule une hypothèse et indique la population étudiée.",
+       "corrige": [
+        "Hypothèse : les filles aident plus souvent que les garçons aux tâches de la maison.",
+        "Population : les élèves de ce lycée."
+       ]
+      },
+      {
+       "enonce": "Combien de filles et de garçons faut-il interroger ?",
+       "corrige": [
+        "Part des filles : $660 \\div 1\\,200 = 0{,}55$.",
+        "Filles : $0{,}55 \\times 120 = 66$. Garçons : $120 - 66 = 54$."
+       ]
+      },
+      {
+       "enonce": "Corrige la question : « Les filles travaillent plus à la maison, n’est-ce pas ? »",
+       "corrige": [
+        "Elle suggère la réponse.",
+        "Proposition : « Combien de jours, au cours des sept derniers jours, as-tu aidé à une tâche de la maison ? »"
+       ]
+      },
+      {
+       "enonce": "Quel type de variable est le sexe ? Et le nombre de jours d’aide ?",
+       "corrige": [
+        "Sexe : variable qualitative.",
+        "Nombre de jours : variable quantitative discrète."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Interpréter",
+     "enonce": "Résultats fictifs : 48 filles sur 66 et 27 garçons sur 54 déclarent avoir aidé au moins cinq jours sur sept.",
+     "questions": [
+      {
+       "enonce": "Calcule les deux fréquences et l’écart.",
+       "corrige": [
+        "Filles : $48 \\div 66 \\times 100 \\approx 72{,}7$ %.",
+        "Garçons : $27 \\div 54 \\times 100 = 50$ %.",
+        "Écart : environ 22,7 points."
+       ]
+      },
+      {
+       "enonce": "L’hypothèse est-elle confirmée ? Cite une limite.",
+       "corrige": [
+        "Elle va dans le sens de l’hypothèse dans cet échantillon.",
+        "Limite : ce sont des déclarations d’élèves d’un seul lycée ; certains peuvent embellir leurs réponses."
+       ]
+      },
+      {
+       "enonce": "Quelle notion de sociologie permet d’interpréter ce résultat ?",
+       "corrige": [
+        "La socialisation différenciée : on ne demande pas les mêmes tâches selon le sexe.",
+        "La différence ne peut pas être présentée comme une qualité de naissance."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Composition",
+     "enonce": "Sujet : « La famille est-elle le seul agent qui forme les manières d’agir d’un jeune ? »",
+     "questions": [
+      {
+       "enonce": "Formule la problématique et propose un plan.",
+       "corrige": [
+        "Problématique : la famille, première à socialiser, garde-t-elle seule ce rôle quand le jeune grandit ?",
+        "I. La socialisation primaire donne les bases dans la famille.",
+        "II. D’autres agents agissent : école, pairs, lieux d’instruction religieuse, médias, travail.",
+        "III. La personne trie et adapte sa conduite, parfois entre des attentes opposées."
+       ]
+      },
+      {
+       "enonce": "Rédige l’introduction.",
+       "corrige": [
+        "Un enfant apprend d’abord chez lui à saluer et à partager un plat.",
+        "La socialisation est l’apprentissage des valeurs, des normes et des rôles. La famille en est-elle le seul agent ?",
+        "Nous verrons son rôle premier, l’action des autres agents, puis la part de la personne."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe de la deuxième partie.",
+       "corrige": [
+        "La famille n’agit pas seule. À l’école, l’enfant découvre d’autres règles et d’autres adultes ; avec ses pairs, il apprend les règles d’un jeu et le désir d’être accepté. Il peut ainsi entendre à la maison qu’il faut parler peu devant les aînés, et en classe qu’il faut prendre la parole. Il apprend alors à adapter sa conduite au lieu."
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "La famille pose des bases profondes, mais l’école, les pairs, les médias et le travail ajoutent et modifient.",
+        "Elle n’est donc pas le seul agent, et le jeune n’est pas un récipient vide : il choisit, discute et parfois refuse."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -4494,5 +4494,379 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TLL-mathematiques--s-sujet-1",
+   "titre": "Lectures, placements et boîte sans couvercle",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Les livres lus",
+     "enonce": "Données fictives. On a demandé à 20 élèves combien de livres ils ont lus pendant le trimestre. Résultats : 0 livre pour 3 élèves ; 1 livre pour 5 ; 2 livres pour 6 ; 3 livres pour 4 ; 4 livres pour 2.",
+     "questions": [
+      {
+       "enonce": "Donne la population, le caractère étudié, son type et le mode.",
+       "corrige": [
+        "La population est l’ensemble des 20 élèves.",
+        "Le caractère est le nombre de livres lus : il est quantitatif discret.",
+        "Le mode est 2, car il a le plus grand effectif."
+       ]
+      },
+      {
+       "enonce": "Calcule la moyenne et la médiane.",
+       "corrige": [
+        "$\\bar{x} = \\dfrac{0 + 5 + 12 + 12 + 8}{20} = \\dfrac{37}{20} = 1{,}85$ livre.",
+        "Effectifs cumulés : 3, 8, 14, 18, 20. La 10e et la 11e valeur sont égales à 2.",
+        "La médiane est 2."
+       ]
+      },
+      {
+       "enonce": "Détermine les quartiles.",
+       "corrige": [
+        "$\\dfrac{20}{4} = 5$ : la 5e valeur est 1, donc $Q_1 = 1$.",
+        "$\\dfrac{3 \\times 20}{4} = 15$ : la 15e valeur est 3, donc $Q_3 = 3$."
+       ]
+      },
+      {
+       "enonce": "Calcule l’écart-type.",
+       "corrige": [
+        "La somme des $n_i x_i^2$ vaut $5 + 24 + 36 + 32 = 97$.",
+        "$V = \\dfrac{97}{20} - 1{,}85^2 = 4{,}85 - 3{,}4225 = 1{,}4275$.",
+        "$\\sigma = \\sqrt{V} \\approx 1{,}19$ livre."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Deux placements",
+     "enonce": "Données fictives. Fanta place 100 000 F à 6 % par an à intérêts simples. Moussa place 100 000 F à 5 % par an à intérêts composés. On note $s_n$ et $c_n$ leurs capitaux après $n$ années.",
+     "questions": [
+      {
+       "enonce": "Exprime $s_n$ et $c_n$ en fonction de $n$.",
+       "corrige": [
+        "Fanta gagne $6\\,000$ F chaque année : $s_n = 100\\,000 + 6\\,000\\,n$, suite arithmétique.",
+        "Le capital de Moussa est multiplié par $1{,}05$ : $c_n = 100\\,000 \\times 1{,}05^n$, suite géométrique."
+       ]
+      },
+      {
+       "enonce": "Qui a le plus d’argent après 5 ans ?",
+       "corrige": [
+        "$s_5 = 130\\,000$ F.",
+        "$c_5 = 100\\,000 \\times 1{,}05^5 \\approx 127\\,628$ F.",
+        "Fanta a le plus d’argent."
+       ]
+      },
+      {
+       "enonce": "À partir de quelle année Moussa dépasse-t-il Fanta ? Fais des essais.",
+       "corrige": [
+        "$c_8 \\approx 147\\,746$ F et $s_8 = 148\\,000$ F : Fanta est encore devant.",
+        "$c_9 \\approx 155\\,133$ F et $s_9 = 154\\,000$ F : Moussa passe devant.",
+        "Ensuite, Moussa gagne plus de 6 000 F par an : il reste devant. C’est donc à partir de la 9e année."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : la plus grande boîte",
+     "enonce": "Dans un carton carré de 30 cm de côté, on découpe à chaque coin un petit carré de côté $x$ cm, puis on relève les bords pour former une boîte sans couvercle.",
+     "questions": [
+      {
+       "enonce": "Justifie que $x$ est entre 0 et 15 et que le volume en cm³ est $V(x) = x(30 - 2x)^2$.",
+       "corrige": [
+        "On retire $x$ de chaque côté : la base mesure $30 - 2x$, qui doit être positif, donc $0 \\le x \\le 15$.",
+        "La hauteur est $x$ et la base est un carré : $V(x) = x(30-2x)^2$."
+       ]
+      },
+      {
+       "enonce": "Calcule $V(2)$ et $V(10)$.",
+       "corrige": [
+        "$V(2) = 2 \\times 26^2 = 1\\,352$ cm³.",
+        "$V(10) = 10 \\times 10^2 = 1\\,000$ cm³."
+       ]
+      },
+      {
+       "enonce": "Calcule $V'(x)$ et factorise-le.",
+       "corrige": [
+        "C’est un produit, avec $\\left((30-2x)^2\\right)' = -4(30-2x)$.",
+        "$V'(x) = (30-2x)^2 - 4x(30-2x) = (30-2x)(30-6x)$."
+       ]
+      },
+      {
+       "enonce": "Étudie les variations de $V$.",
+       "corrige": [
+        "Sur $]0 ; 15[$, $30 - 2x > 0$ : $V'$ a le signe de $30 - 6x$.",
+        "$V$ croît sur $[0 ; 5]$ puis décroît sur $[5 ; 15]$."
+       ]
+      },
+      {
+       "enonce": "Quelle découpe donne le plus grand volume ? Calcule-le.",
+       "corrige": [
+        "Il faut découper des carrés de 5 cm.",
+        "$V(5) = 5 \\times 20^2 = 2\\,000$ cm³, soit 2 litres."
+       ]
+      }
+     ],
+     "formule": "V(x) = x(30 - 2x)^2"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-mathematiques--s-sujet-2",
+   "titre": "Un village qui grandit, des limites et une fraction",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "La population d’un village",
+     "enonce": "Données fictives. Un village compte 4 000 habitants. On suppose que sa population augmente de 3 % par an. On note $u_n$ le nombre d’habitants après $n$ années.",
+     "questions": [
+      {
+       "enonce": "Quelle est la nature de la suite ? Exprime $u_n$.",
+       "corrige": [
+        "Augmenter de 3 %, c’est multiplier par $1{,}03$.",
+        "La suite est géométrique : $u_n = 4\\,000 \\times 1{,}03^n$."
+       ]
+      },
+      {
+       "enonce": "Estime la population après 3 ans.",
+       "corrige": [
+        "$u_3 = 4\\,000 \\times 1{,}03^3 \\approx 4\\,371$ habitants."
+       ]
+      },
+      {
+       "enonce": "Après combien d’années dépasse-t-elle 5 000 habitants ? Fais des essais.",
+       "corrige": [
+        "$u_7 \\approx 4\\,919 < 5\\,000$.",
+        "$u_8 \\approx 5\\,067 > 5\\,000$.",
+        "Il faut 8 ans."
+       ]
+      },
+      {
+       "enonce": "Un autre modèle ajoute 150 habitants par an. Que donne-t-il après 8 ans ? Compare.",
+       "corrige": [
+        "$v_8 = 4\\,000 + 8 \\times 150 = 5\\,200$.",
+        "Il donne 133 habitants de plus que le premier modèle à cette date."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Des arbres plantés",
+     "enonce": "Données fictives. Un club plante 20 arbres la première semaine, puis chaque semaine 5 arbres de plus que la précédente.",
+     "questions": [
+      {
+       "enonce": "Combien d’arbres plante-t-il la 10e semaine ?",
+       "corrige": [
+        "La suite est arithmétique de raison 5 : $w_{10} = 20 + 9 \\times 5 = 65$."
+       ]
+      },
+      {
+       "enonce": "Combien d’arbres a-t-il plantés en 10 semaines ?",
+       "corrige": [
+        "$S = 10 \\times \\dfrac{20 + 65}{2} = 425$ arbres."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Trois limites",
+     "enonce": "Calcule les limites suivantes.",
+     "questions": [
+      {
+       "enonce": "$\\displaystyle\\lim_{x \\to +\\infty} (-x^3 + 2x)$",
+       "corrige": [
+        "La limite d’un polynôme à l’infini est celle de son terme de plus haut degré, $-x^3$.",
+        "La limite est $-\\infty$."
+       ]
+      },
+      {
+       "enonce": "$\\displaystyle\\lim_{x \\to +\\infty} \\dfrac{4x^2 - 1}{2x^2 + x}$",
+       "corrige": [
+        "On garde les termes de plus haut degré : $\\dfrac{4x^2}{2x^2} = 2$.",
+        "La limite est 2."
+       ]
+      },
+      {
+       "enonce": "$\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$",
+       "corrige": [
+        "C’est une forme zéro sur zéro. On factorise : $x^2 - 9 = (x-3)(x+3)$.",
+        "Pour $x \\ne 3$, le quotient vaut $x + 3$, donc la limite est 6."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : étude d’une fonction",
+     "enonce": "La fonction $f$ est définie sur $]1 ; +\\infty[$ par la formule ci-dessous.",
+     "questions": [
+      {
+       "enonce": "Calcule la limite de $f$ en 1 et interprète-la.",
+       "corrige": [
+        "Quand $x \\to 1$ avec $x > 1$, $2x+3 \\to 5$ et $x - 1 \\to 0$ en restant positif.",
+        "$f(x) \\to +\\infty$ : la droite $x = 1$ est asymptote verticale."
+       ]
+      },
+      {
+       "enonce": "Calcule la limite de $f$ en $+\\infty$ et interprète-la.",
+       "corrige": [
+        "La limite est celle de $\\dfrac{2x}{x}$, soit 2.",
+        "La droite $y = 2$ est asymptote horizontale."
+       ]
+      },
+      {
+       "enonce": "Calcule $f'(x)$ et donne les variations de $f$.",
+       "corrige": [
+        "$f'(x) = \\dfrac{2(x-1) - (2x+3)}{(x-1)^2} = \\dfrac{-5}{(x-1)^2}$.",
+        "$f'(x) < 0$ : $f$ est décroissante sur $]1 ; +\\infty[$."
+       ]
+      },
+      {
+       "enonce": "Écris la tangente à la courbe au point d’abscisse 2.",
+       "corrige": [
+        "$f(2) = 7$ et $f'(2) = -5$.",
+        "$y = -5(x - 2) + 7$, soit $y = -5x + 17$."
+       ]
+      },
+      {
+       "enonce": "Résous $f(x) = 3$.",
+       "corrige": [
+        "$2x + 3 = 3(x - 1)$ donne $x = 6$.",
+        "$6$ est bien dans $]1 ; +\\infty[$."
+       ]
+      }
+     ],
+     "formule": "f(x) = \\dfrac{2x + 3}{x - 1}"
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-mathematiques--s-sujet-3",
+   "titre": "Trajets, dérivées et enclos rectangulaire",
+   "type": "Sujet d’entraînement",
+   "exercices": [
+    {
+     "titre": "Le temps de trajet",
+     "enonce": "Données fictives. On a noté le temps de trajet, en minutes, de 40 élèves jusqu’au lycée. Effectifs par classe : $[0 ; 10[$ : 6 ; $[10 ; 20[$ : 14 ; $[20 ; 30[$ : 12 ; $[30 ; 40[$ : 8.",
+     "questions": [
+      {
+       "enonce": "Calcule la fréquence de la classe $[10 ; 20[$ et son angle dans un diagramme circulaire.",
+       "corrige": [
+        "$f = \\dfrac{14}{40} = 0{,}35$, soit 35 %.",
+        "Angle : $0{,}35 \\times 360 = 126$ degrés."
+       ]
+      },
+      {
+       "enonce": "Estime la moyenne avec les centres des classes.",
+       "corrige": [
+        "Les centres sont 5, 15, 25 et 35.",
+        "$\\bar{x} = \\dfrac{30 + 210 + 300 + 280}{40} = \\dfrac{820}{40} = 20{,}5$ minutes."
+       ]
+      },
+      {
+       "enonce": "Estime la médiane.",
+       "corrige": [
+        "Le rang à atteindre est 20. Les effectifs cumulés sont 6, 20, 32, 40.",
+        "Le cumul atteint 20 à la fin de la classe $[10 ; 20[$ : la médiane est 20 minutes."
+       ]
+      },
+      {
+       "enonce": "Calcule l’écart-type.",
+       "corrige": [
+        "La somme des $n_i x_i^2$ vaut $150 + 3\\,150 + 7\\,500 + 9\\,800 = 20\\,600$.",
+        "$V = \\dfrac{20\\,600}{40} - 20{,}5^2 = 515 - 420{,}25 = 94{,}75$.",
+        "$\\sigma \\approx 9{,}73$ minutes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "La valeur d’un téléphone",
+     "enonce": "Données fictives. Un téléphone acheté 150 000 F perd 20 % de sa valeur chaque année.",
+     "questions": [
+      {
+       "enonce": "Quelle est sa valeur après 3 ans ?",
+       "corrige": [
+        "Perdre 20 %, c’est multiplier par $0{,}8$.",
+        "$u_3 = 150\\,000 \\times 0{,}8^3 = 76\\,800$ F."
+       ]
+      },
+      {
+       "enonce": "Après combien d’années vaut-il moins de 50 000 F ?",
+       "corrige": [
+        "$u_4 = 61\\,440$ F et $u_5 = 49\\,152$ F.",
+        "Il faut 5 ans."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Calculs de dérivées et de limite",
+     "enonce": "Réponds aux trois questions.",
+     "questions": [
+      {
+       "enonce": "Dérive $g(x) = (3x - 2)^4$.",
+       "corrige": [
+        "On utilise $(u^n)' = n\\,u'\\,u^{n-1}$ avec $u = 3x - 2$.",
+        "$g'(x) = 4 \\times 3 \\times (3x-2)^3 = 12(3x-2)^3$."
+       ]
+      },
+      {
+       "enonce": "Dérive $h(x) = \\sqrt{2x + 5}$ pour $x > -\\dfrac52$.",
+       "corrige": [
+        "$(\\sqrt{u})' = \\dfrac{u'}{2\\sqrt{u}}$ avec $u' = 2$.",
+        "$h'(x) = \\dfrac{1}{\\sqrt{2x+5}}$."
+       ]
+      },
+      {
+       "enonce": "Calcule $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^2 - 5x + 6}{x - 2}$.",
+       "corrige": [
+        "$x^2 - 5x + 6 = (x-2)(x-3)$.",
+        "Pour $x \\ne 2$, le quotient vaut $x - 3$ : la limite est $-1$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème : un enclos contre un mur",
+     "enonce": "Données fictives. Un éleveur dispose de 40 m de grillage pour faire un enclos rectangulaire contre un mur. Le côté du mur ne demande pas de grillage. On note $x$ la longueur, en mètres, de chacun des deux côtés perpendiculaires au mur.",
+     "questions": [
+      {
+       "enonce": "Exprime l’aire $A(x)$ et donne les valeurs possibles de $x$.",
+       "corrige": [
+        "Le côté parallèle au mur mesure $40 - 2x$.",
+        "$A(x) = x(40 - 2x) = 40x - 2x^2$, avec $0 \\le x \\le 20$."
+       ]
+      },
+      {
+       "enonce": "Calcule $A'(x)$ et dresse les variations de $A$.",
+       "corrige": [
+        "$A'(x) = 40 - 4x$, positif avant 10 et négatif après.",
+        "$A$ croît sur $[0 ; 10]$ et décroît sur $[10 ; 20]$."
+       ]
+      },
+      {
+       "enonce": "Quelles dimensions donnent la plus grande aire ?",
+       "corrige": [
+        "Le maximum est en $x = 10$ : les côtés mesurent 10 m et le côté parallèle au mur 20 m.",
+        "L’aire maximale est $A(10) = 200$ m²."
+       ]
+      },
+      {
+       "enonce": "Pour quelles valeurs de $x$ l’aire est-elle de 150 m² ?",
+       "corrige": [
+        "$40x - 2x^2 = 150 \\iff x^2 - 20x + 75 = 0$.",
+        "$\\Delta = 400 - 300 = 100$ : $x = 5$ ou $x = 15$."
+       ]
+      },
+      {
+       "enonce": "Écris la tangente à la courbe de $A$ au point d’abscisse 5.",
+       "corrige": [
+        "$A(5) = 150$ et $A'(5) = 20$.",
+        "$y = 20(x - 5) + 150$, soit $y = 20x + 50$."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

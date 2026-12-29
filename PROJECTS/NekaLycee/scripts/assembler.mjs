@@ -21,6 +21,7 @@ const REPRISES = [
   [/--f-(mali-|methodes-geographie|afrique-ouest)/, 'TERM-TSS-geographie', ['10E-COM-histoire-geographie', '11E-L-histoire-geographie', '11E-SES-histoire-geographie', '11E-S-histoire-geographie']],
   [/^TERM-TLL-francais-/, 'TERM-TLL-francais', ['TERM-TSS-francais']],
   [/^11E-L-philosophie/, '11E-L-philosophie', ['11E-SES-philosophie']],
+  [/^TERM-TSS-education/, 'TERM-TSS-education-civique-et-morale', ['TERM-TLL-education-civique-et-morale', 'TERM-TAL-education-civique-et-morale']],
 ]
 const titres = new Map(ref.matieres.flatMap((m) => m.modules.flatMap((x) => x.chapitres.map((c) => [c.id, c.titre]))))
 const recus = new Map()
@@ -37,13 +38,20 @@ for (const [filtre, de, vers] of REPRISES) for (const v of vers) {
   const general = (x) => { const { chapitre, ...r } = x; return { ...r, groupe: titres.get(chapitre) ?? r.groupe } }
   recus.set(v, [...(recus.get(v) ?? []), ...l.map((x) => ({ ...x, fiches: x.fiches.map(general), quiz: x.quiz.map(general) })).map((x) => JSON.parse(JSON.stringify(x).replaceAll(`${de}--`, `${v}--`)))])
 }
+// Sujets : <lots>/sujets/<matière>.json. Repris seulement là où tous les cours de la matière sont repris aussi.
+const SUJETS_REPRIS = { 'TERM-TLL-philosophie': ['TERM-TAL-philosophie'], 'TERM-TLL-francais': ['TERM-TAL-francais', 'TERM-TSS-francais'], 'TERM-TSE-physique': ['TERM-TSEXP-physique-chimie'], 'TERM-TSE-chimie': ['TERM-TSEXP-physique-chimie'], 'TERM-TLL-mathematiques': ['TERM-TSS-mathematiques', 'TERM-TAL-mathematiques'], 'TERM-TSECO-anglais': ['TERM-TSE-langue-vivante-1', 'TERM-TSEXP-langue-vivante-1', 'TERM-TSS-langue-vivante-1', 'TERM-TLL-anglais', 'TERM-TAL-langue-vivante-1'], 'TERM-TSS-histoire': ['TERM-TLL-histoire-geographie', 'TERM-TAL-histoire-geographie'], 'TERM-TSS-geographie': ['TERM-TSECO-geographie', 'TERM-TLL-histoire-geographie', 'TERM-TAL-histoire-geographie'], '11E-L-philosophie': ['11E-SES-philosophie'] }
+const sujetsDe = new Map()
+for (const f of existsSync(`${lots}/sujets`) ? readdirSync(`${lots}/sujets`).sort() : []) {
+  const { matiere, sujets } = lire(`${lots}/sujets/${f}`)
+  for (const v of [matiere, ...(SUJETS_REPRIS[matiere] ?? [])]) sujetsDe.set(v, [...(sujetsDe.get(v) ?? []), ...sujets.map((s) => ({ ...s, id: s.id.replace(`${matiere}--s-`, v === matiere ? `${v}--s-` : `${v}--s-${matiere.split('-').pop()}-`) }))])
+}
 mkdirSync('recherche/sources-des-cours', { recursive: true })
 for (const [id, l] of recus) {
   const m = ref.matieres.find((x) => x.id === id), rang = new Map(m.modules.flatMap((x) => x.chapitres).map((c, i) => [c.id, i]))
   const p = `contenu/${id}.json`, avant = existsSync(p) ? lire(p) : { matiere: id, fiches: [], quiz: [], sujets: [] }
   const neufs = new Set(l.flatMap((x) => [...x.fiches, ...x.quiz]).map((x) => x.chapitre ?? x.id))
   const garder = (x) => !neufs.has(x.chapitre ?? x.id) && !(x.groupe && l.some((y) => y.fiches[0].groupe === x.groupe)), ordre = (a, b) => (rang.get(a.chapitre) ?? 99) - (rang.get(b.chapitre) ?? 99)
-  const o = { matiere: id, fiches: [...avant.fiches.filter(garder), ...l.flatMap((x) => x.fiches)].sort(ordre), quiz: [...avant.quiz.filter(garder), ...l.flatMap((x) => x.quiz)].sort(ordre), sujets: avant.sujets ?? [] }
+  const o = { matiere: id, fiches: [...avant.fiches.filter(garder), ...l.flatMap((x) => x.fiches)].sort(ordre), quiz: [...avant.quiz.filter(garder), ...l.flatMap((x) => x.quiz)].sort(ordre), sujets: [...new Map([...(avant.sujets ?? []), ...(sujetsDe.get(id) ?? [])].map((s) => [s.id, s])).values()] }
   writeFileSync(p, JSON.stringify(o, null, 1) + '\n')
   const s = [...new Map(l.flatMap((x) => (x.sources ?? []).map(([fait, url]) => [fait + url, { fait, url }]))).values()]
   if (s.length) writeFileSync(`recherche/sources-des-cours/${id}.sources`, s.map((x) => `${x.fait}\t${x.url}`).join('\n') + '\n')

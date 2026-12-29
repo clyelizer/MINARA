@@ -4468,5 +4468,220 @@
    ]
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "10E-COM-francais--s-d-recit-temps",
+   "titre": "Le conte : lire, conjuguer et raconter",
+   "type": "Devoir",
+   "exercices": [
+    {
+     "titre": "Comprendre un conte",
+     "enonce": "Lis ce texte écrit pour le devoir. « Il était une fois, dans un village au bord du fleuve, une jeune fille nommée Niélé qui puisait l’eau pour sa mère. Un matin, elle trouva le puits à sec. Elle marcha longtemps, interrogea une vieille femme, puis suivit un oiseau jusqu’à une source cachée. La vieille lui avait dit : « Partage ce que tu trouveras. » Niélé ramena tout le village à la source. Depuis ce jour, personne ne manqua d’eau et chacun veilla sur la source. »",
+     "questions": [
+      {
+       "enonce": "Relève deux marques qui montrent que ce texte est un conte.",
+       "corrige": [
+        "La formule d’ouverture « Il était une fois ».",
+        "Un cadre imprécis et un élément merveilleux ou symbolique : l’oiseau qui guide, la vieille femme qui conseille."
+       ]
+      },
+      {
+       "enonce": "Établis le schéma narratif en cinq étapes.",
+       "corrige": [
+        "Situation initiale : Niélé puise l’eau pour sa mère.",
+        "Élément perturbateur : le puits est à sec.",
+        "Péripéties : la marche, la rencontre avec la vieille, l’oiseau.",
+        "Résolution : elle trouve la source et y mène le village. Situation finale : plus personne ne manque d’eau."
+       ]
+      },
+      {
+       "enonce": "Qui sont le sujet, l’objet, les adjuvants (ceux qui aident) et les destinataires dans le schéma actantiel ?",
+       "corrige": [
+        "Sujet : Niélé. Objet de la quête : l’eau.",
+        "Adjuvants : la vieille femme et l’oiseau.",
+        "Destinataires : la mère de Niélé et tout le village."
+       ]
+      },
+      {
+       "enonce": "Quel est le point de vue du narrateur et quelle leçon tires-tu du conte ?",
+       "corrige": [
+        "Le narrateur n’est pas un personnage : il raconte à la troisième personne. C’est le point de vue externe : il rapporte les actions et les paroles sans dire ce que pensent les personnages.",
+        "Leçon possible : une richesse partagée profite à tous et demande que chacun en prenne soin."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Les temps du récit et la phrase",
+     "enonce": "Tous les exemples viennent du conte.",
+     "questions": [
+      {
+       "enonce": "Explique l’emploi de l’imparfait dans « qui puisait l’eau » et du passé simple dans « elle trouva ».",
+       "corrige": [
+        "L’imparfait présente une action en cours ou habituelle, qui plante le décor.",
+        "Le passé simple présente un fait achevé qui fait avancer l’histoire."
+       ]
+      },
+      {
+       "enonce": "Identifie le temps de « avait dit » et justifie son emploi.",
+       "corrige": [
+        "C’est le plus-que-parfait.",
+        "La parole de la vieille est antérieure à l’action passée racontée ensuite."
+       ]
+      },
+      {
+       "enonce": "Dans « Niélé ramena tout le village à la source », donne la fonction de « Niélé », de « tout le village » et de « à la source ».",
+       "corrige": [
+        "« Niélé » est le sujet.",
+        "« tout le village » est le complément d’objet direct.",
+        "« à la source » est un complément circonstanciel de lieu."
+       ]
+      },
+      {
+       "enonce": "Mets au discours indirect, « dit » étant au passé simple : La vieille lui dit : « Partage ce que tu trouveras. »",
+       "corrige": [
+        "« La vieille lui dit de partager ce qu’elle trouverait. »",
+        "L’impératif devient un infinitif introduit par « de », « tu » devient « elle », et le futur devient un conditionnel."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédaction : une suite au conte",
+     "enonce": "Une année, un homme veut garder la source pour lui seul. Tu racontes la suite.",
+     "questions": [
+      {
+       "enonce": "Prépare le plan de ton récit selon le schéma narratif.",
+       "corrige": [
+        "Situation initiale : le village partage la source.",
+        "Perturbateur : Bakary l’entoure d’une clôture.",
+        "Péripéties : les voisins protestent, la source baisse, l’oiseau revient.",
+        "Résolution : Bakary ouvre la clôture. Situation finale : l’eau remonte et une règle de partage est décidée."
+       ]
+      },
+      {
+       "enonce": "Rédige le récit en une quinzaine de lignes, au passé.",
+       "corrige": [
+        "Exemple : « Depuis des années, la source désaltérait tout le monde. Un soir de saison sèche, Bakary planta des piquets autour d’elle et déclara qu’elle était désormais à lui. Les femmes qui venaient puiser durent repartir les jarres vides. Niélé, devenue grande, alla le trouver. Elle lui rappela les paroles de la vieille, mais il se boucha les oreilles. Le lendemain, l’eau avait baissé. Le troisième jour, il ne resta que de la boue. L’oiseau se posa alors sur un piquet et chanta. Bakary comprit que la source mourait quand on refusait de la partager. Honteux, il arracha la clôture et appela ses voisins. L’eau monta de nouveau, claire et fraîche. Depuis ce temps, au village, nul ne ferme le chemin de la source. »"
+       ]
+      },
+      {
+       "enonce": "Vérifie ta copie : cite quatre points à relire.",
+       "corrige": [
+        "Le système des temps reste au passé : imparfait, passé simple, plus-que-parfait.",
+        "Les accords sujet et verbe, et les participes passés.",
+        "La ponctuation du dialogue.",
+        "La présence des cinq étapes et des connecteurs de temps."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--s-c-convaincre-langue",
+   "titre": "Expliquer et convaincre : faut-il lire chaque jour ?",
+   "type": "Composition",
+   "exercices": [
+    {
+     "titre": "Étude d’un texte argumentatif",
+     "enonce": "Lis ce texte écrit pour le devoir. « Beaucoup d’élèves pensent qu’ils n’ont pas le temps de lire. Pourtant, quinze minutes par jour suffisent pour commencer. D’abord, la lecture enrichit le vocabulaire : les mots rencontrés souvent finissent par rester. Ensuite, elle aide à mieux écrire, car on observe comment les phrases sont construites. Certes, les livres coûtent parfois cher ; mais on peut les emprunter à un camarade ou à une bibliothèque. Il faut donc lire chaque jour. »",
+     "questions": [
+      {
+       "enonce": "Quelle est la thèse de l’auteur ? Ce texte vise-t-il à expliquer ou à convaincre ?",
+       "corrige": [
+        "Thèse : il faut lire chaque jour.",
+        "Il vise à convaincre : il défend un avis avec des arguments."
+       ]
+      },
+      {
+       "enonce": "Relève les deux arguments principaux.",
+       "corrige": [
+        "La lecture enrichit le vocabulaire.",
+        "Elle aide à mieux écrire."
+       ]
+      },
+      {
+       "enonce": "Repère la concession et la réponse à l’objection.",
+       "corrige": [
+        "Concession : « Certes, les livres coûtent parfois cher ».",
+        "Réponse : « mais on peut les emprunter »."
+       ]
+      },
+      {
+       "enonce": "Classe les connecteurs « d’abord », « car », « mais », « donc » selon leur rôle.",
+       "corrige": [
+        "« d’abord » ordonne les arguments ; « car » introduit une cause.",
+        "« mais » marque l’opposition ; « donc » introduit la conclusion."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Langue",
+     "enonce": "Les phrases sont tirées du texte ou en sont proches.",
+     "questions": [
+      {
+       "enonce": "Dans « les mots rencontrés souvent finissent par rester », justifie l’accord de « rencontrés ».",
+       "corrige": [
+        "C’est un participe passé employé seul : il s’accorde comme un adjectif avec « mots », masculin pluriel."
+       ]
+      },
+      {
+       "enonce": "Dans « les livres coûtent parfois cher », justifie l’écriture de « cher ».",
+       "corrige": [
+        "« cher » modifie le verbe « coûtent » : il est employé comme un adverbe et reste invariable."
+       ]
+      },
+      {
+       "enonce": "Analyse la phrase : « On observe comment les phrases sont construites. »",
+       "corrige": [
+        "Il y a deux verbes conjugués, donc deux propositions.",
+        "« On observe » est la proposition principale.",
+        "« comment les phrases sont construites » est une subordonnée, complément d’objet direct de « observe »."
+       ]
+      },
+      {
+       "enonce": "Mets à la voix passive : « La lecture enrichit le vocabulaire. »",
+       "corrige": [
+        "« Le vocabulaire est enrichi par la lecture. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Rédaction : convaincre un camarade",
+     "enonce": "Sujet : « Le téléphone aide-t-il un élève à apprendre ? » Défends une position nuancée.",
+     "questions": [
+      {
+       "enonce": "Écris une introduction.",
+       "corrige": [
+        "« Le téléphone est entré dans la vie de nombreux élèves. Certains y voient un outil pour s’instruire, d’autres une distraction. Alors, aide-t-il vraiment à apprendre ? Nous verrons qu’il peut rendre service, à condition d’en maîtriser l’usage. »"
+       ]
+      },
+      {
+       "enonce": "Liste deux arguments et une objection avec ta réponse.",
+       "corrige": [
+        "Argument 1 : il donne accès à des cours et à des exercices.",
+        "Argument 2 : il permet de réviser avec des camarades à distance.",
+        "Objection : il distrait. Réponse : on peut couper les notifications et fixer une heure de travail."
+       ]
+      },
+      {
+       "enonce": "Rédige un paragraphe argumentatif complet.",
+       "corrige": [
+        "« D’abord, le téléphone peut mettre un cours à la portée de l’élève. En effet, une leçon enregistrée dans l’appareil se relit le soir, même sans connexion. Par exemple, un élève qui a mal compris une leçon de mathématiques peut refaire les exercices corrigés chez lui. Ainsi, bien utilisé, l’appareil prolonge la classe. »"
+       ]
+      },
+      {
+       "enonce": "Rédige la conclusion.",
+       "corrige": [
+        "« En définitive, le téléphone aide à apprendre quand l’élève décide de s’en servir pour travailler. Sans règle, il disperse l’attention. La vraie question est donc celle de la discipline que chacun se donne. »"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

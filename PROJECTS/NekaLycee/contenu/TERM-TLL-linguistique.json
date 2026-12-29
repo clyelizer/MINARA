@@ -1,0 +1,3262 @@
+{
+ "matiere": "TERM-TLL-linguistique",
+ "fiches": [
+  {
+   "id": "TERM-TLL-linguistique--f-langues-societe-1",
+   "groupe": "Les langues dans la société",
+   "titre": "Leçon 1 : la variation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu ne parles pas de la même façon à ton ami, à ta grand-mère et au directeur du lycée. Tu changes de mots, de ton, parfois même de langue. La sociolinguistique étudie ces choix."
+    },
+    {
+     "t": "definition",
+     "texte": "La sociolinguistique est l’étude des rapports entre les langues et la société."
+    },
+    {
+     "t": "titre",
+     "texte": "La variation"
+    },
+    {
+     "t": "p",
+     "texte": "Une langue n’est pas parlée partout ni par tous de la même manière. On distingue quatre grandes sortes de variation."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Variation",
+      "Elle dépend",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Dans l’espace",
+       "du lieu",
+       "septante en Belgique"
+      ],
+      [
+       "Dans le temps",
+       "de l’époque",
+       "moult, ancien mot"
+      ],
+      [
+       "Sociale",
+       "du groupe",
+       "jargon d’un métier"
+      ],
+      [
+       "De situation",
+       "du contexte",
+       "bosser, travailler"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les spécialistes disent aussi variation diatopique (lieu), diachronique (temps), diastratique (groupe social) et diaphasique (situation)."
+    },
+    {
+     "t": "definition",
+     "texte": "Un registre de langue est la manière de parler choisie selon la situation : familier, courant ou soutenu."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne la même idée dans trois registres.",
+     "corrige": [
+      "Familier : « J’ai rien pigé. »",
+      "Courant : « Je n’ai rien compris. »",
+      "Soutenu : « Je n’ai pas saisi votre propos. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La norme"
+    },
+    {
+     "t": "definition",
+     "texte": "La norme est l’usage présenté comme le modèle à suivre, surtout à l’école et dans les écrits officiels."
+    },
+    {
+     "t": "p",
+     "texte": "La norme est utile : elle permet à des gens éloignés de se comprendre à l’écrit. Mais une variété différente de la norme n’est pas pour autant un parler sans règles. Le français familier a ses régularités : il supprime souvent « ne » dans la négation."
+    },
+    {
+     "t": "retenir",
+     "texte": "En linguistique, aucune langue ni aucune variété n’est supérieure par sa structure. Les différences de prestige viennent de la société."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser une variation",
+     "etapes": [
+      "Décris la forme observée, sans juger.",
+      "Cherche qui l’emploie, où, quand et avec qui.",
+      "Nomme la sorte de variation.",
+      "Compare avec la forme de la norme."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle variation ? a) « nonante » en Suisse romande. b) Les mots techniques des mécaniciens. c) « Salut » à un ami et « Bonjour Madame » à une inconnue.",
+     "corrige": [
+      "a) Variation selon le lieu.",
+      "b) Variation sociale, ici professionnelle.",
+      "c) Variation selon la situation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un camarade dit : « Ceux qui parlent familièrement ne connaissent aucune règle. » Réponds.",
+     "corrige": [
+      "Le parler familier suit aussi des règles : on dit « je sais pas », mais personne ne dit « pas je sais ».",
+      "La difficulté vient quand on emploie ce registre là où un autre est attendu, par exemple dans une copie."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Diglossie décrite par Charles Ferguson en 1959",
+    "Alphabet n’ko créé en 1949 par Solomana Kanté, savant guinéen",
+    "Bamanankan très employé comme langue véhiculaire ; liste des langues citées pour le Mali",
+    "Créole haïtien à vocabulaire en grande part français",
+    "Constitution de 2023, article 31 : une seule source lue (Université Laval)"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-langues-societe-2",
+   "groupe": "Les langues dans la société",
+   "titre": "Leçon 2 : vivre avec plusieurs langues",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un marché d’une grande ville, une vendeuse salue une cliente dans une langue, compte dans une autre et répond à son enfant dans une troisième. Vivre avec plusieurs langues est très courant dans le monde, et au Mali."
+    },
+    {
+     "t": "titre",
+     "texte": "Bilinguisme et plurilinguisme"
+    },
+    {
+     "t": "definition",
+     "texte": "Le bilinguisme est l’usage de deux langues par une personne ou une communauté. Le plurilinguisme est l’usage de plusieurs langues."
+    },
+    {
+     "t": "definition",
+     "texte": "La langue maternelle, ou langue première, est celle qu’on apprend d’abord, dès l’enfance. Une langue seconde est apprise ensuite."
+    },
+    {
+     "t": "titre",
+     "texte": "Langue véhiculaire et langue vernaculaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Une langue véhiculaire sert à communiquer entre des groupes qui n’ont pas la même langue première. Une langue vernaculaire sert à l’intérieur d’un groupe."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, le bamanankan est très employé comme langue véhiculaire, y compris par des personnes dont il n’est pas la langue première. Une même langue peut donc être première pour les uns et véhiculaire pour les autres."
+    },
+    {
+     "t": "titre",
+     "texte": "Les langues au Mali"
+    },
+    {
+     "t": "p",
+     "texte": "Plusieurs langues sont parlées au Mali, par exemple le bamanankan, le fulfulde, le songhay, le tamasheq, le soninké, les parlers dogon ou les langues sénoufo."
+    },
+    {
+     "t": "p",
+     "texte": "Selon l’article 31 de la Constitution de 2023, les langues nationales sont les langues officielles du Mali et le français est la langue de travail. L’État peut aussi adopter une autre langue de travail."
+    },
+    {
+     "t": "definition",
+     "texte": "Une langue officielle est reconnue par un texte pour la vie de l’État. Une langue de travail est employée dans le fonctionnement des services."
+    },
+    {
+     "t": "attention",
+     "texte": "Le statut juridique d’une langue et son usage réel sont deux choses différentes. Un texte peut donner un statut à une langue sans que tous les documents soient aussitôt rédigés dans cette langue."
+    },
+    {
+     "t": "titre",
+     "texte": "La diglossie"
+    },
+    {
+     "t": "definition",
+     "texte": "La diglossie est une situation où deux langues, ou deux variétés, ont dans une même société des rôles différents et un prestige inégal. Le linguiste Charles Ferguson a décrit cette notion en 1959."
+    },
+    {
+     "t": "p",
+     "texte": "Il l’a illustrée notamment par le monde arabe : l’arabe classique ou standard pour l’écrit, la religion et les discours, l’arabe parlé local pour la vie quotidienne. D’autres chercheurs ont ensuite étendu la notion à deux langues différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "Alternance et emprunt"
+    },
+    {
+     "t": "definition",
+     "texte": "L’alternance codique est le passage d’une langue à une autre dans la même conversation. L’emprunt est un mot d’une langue installé dans une autre."
+    },
+    {
+     "t": "p",
+     "texte": "Les mots français « sucre » et « algèbre » viennent de l’arabe, en passant par d’autres langues. « week-end » vient de l’anglais."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une personne dit : « On se voit ce week-end, inch’Allah. » Analyse.",
+     "corrige": [
+      "« week-end » est un emprunt à l’anglais, installé dans le français courant.",
+      "« inch’Allah » est une expression d’origine arabe, qui signifie « si Dieu le veut ».",
+      "La phrase montre que les langues en contact s’échangent des éléments."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "L’alternance codique n’est pas la preuve qu’on parle mal. Elle demande souvent une bonne maîtrise des deux langues."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis langue véhiculaire et donne un exemple au Mali.",
+     "corrige": [
+      "Elle sert à communiquer entre des groupes de langues premières différentes.",
+      "Exemple : le bamanankan."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Distingue bilinguisme et diglossie.",
+     "corrige": [
+      "Le bilinguisme désigne l’usage de deux langues, par une personne ou un groupe.",
+      "La diglossie désigne une répartition sociale : chaque langue ou variété a ses domaines et son prestige.",
+      "Une société peut avoir une diglossie sans que tous ses membres maîtrisent les deux variétés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand les langues se mélangent : pidgins et créoles"
+    },
+    {
+     "t": "definition",
+     "texte": "Un pidgin est une langue de contact simplifiée, employée entre des groupes sans langue commune, et qui n’est la langue première de personne."
+    },
+    {
+     "t": "definition",
+     "texte": "Un créole est une langue née du contact entre plusieurs langues et devenue la langue première d’une communauté."
+    },
+    {
+     "t": "p",
+     "texte": "Le créole haïtien est un exemple : une grande part de son vocabulaire vient du français, et il a sa propre grammaire. Ce n’est pas un « français déformé ». On le juge comme toute langue : par ses règles et par ses usages."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pourquoi un créole n’est-il pas un pidgin ?",
+     "corrige": [
+      "Des enfants l’apprennent comme langue première.",
+      "Il sert à tous les besoins de la vie et possède un vocabulaire et une grammaire étendus."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Diglossie décrite par Charles Ferguson en 1959",
+    "Alphabet n’ko créé en 1949 par Solomana Kanté, savant guinéen",
+    "Bamanankan très employé comme langue véhiculaire ; liste des langues citées pour le Mali",
+    "Créole haïtien à vocabulaire en grande part français",
+    "Constitution de 2023, article 31 : une seule source lue (Université Laval)"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-langues-societe-3",
+   "groupe": "Les langues dans la société",
+   "titre": "Leçon 3 : transmettre, écrire, décider",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un grand-père connaît des contes que ses petits-enfants ne comprennent plus, parce qu’ils n’ont pas appris sa langue. Que devient une langue quand on cesse de la transmettre ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La vie et la disparition des langues"
+    },
+    {
+     "t": "definition",
+     "texte": "Une langue est en danger quand elle n’est plus assez transmise aux enfants. Elle s’éteint quand plus personne ne la parle."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La transmission dans la famille diminue.",
+      "Les locuteurs préfèrent une langue jugée plus utile pour l’école ou le travail.",
+      "Les déplacements de population dispersent la communauté.",
+      "La langue est absente de l’écrit et des médias."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quand une langue disparaît, des récits, des chants, des noms de plantes et des manières de dire se perdent avec elle."
+    },
+    {
+     "t": "titre",
+     "texte": "Écrire les langues"
+    },
+    {
+     "t": "p",
+     "texte": "Une langue peut être parlée sans être écrite, et elle reste une langue complète. Des langues d’Afrique de l’Ouest s’écrivent avec différents systèmes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Écriture",
+      "Principe",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "Alphabet latin",
+       "Lettres latines adaptées",
+       "École, alphabétisation"
+      ],
+      [
+       "Ajami",
+       "Caractères arabes",
+       "Manuscrits"
+      ],
+      [
+       "N’ko",
+       "Alphabet créé en 1949",
+       "Solomana Kanté"
+      ],
+      [
+       "Tifinagh",
+       "Alphabet ancien",
+       "Touaregs"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Solomana Kanté, un savant guinéen, a créé l’alphabet n’ko pour écrire les langues mandingues."
+    },
+    {
+     "t": "titre",
+     "texte": "La politique linguistique"
+    },
+    {
+     "t": "definition",
+     "texte": "Une politique linguistique est l’ensemble des décisions d’un État ou d’une communauté sur la place des langues."
+    },
+    {
+     "t": "p",
+     "texte": "Elle peut porter sur le statut (quelle langue est officielle) ou sur la langue elle-même : fixer une orthographe, créer des mots, publier des dictionnaires et des manuels."
+    },
+    {
+     "t": "p",
+     "texte": "Enseigner d’abord dans la langue que l’enfant comprend peut faciliter l’apprentissage de la lecture. Cela demande des maîtres formés et des livres. Ces questions de choix sont débattues : un travail sérieux expose les arguments sans mépriser aucune langue."
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter un débat sur les langues",
+     "etapes": [
+      "Définis les mots du sujet.",
+      "Donne les arguments de chaque position.",
+      "Appuie-toi sur des faits, et distingue-les des opinions.",
+      "Conclus avec prudence."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne un argument pour l’école dans la langue première et une difficulté à résoudre.",
+     "corrige": [
+      "Argument : l’élève comprend les explications et apprend à lire dans une langue qu’il parle déjà.",
+      "Difficulté : il faut des manuels et des enseignants formés pour plusieurs langues, parfois dans la même classe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux causes de la disparition d’une langue.",
+     "corrige": [
+      "La fin de la transmission aux enfants.",
+      "Le choix d’une autre langue jugée plus utile."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Une langue sans écriture n’est pas une vraie langue. » Réfute.",
+     "corrige": [
+      "Une langue est un système de signes et de règles partagé : la parole suffit à le faire vivre.",
+      "Les êtres humains ont parlé bien avant d’inventer l’écriture.",
+      "Une langue orale peut avoir une grammaire riche, des contes et des poèmes, et elle peut être écrite un jour."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Étudier un document"
+    },
+    {
+     "t": "p",
+     "texte": "Document fabriqué pour l’exercice. « Dans notre village, les anciens racontent les récits dans la langue des ancêtres. Les jeunes comprennent, mais répondent dans la langue de la ville. À l’école, on n’écrit ni l’une ni l’autre. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Lire un document sur les langues",
+     "etapes": [
+      "Présente la nature du document : ici un témoignage inventé.",
+      "Relève qui parle quelle langue et dans quelle situation.",
+      "Nomme les notions de linguistique qui conviennent.",
+      "Dis ce que le document ne permet pas de savoir."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse le document ci-dessus.",
+     "corrige": [
+      "Les anciens emploient la langue des ancêtres pour les récits.",
+      "Les jeunes la comprennent sans la parler volontiers : la transmission est affaiblie, la langue peut être en danger.",
+      "La langue de la ville prend la place dans les échanges, comme une langue véhiculaire.",
+      "On ne sait ni combien de personnes parlent chaque langue ni depuis quand la situation dure."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Agir pour la transmission"
+    },
+    {
+     "t": "p",
+     "texte": "Une communauté peut enregistrer des contes, écrire un lexique, chanter avec les enfants ou créer des émissions à la radio locale. Ces actions ne s’opposent pas à l’apprentissage d’autres langues : un enfant peut en apprendre plusieurs. L’essentiel est qu’il les entende et les emploie régulièrement, dans des situations qui ont un sens pour lui."
+    }
+   ],
+   "a_verifier": [
+    "Diglossie décrite par Charles Ferguson en 1959",
+    "Alphabet n’ko créé en 1949 par Solomana Kanté, savant guinéen",
+    "Bamanankan très employé comme langue véhiculaire ; liste des langues citées pour le Mali",
+    "Créole haïtien à vocabulaire en grande part français",
+    "Constitution de 2023, article 31 : une seule source lue (Université Laval)"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-langues-societe-4",
+   "groupe": "Les langues dans la société",
+   "titre": "Leçon 4 : attitudes et enquête",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Que pensent les gens d’un accent ou d’une langue ? Pour le savoir sans se fier à ses impressions, on enquête."
+    },
+    {
+     "t": "titre",
+     "texte": "Attitudes et préjugés"
+    },
+    {
+     "t": "definition",
+     "texte": "Une attitude linguistique est le jugement qu’une personne porte sur une langue, une variété ou un accent."
+    },
+    {
+     "t": "p",
+     "texte": "On entend dire qu’une langue est « belle », « dure » ou « pauvre ». Ces jugements parlent surtout de l’histoire des relations entre les groupes. Se moquer d’un accent, c’est souvent se moquer de l’origine d’une personne."
+    },
+    {
+     "t": "definition",
+     "texte": "L’insécurité linguistique est le sentiment de mal parler, qui pousse à se taire ou à hésiter."
+    },
+    {
+     "t": "p",
+     "texte": "Elle peut toucher un élève qui maîtrise le sujet mais craint de faire une faute en français. La classe progresse mieux quand l’erreur est corrigée sans moquerie."
+    },
+    {
+     "t": "titre",
+     "texte": "Langue et identité"
+    },
+    {
+     "t": "p",
+     "texte": "Parler une langue peut marquer l’appartenance à une famille, à une région ou à un groupe d’âge. Les jeunes créent souvent des mots qui les distinguent. Une personne peut avoir plusieurs appartenances et plusieurs langues sans avoir à en choisir une seule."
+    },
+    {
+     "t": "titre",
+     "texte": "Mener une petite enquête"
+    },
+    {
+     "t": "methode",
+     "titre": "Enquêter sur les usages",
+     "etapes": [
+      "Pose une question précise : quelle langue, avec qui, où.",
+      "Choisis plusieurs personnes différentes et demande leur accord.",
+      "Note les réponses sans les juger et sans écrire les noms.",
+      "Range les résultats dans un tableau.",
+      "Conclus seulement sur les personnes interrogées."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce qu’une personne déclare peut différer de ce qu’elle fait. L’observation complète donc les questions."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire des résultats"
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives. On demande à 40 élèves quelle langue ils emploient le plus avec chaque interlocuteur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Interlocuteur",
+      "Langue nationale",
+      "Français"
+     ],
+     "lignes": [
+      [
+       "Parents",
+       "36",
+       "4"
+      ],
+      [
+       "Amis",
+       "30",
+       "10"
+      ],
+      [
+       "Enseignant en classe",
+       "5",
+       "35"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la part des élèves qui emploient surtout le français avec les amis, puis interprète le tableau.",
+     "corrige": [
+      "10 élèves sur 40, soit un quart, donc 25 %.",
+      "La langue nationale domine avec les parents et les amis.",
+      "Le français domine avec l’enseignant.",
+      "La répartition dépend de l’interlocuteur et du lieu. L’enquête ne permet pas de parler de tous les élèves du pays."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Avec le même tableau, quel pourcentage d’élèves emploie surtout une langue nationale avec les parents ?",
+     "corrige": [
+      "36 sur 40, soit 90 %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi ne faut-il pas écrire « tous les jeunes abandonnent le français » après cette enquête ?",
+     "corrige": [
+      "L’enquête porte sur 40 élèves seulement.",
+      "Le français domine encore avec l’enseignant.",
+      "Elle décrit un moment et ne montre aucune évolution dans le temps."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Diglossie décrite par Charles Ferguson en 1959",
+    "Alphabet n’ko créé en 1949 par Solomana Kanté, savant guinéen",
+    "Bamanankan très employé comme langue véhiculaire ; liste des langues citées pour le Mali",
+    "Créole haïtien à vocabulaire en grande part français",
+    "Constitution de 2023, article 31 : une seule source lue (Université Laval)"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-langues-societe-5",
+   "groupe": "Les langues dans la société",
+   "titre": "Exercices corrigés : langues et société",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Nomme la variation : un mot d’autrefois que plus personne n’emploie.",
+     "corrige": [
+      "C’est une variation dans le temps, ou diachronique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe en registres : « bouquin », « livre », « ouvrage ».",
+     "corrige": [
+      "« bouquin » : familier.",
+      "« livre » : courant.",
+      "« ouvrage » : plus soutenu."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que dit la Constitution de 2023 sur le français au Mali ?",
+     "corrige": [
+      "Elle dit que le français est la langue de travail.",
+      "Elle donne le statut de langues officielles aux langues nationales."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une élève parle peul (fulfulde) à la maison, bamanankan au marché et français en classe. Qualifie chaque langue dans cette situation.",
+     "corrige": [
+      "Peul : langue première, et ici langue vernaculaire de la famille.",
+      "Bamanankan : langue véhiculaire.",
+      "Français : langue de l’école.",
+      "L’élève est plurilingue."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la différence entre emprunt et alternance codique.",
+     "corrige": [
+      "L’emprunt est un mot installé dans la langue, que même un monolingue emploie.",
+      "L’alternance est un passage d’une langue à l’autre par une personne qui connaît les deux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dit-on que le prestige d’une langue est social et non linguistique ?",
+     "corrige": [
+      "Toute langue permet de construire des phrases et de créer des mots nouveaux.",
+      "Le prestige vient des usages : pouvoir, école, religion, commerce.",
+      "Quand ces usages changent, le prestige change aussi."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Le plurilinguisme, est-ce une difficulté ou une richesse ? » Rédige l’introduction et le plan.",
+     "corrige": [
+      "Introduction : « Au Mali, beaucoup de personnes passent d’une langue à l’autre dans la même journée. Certains y voient un obstacle pour l’école ou l’administration, d’autres un atout. Le plurilinguisme complique-t-il la vie commune ou l’enrichit-il ? »",
+      "Partie 1 : les difficultés (manuels, formation, traduction, inégalités d’accès à la langue de travail).",
+      "Partie 2 : les richesses (échanges, mémoire, souplesse dans l’apprentissage).",
+      "Partie 3 : les conditions pour que la richesse l’emporte (respect des langues, école bien préparée).",
+      "Conclusion : la difficulté dépend surtout de l’organisation choisie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe contre l’idée qu’il existe des langues « primitives ».",
+     "corrige": [
+      "« Aucune langue connue n’est un simple assemblage de cris. Chacune possède des sons distinctifs, des règles et les moyens de former des phrases nouvelles. Une langue peut manquer d’un mot technique, mais elle peut le créer ou l’emprunter, comme le font toutes les langues. L’absence d’écriture ne dit rien de la grammaire. Juger une langue primitive revient souvent à juger ceux qui la parlent. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Je sais…"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "reconnaître les sortes de variation",
+      "distinguer langue première, véhiculaire et officielle",
+      "expliquer bilinguisme et diglossie",
+      "distinguer emprunt et alternance codique",
+      "présenter un débat sur les langues avec respect"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Diglossie décrite par Charles Ferguson en 1959",
+    "Alphabet n’ko créé en 1949 par Solomana Kanté, savant guinéen",
+    "Bamanankan très employé comme langue véhiculaire ; liste des langues citées pour le Mali",
+    "Créole haïtien à vocabulaire en grande part français",
+    "Constitution de 2023, article 31 : une seule source lue (Université Laval)"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-morphologie-syntaxe-1",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Leçon 1 : découper les mots",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu n’as peut-être jamais lu le mot « recollable ». Pourtant, tu le comprends tout de suite : qui peut être collé de nouveau. Tu reconnais des morceaux déjà connus. L’étude de ces morceaux est la morphologie."
+    },
+    {
+     "t": "titre",
+     "texte": "Le morphème"
+    },
+    {
+     "t": "definition",
+     "texte": "La morphologie étudie la forme des mots et la manière dont ils sont construits."
+    },
+    {
+     "t": "definition",
+     "texte": "Un morphème est la plus petite unité qui a un sens ou un rôle grammatical. « re-coll-able » en compte trois."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sorte",
+      "Rôle",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Radical",
+       "Porte le sens principal",
+       "chant- dans chanteur"
+      ],
+      [
+       "Préfixe",
+       "Placé avant le radical",
+       "in- dans injuste"
+      ],
+      [
+       "Suffixe",
+       "Placé après le radical",
+       "-eur dans vendeur"
+      ],
+      [
+       "Désinence",
+       "Marque grammaticale finale",
+       "-ons dans chantons"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les préfixes et les suffixes sont des affixes. Un mot simple, comme « table », contient un seul radical sans affixe."
+    },
+    {
+     "t": "p",
+     "texte": "Un morphème peut changer de forme selon son entourage. Le préfixe qui signifie le contraire s’écrit in- (injuste), im- (impossible), il- (illisible) ou ir- (irréel). Ces formes d’un même morphème sont des allomorphes."
+    },
+    {
+     "t": "methode",
+     "titre": "Découper un mot en morphèmes",
+     "etapes": [
+      "Cherche des mots de la même famille.",
+      "Isole la partie commune : c’est le radical.",
+      "Vérifie que chaque autre morceau se retrouve ailleurs avec le même sens.",
+      "Donne le rôle de chaque morceau."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Découpe « impardonnable ».",
+     "corrige": [
+      "Famille : pardon, pardonner, pardonnable.",
+      "Radical : « pardonn- ».",
+      "Suffixe « -able » : qui peut être (lavable, mangeable).",
+      "Préfixe « im- » : négation (impossible).",
+      "Sens : qui ne peut pas être pardonné."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne découpe pas un mot dès que les lettres ressemblent à un affixe. Dans « image », « im- » n’est pas une négation. Dans « fourmi », il n’y a pas de four."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Découpe « déboisement » et donne le sens de chaque morceau.",
+     "corrige": [
+      "« dé- » : action contraire ou retrait.",
+      "« bois » : le radical.",
+      "« -ement » : nom d’une action.",
+      "Sens : action d’enlever le bois, les arbres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« fleurette » et « assiette » finissent par les mêmes lettres. Les deux contiennent-elles un suffixe diminutif ?",
+     "corrige": [
+      "« fleurette » : oui, « fleur » + « -ette », petite fleur.",
+      "« assiette » : non, le mot n’est pas une petite « assi- ». On ne peut pas isoler un radical avec ce sens.",
+      "La forme ne suffit pas, il faut aussi le sens."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le genre et le nombre à l’oral et à l’écrit"
+    },
+    {
+     "t": "p",
+     "texte": "La morphologie de l’écrit et celle de l’oral ne coïncident pas toujours. Dans « ils chantent », la terminaison « -ent » ne s’entend pas. Dans « un ami, une amie », le « e » du féminin ne s’entend pas non plus."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Écrit",
+      "Oral",
+      "Indice audible"
+     ],
+     "lignes": [
+      [
+       "chat, chats",
+       "[ʃa], [ʃa]",
+       "le, les"
+      ],
+      [
+       "petit, petite",
+       "[pəti], [pətit]",
+       "le [t] final"
+      ],
+      [
+       "cheval, chevaux",
+       "[ʃəval], [ʃəvo]",
+       "la fin du mot"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour étudier une langue, le linguiste décrit d’abord ce qui s’entend, puis compare avec l’écriture."
+    },
+    {
+     "t": "titre",
+     "texte": "Une méthode : comparer des formes"
+    },
+    {
+     "t": "p",
+     "texte": "Devant une langue inconnue, on compare des mots qui se ressemblent et qui ont des sens proches. La partie commune porte le sens commun."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives, langue inventée. « talo » veut dire maison, « talomi » maisons, « nuba » arbre, « nubami » arbres. Trouve le morphème du pluriel et dis « maisons » et « arbre ».",
+     "corrige": [
+      "La partie « -mi » apparaît seulement dans les formes du pluriel : c’est la marque du pluriel.",
+      "Les radicaux sont « talo » (maison) et « nuba » (arbre).",
+      "Le pluriel se forme par suffixation : radical puis « -mi »."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Phrase absurde mais grammaticale attribuée à Chomsky (non citée)",
+    "Ordre verbe en tête fréquent en arabe classique ; verbe à la fin en japonais"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-morphologie-syntaxe-2",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Leçon 2 : former et classer les mots",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour parler d’un nouvel objet, une langue fabrique souvent un nouveau mot avec des éléments anciens : « porte-monnaie », « télévision », « ordinateur ». Pour parler de plusieurs objets ou d’un autre moment, elle modifie la forme d’un mot existant."
+    },
+    {
+     "t": "titre",
+     "texte": "Flexion, dérivation, composition"
+    },
+    {
+     "t": "definition",
+     "texte": "La flexion change la forme d’un mot pour marquer le nombre, le genre, la personne ou le temps, sans créer un nouveau mot du dictionnaire."
+    },
+    {
+     "t": "definition",
+     "texte": "La dérivation crée un nouveau mot en ajoutant un préfixe ou un suffixe."
+    },
+    {
+     "t": "definition",
+     "texte": "La composition crée un nouveau mot en réunissant des mots qui peuvent aussi s’employer seuls."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Procédé",
+      "Exemple",
+      "Résultat"
+     ],
+     "lignes": [
+      [
+       "Flexion",
+       "cheval, chevaux",
+       "Même mot, pluriel"
+      ],
+      [
+       "Dérivation",
+       "lait, laitier",
+       "Nouveau mot"
+      ],
+      [
+       "Composition",
+       "porte, clés",
+       "porte-clés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La dérivation peut changer la classe du mot : l’adjectif « lent » donne le nom « lenteur » et l’adverbe « lentement »."
+    },
+    {
+     "t": "p",
+     "texte": "Il existe d’autres procédés. La troncation raccourcit un mot : « vélo » vient de « vélocipède ». La siglaison garde les initiales : ONU pour Organisation des Nations unies. L’emprunt prend un mot à une autre langue : « football » vient de l’anglais."
+    },
+    {
+     "t": "titre",
+     "texte": "Les classes de mots"
+    },
+    {
+     "t": "p",
+     "texte": "Les mots se rangent en classes selon leur comportement : le nom, le verbe, l’adjectif, le déterminant, le pronom, l’adverbe, la préposition, la conjonction, l’interjection."
+    },
+    {
+     "t": "p",
+     "texte": "On reconnaît une classe par des tests, pas seulement par le sens. Un nom accepte un déterminant. Un verbe se conjugue. « La course » désigne une action, mais c’est un nom."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Indique la classe de « vite » et de « rapide » dans « Il court vite » et « Il est rapide ».",
+     "corrige": [
+      "« vite » précise le verbe et ne s’accorde pas : adverbe.",
+      "« rapide » qualifie le sujet et s’accorde : « ils sont rapides ». C’est un adjectif."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Identifier le procédé de formation",
+     "etapes": [
+      "Regarde si la forme reste le même mot du dictionnaire : c’est alors une flexion.",
+      "Sinon, cherche un affixe : c’est une dérivation.",
+      "Sinon, cherche deux mots libres réunis : c’est une composition."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La composition ne s’écrit pas toujours avec un trait d’union : « portefeuille » est soudé, « pomme de terre » est séparé. Ce sont pourtant des mots composés."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Flexion, dérivation ou composition ? « chanteuses » à partir de « chanteur » ; « chanteur » à partir de « chanter » ; « arc-en-ciel ».",
+     "corrige": [
+      "« chanteuses » : flexion en genre et en nombre.",
+      "« chanteur » : dérivation par le suffixe « -eur ».",
+      "« arc-en-ciel » : composition."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans « le dîner est prêt » et « nous allons dîner », donne la classe de « dîner » et justifie.",
+     "corrige": [
+      "Première phrase : nom, car il suit le déterminant « le ».",
+      "Deuxième phrase : verbe à l’infinitif, car on peut dire « nous dînerons »."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Phrase absurde mais grammaticale attribuée à Chomsky (non citée)",
+    "Ordre verbe en tête fréquent en arabe classique ; verbe à la fin en japonais"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-morphologie-syntaxe-3",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Leçon 3 : construire la phrase",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "« La fille voit le chien » et « Le chien voit la fille » ont les mêmes mots. Pourtant le sens change. En français, la place des mots est un indice essentiel : c’est l’affaire de la syntaxe."
+    },
+    {
+     "t": "titre",
+     "texte": "Phrase et groupes"
+    },
+    {
+     "t": "definition",
+     "texte": "La syntaxe étudie la manière dont les mots se combinent pour former des groupes et des phrases."
+    },
+    {
+     "t": "definition",
+     "texte": "Un groupe est un ensemble de mots qui fonctionne comme un bloc autour d’un noyau. Le groupe nominal a pour noyau un nom, le groupe verbal un verbe."
+    },
+    {
+     "t": "p",
+     "texte": "Dans « le petit frère de Fanta dort », le groupe nominal est « le petit frère de Fanta » et le groupe verbal est « dort »."
+    },
+    {
+     "t": "titre",
+     "texte": "Les tests de la syntaxe"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Test",
+      "Ce qu’on fait",
+      "Ce qu’il montre"
+     ],
+     "lignes": [
+      [
+       "Remplacement",
+       "Mettre un seul mot",
+       "Les mots forment un bloc"
+      ],
+      [
+       "Déplacement",
+       "Changer le bloc de place",
+       "Le bloc est mobile"
+      ],
+      [
+       "Suppression",
+       "Enlever le bloc",
+       "Il est facultatif ou non"
+      ],
+      [
+       "Encadrement",
+       "C’est … qui / que",
+       "Les mots forment un bloc"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse « Ce matin, les voisins réparent le puits ».",
+     "corrige": [
+      "« Ce matin » se déplace (« les voisins réparent le puits ce matin ») et se supprime : complément de phrase.",
+      "« les voisins » se remplace par « ils » : sujet.",
+      "« réparent le puits » : groupe verbal.",
+      "« le puits » se remplace par « le » (« les voisins le réparent ») : complément du verbe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’ordre des mots et les fonctions"
+    },
+    {
+     "t": "p",
+     "texte": "Le français place en général le sujet, puis le verbe, puis le complément. D’autres langues placent le verbe à la fin, comme le japonais, ou au début, comme l’arabe classique dans de nombreuses phrases."
+    },
+    {
+     "t": "p",
+     "texte": "La classe est la nature d’un mot. La fonction est son rôle dans la phrase. Le même groupe « le maître » est sujet dans « le maître parle » et complément d’objet dans « j’écoute le maître »."
+    },
+    {
+     "t": "titre",
+     "texte": "Phrase simple, phrase complexe, ambiguïté"
+    },
+    {
+     "t": "definition",
+     "texte": "Une phrase simple contient un seul verbe conjugué. Une phrase complexe en contient plusieurs, reliés par juxtaposition, coordination ou subordination."
+    },
+    {
+     "t": "p",
+     "texte": "« Il pleut, je reste. » : juxtaposition. « Il pleut et je reste. » : coordination. « Je reste parce qu’il pleut. » : subordination."
+    },
+    {
+     "t": "p",
+     "texte": "Une phrase peut avoir deux analyses. Dans « J’ai vu l’homme avec des jumelles », soit je me sers des jumelles, soit l’homme les porte. Le groupe « avec des jumelles » se rattache au verbe ou au nom."
+    },
+    {
+     "t": "methode",
+     "titre": "Lever une ambiguïté",
+     "etapes": [
+      "Repère le groupe qui peut se rattacher à deux endroits.",
+      "Écris une phrase pour chaque sens.",
+      "Vérifie avec un remplacement ou un déplacement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans « La vieille dame traverse la rue », donne le sujet et le complément d’objet, avec un test.",
+     "corrige": [
+      "Sujet : « La vieille dame », remplaçable par « Elle ».",
+      "Complément d’objet : « la rue », remplaçable par « la » : « Elle la traverse »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne les deux sens de « La petite porte le voile ».",
+     "corrige": [
+      "Sens 1 : « La petite » est le sujet et « porte » un verbe : la fillette a un voile sur elle.",
+      "Sens 2 : « La petite porte » est un groupe nominal et « voile » un verbe : la porte cache quelque chose, désigné par « le »."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Phrase absurde mais grammaticale attribuée à Chomsky (non citée)",
+    "Ordre verbe en tête fréquent en arabe classique ; verbe à la fin en japonais"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-morphologie-syntaxe-4",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Leçon 4 : analyser en profondeur",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une longue phrase ressemble à une maison : elle a de grandes pièces, et dans chaque pièce des meubles. Pour l’analyser, on part du plus grand et on descend vers le plus petit."
+    },
+    {
+     "t": "titre",
+     "texte": "Les constituants emboîtés"
+    },
+    {
+     "t": "definition",
+     "texte": "Un constituant est un mot ou un groupe qui forme une partie de la phrase. Un grand constituant peut en contenir de plus petits."
+    },
+    {
+     "t": "p",
+     "texte": "Prends « la fille du voisin lit un long roman ». La phrase se coupe en deux : le groupe nominal sujet « la fille du voisin » et le groupe verbal « lit un long roman »."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Constituant",
+      "Contenu",
+      "Noyau"
+     ],
+     "lignes": [
+      [
+       "GN sujet",
+       "la fille du voisin",
+       "fille"
+      ],
+      [
+       "Groupe prépositionnel",
+       "du voisin",
+       "de"
+      ],
+      [
+       "GV",
+       "lit un long roman",
+       "lit"
+      ],
+      [
+       "GN complément",
+       "un long roman",
+       "roman"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le groupe prépositionnel commence par une préposition. Ici, « du » réunit la préposition « de » et le déterminant « le »."
+    },
+    {
+     "t": "titre",
+     "texte": "Les expansions du nom"
+    },
+    {
+     "t": "definition",
+     "texte": "Une expansion est un élément qui complète un noyau et que l’on peut souvent retirer."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expansion",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Adjectif",
+       "un marché animé"
+      ],
+      [
+       "Complément du nom",
+       "le marché de la ville"
+      ],
+      [
+       "Proposition relative",
+       "le marché qui ferme tard"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Enrichis « Le chien dort » avec les trois expansions, puis nomme-les.",
+     "corrige": [
+      "« Le vieux chien du berger qui garde le troupeau dort. »",
+      "« vieux » : adjectif.",
+      "« du berger » : complément du nom.",
+      "« qui garde le troupeau » : proposition relative."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La récursivité"
+    },
+    {
+     "t": "p",
+     "texte": "On peut placer un groupe à l’intérieur d’un groupe de même sorte : « le sac de l’ami du frère de Moussa ». On peut aussi enchaîner : « Je crois que tu sais qu’il vient. » Cette propriété s’appelle la récursivité. En théorie, on peut toujours allonger la phrase ; en pratique, la mémoire fixe une limite."
+    },
+    {
+     "t": "titre",
+     "texte": "Grammatical ou pourvu de sens ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Une phrase est grammaticale quand elle respecte les règles de construction de la langue."
+    },
+    {
+     "t": "p",
+     "texte": "« Le caillou chante une soupe verte » respecte la syntaxe du français, mais son sens est étrange. « Soupe caillou le une » ne respecte pas la syntaxe. La grammaticalité et le sens sont donc deux choses différentes. Le linguiste Noam Chomsky a proposé sur ce thème une phrase anglaise célèbre, correcte mais absurde."
+    },
+    {
+     "t": "p",
+     "texte": "Par convention, les linguistes placent un astérisque devant une suite jugée impossible : *« chien le dort »."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser une phrase de haut en bas",
+     "etapes": [
+      "Trouve le verbe conjugué.",
+      "Trouve le sujet avec la question « qui est-ce qui ».",
+      "Sépare les compléments de phrase, mobiles et supprimables.",
+      "Découpe chaque groupe et nomme son noyau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel est le noyau de « la petite boutique de mon oncle » ?",
+     "corrige": [
+      "Le noyau est « boutique ».",
+      "On peut retirer « petite » et « de mon oncle » : « la boutique » reste correct."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Mon panier rêve doucement. » Cette phrase est-elle grammaticale ? A-t-elle un sens ordinaire ?",
+     "corrige": [
+      "Elle est grammaticale : sujet, verbe accordé et adverbe sont à leur place.",
+      "Elle n’a pas de sens ordinaire, car un panier ne rêve pas. Dans un conte ou un poème, elle pourrait en prendre un."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Phrase absurde mais grammaticale attribuée à Chomsky (non citée)",
+    "Ordre verbe en tête fréquent en arabe classique ; verbe à la fin en japonais"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-morphologie-syntaxe-5",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Exercices corrigés : mots et phrases",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Découpe en morphèmes : « replanter », « jardinier ».",
+     "corrige": [
+      "« re-plant-er » : répétition, radical, marque de l’infinitif.",
+      "« jardin-ier » : radical et suffixe qui désigne la personne d’un métier."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve un mot dérivé de « dent » par préfixe ou suffixe, un mot composé et une flexion du verbe « chanter ».",
+     "corrige": [
+      "Dérivé : « dentiste ».",
+      "Composé : « cure-dent ».",
+      "Flexion : « chanterez »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la classe de chaque mot : « Mon frère mange lentement. »",
+     "corrige": [
+      "« Mon » : déterminant.",
+      "« frère » : nom.",
+      "« mange » : verbe.",
+      "« lentement » : adverbe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Les préfixes de « inutile », « immobile » et « illégal » sont-ils un même morphème ?",
+     "corrige": [
+      "Oui. Ils ont le même sens de négation.",
+      "Leur forme change selon le début du radical : « in- » dans le cas général (« inutile », « injuste »), « im- » devant « m », « b » ou « p », « il- » devant « l », « ir- » devant « r ».",
+      "Ce sont des allomorphes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre avec deux tests que « au marché » est un bloc dans « Awa vend des mangues au marché ».",
+     "corrige": [
+      "Déplacement : « Au marché, Awa vend des mangues. »",
+      "Remplacement : « Awa y vend des mangues. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme « La pluie tombe. Les enfants rentrent. » en une phrase coordonnée, puis en une phrase avec subordination.",
+     "corrige": [
+      "Coordination : « La pluie tombe et les enfants rentrent. »",
+      "Subordination : « Les enfants rentrent parce que la pluie tombe. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Analyse complètement : « Les anciens du village racontent des contes le soir. »",
+     "corrige": [
+      "Sujet : « Les anciens du village », groupe nominal de noyau « anciens », remplaçable par « ils ».",
+      "Verbe : « racontent », présent, troisième personne du pluriel.",
+      "Complément d’objet direct : « des contes », remplaçable par « en ».",
+      "Complément de phrase : « le soir », déplaçable et supprimable.",
+      "Morphologie : « racontent » se découpe en « racont- » et « -ent »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On invente le verbe « blorer ». Forme un nom d’action, un nom de personne et un adjectif de possibilité, puis explique ce que cela montre.",
+     "corrige": [
+      "Nom d’action : « blorage ». Nom de personne : « bloreur ». Adjectif : « blorable ».",
+      "On peut même dire « imblorable ».",
+      "Ces formations montrent qu’un locuteur connaît des règles de dérivation et les applique à des mots jamais entendus."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Je sais…"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "découper un mot en morphèmes",
+      "distinguer flexion, dérivation et composition",
+      "identifier la classe et la fonction d’un mot",
+      "utiliser les tests de remplacement, déplacement, suppression et encadrement",
+      "expliquer une phrase ambiguë"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Phrase absurde mais grammaticale attribuée à Chomsky (non citée)",
+    "Ordre verbe en tête fréquent en arabe classique ; verbe à la fin en japonais"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-signe-1",
+   "groupe": "Langue, langage, parole et signe",
+   "titre": "Leçon 1 : langage, langue et parole",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une cour, un enfant appelle sa mère, un chien aboie devant le portail et un feu passe au rouge dans la rue. Les trois « disent » quelque chose. Pourtant, on ne dirait pas que le feu parle. Pour comprendre la différence, la linguistique distingue des notions que la vie courante mélange."
+    },
+    {
+     "t": "titre",
+     "texte": "La linguistique"
+    },
+    {
+     "t": "definition",
+     "texte": "La linguistique est l’étude scientifique du langage et des langues. Elle décrit comment les gens parlent réellement. Elle ne donne pas de notes au « bon » ou au « mauvais » parler."
+    },
+    {
+     "t": "p",
+     "texte": "Il faut donc distinguer deux attitudes. La grammaire normative dit comment on doit parler : « il faut dire : je vais chez le médecin ». La linguistique descriptive constate que certains disent « je vais au médecin » et cherche qui le dit, quand et pourquoi."
+    },
+    {
+     "t": "titre",
+     "texte": "Langage, langue, parole"
+    },
+    {
+     "t": "definition",
+     "texte": "Le langage est la capacité humaine de communiquer et de penser avec des signes. Tous les êtres humains la possèdent."
+    },
+    {
+     "t": "definition",
+     "texte": "Une langue est un système de signes et de règles partagé par une communauté : le français, l’anglais, l’arabe, le bamanankan."
+    },
+    {
+     "t": "definition",
+     "texte": "La parole est l’usage concret d’une langue par une personne, à un moment précis."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Notion",
+      "Qui la possède ?",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Langage",
+       "Tout être humain",
+       "Pouvoir apprendre à parler"
+      ],
+      [
+       "Langue",
+       "Une communauté",
+       "Le français"
+      ],
+      [
+       "Parole",
+       "Une personne",
+       "La phrase que tu dis à midi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette distinction est associée à Ferdinand de Saussure, un linguiste suisse. Son Cours de linguistique générale a été publié en 1916, après sa mort, par Charles Bally et Albert Sechehaye à partir de notes de cours. La langue y est présentée comme un bien commun, et la parole comme un acte individuel."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le langage est une capacité, la langue est un système partagé, la parole est un acte personnel."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un bébé né dans une famille qui parle français est élevé dans une famille qui parle anglais. Quelle langue parlera-t-il ? Qu’est-ce que cela montre ?",
+     "corrige": [
+      "Il parlera la langue de la famille qui l’élève, ici l’anglais.",
+      "La capacité d’apprendre à parler vient avec l’être humain : c’est le langage.",
+      "La langue précise s’apprend au contact d’une communauté : elle n’est pas transmise par la naissance."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Langage humain et communication animale"
+    },
+    {
+     "t": "p",
+     "texte": "Les animaux communiquent aussi. L’abeille qui revient à la ruche exécute une danse qui indique aux autres la direction et la distance de la nourriture : Karl von Frisch l’a étudiée. Mais ce système reste limité à quelques types de messages."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Le langage humain parle de ce qui est absent, passé, futur ou imaginaire.",
+      "Avec un petit nombre de sons, il construit un nombre illimité de phrases nouvelles.",
+      "Il peut parler de lui-même : « Le mot chat a quatre lettres. »",
+      "Il s’apprend et se transforme au fil des générations."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas « langage » et « langue ». On dit « la langue française », pas « le langage français ». À l’inverse, les langues des signes des personnes sourdes sont de vraies langues, avec leur vocabulaire et leur grammaire. Ce ne sont pas de simples gestes."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe chaque élément : langage, langue ou parole. a) L’arabe. b) La salutation que ton voisin vient de prononcer. c) L’aptitude d’un enfant à apprendre à parler.",
+     "corrige": [
+      "a) Langue : un système partagé par une communauté.",
+      "b) Parole : un acte individuel et daté.",
+      "c) Langage : une capacité humaine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un perroquet répète « bonjour » chaque fois qu’on ouvre la porte. Peut-on dire qu’il possède le langage humain ? Justifie.",
+     "corrige": [
+      "Non. Il reproduit une suite de sons liée à une situation.",
+      "Il ne combine pas librement ce mot avec d’autres pour construire des phrases nouvelles.",
+      "Il ne peut pas parler d’un jour passé ou d’une personne imaginaire avec ces sons."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cours de linguistique générale de Saussure publié en 1916 par Bally et Sechehaye",
+    "Indice, icône, symbole attribués à Peirce ; danse des abeilles étudiée par Karl von Frisch",
+    "Six fonctions du langage de Jakobson ; double articulation de Martinet"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-signe-2",
+   "groupe": "Langue, langage, parole et signe",
+   "titre": "Leçon 2 : le signe linguistique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu vois de la fumée derrière une maison, puis le dessin d’une cigarette barrée sur un mur, puis tu lis le mot « feu ». Dans les trois cas, quelque chose te fait penser à autre chose. Mais le lien n’est pas le même."
+    },
+    {
+     "t": "titre",
+     "texte": "Indice, icône, symbole"
+    },
+    {
+     "t": "definition",
+     "texte": "Un signe est quelque chose qui représente autre chose pour quelqu’un."
+    },
+    {
+     "t": "p",
+     "texte": "On distingue souvent trois sortes de signes, d’après le philosophe américain Charles S. Peirce."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signe",
+      "Lien avec la chose",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Indice",
+       "Lien réel, de cause",
+       "La fumée pour le feu"
+      ],
+      [
+       "Icône",
+       "Ressemblance",
+       "Une photo, un plan"
+      ],
+      [
+       "Symbole",
+       "Convention",
+       "Le feu rouge"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le mot d’une langue est un signe par convention : rien dans les sons de « chien » ne ressemble à un chien."
+    },
+    {
+     "t": "titre",
+     "texte": "Signifiant et signifié"
+    },
+    {
+     "t": "definition",
+     "texte": "Pour Saussure, le signe linguistique unit deux faces : le signifiant, image des sons (ou forme écrite et gestuelle qui les remplace), et le signifié, l’idée ou concept associé."
+    },
+    {
+     "t": "p",
+     "texte": "Prends le mot « arbre ». Le signifiant est la suite de sons [aʁbʁ]. Le signifié est l’idée d’une grande plante à tronc et à branches. L’arbre réel planté devant toi s’appelle le référent. Il n’est pas une face du signe."
+    },
+    {
+     "t": "retenir",
+     "texte": "Signifiant et signifié sont inséparables, comme les deux côtés d’une feuille de papier. Le référent est la chose du monde dont on parle."
+    },
+    {
+     "t": "titre",
+     "texte": "Les propriétés du signe"
+    },
+    {
+     "t": "p",
+     "texte": "Premièrement, le signe est arbitraire : aucun lien naturel n’oblige à associer tel son à telle idée. La preuve est que la même idée se dit « chien » en français et « dog » en anglais."
+    },
+    {
+     "t": "attention",
+     "texte": "Arbitraire ne veut pas dire que chacun choisit comme il veut. La convention est collective. Si tu appelles seul une table « nuage », personne ne te comprendra."
+    },
+    {
+     "t": "p",
+     "texte": "Les onomatopées comme « cocorico » imitent un bruit, mais en partie seulement : le coq anglais fait « cock-a-doodle-doo ». La convention reste forte."
+    },
+    {
+     "t": "p",
+     "texte": "Deuxièmement, le signifiant est linéaire : les sons se suivent dans le temps, un à un. On ne peut pas prononcer deux mots en même temps."
+    },
+    {
+     "t": "p",
+     "texte": "Troisièmement, la valeur d’un signe dépend des autres signes de la langue. Le français a un seul mot, « mouton », pour l’animal et pour sa viande dans « manger du mouton ». L’anglais distingue « sheep », l’animal, et « mutton », la viande. Les deux mots n’ont donc pas la même valeur."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un signe linguistique",
+     "etapes": [
+      "Écris le signifiant entre crochets, en sons.",
+      "Définis le signifié par une courte phrase.",
+      "Donne un référent possible dans une situation précise.",
+      "Montre l’arbitraire avec le mot d’une autre langue."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse le signe « maison ».",
+     "corrige": [
+      "Signifiant : [mɛzɔ̃].",
+      "Signifié : bâtiment fait pour qu’on y habite.",
+      "Référent : par exemple la maison de ta tante, celle dont tu parles.",
+      "Arbitraire : l’anglais dit « house » pour une idée proche."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Dénotation et connotation"
+    },
+    {
+     "t": "definition",
+     "texte": "La dénotation est le sens de base, commun à tous. La connotation est l’ensemble des valeurs ajoutées : émotion, jugement, image."
+    },
+    {
+     "t": "p",
+     "texte": "« Lion » dénote un grand félin. Dans « ce joueur est un lion », le mot connote le courage."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dis s’il s’agit d’un indice, d’une icône ou d’un symbole. a) Des traces de pas dans le sable. b) Le portrait d’une personne. c) La colombe pour la paix.",
+     "corrige": [
+      "a) Indice : les traces sont causées par le passage.",
+      "b) Icône : le portrait ressemble à la personne.",
+      "c) Symbole : le lien avec la paix vient d’une convention culturelle."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève écrit : « Le signifié du mot table, c’est la table posée dans la classe. » Corrige-le.",
+     "corrige": [
+      "La table posée dans la classe est un référent.",
+      "Le signifié est l’idée de table : un meuble avec un plateau porté par un ou plusieurs pieds.",
+      "La preuve : on peut comprendre le mot « table » même quand aucune table n’est là."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cours de linguistique générale de Saussure publié en 1916 par Bally et Sechehaye",
+    "Indice, icône, symbole attribués à Peirce ; danse des abeilles étudiée par Karl von Frisch",
+    "Six fonctions du langage de Jakobson ; double articulation de Martinet"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-signe-3",
+   "groupe": "Langue, langage, parole et signe",
+   "titre": "Leçon 3 : communiquer avec la langue",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu dis « Allô, tu m’entends ? » au téléphone. Tu ne donnes aucune information sur le monde : tu vérifies que la communication passe. Une phrase peut donc servir à bien autre chose qu’informer."
+    },
+    {
+     "t": "titre",
+     "texte": "Le schéma de la communication"
+    },
+    {
+     "t": "p",
+     "texte": "Le linguiste Roman Jakobson décrit six éléments dans un acte de communication, et associe à chacun une fonction du langage."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément mis en avant",
+      "Fonction",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Le locuteur",
+       "Expressive",
+       "« Quelle joie ! »"
+      ],
+      [
+       "Le destinataire",
+       "Conative",
+       "« Viens ici. »"
+      ],
+      [
+       "Le contexte",
+       "Référentielle",
+       "« Le marché ouvre à huit heures. »"
+      ],
+      [
+       "Le contact",
+       "Phatique",
+       "« Allô ? »"
+      ],
+      [
+       "Le code",
+       "Métalinguistique",
+       "« Que veut dire phatique ? »"
+      ],
+      [
+       "Le message lui-même",
+       "Poétique",
+       "« Qui vivra verra. »"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Le code est le système de signes commun, par exemple la langue. Le locuteur est celui qui parle. Le destinataire est celui à qui l’on parle."
+    },
+    {
+     "t": "retenir",
+     "texte": "Une même phrase peut remplir plusieurs fonctions. On cherche la fonction dominante."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver la fonction dominante",
+     "etapes": [
+      "Demande-toi à quoi sert surtout la phrase.",
+      "Repère les indices : « je » et exclamations (expressive), impératif et « tu » (conative), mots sur les mots (métalinguistique), rimes et rythme (poétique).",
+      "Justifie ta réponse avec un indice de la phrase."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle est la fonction dominante de « Ferme la porte, s’il te plaît » ?",
+     "corrige": [
+      "La phrase cherche à faire agir quelqu’un.",
+      "On y trouve un impératif et la deuxième personne.",
+      "La fonction dominante est conative."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La double articulation"
+    },
+    {
+     "t": "p",
+     "texte": "André Martinet a montré que les langues sont construites sur deux niveaux. On les appelle la double articulation."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Première articulation : la phrase se découpe en unités qui ont un sens, les monèmes (on dit souvent morphèmes).",
+      "Deuxième articulation : chaque unité se découpe en sons distinctifs sans sens, les phonèmes."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans « nous chanterons », on peut isoler « nous », « chant », « r » (marque du futur, précédée ici d’un « e ») et « ons » (marque de la personne). L’unité « chant » se découpe ensuite en deux phonèmes : /ʃ/ et /ɑ̃/."
+    },
+    {
+     "t": "p",
+     "texte": "Ce principe est très économique : avec quelques dizaines de phonèmes, une langue forme des milliers de mots."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne découpe pas en lettres. « chant » a cinq lettres mais seulement deux sons."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la fonction dominante : a) « Aïe, que j’ai mal ! » b) « Le mot verbe est un nom. » c) « Tu vois ce que je veux dire ? »",
+     "corrige": [
+      "a) Expressive : le locuteur exprime ce qu’il ressent.",
+      "b) Métalinguistique : la phrase parle d’un mot.",
+      "c) Phatique : on vérifie que l’autre suit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Découpe « les fleurs jaunissent » en unités de sens à l’écrit, puis dis ce qu’est la deuxième articulation.",
+     "corrige": [
+      "On peut isoler : « les » (article pluriel), « fleur », « s » (pluriel écrit), « jaun » (couleur), « iss » (élément du verbe « jaunir », qui veut dire devenir jaune), « ent » (troisième personne du pluriel).",
+      "À l’oral, le « s » de « fleurs » et le « ent » du verbe ne s’entendent pas. Le pluriel s’entend dans « les » et dans le son [s] de « jaunissent » : compare avec « la fleur jaunit ».",
+      "La deuxième articulation découpe chaque unité en phonèmes, par exemple « fleur » en /f/, /l/, /œ/, /ʁ/."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir et combiner"
+    },
+    {
+     "t": "p",
+     "texte": "Quand tu parles, tu fais deux choses à la fois. Tu choisis chaque mot parmi d’autres possibles, et tu le places à côté d’autres mots."
+    },
+    {
+     "t": "definition",
+     "texte": "Le rapport paradigmatique relie des éléments qui peuvent occuper la même place. Le rapport syntagmatique relie des éléments qui se suivent dans la phrase."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Choix possibles",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "mon, ton, ce",
+       "mon frère dort"
+      ],
+      [
+       "frère, voisin, chat",
+       "mon chat dort"
+      ],
+      [
+       "dort, chante, part",
+       "mon chat part"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La première colonne montre des choix qui s’excluent : on dit « mon » ou « ce », pas les deux. La seconde montre la combinaison : chaque mot choisi s’accorde avec ses voisins."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans « le boulanger vend du pain », donne un remplacement paradigmatique pour « pain » et un rapport syntagmatique.",
+     "corrige": [
+      "On peut remplacer « pain » par « lait » : les deux peuvent occuper la même place.",
+      "« le » et « boulanger » ont un rapport syntagmatique : ils se suivent et forment un groupe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Synchronie et diachronie"
+    },
+    {
+     "t": "definition",
+     "texte": "Étudier une langue en synchronie, c’est la décrire à un moment donné. L’étudier en diachronie, c’est suivre ses changements dans le temps."
+    },
+    {
+     "t": "p",
+     "texte": "Expliquer comment on emploie aujourd’hui le passé composé est une étude synchronique. Expliquer comment le latin a peu à peu donné le français est une étude diachronique. Saussure demande de ne pas mélanger les deux points de vue : pour comprendre son propre parler, un locuteur n’a pas besoin d’en connaître l’histoire."
+    }
+   ],
+   "a_verifier": [
+    "Cours de linguistique générale de Saussure publié en 1916 par Bally et Sechehaye",
+    "Indice, icône, symbole attribués à Peirce ; danse des abeilles étudiée par Karl von Frisch",
+    "Six fonctions du langage de Jakobson ; double articulation de Martinet"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-signe-4",
+   "groupe": "Langue, langage, parole et signe",
+   "titre": "Exercices corrigés : langage et signe",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche chaque réponse sur ta feuille avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis langage, langue et parole en une phrase chacun.",
+     "corrige": [
+      "Le langage est la capacité humaine de communiquer avec des signes.",
+      "La langue est un système de signes et de règles partagé par une communauté.",
+      "La parole est l’usage qu’une personne fait de la langue à un moment donné."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pour le mot « eau », donne le signifiant, le signifié et un référent possible.",
+     "corrige": [
+      "Signifiant : [o].",
+      "Signifié : le liquide que l’on boit, sans couleur ni odeur quand il est pur.",
+      "Référent : l’eau du seau que tu portes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un ciel très noir annonce la pluie. Le dessin d’un robinet sur une carte indique un point d’eau. Un drapeau représente un pays. Nomme les trois sortes de signes.",
+     "corrige": [
+      "Le ciel noir est un indice.",
+      "Le dessin du robinet est une icône.",
+      "Le drapeau est un symbole."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne deux arguments qui montrent que le signe linguistique est arbitraire, puis réponds à l’objection des onomatopées.",
+     "corrige": [
+      "Argument 1 : la même idée se dit différemment selon les langues : « chien », « dog ».",
+      "Argument 2 : un même son peut porter des sens différents : [vɛʁ] désigne le ver, le verre ou la couleur verte.",
+      "Objection : les onomatopées imitent un bruit. Réponse : elles sont peu nombreuses et varient d’une langue à l’autre, donc la convention y joue encore."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans une classe, l’enseignant dit : « Sortez vos cahiers. Vous m’entendez au fond ? Le mot cahier est masculin. » Donne la fonction dominante de chaque phrase.",
+     "corrige": [
+      "« Sortez vos cahiers » : conative, car on veut faire agir.",
+      "« Vous m’entendez au fond ? » : phatique, car on vérifie le contact.",
+      "« Le mot cahier est masculin » : métalinguistique, car on parle du code."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi « maigre » et « mince » n’ont pas la même connotation.",
+     "corrige": [
+      "Les deux mots dénotent une faible épaisseur du corps.",
+      "« Mince » connote souvent l’élégance.",
+      "« Maigre » connote souvent le manque de nourriture ou la faiblesse."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Parler, est-ce seulement communiquer ? » Propose une introduction et un plan.",
+     "corrige": [
+      "Introduction : « Quand nous demandons l’heure, la parole sert à obtenir un renseignement. On pourrait croire que parler, c’est toujours transmettre une information. Pourtant, on parle aussi pour saluer, pour jouer avec les mots ou pour réfléchir seul. Parler se réduit-il donc à communiquer ? »",
+      "Partie 1 : parler sert bien à communiquer (fonctions référentielle et conative).",
+      "Partie 2 : la parole fait aussi autre chose (fonctions expressive, poétique, métalinguistique).",
+      "Partie 3 : la langue aide à organiser la pensée et à vivre ensemble (salutations, fonction phatique).",
+      "Conclusion : communiquer est une fonction centrale, mais pas la seule."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe qui explique la phrase : « La langue est à la fois commune et utilisée par chacun à sa manière. »",
+     "corrige": [
+      "« La langue est un système que les membres d’une communauté partagent : sans règles et sans mots communs, personne ne se comprendrait. Mais ce système n’existe en actes que par la parole. Chaque personne choisit ses mots, son ton et la longueur de ses phrases. Deux élèves qui racontent le même match ne diront pas la même chose. La langue est donc commune, tandis que la parole est personnelle. L’une rend l’autre possible, et l’usage répété de la parole peut à la longue changer la langue. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique à un camarade pourquoi les mots d’une langue peuvent changer de sens alors que le signe repose sur une convention.",
+     "corrige": [
+      "La convention est collective : une personne seule ne peut pas la changer.",
+      "Mais comme aucun lien naturel n’attache le son à l’idée, l’usage de la communauté peut le déplacer avec le temps.",
+      "Exemple : « souris » désigne un petit animal et aussi l’outil de l’ordinateur.",
+      "L’étude de ce changement relève de la diachronie."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Je sais…"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "distinguer langage, langue et parole",
+      "analyser un signe : signifiant, signifié, référent",
+      "expliquer l’arbitraire et la linéarité du signe",
+      "trouver la fonction dominante d’un message",
+      "expliquer la double articulation"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cours de linguistique générale de Saussure publié en 1916 par Bally et Sechehaye",
+    "Indice, icône, symbole attribués à Peirce ; danse des abeilles étudiée par Karl von Frisch",
+    "Six fonctions du langage de Jakobson ; double articulation de Martinet"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-sons-1",
+   "groupe": "Les sons : phonétique et phonologie",
+   "titre": "Leçon 1 : transcrire les sons",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le mot « oiseau » s’écrit avec six lettres. Quand tu le prononces, tu n’entends ni « o », ni « i », ni « s ». L’écriture et les sons ne coïncident pas. Pour noter exactement les sons, les linguistes utilisent un alphabet spécial."
+    },
+    {
+     "t": "titre",
+     "texte": "Phonétique et phonologie"
+    },
+    {
+     "t": "definition",
+     "texte": "La phonétique étudie les sons de la parole : comment on les produit et comment on les entend."
+    },
+    {
+     "t": "definition",
+     "texte": "La phonologie étudie les sons qui servent à distinguer des mots dans une langue donnée."
+    },
+    {
+     "t": "titre",
+     "texte": "L’alphabet phonétique international"
+    },
+    {
+     "t": "definition",
+     "texte": "L’alphabet phonétique international (API) attribue un signe à chaque son. La transcription phonétique s’écrit entre crochets : [ʃa] pour « chat »."
+    },
+    {
+     "t": "retenir",
+     "texte": "En API, un signe note toujours le même son, et un son est toujours noté par le même signe."
+    },
+    {
+     "t": "titre",
+     "texte": "Les voyelles orales du français"
+    },
+    {
+     "t": "p",
+     "texte": "Une voyelle est un son pour lequel l’air sort sans rencontrer d’obstacle. Elle est orale quand l’air passe seulement par la bouche."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signe",
+      "Mot",
+      "Transcription"
+     ],
+     "lignes": [
+      [
+       "[i]",
+       "lit",
+       "[li]"
+      ],
+      [
+       "[e]",
+       "été",
+       "[ete]"
+      ],
+      [
+       "[ɛ]",
+       "mère",
+       "[mɛʁ]"
+      ],
+      [
+       "[a]",
+       "patte",
+       "[pat]"
+      ],
+      [
+       "[y]",
+       "rue",
+       "[ʁy]"
+      ],
+      [
+       "[ø]",
+       "deux",
+       "[dø]"
+      ],
+      [
+       "[œ]",
+       "sœur",
+       "[sœʁ]"
+      ],
+      [
+       "[ə]",
+       "le",
+       "[lə]"
+      ],
+      [
+       "[u]",
+       "roue",
+       "[ʁu]"
+      ],
+      [
+       "[o]",
+       "beau",
+       "[bo]"
+      ],
+      [
+       "[ɔ]",
+       "porte",
+       "[pɔʁt]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On note aussi [ɑ] une voyelle « a » prononcée en arrière, comme dans « pâte » chez certaines personnes. Beaucoup de francophones ne la distinguent plus de [a]."
+    },
+    {
+     "t": "titre",
+     "texte": "Les voyelles nasales et les semi-voyelles"
+    },
+    {
+     "t": "definition",
+     "texte": "Une voyelle est nasale quand une partie de l’air passe aussi par le nez. On la note avec un tilde au-dessus du signe."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signe",
+      "Mot",
+      "Transcription"
+     ],
+     "lignes": [
+      [
+       "[ɑ̃]",
+       "vent",
+       "[vɑ̃]"
+      ],
+      [
+       "[ɔ̃]",
+       "bon",
+       "[bɔ̃]"
+      ],
+      [
+       "[ɛ̃]",
+       "vin",
+       "[vɛ̃]"
+      ],
+      [
+       "[œ̃]",
+       "brun",
+       "[bʁœ̃]"
+      ],
+      [
+       "[j]",
+       "yeux",
+       "[jø]"
+      ],
+      [
+       "[w]",
+       "oui",
+       "[wi]"
+      ],
+      [
+       "[ɥ]",
+       "nuit",
+       "[nɥi]"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les sons [j], [w] et [ɥ] sont des semi-voyelles : proches d’une voyelle, ils s’appuient sur la voyelle voisine dans la même syllabe. Beaucoup de locuteurs prononcent [œ̃] comme [ɛ̃] : « brun » devient alors [bʁɛ̃]."
+    },
+    {
+     "t": "methode",
+     "titre": "Transcrire un mot",
+     "etapes": [
+      "Prononce le mot à voix basse, lentement.",
+      "Oublie l’orthographe et compte les sons.",
+      "Note chaque son avec son signe, entre crochets.",
+      "Relis la transcription à voix haute pour contrôler."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Transcris « poisson » et « poison ».",
+     "corrige": [
+      "Poisson : [p], [w], [a], puis le son sifflant sans vibration [s], puis [ɔ̃]. On écrit [pwasɔ̃].",
+      "Poison : la même suite, mais avec [z] : [pwazɔ̃].",
+      "Un seul son change, et le sens change."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La lettre « e » finale ne se prononce souvent pas. « table » se transcrit [tabl] dans la prononciation courante. Les lettres muettes n’apparaissent pas."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Transcris : « roi », « temps », « fille ».",
+     "corrige": [
+      "« roi » : [ʁwa].",
+      "« temps » : [tɑ̃]. Les lettres « m », « p » et « s » ne sont pas prononcées comme des consonnes.",
+      "« fille » : [fij]."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Écris en français les mots notés [ʃo], [fam] et [mɛ̃]. Donne toutes les orthographes que tu connais pour le dernier.",
+     "corrige": [
+      "[ʃo] : « chaud » ou « show ».",
+      "[fam] : « femme ».",
+      "[mɛ̃] : « main » ou « maint »."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une lettre, un son : pas en français"
+    },
+    {
+     "t": "p",
+     "texte": "Quatre écarts expliquent les difficultés de l’orthographe française. L’API permet de les voir clairement."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Écart",
+      "Exemple",
+      "Sons"
+     ],
+     "lignes": [
+      [
+       "Un son, plusieurs écritures",
+       "eau, au, o",
+       "[o]"
+      ],
+      [
+       "Une lettre, plusieurs sons",
+       "car, cire",
+       "[k], [s]"
+      ],
+      [
+       "Deux lettres, un son",
+       "ch, ou, on",
+       "[ʃ], [u], [ɔ̃]"
+      ],
+      [
+       "Lettre muette",
+       "petit, nez",
+       "pas de son"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La lettre « x » fait l’inverse de « ch » : une seule lettre peut noter deux sons, comme dans « taxi » [taksi]. Dans « examen » [ɛɡzamɛ̃], elle note [ɡz]."
+    },
+    {
+     "t": "definition",
+     "texte": "Des homophones sont des mots qui se prononcent de la même façon mais qui ont des sens différents."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pourquoi « mer », « mère » et « maire » posent-ils un problème à l’écrit mais aucun problème de transcription ?",
+     "corrige": [
+      "Les trois se disent [mɛʁ] : l’API les note de la même façon.",
+      "À l’écrit, l’orthographe les distingue.",
+      "À l’oral, c’est le contexte qui indique le sens : « la mer est calme », « le maire a parlé »."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Transcriptions API, classement des consonnes et des voyelles, découpages en morphèmes : revérifiés à la relecture, sans source lue",
+    "Exemples espagnols (pero et perro ; término, termino, terminó) et chinois mandarin langue à tons"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-sons-2",
+   "groupe": "Les sons : phonétique et phonologie",
+   "titre": "Leçon 2 : comment on produit les sons",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pose la main sur ta gorge et prononce « sss », puis « zzz ». Tu sens une vibration seulement pour le second. Une petite différence dans le corps produit deux sons distincts."
+    },
+    {
+     "t": "titre",
+     "texte": "Les organes de la parole"
+    },
+    {
+     "t": "p",
+     "texte": "L’air vient des poumons et traverse le larynx, où se trouvent les cordes vocales. Il passe ensuite par la gorge, puis sort par la bouche, et parfois par le nez. La langue, les dents, les lèvres et le palais modifient le son."
+    },
+    {
+     "t": "titre",
+     "texte": "Décrire une consonne"
+    },
+    {
+     "t": "definition",
+     "texte": "Une consonne est un son produit avec un obstacle, total ou partiel, sur le passage de l’air."
+    },
+    {
+     "t": "p",
+     "texte": "On la décrit par trois questions."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Les cordes vocales vibrent-elles ? Si oui, la consonne est sonore (voisée). Sinon, elle est sourde (non voisée).",
+      "Comment l’air passe-t-il ? C’est le mode d’articulation.",
+      "Où est l’obstacle ? C’est le lieu d’articulation."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mode",
+      "Ce qui se passe",
+      "Consonnes"
+     ],
+     "lignes": [
+      [
+       "Occlusive",
+       "Fermeture puis ouverture",
+       "p b t d k ɡ"
+      ],
+      [
+       "Fricative",
+       "Passage étroit, frottement",
+       "f v s z ʃ ʒ ʁ"
+      ],
+      [
+       "Nasale",
+       "Air par le nez",
+       "m n ɲ ŋ"
+      ],
+      [
+       "Latérale",
+       "Air sur les côtés",
+       "l"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lieu",
+      "Organes",
+      "Consonnes"
+     ],
+     "lignes": [
+      [
+       "Bilabial",
+       "Les deux lèvres",
+       "p b m"
+      ],
+      [
+       "Labiodental",
+       "Lèvre et dents",
+       "f v"
+      ],
+      [
+       "Dental",
+       "Langue et dents",
+       "t d n"
+      ],
+      [
+       "Alvéolaire",
+       "Langue et gencive",
+       "s z l"
+      ],
+      [
+       "Post-alvéolaire",
+       "Juste derrière",
+       "ʃ ʒ"
+      ],
+      [
+       "Palatal",
+       "Palais dur",
+       "ɲ"
+      ],
+      [
+       "Vélaire",
+       "Voile du palais",
+       "k ɡ ŋ"
+      ],
+      [
+       "Uvulaire",
+       "Luette",
+       "ʁ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Selon les descriptions et les personnes, [s], [z] et [l] peuvent être classés avec les dentales. [ɲ] est le son de « agneau », [ŋ] celui de « parking », [ʃ] celui de « chat », [ʒ] celui de « joue »."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sourde",
+      "Sonore",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "[p]",
+       "[b]",
+       "pain, bain"
+      ],
+      [
+       "[t]",
+       "[d]",
+       "toit, doigt"
+      ],
+      [
+       "[k]",
+       "[ɡ]",
+       "car, gare"
+      ],
+      [
+       "[f]",
+       "[v]",
+       "fin, vin"
+      ],
+      [
+       "[s]",
+       "[z]",
+       "dessert, désert"
+      ],
+      [
+       "[ʃ]",
+       "[ʒ]",
+       "chou, joue"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Décrire une voyelle"
+    },
+    {
+     "t": "p",
+     "texte": "Pour une voyelle, on regarde quatre choses : la bouche est-elle fermée ou ouverte ? La langue est-elle en avant ou en arrière ? Les lèvres sont-elles arrondies ? L’air passe-t-il aussi par le nez ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Voyelle",
+      "Position",
+      "Lèvres"
+     ],
+     "lignes": [
+      [
+       "[i]",
+       "Fermée, avant",
+       "Étirées"
+      ],
+      [
+       "[y]",
+       "Fermée, avant",
+       "Arrondies"
+      ],
+      [
+       "[u]",
+       "Fermée, arrière",
+       "Arrondies"
+      ],
+      [
+       "[a]",
+       "Ouverte",
+       "Non arrondies"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Décris la consonne [b].",
+     "corrige": [
+      "Les cordes vocales vibrent : elle est sonore.",
+      "Les lèvres se ferment puis s’ouvrent : elle est occlusive.",
+      "L’obstacle est aux deux lèvres : elle est bilabiale.",
+      "[b] est une occlusive bilabiale sonore."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Décrire une consonne",
+     "etapes": [
+      "Vérifie la vibration avec la main sur la gorge.",
+      "Observe si l’air est bloqué, freiné ou dévié par le nez.",
+      "Repère l’endroit où les organes se rapprochent."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas sonore et fort. Une consonne sonore fait vibrer les cordes vocales, même dite tout bas."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Décris [t] et [v].",
+     "corrige": [
+      "[t] : occlusive dentale sourde.",
+      "[v] : fricative labiodentale sonore."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Quel trait oppose [s] et [z] ? [i] et [y] ?",
+     "corrige": [
+      "[s] est sourde et [z] est sonore. Le mode et le lieu sont les mêmes.",
+      "[i] a les lèvres étirées, [y] les lèvres arrondies. La langue reste en avant et la bouche fermée."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Transcriptions API, classement des consonnes et des voyelles, découpages en morphèmes : revérifiés à la relecture, sans source lue",
+    "Exemples espagnols (pero et perro ; término, termino, terminó) et chinois mandarin langue à tons"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-sons-3",
+   "groupe": "Les sons : phonétique et phonologie",
+   "titre": "Leçon 3 : le phonème",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Si tu dis « bain » au lieu de « pain » chez le boulanger, il peut ne pas comprendre. Un seul son a changé, et le mot aussi. Certaines différences de sons comptent donc pour le sens, d’autres non."
+    },
+    {
+     "t": "titre",
+     "texte": "Le phonème"
+    },
+    {
+     "t": "definition",
+     "texte": "Un phonème est la plus petite unité sonore qui permet de distinguer deux mots dans une langue. On le note entre barres obliques : /p/."
+    },
+    {
+     "t": "definition",
+     "texte": "Une paire minimale est formée de deux mots qui ne diffèrent que par un seul son, au même endroit : /pɛ̃/ « pain » et /bɛ̃/ « bain »."
+    },
+    {
+     "t": "p",
+     "texte": "La méthode qui consiste à remplacer un son par un autre pour voir si le sens change s’appelle la commutation."
+    },
+    {
+     "t": "methode",
+     "titre": "Prouver que deux sons sont deux phonèmes",
+     "etapes": [
+      "Cherche deux mots où un seul son change.",
+      "Vérifie que les deux mots ont des sens différents.",
+      "Écris-les en API, puis conclus."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que /y/ et /u/ sont deux phonèmes du français.",
+     "corrige": [
+      "« rue » se dit /ʁy/ et « roue » se dit /ʁu/.",
+      "Un seul son change et le sens change.",
+      "/y/ et /u/ sont donc deux phonèmes distincts."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les variantes"
+    },
+    {
+     "t": "definition",
+     "texte": "Deux sons sont des variantes d’un même phonème quand le remplacement de l’un par l’autre ne change pas le sens."
+    },
+    {
+     "t": "p",
+     "texte": "En français, on peut prononcer le « r » avec la pointe de la langue (on le note [r]) ou au fond de la gorge ([ʁ]). Le mot « rue » reste compris. Ce sont deux variantes d’un seul phonème. Dans d’autres langues, deux « r » différents peuvent distinguer des mots : en espagnol, « pero » (mais) et « perro » (chien)."
+    },
+    {
+     "t": "retenir",
+     "texte": "Chaque langue choisit ses oppositions. Une différence qui compte dans une langue peut ne pas compter dans une autre."
+    },
+    {
+     "t": "p",
+     "texte": "C’est pourquoi il est difficile d’entendre certains sons d’une langue étrangère : l’oreille les range avec les phonèmes qu’elle connaît déjà."
+    },
+    {
+     "t": "titre",
+     "texte": "La syllabe et l’intonation"
+    },
+    {
+     "t": "definition",
+     "texte": "La syllabe est un groupe de sons prononcé d’une seule émission de voix, organisé en français autour d’une voyelle."
+    },
+    {
+     "t": "p",
+     "texte": "Une syllabe est ouverte si elle finit par une voyelle, comme [pa]. Elle est fermée si elle finit par une consonne, comme [paʁ]."
+    },
+    {
+     "t": "p",
+     "texte": "L’intonation est la mélodie de la phrase. « Tu viens. » descend à la fin, « Tu viens ? » monte : les sons sont les mêmes, le sens diffère."
+    },
+    {
+     "t": "p",
+     "texte": "Certaines langues, appelées langues à tons, utilisent aussi la hauteur de la voix pour distinguer des mots. C’est le cas du chinois mandarin."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve une paire minimale pour /f/ et /v/.",
+     "corrige": [
+      "« fin » /fɛ̃/ et « vin » /vɛ̃/.",
+      "Seule la première consonne change et le sens change."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« dessus » et « dessous » forment-ils une paire minimale ? Justifie.",
+     "corrige": [
+      "On transcrit /dəsy/ et /dəsu/.",
+      "Seule la dernière voyelle change et les sens sont opposés.",
+      "C’est une paire minimale qui prouve l’opposition entre /y/ et /u/."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’accent et le rythme"
+    },
+    {
+     "t": "p",
+     "texte": "En français, on insiste un peu sur la dernière syllabe d’un groupe de mots, en l’allongeant légèrement. Dans « un bon repas », c’est la syllabe « pas » qui ressort. Dans « un repas copieux », c’est « pieux » : le mot « repas » perd son relief. L’accent français appartient donc au groupe plus qu’au mot."
+    },
+    {
+     "t": "p",
+     "texte": "Dans d’autres langues, la place de l’accent sert à distinguer des mots. En espagnol, « término » (le terme), « termino » (je termine) et « terminó » (il termina) se distinguent par la syllabe accentuée."
+    },
+    {
+     "t": "p",
+     "texte": "Une pause peut aussi changer le sens. « Mange, mon enfant » s’adresse à l’enfant pour qu’il mange. Sans la pause, « Mange mon enfant » aurait un sens tout différent. À l’écrit, la virgule note cette séparation."
+    },
+    {
+     "t": "titre",
+     "texte": "Les sons dans la chaîne parlée"
+    },
+    {
+     "t": "p",
+     "texte": "On ne prononce pas les mots un par un, avec un silence entre eux. Ils s’enchaînent."
+    },
+    {
+     "t": "definition",
+     "texte": "L’enchaînement consiste à attacher la consonne finale prononcée d’un mot à la voyelle qui suit : « il arrive » se découpe [i.la.ʁiv]."
+    },
+    {
+     "t": "definition",
+     "texte": "La liaison fait entendre, devant une voyelle, une consonne finale muette quand le mot est seul : « les » [le], mais « les amis » [le.za.mi]."
+    },
+    {
+     "t": "definition",
+     "texte": "L’élision supprime une voyelle devant une autre voyelle : « le arbre » devient « l’arbre » [laʁbʁ]."
+    },
+    {
+     "t": "attention",
+     "texte": "Dans la liaison, la lettre ne garde pas toujours son son habituel. Dans « grand homme », le « d » se prononce [t] : [ɡʁɑ̃.tɔm]. Dans « les amis », le « s » se prononce [z]."
+    },
+    {
+     "t": "retenir",
+     "texte": "La syllabe parlée peut réunir des sons de deux mots différents. C’est une raison pour laquelle un débutant a du mal à repérer les mots à l’oral."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Transcris « les enfants arrivent » en montrant les syllabes.",
+     "corrige": [
+      "Liaison entre « les » et « enfants » : on entend [z].",
+      "On transcrit [le.zɑ̃.fɑ̃.a.ʁiv].",
+      "La liaison entre « enfants » et « arrivent » ne se fait généralement pas dans la conversation courante."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Transcriptions API, classement des consonnes et des voyelles, découpages en morphèmes : revérifiés à la relecture, sans source lue",
+    "Exemples espagnols (pero et perro ; término, termino, terminó) et chinois mandarin langue à tons"
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--f-sons-4",
+   "groupe": "Les sons : phonétique et phonologie",
+   "titre": "Exercices corrigés : les sons",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Transcris : « lune », « bon », « huit ».",
+     "corrige": [
+      "« lune » : [lyn].",
+      "« bon » : [bɔ̃]. Le « n » ne se prononce pas à part.",
+      "« huit » : [ɥit]."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Compte les lettres et les sons de « beaucoup ».",
+     "corrige": [
+      "Le mot a huit lettres.",
+      "Il se prononce [boku] : quatre sons."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe en sourdes et sonores : [p], [d], [f], [ʒ], [k], [z].",
+     "corrige": [
+      "Sourdes : [p], [f], [k].",
+      "Sonores : [d], [ʒ], [z]."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Écris en français : [ʒaʁdɛ̃], [ɑ̃fɑ̃], [ʁəɡaʁ].",
+     "corrige": [
+      "[ʒaʁdɛ̃] : « jardin ».",
+      "[ɑ̃fɑ̃] : « enfant ».",
+      "[ʁəɡaʁ] : « regard »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve des paires minimales pour /t/ et /d/, /ɔ̃/ et /ɑ̃/.",
+     "corrige": [
+      "/t/ et /d/ : « toit » /twa/ et « doigt » /dwa/.",
+      "/ɔ̃/ et /ɑ̃/ : « bon » /bɔ̃/ et « banc » /bɑ̃/."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Découpe en syllabes [paʁti] et [ami], puis dis si chaque syllabe est ouverte ou fermée.",
+     "corrige": [
+      "[paʁ.ti] : [paʁ] est fermée, [ti] est ouverte.",
+      "[a.mi] : [a] est ouverte, [mi] est ouverte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transcris « un petit ami » et indique la liaison.",
+     "corrige": [
+      "On entend [œ̃.pə.ti.ta.mi], ou [ɛ̃.pə.ti.ta.mi].",
+      "La liaison porte sur le [t] de « petit », qui est muet quand le mot est seul.",
+      "Il n’y a pas de liaison après « un », car « petit » commence par une consonne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dis si l’on a une liaison, un enchaînement ou une élision : « l’école », « nos écoles », « une école ».",
+     "corrige": [
+      "« l’école » : élision de la voyelle de « la ».",
+      "« nos écoles » : liaison, on entend [z].",
+      "« une école » : enchaînement, le [n] déjà prononcé dans « une » passe à la syllabe suivante."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique la différence entre phonétique et phonologie à partir du « r » français.",
+     "corrige": [
+      "La phonétique décrit les deux prononciations : [r] avec la pointe de la langue, [ʁ] au fond de la gorge. Elles sont différentes à l’oreille et par l’articulation.",
+      "La phonologie constate que les échanger ne change pas le sens d’un mot français.",
+      "Il n’y a donc qu’un seul phonème, avec deux variantes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une personne prononce « rue » comme « roue ». Explique la difficulté possible et propose un exercice.",
+     "corrige": [
+      "La langue qu’elle connaît le mieux n’oppose peut-être pas /y/ et /u/ : son oreille range les deux sons ensemble.",
+      "Exercice 1 : écouter des paires comme « rue » et « roue », « su » et « sous », et dire si les mots sont identiques.",
+      "Exercice 2 : dire [i] puis arrondir les lèvres sans bouger la langue, ce qui donne [y].",
+      "Cette difficulté n’a rien à voir avec l’intelligence : elle vient des habitudes de l’oreille."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Je sais…"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "transcrire des mots simples en API",
+      "décrire une consonne par la voix, le mode et le lieu",
+      "distinguer voyelle orale et voyelle nasale",
+      "prouver une opposition avec une paire minimale",
+      "distinguer son, phonème et variante"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Transcriptions API, classement des consonnes et des voyelles, découpages en morphèmes : revérifiés à la relecture, sans source lue",
+    "Exemples espagnols (pero et perro ; término, termino, terminó) et chinois mandarin langue à tons"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "TERM-TLL-linguistique--q-langues-societe",
+   "groupe": "Les langues dans la société",
+   "titre": "Quiz : les langues dans la société",
+   "questions": [
+    {
+     "q": "La sociolinguistique étudie :",
+     "choix": [
+      "les organes de la parole",
+      "les rapports entre langues et société",
+      "seulement l’orthographe",
+      "la communication des abeilles"
+     ],
+     "bonne": 1,
+     "explication": "Elle relie les usages aux situations et aux groupes."
+    },
+    {
+     "q": "« nonante » en Suisse illustre une variation :",
+     "choix": [
+      "selon le lieu",
+      "selon le métier",
+      "de situation",
+      "de genre"
+     ],
+     "bonne": 0,
+     "explication": "C’est un usage géographique."
+    },
+    {
+     "q": "Une langue véhiculaire sert :",
+     "choix": [
+      "à écrire seulement",
+      "à parler dans une seule famille",
+      "à communiquer entre groupes différents",
+      "à la religion seulement"
+     ],
+     "bonne": 2,
+     "explication": "Elle fait le pont entre des langues premières différentes."
+    },
+    {
+     "q": "Selon la Constitution de 2023, le français au Mali est :",
+     "choix": [
+      "la seule langue officielle",
+      "interdit à l’école",
+      "une langue nationale",
+      "la langue de travail"
+     ],
+     "bonne": 3,
+     "explication": "Les langues nationales sont les langues officielles."
+    },
+    {
+     "q": "La diglossie suppose :",
+     "choix": [
+      "des rôles et des prestiges différents",
+      "une seule variété",
+      "l’absence d’écriture"
+     ],
+     "bonne": 0,
+     "explication": "Chaque variété a ses domaines."
+    },
+    {
+     "q": "Passer d’une langue à l’autre dans la même conversation, c’est :",
+     "choix": [
+      "un emprunt ancien",
+      "une alternance codique",
+      "une troncation",
+      "une liaison"
+     ],
+     "bonne": 1,
+     "explication": "Le locuteur change de code en parlant."
+    },
+    {
+     "q": "Quel alphabet Solomana Kanté a-t-il créé ?",
+     "choix": [
+      "Le tifinagh",
+      "L’ajami",
+      "Le n’ko",
+      "L’alphabet latin"
+     ],
+     "bonne": 2,
+     "explication": "L’alphabet n’ko sert à écrire les langues mandingues."
+    },
+    {
+     "q": "L’ajami consiste à écrire une langue avec :",
+     "choix": [
+      "des dessins",
+      "des chiffres",
+      "des caractères latins",
+      "des caractères arabes"
+     ],
+     "bonne": 3,
+     "explication": "On adapte l’écriture arabe à une autre langue."
+    },
+    {
+     "q": "Une langue est surtout en danger quand :",
+     "choix": [
+      "les enfants ne l’apprennent plus",
+      "elle emprunte un mot",
+      "elle a plusieurs registres"
+     ],
+     "bonne": 0,
+     "explication": "La transmission est la clé."
+    },
+    {
+     "q": "Pour un linguiste, le français familier :",
+     "choix": [
+      "n’a aucune règle",
+      "suit des règles propres",
+      "n’est pas une langue",
+      "ne varie jamais"
+     ],
+     "bonne": 1,
+     "explication": "C’est une variété avec ses régularités."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--q-morphologie-syntaxe",
+   "groupe": "Les mots et la phrase : morphologie et syntaxe",
+   "titre": "Quiz : les mots et la phrase",
+   "questions": [
+    {
+     "q": "Combien de morphèmes dans « recollable » ?",
+     "choix": [
+      "Un",
+      "Deux",
+      "Trois",
+      "Quatre"
+     ],
+     "bonne": 2,
+     "explication": "« re- », « coll- » et « -able »."
+    },
+    {
+     "q": "Dans « injuste », « in- » est :",
+     "choix": [
+      "un préfixe",
+      "un suffixe",
+      "un radical",
+      "une désinence"
+     ],
+     "bonne": 0,
+     "explication": "Il est placé avant le radical et exprime la négation."
+    },
+    {
+     "q": "Quel mot est formé par composition ?",
+     "choix": [
+      "laitier",
+      "tire-bouchon",
+      "chantons",
+      "injuste"
+     ],
+     "bonne": 1,
+     "explication": "Il réunit « tire » et « bouchon »."
+    },
+    {
+     "q": "« chevaux » par rapport à « cheval » est :",
+     "choix": [
+      "une dérivation",
+      "un emprunt",
+      "une composition",
+      "une flexion"
+     ],
+     "bonne": 3,
+     "explication": "C’est le même mot au pluriel."
+    },
+    {
+     "q": "Dans quelle phrase « marche » est-il un nom ?",
+     "choix": [
+      "Il marche vite.",
+      "La marche est longue.",
+      "Marche devant.",
+      "Ils marchent."
+     ],
+     "bonne": 1,
+     "explication": "Il est précédé du déterminant « la »."
+    },
+    {
+     "q": "Quel test consiste à dire « C’est … qui » ?",
+     "choix": [
+      "La suppression",
+      "La flexion",
+      "L’encadrement",
+      "La siglaison"
+     ],
+     "bonne": 2,
+     "explication": "On encadre un groupe pour montrer qu’il forme un bloc."
+    },
+    {
+     "q": "« Je pars quand il arrive. » est une phrase :",
+     "choix": [
+      "simple",
+      "complexe avec subordination",
+      "complexe avec juxtaposition"
+     ],
+     "bonne": 1,
+     "explication": "La proposition « quand il arrive » dépend de la première."
+    },
+    {
+     "q": "Dans « J’écoute le maître », « le maître » est :",
+     "choix": [
+      "sujet",
+      "complément de phrase",
+      "verbe",
+      "complément d’objet"
+     ],
+     "bonne": 3,
+     "explication": "Il complète directement le verbe « écoute »."
+    },
+    {
+     "q": "Des allomorphes sont :",
+     "choix": [
+      "des formes différentes d’un même morphème",
+      "des mots de sens contraire",
+      "des phrases ambiguës",
+      "des mots empruntés"
+     ],
+     "bonne": 0,
+     "explication": "Exemple : in-, im-, il-, ir-."
+    },
+    {
+     "q": "« vélo », tiré de « vélocipède », illustre :",
+     "choix": [
+      "la composition",
+      "la flexion",
+      "la troncation",
+      "la liaison"
+     ],
+     "bonne": 2,
+     "explication": "Le mot a été raccourci."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--q-signe",
+   "groupe": "Langue, langage, parole et signe",
+   "titre": "Quiz : langue, langage, parole et signe",
+   "questions": [
+    {
+     "q": "Qu’est-ce que la parole, au sens de Saussure ?",
+     "choix": [
+      "La capacité de tous les humains",
+      "L’usage individuel et concret de la langue",
+      "Le dictionnaire d’une communauté",
+      "Seulement les discours officiels"
+     ],
+     "bonne": 1,
+     "explication": "La parole est l’acte d’une personne qui utilise la langue."
+    },
+    {
+     "q": "Le signifié d’un mot est :",
+     "choix": [
+      "la suite de ses sons",
+      "son orthographe",
+      "le concept qui lui est associé",
+      "l’objet que l’on touche"
+     ],
+     "bonne": 2,
+     "explication": "Le signifié est l’idée. L’objet réel est le référent."
+    },
+    {
+     "q": "La fumée qui signale un feu est :",
+     "choix": [
+      "un indice",
+      "une icône",
+      "un symbole"
+     ],
+     "bonne": 0,
+     "explication": "Il y a un lien réel de cause entre le feu et la fumée."
+    },
+    {
+     "q": "Que veut dire « le signe est arbitraire » ?",
+     "choix": [
+      "Chacun invente ses mots",
+      "Le mot ressemble à la chose",
+      "Le sens ne change jamais",
+      "Aucun lien naturel n’impose tel son pour telle idée"
+     ],
+     "bonne": 3,
+     "explication": "Le lien repose sur une convention partagée."
+    },
+    {
+     "q": "« Allô, tu es là ? » a surtout une fonction :",
+     "choix": [
+      "poétique",
+      "phatique",
+      "référentielle",
+      "métalinguistique"
+     ],
+     "bonne": 1,
+     "explication": "La phrase vérifie le contact."
+    },
+    {
+     "q": "Dans la double articulation, les unités sans sens qui distinguent les mots sont :",
+     "choix": [
+      "les phonèmes",
+      "les monèmes",
+      "les phrases",
+      "les signifiés"
+     ],
+     "bonne": 0,
+     "explication": "La deuxième articulation découpe en phonèmes."
+    },
+    {
+     "q": "Combien de sons compte le mot « chant » ?",
+     "choix": [
+      "Cinq",
+      "Quatre",
+      "Deux",
+      "Un"
+     ],
+     "bonne": 2,
+     "explication": "Il se prononce [ʃɑ̃] : deux sons pour cinq lettres."
+    },
+    {
+     "q": "Quelle phrase relève de la linguistique descriptive ?",
+     "choix": [
+      "Il est interdit de dire cela.",
+      "Cette tournure est laide.",
+      "Certains locuteurs emploient cette tournure à l’oral.",
+      "Il faut toujours parler comme dans les livres."
+     ],
+     "bonne": 2,
+     "explication": "Décrire, c’est constater l’usage sans le juger."
+    },
+    {
+     "q": "Le système de signes que partagent celui qui parle et celui qui écoute est :",
+     "choix": [
+      "le contact",
+      "le code",
+      "le référent",
+      "le message"
+     ],
+     "bonne": 1,
+     "explication": "Jakobson l’appelle le code."
+    },
+    {
+     "q": "« Ce joueur est un lion. » Ici, « lion » fait surtout penser au courage. C’est :",
+     "choix": [
+      "sa dénotation",
+      "son signifiant",
+      "sa linéarité",
+      "sa connotation"
+     ],
+     "bonne": 3,
+     "explication": "La connotation est la valeur ajoutée au sens de base."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-linguistique--q-sons",
+   "groupe": "Les sons : phonétique et phonologie",
+   "titre": "Quiz : les sons du langage",
+   "questions": [
+    {
+     "q": "Comment transcrit-on « chat » ?",
+     "choix": [
+      "[ʃa]",
+      "[ʒa]",
+      "[sa]",
+      "[tʃat]"
+     ],
+     "bonne": 0,
+     "explication": "On entend [ʃ] puis [a]. Le « t » est muet."
+    },
+    {
+     "q": "Lequel de ces sons est une voyelle nasale ?",
+     "choix": [
+      "[o]",
+      "[ɔ̃]",
+      "[y]",
+      "[ɛ]"
+     ],
+     "bonne": 1,
+     "explication": "Le tilde signale la nasalité."
+    },
+    {
+     "q": "[b] est une consonne :",
+     "choix": [
+      "fricative sourde",
+      "nasale sonore",
+      "occlusive bilabiale sonore",
+      "occlusive vélaire sourde"
+     ],
+     "bonne": 2,
+     "explication": "Les lèvres se ferment et les cordes vocales vibrent."
+    },
+    {
+     "q": "Quelle est la sonore qui correspond à [ʃ] ?",
+     "choix": [
+      "[s]",
+      "[z]",
+      "[k]",
+      "[ʒ]"
+     ],
+     "bonne": 3,
+     "explication": "[ʃ] et [ʒ] ne diffèrent que par la voix."
+    },
+    {
+     "q": "Quelle paire est une paire minimale ?",
+     "choix": [
+      "« pain » et « bain »",
+      "« chat » et « chien »",
+      "« lit » et « table »",
+      "« verre » et « vert »"
+     ],
+     "bonne": 0,
+     "explication": "Un seul son change. « verre » et « vert » se prononcent de la même façon."
+    },
+    {
+     "q": "Un phonème sert à :",
+     "choix": [
+      "écrire une lettre",
+      "distinguer des mots",
+      "donner la mélodie de la phrase",
+      "indiquer le pluriel seulement"
+     ],
+     "bonne": 1,
+     "explication": "C’est l’unité sonore distinctive."
+    },
+    {
+     "q": "Combien de sons dans « eau » ?",
+     "choix": [
+      "Trois",
+      "Deux",
+      "Un",
+      "Aucun"
+     ],
+     "bonne": 2,
+     "explication": "Le mot se prononce [o]."
+    },
+    {
+     "q": "Comment note-t-on le son du début de « yeux » ?",
+     "choix": [
+      "[y]",
+      "[ʒ]",
+      "[ɥ]",
+      "[j]"
+     ],
+     "bonne": 3,
+     "explication": "[j] est la semi-voyelle de « yeux ». [y] est la voyelle de « rue »."
+    },
+    {
+     "q": "Rouler le « r » en français :",
+     "choix": [
+      "change le sens du mot",
+      "ne change pas le sens du mot",
+      "crée une voyelle",
+      "rend la syllabe nasale"
+     ],
+     "bonne": 1,
+     "explication": "C’est une variante d’un même phonème."
+    },
+    {
+     "q": "Le son final de « parking » se note souvent :",
+     "choix": [
+      "[ɲ]",
+      "[n]",
+      "[ŋ]",
+      "[ɡ̃]"
+     ],
+     "bonne": 2,
+     "explication": "[ŋ] est la nasale vélaire."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

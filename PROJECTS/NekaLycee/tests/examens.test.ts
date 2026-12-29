@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { duree, ecoule, echeanceDe, horloge, palier, restant } from '@/features/examens/chrono'
 import { commencer, ecrireSecours, enregistrer, evaluer, rendre, reprendre } from '@/features/examens/tentatives'
-import { SUJETS, etapes } from '@/features/examens/sujets.demo'
+import { SUJETS, chargerSujet, etapes } from '@/features/examens/sujets.demo'
 import { classe } from '@/data'
 import { db } from '@/store/db'
 
@@ -66,9 +66,11 @@ describe('tentatives', () => {
   })
 })
 
-it('les sujets de démonstration sont complets', () => {
-  for (const s of SUJETS) {
-    expect(s.exercices).toHaveLength(3)
+it('les sujets sont complets, texte compris', async () => {
+  for (const plan of SUJETS) {
+    const s = (await chargerSujet(plan.id))!
+    expect(etapes(s).map((e) => e.question.id)).toEqual(etapes(plan).map((e) => e.question.id))
+    expect(s.exercices.length).toBeGreaterThan(1)
     s.classes.forEach((c) => expect(classe(c)).toBeDefined())
     const ids = etapes(s).map((e) => e.question.id)
     expect(new Set(ids).size).toBe(ids.length)
