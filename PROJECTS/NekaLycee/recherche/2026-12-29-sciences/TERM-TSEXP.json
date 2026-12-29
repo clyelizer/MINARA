@@ -1,0 +1,2090 @@
+[
+ {
+  "titre": "Bac 2026 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Mathématiques TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2025 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Mathématiques TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-TSEXP-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2024 Mathématiques TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-CORRIGE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2023 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSEXP-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2023 Mathématiques TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-BAC-2023-TSExp-SANS-BAREMES.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2022 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/TSexp-BAC-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2022 Mathématiques TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-TSExp-BAC-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2021 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/tsexpba2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-2020-Maths.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Composition 2e période 2020-2021 Mathématiques TSExp (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-math-TSexp-q2-2021-lanterne.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Corrigé Bac 2019 Mathématiques TSExp (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annee": 2019,
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628809739.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Corrigé seul, sans l'énoncé complet garanti"
+ },
+ {
+  "titre": "Corrigé Bac 2019 Mathématiques TSExp (Malimath) (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annee": 2019,
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628809739.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Corrigé Bac 2018 Mathématiques TSExp (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annee": 2018,
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628845532.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Corrigé seul, sans l'énoncé complet garanti"
+ },
+ {
+  "titre": "Corrigé Bac 2018 Mathématiques TSExp (Malimath) (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": null,
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annee": 2018,
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628845532.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2026 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-TSE-TSexp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Philosophie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-CORRIGE-TSE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2022 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2021 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BAC-TSE-TSexp-Philosophie-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2019 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2018 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2018,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2018.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2017 Philosophie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2017,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2017.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac blanc 2020 Philosophie TSE-TSExp (AE Bamako Rive Droite)",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/ANNAL/BAC-BLANC-TSE-TSexp-Philosophie-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2025 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2024 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2023 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2023 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2022 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Lien du corrigé présent sur BKalan mais non lu (page vide ou délai dépassé) : à vérifier"
+ },
+ {
+  "titre": "Bac 2022 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2021 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSexp-Biologie-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2019 Biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2019 Biologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2026 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2025 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2024 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-CORRIGE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2023 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2023 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2022 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2022,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2022.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2021 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-Physique_Chimie_TSExp_2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2021 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-PH-CHimie-TSEXP-2021-corrections.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2020 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2019 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2019 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2018 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2018,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2018.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2018 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2018,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2018.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2017 Physique-Chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2017,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2017.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2017 Physique-Chimie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2017,
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2017.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2026 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSexp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Anglais TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSexp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSexp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-LV1-Anglais-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2016 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2016,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-SExp-LV1-2016.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2015 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2015,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-SExp-LV1-2015.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2014 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2014,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-LV1-2014.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2013 Anglais TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2013,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-TSExp-LV1-2013.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Composition 2e trimestre 2020-2021 Anglais TSExp-TSE (Lycée La Lanterne)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-LV1-anglais-TSexp-TSE-q2-2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Composition 1re période 2013-2014 Anglais TSExp (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2014,
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-anglais-tsexp-qI-2014.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2026 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2026,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2026.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2025 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2025 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2025,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2025.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2024 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Lien du corrigé présent sur BKalan mais non lu (page vide ou délai dépassé) : à vérifier"
+ },
+ {
+  "titre": "Bac 2024 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2024,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2024.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2023 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2023,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2023.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2021 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2021 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2021,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2021.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2020 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-Geologie-2020-.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2020 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2020,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2020.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2019 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "PDF ouvert, en-tête de la série et de la session lu"
+ },
+ {
+  "titre": "Bac 2019 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2019,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2019.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Bac 2018 Géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2018,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2018.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Lien du corrigé présent sur BKalan mais non lu (page vide ou délai dépassé) : à vérifier"
+ },
+ {
+  "titre": "Bac 2018 Géologie TSExp (corrigé)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Géologie",
+  "theme": null,
+  "auteur": "BKalan",
+  "annee": 2018,
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-CORRIGE-2018.pdf.pdf",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "preuve": "PDF du corrigé ouvert ; auteur du corrigé non établi"
+ },
+ {
+  "titre": "Prépa BAC 2026 | TSExp Chimie : Cinétique chimique",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Cinétique chimique",
+  "auteur": "EduMali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=jmS5lB309HU",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale science expérimentale - PC : Mouvement du centre d'inertie/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Mouvement du centre d'inertie",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=nyMD7gULnSY",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale science expérimentale - PC : Mouvement du projectile/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Projectile",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=gqvWAkU3Glo",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale science experimentale - PC : les alcools /Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Alcools",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=93wmDUi5d9M",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale science experimentale - PC : les amines/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Amines",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=QScNZ-P6vh8",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - T science experimentale - PC : Les acides carboxyliques  et leurs dérivées /Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Acides carboxyliques",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=7G_snvHN7Ew",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale science expérimentale - PC : stéréochimie/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Stéréochimie",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=fn0BcQLwxFE",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Exercice - Terminale science expérimentale - PC :Correction Sujet Baccalauréat  2014 PHYSIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Physique-Chimie",
+  "theme": "Bac 2014",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=OrENwoSH3Uw",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Prépa BAC 2026 | TSExp Mathématiques : Logarithme exponentiel",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Logarithme et exponentielle",
+  "auteur": "EduMali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=3ymV8ESzMZo",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Bac 2019",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=NKZZaqSFG2o",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /suite 1/Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Bac 2019",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=cZS7N_TWyXE",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /suite 2/Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Bac 2019",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=-AeSwirtZwI",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "CALCUL DE PRIMITIVES ET D'INTEGRALE : CORRECTION BAC 2023 (TSExp)",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Primitives et intégrales",
+  "auteur": "Xerebro",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=EIZQ0rKX4i8",
+  "pays": "Mali",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Pays du bac non lu"
+ },
+ {
+  "titre": "12eme TERMINALE -TSExp -TSE - MATHÉMATIQUES:Nombres complexes",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Mathématiques",
+  "theme": "Nombres complexes",
+  "auteur": "IBI SMART SCHOOL",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=WpS6FkIh4GQ",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours -Terminale science expérimentale - Biologie : Vie cellulaire /Structure de la cellule/Mr.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Structure de la cellule",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=496-x7WEAJo",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S1/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Structure de la cellule",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=OBujSfFlly4",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S2/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Structure de la cellule",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=1zOHJ7SBbIU",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S3/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Structure de la cellule",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=gDY9NEzCiU4",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Le Brassage Génétique assuré par la reproduction sexuée et l'Unicité Génétique des ind - TSExp - TSE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Génétique",
+  "auteur": "Campus FOAD Mali MESRS",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=9XTDGxlcoPs",
+  "pays": "Mali",
+  "source": "official",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Introduction/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Dissertation : introduction",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=mU9DDvAdvkY",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Développement/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Dissertation : développement",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=OmaW23PJcxM",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Conclusion/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Dissertation : conclusion",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=LW4BU3Zs2Xg",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ aperçu sur les concepts/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Concepts",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=gMuZkSDjTtQ",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ travail préliminaire / Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Dissertation : travail préliminaire",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=szHpNbX_nmY",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Correction BAC 2019 : Philosophie/Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Philosophie",
+  "theme": "Bac 2019",
+  "auteur": "Ecoles Au Mali",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=VVBsqedCr08",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Terminale, série non précisée dans le titre"
+ },
+ {
+  "titre": "Les mécanismes fondamentaux de la reproduction sexuée chez les mammifères et les - TSExp - TSE - SVT",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Reproduction sexuée",
+  "auteur": "Campus FOAD Mali MESRS",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=sJJO_S1Yx5U",
+  "pays": "Mali",
+  "source": "official",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "Le brassage génétique assuré par la reproduction sexuée et l'unicité génétique - STExp - TSE - SVT",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Biologie",
+  "theme": "Génétique",
+  "auteur": "Campus FOAD Mali MESRS",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=g8mkTP7ZI9Y",
+  "pays": "Mali",
+  "source": "official",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ },
+ {
+  "titre": "12E ANNEE ANGLAIS : SUJETS DE BAC 2022 TSEXP",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matiere": "Anglais LV1",
+  "theme": "Bac 2022",
+  "auteur": "IBI SMART SCHOOL",
+  "annee": null,
+  "url": "https://www.youtube.com/watch?v=L4_ZVtoNbqQ",
+  "pays": "Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "preuve": "Titre et chaîne lus sur YouTube"
+ }
+]

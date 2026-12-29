@@ -1,0 +1,164 @@
+{
+ "matiere": "TERM-TSECO-economie",
+ "fiches": [
+  {
+   "id": "TERM-TSECO-economie--f-offre-demande",
+   "titre": "Offre, demande et prix d’équilibre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un marché met en relation des acheteurs, qui demandent un bien, et des vendeurs, qui l’offrent."
+    },
+    {
+     "t": "titre",
+     "texte": "La demande"
+    },
+    {
+     "t": "p",
+     "texte": "Quand le prix d’un bien augmente, la quantité demandée diminue en général, les autres conditions restant les mêmes."
+    },
+    {
+     "t": "titre",
+     "texte": "L’offre"
+    },
+    {
+     "t": "p",
+     "texte": "Quand le prix augmente, les vendeurs sont en général prêts à proposer une quantité plus grande."
+    },
+    {
+     "t": "titre",
+     "texte": "L’équilibre"
+    },
+    {
+     "t": "p",
+     "texte": "Le prix d’équilibre est celui pour lequel la quantité offerte est égale à la quantité demandée."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Prix au-dessus de l’équilibre : les vendeurs offrent plus que ce qui est demandé. Il y a surproduction et le prix tend à baisser.",
+      "Prix au-dessous de l’équilibre : la demande dépasse l’offre. Il y a pénurie et le prix tend à monter."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Un changement de prix fait glisser le long de la courbe. Un changement d’une autre condition, par exemple une mauvaise récolte, déplace la courbe entière."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Sur un marché, la demande est $D(p) = 120 - 2p$ et l’offre $O(p) = 4p$, où $p$ est le prix en centaines de francs. Trouve l’équilibre.",
+     "corrige": "$120 - 2p = 4p$ donne $p = 20$, soit 2 000 F. La quantité échangée est $4 \\times 20 = 80$."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Une sécheresse réduit la récolte de mil. Que devient en général le prix du mil, si la demande ne change pas ?",
+     "corrige": "L’offre diminue à chaque prix : sa courbe se déplace vers la gauche. Le nouvel équilibre se fait à un prix plus élevé et pour une quantité plus faible."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-pib",
+   "titre": "Le PIB et la croissance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le produit intérieur brut (PIB) mesure la valeur des biens et des services produits dans un pays pendant une période, en général une année."
+    },
+    {
+     "t": "titre",
+     "texte": "La valeur ajoutée"
+    },
+    {
+     "t": "p",
+     "texte": "On n’additionne pas toutes les ventes, sinon on compterait plusieurs fois la même production. On additionne les valeurs ajoutées."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Valeur ajoutée} = \\text{Production} - \\text{Consommations intermédiaires}"
+    },
+    {
+     "t": "titre",
+     "texte": "Le taux de croissance"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Taux de croissance} = \\frac{\\text{PIB}_2 - \\text{PIB}_1}{\\text{PIB}_1} \\times 100"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "PIB nominal : calculé aux prix de l’année.",
+      "PIB réel : corrigé de la hausse des prix. C’est lui qui sert à mesurer la croissance."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Le PIB ne dit pas comment les richesses sont réparties, et il compte mal le travail domestique et une partie de l’économie informelle."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Une boulangère vend pour 500 000 F de pain. Elle a utilisé 200 000 F de farine et 50 000 F d’électricité et d’eau. Quelle est sa valeur ajoutée ?",
+     "corrige": "$500\\,000 - (200\\,000 + 50\\,000) = 250\\,000$. Sa valeur ajoutée est 250 000 F."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Le PIB réel d’un pays imaginaire passe de 800 à 840 milliards. Calcule son taux de croissance.",
+     "corrige": "$\\dfrac{840 - 800}{800} \\times 100 = 5$. La croissance est de 5 %."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "TERM-TSECO-economie--q-bases",
+   "titre": "Quiz : marché, PIB et croissance",
+   "questions": [
+    {
+     "q": "Le prix d’équilibre est celui pour lequel :",
+     "choix": [
+      "le vendeur fait le plus grand bénéfice possible",
+      "la quantité offerte est égale à la quantité demandée",
+      "l’État fixe le montant"
+     ],
+     "bonne": 1,
+     "explication": "À ce prix, tout ce qui est offert trouve un acheteur, et inversement."
+    },
+    {
+     "q": "Le prix est fixé au-dessous du prix d’équilibre. On observe en général :",
+     "choix": [
+      "une surproduction",
+      "aucun changement",
+      "une pénurie"
+     ],
+     "bonne": 2,
+     "explication": "Le prix bas attire plus d’acheteurs et décourage des vendeurs : la demande dépasse l’offre."
+    },
+    {
+     "q": "Une entreprise produit pour 900 000 F et utilise 350 000 F de consommations intermédiaires. Sa valeur ajoutée est :",
+     "choix": [
+      "550 000 F",
+      "1 250 000 F",
+      "350 000 F",
+      "900 000 F"
+     ],
+     "bonne": 0,
+     "explication": "$900\\,000 - 350\\,000 = 550\\,000$ F."
+    },
+    {
+     "q": "Pour mesurer la croissance sans l’effet de la hausse des prix, on utilise :",
+     "choix": [
+      "le PIB nominal",
+      "le total des ventes",
+      "le budget de l’État",
+      "le PIB réel"
+     ],
+     "bonne": 3,
+     "explication": "Le PIB réel est calculé en retirant l’effet de la variation des prix."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

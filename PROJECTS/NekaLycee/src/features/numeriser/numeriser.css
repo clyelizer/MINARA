@@ -1,0 +1,15 @@
+.scan-pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:12px}
+.scan-page{background:var(--surface);border:1px solid var(--reglure);border-radius:var(--r-m);overflow:clip;display:grid;grid-template-rows:auto 1fr}
+.scan-page>a{display:grid;place-items:center;aspect-ratio:3/4;background:var(--surface-2);padding:8px}.scan-page img{max-inline-size:100%;max-block-size:100%;object-fit:contain;inline-size:100%;block-size:100%}
+.scan-page>a:focus-visible{outline-offset:-3px}
+.scan-outils{display:flex;align-items:center;border-block-start:1px solid var(--reglure);padding-inline-start:10px}.scan-outils strong{flex:1}.scan-outils .btn:disabled{color:var(--bord)}
+.scan-sur{display:grid;gap:8px;padding:10px;border-block-start:1px solid var(--reglure)}
+.scan-retouche{max-inline-size:640px}
+.scan-vue{background:var(--surface-2);border:1px solid var(--reglure);border-radius:var(--r-m);padding:8px;display:grid;place-items:center}.scan-vue img{display:block;max-inline-size:100%;block-size:auto}.scan-vue[aria-busy=true] img{opacity:.5}
+.scan-bords{padding:22px;margin-inline:-6px;display:grid;justify-items:center}
+.scan-cadre{position:relative;inline-size:fit-content;touch-action:none;user-select:none;-webkit-user-select:none}.scan-cadre img{display:block;max-inline-size:100%;max-block-size:60dvh;-webkit-touch-callout:none}
+.scan-cadre svg{position:absolute;inset:0;inline-size:100%;block-size:100%}.scan-cadre .ombre{fill:rgb(10 14 24/.5)}.scan-cadre .trait{fill:none;stroke:#fff;stroke-width:2px}
+.scan-coin{position:absolute;inline-size:44px;block-size:44px;translate:-50% -50%;background:none;border:0;padding:0;touch-action:none;display:grid;place-items:center;border-radius:50%;cursor:grab}
+.scan-coin::before{content:'';inline-size:22px;block-size:22px;border-radius:50%;background:#2857EC;border:3px solid #fff;box-shadow:0 0 0 1px rgb(10 14 24/.5)}
+.scan-loupe{position:absolute;inset-block-start:8px;inline-size:112px;block-size:112px;border-radius:50%;border:3px solid #fff;box-shadow:var(--ombre);background-repeat:no-repeat;background-color:#111;pointer-events:none;z-index:2}
+.scan-loupe::before,.scan-loupe::after{content:'';position:absolute;background:#2857EC}.scan-loupe::before{inset:50% 40% auto;block-size:2px}.scan-loupe::after{inset:40% auto 40% 50%;inline-size:2px}

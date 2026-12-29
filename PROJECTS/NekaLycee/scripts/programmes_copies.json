@@ -1,0 +1,463 @@
+[
+ {
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matiere": "Sociologie",
+  "chemin": "TSS/Sociologie/BK_Programme_Sociologie_TSS.pdf",
+  "unites": [
+   {
+    "titre": "Unité 1 : Notions de base",
+    "chapitres": [
+     {
+      "titre": "La société et les groupes sociaux",
+      "themes": [
+       "Types de sociétés",
+       "Classes sociales"
+      ]
+     },
+     {
+      "titre": "Société et socialisation",
+      "themes": [
+       "Formation des groupes sociaux : primaires, secondaires, d’appartenance, de référence, d’intérêt"
+      ]
+     },
+     {
+      "titre": "Groupe social et catégorie sociale",
+      "themes": [
+       "Catégories socioprofessionnelles"
+      ]
+     },
+     {
+      "titre": "Initiation aux méthodes quantitatives",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 2 : Le travail comme facteur d’intégration sociale",
+    "chapitres": [
+     {
+      "titre": "Travail et identité sociale",
+      "themes": []
+     },
+     {
+      "titre": "Travail et catégorie socioprofessionnelle",
+      "themes": [
+       "Statut social",
+       "Hiérarchie et domination"
+      ]
+     },
+     {
+      "titre": "Mutations du marché du travail et exclusion sociale",
+      "themes": [
+       "Insertion des jeunes",
+       "Adéquation entre formation et emploi"
+      ]
+     },
+     {
+      "titre": "Le chômage au Mali",
+      "themes": [
+       "Jeunesse et emploi",
+       "Inadéquation entre marché de l’emploi et formation"
+      ]
+     },
+     {
+      "titre": "Initiation à la recherche qualitative",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 3 : Institution familiale et processus de socialisation",
+    "chapitres": [
+     {
+      "titre": "La famille, une réalité mouvante",
+      "themes": [
+       "Définition et classification",
+       "Famille indivise, famille souche, famille conjugale"
+      ]
+     },
+     {
+      "titre": "Le mariage, fait fondateur de la famille",
+      "themes": [
+       "Régimes matrimoniaux : polygamie, monogamie"
+      ]
+     },
+     {
+      "titre": "Culture et traditions matrimoniales",
+      "themes": [
+       "Religion et traditions",
+       "Mariage et divorce en milieux sédentaire et nomade au Mali"
+      ]
+     },
+     {
+      "titre": "Méthodes quantitatives et qualitatives",
+      "themes": [
+       "Graphiques et tableaux statistiques",
+       "Observation, analyse de contenu"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matiere": "Histoire",
+  "chemin": "TSS/Histoire/BK_Programme_Histoire_TSS.pdf",
+  "unites": [
+   {
+    "titre": "Unité 1",
+    "chapitres": [
+     {
+      "titre": "La deuxième guerre mondiale 1939-1945",
+      "themes": [
+       "Les conséquences immédiates",
+       "L’Afrique et le Soudan français (Mali) dans la guerre"
+      ]
+     },
+     {
+      "titre": "L’ONU",
+      "themes": [
+       "Création, objectifs, organes, institutions spécialisées, bilan"
+      ]
+     },
+     {
+      "titre": "La division du monde après la deuxième guerre",
+      "themes": [
+       "Guerre froide",
+       "Coexistence pacifique"
+      ]
+     },
+     {
+      "titre": "La fin de la division du monde en deux blocs",
+      "themes": []
+     },
+     {
+      "titre": "La décolonisation",
+      "themes": [
+       "La mise en cause du système colonial",
+       "La décolonisation en Afrique"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Unité 2",
+    "chapitres": [
+     {
+      "titre": "La notion de civilisation et son évolution",
+      "themes": []
+     },
+     {
+      "titre": "L’Afrique noire",
+      "themes": [
+       "Religion traditionnelle",
+       "Influences extérieures",
+       "Afrique contemporaine"
+      ]
+     },
+     {
+      "titre": "Le panafricanisme",
+      "themes": [
+       "Définition, genèse"
+      ]
+     },
+     {
+      "titre": "L’Union africaine",
+      "themes": [
+       "Création, objectifs, organes, bilan"
+      ]
+     },
+     {
+      "titre": "Les grands problèmes de l’Afrique contemporaine",
+      "themes": []
+     },
+     {
+      "titre": "Le monde islamique et ses grands problèmes",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 3",
+    "chapitres": [
+     {
+      "titre": "Le monde occidental",
+      "themes": [
+       "Fondements traditionnels",
+       "Apport à la civilisation universelle"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "classes": [
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matiere": "Philosophie",
+  "chemin": "TLL/Philosophie/BK_Programme_Philosophie_TLL.pdf",
+  "unites": [
+   {
+    "titre": "Unité 1 : Histoire de la philosophie",
+    "chapitres": [
+     {
+      "titre": "La question de l’être et du devenir",
+      "themes": [
+       "Époque antique : Héraclite et Parménide",
+       "Époque médiévale : saint Thomas d’Aquin et Avicenne",
+       "Époque moderne : Descartes et Spinoza",
+       "Époque contemporaine : Marx et Sartre"
+      ]
+     },
+     {
+      "titre": "Quelques grandes figures de l’histoire de la pensée",
+      "themes": [
+       "J.-J. Rousseau",
+       "Senghor"
+      ]
+     },
+     {
+      "titre": "Technique du commentaire de texte",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 2 : Étude thématique",
+    "chapitres": [
+     {
+      "titre": "L’homme et le monde",
+      "themes": [
+       "Langage et communication",
+       "Travail",
+       "Mondialisation et paix",
+       "Démocratie et droits de l’homme",
+       "Religion et société",
+       "Cultures et civilisations"
+      ]
+     },
+     {
+      "titre": "Esthétique",
+      "themes": [
+       "L’art et la société",
+       "La nature et l’art",
+       "La création artistique",
+       "La représentation artistique",
+       "Forme et fonctions de l’art"
+      ]
+     },
+     {
+      "titre": "Épistémologie",
+      "themes": [
+       "Les sciences et l’homme",
+       "Émergence de la pensée scientifique",
+       "Esprit scientifique",
+       "Art et technique"
+      ]
+     },
+     {
+      "titre": "Technique de la dissertation",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 3 : Étude complète d’œuvres",
+    "chapitres": [
+     {
+      "titre": "Montesquieu, De l’esprit des lois",
+      "themes": []
+     },
+     {
+      "titre": "Frantz Fanon, Les Damnés de la terre",
+      "themes": []
+     },
+     {
+      "titre": "Cheikh Anta Diop, Antériorité des civilisations nègres",
+      "themes": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "classes": [
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matiere": "Français",
+  "chemin": "TLL/Francais/BK_Programme_Francais_TLL.pdf",
+  "unites": [
+   {
+    "titre": "Unité 1",
+    "chapitres": [
+     {
+      "titre": "Techniques d’expression",
+      "themes": [
+       "Exposé, débat, jeux de rôle"
+      ]
+     },
+     {
+      "titre": "Vocabulaire",
+      "themes": []
+     },
+     {
+      "titre": "Poésie",
+      "themes": [
+       "Le renouveau : Apollinaire, Alcools",
+       "Poésie négro-africaine"
+      ]
+     },
+     {
+      "titre": "Problèmes d’aujourd’hui : le travail",
+      "themes": []
+     }
+    ]
+   },
+   {
+    "titre": "Unité 2",
+    "chapitres": [
+     {
+      "titre": "Techniques d’expression",
+      "themes": [
+       "Exposé, débat",
+       "Lecture de l’image",
+       "Production de scénarios"
+      ]
+     },
+     {
+      "titre": "Poésie et surréalisme",
+      "themes": [
+       "Les Boutures du soleil",
+       "Breton, Éluard, Aragon"
+      ]
+     },
+     {
+      "titre": "Problèmes d’aujourd’hui : le pouvoir",
+      "themes": []
+     },
+     {
+      "titre": "Écriture",
+      "themes": [
+       "Lettre de motivation",
+       "Curriculum vitae",
+       "Écriture d’invention"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Unité 3",
+    "chapitres": [
+     {
+      "titre": "Techniques d’expression",
+      "themes": [
+       "Entretien d’embauche",
+       "Interview"
+      ]
+     },
+     {
+      "titre": "Théâtre et roman",
+      "themes": [
+       "Théâtre africain",
+       "Théâtre du XXe siècle",
+       "Nouveau roman"
+      ]
+     },
+     {
+      "titre": "Problèmes d’aujourd’hui : culture et civilisation",
+      "themes": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matiere": "Anglais",
+  "chemin": "TSEco/English-LV1/BK_Programme_Anglais-LV1_TSEco.pdf",
+  "unites": [
+   {
+    "titre": "Unité 1",
+    "chapitres": [
+     {
+      "titre": "Topics",
+      "themes": [
+       "Means of communication",
+       "Population growth",
+       "Unemployment"
+      ]
+     },
+     {
+      "titre": "Functions",
+      "themes": [
+       "Complaining and responding to complaints",
+       "Reporting speech"
+      ]
+     },
+     {
+      "titre": "Grammar",
+      "themes": [
+       "Some, any, no and their compounds",
+       "Passive voice"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Unité 2",
+    "chapitres": [
+     {
+      "titre": "Topics",
+      "themes": [
+       "Commerce: negotiations of exchange and terms",
+       "Agriculture"
+      ]
+     },
+     {
+      "titre": "Functions",
+      "themes": [
+       "Expressing needs",
+       "Asking for and giving advice"
+      ]
+     },
+     {
+      "titre": "Grammar",
+      "themes": [
+       "Gerund and infinitive",
+       "Meanings of get"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Unité 3",
+    "chapitres": [
+     {
+      "titre": "Topics",
+      "themes": [
+       "Industry",
+       "Citizenship education: rights and duties"
+      ]
+     },
+     {
+      "titre": "Functions",
+      "themes": [
+       "Asking about and expressing likes and dislikes",
+       "Expressing obligation"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

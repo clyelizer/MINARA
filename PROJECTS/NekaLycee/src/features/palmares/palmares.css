@@ -1,0 +1,57 @@
+.pal{display:grid;gap:20px;align-content:start}
+.pal-demo{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;background:var(--at-f);color:var(--at);border-radius:var(--r-m);padding:10px 14px;margin-block-end:20px;font-size:.875rem}
+.pal-demo p{font-weight:600;flex:1 1 240px}.pal-demo label{display:flex;align-items:center;gap:8px;flex:0 1 auto}.pal-demo .saisie{inline-size:auto;color:var(--encre)}
+.pal-session{display:flex;align-items:center;gap:8px;font-weight:600}.pal-session .saisie{inline-size:auto;font-weight:400}
+.pal-outils{display:flex;flex-wrap:wrap;gap:12px;margin-block:12px}.pal-tri{flex:0 1 auto;max-inline-size:100%}.pal-tri .saisie{max-inline-size:100%}
+.pal-pastilles{display:flex;flex-wrap:wrap;gap:8px;margin-block-end:12px}.pal-pastilles .btn{font-weight:500;font-size:.9375rem;padding-inline:12px;text-align:start}
+.pal-total{color:var(--encre-2);font-size:.9375rem;margin-block-end:12px}
+
+.pal-liste{display:grid;gap:12px}
+.pal-carte{container-type:inline-size;background:var(--surface);border:1px solid var(--reglure);border-radius:var(--r-m);overflow:clip}
+.pal-carte>article{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:1fr auto}
+.rail>.pal-carte>article,.pal-liste>.pal-carte:not(.ouverte)>article{block-size:100%}
+.pal-marge{grid-row:1/3;border-inline-end:2px solid var(--marge);text-align:center;padding:14px 4px}
+.pal-rang{display:block;font-size:1.625rem;line-height:1.1;font-weight:700}.pal-rang-l{display:block;font-size:.75rem;line-height:1.25;color:var(--encre-2);margin-block-start:4px}
+.pal-corps{padding:14px 14px 0;display:flex;flex-direction:column}
+.pal-nom{font-size:1.0625rem;line-height:1.3;font-weight:700;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:break-word}
+.pal-carte.ouverte .pal-nom{display:block;-webkit-line-clamp:none}
+.pal-lieu{color:var(--encre-2);font-size:.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pal-carte.ouverte .pal-lieu{white-space:normal}
+.pal-mes{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:end;margin-block:12px}.rail .pal-mes{flex-direction:column;align-items:start}
+.pal-taux strong{display:block;font-size:1.75rem;line-height:1.1;font-weight:700}.pal-taux span,.pal-eff{font-size:.875rem;color:var(--encre-2);line-height:1.4}.pal-eff strong{color:var(--encre)}
+.pal-corps .prov{margin-block-start:auto}.pal-sans{color:var(--encre-2);font-size:.9375rem}
+.pal-plus{display:inline-flex;align-items:center;gap:6px;min-block-size:44px;margin:4px 0 4px 6px;padding:0 8px;justify-self:start;background:none;border:0;border-radius:var(--r-s);color:var(--action);font-weight:600}
+.pal-tout{display:grid;place-items:center;border:1px dashed var(--bord);border-radius:var(--r-m);padding:16px}
+
+.pal-det{display:grid;gap:20px}.pal-carte .pal-det{border-block-start:1px solid var(--reglure);padding:16px 14px}
+.pal-det section{display:grid;gap:8px;align-content:start}
+.pal-table{display:grid;gap:8px;font-size:.875rem}.pal-table li{display:grid;grid-template-columns:52px minmax(0,1fr) 58px 76px;gap:8px;align-items:center}
+.pal-table .n{text-align:end;font-weight:600}.pal-table .q{text-align:end;color:var(--encre-2);white-space:nowrap}.pal-table strong{font-weight:600}.pal-table .large{grid-column:2/-1;color:var(--encre-2)}
+.pal-barre{block-size:8px;background:var(--surface-2);border-radius:2px;overflow:hidden}.pal-barre i{display:block;block-size:100%;background:var(--action)}
+.pal-dis{display:grid;gap:6px;font-size:.875rem}.pal-dis li{display:flex;gap:8px}.pal-dis strong{display:block;font-weight:600}
+.pal-liens{display:flex;flex-wrap:wrap;gap:0 20px;font-size:.9375rem}.pal-liens a,.pal-liens button{display:inline-flex;align-items:center;min-block-size:44px;background:none;border:0;padding:0;color:var(--action);text-decoration:underline;text-underline-offset:3px}
+.pal-actions{display:flex;flex-wrap:wrap;gap:12px}.pal-actions .btn{flex:1 1 160px}
+@container (min-width:560px){.pal-det{grid-template-columns:3fr 2fr;gap:24px 32px}.pal-carte .pal-det{padding:20px 24px 20px 88px}.pal-det>.toute{grid-column:1/-1}.pal-actions .btn{flex:0 0 auto}}
+
+.pal-suite{display:grid;gap:12px;justify-items:center;margin-block-start:20px;color:var(--encre-2);font-size:.9375rem}
+.pal-filtres{display:grid;gap:16px}
+
+.pal-fiche{display:grid;gap:28px}.pal-fiche .pal-carte .pal-corps{padding-block-end:14px}
+.pal-blocs{display:grid;gap:28px}.pal-blocs section{display:grid;gap:12px;align-content:start}
+.pal-def{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 16px;font-size:.9375rem}.pal-def dt{color:var(--encre-2)}
+
+.pal-comp{inline-size:100%;border-collapse:collapse;table-layout:fixed;background:var(--surface)}
+.pal-comp thead th{position:sticky;inset-block-start:0;background:var(--surface);z-index:1;border-block-end:2px solid var(--marge);vertical-align:bottom;text-align:start;padding:10px 8px;font-size:.9375rem;line-height:1.3}
+.pal-comp thead th .titre-2l{-webkit-line-clamp:3}.pal-comp tbody th{text-align:start;font-size:.8125rem;font-weight:500;color:var(--encre-2);padding:12px 8px 0}
+.pal-comp td{padding:2px 8px 12px;vertical-align:top;font-weight:600}.pal-comp tbody{border-block-end:1px solid var(--reglure)}
+.pal-comp th+th,.pal-comp td+td{border-inline-start:1px solid var(--reglure)}
+.pal-comp .btn{margin-block-start:4px}
+
+.pal-prose{display:grid;gap:24px;max-inline-size:68ch}.pal-prose section{display:grid;gap:8px}.pal-prose ul{display:grid;gap:8px;list-style:disc;padding-inline-start:20px}
+.pal-form{display:grid;gap:20px;max-inline-size:560px}.pal-form .faute{color:var(--erreur);font-size:.875rem;font-weight:500}
+@media (min-width:600px){.pal-liste{grid-template-columns:repeat(2,minmax(0,1fr))}.pal-liste>.ouverte{grid-column:1/-1}}
+@media (min-width:768px){.pal-blocs{grid-template-columns:3fr 2fr;gap:32px 40px}}
+@media (min-width:1024px){.pal{gap:28px}.pal-liste{gap:16px}}
+@media (min-width:1440px){.pal-liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pal-fiche .pal-lieu{display:none}.pal-fiche .pal-mes{margin-block-start:0}
+.pal-comp th,.pal-comp td{hyphens:auto}.pal-comp thead .btn{margin-inline-start:-12px}
+@media (max-width:599px){.pal-comp td{font-size:.9375rem}.pal-comp thead th{font-size:.875rem}}

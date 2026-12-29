@@ -1,0 +1,149 @@
+{
+ "matiere": "TERM-TSECO-comptabilite-et-commerce",
+ "fiches": [
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan",
+   "titre": "Le bilan : actif et passif",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le bilan est une photo de l’entreprise à une date donnée. Il montre ce qu’elle possède et d’où vient l’argent."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Actif : les emplois. Terrain, matériel, stocks, créances sur les clients, argent en banque et en caisse.",
+      "Passif : les ressources. Capital apporté, résultat, emprunts, dettes envers les fournisseurs."
+     ]
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Total de l’actif} = \\text{Total du passif}"
+    },
+    {
+     "t": "titre",
+     "texte": "Capitaux propres"
+    },
+    {
+     "t": "p",
+     "texte": "Les capitaux propres comprennent notamment le capital et le résultat. On les retrouve aussi en retirant les dettes du total de l’actif."
+    },
+    {
+     "t": "titre",
+     "texte": "Le résultat"
+    },
+    {
+     "t": "p",
+     "texte": "Le résultat est la différence entre les produits et les charges. Positif, c’est un bénéfice. Négatif, c’est une perte."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un achat à crédit augmente en même temps l’actif (le bien reçu) et le passif (la dette). L’égalité est conservée."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Une boutique possède 300 000 F de matériel, 450 000 F de marchandises et 150 000 F en caisse. Elle doit 200 000 F à un fournisseur. Calcule ses capitaux propres.",
+     "corrige": "Total de l’actif : $300\\,000 + 450\\,000 + 150\\,000 = 900\\,000$. Capitaux propres : $900\\,000 - 200\\,000 = 700\\,000$ F."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Dans l’année, une entreprise a 2 400 000 F de produits et 2 150 000 F de charges. Quel est son résultat ?",
+     "corrige": "$2\\,400\\,000 - 2\\,150\\,000 = 250\\,000$ : c’est un bénéfice de 250 000 F."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-marge",
+   "titre": "Coût d’achat, marge et prix de vente",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "titre",
+     "texte": "Du prix d’achat au prix de vente"
+    },
+    {
+     "t": "p",
+     "texte": "Le coût d’achat est le prix d’achat net augmenté des frais sur achat, comme le transport. La marge est ce que le commerçant ajoute."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Prix de vente hors taxes} = \\text{Coût d’achat} + \\text{Marge}"
+    },
+    {
+     "t": "titre",
+     "texte": "Deux taux à ne pas confondre"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Taux de marge} = \\frac{\\text{Marge}}{\\text{Coût d’achat}} \\times 100 \\qquad \\text{Taux de marque} = \\frac{\\text{Marge}}{\\text{Prix de vente hors taxes}} \\times 100"
+    },
+    {
+     "t": "retenir",
+     "texte": "Le taux de marge se calcule sur le coût d’achat. Le taux de marque se calcule sur le prix de vente."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Un commerçant achète un article 18 000 F et paie 2 000 F de transport. Il le vend 25 000 F hors taxes. Calcule la marge, le taux de marge et le taux de marque.",
+     "corrige": "Coût d’achat : $20\\,000$ F. Marge : $5\\,000$ F. Taux de marge : $\\dfrac{5\\,000}{20\\,000} = 25\\,\\%$. Taux de marque : $\\dfrac{5\\,000}{25\\,000} = 20\\,\\%$."
+    },
+    {
+     "t": "exercice",
+     "enonce": "Le coût d’achat est 12 000 F et le taux de marge voulu 30 %. Quel est le prix de vente hors taxes ?",
+     "corrige": "$12\\,000 \\times 1{,}30 = 15\\,600$ F."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--q-bases",
+   "titre": "Quiz : bilan et marge",
+   "questions": [
+    {
+     "q": "Dans un bilan, un emprunt à la banque se place :",
+     "choix": [
+      "à l’actif",
+      "au passif",
+      "dans les charges seulement"
+     ],
+     "bonne": 1,
+     "explication": "Un emprunt est une ressource que l’entreprise devra rembourser : il est au passif."
+    },
+    {
+     "q": "Les marchandises en stock se placent :",
+     "choix": [
+      "à l’actif",
+      "au passif",
+      "dans le capital"
+     ],
+     "bonne": 0,
+     "explication": "Ce sont des biens que l’entreprise possède."
+    },
+    {
+     "q": "Un article a un coût d’achat de 8 000 F et se vend 10 000 F hors taxes. Son taux de marge est :",
+     "choix": [
+      "20 %",
+      "80 %",
+      "25 %",
+      "2 %"
+     ],
+     "bonne": 2,
+     "explication": "La marge est $2\\,000$ F, rapportée au coût d’achat : $\\dfrac{2\\,000}{8\\,000} = 25\\,\\%$. Le taux de marque, lui, est de 20 %."
+    },
+    {
+     "q": "L’actif vaut 1 500 000 F et les dettes 600 000 F. Les capitaux propres valent :",
+     "choix": [
+      "2 100 000 F",
+      "600 000 F",
+      "1 500 000 F",
+      "900 000 F"
+     ],
+     "bonne": 3,
+     "explication": "$1\\,500\\,000 - 600\\,000 = 900\\,000$ F."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

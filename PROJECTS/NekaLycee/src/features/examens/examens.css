@@ -1,0 +1,30 @@
+.exa-selecteur{inline-size:min(100%,340px)}
+.exa-bloc{display:grid;gap:12px}
+.exa-cartes{display:grid;gap:12px}
+@media (min-width:768px){.exa-cartes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.exa-cartes .a-marge{block-size:100%}.exa-cartes .corps>.btn{justify-self:start;margin-block-start:auto}
+.exa-fiche{display:grid;gap:28px;max-inline-size:68ch}
+.exa-faits{display:grid;gap:8px}.exa-faits div{display:flex;flex-wrap:wrap;gap:2px 8px}.exa-faits dt{color:var(--encre-2)}.exa-faits dd{font-weight:600}
+
+/* Simulateur : temps, énoncé, réponse */
+.exa-temps{box-shadow:0 0 0 100vmax var(--surface);clip-path:inset(0 -100vmax);position:sticky;inset-block-start:0;z-index:4;margin:-20px -16px 16px;padding:8px 16px;background:var(--surface);border-block-end:1px solid var(--reglure)}
+.exa-temps>.ligne-haut{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.exa-chrono{display:flex;align-items:center;gap:4px}.exa-chrono strong{font-size:1.25rem;line-height:1.2}
+.exa-alerte{display:flex;gap:8px;align-items:center;color:var(--at);background:var(--at-f);border-radius:var(--r-s);padding:6px 10px;font-size:.9375rem;font-weight:500;margin-block:6px 2px}
+.exa-alerte:empty{display:none}
+.exa-epreuve{display:grid;gap:20px;align-items:start}
+.exa-enonce .corps{gap:12px}.exa-enonce h3{font-size:1rem}.exa-enonce h3:focus{outline:none}.exa-enonce .question{font-size:1.0625rem;line-height:1.65}
+.exa-reponse{display:grid;gap:12px}.exa-reponse textarea{min-block-size:200px;font-size:1.0625rem}
+.exa-etat{display:flex;gap:6px;align-items:start;font-size:.875rem;color:var(--encre-2)}.exa-etat.erreur{color:var(--erreur)}.exa-etat .icone{inline-size:18px;block-size:18px;margin-block-start:1px}
+.exa-nav{display:flex;flex-wrap:wrap;gap:12px;margin-block-start:20px}.exa-nav .btn{flex:1 1 140px}
+@media (min-width:1024px){.exa-temps{margin:-32px -40px 24px;padding:10px 40px}.exa-epreuve{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.exa-reponse textarea{min-block-size:320px}.exa-nav{justify-content:flex-end}.exa-nav .btn{flex:0 0 auto}}
+
+.exa-copie{display:grid;gap:12px}.exa-copie .corps{gap:14px}
+.exa-copie .texte-eleve{white-space:pre-wrap;overflow-wrap:anywhere}
+.exa-copie h4{color:var(--encre-2);font-weight:600;margin-block-end:2px}
+.exa-corrige{display:grid;gap:6px;line-height:1.65}
+.exa-eval{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.exa-eval .btn[aria-pressed=true]{border-color:var(--action);box-shadow:inset 0 0 0 1px var(--action);background:var(--surface-2);color:var(--action)}
+.exa-cartes .marge,.exa-copie .marge,.exa-enonce .marge{font-size:.75rem;padding-inline:2px}
+.exa-table{inline-size:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--reglure);font-variant-numeric:tabular-nums}
+.exa-table :is(th,td){padding:10px 12px;text-align:end;border-block-end:1px solid var(--reglure);white-space:nowrap}
+.exa-table :is(th:first-child){text-align:start;white-space:normal;font-weight:500}.exa-table thead th{color:var(--encre-2);font-weight:500;font-size:.875rem}.exa-table tfoot :is(th,td){font-weight:700;border-block-end:0}

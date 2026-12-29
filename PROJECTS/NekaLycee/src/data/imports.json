@@ -1,0 +1,6908 @@
+[
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tse-sti-2026-pdf",
+  "titre": "Bac 2026 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-TSE-STI-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-CORRIGE-TSE-STI-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tse-sti-2026-pdf",
+  "titre": "Corrigé, bac 2026 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-CORRIGE-TSE-STI-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2026-pdf",
+  "titre": "Bac 2026 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-physique-tse-2026-pdf",
+  "titre": "Bac 2026 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-physique-corrige-tse-2026-pdf",
+  "titre": "Corrigé, bac 2026 : physique TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-chimie-tse-2026-pdf",
+  "titre": "Bac 2026 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-chimie-corrige-tse-2026-pdf",
+  "titre": "Corrigé, bac 2026 : chimie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-geo-tse-2026-pdf",
+  "titre": "Bac 2026 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-CORRIGE-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-geo-tse-corrige-2026-pdf",
+  "titre": "Corrigé, bac 2026 : biologie-géologie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-CORRIGE-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tse-2025-414853242-pdf",
+  "titre": "Bac 2026 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-TSE-2025_414853242.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-lv1-anglais-corrige-tse-2026-pdf",
+  "titre": "Corrigé, bac 2026 : anglais lv1 TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tseco-2026-pdf",
+  "titre": "Bac 2026 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-TSECO-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tseco-2026-pdf",
+  "titre": "Corrigé, bac 2026 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-economie-tseco-2026-pdf",
+  "titre": "Bac 2026 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-TSEco-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-economie-corrige-tseco-2026-pdf",
+  "titre": "Corrigé, bac 2026 : économie TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-compta-commerce-tseco-2026-pdf",
+  "titre": "Bac 2026 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMPTA-COMMERCE-TSECO-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMPTA-COMMERCE-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-compta-commerce-corrige-tseco-2026-pdf",
+  "titre": "Corrigé, bac 2026 : comptabilité TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMPTA-COMMERCE-CORRIGE-TSECO-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2026-pdf",
+  "titre": "Bac 2026 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2026-pdf",
+  "titre": "Bac 2026 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tseco-2026-pdf",
+  "titre": "Bac 2026 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1-ANGLAIS-TSEco-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tsexp-2026-pdf",
+  "titre": "Bac 2026 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tsexp-2026-pdf",
+  "titre": "Corrigé, bac 2026 : mathématiques TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-biologie-tsexp-2026-pdf",
+  "titre": "Bac 2026 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-biologie-corrige-tsexp-2026-pdf",
+  "titre": "Corrigé, bac 2026 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chi-tsexp-2026-pdf",
+  "titre": "Bac 2026 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chi-corrige-tsexp-2026-pdf",
+  "titre": "Corrigé, bac 2026 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tsexp-2026-pdf",
+  "titre": "Bac 2026 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSExp-2026.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2026-pdf",
+  "titre": "Bac 2026 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2026.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2026-pdf",
+  "titre": "Corrigé, bac 2026 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2026",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2026.pdf"
+ },
+ {
+  "id": "em-tsexp-2025",
+  "titre": "Bac 2025 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=103-epreuve-de-mathematiques-serie-tsexp-bac-2025",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "em-tse-2025",
+  "titre": "Bac 2025 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=102-epreuve-de-mathematiques-serie-tse-sti-bac-2025",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "em-tseco-2025",
+  "titre": "Bac 2025 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=101-epreuve-de-mathematiques-serie-tseco-bac-2025",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-CORRIGE-TSECO.pdf"
+ },
+ {
+  "id": "em-tal-2025",
+  "titre": "Bac 2025 : mathématiques TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=99-epreuve-de-mathematiques-serie-tal-bac-2025",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-ARTS-LETTRES-TAL/BAC/BK_BAC-MATHS-CORRIGE-TAL-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tse-sti-2025-pdf",
+  "titre": "Bac 2025 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-TSE-STI-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tse-2025-pdf",
+  "titre": "Corrigé, bac 2025 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tse-tsexp-2025-pdf",
+  "titre": "Bac 2025 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-TSE-TSexp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-CORRIGE-TSE-TSExp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-philo-corrige-tse-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : philosophie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-CORRIGE-TSE-TSExp-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-physique-tse-2025-pdf",
+  "titre": "Bac 2025 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-physique-corrige-tse-2025-pdf",
+  "titre": "Corrigé, bac 2025 : physique TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-chimie-tse-2025-pdf",
+  "titre": "Bac 2025 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-chimie-corrige-tse-2025-pdf",
+  "titre": "Corrigé, bac 2025 : chimie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-geo-tse-2025-pdf",
+  "titre": "Bac 2025 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-CORRIGE-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-geo-tse-corrige-2025-pdf",
+  "titre": "Corrigé, bac 2025 : biologie-géologie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-CORRIGE-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tse-2025-pdf",
+  "titre": "Bac 2025 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-TSE-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-lv1-anglais-corrige-tse-2025-pdf",
+  "titre": "Corrigé, bac 2025 : anglais lv1 TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tseco-2025-pdf",
+  "titre": "Bac 2025 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-TSECO-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-CORRIGE-TSECO.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tseco-pdf",
+  "titre": "Corrigé, bac 2025 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-CORRIGE-TSECO.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-economie-tseco-2025-pdf",
+  "titre": "Bac 2025 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-TSEco-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-economie-corrige-tseco-2025-pdf",
+  "titre": "Corrigé, bac 2025 : économie TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-comta-cce-tseco-2025-pdf",
+  "titre": "Bac 2025 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-TSECO-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-comta-cce-corrige-tseco-2025-pdf",
+  "titre": "Corrigé, bac 2025 : comptabilité TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2025-pdf",
+  "titre": "Bac 2025 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-CORRIGE-TSS-TSEco-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geo-corrige-tss-tseco-2025-pdf",
+  "titre": "Corrigé, bac 2025 : géographie TSEco, TSS",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-CORRIGE-TSS-TSEco-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2025-pdf",
+  "titre": "Bac 2025 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-CORRIGE-TSEco-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-philo-corrige-tseco-2025-pdf",
+  "titre": "Corrigé, bac 2025 : philosophie TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-CORRIGE-TSEco-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tseco-2025-pdf",
+  "titre": "Bac 2025 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSECO-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-lv1-anglais-corrige-tseco-2025-pdf",
+  "titre": "Corrigé, bac 2025 : anglais TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-CORRIGE-TSECO-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-maths-tsexp-2025-pdf",
+  "titre": "Bac 2025 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-maths-corrige-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : mathématiques TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-biologie-tsexp-2025-pdf",
+  "titre": "Bac 2025 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-biologie-corrige-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chi-tsexp-2025-pdf",
+  "titre": "Bac 2025 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chi-corrige-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tsexp-2025-pdf",
+  "titre": "Bac 2025 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSexp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSexp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-lv1-anglais-corrige-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : anglais lv1 TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSexp-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2025-pdf",
+  "titre": "Bac 2025 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2025.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2025-pdf",
+  "titre": "Corrigé, bac 2025 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2025.pdf"
+ },
+ {
+  "id": "tss-math-2025-01",
+  "titre": "Bac 2025 : mathématiques TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=104-epreuve-de-mathematiques-serie-tss-bac-2025",
+  "urlCorrige": "https://ecoles-mali.com/epreuve.php?id=34-correction-epreuve-mathematiques-serie-tss-bac-2025"
+ },
+ {
+  "id": "tss-math-2025-01-corrige",
+  "titre": "Corrigé, bac 2025 : mathématiques TSS",
+  "type": "correction",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=34-correction-epreuve-mathematiques-serie-tss-bac-2025"
+ },
+ {
+  "id": "tll-math-2025-01",
+  "titre": "Bac 2025 : mathématiques TLL",
+  "type": "exam",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=100-epreuve-de-mathematiques-serie-tll-bac-2025",
+  "urlCorrige": "https://ecoles-mali.com/epreuve.php?id=31-correction-epreuve-mathematiques-serie-tll-bac-2025"
+ },
+ {
+  "id": "tll-math-2025-01-corrige",
+  "titre": "Corrigé, bac 2025 : mathématiques TLL",
+  "type": "correction",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2025",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=31-correction-epreuve-mathematiques-serie-tll-bac-2025"
+ },
+ {
+  "id": "tal-math-2025-corr",
+  "titre": "Corrigé, bac 2025 : mathématiques TAL",
+  "type": "correction",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-ARTS-LETTRES-TAL/BAC/BK_BAC-MATHS-CORRIGE-TAL-2025.pdf"
+ },
+ {
+  "id": "tal-hg-2025-01",
+  "titre": "Bac 2025 : histoire-géographie TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2025",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/histoire-geographie/12-ARTS-LANGUES-LETTRES-TLL-TAL/BAC/BK_BAC-HIST-GEO-TAL-2025.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-math-tse-2024-pdf",
+  "titre": "Bac 2024 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATH-TSE-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATH-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-math-corrige-tse-2024-pdf",
+  "titre": "Corrigé, bac 2024 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATH-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2024-pdf",
+  "titre": "Bac 2024 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-physique-tse-2024-pdf",
+  "titre": "Bac 2024 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-physique-corrige-tse-2024-pdf",
+  "titre": "Corrigé, bac 2024 : physique TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-chimie-tse-2024-pdf",
+  "titre": "Bac 2024 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-chimie-corrige-tse-2024-pdf",
+  "titre": "Corrigé, bac 2024 : chimie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-svt-tse-2024-pdf",
+  "titre": "Bac 2024 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-SVT-TSE-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-SVT-TSE-CORRIGE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-svt-tse-corrige-2024-pdf",
+  "titre": "Corrigé, bac 2024 : biologie-géologie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-SVT-TSE-CORRIGE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tse-2024-pdf",
+  "titre": "Bac 2024 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-TSE-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-lv1-anglais-corrige-tse-2024-pdf",
+  "titre": "Corrigé, bac 2024 : anglais lv1 TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-LV1-ANGLAIS-CORRIGE-TSE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-math-tseco-2024-pdf",
+  "titre": "Bac 2024 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATH-TSECO-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATH-CORRIGE-TSECO-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-math-corrige-tseco-2024-pdf",
+  "titre": "Corrigé, bac 2024 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATH-CORRIGE-TSECO-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-eco-tseco-2024-pdf",
+  "titre": "Bac 2024 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECO-TSECO-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECO-TSECO-CORRIGE-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-eco-tseco-corrige-2024-pdf",
+  "titre": "Corrigé, bac 2024 : économie TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECO-TSECO-CORRIGE-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-comta-cce-tseco-2024-pdf",
+  "titre": "Bac 2024 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-TSECO-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-CORRIGE-TSECO-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-comta-cce-corrige-tseco-2024-pdf",
+  "titre": "Corrigé, bac 2024 : comptabilité TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-CORRIGE-TSECO-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2024-pdf",
+  "titre": "Bac 2024 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2024-pdf",
+  "titre": "Bac 2024 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tseco-2024-pdf",
+  "titre": "Bac 2024 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSECO-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-math-tsexp-2024-pdf",
+  "titre": "Bac 2024 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-TSEXP-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-math-corrige-tsexp-2024-pdf",
+  "titre": "Corrigé, bac 2024 : mathématiques TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-biologie-tsexp-2024-pdf",
+  "titre": "Bac 2024 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-TSExp-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-biologie-corrige-tsexp-2024-pdf",
+  "titre": "Corrigé, bac 2024 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIOLOGIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-physique-chimie-tsexp-2024-pdf",
+  "titre": "Bac 2024 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-TSExp-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-physique-chimie-corrige-tsexp-2024-pdf",
+  "titre": "Corrigé, bac 2024 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tsexp-2024-pdf",
+  "titre": "Bac 2024 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-LV1-ANGLAIS-TSexp-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2024-pdf",
+  "titre": "Bac 2024 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2024.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2024-pdf",
+  "titre": "Corrigé, bac 2024 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2024.pdf"
+ },
+ {
+  "id": "tss-soc-2024-01",
+  "titre": "Bac 2024 : sociologie TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-sociologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2024",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/sociologie/12-SCIENCES-SOCIALES-TSS/BAC/BK_BAC-SOCIOLOGIE-TSS-2024.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sti-2023-pdf",
+  "titre": "Bac 2023 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-BAC-2023-TSE-STI-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-bac-2023-tse-sti-sans-baremes-pdf",
+  "titre": "Corrigé, bac 2023 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-BAC-2023-TSE-STI-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-physique-tse-2023-pdf",
+  "titre": "Bac 2023 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2023.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-physique-corrige-tse-2023-pdf",
+  "titre": "Corrigé, bac 2023 : physique TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-CORRIGE-TSE-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-chimie-tse-2023-pdf",
+  "titre": "Bac 2023 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2023.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-chimie-corrige-tse-2023-pdf",
+  "titre": "Corrigé, bac 2023 : chimie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-CORRIGE-TSE-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tseco-2023-pdf",
+  "titre": "Bac 2023 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/CORRIGE-BAC-2023-TSEco-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-bac-2023-tseco-sans-baremes-pdf",
+  "titre": "Corrigé, bac 2023 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/CORRIGE-BAC-2023-TSEco-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-comta-cce-tseco-2023-pdf",
+  "titre": "Bac 2023 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-COMTA-CCE-TSECO-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2023-pdf",
+  "titre": "Bac 2023 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tseco-2023-pdf",
+  "titre": "Bac 2023 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILOSOPHIE-TSEco-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tseco-2023-pdf",
+  "titre": "Bac 2023 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSECO-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-2023-pdf",
+  "titre": "Bac 2023 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSEXP-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-BAC-2023-TSExp-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-bac-2023-tsexp-sans-baremes-pdf",
+  "titre": "Corrigé, bac 2023 : mathématiques TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-BAC-2023-TSExp-SANS-BAREMES.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-tsexp-2023-pdf",
+  "titre": "Bac 2023 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2023.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-corrige-tsexp-2023-pdf",
+  "titre": "Corrigé, bac 2023 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2023-pdf",
+  "titre": "Bac 2023 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2023.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2023.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chimie-corrige-tsexp-2023-pdf",
+  "titre": "Corrigé, bac 2023 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2023-pdf",
+  "titre": "Bac 2023 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2023",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2023.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-stiba2022-pdf",
+  "titre": "Bac 2022 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/stiba2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-TSE-STI-BAC-2022.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-tse-sti-bac-2022-pdf",
+  "titre": "Corrigé, bac 2022 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-TSE-STI-BAC-2022.pdf"
+ },
+ {
+  "id": "exercise-bkalan-ml-bac-malien-tse-sti-de-2000-2022-pdf",
+  "titre": "Recueil Bac malien TSE-STI Mathématiques 2000-2022",
+  "type": "exercise",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/ANNAL/Bac-Malien-TSE-STI-de-2000-2022.pdf"
+ },
+ {
+  "id": "exam-www-sigmaths-net-2171-1657578244-pdf",
+  "titre": "Bac blanc 2022 Mathématiques TSE-STI",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "sigmaths.net",
+  "annees": "2022",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/2171_1657578244.pdf"
+ },
+ {
+  "id": "exam-www-sigmaths-net-4305-1684357200-pdf",
+  "titre": "Bac blanc n°1 2022 Mathématiques TSE-STI (Cours Priams)",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Cours Priams, déposé sur sigmaths.net",
+  "annees": "2022",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/4305_1684357200.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2022-pdf",
+  "titre": "Bac 2022 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-physique-tse-2022-pdf",
+  "titre": "Bac 2022 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-Physique-TSE-2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-Physique-TSE-2022-correction.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bac-physique-tse-2022-correction-pdf",
+  "titre": "Corrigé, bac 2022 : physique TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-Physique-TSE-2022-correction.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-chimie-tse-2022-pdf",
+  "titre": "Bac 2022 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-Chimie-TSE-2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-Chimie-TSE-2022-correction.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bac-chimie-tse-2022-correction-pdf",
+  "titre": "Corrigé, bac 2022 : chimie TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-Chimie-TSE-2022-correction.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-tseco-bac-2022-pdf",
+  "titre": "Bac 2022 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/TSEco-BAC-2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/CORRIGE-TSEco-BAC-2022.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-tseco-bac-2022-pdf",
+  "titre": "Corrigé, bac 2022 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/CORRIGE-TSEco-BAC-2022.pdf"
+ },
+ {
+  "id": "exercise-bkalan-ml-bac-maths-2014-2022-tseco-pdf",
+  "titre": "Annales de mathématiques TSEco 2014-2022 (BKalan)",
+  "type": "exercise",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/ANNAL/BAC-Maths-2014-2022-TSECO.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2022-pdf",
+  "titre": "Bac 2022 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2022-pdf",
+  "titre": "Bac 2022 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tseco-2022-pdf",
+  "titre": "Bac 2022 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSECO-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-tsexp-bac-2022-pdf",
+  "titre": "Bac 2022 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/TSexp-BAC-2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-TSExp-BAC-2022.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-tsexp-bac-2022-pdf",
+  "titre": "Corrigé, bac 2022 : mathématiques TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/CORRIGE-TSExp-BAC-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-tsexp-2022-pdf",
+  "titre": "Bac 2022 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2022.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2022.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-corrige-tsexp-2022-pdf",
+  "titre": "Corrigé, bac 2022 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2022.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2022-pdf",
+  "titre": "Bac 2022 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2022.pdf"
+ },
+ {
+  "id": "tal-math-2022-corr",
+  "titre": "Corrigé, bac 2022 : mathématiques TAL",
+  "type": "correction",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-ARTS-LETTRES-TAL/BAC/CORRIGE-TAL-BAC-2022.pdf"
+ },
+ {
+  "id": "10c-pc-exo-2022",
+  "titre": "Séries d'exercices de Sciences Physiques N°1, N°3 et N°4, 10ème CG (2021-2022)",
+  "type": "exercise",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2022",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://bkalan.ml/api/files/physique/10-COMMUNE-ET/ANNAL/series-exercices-sciences-physiques-10CG-2022-castors-1.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-stiba2021-pdf",
+  "titre": "Bac 2021 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/stiba2021.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-TSE-STI-BAC-2021.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-corrige-tse-sti-bac-2021-pdf",
+  "titre": "Corrigé, bac 2021 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/CORRIGE-TSE-STI-BAC-2021.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2021-pdf",
+  "titre": "Bac 2021 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2021.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-ph-se-pdf",
+  "titre": "Bac 2021 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-PH-SE.PDF"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-physique-tse-q2-2021-lanterne-pdf",
+  "titre": "Composition 2e trimestre 2020-2021 Physique TSE (Lycée La Lanterne)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/COMPO/compo-physique-tse-q2-2021-lanterne.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-ch-se-pdf",
+  "titre": "Bac 2021 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-CH-SE.PDF"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-bio-geo-se-compresse-pdf",
+  "titre": "Bac 2021 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-BIO-GEO-SE-compresse.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-anglais-se-pdf",
+  "titre": "Bac 2021 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-Anglais-SE.PDF"
+ },
+ {
+  "id": "exam-bkalan-ml-tsecoba2021-pdf",
+  "titre": "Bac 2021 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/tsecoba2021.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2021-pdf",
+  "titre": "Bac 2021 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2021.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-geographie-tss-tseco-q2-2021-lanterne-pdf",
+  "titre": "Composition 2e période 2020-2021 Géographie TSS-TSEco (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-geographie-TSS-TSECO-q2-2021-lanterne.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-geographie-tseco-q2-2021-lanterne-pdf",
+  "titre": "Composition 2e période 2020-2021 Géographie TSEco (Lycée La Lanterne)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Lycée La Lanterne, via BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-geographie-TSECO-q2-2021-lanterne.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2021-pdf",
+  "titre": "Bac 2021 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2021.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-lv1-anglais-tseco-q2-2021-lanterne-pdf",
+  "titre": "Composition 2e période 2020-2021 Anglais TSEco",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-LV1-anglais-TSECO-q2-2021-lanterne.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-tsexpba2021-pdf",
+  "titre": "Bac 2021 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/tsexpba2021.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-math-tsexp-q2-2021-lanterne-pdf",
+  "titre": "Composition 2e période 2020-2021 Mathématiques TSExp (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-math-TSexp-q2-2021-lanterne.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-tsexp-2021-pdf",
+  "titre": "Bac 2021 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2021.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-physique-chimie-tsexp-2021-pdf",
+  "titre": "Bac 2021 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-Physique_Chimie_TSExp_2021.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-PH-CHimie-TSEXP-2021-corrections.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bac-ph-chimie-tsexp-2021-corrections-pdf",
+  "titre": "Corrigé, bac 2021 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-PH-CHimie-TSEXP-2021-corrections.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-lv1-anglais-tsexp-tse-q2-2021-pdf",
+  "titre": "Composition 2e trimestre 2020-2021 Anglais TSExp-TSE (Lycée La Lanterne)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP",
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1",
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-LV1-anglais-TSexp-TSE-q2-2021.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2021-pdf",
+  "titre": "Bac 2021 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2021.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2021.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2021-pdf",
+  "titre": "Corrigé, bac 2021 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2021.pdf"
+ },
+ {
+  "id": "11s-math-devoir-2021",
+  "titre": "Devoir surveillé de Mathématiques (Trigonométrie), 11ème Sciences (03 février 2021)",
+  "type": "assignment",
+  "classes": [
+   "11E-S"
+  ],
+  "matieres": [
+   "11E-S-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2021",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://bkalan.ml/api/files/mathematiques/11-STI/HOMEWORK/devoir-trigo_math-11eme-science.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sti-2020-maths-pdf",
+  "titre": "Bac 2020 : mathématiques TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-2020-Maths.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-MATH-2020-correction.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bac-tse-sti-math-2020-correction-pdf",
+  "titre": "Corrigé, bac 2020 : mathématiques TSE",
+  "type": "correction",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-MATH-2020-correction.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-tsexp-philosophie-2020-pdf",
+  "titre": "Bac 2020 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BAC-TSE-TSexp-Philosophie-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-blanc-tse-tsexp-philosophie-2020-pdf",
+  "titre": "Bac blanc 2020 Philosophie TSE-TSExp (AE Bamako Rive Droite)",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/ANNAL/BAC-BLANC-TSE-TSexp-Philosophie-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-2020-physique-pdf",
+  "titre": "Bac 2020 : physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-TSE-2020-Physique.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-blanc-tse-2020-physique-pdf",
+  "titre": "Bac blanc 2020 Physique TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/ANNAL/BAC-BLANC-TSE-2020-Physique.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-2020-chimie-pdf",
+  "titre": "Bac 2020 : chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-TSE-2020-Chimie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-blanc-tse-2020-chimie-pdf",
+  "titre": "Bac blanc 2020 Chimie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/ANNAL/BAC-BLANC-TSE-2020-Chimie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-2020-biologie-geologie-pdf",
+  "titre": "Bac 2020 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2020-Biologie-Geologie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-blanc-tse-2020-biologie-geologie-pdf",
+  "titre": "Bac blanc 2020 Biologie-Géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/ANNAL/BAC-BLANC-TSE-2020-Biologie-Geologie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-lv1-2020-pdf",
+  "titre": "Bac 2020 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-LV1-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-blanc-tse-tsexp-2020-lv1-anglais-pdf",
+  "titre": "Bac blanc 2020 Anglais TSE-TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1",
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/ANNAL/BAC-BLANC-TSE-TSexp-2020-LV1-Anglais.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-tsecoba2020-pdf",
+  "titre": "Bac 2020 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/tsecoba2020.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSECO-MATH-2020-correction.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bac-tseco-math-2020-correction-pdf",
+  "titre": "Corrigé, bac 2020 : mathématiques TSEco",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSECO-MATH-2020-correction.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tseco-economie-2020-pdf",
+  "titre": "Bac 2020 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Economie-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tseco-comptabilite-commerce-2020-pdf",
+  "titre": "Bac 2020 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Comptabilite-Commerce-2020-.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2020-pdf",
+  "titre": "Bac 2020 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tseco-philosophie-2020-pdf",
+  "titre": "Bac 2020 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Philosophie-2020.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-philosophie-quarter1-2020-rosey-abantara-pdf",
+  "titre": "Composition 2019-2020 Philosophie TSEco (Lycée Rosey-Abantara)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Lycée Rosey-Abantara, via BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/Compo-philosophie-quarter1-2020-ROSEY-ABANTARA.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tss-tseco-2020-pdf",
+  "titre": "Bac 2020 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSS-TSECO-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-2020-maths-pdf",
+  "titre": "Bac 2020 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-2020-Maths.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-biologie-2020-pdf",
+  "titre": "Bac 2020 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSexp-Biologie-2020.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-corrige-tsexp-2020-pdf",
+  "titre": "Corrigé, bac 2020 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2020-pdf",
+  "titre": "Bac 2020 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2020.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chimie-corrige-tsexp-2020-pdf",
+  "titre": "Corrigé, bac 2020 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-lv1-anglais-2020-pdf",
+  "titre": "Bac 2020 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-LV1-Anglais-2020.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-geologie-2020-pdf",
+  "titre": "Bac 2020 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-Geologie-2020-.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2020-pdf",
+  "titre": "Corrigé, bac 2020 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2020.pdf"
+ },
+ {
+  "id": "tal-math-2020-01",
+  "titre": "Bac 2020 : mathématiques TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "MathsTICE",
+  "annees": "2020",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://mooc.barinta.org/talba2020.pdf"
+ },
+ {
+  "id": "tal-philo-2020-01",
+  "titre": "Bac 2020 : philosophie TAL, TLL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL",
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TAL-philosophie",
+   "TERM-TLL-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2020",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-ARTS-LANGUES-LETTRES-TLL-TAL/BAC/BAC-TLL-TAL-Philosophie-2020.pdf"
+ },
+ {
+  "id": "em-tss-2019",
+  "titre": "Bac 2019 : mathématiques TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2019",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=96-epreuve-de-mathematiques-serie-tss-bac-2019"
+ },
+ {
+  "id": "em-tsexp-2019",
+  "titre": "Bac 2019 : mathématiques TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2019",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=95-epreuve-de-mathematiques-serie-tsexp-bac-2019"
+ },
+ {
+  "id": "em-tseco-2019",
+  "titre": "Bac 2019 : mathématiques TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2019",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=94-epreuve-de-mathematiques-serie-tseco-bac-2019"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2019-pdf",
+  "titre": "Bac 2019 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2019.pdf"
+ },
+ {
+  "id": "correction-www-sigmaths-net-1441-1628809825-pdf",
+  "titre": "Corrigé, bac 2019 : mathématiques TSEco (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annees": "2019",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628809825.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tseco-economie-2019-pdf",
+  "titre": "Bac 2019 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Economie-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-comptabilite-commerce-tseco-2019-pdf",
+  "titre": "Bac 2019 : comptabilité TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-comptabilite-commerce-tseco-2019.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-comptabilite-quater1-tseco-2020-rosey-abantara-pdf",
+  "titre": "Composition 1re période 2019-2020 Comptabilité TSEco (Lycée Rosey-Abantara)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Lycée Rosey-Abantara, via BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-comptabilite-quater1-tseco-2020-ROSEY-ABANTARA.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-compo-quater2-comptabilite-commerce-2019-pdf",
+  "titre": "Bac blanc 2019 Comptabilité-Commerce TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-quater2-comptabilite-commerce-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geo-tss-tseco-2019-pdf",
+  "titre": "Bac 2019 : géographie TSEco, TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2019-pdf",
+  "titre": "Bac 2019 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tss-tseco-2019-pdf",
+  "titre": "Bac 2019 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSS-TSECO-2019.pdf"
+ },
+ {
+  "id": "correction-www-sigmaths-net-1441-1628809739-pdf",
+  "titre": "Corrigé, bac 2019 : mathématiques TSExp (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annees": "2019",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628809739.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-bio-tsexp-2019-pdf",
+  "titre": "Bac 2019 : biologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-TSExp-2019.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-bio-corrige-tsexp-2019-pdf",
+  "titre": "Corrigé, bac 2019 : biologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-BIO-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2019-pdf",
+  "titre": "Bac 2019 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2019.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chimie-corrige-tsexp-2019-pdf",
+  "titre": "Corrigé, bac 2019 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2019-pdf",
+  "titre": "Bac 2019 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2019.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-corrige-tsexp-2019-pdf",
+  "titre": "Corrigé, bac 2019 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2019",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-CORRIGE-TSExp-2019.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2018-pdf",
+  "titre": "Bac 2018 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2018.pdf"
+ },
+ {
+  "id": "correction-www-sigmaths-net-1441-1628845583-pdf",
+  "titre": "Corrigé, bac 2018 : mathématiques TSEco (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annees": "2018",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628845583.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-economie-2018-pdf",
+  "titre": "Bac 2018 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-Economie-2018.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philo-tseco-2018-pdf",
+  "titre": "Bac 2018 : philosophie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2018.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tss-tseco-2018-pdf",
+  "titre": "Bac 2018 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSS-TSECO-2018.pdf"
+ },
+ {
+  "id": "correction-www-sigmaths-net-1441-1628845532-pdf",
+  "titre": "Corrigé, bac 2018 : mathématiques TSExp (Malimath)",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Malimath, déposé sur sigmaths.net",
+  "annees": "2018",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.sigmaths.net/docEtranger/mali/1441_1628845532.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2018-pdf",
+  "titre": "Bac 2018 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2018.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2018.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chimie-corrige-tsexp-2018-pdf",
+  "titre": "Corrigé, bac 2018 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2018.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-geologie-tsexp-2018-pdf",
+  "titre": "Bac 2018 : géologie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-2018.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-CORRIGE-2018.pdf.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-geologie-tsexp-corrige-2018-pdf-pdf",
+  "titre": "Corrigé, bac 2018 : géologie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2018",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/geologie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-GEOLOGIE-TSExp-CORRIGE-2018.pdf.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-philosophie-tse-tsexp-2017-pdf",
+  "titre": "Bac 2017 : philosophie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2017.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-economie-tseco-2017-pdf",
+  "titre": "Bac 2017 : économie TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-economie-tseco-2017.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-quater1-comptabilite-tseco-2018-pdf",
+  "titre": "Composition 1er trimestre 2017-2018 Comptabilité TS-ECO (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/comptabilite-et-commerce/12-SCIENCES-ECONOMIQUES-TSECO/COMPO/compo-quater1-comptabilite-tseco-2018.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-lv1-anglais-tss-tseco-2017-pdf",
+  "titre": "Bac 2017 : anglais TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-LV1_ANGLAIS-TSS-TSECO-2017.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bk-bac-phy-chimie-tsexp-2017-pdf",
+  "titre": "Bac 2017 : physique-chimie TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2017.pdf",
+  "urlCorrige": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2017.pdf"
+ },
+ {
+  "id": "correction-bkalan-ml-bk-bac-phy-chimie-corrige-tsexp-2017-pdf",
+  "titre": "Corrigé, bac 2017 : physique-chimie TSExp",
+  "type": "correction",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "origine_non_verifiee",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-CORRIGE-TSExp-2017.pdf"
+ },
+ {
+  "id": "tal-math-2017-01",
+  "titre": "Bac 2017 : mathématiques TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2017",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/12-TAL/talba2017.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-2016-biologie-geologie-pdf",
+  "titre": "Bac 2016 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2016",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2016-Biologie-Geologie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sexp-lv1-2016-pdf",
+  "titre": "Bac 2016 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2016",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-SExp-LV1-2016.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sexp-lv1-2016-pdf-2",
+  "titre": "Bac 2016 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2016",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-SExp-LV1-2016.pdf"
+ },
+ {
+  "id": "tss-math-2016-01",
+  "titre": "Bac 2016 : mathématiques TSS",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Adama Traoré",
+  "annees": "2016",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://mooc.barinta.org/tssba2016.pdf"
+ },
+ {
+  "id": "tss-ang-2016-01",
+  "titre": "Bac 2016 : anglais TSS, TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS",
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSS-langue-vivante-1",
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2016",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=68-epreuve-d-anglais-series-ss-et-seco-langue-vivante-1-bac-2016&page=5"
+ },
+ {
+  "id": "tal-math-2016-01",
+  "titre": "Bac 2016 : mathématiques TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "MathsTICE",
+  "annees": "2016",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://mooc.barinta.org/talba2016.pdf"
+ },
+ {
+  "id": "11s-math-compo-2017",
+  "titre": "Composition du 1er Trimestre, Mathématiques, 11ème Sciences",
+  "type": "assignment",
+  "classes": [
+   "11E-S"
+  ],
+  "matieres": [
+   "11E-S-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2016",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/mathematiques/11-STI/COMPO/compo-math-11-q1-2015-LPM.pdf"
+ },
+ {
+  "id": "10c-math-compo-2016",
+  "titre": "Composition de la 2e période, Mathématiques, 10ème Commune (2015/2016)",
+  "type": "assignment",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2016",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://bkalan.ml/api/files/mathematiques/10-COMMUNE-ET/COMPO/compo-math-10-q2-2016-LPM.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sexp-lv1-2015-pdf",
+  "titre": "Bac 2015 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2015",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-SExp-LV1-2015.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-sexp-lv1-2015-pdf-2",
+  "titre": "Bac 2015 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2015",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-SExp-LV1-2015.pdf"
+ },
+ {
+  "id": "tss-ang-2015-01",
+  "titre": "Bac 2015 : anglais TSS, TSEco",
+  "type": "exam",
+  "classes": [
+   "TERM-TSS",
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSS-langue-vivante-1",
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2015",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=53-epreuve-d-anglais-series-ss-et-seco-langue-vivante-1-bac-2015"
+ },
+ {
+  "id": "tll-litt-2015-01",
+  "titre": "Bac 2015 : littérature TLL",
+  "type": "exam",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-francais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "annees": "2015",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://ecoles-mali.com/epreuve.php?id=56-epreuve-de-litterature-serie-ll-bac-2015"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-2014-biologie-geologie-pdf",
+  "titre": "Bac 2014 : biologie-géologie TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2014",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2014-Biologie-Geologie.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-lv1-2014-pdf",
+  "titre": "Bac 2014 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2014",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-LV1-2014-.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tsexp-lv1-2014-pdf",
+  "titre": "Bac 2014 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2014",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-LV1-2014.pdf"
+ },
+ {
+  "id": "assignment-bkalan-ml-compo-anglais-tsexp-qi-2014-pdf",
+  "titre": "Composition 1re période 2013-2014 Anglais TSExp (AE Bamako Rive Droite)",
+  "type": "assignment",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2014",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/COMPO/compo-anglais-tsexp-qI-2014.pdf"
+ },
+ {
+  "id": "tll-math-2014-01",
+  "titre": "Bac 2014 : mathématiques TLL, TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TLL-mathematiques",
+   "TERM-TAL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Adama Traoré",
+  "annees": "2014",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://mooc.barinta.org/tllba2014.pdf"
+ },
+ {
+  "id": "tal-ang-2014-01",
+  "titre": "Bac 2014 : anglais TAL",
+  "type": "exam",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2014",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-ARTS-LETTRES-TAL/BAC/BAC-TAL-2014-LV1.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-tsexp-lv1-2013-pdf",
+  "titre": "Bac 2013 : anglais lv1 TSE",
+  "type": "exam",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2013",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-TSExp-LV1-2013.pdf"
+ },
+ {
+  "id": "exam-bkalan-ml-bac-tse-tsexp-lv1-2013-pdf-2",
+  "titre": "Bac 2013 : anglais lv1 TSExp",
+  "type": "exam",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "annees": "2013",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.bkalan.ml/api/files/langue-vivante-1-lv1-anglais/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSE-TSExp-LV1-2013.pdf"
+ },
+ {
+  "id": "video-www-youtube-com-cyinmwskiz8",
+  "titre": "Prépa BAC 2026 | TSE Mathématiques : Logarithme exponentiel",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSE-mathematiques-m1-fonction-logarithme-neperien-ln",
+   "TERM-TSE-mathematiques-m1-fonction-exponentielle-exp"
+  ],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=cyINmwSKiz8"
+ },
+ {
+  "id": "video-www-youtube-com-wps6fkih4gq",
+  "titre": "12eme TERMINALE -TSExp -TSE - MATHÉMATIQUES:Nombres complexes",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques",
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSE-mathematiques-m1-nombres-complexes",
+   "TERM-TSEXP-mathematiques-m1-nombres-complexes"
+  ],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=WpS6FkIh4GQ"
+ },
+ {
+  "id": "video-www-youtube-com-utuks9oru-m",
+  "titre": "TERMINALE SE - SExp - MATHÉMATIQUES",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSE-mathematiques-m1-nombres-complexes"
+  ],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=uTuKS9oRu_M"
+ },
+ {
+  "id": "video-www-youtube-com-gos-hmy68b0",
+  "titre": "TSE STI TSExp STG Maths leçon6 Equations Différencielles",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-mathematiques",
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSE-mathematiques-m2-equations-differentielles",
+   "TERM-TSEXP-mathematiques-m2-equations-differentielles"
+  ],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=gOs_HMy68b0"
+ },
+ {
+  "id": "video-www-youtube-com-i7tvuaa-uuo",
+  "titre": "CORRECTION BAC 2019 PHYSIQUE CHIMIE TSE : Partie 1",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique",
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=I7TVUaa-UUo"
+ },
+ {
+  "id": "video-www-youtube-com-nx4l4ngasym",
+  "titre": "Correction BAC PHYSIQUE CHIMIE 2018 TSE : Partie 2",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique",
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Nx4l4NgASyM"
+ },
+ {
+  "id": "video-www-youtube-com-ojqgdfdqr1u",
+  "titre": "Correction BAC PHYSIQUE CHIMIE 2018 TSE : Partie 3",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique",
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=oJQGdFDqR1U"
+ },
+ {
+  "id": "video-www-youtube-com-92ru2aocbnc",
+  "titre": "Prépa BAC 2026 | TSE Physique : Oscillateurs mécaniques libres",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [
+   "TERM-TSE-physique-m1-oscillateurs-libres"
+  ],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=92RU2AOcBnc"
+ },
+ {
+  "id": "video-www-youtube-com-dggdpkr-s0g",
+  "titre": "12eme ANNEE TERMINALE –TSE -TSExp PHYSIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-physique",
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=dggDpkr-S0g"
+ },
+ {
+  "id": "video-www-youtube-com-chhrk93nqa0",
+  "titre": "12 eme ANNEE TERMINALE –TSE -TSExp PHYSIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-physique",
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=CHhrK93NQA0"
+ },
+ {
+  "id": "video-www-youtube-com-k7z-v-ukta0",
+  "titre": "TERMINALE PHYSIQUE : LE MOUVEMENT D'UNE PARTICULE DANS LE CHAMP ÉLECTRIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-physique"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=K7z_V-UKTA0"
+ },
+ {
+  "id": "video-www-youtube-com-54lhgy-f2x8",
+  "titre": "TERMINALE -TSExp -TSE / CHIMIE: LA STERÉOISOMÉRIE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie",
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=54LhGy-f2x8"
+ },
+ {
+  "id": "video-www-youtube-com-jw3ua0zxfc8",
+  "titre": "TERMINALE -TSExp -TSE-CHIMIE:Évaluations sur les hydrocarbures oxygénés",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie",
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=JW3Ua0zXFc8"
+ },
+ {
+  "id": "video-www-youtube-com-mz2nfipasao",
+  "titre": "Mentorat sur EduMali : Chimie, TSE, Acides Carboxyliques",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=MZ2NfIPAsao"
+ },
+ {
+  "id": "video-www-youtube-com-9xtdgxlcops",
+  "titre": "Le Brassage Génétique assuré par la reproduction sexuée et l'Unicité Génétique des ind - TSExp - TSE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie",
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-svt-m2-brassage-genetique"
+  ],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=9XTDGxlcoPs"
+ },
+ {
+  "id": "video-www-youtube-com-bufpjiikpg0",
+  "titre": "12E ANNEE_ANGLAIS_BAC 2022 TSE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=BUfpJIiKpg0"
+ },
+ {
+  "id": "video-www-youtube-com-mu9ddvadvky",
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Introduction/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP",
+   "TERM-TAL",
+   "TERM-TLL",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie",
+   "TERM-TAL-philosophie",
+   "TERM-TLL-philosophie",
+   "TERM-TSS-philosophie"
+  ],
+  "chapitres": [
+   "TERM-TLL-philosophie-m2-technique-de-la-dissertation",
+   "TERM-TAL-philosophie-m2-technique-de-la-dissertation"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=mU9DDvAdvkY"
+ },
+ {
+  "id": "video-www-youtube-com-omaw23pjcxm",
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Développement/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP",
+   "TERM-TAL",
+   "TERM-TLL",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie",
+   "TERM-TAL-philosophie",
+   "TERM-TLL-philosophie",
+   "TERM-TSS-philosophie"
+  ],
+  "chapitres": [
+   "TERM-TLL-philosophie-m2-technique-de-la-dissertation",
+   "TERM-TAL-philosophie-m2-technique-de-la-dissertation"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=OmaW23PJcxM"
+ },
+ {
+  "id": "video-www-youtube-com-lw4bu3zs2xg",
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ Conclusion/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP",
+   "TERM-TAL",
+   "TERM-TLL",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie",
+   "TERM-TAL-philosophie",
+   "TERM-TLL-philosophie",
+   "TERM-TSS-philosophie"
+  ],
+  "chapitres": [
+   "TERM-TLL-philosophie-m2-technique-de-la-dissertation",
+   "TERM-TAL-philosophie-m2-technique-de-la-dissertation"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=LW4BU3Zs2Xg"
+ },
+ {
+  "id": "video-www-youtube-com-gmuzksdjttq",
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ aperçu sur les concepts/ Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=gMuZkSDjTtQ"
+ },
+ {
+  "id": "video-www-youtube-com-szhpnbx-nmy",
+  "titre": "Cours - Terminale - Philosophie : Technique de dissertation/ travail préliminaire / Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=szHpNbX_nmY"
+ },
+ {
+  "id": "video-www-youtube-com-vvbsqedcr08",
+  "titre": "Correction BAC 2019 : Philosophie/Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSECO",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-philosophie",
+   "TERM-TSECO-philosophie",
+   "TERM-TSEXP-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=VVBsqedCr08"
+ },
+ {
+  "id": "video-www-youtube-com-sjjo-s1yx5u",
+  "titre": "Les mécanismes fondamentaux de la reproduction sexuée chez les mammifères et les - TSExp - TSE - SVT",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie",
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=sJJO_S1Yx5U"
+ },
+ {
+  "id": "video-www-youtube-com-g8mktp7zi9y",
+  "titre": "Le brassage génétique assuré par la reproduction sexuée et l'unicité génétique - STExp - TSE - SVT",
+  "type": "video",
+  "classes": [
+   "TERM-TSE",
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie",
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=g8mkTP7ZI9Y"
+ },
+ {
+  "id": "video-www-youtube-com-ihm2yekcxla",
+  "titre": "TERMINALE SVT : LE SUPPORT DE L'INFORMATION GÉNÉTIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSE"
+  ],
+  "matieres": [
+   "TERM-TSE-geologie-et-biologie"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=iHm2yeKcXLA"
+ },
+ {
+  "id": "video-www-youtube-com-vfw51bas3cg",
+  "titre": "Cours - Terminale science économie - Mathématique :Progression arithmétique et géométriques /Mr.KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=vFW51BaS3Cg"
+ },
+ {
+  "id": "video-www-youtube-com-ymvt6yhuyu4",
+  "titre": "Cours- Terminale science économie - Mathématique :Pourcentage direct/ Mr.KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=YMvt6YhUyu4"
+ },
+ {
+  "id": "video-www-youtube-com-bthm1xf3rlg",
+  "titre": "Cours - Terminale science économie - Mathématique :Rapports et propositions/Mr.KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=BThM1xF3rLg"
+ },
+ {
+  "id": "video-www-youtube-com-irtdwgqhet8",
+  "titre": "Cours - Terminale science économie - Mathématique :Puissances entières et rationnelles/ Mr.KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=IrtDWgQHet8"
+ },
+ {
+  "id": "video-www-youtube-com-g4cykd3ewdk",
+  "titre": "Prépa BAC 2026 | TSEco Mathématiques : Fonction numérique, Primitive et Intégrale",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r"
+  ],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=g4cyKd3eWDk"
+ },
+ {
+  "id": "video-www-youtube-com-lkvun-iyyjq",
+  "titre": "Correction BAC 2022 TERMINALE SCIENCE ECONOMIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=lkVuN_IyyjQ"
+ },
+ {
+  "id": "video-www-youtube-com-qpjva96o7jc",
+  "titre": "Correction sujet de Bac 2021 Terminale Sciences Economiques - Mathématique",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=QPJVa96o7Jc"
+ },
+ {
+  "id": "video-www-youtube-com-srbenqzehmi",
+  "titre": "Exercice 1 du Baccalauréat Malien 2014 en TSEco sur les suites arithmético-géométriques",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques"
+  ],
+  "auteur": "DISSA de Kounfouna",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=SRBenQZEhmI"
+ },
+ {
+  "id": "video-www-youtube-com-fm-sihstu5a",
+  "titre": "Prépa BAC 2026 | TSEco Economie : Analyse de document et dissertation économique",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=fm-sIHstU5A"
+ },
+ {
+  "id": "video-www-youtube-com-4cflvludw5q",
+  "titre": "Comme convenu, votre cours D'ÉCONOMIE pour la TSECO",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "cadt- mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=4CFlvlUdw5Q"
+ },
+ {
+  "id": "video-www-youtube-com-7pr-6kwfdvi",
+  "titre": "TSEco STG Economie leçon4 Les transformations économiques dans les pays industrialisés capitalistes",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=7Pr-6kWfdvI"
+ },
+ {
+  "id": "video-www-youtube-com-uvuq8pohtyi",
+  "titre": "TSEco STG Economie leçon5 Les transformations économiques dans les pays industrialisés capitaliséss",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=uVUQ8PoHTyI"
+ },
+ {
+  "id": "video-www-youtube-com-bsyfnzzgk0y",
+  "titre": "TSEco STG Economie leçon6 Disertation Economique cas pratique",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=BsyfNZZGk0Y"
+ },
+ {
+  "id": "video-www-youtube-com-q5jsvbtg-fo",
+  "titre": "TSECO STG leçon3 Activités sur l'analyse des documents",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=q5jSVbtg_fo"
+ },
+ {
+  "id": "video-www-youtube-com-xjf1t3x91vq",
+  "titre": "TSECO-STG - Technique de dissertation",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=XJf1T3x91vQ"
+ },
+ {
+  "id": "video-www-youtube-com-xn87ewryw-8",
+  "titre": "RECEVEZ LA SUITE DU COURS POUR LES ELEVES DE LA TSECO : LA DISSERTATION ÉCONOMIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-economie"
+  ],
+  "chapitres": [],
+  "auteur": "cadt- mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Xn87EWRyW-8"
+ },
+ {
+  "id": "video-www-youtube-com-u04nq37wvgy",
+  "titre": "Cours - Terminale science économie - Comptabilité : les effets de commerce /Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=u04nQ37WvGY"
+ },
+ {
+  "id": "video-www-youtube-com-stm6nevjrfk",
+  "titre": "Cours - Terminale science économie - Comptabilité: les effets de commerce /S1/Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Stm6neVjRfk"
+ },
+ {
+  "id": "video-www-youtube-com-z6gc3ju2mvq",
+  "titre": "Exercice - Terminale science économie - Comptabilité : les effets de commerce /Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Z6GC3Ju2MvQ"
+ },
+ {
+  "id": "video-www-youtube-com-hphoesercwu",
+  "titre": "Cours - Terminale science économie - Comptabilité : Etudes des effets de commerce /Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=hPhoeSercWU"
+ },
+ {
+  "id": "video-www-youtube-com-i63h1g6a7uk",
+  "titre": "Cours - Terminale science économie - Comptabilité : Etudes des effets de commerce /S1/Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=I63h1G6A7Uk"
+ },
+ {
+  "id": "video-www-youtube-com-amht9ug2bay",
+  "titre": "Cours - Terminale science économie - Comptabilité : Etudes des effets de commerce /S2/Mr.SIDIBE",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=AMHT9uG2BaY"
+ },
+ {
+  "id": "video-www-youtube-com-nbusduiilp0",
+  "titre": "COMPTABILITÉ PARTIE 1 TSECO",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-comptabilite-et-commerce"
+  ],
+  "chapitres": [],
+  "auteur": "cadt- mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=nbUsdUIilp0"
+ },
+ {
+  "id": "video-www-youtube-com-kgchigsfm-u",
+  "titre": "TSS TLL TAL TSEco Géographie leçon3 Etude économique des USA Le transports et le Commerce",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS",
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie",
+   "TERM-TLL-histoire-geographie",
+   "TERM-TAL-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=kgchiGsFM_U"
+ },
+ {
+  "id": "video-www-youtube-com-mdujekdcj-c",
+  "titre": "Géographie : Étude Économique des États-Unis - Agriculture des États-Unis",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=MdUjEkDcj-c"
+ },
+ {
+  "id": "video-www-youtube-com-6lxhc0-2ika",
+  "titre": "TSS TLL TAL TSEco leçon6 Etude Economique des USA Les USA dans le monde",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS",
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie",
+   "TERM-TLL-histoire-geographie",
+   "TERM-TAL-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=6LxHc0_2IKA"
+ },
+ {
+  "id": "video-www-youtube-com-p5oqmccvl4k",
+  "titre": "TSS, TAL, TLL, TSEco Géographie leçon6 La République fédérale du Brésil le milieu Naturel",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS",
+   "TERM-TAL",
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie",
+   "TERM-TAL-histoire-geographie",
+   "TERM-TLL-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=p5OQmcCVl4k"
+ },
+ {
+  "id": "video-www-youtube-com-lmjzp7vjbfy",
+  "titre": "TSS TLL TAL TSEco Géographie leçon7 La République Fédérale du Brésil Etude Humaine",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS",
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie",
+   "TERM-TLL-histoire-geographie",
+   "TERM-TAL-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=lmjZP7VJbFY"
+ },
+ {
+  "id": "video-www-youtube-com-avimg7jgqwy",
+  "titre": "Classe TSS TSECO Géographie Travaux Pratiques sur la population du Brésil",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-geographie",
+   "TERM-TSS-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Boubou Sow Cours en ligne",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=avIMg7jgqwY"
+ },
+ {
+  "id": "video-www-youtube-com-dssxuqkpwug",
+  "titre": "Correction - Bac - Terminale TSS-TS ECO : Anglais /session 2020/Mr Diabaté",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais",
+   "TERM-TSS-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=dssxUqKpWUg"
+ },
+ {
+  "id": "video-www-youtube-com-ktobmdsiiyk",
+  "titre": "Correction - Bac - Terminale TSS-TS ECO : Anglais /session 2020/suite 1/Mr Diabaté",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais",
+   "TERM-TSS-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=KtobmdsiIYk"
+ },
+ {
+  "id": "video-www-youtube-com-pdp3xskhc6a",
+  "titre": "Correction - Bac - Terminale TSS-TS ECO : Anglais /session 2020/fin/Mr Diabaté",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO",
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais",
+   "TERM-TSS-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=PDP3XskHc6A"
+ },
+ {
+  "id": "video-www-youtube-com-t7vcvr-vdm",
+  "titre": "12E ANNEE ANGLAIS / SUJETS DE BAC 2022 TSECO",
+  "type": "video",
+  "classes": [
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSECO-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=T7vCvR--vdM"
+ },
+ {
+  "id": "video-www-youtube-com-jms5lb309hu",
+  "titre": "Prépa BAC 2026 | TSExp Chimie : Cinétique chimique",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=jmS5lB309HU"
+ },
+ {
+  "id": "video-www-youtube-com-nymd7gulnsy",
+  "titre": "Cours - Terminale science expérimentale - PC : Mouvement du centre d'inertie/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=nyMD7gULnSY"
+ },
+ {
+  "id": "video-www-youtube-com-gqvwaku3glo",
+  "titre": "Cours - Terminale science expérimentale - PC : Mouvement du projectile/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=gqvWAkU3Glo"
+ },
+ {
+  "id": "video-www-youtube-com-93wmdui5d9m",
+  "titre": "Cours - Terminale science experimentale - PC : les alcools /Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=93wmDUi5d9M"
+ },
+ {
+  "id": "video-www-youtube-com-qscnz-p6vh8",
+  "titre": "Cours - Terminale science experimentale - PC : les amines/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=QScNZ-P6vh8"
+ },
+ {
+  "id": "video-www-youtube-com-7g-snvhn7ew",
+  "titre": "Cours - T science experimentale - PC : Les acides carboxyliques et leurs dérivées /Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=7G_snvHN7Ew"
+ },
+ {
+  "id": "video-www-youtube-com-fn0bcqlwxfe",
+  "titre": "Cours - Terminale science expérimentale - PC : stéréochimie/Mme KONE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=fn0BcQLwxFE"
+ },
+ {
+  "id": "video-www-youtube-com-orenwosh3uw",
+  "titre": "Exercice - Terminale science expérimentale - PC :Correction Sujet Baccalauréat 2014 PHYSIQUE",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=OrENwoSH3Uw"
+ },
+ {
+  "id": "video-www-youtube-com-3ymv8eszmzo",
+  "titre": "Prépa BAC 2026 | TSExp Mathématiques : Logarithme exponentiel",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-mathematiques-m2-fonction-logarithme-neperien-ln",
+   "TERM-TSEXP-mathematiques-m2-fonction-exponentielle-et-puissance"
+  ],
+  "auteur": "EduMali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=3ymV8ESzMZo"
+ },
+ {
+  "id": "video-www-youtube-com-nkzzaqsfg2o",
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=NKZZaqSFG2o"
+ },
+ {
+  "id": "video-www-youtube-com-czs7n-twyxe",
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /suite 1/Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=cZS7N_TWyXE"
+ },
+ {
+  "id": "video-www-youtube-com-aeswirtzwi",
+  "titre": "Correction Bac Terminale S Experimental : Mathématique session 2019 /suite 2/Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=-AeSwirtZwI"
+ },
+ {
+  "id": "video-www-youtube-com-eizq0rkx4i8",
+  "titre": "CALCUL DE PRIMITIVES ET D'INTEGRALE : CORRECTION BAC 2023 (TSExp)",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-mathematiques"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-mathematiques-m2-primitive-et-integration"
+  ],
+  "auteur": "Xerebro",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=EIZQ0rKX4i8"
+ },
+ {
+  "id": "video-www-youtube-com-496-x7weajo",
+  "titre": "Cours -Terminale science expérimentale - Biologie : Vie cellulaire /Structure de la cellule/Mr.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-svt-m1-structure-de-la-cellule"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=496-x7WEAJo"
+ },
+ {
+  "id": "video-www-youtube-com-obujsfflly4",
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S1/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-svt-m1-structure-de-la-cellule"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=OBujSfFlly4"
+ },
+ {
+  "id": "video-www-youtube-com-1zohj7sbbiu",
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S2/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-svt-m1-structure-de-la-cellule"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=1zOHJ7SBbIU"
+ },
+ {
+  "id": "video-www-youtube-com-gdy9nezciu4",
+  "titre": "Cours -Terminale science expérimentale -Biologie :Vie cellulaire /Structure de la cellule/S3/M.DRAME",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-svt"
+  ],
+  "chapitres": [
+   "TERM-TSEXP-svt-m1-structure-de-la-cellule"
+  ],
+  "auteur": "Écoles au Mali",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=gDY9NEzCiU4"
+ },
+ {
+  "id": "video-www-youtube-com-l4-zvtonbqq",
+  "titre": "12E ANNEE ANGLAIS : SUJETS DE BAC 2022 TSEXP",
+  "type": "video",
+  "classes": [
+   "TERM-TSEXP"
+  ],
+  "matieres": [
+   "TERM-TSEXP-langue-vivante-1"
+  ],
+  "chapitres": [],
+  "auteur": "IBI SMART SCHOOL",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=L4_ZVtoNbqQ"
+ },
+ {
+  "id": "10c-math-exo-trigo",
+  "titre": "Exercices de Trigonométrie, 10ème Commune",
+  "type": "exercise",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "BKalan",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://bkalan.ml/api/files/mathematiques/10-SE-STI/exo-trigonometry.pdf"
+ },
+ {
+  "id": "vid-tss-philo-01",
+  "titre": "Cours - Terminale science sociale - Philosophie : généralité de l'être et du devenir/Mr. SANGARE",
+  "type": "video",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "12:38",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=2R_vCVKxP9o"
+ },
+ {
+  "id": "vid-tss-philo-02",
+  "titre": "Travail Mondialisation et Paix - TLL - TSS - TAL - TSEco",
+  "type": "video",
+  "classes": [
+   "TERM-TSS",
+   "TERM-TLL",
+   "TERM-TAL",
+   "TERM-TSECO"
+  ],
+  "matieres": [
+   "TERM-TSS-philosophie",
+   "TERM-TLL-philosophie",
+   "TERM-TAL-philosophie",
+   "TERM-TSECO-philosophie"
+  ],
+  "chapitres": [
+   "TERM-TLL-philosophie-m2-lhomme-et-le-monde",
+   "TERM-TAL-philosophie-m2-lhomme-et-le-monde"
+  ],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "23:13",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=uDkHjHuygYk"
+ },
+ {
+  "id": "vid-tss-hist-01",
+  "titre": "Classe TSS/ Cours d'Histoire \"la décolonisation\" Professeur Mabé Traoré",
+  "type": "video",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-histoire"
+  ],
+  "chapitres": [
+   "TERM-TSS-histoire-m1-la-decolonisation"
+  ],
+  "auteur": "Boubou Sow Cours en ligne",
+  "duree": "10:48",
+  "source": "community",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=UMTuN8_bbZw"
+ },
+ {
+  "id": "vid-tss-hist-02",
+  "titre": "TLL TSS TAL Histoire leçon5 La décolonisation les politiques et fromes de décolonisation",
+  "type": "video",
+  "classes": [
+   "TERM-TSS",
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TSS-histoire",
+   "TERM-TLL-histoire-geographie",
+   "TERM-TAL-histoire-geographie"
+  ],
+  "chapitres": [
+   "TERM-TSS-histoire-m1-la-decolonisation"
+  ],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "19:51",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Ef1KOllQTqg"
+ },
+ {
+  "id": "vid-tss-soc-ar-01",
+  "titre": "Sociologie en Arabe - TSS",
+  "type": "video",
+  "classes": [
+   "TERM-TSS"
+  ],
+  "matieres": [
+   "TERM-TSS-sociologie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "28:24",
+  "langue": "ar",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=DXpiL-0vKfI"
+ },
+ {
+  "id": "vid-tll-math-01",
+  "titre": "Correction Bac Terminale TLL : Mathématique session 2020/Mr Alassane Koné",
+  "type": "video",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-mathematiques"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "11:09",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=KZBKAF2lNZE"
+ },
+ {
+  "id": "vid-tll-fr-01",
+  "titre": "TLL TAL Lettres leçon3 Commentaire Composé Rédaction d'un Commentaire Composé",
+  "type": "video",
+  "classes": [
+   "TERM-TLL",
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TLL-francais",
+   "TERM-TAL-francais"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "21:53",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Yhub9ocPCNo"
+ },
+ {
+  "id": "vid-tll-fr-02",
+  "titre": "Cours Terminale lettre : L'ARGUMENTATION Suite",
+  "type": "video",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-francais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "04:22",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=6xWnEPeJ41g"
+ },
+ {
+  "id": "vid-tll-fr-03",
+  "titre": "Terminale lettre correction de Bac 2022 Fin",
+  "type": "video",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-francais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "05:20",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=gMPkw4xGhfk"
+ },
+ {
+  "id": "vid-tll-ling-01",
+  "titre": "Cours-Terminale Lettre - Linguistique/la communication/Mr SISSOKO",
+  "type": "video",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-linguistique"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "08:59",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Yyz4ipG4noY"
+ },
+ {
+  "id": "vid-tll-ang-01",
+  "titre": "Cours - TLL- Anglais : Ordinary letter writing : Mali Tourist Attraction",
+  "type": "video",
+  "classes": [
+   "TERM-TLL"
+  ],
+  "matieres": [
+   "TERM-TLL-anglais"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "04:47",
+  "langue": "en",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=3657fCo4O9o"
+ },
+ {
+  "id": "vid-tal-philo-04",
+  "titre": "Correction BAC 2019 : Philosophie/Dissertation/Mr Doumbia",
+  "type": "video",
+  "classes": [
+   "TERM-TAL"
+  ],
+  "matieres": [
+   "TERM-TAL-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Écoles au Mali",
+  "duree": "10:21",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=HBdnLQpgD7w"
+ },
+ {
+  "id": "vid-11l-philo-01",
+  "titre": "11e Philosophie Argumentation",
+  "type": "video",
+  "classes": [
+   "11E-L",
+   "11E-SES"
+  ],
+  "matieres": [
+   "11E-L-philosophie",
+   "11E-SES-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "20:48",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=aBZHxQ2TgcA"
+ },
+ {
+  "id": "vid-11l-hist-01",
+  "titre": "11ème SES S L Histoire leçon1 Les conséquences de la Révolution Economique du XIXèS",
+  "type": "video",
+  "classes": [
+   "11E-L",
+   "11E-SES",
+   "11E-S"
+  ],
+  "matieres": [
+   "11E-L-histoire-geographie",
+   "11E-SES-histoire-geographie",
+   "11E-S-histoire-geographie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "29:13",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=8qkN5kQ6t_U"
+ },
+ {
+  "id": "vid-11ses-eco-01",
+  "titre": "11èSES STG Economie leçon1 L'économie du Marché la formation des prix en économie de concurrence",
+  "type": "video",
+  "classes": [
+   "11E-SES"
+  ],
+  "matieres": [
+   "11E-SES-economie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "15:46",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=RYBl5qybK3o"
+ },
+ {
+  "id": "vid-11ses-philo-01",
+  "titre": "11è SES leçon1 Conscience Identité Universalité",
+  "type": "video",
+  "classes": [
+   "11E-SES"
+  ],
+  "matieres": [
+   "11E-SES-philosophie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "16:16",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=pplzz5_gl8I"
+ },
+ {
+  "id": "vid-11s-pc-01",
+  "titre": "11e Chimie Benzene",
+  "type": "video",
+  "classes": [
+   "11E-S"
+  ],
+  "matieres": [
+   "11E-S-physique-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "26:14",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=Y26viNjn5Ho"
+ },
+ {
+  "id": "vid-11s-svt-01",
+  "titre": "11è Sciences SVT leçon1 ENvironnement et Santé",
+  "type": "video",
+  "classes": [
+   "11E-S"
+  ],
+  "matieres": [
+   "11E-S-svt"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "26:19",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=MBb9STgVSFc"
+ },
+ {
+  "id": "vid-10c-bio-01",
+  "titre": "10e Biologie Vie Cellulaire",
+  "type": "video",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-svt"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "17:46",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=xEAPKaaoA24"
+ },
+ {
+  "id": "vid-10c-pc-01",
+  "titre": "10è Chimie leçon1 La Mole et Grandeurs Molaires",
+  "type": "video",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "21:52",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=XLw4dWGWMx0"
+ },
+ {
+  "id": "vid-10c-pc-02",
+  "titre": "10è Chimie leçon2 Réactions Chimiques",
+  "type": "video",
+  "classes": [
+   "10E-COM"
+  ],
+  "matieres": [
+   "10E-COM-chimie"
+  ],
+  "chapitres": [],
+  "auteur": "Campus FOAD Mali MESRS",
+  "duree": "24:09",
+  "source": "independent_educational",
+  "acces": "free",
+  "corrige": "non",
+  "controle": "2026-12-29",
+  "url": "https://www.youtube.com/watch?v=78e26TQ7gLs"
+ }
+]

@@ -1,0 +1,239 @@
+{
+ "texte": {
+  "titre": "Arrêté n° 2014-1385/MEN-SG du 7 mai 2014, Journal officiel n° 31 de 2015, annexe 1",
+  "url": "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf",
+  "pages": "1217 à 1230",
+  "controle": "2026-12-29",
+  "reserve": "Texte de 2014, à confirmer pour la session en cours"
+ },
+ "series": {
+  "TERM-TSE": [
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TSE-mathematiques",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Physique",
+    "matiere": "TERM-TSE-physique",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Chimie",
+    "matiere": "TERM-TSE-chimie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Géologie et biologie",
+    "matiere": "TERM-TSE-geologie-et-biologie",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TSE-philosophie",
+    "coefficient": 2,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TSE-langue-vivante-1",
+    "coefficient": 2,
+    "minutes": 120
+   }
+  ],
+  "TERM-TSEXP": [
+   {
+    "epreuve": "Biologie",
+    "matiere": "TERM-TSEXP-svt",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Physique et chimie",
+    "matiere": "TERM-TSEXP-physique-chimie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TSEXP-mathematiques",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Géologie",
+    "matiere": "TERM-TSEXP-svt",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TSEXP-philosophie",
+    "coefficient": 2,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TSEXP-langue-vivante-1",
+    "coefficient": 2,
+    "minutes": 120
+   }
+  ],
+  "TERM-TSECO": [
+   {
+    "epreuve": "Économie",
+    "matiere": "TERM-TSECO-economie",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TSECO-mathematiques",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Géographie",
+    "matiere": "TERM-TSECO-geographie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Comptabilité et commerce",
+    "matiere": "TERM-TSECO-comptabilite-et-commerce",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TSECO-philosophie",
+    "coefficient": 2,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TSECO-anglais",
+    "coefficient": 2,
+    "minutes": 120
+   }
+  ],
+  "TERM-TSS": [
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TSS-philosophie",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Histoire",
+    "matiere": "TERM-TSS-histoire",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Géographie",
+    "matiere": "TERM-TSS-geographie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Sociologie",
+    "matiere": "TERM-TSS-sociologie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TSS-langue-vivante-1",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TSS-mathematiques",
+    "coefficient": 1,
+    "minutes": 120
+   }
+  ],
+  "TERM-TLL": [
+   {
+    "epreuve": "Français",
+    "matiere": "TERM-TLL-francais",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TLL-philosophie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TLL-anglais",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 2",
+    "matiere": "TERM-TLL-langue-vivante-2",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Linguistique",
+    "matiere": "TERM-TLL-linguistique",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TLL-mathematiques",
+    "coefficient": 1,
+    "minutes": 120
+   }
+  ],
+  "TERM-TAL": [
+   {
+    "epreuve": "Français",
+    "matiere": "TERM-TAL-francais",
+    "coefficient": 4,
+    "minutes": 240
+   },
+   {
+    "epreuve": "Philosophie",
+    "matiere": "TERM-TAL-philosophie",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Langue vivante 1",
+    "matiere": "TERM-TAL-langue-vivante-1",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Arts",
+    "matiere": "TERM-TAL-arts",
+    "coefficient": 3,
+    "minutes": 180
+   },
+   {
+    "epreuve": "Histoire et géographie",
+    "matiere": "TERM-TAL-histoire-geographie",
+    "coefficient": 2,
+    "minutes": 120
+   },
+   {
+    "epreuve": "Mathématiques",
+    "matiere": "TERM-TAL-mathematiques",
+    "coefficient": 1,
+    "minutes": 120
+   }
+  ]
+ }
+}

@@ -32,6 +32,7 @@ Fiche complète : [minara-identite/01_Identite_et_Strategie/Fiche_identite_Minar
         ├── Sirakoura/
         ├── Liseuse/
         ├── Partial Captioning/
+        ├── NekaLycee/
         └── WAY/
             ├── README.md
             └── learning/
@@ -47,5 +48,6 @@ Fiche complète : [minara-identite/01_Identite_et_Strategie/Fiche_identite_Minar
 | [Liseuse](PROJECTS/Liseuse/README.md) | Liseuse de fichiers Markdown : expose un dossier sur internet avec une interface moderne, en thème sombre. | Documenté |
 | [Partial Captioning](PROJECTS/Partial%20Captioning/README.md) | Sous-titres d'aide à la compréhension des vidéos en anglais : seuls les passages difficiles sont affichés. | Documenté |
 | [WAY](PROJECTS/WAY/README.md) | Projet d'apprentissage et de développement autour de la vision par ordinateur et de la reconnaissance faciale. | Fondements théoriques étudiés ; évaluation et TP à réaliser |
+| [NekaLycee](PROJECTS/NekaLycee/README.md) | Application (PWA) gratuite de révision pour le lycée malien (10e, 11e, Terminale) : cours, sujets, quiz, numérisation de cahiers. React + TypeScript. | En développement ; contenus à relire par des enseignants |
 
 Chaque projet a sa propre CI dans .github/workflows/, déclenchée seulement quand son dossier change.

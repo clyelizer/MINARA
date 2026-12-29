@@ -1,0 +1,2033 @@
+{
+ "pays": "ML",
+ "verifie_le": "2026-12-29",
+ "classes": [
+  {
+   "id": "10E-COM",
+   "niveau": "10E",
+   "code": "COM",
+   "court": "10e",
+   "nom": "10e commune",
+   "serie": "Commune"
+  },
+  {
+   "id": "11E-L",
+   "niveau": "11E",
+   "code": "L",
+   "court": "11e L",
+   "nom": "11e Lettres",
+   "serie": "Lettres"
+  },
+  {
+   "id": "11E-SES",
+   "niveau": "11E",
+   "code": "SES",
+   "court": "11e SES",
+   "nom": "11e Sciences économiques et sociales",
+   "serie": "Sciences économiques et sociales"
+  },
+  {
+   "id": "11E-S",
+   "niveau": "11E",
+   "code": "S",
+   "court": "11e S",
+   "nom": "11e Sciences",
+   "serie": "Sciences"
+  },
+  {
+   "id": "TERM-TSE",
+   "niveau": "TERM",
+   "code": "TSE",
+   "court": "TSE",
+   "nom": "Terminale Sciences exactes",
+   "serie": "Sciences exactes"
+  },
+  {
+   "id": "TERM-TSEXP",
+   "niveau": "TERM",
+   "code": "TSExp",
+   "court": "TSExp",
+   "nom": "Terminale Sciences expérimentales",
+   "serie": "Sciences expérimentales"
+  },
+  {
+   "id": "TERM-TSECO",
+   "niveau": "TERM",
+   "code": "TSEco",
+   "court": "TSEco",
+   "nom": "Terminale Sciences économiques",
+   "serie": "Sciences économiques"
+  },
+  {
+   "id": "TERM-TSS",
+   "niveau": "TERM",
+   "code": "TSS",
+   "court": "TSS",
+   "nom": "Terminale Sciences sociales",
+   "serie": "Sciences sociales"
+  },
+  {
+   "id": "TERM-TLL",
+   "niveau": "TERM",
+   "code": "TLL",
+   "court": "TLL",
+   "nom": "Terminale Langues et littérature",
+   "serie": "Langues et littérature"
+  },
+  {
+   "id": "TERM-TAL",
+   "niveau": "TERM",
+   "code": "TAL",
+   "court": "TAL",
+   "nom": "Terminale Arts et lettres",
+   "serie": "Arts et lettres"
+  }
+ ],
+ "matieres": [
+  {
+   "id": "10E-COM-mathematiques",
+   "classe": "10E-COM",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "plateforme",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-4-6-29-17"
+   ],
+   "modules": [
+    {
+     "id": "10E-COM-mathematiques-m1",
+     "titre": "Thèmes recensés",
+     "chapitres": [
+      {
+       "id": "10E-COM-mathematiques-m1-trigonometrie",
+       "titre": "Trigonométrie",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-vecteurs-du-plan",
+       "titre": "Vecteurs du plan",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-calcul-dans-r",
+       "titre": "Calcul dans R",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-fonctions-numeriques-d-une-variable-reelle",
+       "titre": "Fonctions numériques d'une variable réelle",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-equations-inequations-systemes",
+       "titre": "Équations, Inéquations, Systèmes",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-fonctions-polynomes-fonctions-rationnelles",
+       "titre": "Fonctions polynômes, Fonctions rationnelles",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+       "titre": "Géométrie métrique plane",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+       "titre": "Applications ponctuelles planes",
+       "themes": []
+      },
+      {
+       "id": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+       "titre": "Géométrie dans l'espace",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique",
+   "classe": "10E-COM",
+   "nom": "Physique",
+   "icone": "atom",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-19"
+   ],
+   "modules": []
+  },
+  {
+   "id": "10E-COM-chimie",
+   "classe": "10E-COM",
+   "nom": "Chimie",
+   "icone": "test-tube",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-19"
+   ],
+   "modules": []
+  },
+  {
+   "id": "10E-COM-francais",
+   "classe": "10E-COM",
+   "nom": "Français",
+   "icone": "book-open",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-19"
+   ],
+   "modules": []
+  },
+  {
+   "id": "10E-COM-histoire-geographie",
+   "classe": "10E-COM",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-19"
+   ],
+   "modules": []
+  },
+  {
+   "id": "10E-COM-anglais",
+   "classe": "10E-COM",
+   "nom": "Anglais",
+   "icone": "translate",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-19"
+   ],
+   "modules": []
+  },
+  {
+   "id": "10E-COM-svt",
+   "classe": "10E-COM",
+   "nom": "SVT",
+   "icone": "dna",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=xEAPKaaoA24"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-L-philosophie",
+   "classe": "11E-L",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=aBZHxQ2TgcA"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-L-histoire-geographie",
+   "classe": "11E-L",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=8qkN5kQ6t_U"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-SES-mathematiques",
+   "classe": "11E-SES",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "plateforme",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-22-158"
+   ],
+   "modules": [
+    {
+     "id": "11E-SES-mathematiques-m1",
+     "titre": "Thèmes recensés",
+     "chapitres": [
+      {
+       "id": "11E-SES-mathematiques-m1-activites-graphiques",
+       "titre": "Activités graphiques",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-systemes-d-equations",
+       "titre": "Systèmes d'équations",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-fonctions-polynomes",
+       "titre": "Fonctions polynômes",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-pourcentages",
+       "titre": "Pourcentages",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-fonctions-homographiques",
+       "titre": "Fonctions homographiques",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-fonctions-numeriques-d-une-variable",
+       "titre": "Fonctions numériques d'une variable",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-denombrement-probabilite",
+       "titre": "Dénombrement, Probabilité",
+       "themes": []
+      },
+      {
+       "id": "11E-SES-mathematiques-m1-statistiques",
+       "titre": "Statistiques",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-SES-economie",
+   "classe": "11E-SES",
+   "nom": "Économie",
+   "icone": "coins",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=RYBl5qybK3o"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-SES-philosophie",
+   "classe": "11E-SES",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=pplzz5_gl8I"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-SES-histoire-geographie",
+   "classe": "11E-SES",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=8qkN5kQ6t_U"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-S-mathematiques",
+   "classe": "11E-S",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/11-eme-Sciences/Mathematiques/BK_Programme_Maths_11-eme-Sciences.pdf"
+   ],
+   "modules": [
+    {
+     "id": "11E-S-mathematiques-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "11E-S-mathematiques-m1-les-applications",
+       "titre": "Les applications",
+       "themes": [
+        "Applications injectives, surjectives, bijectives",
+        "Application réciproque",
+        "Application composée",
+        "Restriction et prolongements",
+        "Image directe et image réciproque"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m1-fonctions-polynomes",
+       "titre": "Fonctions polynômes",
+       "themes": [
+        "Généralités",
+        "Factorisation et divisibilité",
+        "Zéros d'une fonction polynôme",
+        "Signe de l'image d'un nombre réel"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m1-equations-inequations",
+       "titre": "Equations, inéquations",
+       "themes": [
+        "Equations du second degré",
+        "Equations bicarrées",
+        "Zéros de fonctions polynômes de degré supérieur ou égal à 2",
+        "Equations trigonométriques et inéquations indiquées dans le programme"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m1-trigonometrie",
+       "titre": "Trigonométrie",
+       "themes": [
+        "Angles orientés",
+        "Formules d'addition",
+        "Parité et périodicité des fonctions trigonométriques",
+        "Equations et inéquations trigonométriques"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+       "titre": "Limite, continuité et dérivation",
+       "themes": [
+        "Limites en un point et limites latérales",
+        "Continuité en un point",
+        "Fonction dérivable et nombre dérivé",
+        "Tangente à une courbe",
+        "Fonction dérivée et dérivées successives"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+       "titre": "Suites arithmétiques, suites géométriques",
+       "themes": [
+        "Initiation au raisonnement par récurrence",
+        "Suites arithmétiques",
+        "Suites géométriques"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "11E-S-mathematiques-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "11E-S-mathematiques-m2-suites-numeriques",
+       "titre": "Suites numériques",
+       "themes": [
+        "Définition d'une suite",
+        "Suite monotone",
+        "Comparaison de deux suites",
+        "Suite convergente",
+        "Suites tendant vers l'infini",
+        "Méthodes numériques et approximation de zéros"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m2-denombrement-probabilite",
+       "titre": "Dénombrement, Probabilité",
+       "themes": [
+        "Dénombrement par schéma arborescent et calcul direct",
+        "Arrangements",
+        "Permutations",
+        "Combinaisons",
+        "Triangle de Pascal"
+       ]
+      },
+      {
+       "id": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+       "titre": "Étude de quelques exemples de fonctions",
+       "themes": [
+        "Fonctions polynômes",
+        "Fonctions homographiques",
+        "Fonctions rationnelles",
+        "Fonctions sinus et cosinus"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-physique-chimie",
+   "classe": "11E-S",
+   "nom": "Physique-Chimie",
+   "icone": "atom",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=Y26viNjn5Ho"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-S-svt",
+   "classe": "11E-S",
+   "nom": "SVT",
+   "icone": "dna",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=MBb9STgVSFc"
+   ],
+   "modules": []
+  },
+  {
+   "id": "11E-S-histoire-geographie",
+   "classe": "11E-S",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.youtube.com/watch?v=8qkN5kQ6t_U"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSE-mathematiques",
+   "classe": "TERM-TSE",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "plateforme",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-26-82"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSE-mathematiques-m1",
+     "titre": "Unité 1 : Algèbre et Analyse I",
+     "chapitres": [
+      {
+       "id": "TERM-TSE-mathematiques-m1-nombres-complexes",
+       "titre": "Nombres complexes",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-arithmetique",
+       "titre": "Arithmétique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-fonctions-numeriques-d-une-variable-reelle",
+       "titre": "Fonctions numériques d'une variable réelle",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-primitives-et-integration",
+       "titre": "Primitives et intégration",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-fonction-logarithme-neperien-ln",
+       "titre": "Fonction logarithme népérien (ln)",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-fonction-exponentielle-exp",
+       "titre": "Fonction exponentielle (exp)",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m1-fonction-puissance",
+       "titre": "Fonction puissance",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSE-mathematiques-m2",
+     "titre": "Unité 2 : Suites, Équations différentielles et Probabilités",
+     "chapitres": [
+      {
+       "id": "TERM-TSE-mathematiques-m2-suites-numeriques",
+       "titre": "Suites numériques",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m2-equations-differentielles",
+       "titre": "Équations différentielles",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m2-denombrement-et-probabilites",
+       "titre": "Dénombrement et probabilités",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSE-mathematiques-m3",
+     "titre": "Unité 3 : Géométrie plane, Espace et Coniques",
+     "chapitres": [
+      {
+       "id": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+       "titre": "Calculs barycentriques",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+       "titre": "Applications affines et transformations du plan et de l'espace",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+       "titre": "Notions sur les coniques",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique",
+   "classe": "TERM-TSE",
+   "nom": "Physique",
+   "icone": "atom",
+   "nature": "plateforme",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-26-83"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSE-physique-m1",
+     "titre": "Thèmes recensés",
+     "chapitres": [
+      {
+       "id": "TERM-TSE-physique-m1-mecanique-et-thermodynamique",
+       "titre": "Mécanique et thermodynamique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-physique-m1-induction-electromagnetique-et-auto-induction",
+       "titre": "Induction électromagnétique et auto-induction",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-physique-m1-oscillateurs-libres",
+       "titre": "Oscillateurs libres",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-physique-m1-oscillations-forcees",
+       "titre": "Oscillations forcées",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-physique-m1-optique-physique",
+       "titre": "Optique physique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSE-physique-m1-physique-atomique-et-nucleaire",
+       "titre": "Physique atomique et nucléaire",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie",
+   "classe": "TERM-TSE",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSE-chimie",
+   "classe": "TERM-TSE",
+   "nom": "Chimie",
+   "icone": "test-tube",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie",
+   "classe": "TERM-TSE",
+   "nom": "Géologie et biologie",
+   "icone": "dna",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSE-langue-vivante-1",
+   "classe": "TERM-TSE",
+   "nom": "Langue vivante 1",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques",
+   "classe": "TERM-TSEXP",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "plateforme",
+   "sources": [
+    "https://www.bkalan.ml/education/teaching/2-3-5-25-123"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSEXP-mathematiques-m1",
+     "titre": "Unité 1 : Complexes et Fonctions",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-mathematiques-m1-nombres-complexes",
+       "titre": "Nombres complexes",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m1-fonctions-numeriques",
+       "titre": "Fonctions numériques",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSEXP-mathematiques-m2",
+     "titre": "Unité 2 : Calcul intégral, Logarithme, Exponentielle, Équations différentielles",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-mathematiques-m2-primitive-et-integration",
+       "titre": "Primitive et intégration",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m2-fonction-logarithme-neperien-ln",
+       "titre": "Fonction logarithme népérien (ln)",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m2-fonction-exponentielle-et-puissance",
+       "titre": "Fonction exponentielle et puissance",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m2-equations-differentielles",
+       "titre": "Équations différentielles",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSEXP-mathematiques-m3",
+     "titre": "Unité 3 : Suites, Probabilités et Statistiques",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-mathematiques-m3-suites-numeriques",
+       "titre": "Suites numériques",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m3-denombrement-et-probabilites",
+       "titre": "Dénombrement et probabilités",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-mathematiques-m3-statistique",
+       "titre": "Statistique",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt",
+   "classe": "TERM-TSEXP",
+   "nom": "SVT",
+   "icone": "dna",
+   "nature": "plateforme",
+   "sources": [
+    "https://www.samaschool.sn/mali/terminale-sexp/svt/"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSEXP-svt-m1",
+     "titre": "Biologie cellulaire et métabolisme",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-svt-m1-structure-de-la-cellule",
+       "titre": "Structure de la cellule",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m1-echanges-cellulaires",
+       "titre": "Échanges cellulaires",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m1-metabolisme-energetique",
+       "titre": "Métabolisme énergétique",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSEXP-svt-m2",
+     "titre": "Génétique et reproduction",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-svt-m2-support-de-l-information-genetique",
+       "titre": "Support de l'information génétique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-transmission-de-l-information-genetique",
+       "titre": "Transmission de l'information génétique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-expression-de-l-information-genetique",
+       "titre": "Expression de l'information génétique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+       "titre": "Reproduction chez l'Homme",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-brassage-genetique",
+       "titre": "Brassage génétique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-diversite-genetique-d-une-population",
+       "titre": "Diversité génétique d'une population",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m2-genetique-humaine",
+       "titre": "Génétique humaine",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSEXP-svt-m3",
+     "titre": "Immunologie",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-svt-m3-soi-et-non-soi",
+       "titre": "Soi et non-soi",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m3-deroulement-de-la-reponse-immunitaire",
+       "titre": "Déroulement de la réponse immunitaire",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m3-dysfonctionnement-du-systeme-immunitaire-vih",
+       "titre": "Dysfonctionnement du système immunitaire (VIH)",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m3-vaccination-et-serotherapie",
+       "titre": "Vaccination et sérothérapie",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSEXP-svt-m4",
+     "titre": "Neurophysiologie et régulation",
+     "chapitres": [
+      {
+       "id": "TERM-TSEXP-svt-m4-constitution-du-systeme-nerveux",
+       "titre": "Constitution du système nerveux",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-fonctionnement-du-systeme-nerveux",
+       "titre": "Fonctionnement du système nerveux",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-muscle-strie-squelettique",
+       "titre": "Muscle strié squelettique",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-activites-cerebrales-et-motricite-volontaire",
+       "titre": "Activités cérébrales et motricité volontaire",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-regulation-des-hormones-sexuelles",
+       "titre": "Régulation des hormones sexuelles",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-regulation-de-la-glycemie",
+       "titre": "Régulation de la glycémie",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSEXP-svt-m4-activite-cardiaque-et-pression-arterielle",
+       "titre": "Activité cardiaque et pression artérielle",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie",
+   "classe": "TERM-TSEXP",
+   "nom": "Physique-Chimie",
+   "icone": "atom",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://www.bkalan.ml/education/teaching/2-3-5-25-209"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSEXP-philosophie",
+   "classe": "TERM-TSEXP",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSEXP-langue-vivante-1",
+   "classe": "TERM-TSEXP",
+   "nom": "Langue vivante 1",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSECO-mathematiques",
+   "classe": "TERM-TSECO",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "plateforme",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-28-124"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSECO-mathematiques-m1",
+     "titre": "Proportionnalité et Suites",
+     "chapitres": [
+      {
+       "id": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
+       "titre": "Rapports et proportions, grandeurs directement/inversement proportionnelles, partages composés",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
+       "titre": "Suites arithmétiques et géométriques",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSECO-mathematiques-m2",
+     "titre": "Analyse et Algèbre linéaire",
+     "chapitres": [
+      {
+       "id": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
+       "titre": "Dérivée seconde, primitives, fonctions polynômes/rationnelles, asymptotes obliques",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
+       "titre": "Fonctions ln et exp",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
+       "titre": "Systèmes linéaires et matrices",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie",
+   "classe": "TERM-TSECO",
+   "nom": "Économie",
+   "icone": "coins",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-28"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce",
+   "classe": "TERM-TSECO",
+   "nom": "Comptabilité et Commerce",
+   "icone": "calculator",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/level/2-3-5-28"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSECO-anglais",
+   "classe": "TERM-TSECO",
+   "nom": "Anglais",
+   "icone": "translate",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TSEco/English-LV1/BK_Programme_Anglais-LV1_TSEco.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSECO-anglais-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "TERM-TSECO-anglais-m1-topics",
+       "titre": "Topics",
+       "themes": [
+        "Means of communication",
+        "Population growth",
+        "Unemployment"
+       ]
+      },
+      {
+       "id": "TERM-TSECO-anglais-m1-functions",
+       "titre": "Functions",
+       "themes": [
+        "Complaining and responding to complaints",
+        "Reporting speech"
+       ]
+      },
+      {
+       "id": "TERM-TSECO-anglais-m1-grammar",
+       "titre": "Grammar",
+       "themes": [
+        "Some, any, no and their compounds",
+        "Passive voice"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSECO-anglais-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "TERM-TSECO-anglais-m2-topics",
+       "titre": "Topics",
+       "themes": [
+        "Commerce: negotiations of exchange and terms",
+        "Agriculture"
+       ]
+      },
+      {
+       "id": "TERM-TSECO-anglais-m2-functions",
+       "titre": "Functions",
+       "themes": [
+        "Expressing needs",
+        "Asking for and giving advice"
+       ]
+      },
+      {
+       "id": "TERM-TSECO-anglais-m2-grammar",
+       "titre": "Grammar",
+       "themes": [
+        "Gerund and infinitive",
+        "Meanings of get"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSECO-anglais-m3",
+     "titre": "Unité 3",
+     "chapitres": [
+      {
+       "id": "TERM-TSECO-anglais-m3-topics",
+       "titre": "Topics",
+       "themes": [
+        "Industry",
+        "Citizenship education: rights and duties"
+       ]
+      },
+      {
+       "id": "TERM-TSECO-anglais-m3-functions",
+       "titre": "Functions",
+       "themes": [
+        "Asking about and expressing likes and dislikes",
+        "Expressing obligation"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie",
+   "classe": "TERM-TSECO",
+   "nom": "Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSECO-philosophie",
+   "classe": "TERM-TSECO",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-philosophie",
+   "classe": "TERM-TSS",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-geographie",
+   "classe": "TERM-TSS",
+   "nom": "Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-histoire",
+   "classe": "TERM-TSS",
+   "nom": "Histoire",
+   "icone": "globe-hemisphere-west",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TSS/Histoire/BK_Programme_Histoire_TSS.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSS-histoire-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-histoire-m1-la-deuxieme-guerre-mondiale-1939-1945",
+       "titre": "La deuxième guerre mondiale 1939-1945",
+       "themes": [
+        "Les conséquences immédiates",
+        "L’Afrique et le Soudan français (Mali) dans la guerre"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m1-lonu",
+       "titre": "L’ONU",
+       "themes": [
+        "Création, objectifs, organes, institutions spécialisées, bilan"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m1-la-division-du-monde-apres-la-deuxieme-guerre",
+       "titre": "La division du monde après la deuxième guerre",
+       "themes": [
+        "Guerre froide",
+        "Coexistence pacifique"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m1-la-fin-de-la-division-du-monde-en-deux-blocs",
+       "titre": "La fin de la division du monde en deux blocs",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSS-histoire-m1-la-decolonisation",
+       "titre": "La décolonisation",
+       "themes": [
+        "La mise en cause du système colonial",
+        "La décolonisation en Afrique"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSS-histoire-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-histoire-m2-la-notion-de-civilisation-et-son-evolution",
+       "titre": "La notion de civilisation et son évolution",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSS-histoire-m2-lafrique-noire",
+       "titre": "L’Afrique noire",
+       "themes": [
+        "Religion traditionnelle",
+        "Influences extérieures",
+        "Afrique contemporaine"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m2-le-panafricanisme",
+       "titre": "Le panafricanisme",
+       "themes": [
+        "Définition, genèse"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m2-lunion-africaine",
+       "titre": "L’Union africaine",
+       "themes": [
+        "Création, objectifs, organes, bilan"
+       ]
+      },
+      {
+       "id": "TERM-TSS-histoire-m2-les-grands-problemes-de-lafrique-contemporaine",
+       "titre": "Les grands problèmes de l’Afrique contemporaine",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSS-histoire-m2-le-monde-islamique-et-ses-grands-problemes",
+       "titre": "Le monde islamique et ses grands problèmes",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSS-histoire-m3",
+     "titre": "Unité 3",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-histoire-m3-le-monde-occidental",
+       "titre": "Le monde occidental",
+       "themes": [
+        "Fondements traditionnels",
+        "Apport à la civilisation universelle"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSS-mathematiques",
+   "classe": "TERM-TSS",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-francais",
+   "classe": "TERM-TSS",
+   "nom": "Français",
+   "icone": "book-open",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-langue-vivante-1",
+   "classe": "TERM-TSS",
+   "nom": "Langue vivante 1",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-education-civique-et-morale",
+   "classe": "TERM-TSS",
+   "nom": "Éducation civique et morale",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/education/teaching/2-3-5-27-203",
+    "https://bkalan.ml/education/teaching/2-3-5-27-221"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TSS-sociologie",
+   "classe": "TERM-TSS",
+   "nom": "Sociologie",
+   "icone": "users",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TSS/Sociologie/BK_Programme_Sociologie_TSS.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TSS-sociologie-m1",
+     "titre": "Unité 1 : Notions de base",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-sociologie-m1-la-societe-et-les-groupes-sociaux",
+       "titre": "La société et les groupes sociaux",
+       "themes": [
+        "Types de sociétés",
+        "Classes sociales"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m1-societe-et-socialisation",
+       "titre": "Société et socialisation",
+       "themes": [
+        "Formation des groupes sociaux : primaires, secondaires, d’appartenance, de référence, d’intérêt"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m1-groupe-social-et-categorie-sociale",
+       "titre": "Groupe social et catégorie sociale",
+       "themes": [
+        "Catégories socioprofessionnelles"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m1-initiation-aux-methodes-quantitatives",
+       "titre": "Initiation aux méthodes quantitatives",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSS-sociologie-m2",
+     "titre": "Unité 2 : Le travail comme facteur d’intégration sociale",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-sociologie-m2-travail-et-identite-sociale",
+       "titre": "Travail et identité sociale",
+       "themes": []
+      },
+      {
+       "id": "TERM-TSS-sociologie-m2-travail-et-categorie-socioprofessionnelle",
+       "titre": "Travail et catégorie socioprofessionnelle",
+       "themes": [
+        "Statut social",
+        "Hiérarchie et domination"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m2-mutations-du-marche-du-travail-et-exclusion-soci",
+       "titre": "Mutations du marché du travail et exclusion sociale",
+       "themes": [
+        "Insertion des jeunes",
+        "Adéquation entre formation et emploi"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m2-le-chomage-au-mali",
+       "titre": "Le chômage au Mali",
+       "themes": [
+        "Jeunesse et emploi",
+        "Inadéquation entre marché de l’emploi et formation"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m2-initiation-a-la-recherche-qualitative",
+       "titre": "Initiation à la recherche qualitative",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TSS-sociologie-m3",
+     "titre": "Unité 3 : Institution familiale et processus de socialisation",
+     "chapitres": [
+      {
+       "id": "TERM-TSS-sociologie-m3-la-famille-une-realite-mouvante",
+       "titre": "La famille, une réalité mouvante",
+       "themes": [
+        "Définition et classification",
+        "Famille indivise, famille souche, famille conjugale"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m3-le-mariage-fait-fondateur-de-la-famille",
+       "titre": "Le mariage, fait fondateur de la famille",
+       "themes": [
+        "Régimes matrimoniaux : polygamie, monogamie"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m3-culture-et-traditions-matrimoniales",
+       "titre": "Culture et traditions matrimoniales",
+       "themes": [
+        "Religion et traditions",
+        "Mariage et divorce en milieux sédentaire et nomade au Mali"
+       ]
+      },
+      {
+       "id": "TERM-TSS-sociologie-m3-methodes-quantitatives-et-qualitatives",
+       "titre": "Méthodes quantitatives et qualitatives",
+       "themes": [
+        "Graphiques et tableaux statistiques",
+        "Observation, analyse de contenu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-mathematiques",
+   "classe": "TERM-TLL",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TLL/Mathematiques/BK_Programme_Maths_TLL.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TLL-mathematiques-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-mathematiques-m1-calcul-de-limite",
+       "titre": "Calcul de limite",
+       "themes": [
+        "Lecture descriptive et culturelle des limites",
+        "Limites à l'infini et en un point"
+       ]
+      },
+      {
+       "id": "TERM-TLL-mathematiques-m1-derivation-des-fonctions",
+       "titre": "Dérivation des fonctions",
+       "themes": [
+        "Tangente en un point",
+        "Nombre dérivé",
+        "Taux de croissance",
+        "Fonction dérivée",
+        "Règles de dérivation",
+        "Dérivée d'une fonction composée",
+        "Applications à l'étude de fonctions"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-mathematiques-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-mathematiques-m2-suites-numeriques",
+       "titre": "Suites numériques",
+       "themes": [
+        "Définition et représentation graphique",
+        "Monotonie",
+        "Détermination par tableau, expression explicite ou récurrence",
+        "Suites arithmétiques et géométriques",
+        "Applications: intérêts simples/composés, démographie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-mathematiques-m3",
+     "titre": "Unité 3",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-mathematiques-m3-statistique",
+       "titre": "Statistique",
+       "themes": [
+        "Population, modalités et caractères",
+        "Effectifs et effectifs cumulés",
+        "Fréquences et fréquences cumulées",
+        "Caractères quantitatifs et qualitatifs",
+        "Représentations graphiques",
+        "Médiane, moyenne arithmétique, mode",
+        "Mesures de dispersion: quartiles et écart-type"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-francais",
+   "classe": "TERM-TLL",
+   "nom": "Français",
+   "icone": "book-open",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TLL/Francais/BK_Programme_Francais_TLL.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TLL-francais-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-francais-m1-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Exposé, débat, jeux de rôle"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m1-vocabulaire",
+       "titre": "Vocabulaire",
+       "themes": []
+      },
+      {
+       "id": "TERM-TLL-francais-m1-poesie",
+       "titre": "Poésie",
+       "themes": [
+        "Le renouveau : Apollinaire, Alcools",
+        "Poésie négro-africaine"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m1-problemes-daujourdhui-le-travail",
+       "titre": "Problèmes d’aujourd’hui : le travail",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-francais-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-francais-m2-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Exposé, débat",
+        "Lecture de l’image",
+        "Production de scénarios"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m2-poesie-et-surrealisme",
+       "titre": "Poésie et surréalisme",
+       "themes": [
+        "Les Boutures du soleil",
+        "Breton, Éluard, Aragon"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m2-problemes-daujourdhui-le-pouvoir",
+       "titre": "Problèmes d’aujourd’hui : le pouvoir",
+       "themes": []
+      },
+      {
+       "id": "TERM-TLL-francais-m2-ecriture",
+       "titre": "Écriture",
+       "themes": [
+        "Lettre de motivation",
+        "Curriculum vitae",
+        "Écriture d’invention"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-francais-m3",
+     "titre": "Unité 3",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-francais-m3-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Entretien d’embauche",
+        "Interview"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m3-theatre-et-roman",
+       "titre": "Théâtre et roman",
+       "themes": [
+        "Théâtre africain",
+        "Théâtre du XXe siècle",
+        "Nouveau roman"
+       ]
+      },
+      {
+       "id": "TERM-TLL-francais-m3-problemes-daujourdhui-culture-et-civilisation",
+       "titre": "Problèmes d’aujourd’hui : culture et civilisation",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie",
+   "classe": "TERM-TLL",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TLL/Philosophie/BK_Programme_Philosophie_TLL.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TLL-philosophie-m1",
+     "titre": "Unité 1 : Histoire de la philosophie",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-philosophie-m1-la-question-de-letre-et-du-devenir",
+       "titre": "La question de l’être et du devenir",
+       "themes": [
+        "Époque antique : Héraclite et Parménide",
+        "Époque médiévale : saint Thomas d’Aquin et Avicenne",
+        "Époque moderne : Descartes et Spinoza",
+        "Époque contemporaine : Marx et Sartre"
+       ]
+      },
+      {
+       "id": "TERM-TLL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+       "titre": "Quelques grandes figures de l’histoire de la pensée",
+       "themes": [
+        "J.-J. Rousseau",
+        "Senghor"
+       ]
+      },
+      {
+       "id": "TERM-TLL-philosophie-m1-technique-du-commentaire-de-texte",
+       "titre": "Technique du commentaire de texte",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-philosophie-m2",
+     "titre": "Unité 2 : Étude thématique",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-philosophie-m2-lhomme-et-le-monde",
+       "titre": "L’homme et le monde",
+       "themes": [
+        "Langage et communication",
+        "Travail",
+        "Mondialisation et paix",
+        "Démocratie et droits de l’homme",
+        "Religion et société",
+        "Cultures et civilisations"
+       ]
+      },
+      {
+       "id": "TERM-TLL-philosophie-m2-esthetique",
+       "titre": "Esthétique",
+       "themes": [
+        "L’art et la société",
+        "La nature et l’art",
+        "La création artistique",
+        "La représentation artistique",
+        "Forme et fonctions de l’art"
+       ]
+      },
+      {
+       "id": "TERM-TLL-philosophie-m2-epistemologie",
+       "titre": "Épistémologie",
+       "themes": [
+        "Les sciences et l’homme",
+        "Émergence de la pensée scientifique",
+        "Esprit scientifique",
+        "Art et technique"
+       ]
+      },
+      {
+       "id": "TERM-TLL-philosophie-m2-technique-de-la-dissertation",
+       "titre": "Technique de la dissertation",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TLL-philosophie-m3",
+     "titre": "Unité 3 : Étude complète d’œuvres",
+     "chapitres": [
+      {
+       "id": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+       "titre": "Montesquieu, De l’esprit des lois",
+       "themes": []
+      },
+      {
+       "id": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+       "titre": "Frantz Fanon, Les Damnés de la terre",
+       "themes": []
+      },
+      {
+       "id": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+       "titre": "Cheikh Anta Diop, Antériorité des civilisations nègres",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-histoire-geographie",
+   "classe": "TERM-TLL",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TLL-anglais",
+   "classe": "TERM-TLL",
+   "nom": "Anglais",
+   "icone": "translate",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TLL-langue-vivante-2",
+   "classe": "TERM-TLL",
+   "nom": "Langue vivante 2",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TLL-education-civique-et-morale",
+   "classe": "TERM-TLL",
+   "nom": "Éducation civique et morale",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TLL-linguistique",
+   "classe": "TERM-TLL",
+   "nom": "Linguistique",
+   "icone": "translate",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-arts",
+   "classe": "TERM-TAL",
+   "nom": "Arts",
+   "icone": "palette",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-francais",
+   "classe": "TERM-TAL",
+   "nom": "Français",
+   "icone": "book-open",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TLL/Francais/BK_Programme_Francais_TLL.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TAL-francais-m1",
+     "titre": "Unité 1",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-francais-m1-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Exposé, débat, jeux de rôle"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m1-vocabulaire",
+       "titre": "Vocabulaire",
+       "themes": []
+      },
+      {
+       "id": "TERM-TAL-francais-m1-poesie",
+       "titre": "Poésie",
+       "themes": [
+        "Le renouveau : Apollinaire, Alcools",
+        "Poésie négro-africaine"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m1-problemes-daujourdhui-le-travail",
+       "titre": "Problèmes d’aujourd’hui : le travail",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TAL-francais-m2",
+     "titre": "Unité 2",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-francais-m2-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Exposé, débat",
+        "Lecture de l’image",
+        "Production de scénarios"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m2-poesie-et-surrealisme",
+       "titre": "Poésie et surréalisme",
+       "themes": [
+        "Les Boutures du soleil",
+        "Breton, Éluard, Aragon"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m2-problemes-daujourdhui-le-pouvoir",
+       "titre": "Problèmes d’aujourd’hui : le pouvoir",
+       "themes": []
+      },
+      {
+       "id": "TERM-TAL-francais-m2-ecriture",
+       "titre": "Écriture",
+       "themes": [
+        "Lettre de motivation",
+        "Curriculum vitae",
+        "Écriture d’invention"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TERM-TAL-francais-m3",
+     "titre": "Unité 3",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-francais-m3-techniques-dexpression",
+       "titre": "Techniques d’expression",
+       "themes": [
+        "Entretien d’embauche",
+        "Interview"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m3-theatre-et-roman",
+       "titre": "Théâtre et roman",
+       "themes": [
+        "Théâtre africain",
+        "Théâtre du XXe siècle",
+        "Nouveau roman"
+       ]
+      },
+      {
+       "id": "TERM-TAL-francais-m3-problemes-daujourdhui-culture-et-civilisation",
+       "titre": "Problèmes d’aujourd’hui : culture et civilisation",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie",
+   "classe": "TERM-TAL",
+   "nom": "Philosophie",
+   "icone": "brain",
+   "nature": "copie_programme",
+   "sources": [
+    "https://bkalan.ml/api/files/WhatsApp/TLL/Philosophie/BK_Programme_Philosophie_TLL.pdf"
+   ],
+   "modules": [
+    {
+     "id": "TERM-TAL-philosophie-m1",
+     "titre": "Unité 1 : Histoire de la philosophie",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+       "titre": "La question de l’être et du devenir",
+       "themes": [
+        "Époque antique : Héraclite et Parménide",
+        "Époque médiévale : saint Thomas d’Aquin et Avicenne",
+        "Époque moderne : Descartes et Spinoza",
+        "Époque contemporaine : Marx et Sartre"
+       ]
+      },
+      {
+       "id": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+       "titre": "Quelques grandes figures de l’histoire de la pensée",
+       "themes": [
+        "J.-J. Rousseau",
+        "Senghor"
+       ]
+      },
+      {
+       "id": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+       "titre": "Technique du commentaire de texte",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TAL-philosophie-m2",
+     "titre": "Unité 2 : Étude thématique",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+       "titre": "L’homme et le monde",
+       "themes": [
+        "Langage et communication",
+        "Travail",
+        "Mondialisation et paix",
+        "Démocratie et droits de l’homme",
+        "Religion et société",
+        "Cultures et civilisations"
+       ]
+      },
+      {
+       "id": "TERM-TAL-philosophie-m2-esthetique",
+       "titre": "Esthétique",
+       "themes": [
+        "L’art et la société",
+        "La nature et l’art",
+        "La création artistique",
+        "La représentation artistique",
+        "Forme et fonctions de l’art"
+       ]
+      },
+      {
+       "id": "TERM-TAL-philosophie-m2-epistemologie",
+       "titre": "Épistémologie",
+       "themes": [
+        "Les sciences et l’homme",
+        "Émergence de la pensée scientifique",
+        "Esprit scientifique",
+        "Art et technique"
+       ]
+      },
+      {
+       "id": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+       "titre": "Technique de la dissertation",
+       "themes": []
+      }
+     ]
+    },
+    {
+     "id": "TERM-TAL-philosophie-m3",
+     "titre": "Unité 3 : Étude complète d’œuvres",
+     "chapitres": [
+      {
+       "id": "TERM-TAL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+       "titre": "Montesquieu, De l’esprit des lois",
+       "themes": []
+      },
+      {
+       "id": "TERM-TAL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+       "titre": "Frantz Fanon, Les Damnés de la terre",
+       "themes": []
+      },
+      {
+       "id": "TERM-TAL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+       "titre": "Cheikh Anta Diop, Antériorité des civilisations nègres",
+       "themes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-histoire-geographie",
+   "classe": "TERM-TAL",
+   "nom": "Histoire-Géographie",
+   "icone": "globe-hemisphere-west",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-langue-vivante-1",
+   "classe": "TERM-TAL",
+   "nom": "Langue vivante 1",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-langue-vivante-2",
+   "classe": "TERM-TAL",
+   "nom": "Langue vivante 2",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-education-civique-et-morale",
+   "classe": "TERM-TAL",
+   "nom": "Éducation civique et morale",
+   "icone": "file-text",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://bkalan.ml/"
+   ],
+   "modules": []
+  },
+  {
+   "id": "TERM-TAL-mathematiques",
+   "classe": "TERM-TAL",
+   "nom": "Mathématiques",
+   "icone": "math-operations",
+   "nature": "intitule_seul",
+   "sources": [
+    "https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf"
+   ],
+   "modules": []
+  }
+ ]
+}
