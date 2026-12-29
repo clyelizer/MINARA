@@ -77,10 +77,13 @@ function Lecteur() {
   const r = f && ressource(f.ressource)
   if (!f || !r) return <Introuvable />
   const ch = r.chapitres[0]
+  const suite = RESSOURCES.filter((x) => x.interne && x.groupe && x.groupe === r.groupe && x.matieres[0] === r.matieres[0])
+  const suivante = suite[suite.findIndex((x) => x.id === r.id) + 1]
   let n = 0
-  return <><EnTete titre={f.titre} retour={ch && r.chapitres.length === 1 ? { vers: `/cours/chapitre/${ch}`, texte: 'Chapitre' } : { vers: `/bibliotheque/${r.id}`, texte: 'Fiche du document' }} />
+  return <><EnTete titre={f.titre} retour={ch && r.chapitres.length === 1 ? { vers: `/cours/chapitre/${ch}`, texte: 'Chapitre' } : r.groupe ? { vers: `/cours/${r.matieres[0]}`, texte: 'Matière' } : { vers: `/bibliotheque/${r.id}`, texte: 'Fiche du document' }} />
     <div className="lecteur"><div className="pile" style={{ marginBlockEnd: 20 }}><ProvenanceRessource r={r} /><div className="rangee"><Telecharger ressources={[r]} /><BoutonFavori r={r} /></div></div>
-      <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}</article>
+      <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}
+        {suivante && <p><Link className="btn principal" to={`/bibliotheque/lire/${suivante.interne}`}>{/^Exercices/.test(suivante.titre) ? 'Passer aux exercices' : 'Leçon suivante'}<Icone nom="caret-right" /></Link></p>}</article>
       <aside className="notes-marge"><ChampNote lien={{ ressource: r.id }} aide="Visibles par toi seul, sur cet appareil." /></aside></div></>
 }
 const NIVEAUX = { 1: 'Application directe', 2: 'Pour consolider', 3: 'Pour approfondir' }

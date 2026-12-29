@@ -5,10 +5,10 @@ import { mkdirSync, readFileSync } from 'node:fs'
 const DOS = process.argv[2] ?? '/tmp/cours'; mkdirSync(DOS, { recursive: true })
 const U = 'http://localhost:5191', srv = spawn('node', ['node_modules/vite/bin/vite.js', 'preview', '--port', '5191', '--strictPort'], { stdio: 'ignore' })
 for (let i = 0; i < 200; i++) { try { await fetch(U); break } catch { await new Promise((r) => setTimeout(r, 100)) } }
-const ids = JSON.parse(readFileSync('src/data/contenu.index.json')).fiches.map((f) => f.interne).filter((x) => x.includes(process.argv[3] ?? ''))
+const ids = JSON.parse(readFileSync('src/data/contenu.index.json')).fiches.map((f) => f[0]).filter((x) => x.includes(process.argv[3] ?? ''))
 const b = await p.launch({ executablePath: process.env.CHROME ?? '/usr/bin/google-chrome', args: ['--no-sandbox'] })
 let ko = 0; const file = [...ids]
-await Promise.all(Array.from({ length: 6 }, async () => {
+await Promise.all(Array.from({ length: 10 }, async () => {
   const g = await (await b.createBrowserContext()).newPage(); await g.setViewport({ width: 360, height: 740 }); const err = []; g.on('pageerror', (e) => err.push(String(e)))
   await g.evaluateOnNewDocument(() => localStorage.setItem('nekalycee.profil', JSON.stringify({ classe: 'TERM-TSE', theme: 'clair' })))
   for (let id; (id = file.shift());) {

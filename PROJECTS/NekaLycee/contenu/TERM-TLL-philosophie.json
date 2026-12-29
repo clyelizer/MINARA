@@ -2405,6 +2405,569 @@
    ]
   },
   {
+   "id": "TERM-TLL-philosophie--f-esthetique-1",
+   "chapitre": "TERM-TLL-philosophie-m2-esthetique",
+   "titre": "Leçon 1 : la nature et l’art",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À Bamako, deux élèves regardent un cimier ciwara posé dans une vitrine. C’est une coiffe de bois sculpté, en forme d’antilope, que des danseurs bamana portent sur la tête pour honorer le travail de la terre. La première dit : « C’est beau. » Le second répond : « Ce n’est pas fait pour être beau, c’est fait pour danser. » Qui a raison ? Cette question est celle de l’esthétique."
+    },
+    {
+     "t": "definition",
+     "texte": "L’esthétique est la partie de la philosophie qui réfléchit sur le beau, sur l’art et sur le jugement que nous portons sur les œuvres."
+    },
+    {
+     "t": "p",
+     "texte": "Le mot vient d’un terme grec qui désigne la sensation. L’esthétique s’intéresse donc à ce que nous ressentons devant une forme, un son, un récit, et à ce que valent nos jugements sur eux."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois mots à distinguer"
+    },
+    {
+     "t": "definition",
+     "texte": "La nature désigne ce qui existe sans avoir été fabriqué par l’être humain : un fleuve, un baobab, un coucher de soleil."
+    },
+    {
+     "t": "definition",
+     "texte": "La technique est un savoir-faire qui suit des règles pour produire un résultat utile : fabriquer une daba, réparer une moto."
+    },
+    {
+     "t": "definition",
+     "texte": "L’art, au sens des beaux-arts, est l’activité qui produit des œuvres destinées à être contemplées, écoutées ou vécues pour elles-mêmes, et qui portent un sens : sculpture, musique, poésie, peinture, danse."
+    },
+    {
+     "t": "p",
+     "texte": "Autrefois, le mot art désignait tout savoir-faire, comme dans « l’art du forgeron ». La séparation entre l’artisan et l’artiste est plus récente en Europe. Dans de nombreuses sociétés africaines, un même objet peut être utile, religieux et beau à la fois."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Classe ces trois choses : les dunes près de Tombouctou, une houe, un récit chanté par une griotte ou un griot pendant une cérémonie.",
+     "corrige": [
+      "Les dunes relèvent de la nature : personne ne les a fabriquées.",
+      "La houe relève de la technique : sa forme sert le travail du champ.",
+      "Le récit chanté relève de l’art : il est composé, rythmé, interprété pour être écouté. Il a aussi une fonction sociale, garder la mémoire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La nature et l’art : l’art imite-t-il ?"
+    },
+    {
+     "t": "p",
+     "texte": "Première thèse : l’art imite la nature. En grec, imitation se dit mimèsis. Platon, dans La République, se méfie de cette imitation. Il prend l’exemple du lit : il y a l’idée du lit, puis le lit fabriqué par le menuisier, puis le lit peint. Le peintre ne copie que l’apparence d’une copie. Son image peut donc nous éloigner de la vérité."
+    },
+    {
+     "t": "p",
+     "texte": "Aristote, dans la Poétique, juge l’imitation plus positivement. Imiter est naturel à l’être humain : l’enfant apprend en imitant. Et nous prenons plaisir à regarder l’image bien faite d’une chose qui, en vrai, nous ferait peur ou nous dégoûterait. L’imitation fait connaître."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Platon",
+      "Aristote"
+     ],
+     "lignes": [
+      [
+       "L’imitation",
+       "Copie d’une apparence",
+       "Activité naturelle"
+      ],
+      [
+       "Son effet",
+       "Peut tromper",
+       "Instruit et plaît"
+      ],
+      [
+       "Risque ou atout",
+       "Flatte les émotions",
+       "Aide à comprendre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Deuxième thèse : l’art ne copie pas, il transforme. Un masque ne reproduit pas un visage : il allonge, simplifie, combine des traits d’animaux et d’humains. La forme vise une idée, une force, une présence. Le peintre Paul Klee a défendu une idée voisine : l’art ne se contente pas de répéter le visible, il fait voir ce qu’on ne voyait pas."
+    },
+    {
+     "t": "p",
+     "texte": "Kant distingue le beau naturel et le beau artistique. Devant une fleur, je ne suppose aucun auteur ni aucun projet humain. Devant une statue, je sais que quelqu’un l’a voulue. La beauté de l’art ne vient pas du sujet représenté mais de la manière de le représenter : on peut faire une belle œuvre avec un sujet laid ou douloureux."
+    },
+    {
+     "t": "p",
+     "texte": "Hegel va plus loin : pour lui, le beau artistique est supérieur au beau naturel, parce qu’il vient de l’esprit. Une œuvre est pensée, elle exprime la manière dont un peuple se comprend."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas « une belle chose » et « la belle représentation d’une chose ». Un tableau qui montre une ville en ruine peut être beau, sans que la ruine le soit."
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter la question « l’art doit-il imiter la nature ? »",
+     "etapes": [
+      "Définis imiter : reproduire fidèlement l’apparence.",
+      "Défends d’abord la thèse : l’imitation demande un savoir et fait connaître (Aristote).",
+      "Montre la limite : une copie parfaite n’ajoute rien, et certains arts, comme la musique, imitent peu.",
+      "Dépasse : l’art peut partir de la nature pour créer un sens nouveau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Explique en quelques phrases pourquoi Platon se méfie du peintre.",
+     "corrige": [
+      "Pour Platon, la vraie réalité est l’idée. L’objet fabriqué en est une image.",
+      "Le peintre copie seulement l’apparence de cet objet : il est à deux degrés de la vérité.",
+      "Son image peut faire croire qu’il connaît ce qu’il montre, et toucher les émotions plus que la raison."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Une photographie n’est qu’une copie du réel, donc ce n’est pas de l’art. » Discute cet argument.",
+     "corrige": [
+      "L’argument suppose que l’appareil copie tout seul et que copier exclut l’art.",
+      "Or le photographe choisit le cadre, la lumière, la pose, le moment. Les portraits réalisés en studio à Bamako par Seydou Keïta montrent ce travail : fonds à motifs, accessoires, attitude des personnes.",
+      "Conclusion : la photographie peut être un simple enregistrement ou une œuvre. Ce qui compte est le travail de la forme et le sens donné."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-esthetique-2",
+   "chapitre": "TERM-TLL-philosophie-m2-esthetique",
+   "titre": "Leçon 2 : la création et la représentation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une jeune potière façonne sa centième jarre. Elle connaît les gestes, la terre, la cuisson. Pourtant, un jour, une forme nouvelle lui vient, qu’aucune règle ne lui avait apprise. D’où vient la création ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Inspiration ou travail ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Créer, au sens artistique, c’est produire une œuvre qui apporte une forme nouvelle, qui n’était pas contenue d’avance dans un mode d’emploi."
+    },
+    {
+     "t": "p",
+     "texte": "Une première réponse parle d’inspiration. Dans le dialogue Ion, Platon présente le poète comme un être possédé par un souffle divin : il dit de belles choses sans savoir expliquer comment."
+    },
+    {
+     "t": "p",
+     "texte": "Une deuxième réponse parle de génie. Pour Kant, le génie est un talent naturel qui donne ses règles à l’art. L’artiste de génie ne suit pas une recette, et son œuvre devient à son tour un modèle. Kant ajoute que ce talent a besoin d’être formé : sans discipline, l’originalité peut produire n’importe quoi."
+    },
+    {
+     "t": "p",
+     "texte": "Une troisième réponse insiste sur le travail. Nietzsche critique le culte du génie : nous voyons l’œuvre achevée et non les essais, les ratures, les années d’exercice. Croire au miracle nous dispense de travailler. Alain, de son côté, remarque que l’idée se précise en faisant : l’artiste découvre son œuvre pendant qu’il la réalise, à la différence de l’artisan qui suit un plan déjà fixé."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Réponse",
+      "Idée principale",
+      "Limite"
+     ],
+     "lignes": [
+      [
+       "Inspiration",
+       "La création vient d’ailleurs",
+       "N’explique pas l’apprentissage"
+      ],
+      [
+       "Génie",
+       "Un don qui invente ses règles",
+       "Peut décourager les autres"
+      ],
+      [
+       "Travail",
+       "Exercice, essais, correction",
+       "Tout travail ne crée pas"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un joueur de kora reprend un air ancien que son maître lui a appris. Peut-on parler de création ?",
+     "corrige": [
+      "On pourrait répondre non : la mélodie existait déjà.",
+      "Mais il varie le rythme, ajoute des ornements, adapte les paroles à la personne honorée. Chaque interprétation est différente.",
+      "La création n’est donc pas toujours partir de rien : elle peut être une manière neuve de faire vivre une tradition."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Créer ne s’oppose ni à la tradition ni au travail. La tradition donne une langue, l’artiste y invente une phrase nouvelle."
+    },
+    {
+     "t": "titre",
+     "texte": "La représentation artistique"
+    },
+    {
+     "t": "definition",
+     "texte": "Représenter, c’est rendre présent à l’esprit quelque chose qui peut être absent, à travers des images, des sons, des gestes ou des mots."
+    },
+    {
+     "t": "p",
+     "texte": "Une représentation n’est pas un double. Elle choisit : elle montre certains aspects et en cache d’autres. Quand un griot raconte la vie de Soundiata Keïta, fondateur de l’empire du Mali, il ne donne pas un procès-verbal. Il met en scène des épreuves, des qualités, des leçons. L’épopée dit quelque chose des valeurs de ceux qui la transmettent."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Représentation figurative : on reconnaît ce qui est montré, comme un portrait.",
+      "Représentation stylisée : les traits sont simplifiés ou transformés, comme sur beaucoup de masques et de statues.",
+      "Art abstrait : des formes et des couleurs qui ne renvoient à aucun objet reconnaissable."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La représentation peut aussi émouvoir et faire réfléchir. Aristote parle de catharsis à propos de la tragédie : en éprouvant pitié et crainte devant un spectacle, le spectateur est comme purifié de ces émotions. Le sens exact de ce mot reste discuté. Retiens l’idée : représenter une souffrance permet de la regarder à distance."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser une œuvre dans une copie",
+     "etapes": [
+      "Décris : matière, forme, sons ou couleurs, personnages.",
+      "Dis ce qui est choisi et ce qui est transformé par rapport à la réalité.",
+      "Dis l’effet sur celui qui regarde ou écoute.",
+      "Relie à une thèse : imitation, expression, critique ou mémoire."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une œuvre citée en exemple ne prouve rien toute seule. Explique toujours ce qu’elle montre par rapport à l’idée que tu défends."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue le travail de l’artisan et la création de l’artiste, en donnant la limite de cette distinction.",
+     "corrige": [
+      "L’artisan suit un modèle connu pour répondre à un usage. L’artiste cherche une forme que le plan ne donne pas d’avance.",
+      "Limite : un artisan peut inventer, et un artiste apprend des techniques et imite des maîtres. La différence est de degré autant que de nature."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Rédige une courte objection à la thèse : « L’artiste est un génie, le travail ne compte pas. »",
+     "corrige": [
+      "On peut objecter que les œuvres naissent souvent après de nombreux essais. La griotte apprend pendant des années les généalogies et les airs avant d’improviser avec aisance.",
+      "Son aisance semble un don, mais elle repose sur la mémoire et l’exercice. Le talent ne supprime donc pas le travail : il lui donne une direction."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-esthetique-3",
+   "chapitre": "TERM-TLL-philosophie-m2-esthetique",
+   "titre": "Leçon 3 : l’art, la société et le beau",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un village, on repeint chaque année la façade d’une maison. En ville, un rappeur dénonce la corruption. Dans un musée lointain, des visiteurs admirent en silence une statue qui, autrefois, sortait lors des cérémonies. À quoi sert l’art, et à qui ?"
+    },
+    {
+     "t": "titre",
+     "texte": "L’art et la société"
+    },
+    {
+     "t": "p",
+     "texte": "L’artiste vit dans une société : il en reçoit sa langue, ses matériaux, ses croyances. L’œuvre porte les traces de son époque. Mais elle peut aussi contester cette société et ouvrir d’autres manières de voir."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Ce que fait l’art",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Sacrée",
+       "Relie aux forces invisibles",
+       "Masque de cérémonie"
+      ],
+      [
+       "Mémoire",
+       "Garde l’histoire",
+       "Récit des griots"
+      ],
+      [
+       "Cohésion",
+       "Rassemble",
+       "Chants de récolte"
+      ],
+      [
+       "Critique",
+       "Dénonce",
+       "Rap, théâtre"
+      ],
+      [
+       "Plaisir",
+       "Fait contempler",
+       "Concert, peinture"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les villes anciennes de Djenné, inscrites au patrimoine mondial de l’UNESCO, offrent un bel exemple. La Grande Mosquée en terre est régulièrement recouverte d’un nouvel enduit par les habitants, lors d’une fête collective. L’édifice sert à prier, rassemble la population et frappe par sa beauté. Forme, usage et lien social sont inséparables."
+    },
+    {
+     "t": "titre",
+     "texte": "Forme et fonction"
+    },
+    {
+     "t": "definition",
+     "texte": "La forme est l’organisation sensible de l’œuvre : lignes, volumes, rythmes, couleurs, composition. La fonction est ce à quoi elle sert."
+    },
+    {
+     "t": "p",
+     "texte": "Certains pensent que la beauté doit suivre l’utilité : un bon siège a une forme adaptée au corps. D’autres soutiennent que l’art n’a pas à servir : c’est la doctrine de « l’art pour l’art », défendue en France au XIXe siècle par Théophile Gautier et d’autres. Pour eux, une œuvre soumise à une cause perd sa liberté."
+    },
+    {
+     "t": "p",
+     "texte": "À l’opposé, on parle d’art engagé quand l’artiste met son œuvre au service d’un combat. Le risque est que le message écrase la forme, et que l’œuvre devienne un simple slogan."
+    },
+    {
+     "t": "p",
+     "texte": "Léopold Sédar Senghor a souligné que l’art négro-africain est lié à la vie collective et au rythme. D’autres auteurs rappellent qu’il ne faut pas réduire les arts africains à leur usage : les sculpteurs y sont aussi jugés sur la qualité de leur travail."
+    },
+    {
+     "t": "titre",
+     "texte": "L’œuvre et son public"
+    },
+    {
+     "t": "p",
+     "texte": "Une œuvre n’existe pleinement que si quelqu’un la reçoit. Le conteur ajuste son récit aux réactions de l’auditoire. Un roman écrit pour dénoncer une injustice peut être lu, cent ans plus tard, comme une simple histoire d’amour. Le sens ne dépend donc pas seulement de l’intention de l’auteur."
+    },
+    {
+     "t": "p",
+     "texte": "La société agit aussi sur l’art par l’argent et par le pouvoir. Un commanditaire, c’est-à-dire la personne qui paie une œuvre, peut imposer un sujet. Un État peut censurer. Aujourd’hui, des objets fabriqués en série pour les touristes reprennent la forme d’anciens masques : la forme reste, mais le but est la vente."
+    },
+    {
+     "t": "p",
+     "texte": "Des philosophes comme Adorno ont critiqué l’industrie culturelle : quand les œuvres sont produites comme des marchandises, elles se ressemblent et habituent le public à consommer sans réfléchir. On peut répondre que la diffusion large permet aussi à beaucoup de gens d’accéder à la musique et au cinéma, et que des œuvres inventives naissent dans la culture populaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Le beau et le goût"
+    },
+    {
+     "t": "p",
+     "texte": "« Chacun ses goûts », dit-on. Kant sépare l’agréable et le beau. Quand je dis que le tô est agréable, je parle de moi et j’accepte que tu préfères le riz. Quand je dis qu’une œuvre est belle, je parle comme si tout le monde devait en convenir, sans pouvoir le démontrer comme un théorème. Ce plaisir est désintéressé : il ne vient pas du désir de posséder ou de consommer. Le beau, pour Kant, prétend à l’universel sans reposer sur un concept, c’est-à-dire sur une règle qui permettrait de le prouver."
+    },
+    {
+     "t": "definition",
+     "texte": "Un jugement désintéressé est un jugement qui ne dépend pas du profit ou de l’usage que j’attends de la chose."
+    },
+    {
+     "t": "p",
+     "texte": "Le sociologue Pierre Bourdieu objecte que le goût s’apprend et dépend du milieu social. Celui qui a fréquenté certaines œuvres les apprécie plus facilement, et le « bon goût » peut servir à se distinguer des autres."
+    },
+    {
+     "t": "exemple",
+     "enonce": "« Cette chanson est belle parce que je l’aime. » Analyse cette phrase avec Kant.",
+     "corrige": [
+      "La phrase confond l’agréable et le beau.",
+      "On peut aimer une chanson parce qu’elle rappelle un souvenir : c’est un goût personnel.",
+      "Dire qu’elle est belle, c’est affirmer qu’elle mérite d’être appréciée aussi par d’autres. On doit alors inviter l’autre à écouter : mélodie, voix, paroles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Modèle de dissertation"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : L’art doit-il être utile ?"
+    },
+    {
+     "t": "p",
+     "texte": "Introduction rédigée. Une calebasse gravée sert à puiser l’eau, et l’on prend pourtant plaisir à regarder ses dessins. Faut-il alors juger une œuvre d’après les services qu’elle rend ? Être utile, c’est servir de moyen à un but extérieur. L’art semble utile quand il instruit, rassemble ou dénonce. Mais s’il n’est qu’un moyen, on peut le remplacer par un autre plus efficace, et il perd ce qui le rend unique. L’art doit-il donc servir pour avoir une valeur, ou vaut-il par lui-même ? Nous verrons que l’art remplit des fonctions sociales, puis qu’il ne s’y réduit pas, enfin qu’il est précieux justement parce qu’il élargit notre regard."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "I. L’art est lié à des usages : rite, mémoire, critique sociale.",
+      "II. L’œuvre ne se réduit pas à l’usage : plaisir désintéressé (Kant), liberté de l’artiste, art pour l’art.",
+      "III. Une utilité d’un autre ordre : apprendre à voir, à sentir, à penser ensemble."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle (partie II). Une œuvre continue de toucher quand son usage a disparu. En effet, si sa valeur dépendait seulement de sa fonction, elle devrait s’éteindre avec elle. Or une statue sortie de son contexte, ou une très ancienne épopée, peut encore émouvoir des personnes qui n’en partagent ni les croyances ni les intérêts. Comme l’indique Kant, le plaisir du beau ne vient pas du profit que l’on attend. Il faut toutefois reconnaître que ces personnes perdent une partie du sens : contempler n’est pas tout comprendre."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne trois fonctions de l’art et un exemple pour chacune.",
+     "corrige": [
+      "Mémoire : une épopée chantée garde le souvenir d’un héros.",
+      "Critique : une pièce de théâtre montre une injustice pour la discuter.",
+      "Cohésion : des chants repris pendant le travail des champs rythment l’effort et unissent le groupe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la différence entre « agréable » et « beau » chez Kant à partir d’un exemple à toi.",
+     "corrige": [
+      "Exemple : je trouve agréable de boire de l’eau fraîche quand il fait chaud. Ce plaisir dépend de ma soif, je ne demande pas aux autres de le partager.",
+      "Je trouve belle la voix d’une chanteuse. Je ne veux rien consommer, et j’attends que les autres puissent reconnaître cette beauté, même si je ne peux pas la démontrer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-esthetique-4",
+   "chapitre": "TERM-TLL-philosophie-m2-esthetique",
+   "titre": "Exercices corrigés : l’esthétique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche d’abord seul, puis compare avec le corrigé. D’autres réponses sont possibles si elles sont argumentées."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis mimèsis et donne un exemple.",
+     "corrige": [
+      "La mimèsis est l’imitation : l’art représente des êtres, des actions, des choses.",
+      "Exemple : un acteur qui joue la colère d’un roi imite une action sans la vivre réellement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dis si l’exemple relève surtout de la nature, de la technique ou de l’art : un nid d’oiseau, un puits, un poème.",
+     "corrige": [
+      "Le nid relève de la nature : l’oiseau le construit sans projet de créer une œuvre.",
+      "Le puits relève de la technique : il répond à un besoin.",
+      "Le poème relève de l’art : la forme des mots y compte pour elle-même."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’appelle-t-on « l’art pour l’art » ?",
+     "corrige": [
+      "C’est la doctrine selon laquelle l’œuvre n’a pas à servir la morale, la politique ou l’utilité.",
+      "Sa valeur est dans la réussite de sa forme."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Compare Platon et Aristote sur l’imitation en un paragraphe.",
+     "corrige": [
+      "Platon et Aristote admettent que l’art imite, mais ils ne le jugent pas de la même façon.",
+      "Platon craint que l’image, éloignée de l’idée, trompe et flatte les passions. Aristote y voit une activité naturelle qui instruit et procure du plaisir.",
+      "La question commune est donc celle du rapport entre l’art et la vérité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un masque exposé dans un musée est-il la même œuvre que lorsqu’il dansait ?",
+     "corrige": [
+      "Oui en un sens : la matière et la forme sont les mêmes, et on peut admirer le travail du sculpteur.",
+      "Non en un autre : il manque la musique, le mouvement, la croyance, le moment. L’objet était une partie d’un ensemble vivant.",
+      "Réponse nuancée : le musée conserve la forme et transforme la fonction. Il faut expliquer le contexte au visiteur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve le problème du sujet : « La beauté est-elle dans l’objet ? »",
+     "corrige": [
+      "Si la beauté est dans l’objet, chacun devrait la voir ; pourtant les jugements diffèrent.",
+      "Si elle est seulement dans celui qui regarde, on ne peut plus discuter de la valeur des œuvres ; pourtant nous discutons et argumentons.",
+      "Problème : le jugement de beauté peut-il être à la fois personnel et partageable ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « On dit que l’artiste copie le monde. Mais s’il ne faisait que copier, nous préférerions toujours la chose à son image. Or il arrive que nous passions devant un vieux pêcheur sans le voir, et que son portrait nous arrête. L’image ne répète pas le réel : elle nous oblige à le regarder. » Dégage la thèse, l’argument, puis une objection.",
+     "corrige": [
+      "Thèse : l’art ne se réduit pas à la copie, il apprend à regarder.",
+      "Argument : si l’image n’était qu’une copie, elle vaudrait toujours moins que la chose. Or un portrait peut retenir l’attention là où la personne passait inaperçue.",
+      "Objection : notre attention peut venir seulement de la rareté de l’image ou de la réputation de l’auteur, et non d’une vérité révélée.",
+      "Réponse possible : la réputation attire, mais c’est la composition (cadre, lumière, détails choisis) qui guide le regard."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « La création artistique est-elle libre ? »",
+     "corrige": [
+      "Un apprenti sculpteur répète d’abord les formes de son maître avant de signer une œuvre qui lui ressemble. La création est-elle alors libre ?",
+      "Être libre, c’est agir sans être contraint ; créer, c’est produire du nouveau.",
+      "La création paraît libre, puisque aucune recette ne donne l’œuvre. Pourtant l’artiste dépend d’une matière, d’une tradition, d’un public, parfois d’un pouvoir.",
+      "La liberté de créer consiste-t-elle à échapper à toute règle, ou à inventer à partir des contraintes ?",
+      "Nous examinerons les contraintes de l’artiste, puis sa part d’invention, enfin l’idée d’une liberté conquise par la maîtrise."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe répondant à : « Peut-on convaincre quelqu’un qu’une œuvre est belle ? »",
+     "corrige": [
+      "On ne peut pas prouver la beauté comme on prouve un théorème, mais on peut aider à la percevoir.",
+      "En effet, selon Kant, le jugement de goût ne repose pas sur un concept, et pourtant il espère l’accord d’autrui.",
+      "Par exemple, pour faire apprécier un air de kora, je peux faire réécouter la ligne de basse et la mélodie qui se répondent. Mon ami entend alors ce qu’il n’entendait pas.",
+      "Il reste libre de ne pas aimer. La discussion ne force pas, elle éclaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan détaillé du sujet : « Le goût se discute-t-il ? » avec une phrase d’argument par partie.",
+     "corrige": [
+      "I. Il semble que non : le goût est une réaction personnelle. Celui qui n’aime pas un plat n’a pas tort.",
+      "II. Pourtant nous argumentons sur les œuvres : avec le beau, nous demandons l’accord d’autrui (Kant). Nous montrons la composition, le rythme, la maîtrise.",
+      "III. La discussion ne prouve pas mais forme le goût : en apprenant à écouter et à voir, on juge mieux. Il faut aussi se demander si le « bon goût » n’est pas celui d’un groupe qui l’impose (Bourdieu).",
+      "Conclusion : le goût se discute sans se démontrer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer nature, technique et art.",
+      "Je sais comparer Platon et Aristote sur l’imitation.",
+      "Je sais discuter l’inspiration, le génie et le travail.",
+      "Je sais distinguer l’agréable et le beau.",
+      "Je sais donner les fonctions de l’art et leurs limites.",
+      "Je sais rédiger l’introduction et un paragraphe de dissertation."
+     ]
+    }
+   ]
+  },
+  {
    "id": "TERM-TLL-philosophie--f-epistemologie-1",
    "chapitre": "TERM-TLL-philosophie-m2-epistemologie",
    "titre": "Leçon 1 : la naissance de la pensée scientifique",
@@ -3640,6 +4203,2059 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-montesquieu-1",
+   "chapitre": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+   "titre": "Leçon 1 : comprendre l’esprit des lois",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Imagine un village où la même personne décide des règles, les fait appliquer et juge ceux qui les enfreignent. Si elle se fâche contre toi, qui peut te défendre ? Personne. Montesquieu part de cette inquiétude : comment organiser le pouvoir pour que les citoyens ne vivent pas dans la peur ?"
+    },
+    {
+     "t": "titre",
+     "texte": "L’auteur et l’œuvre"
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu (1689-1755) est un penseur français du siècle des Lumières. Les Lumières sont un mouvement d’idées qui veut éclairer les affaires humaines par la raison. Il a été magistrat au parlement de Bordeaux, c’est-à-dire juge dans une grande cour de justice."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "1689",
+       "Naissance près de Bordeaux"
+      ],
+      [
+       "1721",
+       "Lettres persanes"
+      ],
+      [
+       "1748",
+       "De l’esprit des lois"
+      ],
+      [
+       "1755",
+       "Mort à Paris"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "De l’esprit des lois est un très grand ouvrage, divisé en livres puis en chapitres. Il compare les lois de nombreux peuples, anciens et modernes."
+    },
+    {
+     "t": "titre",
+     "texte": "Que veut dire « esprit » des lois ?"
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu ne se contente pas de dire quelles lois seraient idéales. Il cherche pourquoi les peuples ont les lois qu’ils ont. Il définit les lois, au sens le plus large, comme des rapports nécessaires qui découlent de la nature des choses."
+    },
+    {
+     "t": "definition",
+     "texte": "Un rapport est un lien entre deux réalités. L’esprit des lois est l’ensemble des rapports qui lient les lois d’un pays à ses conditions d’existence."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Le type de gouvernement.",
+      "Le climat et la qualité du sol.",
+      "Le mode de vie : agriculture, élevage, commerce.",
+      "La religion, les mœurs et les coutumes.",
+      "La taille du pays et le nombre de ses habitants."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les mœurs sont les habitudes et les manières d’agir d’un peuple. Montesquieu pense qu’une bonne loi doit convenir au peuple pour qui elle est faite. Copier la loi d’un autre pays sans réfléchir peut donc échouer."
+    },
+    {
+     "t": "titre",
+     "texte": "Lois de la nature et lois humaines"
+    },
+    {
+     "t": "p",
+     "texte": "Avant toute société organisée, il existe pour lui des principes de justice. Les lois positives, c’est-à-dire les lois écrites ou établies par les humains, ne créent pas toute la justice : elles l’appliquent à une situation particulière."
+    },
+    {
+     "t": "definition",
+     "texte": "Une loi positive est une règle établie par une autorité humaine dans une société donnée."
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu distingue ainsi le droit des gens (entre les peuples), le droit politique (entre gouvernants et gouvernés) et le droit civil (entre les citoyens)."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une loi oblige tous les habitants d’un pays à semer le même mois, alors que les pluies commencent au sud deux mois avant le nord. Que dirait Montesquieu ?",
+     "corrige": [
+      "La loi ne tient pas compte du climat ni du mode de vie.",
+      "Elle n’a pas le rapport nécessaire avec la situation réelle : elle sera mal appliquée.",
+      "Il conseillerait d’adapter la règle aux conditions de chaque région."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La théorie des climats"
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu soutient que le climat influence le caractère et donc les lois. Selon lui, la chaleur rendrait les peuples moins actifs et le froid plus courageux. Ces affirmations reposent sur une science dépassée et sur des préjugés de son époque. Elles ne sont pas exactes."
+    },
+    {
+     "t": "p",
+     "texte": "Il faut pourtant comprendre sa question : les conditions matérielles pèsent-elles sur les institutions ? Il ajoute que le législateur sage doit corriger les effets du climat et non les suivre. Le climat n’est donc pas pour lui une fatalité."
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris pas que, pour Montesquieu, le climat décide de tout. C’est un facteur parmi d’autres, que les lois peuvent combattre."
+    },
+    {
+     "t": "titre",
+     "texte": "Sa méthode : comparer"
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu rassemble des exemples tirés de l’Antiquité, des royaumes d’Europe, de récits de voyageurs sur l’Asie, l’Afrique et l’Amérique. Il les compare pour trouver des régularités. Cette démarche annonce les sciences sociales : avant de juger une coutume, on cherche à quoi elle est liée."
+    },
+    {
+     "t": "p",
+     "texte": "Sa faiblesse est liée à ses sources. Beaucoup de récits de voyageurs étaient inexacts ou pleins de mépris. Montesquieu a parfois généralisé à partir d’eux. Un lecteur actuel doit donc séparer la méthode, qui reste utile, de certaines affirmations, qui sont fausses."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Décrire",
+      "Juger"
+     ],
+     "lignes": [
+      [
+       "Question",
+       "Pourquoi cette loi ?",
+       "Cette loi est-elle juste ?"
+      ],
+      [
+       "Outil",
+       "Comparer les situations",
+       "Examiner la liberté et la sûreté"
+      ],
+      [
+       "Danger",
+       "Tout excuser",
+       "Ignorer le contexte"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le livre fait les deux : il explique et il évalue. Une copie qui n’en voit qu’un côté reste incomplète."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Explique le titre De l’esprit des lois en trois phrases.",
+     "corrige": [
+      "Montesquieu étudie les lois de différents peuples.",
+      "L’« esprit » désigne les rapports entre ces lois et le gouvernement, le climat, les mœurs, la religion, l’économie.",
+      "Le livre cherche donc à comprendre la raison des lois, et pas seulement à les énumérer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une loi juste dans un pays l’est-elle forcément dans un autre ? Réponds avec Montesquieu et pose une limite.",
+     "corrige": [
+      "Pour lui, les lois doivent être adaptées au peuple : une règle peut convenir ici et échouer ailleurs.",
+      "Limite : cette adaptation ne permet pas de tout justifier. Montesquieu juge le despotisme et critique l’esclavage. Il garde des exigences de justice qui dépassent les coutumes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-montesquieu-2",
+   "chapitre": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+   "titre": "Leçon 2 : les gouvernements et leurs principes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans trois royaumes, les gens obéissent. Dans le premier parce qu’ils aiment leur pays, dans le deuxième parce qu’ils tiennent à leur rang, dans le troisième parce qu’ils ont peur. Les lois et la vie de chacun seront très différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "Nature et principe d’un gouvernement"
+    },
+    {
+     "t": "definition",
+     "texte": "La nature d’un gouvernement, c’est ce qui le fait être : qui détient le pouvoir et comment. Son principe, c’est le sentiment qui le fait agir et durer."
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu distingue trois gouvernements : républicain, monarchique et despotique. La république a deux formes. Si le peuple entier détient le pouvoir, c’est une démocratie. Si une partie seulement le détient, c’est une aristocratie."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Gouvernement",
+      "Qui gouverne et comment",
+      "Principe"
+     ],
+     "lignes": [
+      [
+       "République",
+       "Le peuple ou une partie",
+       "La vertu"
+      ],
+      [
+       "Monarchie",
+       "Un seul, selon des lois",
+       "L’honneur"
+      ],
+      [
+       "Despotisme",
+       "Un seul, sans règle",
+       "La crainte"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La vertu, l’honneur, la crainte"
+    },
+    {
+     "t": "p",
+     "texte": "La vertu dont il parle n’est pas d’abord la piété ou la morale privée. C’est la vertu politique : l’amour de la patrie, des lois et de l’égalité. Dans une démocratie, chaque citoyen a une part du pouvoir ; s’il ne pense qu’à son intérêt, l’État se défait."
+    },
+    {
+     "t": "p",
+     "texte": "L’honneur, dans la monarchie, pousse chacun à vouloir se distinguer et tenir son rang. Cette ambition fait agir pour le royaume, et elle limite aussi le prince : un noble peut refuser un ordre qu’il juge déshonorant. Les corps intermédiaires, comme la noblesse ou les cours de justice, freinent la volonté du roi."
+    },
+    {
+     "t": "definition",
+     "texte": "Un corps intermédiaire est un groupe ou une institution placé entre le pouvoir central et le peuple, qui peut ralentir ou contester les décisions."
+    },
+    {
+     "t": "p",
+     "texte": "Le despotisme est le pouvoir d’un seul qui agit selon sa volonté et ses caprices. Il se maintient par la crainte. Chacun se tait, personne n’ose conseiller, et l’obéissance est aveugle. Montesquieu le présente comme un danger qui menace aussi les monarchies qui détruisent leurs contre-poids."
+    },
+    {
+     "t": "attention",
+     "texte": "La vertu n’est pas le principe de tous les bons gouvernements : c’est celui de la république. Et l’honneur n’est pas l’honnêteté, c’est le souci de son rang et de sa réputation."
+    },
+    {
+     "t": "titre",
+     "texte": "La corruption des gouvernements"
+    },
+    {
+     "t": "p",
+     "texte": "Un gouvernement se dégrade quand son principe s’affaiblit. La démocratie se corrompt quand on perd l’esprit d’égalité, mais aussi quand on pousse l’égalité à l’excès : chacun veut alors commander et plus personne n’accepte les magistrats. La monarchie se corrompt quand le prince supprime les privilèges et les corps intermédiaires et veut tout faire seul."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une association d’élèves est dirigée par tout le groupe. Peu à peu, chacun ne vient que pour prendre sa part de la caisse. Quel est le problème, avec les mots de Montesquieu ?",
+     "corrige": [
+      "L’association fonctionne comme une petite république : tous décident.",
+      "Elle a besoin de vertu politique, c’est-à-dire du souci du bien commun.",
+      "Quand l’intérêt privé l’emporte, le principe se corrompt, même si les règles écrites restent les mêmes."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Identifier un gouvernement dans un cas",
+     "etapes": [
+      "Cherche qui détient le pouvoir : tous, une partie, un seul.",
+      "Si un seul gouverne, demande s’il respecte des lois fixes et des contre-pouvoirs.",
+      "Cherche le sentiment qui fait obéir : amour du bien commun, honneur ou peur.",
+      "Nomme le gouvernement et justifie."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La modération"
+    },
+    {
+     "t": "p",
+     "texte": "Au-delà des noms des régimes, une opposition traverse le livre : gouvernement modéré contre gouvernement despotique. Un gouvernement est modéré quand le pouvoir rencontre des limites : des lois stables, des juges, des corps intermédiaires. La république et la monarchie peuvent être modérées. Le despotisme ne l’est pas."
+    },
+    {
+     "t": "p",
+     "texte": "La modération concerne aussi les peines. Montesquieu juge que des châtiments très cruels ne rendent pas un peuple meilleur : ils l’habituent à la violence, et l’on finit par ne plus les craindre. Une peine doit être proportionnée à la faute. Il critique aussi la torture et la punition des simples opinions."
+    },
+    {
+     "t": "p",
+     "texte": "Il attribue enfin au commerce un effet d’adoucissement : en mettant les peuples en relation, l’échange fait connaître d’autres manières de vivre et recule certains préjugés. Cette thèse se discute, car le commerce de son temps incluait la traite des êtres humains."
+    },
+    {
+     "t": "titre",
+     "texte": "Une critique de l’esclavage"
+    },
+    {
+     "t": "p",
+     "texte": "Au livre XV, Montesquieu écrit un célèbre passage qui semble défendre l’esclavage des Africains avec des arguments absurdes. C’est de l’ironie : il fait semblant d’approuver pour faire voir la sottise et l’injustice de ces arguments. Ailleurs, il dit que l’esclavage n’est bon ni au maître ni à l’esclave."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne cite jamais ce passage comme l’opinion de Montesquieu. Il faut signaler l’ironie. On peut aussi noter que d’autres pages du livre XV restent ambiguës, et des lecteurs les discutent."
+    },
+    {
+     "t": "p",
+     "texte": "Les trois principes servent enfin à prévoir les lois. Une république aura besoin d’une éducation au bien commun. Une monarchie protégera les rangs et les privilèges réglés. Un despotisme aura peu de lois et se méfiera de l’instruction, car un peuple instruit discute. Pour Montesquieu, l’éducation doit donc être en accord avec le gouvernement."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe chaque principe à un gouvernement : crainte, vertu, honneur.",
+     "corrige": [
+      "La crainte fait agir le despotisme.",
+      "La vertu fait agir la république.",
+      "L’honneur fait agir la monarchie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un chef gouverne seul. Il change les règles chaque semaine et punit sans jugement ceux qui parlent. Classe son gouvernement et dis ce qui le menace.",
+     "corrige": [
+      "Il gouverne seul, sans lois fixes : c’est un despotisme. Son principe est la crainte.",
+      "Ce qui le menace : la peur ne crée aucun attachement. Dès qu’elle faiblit, personne ne défend le pouvoir, et les intrigues autour du chef sont fortes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-montesquieu-3",
+   "chapitre": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+   "titre": "Leçon 3 : la liberté et les trois pouvoirs",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un arbitre qui joue aussi dans l’une des deux équipes ne serait pas accepté. Dans un État, la même méfiance conduit à séparer les rôles. C’est l’idée la plus connue de Montesquieu."
+    },
+    {
+     "t": "titre",
+     "texte": "La liberté politique"
+    },
+    {
+     "t": "p",
+     "texte": "Être libre, pour Montesquieu, ce n’est pas faire tout ce qu’on veut. La liberté est le droit de faire tout ce que les lois permettent. Si un citoyen pouvait faire ce que les lois défendent, les autres le pourraient aussi, et il n’y aurait plus de liberté."
+    },
+    {
+     "t": "p",
+     "texte": "Du point de vue du citoyen, la liberté politique est la tranquillité d’esprit de celui qui se sait en sûreté : il n’a pas à craindre un autre citoyen, ni le pouvoir."
+    },
+    {
+     "t": "definition",
+     "texte": "La liberté politique est la sécurité de pouvoir faire ce que les lois permettent sans craindre l’arbitraire. L’arbitraire est une décision prise selon le bon plaisir, sans règle."
+    },
+    {
+     "t": "titre",
+     "texte": "Arrêter le pouvoir par le pouvoir"
+    },
+    {
+     "t": "p",
+     "texte": "Montesquieu observe que celui qui détient un pouvoir tend à en abuser et avance jusqu’à ce qu’il rencontre des limites. Même une personne vertueuse a besoin d’être limitée. La solution est donc dans l’organisation : il faut que les choses soient disposées pour que le pouvoir arrête le pouvoir. C’est au livre XI."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Puissance",
+      "Ce qu’elle fait",
+      "Exemple actuel"
+     ],
+     "lignes": [
+      [
+       "Législative",
+       "Fait les lois",
+       "Une assemblée élue"
+      ],
+      [
+       "Exécutive",
+       "Applique et dirige",
+       "Un gouvernement"
+      ],
+      [
+       "Judiciaire",
+       "Juge les litiges",
+       "Des tribunaux"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Au chapitre 6 du livre XI, il décrit la constitution d’Angleterre, qu’il présente comme un modèle tourné vers la liberté. Si la même personne ou le même corps fait les lois et les exécute, il peut faire des lois tyranniques pour les appliquer tyranniquement. Si le juge est aussi législateur, il dispose de la vie des citoyens à sa guise. S’il est aussi chef de l’exécution, il peut devenir un oppresseur."
+    },
+    {
+     "t": "p",
+     "texte": "Séparer ne signifie pas isoler. Les pouvoirs doivent pouvoir s’empêcher les uns les autres : l’exécutif peut s’opposer à une loi, le législatif examine comment les lois sont exécutées, les lois encadrent les juges. Ils sont obligés d’avancer ensemble. On parle souvent d’équilibre des pouvoirs."
+    },
+    {
+     "t": "attention",
+     "texte": "L’expression « séparation des pouvoirs » résume l’idée, mais elle ne veut pas dire une séparation totale. Le cœur de la thèse est la limitation mutuelle."
+    },
+    {
+     "t": "methode",
+     "titre": "Vérifier si les pouvoirs sont équilibrés",
+     "etapes": [
+      "Nomme les trois fonctions dans la situation.",
+      "Regarde qui exerce chacune d’elles.",
+      "Cherche si la même main en tient plusieurs.",
+      "Cherche qui peut arrêter qui, et par quel moyen."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans une coopérative, la présidente rédige le règlement, décide des amendes et juge les réclamations. Que proposer ?",
+     "corrige": [
+      "Elle réunit les trois fonctions : le risque d’abus est fort, même si elle est honnête aujourd’hui.",
+      "On peut confier le règlement à l’assemblée des membres, la gestion à la présidente et les réclamations à un comité indépendant.",
+      "Chaque organe peut alors contrôler les autres."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exemple guidé : lire une phrase célèbre"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique : la liberté est le droit de faire tout ce que les lois permettent.",
+     "corrige": [
+      "Le mot « droit » : la liberté n’est pas une simple force physique, elle est reconnue et protégée.",
+      "Le mot « permettent » : la loi trace une limite égale pour les autres. Elle me borne et me protège à la fois.",
+      "Problème : que vaut cette définition si les lois interdisent presque tout ? Il faut donc ajouter que le pouvoir qui les fait doit être lui-même limité.",
+      "C’est pourquoi la définition conduit à la distribution des pouvoirs."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Portée et débats"
+    },
+    {
+     "t": "p",
+     "texte": "Cette réflexion a inspiré les auteurs de la Constitution des États-Unis et la Déclaration des droits de l’homme et du citoyen de 1789, dont l’article 16 lie la constitution à la garantie des droits et à la séparation des pouvoirs. Beaucoup de constitutions actuelles, dont celles d’États africains, affirment ce principe."
+    },
+    {
+     "t": "p",
+     "texte": "Les débats portent sur plusieurs points. D’abord, Montesquieu défend les privilèges de la noblesse et des cours de justice : certains y voient la défense de son propre groupe. Rousseau, lui, affirme que la souveraineté du peuple ne se divise pas. Ensuite, sa description de l’Angleterre n’est pas entièrement fidèle à la réalité. Enfin, un texte ne suffit pas : des partis puissants, l’argent ou la force armée peuvent réunir en fait ce que la constitution sépare."
+    },
+    {
+     "t": "p",
+     "texte": "En Afrique, la tradition offre aussi des limites au chef : conseil des anciens, palabre, règles coutumières. La Charte du Mandé, transmise par la tradition orale, est souvent invoquée dans ces discussions. Ces institutions ne sont pas la théorie de Montesquieu, et il faut les étudier pour elles-mêmes."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer avec Rousseau"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Montesquieu",
+      "Rousseau"
+     ],
+     "lignes": [
+      [
+       "But",
+       "Protéger la liberté",
+       "Fonder le pouvoir légitime"
+      ],
+      [
+       "Moyen",
+       "Des pouvoirs qui se limitent",
+       "La volonté générale"
+      ],
+      [
+       "Risque combattu",
+       "L’abus du pouvoir",
+       "L’intérêt particulier qui domine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les deux auteurs veulent éviter que quelqu’un soit soumis au bon plaisir d’un autre. La volonté générale, chez Rousseau, est la volonté des citoyens quand ils visent le bien commun. Tu peux les opposer dans une dissertation, à condition de montrer ce qu’ils ont en commun."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois puissances et le rôle de chacune.",
+     "corrige": [
+      "La puissance législative fait les lois.",
+      "La puissance exécutive les met en œuvre et conduit l’État.",
+      "La puissance judiciaire juge les crimes et les différends."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi ne suffit-il pas d’élire un dirigeant vertueux ?",
+     "corrige": [
+      "La vertu d’une personne peut changer, et son successeur peut être différent.",
+      "Selon Montesquieu, tout pouvoir sans borne tend à l’abus. Il faut donc des limites durables, inscrites dans l’organisation et capables d’agir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-montesquieu-4",
+   "chapitre": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+   "titre": "Exercices corrigés : Montesquieu",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Réponds sur une feuille avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’une loi positive ? Donne un exemple.",
+     "corrige": [
+      "C’est une règle établie par une autorité humaine dans une société.",
+      "Exemple : une règle qui fixe l’âge pour voter."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue la nature et le principe d’un gouvernement.",
+     "corrige": [
+      "La nature dit qui gouverne et comment.",
+      "Le principe est le sentiment qui fait fonctionner ce gouvernement : vertu, honneur ou crainte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que veut dire l’idée que le pouvoir doit arrêter le pouvoir ?",
+     "corrige": [
+      "Il faut plusieurs organes capables de se limiter les uns les autres.",
+      "Aucun ne doit pouvoir décider seul de tout."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la démocratie demande-t-elle la vertu plus que la monarchie ?",
+     "corrige": [
+      "Dans la démocratie, ceux qui obéissent aux lois sont aussi ceux qui les font et les appliquent.",
+      "S’ils préfèrent leur intérêt, rien au-dessus d’eux ne maintient le bien commun. La monarchie s’appuie sur un prince, des lois et l’honneur des rangs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Liberté et obéissance aux lois sont-elles opposées ?",
+     "corrige": [
+      "Elles semblent opposées : la loi interdit.",
+      "Mais sans loi, le plus fort impose sa volonté. Pour Montesquieu, la liberté est le droit de faire ce que les lois permettent, à l’abri de l’arbitraire.",
+      "Condition : les lois doivent être faites et appliquées avec des contre-pouvoirs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve l’erreur : « Montesquieu veut que les trois pouvoirs ne se rencontrent jamais. »",
+     "corrige": [
+      "Il veut qu’ils soient distincts mais qu’ils puissent se contrôler et s’arrêter.",
+      "Ils doivent donc agir de façon concertée, et non vivre séparés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « Un chef juste n’a pas besoin qu’on le surveille. Qu’on lui laisse faire les lois et juger : il ira plus vite et fera mieux. » Dégage la thèse et critique-la avec Montesquieu.",
+     "corrige": [
+      "Thèse : la justice du chef rend les contre-pouvoirs inutiles et la concentration est efficace.",
+      "Critique : on ne peut pas garantir qu’un chef restera juste. Celui qui détient un pouvoir sans borne est porté à en abuser.",
+      "Réunir législation et jugement permet de créer la règle contre la personne qu’on veut condamner.",
+      "Concession : la séparation ralentit les décisions. Cette lenteur est le prix de la sûreté des citoyens."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « La loi garantit-elle la liberté ? »",
+     "corrige": [
+      "Un panneau interdit de passer, un règlement impose une heure : la loi paraît d’abord limiter ce que nous voulons faire.",
+      "La loi est une règle commune, imposée par une autorité ; la liberté semble être le pouvoir d’agir à sa guise.",
+      "Pourtant, sans règle, les plus forts décident pour les autres. Mais une loi peut aussi être injuste ou servir un maître.",
+      "La loi protège-t-elle la liberté par elle-même, ou seulement à certaines conditions ?",
+      "Nous verrons que la loi semble contraindre, puis qu’elle rend la liberté possible, enfin qu’elle ne le fait que si le pouvoir est limité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe argumenté : « La séparation des pouvoirs est-elle suffisante ? »",
+     "corrige": [
+      "La séparation des pouvoirs est nécessaire, mais elle ne suffit pas à elle seule.",
+      "En effet, elle organise des limites entre des institutions, selon l’idée que le pouvoir doit arrêter le pouvoir.",
+      "Pourtant, si la même force politique contrôle en fait l’assemblée, le gouvernement et les nominations de juges, les organes distincts cessent de se limiter.",
+      "Il faut donc aussi des juges protégés, une presse libre et des citoyens attentifs. Montesquieu lui-même insiste sur les mœurs et l’esprit d’un peuple."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « Les lois doivent-elles être les mêmes pour tous les peuples ? »",
+     "corrige": [
+      "I. Non : les lois doivent convenir au climat, à l’économie, aux mœurs (Montesquieu).",
+      "II. Mais l’argument de l’adaptation peut servir à justifier l’injustice. Certaines exigences, comme la sûreté des personnes, semblent valoir partout.",
+      "III. Des principes communs peuvent recevoir des formes différentes selon les sociétés.",
+      "Conclusion : unité des exigences de justice, diversité des règles qui les appliquent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « Pour faire régner l’ordre, il suffit de punir très durement la moindre faute. La peur fera de tous de bons citoyens. » Réponds avec Montesquieu.",
+     "corrige": [
+      "La thèse fait de la crainte le moyen de gouverner : c’est le principe du despotisme.",
+      "Première objection : des peines extrêmes habituent les gens à la cruauté et perdent leur effet. La peine doit être proportionnée.",
+      "Deuxième objection : un citoyen qui craint tout n’a pas la tranquillité d’esprit qui définit la liberté politique.",
+      "Troisième objection : la peur obtient le silence, mais pas l’attachement au bien commun, que Montesquieu appelle vertu."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Loi positive",
+       "Règle établie par des humains"
+      ],
+      [
+       "Principe",
+       "Sentiment qui fait agir un gouvernement"
+      ],
+      [
+       "Despotisme",
+       "Pouvoir d’un seul sans règle fixe"
+      ],
+      [
+       "Arbitraire",
+       "Décision selon le bon plaisir"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer le titre De l’esprit des lois.",
+      "Je sais distinguer les trois gouvernements et leurs principes.",
+      "Je sais définir la liberté politique.",
+      "Je sais expliquer la distribution des trois pouvoirs et leur limitation mutuelle.",
+      "Je sais signaler l’ironie sur l’esclavage et les limites de la théorie des climats."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-fanon-1",
+   "chapitre": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+   "titre": "Leçon 1 : Fanon et le monde colonial",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Imagine une ville coupée en deux. D’un côté, des rues éclairées et propres, réservées aux étrangers qui dirigent. De l’autre, des quartiers serrés où vivent ceux qui étaient là avant eux. Un jeune de ces quartiers apprend à l’école que sa langue et ses ancêtres ne valent rien. Frantz Fanon se demande ce que cette situation fait aux corps et aux esprits, et comment on en sort."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui est Fanon ?"
+    },
+    {
+     "t": "p",
+     "texte": "Frantz Fanon (1925-1961) est né à Fort-de-France, en Martinique, une île des Antilles alors colonie française. Il a combattu dans l’armée française pendant la Seconde Guerre mondiale, puis étudié la médecine et la psychiatrie en France. La psychiatrie est la branche de la médecine qui soigne les troubles mentaux."
+    },
+    {
+     "t": "p",
+     "texte": "En 1953, il devient médecin-chef à l’hôpital psychiatrique de Blida, en Algérie, alors sous domination française. La guerre d’Algérie commence en 1954. Fanon démissionne en 1956 et rejoint le Front de libération nationale (FLN), mouvement qui lutte pour l’indépendance. Il représente ensuite le gouvernement provisoire algérien au Ghana. Malade d’une leucémie, il meurt en 1961."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "1925",
+       "Naissance en Martinique"
+      ],
+      [
+       "1952",
+       "Peau noire, masques blancs"
+      ],
+      [
+       "1953",
+       "Arrivée à Blida"
+      ],
+      [
+       "1961",
+       "Les Damnés de la terre ; mort de Fanon"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’œuvre"
+    },
+    {
+     "t": "p",
+     "texte": "Les Damnés de la terre paraît en 1961, chez l’éditeur François Maspero, avec une préface du philosophe Jean-Paul Sartre. Le livre est écrit en pleine guerre d’Algérie, au moment où de nombreux pays d’Afrique deviennent indépendants. Le titre désigne les plus écrasés, surtout les peuples colonisés."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Une réflexion sur la violence coloniale et la décolonisation.",
+      "Une analyse de la force et des faiblesses des soulèvements spontanés.",
+      "Une critique des nouveaux dirigeants après l’indépendance.",
+      "Une réflexion sur la culture nationale.",
+      "Des observations de psychiatre sur les troubles causés par la guerre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le monde colonial"
+    },
+    {
+     "t": "definition",
+     "texte": "La colonisation est la domination d’un territoire et de ses habitants par une puissance étrangère, qui y exerce le pouvoir et exploite les ressources."
+    },
+    {
+     "t": "p",
+     "texte": "Pour Fanon, le monde colonial est un monde coupé en deux. La séparation est à la fois géographique, économique et morale. Elle est maintenue par la force : le policier et le soldat y sont les intermédiaires visibles entre les deux côtés."
+    },
+    {
+     "t": "p",
+     "texte": "Le colonisateur ne se contente pas de dominer. Il construit une image du colonisé : paresseux, violent, sans histoire, sans valeurs. Il parle de lui comme d’un animal. Cette image sert à justifier la domination."
+    },
+    {
+     "t": "definition",
+     "texte": "Déshumaniser quelqu’un, c’est lui refuser la qualité d’être humain à part entière, dans les mots ou dans les actes."
+    },
+    {
+     "t": "p",
+     "texte": "Le danger est que le dominé finisse par croire à cette image. Fanon avait déjà étudié ce mécanisme dans Peau noire, masques blancs : l’homme noir des Antilles peut être amené à vouloir ressembler au Blanc pour être reconnu, et à avoir honte de lui-même."
+    },
+    {
+     "t": "definition",
+     "texte": "L’aliénation est l’état d’une personne rendue étrangère à elle-même, qui juge sa propre valeur avec le regard de celui qui la domine."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans un pays colonisé, un élève est puni chaque fois qu’il parle sa langue à l’école. Analyse avec les notions de Fanon.",
+     "corrige": [
+      "La règle présente la langue de l’élève comme inférieure.",
+      "Il peut finir par avoir honte de ses parents et vouloir parler comme le dominant : c’est l’aliénation.",
+      "La domination agit donc aussi sur la conscience, pas seulement sur la terre et les richesses."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que veut dire décoloniser"
+    },
+    {
+     "t": "p",
+     "texte": "Pour Fanon, la décolonisation n’est pas un simple changement de drapeau. Elle doit transformer les rapports entre les personnes, l’économie et la manière de se voir. Le colonisé, traité comme une chose, redevient sujet de sa propre histoire."
+    },
+    {
+     "t": "definition",
+     "texte": "Un sujet, en philosophie, est un être capable de penser et d’agir par lui-même, par opposition à une chose qu’on manipule."
+    },
+    {
+     "t": "titre",
+     "texte": "Le regard qui fige"
+    },
+    {
+     "t": "p",
+     "texte": "Dans Peau noire, masques blancs, Fanon décrit une expérience : être regardé d’abord comme une couleur, avant d’être regardé comme une personne. Le regard des autres enferme l’individu dans une idée toute faite. Il n’est plus un étudiant, un médecin ou un père : il devient « le Noir », avec tout ce qu’on imagine derrière ce mot."
+    },
+    {
+     "t": "p",
+     "texte": "Ici, Fanon rejoint une question philosophique ancienne : comment devient-on soi ? Nous avons besoin que les autres nous reconnaissent. Quand cette reconnaissance est refusée, on peut se haïr, imiter le dominant, ou se révolter. Pour Fanon, la guérison ne viendra pas d’une simple bonne pensée : il faut changer les rapports réels qui produisent le mépris."
+    },
+    {
+     "t": "definition",
+     "texte": "La reconnaissance est le fait d’être considéré par autrui comme une personne libre et égale."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une candidate très qualifiée est reçue dans un entretien, mais on ne lui parle que de son origine. Quel concept de Fanon éclaire la scène ?",
+     "corrige": [
+      "La personne est réduite à un seul trait, que d’autres chargent d’idées toutes faites.",
+      "Elle n’est pas reconnue comme un sujet avec ses compétences et ses projets.",
+      "Fanon invite à agir sur les règles et les rapports qui rendent ce regard possible."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que signifie l’expression « monde coupé en deux » ?",
+     "corrige": [
+      "Elle décrit la séparation entre colons et colonisés : quartiers, richesses, droits, considération.",
+      "Cette séparation est maintenue par la force et par des discours qui rabaissent le colonisé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la domination n’est-elle pas seulement économique selon Fanon ?",
+     "corrige": [
+      "Elle touche aussi l’image que le dominé a de lui-même.",
+      "Humilié et présenté comme inférieur, il peut intérioriser ce jugement : il l’accepte comme vrai.",
+      "Sortir de la colonisation demande donc aussi une libération des esprits."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-fanon-2",
+   "chapitre": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+   "titre": "Leçon 2 : la violence et ses débats",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand une porte est fermée à clé et gardée par la force, peut-on l’ouvrir en demandant poliment ? Fanon répond que la domination coloniale, installée par la violence, ne se retire pas d’elle-même. Cette thèse est la plus discutée de son livre."
+    },
+    {
+     "t": "titre",
+     "texte": "La violence coloniale d’abord"
+    },
+    {
+     "t": "p",
+     "texte": "Le point de départ de Fanon est que la violence est du côté du système colonial : conquête, travail forcé, répression, humiliations quotidiennes. La violence du colonisé vient en réponse. Il affirme que la décolonisation est toujours un phénomène violent."
+    },
+    {
+     "t": "p",
+     "texte": "Il soutient aussi que la lutte armée transforme ceux qui la mènent : elle les libère du sentiment d’infériorité et de la passivité, et peut unir un peuple. Fanon écrit à ce sujet que la violence désintoxique, comme si elle débarrassait le colonisé d’un poison."
+    },
+    {
+     "t": "p",
+     "texte": "Mais le même livre montre, dans ses derniers chapitres, des personnes brisées par la guerre : des victimes de torture, des enfants, et aussi des policiers tortionnaires. Fanon sait donc que la violence laisse des blessures profondes."
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris pas que Fanon aime la violence en elle-même. Sa thèse porte sur une situation de domination violente. N’écris pas non plus qu’il est non violent : il défend bien la lutte armée en Algérie."
+    },
+    {
+     "t": "titre",
+     "texte": "Violence, moyen et fin"
+    },
+    {
+     "t": "p",
+     "texte": "Un moyen est ce qu’on emploie pour atteindre un but, appelé la fin. La philosophie demande si la fin peut justifier les moyens. Celui qui répond oui sans condition peut accepter n’importe quelle cruauté au nom d’un beau but. Celui qui répond non sans condition doit dire comment les opprimés se protègent."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Position",
+      "Ce qu’elle demande",
+      "Difficulté"
+     ],
+     "lignes": [
+      [
+       "Non-violence",
+       "Ne jamais blesser",
+       "Que faire face à un massacre ?"
+      ],
+      [
+       "Violence limitée",
+       "Dernier recours, civils épargnés",
+       "Qui fixe la limite ?"
+      ],
+      [
+       "La fin suffit",
+       "Tout moyen utile",
+       "Ouvre à toutes les cruautés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La position de la violence limitée reprend une longue réflexion sur la guerre juste. Elle demande une cause juste, l’épuisement des autres voies, des moyens proportionnés et la protection de ceux qui ne combattent pas. Tu peux t’en servir pour juger une thèse, sans oublier que ce cadre n’est pas celui que Fanon développe."
+    },
+    {
+     "t": "titre",
+     "texte": "Arguments, objections, réponses"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Argument de Fanon",
+      "Objection"
+     ],
+     "lignes": [
+      [
+       "La domination repose sur la force",
+       "Des indépendances ont été négociées"
+      ],
+      [
+       "La lutte rend la dignité",
+       "La violence peut détruire celui qui l’exerce"
+      ],
+      [
+       "La lutte unit le peuple",
+       "Elle peut mettre au pouvoir des chefs armés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La préface de Sartre pousse la défense de la violence très loin, avec des formules qui ont choqué. Il faut la distinguer du texte de Fanon."
+    },
+    {
+     "t": "p",
+     "texte": "La philosophe Hannah Arendt, dans son essai Sur la violence, repris en français dans le recueil Du mensonge à la violence, critique la glorification de la violence dans les mouvements de son époque, et vise Sartre. Pour elle, la violence peut obtenir un résultat immédiat, mais elle ne crée pas le pouvoir, qui naît de personnes agissant ensemble. Elle remarque aussi que Fanon était plus hésitant que certains de ses admirateurs."
+    },
+    {
+     "t": "p",
+     "texte": "D’autres répondent que condamner la violence du dominé sans parler de celle du dominant est injuste. D’autres encore opposent la voie non violente, illustrée par Gandhi en Inde. Le débat reste ouvert : la réponse dépend des moyens disponibles, des victimes et du but poursuivi."
+    },
+    {
+     "t": "methode",
+     "titre": "Discuter une thèse sensible dans une copie",
+     "etapes": [
+      "Expose la thèse avec exactitude, sans l’approuver ni la condamner tout de suite.",
+      "Rappelle la situation à laquelle elle répond.",
+      "Présente les arguments puis les objections.",
+      "Distingue expliquer et justifier : expliquer une violence n’est pas l’approuver.",
+      "Donne un jugement nuancé et argumenté."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Peut-on comprendre une révolte violente sans la justifier ?",
+     "corrige": [
+      "Comprendre, c’est chercher les causes : humiliation, absence de recours, répression.",
+      "Justifier, c’est dire que l’acte est moralement bon ou permis.",
+      "On peut donc expliquer une violence et juger inacceptables certains actes, par exemple ceux qui visent des civils."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Spontanéité et organisation"
+    },
+    {
+     "t": "p",
+     "texte": "Fanon observe que les soulèvements spontanés, surtout dans les campagnes, ont une grande énergie mais des faiblesses : manque de coordination, divisions, explications trop simples qui opposent les gens selon leur origine. Il demande une formation politique : le peuple doit comprendre pourquoi il lutte, et pas seulement contre qui."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel rôle la violence coloniale joue-t-elle dans le raisonnement de Fanon ?",
+     "corrige": [
+      "Elle vient d’abord : le système colonial s’établit et se maintient par la force.",
+      "La violence du colonisé est présentée comme une réponse à cette situation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Formule une objection à la thèse de la violence libératrice, puis une réponse possible d’un défenseur de Fanon.",
+     "corrige": [
+      "Objection : des personnes qui prennent le pouvoir par les armes peuvent continuer à gouverner par les armes.",
+      "Réponse : c’est pourquoi Fanon exige une éducation politique et critique les chefs qui confisquent l’indépendance.",
+      "La discussion reste ouverte : cette exigence suffit-elle à empêcher les abus ?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-fanon-3",
+   "chapitre": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+   "titre": "Leçon 3 : après l’indépendance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le jour de l’indépendance, on chante et on change le nom des rues. Dix ans plus tard, les mêmes pauvres sont toujours pauvres, et de nouveaux riches occupent les belles maisons. Fanon avait prévu ce risque."
+    },
+    {
+     "t": "titre",
+     "texte": "Les pièges de la conscience nationale"
+    },
+    {
+     "t": "definition",
+     "texte": "La bourgeoisie nationale désigne, chez Fanon, le groupe de commerçants, de cadres et de dirigeants du pays qui prend les places laissées par les colons."
+    },
+    {
+     "t": "p",
+     "texte": "Fanon lui reproche de vouloir remplacer le colon sans changer le système : elle sert d’intermédiaire aux intérêts étrangers, s’enrichit et produit peu. Le parti unique et le culte du chef lui servent à faire taire le peuple. La division par régions ou par origines peut alors être attisée."
+    },
+    {
+     "t": "p",
+     "texte": "Ses propositions : décentraliser, c’est-à-dire rapprocher les décisions des régions ; donner la priorité aux campagnes ; former le peuple pour qu’il participe ; ne pas copier l’Europe. Une conscience nationale vivante doit devenir une conscience politique et sociale, solidaire des autres peuples."
+    },
+    {
+     "t": "attention",
+     "texte": "Fanon ne rejette pas la nation. Il rejette un nationalisme vide, qui s’arrête aux symboles et laisse l’injustice en place."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans un pays, toutes les décisions sur les puits et les écoles se prennent dans la capitale. Les villageois ne sont jamais consultés. Propose une solution inspirée de Fanon.",
+     "corrige": [
+      "Le problème : le peuple reçoit des ordres au lieu de participer. La conscience nationale reste un symbole.",
+      "Première mesure : donner des responsabilités à des assemblées locales.",
+      "Deuxième mesure : expliquer les choix, les budgets et les difficultés, pour que chacun puisse juger.",
+      "But : que les habitants sachent que la marche du pays dépend d’eux aussi."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Fanon insiste sur ce point : un pont ou une route construits sans que la population comprenne et s’approprie le projet restent quelque chose d’étranger. Le développement n’est pas seulement matériel ; il forme des citoyens."
+    },
+    {
+     "t": "titre",
+     "texte": "La culture nationale"
+    },
+    {
+     "t": "p",
+     "texte": "Les colonisateurs ont nié l’histoire et les cultures des colonisés. Les intellectuels répondent en les réhabilitant. Fanon comprend ce geste, mais il prévient : célébrer un passé figé ne suffit pas. La culture est vivante ; elle se fait dans la lutte et les besoins présents du peuple."
+    },
+    {
+     "t": "p",
+     "texte": "Il discute pour cette raison la négritude, mouvement d’écrivains comme Aimé Césaire et Léopold Sédar Senghor qui affirme la valeur des cultures noires. Il reconnaît son rôle contre le mépris, mais craint qu’elle parle d’une identité noire unique et oublie les situations particulières de chaque peuple."
+    },
+    {
+     "t": "p",
+     "texte": "Une de ses phrases les plus connues porte sur la responsabilité : il explique que chaque génération doit découvrir sa mission, puis la remplir ou la trahir. Elle signifie que personne ne peut vivre seulement de la gloire des aînés."
+    },
+    {
+     "t": "titre",
+     "texte": "La santé mentale et la guerre"
+    },
+    {
+     "t": "p",
+     "texte": "Le dernier grand chapitre rassemble des cas observés par le psychiatre. Il montre que la guerre et l’oppression produisent des cauchemars, des angoisses, des violences. Il refuse l’idée, répandue chez certains médecins coloniaux, que les Algériens seraient violents par nature : la cause est dans la situation."
+    },
+    {
+     "t": "p",
+     "texte": "Si toi ou un proche souffrez après un événement violent, parlez à un adulte de confiance et allez dans un centre de santé."
+    },
+    {
+     "t": "titre",
+     "texte": "Lectures et débats aujourd’hui"
+    },
+    {
+     "t": "p",
+     "texte": "Le livre a marqué des mouvements de libération et de nombreux penseurs d’Afrique, des Amériques et d’Asie. Certains le lisent surtout comme un appel à la lutte, d’autres comme une critique des pouvoirs nés après les indépendances. On lui reproche parfois de trop idéaliser les paysans, de traiter rapidement des différences entre pays, ou de laisser peu de place à une analyse propre de la condition des femmes. Ses défenseurs répondent qu’il écrivait dans l’urgence, gravement malade, au milieu d’une guerre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Après l’indépendance, un gouvernement garde les lois qui favorisent quelques entreprises étrangères et interdit les réunions d’opposants. Que dirait Fanon ?",
+     "corrige": [
+      "Le drapeau a changé, mais les rapports économiques restent les mêmes.",
+      "Le groupe au pouvoir joue le rôle d’intermédiaire et écarte le peuple.",
+      "Pour Fanon, la libération est inachevée : il faut la participation politique et la justice sociale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Fanon et l’Afrique"
+    },
+    {
+     "t": "p",
+     "texte": "Fanon ne pense pas seulement à l’Algérie. Il regarde l’ensemble du continent, où les indépendances se multiplient autour de 1960. Il souhaite une solidarité entre les peuples africains et il craint que de petits États isolés restent dépendants des anciennes puissances. Il refuse aussi que l’Afrique se contente d’imiter l’Europe : il appelle à inventer une autre manière de traiter l’être humain."
+    },
+    {
+     "t": "p",
+     "texte": "Tu peux utiliser cette idée en dissertation sur le développement : produire davantage ne suffit pas si les personnes restent exclues des décisions. Demande toujours qui décide, qui profite et qui paie."
+    },
+    {
+     "t": "methode",
+     "titre": "Utiliser Fanon dans une dissertation",
+     "etapes": [
+      "Choisis un seul concept utile au sujet : aliénation, violence, conscience nationale ou culture.",
+      "Définis-le avec tes mots.",
+      "Donne un exemple précis et signale s’il est imaginé.",
+      "Ajoute une objection pour montrer que tu penses par toi-même."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux critiques de Fanon contre la bourgeoisie nationale.",
+     "corrige": [
+      "Elle occupe la place des colons sans transformer l’économie.",
+      "Elle s’appuie sur le parti unique et le chef pour écarter le peuple."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi Fanon refuse-t-il de s’en tenir à la célébration du passé ?",
+     "corrige": [
+      "Retrouver une histoire niée redonne de la fierté.",
+      "Mais un passé figé ne répond pas aux besoins présents : la faim, la terre, l’école.",
+      "La culture doit accompagner l’action du peuple vivant."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-fanon-4",
+   "chapitre": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+   "titre": "Exercices corrigés : Les Damnés de la terre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Rédige tes réponses avant de regarder le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis aliénation avec un exemple de ton choix.",
+     "corrige": [
+      "C’est le fait de devenir étranger à soi-même en se jugeant avec le regard du dominant.",
+      "Exemple : avoir honte de sa langue parce qu’on a appris qu’elle serait inférieure."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle différence Fanon fait-il entre changer de drapeau et décoloniser ?",
+     "corrige": [
+      "Changer de drapeau est un symbole.",
+      "Décoloniser transforme le pouvoir, l’économie et la manière dont les personnes se considèrent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qui a écrit la préface du livre et pourquoi faut-il la distinguer du texte ?",
+     "corrige": [
+      "Jean-Paul Sartre.",
+      "Ses formules sur la violence sont les siennes : on ne doit pas les attribuer à Fanon."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique le lien entre le métier de Fanon et sa philosophie.",
+     "corrige": [
+      "Psychiatre, il observe des personnes malades de l’humiliation et de la guerre.",
+      "Il en conclut que la domination est aussi une affaire de santé mentale et que la libération doit restaurer la personne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La critique des dirigeants d’après l’indépendance est-elle une critique de l’indépendance ?",
+     "corrige": [
+      "Non. Fanon veut l’indépendance.",
+      "Il critique ceux qui la confisquent et la réduisent à un changement de personnes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dégage le problème du sujet : « Un peuple peut-il être libre sans se libérer lui-même ? »",
+     "corrige": [
+      "Une liberté accordée de l’extérieur peut donner des droits réels.",
+      "Mais si le peuple n’y prend aucune part, il peut rester passif et dépendant.",
+      "Problème : la liberté est-elle un statut qu’on reçoit ou une capacité qu’on conquiert ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « Nous avons chassé les anciens maîtres. Maintenant, que le peuple se taise et fasse confiance au chef : la critique divise la nation. » Critique ce discours à partir de Fanon.",
+     "corrige": [
+      "Thèse du discours : après l’indépendance, l’unité exige le silence.",
+      "Critique : Fanon voit dans le culte du chef un moyen pour un petit groupe de garder les avantages.",
+      "La nation n’est vivante que si le peuple comprend et participe.",
+      "Concession : un pays nouveau a besoin d’unité. Mais l’unité peut se construire par la discussion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « La violence peut-elle être juste ? »",
+     "corrige": [
+      "Un peuple privé de droits prend les armes : faut-il le condamner comme on condamne une agression ?",
+      "La violence est un usage de la force qui blesse ou contraint ; est juste ce qui respecte le droit ou la morale.",
+      "La violence semble injuste, puisqu’elle détruit des personnes. Mais renoncer à se défendre peut laisser durer une violence plus grande.",
+      "Une fin juste suffit-elle à rendre juste un moyen violent ?",
+      "Nous étudierons la condamnation de la violence, puis son cas comme réponse à l’oppression, avant d’examiner ses limites."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe sur : « La libération politique suffit-elle ? »",
+     "corrige": [
+      "La libération politique est nécessaire mais elle ne suffit pas.",
+      "En effet, selon Fanon, la colonisation organise aussi l’économie et façonne les consciences.",
+      "Par exemple, un État peut avoir son propre drapeau tout en laissant les campagnes sans écoles ni pouvoir de décision.",
+      "La libération doit donc se poursuivre dans la participation et la justice. Reste à savoir par quelles institutions, question que le livre ne règle pas entièrement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « L’indépendance suffit-elle à libérer un peuple ? »",
+     "corrige": [
+      "I. Elle libère d’une domination étrangère : le peuple peut faire ses lois.",
+      "II. Elle peut rester formelle : économie dépendante, nouvelle élite, parti unique, mépris de soi intériorisé.",
+      "III. La libération est une tâche continue : participation, formation politique, justice sociale, culture vivante.",
+      "Conclusion : l’indépendance est une condition et non l’achèvement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige une objection argumentée à la thèse « La violence guérit le colonisé », en t’appuyant sur le livre lui-même.",
+     "corrige": [
+      "Le dernier grand chapitre décrit des personnes atteintes de troubles liés à la guerre, y compris parmi celles qui ont exercé la violence.",
+      "On peut donc soutenir que la violence, même jugée nécessaire, blesse aussi celui qui l’emploie.",
+      "Un défenseur répondrait que ces troubles viennent d’une guerre imposée par le système colonial, et que la soumission détruit elle aussi.",
+      "Jugement possible : la libération de soi demande, après le combat, un long travail de réparation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la notion de reconnaissance et son rôle dans la pensée de Fanon.",
+     "corrige": [
+      "La reconnaissance est le fait d’être considéré comme une personne libre et égale.",
+      "Le système colonial la refuse : il réduit l’individu à sa couleur ou à son statut.",
+      "La libération doit donc changer les rapports réels, pour que cette reconnaissance devienne possible."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En copie, date toujours la thèse : Fanon écrit pendant la guerre d’Algérie. Ne l’applique pas à un autre conflit sans montrer les ressemblances et les différences."
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Colonisation",
+       "Domination étrangère d’un territoire"
+      ],
+      [
+       "Aliénation",
+       "Devenir étranger à soi-même"
+      ],
+      [
+       "Déshumaniser",
+       "Refuser à quelqu’un sa pleine humanité"
+      ],
+      [
+       "Reconnaissance",
+       "Être considéré comme un égal"
+      ],
+      [
+       "Décentraliser",
+       "Rapprocher les décisions des régions"
+      ],
+      [
+       "Négritude",
+       "Mouvement affirmant la valeur des cultures noires"
+      ],
+      [
+       "Psychiatrie",
+       "Médecine des troubles mentaux"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais situer Fanon et son livre.",
+      "Je sais expliquer le monde colonial, la déshumanisation et l’aliénation.",
+      "Je sais exposer la thèse sur la violence et ses objections sans la caricaturer.",
+      "Je sais expliquer la critique de la bourgeoisie nationale.",
+      "Je sais dire ce que Fanon attend d’une culture nationale."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-cheikh-anta-diop-1",
+   "chapitre": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+   "titre": "Leçon 1 : Diop et sa thèse",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un vieux manuel de l’époque coloniale, un élève africain pouvait lire que son continent n’avait pas d’histoire avant l’arrivée des Européens. Cheikh Anta Diop refuse cette affirmation. Pour lui, rétablir le passé n’est pas un luxe : c’est une condition pour penser l’avenir."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui est Cheikh Anta Diop ?"
+    },
+    {
+     "t": "p",
+     "texte": "Cheikh Anta Diop (1923-1986) est un savant sénégalais. Il a étudié à Paris la physique, la philosophie et l’histoire. Il a travaillé sur les langues et les civilisations d’Afrique, et dirigé à Dakar un laboratoire de datation par le carbone 14, à l’Institut fondamental d’Afrique noire (IFAN). L’université de Dakar porte aujourd’hui son nom."
+    },
+    {
+     "t": "definition",
+     "texte": "La datation par le carbone 14 est une méthode de laboratoire qui estime l’âge de restes d’êtres vivants, comme le bois ou l’os, à partir d’un élément radioactif qu’ils contiennent."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "1923",
+       "Naissance au Sénégal"
+      ],
+      [
+       "1954",
+       "Nations nègres et culture"
+      ],
+      [
+       "1967",
+       "Antériorité des civilisations nègres"
+      ],
+      [
+       "1974",
+       "Colloque du Caire"
+      ],
+      [
+       "1986",
+       "Mort à Dakar"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le livre et son titre"
+    },
+    {
+     "t": "p",
+     "texte": "Antériorité des civilisations nègres : mythe ou vérité historique ? paraît en 1967. Il reprend et défend les thèses présentées dans Nations nègres et culture. Le mot « nègre » figure dans le titre : il appartient au vocabulaire de l’époque et de la négritude, qui l’avait repris pour le retourner contre le mépris. Aujourd’hui, on ne l’emploie pas pour désigner des personnes, sauf pour citer un titre."
+    },
+    {
+     "t": "definition",
+     "texte": "L’antériorité est le fait de venir avant dans le temps."
+    },
+    {
+     "t": "p",
+     "texte": "La question posée est donc : des populations noires africaines ont-elles été à l’origine de civilisations plus anciennes que celles qui ont été présentées comme les premières sources de l’Europe ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Une civilisation"
+    },
+    {
+     "t": "definition",
+     "texte": "Une civilisation est l’ensemble des techniques, des institutions, des croyances, des arts et des savoirs d’une grande société sur une longue durée."
+    },
+    {
+     "t": "p",
+     "texte": "Une civilisation n’est pas une race. Les techniques et les idées circulent entre les peuples par le commerce, les migrations, les conquêtes. Retiens ce point, il est au cœur des débats."
+    },
+    {
+     "t": "titre",
+     "texte": "La thèse principale"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "L’humanité est née en Afrique.",
+      "L’Égypte ancienne était une civilisation négro-africaine.",
+      "Elle a beaucoup transmis à la Grèce, donc à l’Europe : sciences, religion, pensée.",
+      "Il existe une unité culturelle profonde de l’Afrique noire.",
+      "Les Africains doivent retrouver cette histoire pour construire leur avenir."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le premier point, l’origine africaine de l’être humain moderne, est aujourd’hui largement admis par les scientifiques à partir des fossiles et de la génétique. Les points suivants sont plus discutés. Il ne faut pas les mélanger."
+    },
+    {
+     "t": "attention",
+     "texte": "« L’humanité est née en Afrique » ne prouve pas à elle seule que « l’Égypte ancienne était noire ». Ce sont deux questions séparées par des dizaines de milliers d’années au moins."
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi ce combat ?"
+    },
+    {
+     "t": "p",
+     "texte": "Au temps de la colonisation, beaucoup d’auteurs européens expliquaient toute réussite en Afrique par une influence venue d’ailleurs. Cette idée servait à justifier la domination : un peuple sans histoire aurait besoin qu’on le guide. Diop y répond sur le terrain de la science."
+    },
+    {
+     "t": "p",
+     "texte": "Son but est aussi politique : une conscience historique peut donner confiance et favoriser l’unité de l’Afrique. Il défend d’ailleurs l’idée d’un État fédéral africain et le développement des langues africaines comme langues de science et d’école."
+    },
+    {
+     "t": "definition",
+     "texte": "La conscience historique est le sentiment de s’inscrire dans une histoire commune que l’on connaît et dont on se sait héritier."
+    },
+    {
+     "t": "titre",
+     "texte": "L’unité culturelle"
+    },
+    {
+     "t": "p",
+     "texte": "Diop soutient que les sociétés d’Afrique noire partagent un fond commun. Il le cherche dans l’organisation de la famille, la conception du pouvoir et certaines croyances. Selon lui, la place donnée à la mère et à sa lignée distingue ces sociétés de sociétés anciennes d’Europe et d’Asie où le père domine."
+    },
+    {
+     "t": "definition",
+     "texte": "Une société matrilinéaire est une société où le nom, l’héritage ou l’appartenance au groupe se transmettent par la mère."
+    },
+    {
+     "t": "p",
+     "texte": "Matrilinéaire ne veut pas dire que les femmes commandent. Le pouvoir peut rester entre les mains d’hommes, par exemple l’oncle maternel. De plus, les sociétés africaines sont très diverses : certaines transmettent par le père, d’autres par la mère. Une thèse sur l’unité doit donc expliquer aussi ces différences."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans un village, un homme hérite de son oncle maternel ; dans un village voisin, il hérite de son père. Que peut-on conclure sur l’unité culturelle ?",
+     "corrige": [
+      "Les règles de transmission diffèrent entre les deux villages.",
+      "Cela n’exclut pas des points communs, comme l’importance du lignage.",
+      "Mais on ne peut pas déduire une règle pour tout un continent à partir d’un seul cas, ni dans un sens ni dans l’autre."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Une thèse générale se juge sur beaucoup de cas, y compris ceux qui semblent la contredire."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi Diop juge-t-il l’histoire importante pour le présent ?",
+     "corrige": [
+      "Un peuple à qui l’on a appris qu’il n’a rien créé peut douter de lui-même.",
+      "Connaître son passé aide à reprendre confiance, à s’unir et à agir."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Distingue les deux affirmations : « l’humanité vient d’Afrique » et « l’Égypte ancienne était négro-africaine ».",
+     "corrige": [
+      "La première porte sur l’origine de l’espèce humaine, très ancienne. Elle est largement admise.",
+      "La seconde porte sur une société précise, beaucoup plus récente. Elle demande ses propres preuves et reste débattue."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-cheikh-anta-diop-2",
+   "chapitre": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+   "titre": "Leçon 2 : les arguments et la méthode",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux enquêteurs veulent savoir qui habitait une maison abandonnée il y a très longtemps. L’un regarde les objets, l’autre les lettres, un troisième les ossements. Aucun indice ne suffit seul. Diop procède ainsi : il croise plusieurs sortes d’arguments."
+    },
+    {
+     "t": "titre",
+     "texte": "Les arguments de Diop"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Indice",
+      "Ce qu’il avance",
+      "Question à poser"
+     ],
+     "lignes": [
+      [
+       "Textes anciens",
+       "Des Grecs décrivent les Égyptiens comme noirs",
+       "Que voulaient-ils dire ?"
+      ],
+      [
+       "Corps",
+       "Analyses de la peau de momies",
+       "Les échantillons sont-ils fiables ?"
+      ],
+      [
+       "Langues",
+       "Parentés entre égyptien ancien et wolof",
+       "Sont-elles régulières ?"
+      ],
+      [
+       "Cultures",
+       "Traits communs avec l’Afrique noire",
+       "Viennent-ils d’une origine commune ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Parmi les textes, il cite l’historien grec Hérodote. Parmi les traits culturels, il étudie l’importance de la lignée maternelle, la royauté sacrée et certaines coutumes. Sur les langues, il compare des mots et des formes grammaticales de l’égyptien ancien et du wolof."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment juger une preuve ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Une preuve est un fait ou un raisonnement qui oblige à admettre une affirmation, après avoir écarté les autres explications possibles."
+    },
+    {
+     "t": "methode",
+     "titre": "Évaluer un argument en histoire",
+     "etapes": [
+      "Demande d’où vient l’information et de quand elle date.",
+      "Cherche si d’autres sources indépendantes disent la même chose.",
+      "Cherche une autre explication du même fait.",
+      "Sépare ce qui est établi, probable, possible et non prouvé."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux langues ont quelques mots qui se ressemblent. Cela prouve-t-il qu’elles sont parentes ?",
+     "corrige": [
+      "Non, pas à lui seul : la ressemblance peut venir du hasard ou d’un emprunt.",
+      "Il faut des correspondances régulières entre les sons, sur beaucoup de mots de base et sur la grammaire.",
+      "C’est ce niveau d’exigence que les linguistes demandent aux comparaisons de Diop comme à toute autre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Corrélation et cause"
+    },
+    {
+     "t": "p",
+     "texte": "Deux sociétés peuvent avoir une même pratique. Trois explications sont possibles. La première est l’héritage : elles descendent d’une même société plus ancienne. La deuxième est l’emprunt : l’une a appris de l’autre par le voisinage ou le commerce. La troisième est l’invention séparée : des besoins semblables produisent des réponses semblables."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Explication",
+      "Ce qu’il faudrait trouver"
+     ],
+     "lignes": [
+      [
+       "Héritage",
+       "Des liens anciens et plusieurs indices"
+      ],
+      [
+       "Emprunt",
+       "Des contacts à la bonne époque"
+      ],
+      [
+       "Invention séparée",
+       "Aucun contact, mêmes conditions"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux peuples éloignés construisent des maisons rondes en terre. Que peux-tu en dire ?",
+     "corrige": [
+      "La terre et le climat peuvent suffire à expliquer la ressemblance : c’est l’invention séparée.",
+      "Un héritage ou un emprunt restent possibles, mais il faut d’autres indices.",
+      "La ressemblance seule ne tranche pas."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette grille est très utile pour lire Diop sans l’accepter ni le rejeter en bloc : on reprend chaque ressemblance et on demande laquelle des trois explications est la mieux soutenue."
+    },
+    {
+     "t": "titre",
+     "texte": "Une méthode interdisciplinaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Interdisciplinaire veut dire qui fait travailler ensemble plusieurs disciplines."
+    },
+    {
+     "t": "p",
+     "texte": "La force de la démarche est d’associer histoire, archéologie, linguistique, anthropologie et sciences de la matière. L’historien ne se contente plus des textes écrits par les conquérants. Sa difficulté est que chaque discipline a ses règles, et qu’un seul chercheur ne les maîtrise pas toutes également."
+    },
+    {
+     "t": "titre",
+     "texte": "Langues, savoir et liberté"
+    },
+    {
+     "t": "p",
+     "texte": "Diop ne s’intéresse pas aux langues seulement pour le passé. Il soutient que les langues africaines peuvent exprimer les notions scientifiques et philosophiques, et qu’un enfant apprend mieux quand il comprend la langue de l’école."
+    },
+    {
+     "t": "p",
+     "texte": "L’argument philosophique est le suivant : aucune langue n’est par nature incapable d’abstraction. Une langue crée ou emprunte les mots dont ses locuteurs ont besoin. L’objection pratique est le coût des manuels, la formation des maîtres et le grand nombre de langues dans un même pays. Le débat sur l’école bilingue reprend ces questions au Mali comme ailleurs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Traite en trois temps : « Peut-on faire de la philosophie dans toutes les langues ? »",
+     "corrige": [
+      "Oui : on peut y définir, argumenter, objecter, comme le font les sages dans une discussion.",
+      "Difficulté : il faut fixer un vocabulaire précis et l’écrire pour le transmettre.",
+      "Conclusion : la capacité de penser ne dépend pas d’une langue particulière ; les moyens de diffuser le savoir, eux, se construisent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Philosophie : qui raconte l’histoire ?"
+    },
+    {
+     "t": "p",
+     "texte": "Le livre pose une question de philosophie de la connaissance : un savant peut-il être objectif quand l’histoire sert des intérêts ? Les préjugés coloniaux ont déformé des recherches. Mais le désir de réparer une injustice peut aussi pousser à voir ce qu’on espère trouver."
+    },
+    {
+     "t": "definition",
+     "texte": "L’objectivité est l’effort pour juger d’après les faits et des règles que d’autres peuvent contrôler, et non d’après ses préférences."
+    },
+    {
+     "t": "retenir",
+     "texte": "Être engagé n’interdit pas d’avoir raison, et avoir de bonnes intentions ne prouve rien. Ce sont les arguments qu’il faut examiner."
+    },
+    {
+     "t": "p",
+     "texte": "On peut rapprocher Diop de la critique d’une phrase de Hegel, qui plaçait l’Afrique subsaharienne hors du mouvement de l’histoire. Ce jugement reposait sur des informations pauvres et des préjugés. L’Afrique a des royaumes, des empires, des savoirs : le Ghana ancien, le Mali, le Songhay, les manuscrits de Tombouctou."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois types d’arguments utilisés par Diop.",
+     "corrige": [
+      "Des témoignages d’auteurs anciens.",
+      "Des comparaisons de langues.",
+      "Des ressemblances culturelles, à quoi s’ajoutent des analyses de momies."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Diop voulait défendre l’Afrique, donc ses conclusions sont fausses. » Que vaut ce raisonnement ?",
+     "corrige": [
+      "Il est faux dans sa forme : l’intention d’un auteur ne dit pas si ses arguments sont bons.",
+      "Il faut examiner chaque argument avec des règles valables pour tous, y compris pour les auteurs qui le contredisent.",
+      "Ceux-ci avaient parfois leurs propres préjugés."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-cheikh-anta-diop-3",
+   "chapitre": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+   "titre": "Leçon 3 : les débats",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "En 1974, au Caire, des spécialistes de plusieurs pays se réunissent à l’invitation de l’UNESCO pour discuter du peuplement de l’Égypte ancienne. Diop et le savant congolais Théophile Obenga, proche de ses idées, y défendent leurs thèses devant des contradicteurs. Beaucoup de participants les contestent."
+    },
+    {
+     "t": "titre",
+     "texte": "Le colloque du Caire"
+    },
+    {
+     "t": "p",
+     "texte": "La rencontre préparait l’Histoire générale de l’Afrique, grande collection publiée par l’UNESCO. Sur le peuplement, les participants ne sont pas arrivés à un accord. Le compte rendu reconnaît que tous les participants n’avaient pas préparé des communications aussi fouillées que celles de Diop et d’Obenga, d’où un réel déséquilibre dans les échanges. Le désaccord est resté profond, et de nouvelles recherches ont été recommandées."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas que le colloque a « donné raison » à l’un des camps sur toute la question. Il a ouvert le débat et demandé de nouvelles études."
+    },
+    {
+     "t": "titre",
+     "texte": "Les principales objections"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Les auteurs grecs n’employaient pas nos catégories : « à la peau sombre » ne correspond pas forcément à une race au sens moderne.",
+      "L’Égypte a été un carrefour entre l’Afrique, le Proche-Orient et la Méditerranée ; sa population a pu être diverse et changer avec le temps.",
+      "La notion de race, au sens de groupes humains séparés, n’a pas de solide base biologique.",
+      "Des ressemblances culturelles peuvent venir d’échanges et pas seulement d’une origine commune.",
+      "La parenté entre égyptien ancien et wolof n’est pas admise par la majorité des linguistes, qui classent l’égyptien dans la famille afro-asiatique."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Des partisans répondent que les préjugés ont longtemps « sorti » l’Égypte d’Afrique, et que Diop a obligé les savants à la replacer sur son continent. Ils ajoutent que certaines objections n’auraient pas été aussi sévères pour d’autres thèses."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Affirmation",
+      "État du débat"
+     ],
+     "lignes": [
+      [
+       "Origine africaine de l’humanité",
+       "Largement admise"
+      ],
+      [
+       "Égypte, civilisation d’Afrique",
+       "Très largement admise"
+      ],
+      [
+       "Liens avec d’autres peuples africains",
+       "Étudiés, réels sur des points"
+      ],
+      [
+       "Égypte entièrement noire",
+       "Très discutée"
+      ],
+      [
+       "Grèce devant tout à l’Égypte",
+       "Contestée ; des échanges existent"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Et la génétique ?"
+    },
+    {
+     "t": "p",
+     "texte": "La génétique étudie l’ADN, qui porte l’information héréditaire. Des analyses d’ADN ancien ont commencé à éclairer le peuplement de l’Égypte. Elles montrent des liens avec l’Afrique du Nord et avec le Proche-Orient pour les individus étudiés. Mais ces échantillons sont encore peu nombreux et viennent de quelques lieux et époques : ils ne disent pas tout sur toute l’Égypte, en particulier le sud."
+    },
+    {
+     "t": "p",
+     "texte": "Une bonne copie dit donc ce que la science permet d’affirmer et ce qu’elle ignore encore."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que la discussion apprend"
+    },
+    {
+     "t": "p",
+     "texte": "Un débat scientifique n’est pas un match où l’on choisit son équipe. Une thèse peut contenir une intuition juste, des arguments fragiles et des arguments solides. Le travail du lecteur est de les trier."
+    },
+    {
+     "t": "p",
+     "texte": "La philosophie des sciences dit qu’une affirmation sérieuse doit pouvoir être mise à l’épreuve : il faut pouvoir dire quelle observation la rendrait douteuse. Si un partisan accepte toutes les preuves favorables et rejette toutes les autres comme des mensonges, la thèse n’est plus discutable. La même règle vaut pour ses adversaires."
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter une controverse avec neutralité",
+     "etapes": [
+      "Énonce la question précise, avec l’époque et le lieu.",
+      "Expose chaque position dans ses meilleurs termes.",
+      "Donne les arguments de chacune.",
+      "Dis ce qui fait accord, ce qui reste discuté et ce qu’on ignore.",
+      "Évite les mots qui insultent ou qui se moquent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un héritage pour la pensée"
+    },
+    {
+     "t": "p",
+     "texte": "Même discuté, Diop a eu une grande influence. Il a encouragé la recherche africaine sur l’histoire de l’Afrique, l’étude des langues et la réflexion sur l’unité politique. Le courant appelé afrocentrisme, qui place l’Afrique au centre de l’analyse, se réclame souvent de lui ; ses critiques lui reprochent de parfois remplacer un centre par un autre."
+    },
+    {
+     "t": "definition",
+     "texte": "L’ethnocentrisme est la tendance à juger les autres peuples à partir du sien, pris pour modèle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un élève écrit : « Tout ce que les Grecs savaient venait d’Égypte, c’est prouvé. » Corrige la phrase.",
+     "corrige": [
+      "« Tout » et « prouvé » sont trop forts.",
+      "Des échanges sont attestés : des auteurs grecs le disent eux-mêmes : Hérodote, par exemple, fait venir la géométrie d’Égypte.",
+      "Les Grecs ont aussi reçu d’autres peuples et créé par eux-mêmes.",
+      "Phrase proposée : « L’Égypte a transmis des savoirs à la Grèce, et l’étendue de cette transmission est débattue. »"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Enfin, garde en tête la question de départ. Que la réponse sur la couleur des anciens Égyptiens reste discutée n’enlève rien à un fait : les sociétés d’Afrique noire ont une histoire, des institutions et des savoirs qui méritent d’être étudiés pour eux-mêmes. Leur dignité ne dépend pas d’un lien avec l’Égypte."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que s’est-il passé au colloque du Caire ?",
+     "corrige": [
+      "En 1974, sous l’égide de l’UNESCO, des savants ont discuté du peuplement de l’Égypte ancienne.",
+      "Diop et Obenga y ont défendu leurs thèses. Il n’y a pas eu d’accord général sur le peuplement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Présente avec neutralité une objection aux thèses de Diop et une réponse possible.",
+     "corrige": [
+      "Objection : la population égyptienne a pu être diverse, l’Égypte étant un carrefour.",
+      "Réponse possible : la diversité n’empêche pas un fort enracinement africain, longtemps minimisé.",
+      "Jugement : il faut préciser la région, l’époque et les preuves."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--f-cheikh-anta-diop-4",
+   "chapitre": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+   "titre": "Exercices corrigés : Cheikh Anta Diop",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices t’apprennent à parler d’une thèse discutée avec précision."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis civilisation.",
+     "corrige": [
+      "C’est l’ensemble des techniques, institutions, croyances, arts et savoirs d’une grande société sur une longue durée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que signifie antériorité dans le titre du livre ?",
+     "corrige": [
+      "Le fait de venir avant : Diop soutient que des civilisations africaines noires précèdent celles présentées comme les premières sources de l’Europe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux buts du travail de Diop.",
+     "corrige": [
+      "Rétablir une histoire niée par les préjugés coloniaux.",
+      "Favoriser la confiance et l’unité de l’Afrique."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la notion de race pose-t-elle problème dans ce débat ?",
+     "corrige": [
+      "Elle suppose des groupes humains nettement séparés.",
+      "La biologie montre surtout des variations progressives entre populations. La question doit donc porter sur les populations, leurs liens et leurs cultures, à une époque précise.",
+      "Il reste que le racisme a des effets bien réels, ce qui explique la force du débat."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une ressemblance entre deux coutumes prouve-t-elle une origine commune ?",
+     "corrige": [
+      "Pas à elle seule. Elle peut venir d’un héritage commun, d’un échange ou d’une invention séparée.",
+      "Il faut d’autres indices : langues, objets datés, textes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dégage le problème du sujet : « L’histoire peut-elle être objective ? »",
+     "corrige": [
+      "L’historien cherche des faits contrôlables.",
+      "Mais il appartient à une société, choisit ses questions et peut avoir des préjugés.",
+      "Problème : comment atteindre une connaissance commune à partir de points de vue particuliers ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux sociétés ont la même coutume. Cite les trois explications possibles et ce qui permettrait de choisir.",
+     "corrige": [
+      "Héritage commun : chercher des liens anciens, dans la langue et les objets.",
+      "Emprunt : chercher des contacts à la bonne époque.",
+      "Invention séparée : montrer l’absence de contact et des conditions de vie semblables."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « Puisque certains savants ont méprisé l’Afrique, toute affirmation qui la glorifie est vraie. » Critique ce raisonnement.",
+     "corrige": [
+      "Thèse : le mépris passé rendrait vraie toute affirmation contraire.",
+      "Erreur : la fausseté d’un préjugé n’établit pas la vérité de son contraire exagéré.",
+      "Chaque affirmation demande ses preuves.",
+      "Concession : ce passé oblige à relire les travaux anciens avec vigilance et à donner leur place aux chercheurs africains."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « Connaître son passé rend-il libre ? »",
+     "corrige": [
+      "Celui à qui l’on répète que ses ancêtres n’ont rien fait peut finir par croire qu’il ne fera rien.",
+      "Connaître son passé, c’est en avoir un savoir fondé ; être libre, c’est pouvoir choisir et agir par soi-même.",
+      "Ce savoir peut délivrer du mépris. Mais il peut aussi enfermer dans la nostalgie ou l’orgueil.",
+      "La connaissance du passé libère-t-elle, et à quelles conditions ?",
+      "Nous verrons qu’elle rend confiance, puis qu’elle peut enfermer, enfin qu’elle libère si elle reste critique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe : « La science peut-elle combattre un préjugé ? »",
+     "corrige": [
+      "La science peut combattre un préjugé parce qu’elle demande des preuves contrôlables.",
+      "En effet, un préjugé affirme sans examiner, tandis qu’une recherche expose ses données et accepte la critique.",
+      "Par exemple, Diop oppose à l’idée d’une Afrique sans histoire des textes, des langues et des analyses de laboratoire.",
+      "Cette arme vaut aussi contre ses propres thèses : c’est pourquoi elles ont été discutées. Un préjugé peut pourtant survivre aux preuves, car il sert des intérêts."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « Faut-il réécrire l’histoire ? »",
+     "corrige": [
+      "I. Oui quand elle a été faussée par la domination : sources ignorées, peuples effacés.",
+      "II. Non si réécrire veut dire inventer pour flatter.",
+      "III. L’histoire se révise toujours quand de nouvelles preuves arrivent, selon des règles communes.",
+      "Conclusion : réviser n’est pas inventer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué pour l’exercice. « Toute preuve qui me donne raison est solide. Toute preuve contraire a été fabriquée par mes adversaires. » Montre ce qui ne va pas.",
+     "corrige": [
+      "Celui qui parle décide de la valeur des preuves d’après le résultat qu’il souhaite.",
+      "Aucune observation ne peut plus le corriger : la thèse échappe à toute épreuve.",
+      "Une preuve se juge sur sa source, sa méthode et son accord avec d’autres données.",
+      "Concession : une preuve peut avoir été truquée, mais il faut le montrer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Récris avec précision : « La science a tout prouvé sur l’Égypte. »",
+     "corrige": [
+      "La phrase ne dit ni quelle question ni quelles preuves.",
+      "Proposition : « L’Égypte ancienne est une civilisation d’Afrique ; la composition de sa population, selon les lieux et les époques, est encore étudiée. »"
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En copie, écris « Diop soutient » ou « selon Diop » pour ses thèses discutées. Garde « il est établi » pour ce qui fait largement accord."
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Antériorité",
+       "Fait de venir avant"
+      ],
+      [
+       "Civilisation",
+       "Institutions, savoirs et arts d’une société"
+      ],
+      [
+       "Objectivité",
+       "Juger selon des règles contrôlables"
+      ],
+      [
+       "Preuve",
+       "Ce qui oblige à admettre après examen"
+      ],
+      [
+       "Ethnocentrisme",
+       "Juger les autres à partir de soi"
+      ],
+      [
+       "Matrilinéaire",
+       "Qui se transmet par la mère"
+      ],
+      [
+       "Controverse",
+       "Débat argumenté et durable"
+      ],
+      [
+       "Interdisciplinaire",
+       "Qui associe plusieurs disciplines"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais situer Diop et son livre.",
+      "Je sais exposer sa thèse et ses arguments.",
+      "Je sais présenter les débats sans caricature.",
+      "Je distingue ce qui est admis, discuté ou inconnu.",
+      "Je sais relier ce livre aux questions d’objectivité et de conscience historique."
+     ]
+    }
+   ]
   }
  ],
  "quiz": [
@@ -4088,6 +6704,118 @@
    ]
   },
   {
+   "id": "TERM-TLL-philosophie--q-esthetique",
+   "chapitre": "TERM-TLL-philosophie-m2-esthetique",
+   "titre": "Quiz : esthétique",
+   "questions": [
+    {
+     "q": "De quoi s’occupe l’esthétique ?",
+     "choix": [
+      "Des lois de l’État",
+      "Du beau, de l’art et du jugement de goût",
+      "De la seule technique"
+     ],
+     "bonne": 1,
+     "explication": "L’esthétique réfléchit sur le beau, les œuvres et la valeur de nos jugements sur elles."
+    },
+    {
+     "q": "Que signifie mimèsis ?",
+     "choix": [
+      "Imitation",
+      "Inspiration",
+      "Plaisir",
+      "Jugement"
+     ],
+     "bonne": 0,
+     "explication": "Le terme grec désigne l’imitation, question centrale chez Platon et Aristote."
+    },
+    {
+     "q": "Pourquoi Platon se méfie-t-il du peintre ?",
+     "choix": [
+      "Il travaille trop lentement",
+      "Il refuse de copier",
+      "Il copie une apparence, loin de la vérité",
+      "Il fabrique des objets utiles"
+     ],
+     "bonne": 2,
+     "explication": "Le lit peint imite le lit fabriqué, qui lui-même imite l’idée du lit."
+    },
+    {
+     "q": "Selon Aristote, l’imitation :",
+     "choix": [
+      "est toujours trompeuse",
+      "est contraire à la nature",
+      "ne procure aucun plaisir",
+      "est naturelle et fait apprendre"
+     ],
+     "bonne": 3,
+     "explication": "Dans la Poétique, imiter est naturel et la vue des images procure du plaisir."
+    },
+    {
+     "q": "Pour Kant, le génie est :",
+     "choix": [
+      "un talent qui donne ses règles à l’art",
+      "l’application d’une recette",
+      "la copie fidèle d’un modèle"
+     ],
+     "bonne": 0,
+     "explication": "Le génie ne suit pas une règle apprise d’avance ; son œuvre devient un modèle."
+    },
+    {
+     "q": "Que reproche Nietzsche au culte du génie ?",
+     "choix": [
+      "De trop valoriser le travail",
+      "De cacher le travail derrière l’idée de miracle",
+      "De refuser toute beauté"
+     ],
+     "bonne": 1,
+     "explication": "Voir seulement l’œuvre achevée fait oublier les essais et les corrections."
+    },
+    {
+     "q": "Que veut dire « désintéressé » dans le jugement de beau ?",
+     "choix": [
+      "Sans aucune attention",
+      "Sans émotion",
+      "Sans attente de profit ou de consommation",
+      "Sans lien avec les autres"
+     ],
+     "bonne": 2,
+     "explication": "Le plaisir du beau ne vient pas du désir d’utiliser ou de posséder la chose."
+    },
+    {
+     "q": "Quelle doctrine refuse que l’art serve une cause ?",
+     "choix": [
+      "L’art engagé",
+      "La mimèsis",
+      "La catharsis",
+      "L’art pour l’art"
+     ],
+     "bonne": 3,
+     "explication": "Elle place la valeur de l’œuvre dans sa forme, sans service à rendre."
+    },
+    {
+     "q": "Chez Aristote, la catharsis est liée surtout :",
+     "choix": [
+      "à la tragédie",
+      "à l’agriculture",
+      "à la géométrie"
+     ],
+     "bonne": 0,
+     "explication": "En éprouvant pitié et crainte devant la tragédie, le spectateur en est comme purifié."
+    },
+    {
+     "q": "Quelle est l’objection de Bourdieu à l’idée d’un goût purement naturel ?",
+     "choix": [
+      "Le goût ne change jamais",
+      "Le goût s’apprend et dépend du milieu social",
+      "Le beau se prouve par le calcul"
+     ],
+     "bonne": 1,
+     "explication": "La fréquentation des œuvres, inégale selon les milieux, forme le goût."
+    }
+   ]
+  },
+  {
    "id": "TERM-TLL-philosophie--q-epistemologie",
    "chapitre": "TERM-TLL-philosophie-m2-epistemologie",
    "titre": "Quiz : épistémologie",
@@ -4305,6 +7033,340 @@
      ],
      "bonne": 0,
      "explication": "Une idée par paragraphe rend le raisonnement lisible."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--q-montesquieu",
+   "chapitre": "TERM-TLL-philosophie-m3-montesquieu-de-lesprit-des-lois",
+   "titre": "Quiz : Montesquieu, De l’esprit des lois",
+   "questions": [
+    {
+     "q": "En quelle année paraît De l’esprit des lois ?",
+     "choix": [
+      "1689",
+      "1748",
+      "1789"
+     ],
+     "bonne": 1,
+     "explication": "L’ouvrage paraît en 1748. 1789 est l’année de la Déclaration des droits de l’homme et du citoyen."
+    },
+    {
+     "q": "Que désigne surtout l’« esprit » des lois ?",
+     "choix": [
+      "Les rapports entre les lois et les conditions d’un peuple",
+      "L’intelligence des juges",
+      "Les lois religieuses seulement",
+      "La volonté du roi"
+     ],
+     "bonne": 0,
+     "explication": "Montesquieu étudie les liens entre les lois et le gouvernement, le climat, les mœurs, l’économie."
+    },
+    {
+     "q": "Quel est le principe de la monarchie ?",
+     "choix": [
+      "La vertu",
+      "La crainte",
+      "L’honneur",
+      "La richesse"
+     ],
+     "bonne": 2,
+     "explication": "L’honneur pousse chacun à tenir son rang, dans un pouvoir réglé par des lois."
+    },
+    {
+     "q": "Quel est le principe du despotisme ?",
+     "choix": [
+      "L’honneur",
+      "La vertu",
+      "L’égalité",
+      "La crainte"
+     ],
+     "bonne": 3,
+     "explication": "Le despote gouverne sans règle fixe et obtient l’obéissance par la peur."
+    },
+    {
+     "q": "La vertu dont parle Montesquieu pour la république est surtout :",
+     "choix": [
+      "l’amour de la patrie et des lois",
+      "la piété privée",
+      "la politesse"
+     ],
+     "bonne": 0,
+     "explication": "C’est une vertu politique : préférer le bien commun et aimer l’égalité."
+    },
+    {
+     "q": "Comment définit-il la liberté politique ?",
+     "choix": [
+      "Faire tout ce qu’on veut",
+      "Faire tout ce que les lois permettent",
+      "N’obéir à personne"
+     ],
+     "bonne": 1,
+     "explication": "Sinon chacun pourrait violer les lois et personne ne serait en sûreté."
+    },
+    {
+     "q": "Quelle puissance juge les différends ?",
+     "choix": [
+      "La législative",
+      "L’exécutive",
+      "La judiciaire",
+      "Aucune des trois"
+     ],
+     "bonne": 2,
+     "explication": "Le jugement des crimes et des litiges relève de la puissance de juger."
+    },
+    {
+     "q": "Le passage du livre XV sur l’esclavage des Africains est :",
+     "choix": [
+      "une défense sincère",
+      "une loi en vigueur",
+      "un récit de voyage",
+      "une ironie qui ridiculise les arguments esclavagistes"
+     ],
+     "bonne": 3,
+     "explication": "Montesquieu feint d’approuver pour montrer l’absurdité des raisons avancées."
+    },
+    {
+     "q": "Que dire de la théorie des climats ?",
+     "choix": [
+      "Elle repose sur une science dépassée et des préjugés",
+      "Elle est démontrée aujourd’hui",
+      "Elle dit que les lois ne comptent pas"
+     ],
+     "bonne": 0,
+     "explication": "La question des conditions matérielles reste intéressante, mais ses affirmations sur les caractères ne sont pas exactes."
+    },
+    {
+     "q": "Que signifie l’idée que le pouvoir doit arrêter le pouvoir ?",
+     "choix": [
+      "Le pouvoir doit disparaître",
+      "Des organes distincts se limitent mutuellement",
+      "Un seul chef surveille les autres"
+     ],
+     "bonne": 1,
+     "explication": "La liberté vient d’une organisation où aucun organe ne peut tout faire seul."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--q-fanon",
+   "chapitre": "TERM-TLL-philosophie-m3-frantz-fanon-les-damnes-de-la-terre",
+   "titre": "Quiz : Fanon, Les Damnés de la terre",
+   "questions": [
+    {
+     "q": "Où est né Frantz Fanon ?",
+     "choix": [
+      "En Martinique",
+      "En Algérie",
+      "Au Ghana",
+      "Au Sénégal"
+     ],
+     "bonne": 0,
+     "explication": "Il est né à Fort-de-France. L’Algérie est le pays où il s’est engagé."
+    },
+    {
+     "q": "Quel était son métier ?",
+     "choix": [
+      "Avocat",
+      "Psychiatre",
+      "Ingénieur",
+      "Officier de carrière"
+     ],
+     "bonne": 1,
+     "explication": "Il a été médecin-chef à l’hôpital psychiatrique de Blida."
+    },
+    {
+     "q": "Qui a préfacé Les Damnés de la terre ?",
+     "choix": [
+      "Aimé Césaire",
+      "Senghor",
+      "Jean-Paul Sartre",
+      "Hannah Arendt"
+     ],
+     "bonne": 2,
+     "explication": "La préface est de Sartre. Arendt a au contraire critiqué la glorification de la violence."
+    },
+    {
+     "q": "Que désigne le « monde coupé en deux » ?",
+     "choix": [
+      "Le Nord et le Sud de la Terre",
+      "Les villes et la mer",
+      "Deux partis politiques",
+      "La séparation entre colons et colonisés"
+     ],
+     "bonne": 3,
+     "explication": "Quartiers, richesses et droits y sont séparés par la force."
+    },
+    {
+     "q": "L’aliénation, c’est :",
+     "choix": [
+      "juger sa valeur avec le regard du dominant",
+      "voyager à l’étranger",
+      "refuser toute école"
+     ],
+     "bonne": 0,
+     "explication": "La personne devient étrangère à elle-même."
+    },
+    {
+     "q": "Chez Fanon, la violence du colonisé est présentée comme :",
+     "choix": [
+      "un jeu",
+      "une réponse à la violence coloniale",
+      "une nature propre à certains peuples"
+     ],
+     "bonne": 1,
+     "explication": "Il refuse justement l’idée d’une violence naturelle : elle vient d’une situation."
+    },
+    {
+     "q": "Que reproche Fanon à la bourgeoisie nationale ?",
+     "choix": [
+      "De trop former le peuple",
+      "De refuser le pouvoir",
+      "De remplacer le colon sans changer le système",
+      "De donner la priorité aux campagnes"
+     ],
+     "bonne": 2,
+     "explication": "Elle prend les places et les avantages, sans transformer l’économie."
+    },
+    {
+     "q": "Que dit Arendt à propos de la violence et du pouvoir ?",
+     "choix": [
+      "La violence crée toujours le pouvoir",
+      "Ce sont deux mots identiques",
+      "La violence ne crée pas le pouvoir né de l’action commune"
+     ],
+     "bonne": 2,
+     "explication": "Pour elle, le pouvoir vient de personnes qui agissent ensemble."
+    },
+    {
+     "q": "Sur la culture nationale, Fanon soutient qu’elle :",
+     "choix": [
+      "doit vivre dans les luttes et besoins présents",
+      "doit seulement répéter le passé",
+      "n’existe pas"
+     ],
+     "bonne": 0,
+     "explication": "La fierté du passé compte, mais elle ne suffit pas."
+    },
+    {
+     "q": "Expliquer une violence, est-ce la justifier ?",
+     "choix": [
+      "Oui, toujours",
+      "Non, comprendre les causes n’est pas approuver",
+      "Oui, si elle est ancienne"
+     ],
+     "bonne": 1,
+     "explication": "Expliquer porte sur les causes, justifier porte sur la valeur morale."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TLL-philosophie--q-cheikh-anta-diop",
+   "chapitre": "TERM-TLL-philosophie-m3-cheikh-anta-diop-anteriorite-des-civilisations-n",
+   "titre": "Quiz : Cheikh Anta Diop et l’antériorité des civilisations",
+   "questions": [
+    {
+     "q": "De quel pays vient Cheikh Anta Diop ?",
+     "choix": [
+      "Du Mali",
+      "Du Sénégal",
+      "Du Congo",
+      "De l’Égypte"
+     ],
+     "bonne": 1,
+     "explication": "C’est un savant sénégalais ; l’université de Dakar porte son nom."
+    },
+    {
+     "q": "En quelle année paraît Antériorité des civilisations nègres ?",
+     "choix": [
+      "1954",
+      "1967",
+      "1986"
+     ],
+     "bonne": 1,
+     "explication": "1954 est l’année de Nations nègres et culture, 1986 celle de sa mort."
+    },
+    {
+     "q": "Quelle est une thèse centrale de Diop ?",
+     "choix": [
+      "L’Afrique n’a pas d’histoire",
+      "La Grèce a créé l’Égypte",
+      "L’Égypte ancienne était une civilisation négro-africaine",
+      "Les langues ne prouvent jamais rien"
+     ],
+     "bonne": 2,
+     "explication": "Il rattache l’Égypte ancienne au monde africain noir."
+    },
+    {
+     "q": "Quelle affirmation est largement admise aujourd’hui ?",
+     "choix": [
+      "Toute la science grecque vient d’Égypte",
+      "Le wolof descend de l’égyptien ancien",
+      "Les races humaines sont séparées",
+      "L’être humain moderne est apparu en Afrique"
+     ],
+     "bonne": 3,
+     "explication": "Les fossiles et la génétique soutiennent cette origine africaine."
+    },
+    {
+     "q": "Que sert à faire le carbone 14 ?",
+     "choix": [
+      "Dater des restes d’êtres vivants",
+      "Traduire un texte",
+      "Mesurer la distance d’une ville"
+     ],
+     "bonne": 0,
+     "explication": "La méthode estime l’âge du bois, de l’os et d’autres restes."
+    },
+    {
+     "q": "Que s’est-il passé au Caire en 1974 ?",
+     "choix": [
+      "Un traité de paix africain",
+      "Un colloque de l’UNESCO sur le peuplement de l’Égypte",
+      "La création de l’université de Dakar"
+     ],
+     "bonne": 1,
+     "explication": "Diop et Obenga y ont débattu avec d’autres spécialistes."
+    },
+    {
+     "q": "Pourquoi quelques mots ressemblants ne suffisent-ils pas à prouver une parenté entre langues ?",
+     "choix": [
+      "Les mots ne comptent jamais",
+      "Les langues ne changent pas",
+      "Le hasard ou l’emprunt peuvent l’expliquer"
+     ],
+     "bonne": 2,
+     "explication": "Il faut des correspondances régulières et nombreuses."
+    },
+    {
+     "q": "Être objectif, c’est :",
+     "choix": [
+      "juger selon des faits et des règles contrôlables",
+      "ne choisir aucun sujet",
+      "suivre l’opinion de la majorité"
+     ],
+     "bonne": 0,
+     "explication": "D’autres doivent pouvoir vérifier le raisonnement."
+    },
+    {
+     "q": "Quel raisonnement est faux ?",
+     "choix": [
+      "Il faut examiner les preuves",
+      "L’auteur a une bonne intention, donc il a raison",
+      "Une ressemblance peut avoir plusieurs causes"
+     ],
+     "bonne": 1,
+     "explication": "L’intention ne prouve rien sur la vérité d’une affirmation."
+    },
+    {
+     "q": "Que désigne l’ethnocentrisme ?",
+     "choix": [
+      "L’étude des langues",
+      "La datation des objets",
+      "Juger les autres peuples à partir du sien pris pour modèle"
+     ],
+     "bonne": 2,
+     "explication": "Diop combat une forme d’ethnocentrisme européen ; la vigilance vaut pour tous."
     }
    ]
   }

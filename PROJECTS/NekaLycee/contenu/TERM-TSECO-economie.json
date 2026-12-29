@@ -2,160 +2,4058 @@
  "matiere": "TERM-TSECO-economie",
  "fiches": [
   {
-   "id": "TERM-TSECO-economie--f-offre-demande",
-   "titre": "Offre, demande et prix d’équilibre",
+   "id": "TERM-TSECO-economie--f-circuit-pib-1",
+   "groupe": "Le circuit économique et le PIB",
+   "titre": "Leçon 1 : agents, flux et circuit",
    "redige_le": "2026-12-29",
    "blocs": [
     {
      "t": "p",
-     "texte": "Un marché met en relation des acheteurs, qui demandent un bien, et des vendeurs, qui l’offrent."
+     "texte": "Le matin, Awa, personnage imaginaire, achète du pain chez le boulanger. Le boulanger paie son aide. L’aide achète du riz au marché. La marchande de riz paie une taxe à la mairie. La mairie paie un instituteur. La même monnaie passe de main en main. L’économie étudie ces mouvements pour comprendre qui produit, qui gagne et qui dépense."
     },
     {
      "t": "titre",
-     "texte": "La demande"
+     "texte": "Les agents économiques"
+    },
+    {
+     "t": "definition",
+     "texte": "Un agent économique est une personne ou une organisation qui prend des décisions : produire, consommer, épargner, prêter."
+    },
+    {
+     "t": "definition",
+     "texte": "La production est l’activité qui crée des biens et des services. Un bien est un objet que l’on peut toucher, comme un sac de ciment. Un service est une activité rendue, comme un transport en moto-taxi."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Agent",
+      "Fonction principale",
+      "Ce qu’il reçoit"
+     ],
+     "lignes": [
+      [
+       "Ménages",
+       "Consommer, épargner",
+       "Salaires, gains"
+      ],
+      [
+       "Entreprises",
+       "Produire pour vendre",
+       "Recettes"
+      ],
+      [
+       "État",
+       "Services publics",
+       "Impôts et taxes"
+      ],
+      [
+       "Banques",
+       "Financer",
+       "Intérêts et frais"
+      ],
+      [
+       "Reste du monde",
+       "Échanger",
+       "Paiement des importations"
+      ]
+     ]
     },
     {
      "t": "p",
-     "texte": "Quand le prix d’un bien augmente, la quantité demandée diminue en général, les autres conditions restant les mêmes."
+     "texte": "Un ménage est l’ensemble des personnes qui partagent un logement et un budget. Le reste du monde regroupe tous les agents situés hors du pays."
     },
     {
      "t": "titre",
-     "texte": "L’offre"
+     "texte": "Flux réels et flux monétaires"
+    },
+    {
+     "t": "definition",
+     "texte": "Un flux est un mouvement entre deux agents pendant une période. Un flux réel porte sur un bien, un service ou du travail. Un flux monétaire est un paiement en argent."
     },
     {
      "t": "p",
-     "texte": "Quand le prix augmente, les vendeurs sont en général prêts à proposer une quantité plus grande."
+     "texte": "Chaque échange marchand a deux faces. Le ménage fournit du travail : flux réel. L’entreprise verse un salaire : flux monétaire, en sens inverse. L’entreprise vend du savon : flux réel. Le ménage paie : flux monétaire."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "De qui à qui",
+      "Flux réel",
+      "Flux monétaire"
+     ],
+     "lignes": [
+      [
+       "Ménages et entreprises",
+       "Travail",
+       "Salaires"
+      ],
+      [
+       "Entreprises et ménages",
+       "Biens",
+       "Consommation"
+      ],
+      [
+       "Ménages et banques",
+       "Aucun bien",
+       "Épargne"
+      ],
+      [
+       "Ménages et État",
+       "Services publics",
+       "Impôts"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un flux n’est pas un stock. Le salaire du mois est un flux. L’argent qui reste dans la caisse le 31 au soir est un stock, c’est-à-dire une quantité mesurée à un instant."
     },
     {
      "t": "titre",
-     "texte": "L’équilibre"
+     "texte": "Le circuit simplifié"
     },
     {
      "t": "p",
-     "texte": "Le prix d’équilibre est celui pour lequel la quantité offerte est égale à la quantité demandée."
+     "texte": "Imaginons d’abord seulement des ménages et des entreprises. Les entreprises versent aux ménages des revenus égaux à la valeur produite. Les ménages les dépensent entièrement. La production, les revenus et la dépense ont alors la même valeur."
     },
     {
      "t": "liste",
      "items": [
-      "Prix au-dessus de l’équilibre : les vendeurs offrent plus que ce qui est demandé. Il y a surproduction et le prix tend à baisser.",
-      "Prix au-dessous de l’équilibre : la demande dépasse l’offre. Il y a pénurie et le prix tend à monter."
+      "Production : les entreprises créent des biens pour 1 000.",
+      "Revenus : elles distribuent 1 000 sous forme de salaires et de profits.",
+      "Dépense : les ménages achètent pour 1 000."
      ]
     },
     {
-     "t": "retenir",
-     "texte": "Un changement de prix fait glisser le long de la courbe. Un changement d’une autre condition, par exemple une mauvaise récolte, déplace la courbe entière."
+     "t": "p",
+     "texte": "Le profit est ce qui reste à l’entreprise après avoir payé ses coûts. Il revient aux propriétaires ou reste dans l’entreprise pour investir."
+    },
+    {
+     "t": "titre",
+     "texte": "Fuites et injections"
+    },
+    {
+     "t": "p",
+     "texte": "En réalité, tout le revenu n’est pas dépensé en biens du pays. Une partie sort du circuit : ce sont les fuites. D’autres dépenses y entrent : ce sont les injections."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fuites",
+      "Injections"
+     ],
+     "lignes": [
+      [
+       "Épargne",
+       "Investissement"
+      ],
+      [
+       "Impôts",
+       "Dépenses publiques"
+      ],
+      [
+       "Importations",
+       "Exportations"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "L’épargne est la partie du revenu qui n’est pas consommée. L’investissement est l’achat de biens qui serviront à produire, comme une machine ou un hangar."
+    },
+    {
+     "t": "definition",
+     "texte": "Les importations sont les achats à l’étranger. Les exportations sont les ventes à l’étranger."
+    },
+    {
+     "t": "p",
+     "texte": "Si les injections dépassent les fuites, l’activité tend à augmenter. Si les fuites dépassent les injections, elle tend à ralentir."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives, en milliards de F. Épargne 30, impôts 25, importations 20. Investissement 35, dépenses publiques 30, exportations 18. Que peut-on attendre ?",
+     "corrige": [
+      "Fuites : 30 + 25 + 20 = 75.",
+      "Injections : 35 + 30 + 18 = 83.",
+      "Les injections dépassent les fuites de 8 : l’activité tend à augmenter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le rôle des banques et de l’État"
+    },
+    {
+     "t": "p",
+     "texte": "L’épargne n’est pas forcément perdue pour l’économie. Une banque reçoit des dépôts et prête à des entreprises. L’argent non consommé peut alors financer un investissement et revenir dans le circuit. On parle de financement indirect, car la banque se place entre l’épargnant et l’emprunteur."
+    },
+    {
+     "t": "p",
+     "texte": "Si l’épargne reste cachée dans une maison, elle ne finance personne pendant ce temps."
+    },
+    {
+     "t": "p",
+     "texte": "L’État prélève des impôts sur les ménages et les entreprises. Il paie des fonctionnaires, construit des routes et des écoles, et verse des aides. Il redistribue donc une partie des revenus. Quand ses dépenses dépassent ses recettes, il y a un déficit public, qu’il couvre par des emprunts."
+    },
+    {
+     "t": "definition",
+     "texte": "La redistribution est le transfert d’une partie des revenus d’un groupe vers d’autres, par les impôts, les aides et les services publics."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Suis 1 000 F : un fonctionnaire les reçoit comme salaire, achète du savon, et la savonnerie paie un impôt de 100 F sur cette vente.",
+     "corrige": [
+      "État vers ménage : salaire de 1 000 F, contre un travail.",
+      "Ménage vers entreprise : 1 000 F contre du savon.",
+      "Entreprise vers État : 100 F d’impôt. Il reste 900 F à l’entreprise pour ses achats, ses salariés et son profit."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Dessiner un circuit sur ta copie",
+     "etapes": [
+      "Place un cadre par agent.",
+      "Trace les flux monétaires avec un trait plein et les flux réels en pointillés.",
+      "Écris sur chaque flèche le nom du flux.",
+      "Vérifie que chaque paiement a une contrepartie, ou indique que c’est un transfert."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un transfert est un paiement sans contrepartie directe, comme une aide versée à une famille."
     },
     {
      "t": "exercice",
-     "enonce": "Sur un marché, la demande est $D(p) = 120 - 2p$ et l’offre $O(p) = 4p$, où $p$ est le prix en centaines de francs. Trouve l’équilibre.",
-     "corrige": "$120 - 2p = 4p$ donne $p = 20$, soit 2 000 F. La quantité échangée est $4 \\times 20 = 80$."
+     "niveau": 1,
+     "enonce": "Un ménage paie 5 000 F à un tailleur pour une chemise. Décris les deux flux.",
+     "corrige": [
+      "Flux réel : la chemise, ou le service du tailleur, va du tailleur au ménage.",
+      "Flux monétaire : 5 000 F vont du ménage au tailleur."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Une sécheresse réduit la récolte de mil. Que devient en général le prix du mil, si la demande ne change pas ?",
-     "corrige": "L’offre diminue à chaque prix : sa courbe se déplace vers la gauche. Le nouvel équilibre se fait à un prix plus élevé et pour une quantité plus faible."
+     "niveau": 2,
+     "enonce": "Données fictives. Un ménage gagne 120 000 F dans le mois, paie 10 000 F d’impôts et consomme 95 000 F. Calcule son épargne.",
+     "corrige": [
+      "Revenu après impôts : 120 000 - 10 000 = 110 000 F.",
+      "Épargne : 110 000 - 95 000 = 15 000 F."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-economie--f-pib",
-   "titre": "Le PIB et la croissance",
+   "id": "TERM-TSECO-economie--f-circuit-pib-2",
+   "groupe": "Le circuit économique et le PIB",
+   "titre": "Leçon 2 : mesurer le PIB",
    "redige_le": "2026-12-29",
    "blocs": [
     {
      "t": "p",
-     "texte": "Le produit intérieur brut (PIB) mesure la valeur des biens et des services produits dans un pays pendant une période, en général une année."
+     "texte": "Un pays produit du coton, des repas, des soins, des cours, des logements. Comment additionner des choses si différentes ? On utilise leur valeur en argent."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce que le PIB ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Le produit intérieur brut, ou PIB, est la valeur totale de la production de biens et services finals réalisée sur le territoire d’un pays pendant une période, souvent une année."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Produit : on mesure une production.",
+      "Intérieur : sur le territoire, que le producteur soit du pays ou étranger.",
+      "Brut : on ne retire pas l’usure des machines."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un produit final est destiné à être utilisé tel quel par un consommateur ou comme investissement. Un produit intermédiaire est transformé ou détruit dans la production, comme la farine du boulanger."
     },
     {
      "t": "titre",
      "texte": "La valeur ajoutée"
     },
     {
-     "t": "p",
-     "texte": "On n’additionne pas toutes les ventes, sinon on compterait plusieurs fois la même production. On additionne les valeurs ajoutées."
+     "t": "definition",
+     "texte": "La valeur ajoutée d’une entreprise est la valeur de sa production moins la valeur des consommations intermédiaires."
     },
     {
      "t": "formule",
-     "texte": "\\text{Valeur ajoutée} = \\text{Production} - \\text{Consommations intermédiaires}"
+     "texte": "VA = \\text{production} - \\text{consommations intermédiaires}"
+    },
+    {
+     "t": "p",
+     "texte": "Exemple de filière, données fictives. Un cultivateur vend du blé 200 F. Une meunière en fait de la farine vendue 320 F. Un boulanger en fait du pain vendu 500 F."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Producteur",
+      "Calcul",
+      "Valeur ajoutée"
+     ],
+     "lignes": [
+      [
+       "Cultivateur",
+       "200 - 0",
+       "200 F"
+      ],
+      [
+       "Meunière",
+       "320 - 200",
+       "120 F"
+      ],
+      [
+       "Boulanger",
+       "500 - 320",
+       "180 F"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La somme des valeurs ajoutées vaut 200 + 120 + 180 = 500 F, exactement le prix du pain. Additionner les ventes, 200 + 320 + 500 = 1 020 F, compterait le blé trois fois."
+    },
+    {
+     "t": "attention",
+     "texte": "On n’additionne jamais les chiffres d’affaires pour obtenir le PIB. Le chiffre d’affaires est le montant total des ventes. Il contient les achats faits à d’autres entreprises."
     },
     {
      "t": "titre",
-     "texte": "Le taux de croissance"
+     "texte": "Les trois approches"
+    },
+    {
+     "t": "p",
+     "texte": "Le même PIB peut être lu de trois façons."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Approche",
+      "On additionne"
+     ],
+     "lignes": [
+      [
+       "Production",
+       "Les valeurs ajoutées, plus les taxes sur les produits, moins les subventions"
+      ],
+      [
+       "Revenus",
+       "Salaires, profits, taxes nettes sur la production et les importations"
+      ],
+      [
+       "Dépenses",
+       "Consommation, investissement, exportations moins importations"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une subvention est une aide versée par l’État à un producteur ou pour un produit."
     },
     {
      "t": "formule",
-     "texte": "\\text{Taux de croissance} = \\frac{\\text{PIB}_2 - \\text{PIB}_1}{\\text{PIB}_1} \\times 100"
+     "texte": "PIB = C + I + G + X - M"
+    },
+    {
+     "t": "p",
+     "texte": "Dans cette formule, C est la consommation des ménages, I l’investissement, avec la variation des stocks, G la dépense de consommation publique, X les exportations et M les importations. On retire M parce que C, I et G contiennent des produits fabriqués ailleurs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives, en milliards de F : C = 600, I = 150, G = 180, X = 120, M = 200. Calcule le PIB.",
+     "corrige": [
+      "Solde extérieur : X - M = 120 - 200 = -80.",
+      "PIB = 600 + 150 + 180 - 80 = 850 milliards de F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "PIB par habitant"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{PIB par habitant} = \\dfrac{\\text{PIB}}{\\text{population}}"
+    },
+    {
+     "t": "p",
+     "texte": "Il permet de comparer des pays de tailles différentes. C’est une moyenne : il ne dit pas comment la richesse est partagée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un pays a un PIB de 8 000 milliards de F et 20 millions d’habitants.",
+     "corrige": [
+      "8 000 milliards divisés par 20 millions donnent 400 000 F par habitant et par an."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer un PIB sans se tromper",
+     "etapes": [
+      "Lis quelle approche les données permettent.",
+      "Avec des entreprises : calcule chaque valeur ajoutée puis additionne.",
+      "Avec des dépenses : ajoute C, I, G, X et soustrais M.",
+      "Vérifie l’unité et la période."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consommations intermédiaires ou investissement ?"
+    },
+    {
+     "t": "p",
+     "texte": "Les deux sont des achats d’entreprise, mais ils ne jouent pas le même rôle. Une consommation intermédiaire disparaît dans la production de la période : farine, carburant, électricité. Un bien d’investissement sert pendant plusieurs années : four, camion, ordinateur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Achat d’une boulangerie",
+      "Catégorie"
+     ],
+     "lignes": [
+      [
+       "Farine du mois",
+       "Intermédiaire"
+      ],
+      [
+       "Four neuf",
+       "Investissement"
+      ],
+      [
+       "Électricité",
+       "Intermédiaire"
+      ],
+      [
+       "Pétrin",
+       "Investissement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les machines s’usent. La perte de valeur due à cette usure s’appelle la consommation de capital fixe. Si on la retire du produit intérieur brut, on obtient le produit intérieur net."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une ferme produit pour 2 000 000 F. Elle achète des semences pour 300 000 F, de l’engrais pour 250 000 F et un motoculteur pour 900 000 F. Quelle est sa valeur ajoutée de l’année ?",
+     "corrige": [
+      "Semences et engrais sont des consommations intermédiaires : 550 000 F.",
+      "Le motoculteur est un investissement : on ne le soustrait pas.",
+      "VA = 2 000 000 - 550 000 = 1 450 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Que devient la valeur ajoutée ?"
+    },
+    {
+     "t": "p",
+     "texte": "La valeur ajoutée sert à rémunérer ceux qui ont participé à la production : salaires et cotisations pour les travailleurs, impôts liés à la production pour l’État, et le reste pour l’entreprise, qui paie ses intérêts, ses propriétaires et ses futurs investissements."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une menuisière achète du bois 30 000 F et vend une table 75 000 F. Quelle est sa valeur ajoutée ?",
+     "corrige": [
+      "La consommation intermédiaire est le bois : 30 000 F.",
+      "VA = 75 000 - 30 000 = 45 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives, en milliards. C = 500, I = 100, G = 120, X = 90, PIB = 750. Trouve M.",
+     "corrige": [
+      "750 = 500 + 100 + 120 + 90 - M.",
+      "750 = 810 - M, donc M = 60 milliards."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-circuit-pib-3",
+   "groupe": "Le circuit économique et le PIB",
+   "titre": "Leçon 3 : volume, croissance et limites du PIB",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "On annonce qu’un PIB est passé de 1 000 à 1 100. Le pays produit-il 10 % de plus ? Pas forcément : les prix ont peut-être monté."
+    },
+    {
+     "t": "titre",
+     "texte": "PIB nominal et PIB réel"
+    },
+    {
+     "t": "definition",
+     "texte": "Le PIB nominal, ou en valeur, est calculé avec les prix de l’année étudiée. Le PIB réel, ou en volume, est calculé avec les prix d’une année de référence, pour retirer l’effet des prix."
+    },
+    {
+     "t": "p",
+     "texte": "Exemple fictif avec un seul produit. Année 1 : 100 sacs à 10 000 F, soit 1 000 000 F. Année 2 : 105 sacs à 11 000 F, soit 1 155 000 F. En valeur, la hausse est de 15,5 %. Aux prix de l’année 1, l’année 2 vaut 105 fois 10 000, soit 1 050 000 F : la hausse réelle est de 5 %."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{PIB réel} = \\dfrac{\\text{PIB nominal}}{\\text{indice des prix}} \\times 100"
+    },
+    {
+     "t": "definition",
+     "texte": "Un indice des prix compare les prix d’une période à ceux d’une année de base qui vaut 100."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Taux de croissance} = \\dfrac{V_2 - V_1}{V_1} \\times 100"
+    },
+    {
+     "t": "p",
+     "texte": "La croissance économique se mesure avec le PIB réel."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. PIB nominal 2 200, indice des prix 110. Année précédente : PIB réel 1 900. Calcule le PIB réel et la croissance.",
+     "corrige": [
+      "PIB réel : $\\dfrac{2\\,200}{110} \\times 100 = 2\\,000$.",
+      "Croissance : $\\dfrac{2\\,000 - 1\\,900}{1\\,900} \\times 100 \\approx 5{,}3$ %."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un taux de croissance se calcule en divisant par la valeur de départ, pas par la valeur d’arrivée."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que le PIB ne voit pas"
     },
     {
      "t": "liste",
      "items": [
-      "PIB nominal : calculé aux prix de l’année.",
-      "PIB réel : corrigé de la hausse des prix. C’est lui qui sert à mesurer la croissance."
+      "Le travail domestique non payé : cuisine, eau, soins aux enfants.",
+      "Une partie de l’économie informelle, c’est-à-dire les activités peu ou pas déclarées, difficiles à mesurer même quand on les estime.",
+      "La répartition entre riches et pauvres.",
+      "Les dégâts sur la nature : couper une forêt peut faire monter le PIB.",
+      "La qualité de la vie, la sécurité, le temps libre."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le PIB reste utile pour comparer des productions et suivre l’activité. Il faut le compléter par d’autres indicateurs, comme ceux de la santé et de l’éducation."
+    },
+    {
+     "t": "titre",
+     "texte": "Économie formelle et informelle"
+    },
+    {
+     "t": "p",
+     "texte": "Une activité formelle est enregistrée, tient des comptes et paie ses impôts selon les règles. Une activité informelle échappe en partie à cet enregistrement : petit commerce de rue, atelier non déclaré, travaux à la journée. Elle fait vivre beaucoup de familles. Elle pose deux problèmes au calcul : on la connaît mal, et les statisticiens doivent l’estimer à partir d’enquêtes."
+    },
+    {
+     "t": "p",
+     "texte": "L’autoconsommation est aussi à part. C’est ce qu’un producteur consomme de sa propre production, comme le mil gardé par la famille qui le cultive. Les comptables nationaux cherchent en principe à l’évaluer, mais l’estimation reste incertaine."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une famille récolte dix sacs de mil, en vend quatre à 15 000 F et garde six. Quelle valeur donner à la récolte ?",
+     "corrige": [
+      "Si on compte la récolte entière au prix de vente : 10 fois 15 000 = 150 000 F.",
+      "Les ventes ne représentent que 60 000 F. Les 90 000 F gardés sont de l’autoconsommation, qu’il faut estimer pour ne pas sous-évaluer la production."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Étude de document"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Année (document fabriqué)",
+      "PIB en valeur",
+      "Indice des prix"
+     ],
+     "lignes": [
+      [
+       "1",
+       "5 000",
+       "100"
+      ],
+      [
+       "2",
+       "5 500",
+       "104"
+      ],
+      [
+       "3",
+       "5 800",
+       "112"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Lecture guidée. Les valeurs sont en milliards de F. Pour l’année 2, le PIB réel vaut 5 500 divisé par 104, puis multiplié par 100, soit environ 5 288. La croissance réelle est d’environ 5,8 %. Pour l’année 3, le PIB réel vaut environ 5 179 : la production recule d’environ 2,1 % alors que le PIB en valeur monte."
+    },
+    {
+     "t": "retenir",
+     "texte": "Une hausse du PIB en valeur peut cacher une baisse de la production."
+    },
+    {
+     "t": "titre",
+     "texte": "Dans une union monétaire"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali fait partie de l’Union économique et monétaire ouest-africaine, l’UEMOA, avec le Bénin, le Burkina, la Côte d’Ivoire, la Guinée-Bissau, le Niger, le Sénégal et le Togo. Ces pays emploient le franc CFA. Pour les comparer, on regarde souvent leur PIB, leur croissance et leur PIB par habitant."
+    },
+    {
+     "t": "titre",
+     "texte": "Plan de composition"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : Le PIB mesure-t-il le bien-être ? Introduction rédigée : chaque année, on annonce la croissance comme une bonne nouvelle. Le PIB est la valeur de la production finale d’un territoire, alors que le bien-être est la qualité de vie des personnes. Produire plus permet-il de vivre mieux ? Nous verrons ce que le PIB apporte, puis ce qu’il ignore, enfin comment le compléter."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "I. Plus de production peut financer revenus, écoles et soins.",
+      "II. Mais il ignore la répartition, le travail non payé et la nature.",
+      "III. On ajoute des indicateurs sociaux et environnementaux."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle. Le PIB par habitant peut monter sans que la plupart des gens vivent mieux. En effet, c’est une moyenne. Dans un village imaginaire de dix personnes, si une seule gagne beaucoup plus et les neuf autres rien de plus, la moyenne augmente. Il faut donc regarder aussi la répartition des revenus."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Le PIB réel passe de 800 à 840 milliards. Calcule le taux de croissance.",
+     "corrige": [
+      "$\\dfrac{840 - 800}{800} \\times 100 = 5$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. PIB nominal 1 260, indice des prix 105. Calcule le PIB réel.",
+     "corrige": [
+      "$\\dfrac{1\\,260}{105} \\times 100 = 1\\,200$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-circuit-pib-4",
+   "groupe": "Le circuit économique et le PIB",
+   "titre": "Exercices corrigés : circuit et PIB",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Toutes les données de ces exercices sont fictives. Fais les calculs avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe : salaire, sac de riz livré, impôt, heures de travail. Flux réel ou monétaire ?",
+     "corrige": [
+      "Flux monétaires : le salaire et l’impôt.",
+      "Flux réels : le sac de riz et les heures de travail."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une entreprise produit pour 900 000 F et consomme 350 000 F de produits intermédiaires. Calcule sa valeur ajoutée.",
+     "corrige": [
+      "VA = 900 000 - 350 000 = 550 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Indique si chaque achat compte comme investissement : une machine à coudre pour un atelier, un repas pour un ménage.",
+     "corrige": [
+      "La machine sert à produire : c’est un investissement.",
+      "Le repas est une consommation."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une filière : du coton vendu 400, du fil vendu 650, un tissu vendu 1 000. Calcule le PIB créé et vérifie.",
+     "corrige": [
+      "Valeurs ajoutées : 400 pour le coton, 250 pour le fil, 350 pour le tissu.",
+      "Total : 400 + 250 + 350 = 1 000, égal au prix du produit final."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "C = 700, I = 200, G = 150, X = 250, M = 300. Calcule le PIB et le solde extérieur.",
+     "corrige": [
+      "Solde : 250 - 300 = -50, c’est un déficit extérieur.",
+      "PIB = 700 + 200 + 150 - 50 = 1 000."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "PIB de 3 000 milliards de F, population 12 millions. Calcule le PIB par habitant. L’année suivante, le PIB croît de 4 % et la population de 4 % : que devient la moyenne ?",
+     "corrige": [
+      "$\\dfrac{3\\,000 \\text{ milliards}}{12 \\text{ millions}} = 250\\,000$ F.",
+      "Les deux grandeurs sont multipliées par 1,04 : leur quotient ne change pas, il reste 250 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Année 1 : PIB nominal 4 000, indice 100. Année 2 : PIB nominal 4 620, indice 110. Calcule la croissance en valeur, le PIB réel et la croissance réelle. Conclus.",
+     "corrige": [
+      "En valeur : $\\dfrac{4\\,620 - 4\\,000}{4\\,000} \\times 100 = 15{,}5$ %.",
+      "PIB réel de l’année 2 : $\\dfrac{4\\,620}{110} \\times 100 = 4\\,200$.",
+      "Croissance réelle : $\\dfrac{4\\,200 - 4\\,000}{4\\,000} \\times 100 = 5$ %.",
+      "Une grande partie de la hausse en valeur vient des prix."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un document fabriqué pour l’exercice. « Cette année, les récoltes ont augmenté, les routes aussi. Le PIB réel a crû de 6 % et la population de 3 %. » Que peut-on dire du niveau de vie moyen ? Quelles questions restent ?",
+     "corrige": [
+      "Le PIB réel par habitant est multiplié par $\\dfrac{1{,}06}{1{,}03} \\approx 1{,}029$.",
+      "Il augmente d’environ 2,9 %.",
+      "On ignore la répartition, l’état de la nature et l’accès aux écoles et aux soins."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Fuites : épargne 40, impôts 60, importations 80. Injections : dépenses publiques 70, exportations 60. Quel investissement rendrait les injections égales aux fuites ? Explique le sens.",
+     "corrige": [
+      "Fuites : 40 + 60 + 80 = 180.",
+      "Injections sans investissement : 70 + 60 = 130.",
+      "Il faut un investissement de 50.",
+      "Alors ce qui sort du circuit est compensé par ce qui y entre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Pourquoi la vente d’une moto d’occasion entre deux particuliers n’augmente-t-elle pas le PIB, alors que sa réparation payée chez un mécanicien l’augmente ?",
+     "corrige": [
+      "La moto a été comptée lors de sa production : la revente déplace un bien existant.",
+      "La réparation est un service produit cette année : sa valeur ajoutée compte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan de composition : « Comment circule la richesse dans une économie ? » Rédige l’introduction et le plan.",
+     "corrige": [
+      "Introduction : un salaire versé le matin peut devenir le soir la recette d’une marchande. Le circuit économique représente les flux entre agents. Comment la production devient-elle revenu puis dépense ? Nous verrons les agents et les flux, le circuit simple, puis les fuites et injections.",
+      "I. Ménages, entreprises, État, banques, reste du monde ; flux réels et monétaires.",
+      "II. Production, revenus, dépense : trois mesures d’une même activité.",
+      "III. Épargne, impôts, importations contre investissement, dépenses publiques, exportations.",
+      "Conclusion : le circuit montre l’interdépendance, mais il simplifie la réalité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une entreprise vend pour 8 000 000 F, achète pour 3 500 000 F de matières et paie 2 000 000 F de salaires. Calcule la valeur ajoutée et ce qu’il reste après les salaires.",
+     "corrige": [
+      "VA = 8 000 000 - 3 500 000 = 4 500 000 F. On suppose que tout ce qui est produit est vendu.",
+      "Après les salaires : 4 500 000 - 2 000 000 = 2 500 000 F pour les impôts, les intérêts, l’investissement et les propriétaires."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Flux",
+       "Mouvement pendant une période"
+      ],
+      [
+       "Valeur ajoutée",
+       "Production moins consommations intermédiaires"
+      ],
+      [
+       "PIB",
+       "Production finale du territoire"
+      ],
+      [
+       "Fuite",
+       "Revenu qui sort du circuit"
+      ],
+      [
+       "Injection",
+       "Dépense qui entre dans le circuit"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais nommer les agents et leurs fonctions.",
+      "Je sais distinguer flux réel et monétaire, flux et stock.",
+      "Je sais calculer une valeur ajoutée et un PIB.",
+      "Je sais distinguer PIB nominal et PIB réel.",
+      "Je sais expliquer les limites du PIB."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-croissance-1",
+   "groupe": "Croissance et développement",
+   "titre": "Leçon 1 : la croissance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un village imaginaire, on récoltait 100 tonnes de mil il y a dix ans et l’on en récolte 130 aujourd’hui. La production a augmenté. Mais les enfants vont-ils plus à l’école ? L’eau est-elle plus proche ? Croissance et développement ne disent pas la même chose."
+    },
+    {
+     "t": "titre",
+     "texte": "La croissance"
+    },
+    {
+     "t": "definition",
+     "texte": "La croissance économique est l’augmentation durable de la production d’un pays, mesurée par le PIB réel sur une longue période."
+    },
+    {
+     "t": "definition",
+     "texte": "Le PIB, produit intérieur brut, est la valeur de la production finale de biens et services réalisée sur le territoire pendant une période. Le PIB réel retire l’effet de la hausse des prix."
+    },
+    {
+     "t": "formule",
+     "texte": "g = \\dfrac{PIB_2 - PIB_1}{PIB_1} \\times 100"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Le PIB réel passe de 2 000 à 2 120 milliards de F.",
+     "corrige": [
+      "$g = \\dfrac{120}{2\\,000} \\times 100 = 6$ %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Croissance par habitant"
+    },
+    {
+     "t": "p",
+     "texte": "Si la population augmente aussi vite que la production, chacun n’a pas plus. On regarde le PIB par habitant."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{coefficient par habitant} = \\dfrac{1 + g}{1 + n}"
+    },
+    {
+     "t": "p",
+     "texte": "Ici g est le taux de croissance du PIB et n celui de la population, écrits en nombres décimaux."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Le PIB croît de 6 % et la population de 3 %.",
+     "corrige": [
+      "$\\dfrac{1{,}06}{1{,}03} \\approx 1{,}029$.",
+      "Le PIB par habitant croît d’environ 2,9 %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La force des intérêts composés"
+    },
+    {
+     "t": "p",
+     "texte": "Une croissance régulière se cumule. À 7 % par an, la production double en environ dix ans."
+    },
+    {
+     "t": "formule",
+     "texte": "P_n = P_0 \\times (1+g)^n"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Production 1 000, croissance de 5 % par an pendant 3 ans.",
+     "corrige": [
+      "$1\\,000 \\times 1{,}05^3 \\approx 1\\,157{,}6$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Trois ans à 5 % ne font pas 15 % mais environ 15,8 %, car chaque hausse porte sur une valeur déjà augmentée."
+    },
+    {
+     "t": "titre",
+     "texte": "D’où vient la croissance ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Facteur",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Travail",
+       "Plus de personnes ou d’heures"
+      ],
+      [
+       "Capital",
+       "Machines, routes, pompes"
+      ],
+      [
+       "Capital humain",
+       "Santé et formation"
+      ],
+      [
+       "Progrès technique",
+       "Semences, méthodes, outils"
+      ],
+      [
+       "Institutions",
+       "Règles claires, sécurité"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La productivité est la quantité produite par unité de moyen utilisé, par exemple par travailleur ou par heure."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{productivité du travail} = \\dfrac{\\text{production}}{\\text{nombre de travailleurs}}"
+    },
+    {
+     "t": "p",
+     "texte": "On distingue la croissance extensive, obtenue avec plus de moyens, et la croissance intensive, obtenue en produisant mieux avec les mêmes moyens."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dix travailleurs produisent 500 sacs, puis, avec une meilleure méthode, dix en produisent 600.",
+     "corrige": [
+      "Productivité avant : 50 sacs par travailleur. Après : 60.",
+      "Hausse de 20 % : la croissance est intensive."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Population et emploi"
+    },
+    {
+     "t": "p",
+     "texte": "La population active regroupe les personnes qui travaillent et celles qui cherchent un emploi. Une population jeune est une chance si l’école forme et si des emplois existent. Sinon, beaucoup restent sans travail ou dans des activités très peu payées."
+    },
+    {
+     "t": "definition",
+     "texte": "La population active est l’ensemble des personnes qui ont un emploi ou qui en cherchent un."
+    },
+    {
+     "t": "p",
+     "texte": "Une croissance peut créer peu d’emplois quand elle vient d’une activité qui emploie peu de monde, comme une grande mine très mécanisée. Il faut donc regarder dans quels secteurs la production augmente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une région compte 40 000 actifs, dont 4 000 cherchent un emploi. Quel est le taux de chômage ?",
+     "corrige": [
+      "$\\dfrac{4\\,000}{40\\,000} \\times 100 = 10$ %.",
+      "Ce taux ne dit rien sur les emplois très peu payés ou à temps trop court."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Croissance forte, faible ou négative"
+    },
+    {
+     "t": "p",
+     "texte": "Quand le PIB réel baisse, on parle de recul de l’activité. Une baisse prolongée s’appelle une récession. Une mauvaise saison des pluies, un conflit ou la chute du prix d’un produit exporté peuvent la provoquer."
+    },
+    {
+     "t": "definition",
+     "texte": "Une récession est une baisse de l’activité économique qui dure plusieurs mois."
+    },
+    {
+     "t": "p",
+     "texte": "La croissance moyenne sur plusieurs années résume mieux la tendance qu’une seule année. Dans les pays agricoles, une bonne pluie peut donner une forte hausse suivie d’un recul."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La production vaut 100, puis 112, puis 99. Calcule les deux taux et la variation totale.",
+     "corrige": [
+      "Première année : +12 %.",
+      "Deuxième année : $\\dfrac{99 - 112}{112} \\times 100 \\approx -11{,}6$ %.",
+      "Sur les deux ans : -1 %. On ne peut pas soustraire les pourcentages."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Comparer deux périodes",
+     "etapes": [
+      "Vérifie que les valeurs sont en volume.",
+      "Calcule la variation de chaque année par rapport à l’année précédente.",
+      "Calcule la variation entre le début et la fin.",
+      "Tiens compte de la population."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Investir"
+    },
+    {
+     "t": "p",
+     "texte": "Investir, c’est renoncer à consommer une partie aujourd’hui pour produire davantage demain. Cela demande une épargne ou des financements. Une pompe d’irrigation, une école ou une route sont des investissements, publics ou privés."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Le PIB passe de 500 à 535. Calcule la croissance.",
+     "corrige": [
+      "$\\dfrac{35}{500} \\times 100 = 7$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le PIB croît de 4 % et la population de 4 %. Que devient le PIB par habitant ?",
+     "corrige": [
+      "$\\dfrac{1{,}04}{1{,}04} = 1$ : il reste stable."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-croissance-2",
+   "groupe": "Croissance et développement",
+   "titre": "Leçon 2 : le développement et sa mesure",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux villages imaginaires ont le même revenu moyen. Dans le premier, les enfants sont vaccinés et scolarisés, et l’eau est potable. Dans le second, une poignée de familles détient presque tout. Sont-ils aussi développés ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Le développement"
+    },
+    {
+     "t": "definition",
+     "texte": "Le développement est l’ensemble des transformations qui améliorent durablement les conditions de vie : santé, instruction, revenus, logement, libertés, et capacité de la société à se transformer."
+    },
+    {
+     "t": "p",
+     "texte": "La croissance est surtout quantitative : on produit plus. Le développement est aussi qualitatif : on vit mieux. La croissance aide à le financer, mais ne le garantit pas."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Croissance",
+      "Développement"
+     ],
+     "lignes": [
+      [
+       "Nature",
+       "Hausse de la production",
+       "Amélioration des vies"
+      ],
+      [
+       "Mesure",
+       "PIB réel",
+       "Plusieurs indicateurs"
+      ],
+      [
+       "Question",
+       "Combien ?",
+       "Pour qui et comment ?"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Mesurer le développement"
+    },
+    {
+     "t": "p",
+     "texte": "L’indice de développement humain, ou IDH, est publié par le Programme des Nations Unies pour le développement. Il combine trois dimensions : la santé, avec l’espérance de vie, l’éducation, avec des durées de scolarisation, et le niveau de vie, avec un revenu par habitant. Il va de 0 à 1."
+    },
+    {
+     "t": "definition",
+     "texte": "L’espérance de vie à la naissance est le nombre moyen d’années qu’un nouveau-né vivrait si les conditions de mortalité restaient les mêmes."
+    },
+    {
+     "t": "p",
+     "texte": "D’autres indicateurs complètent : accès à l’eau, taux d’alphabétisation, mortalité des enfants, inégalités. Aucun chiffre unique ne résume la vie d’un peuple."
+    },
+    {
+     "t": "attention",
+     "texte": "L’IDH ne mesure pas tout : ni la liberté, ni l’environnement, ni les écarts entre groupes dans sa version de base."
+    },
+    {
+     "t": "titre",
+     "texte": "Classer des pays ou des régions"
+    },
+    {
+     "t": "p",
+     "texte": "Un classement par revenu et un classement par développement humain peuvent différer. Un territoire qui investit dans la santé et l’école peut avoir de meilleurs résultats sociaux qu’un autre plus riche. L’inverse arrive aussi : un revenu élevé tiré du sous-sol avec peu d’écoles."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Pays fictif",
+      "Revenu par habitant",
+      "Scolarisation"
+     ],
+     "lignes": [
+      [
+       "Kola",
+       "900 000 F",
+       "45 %"
+      ],
+      [
+       "Néré",
+       "600 000 F",
+       "80 %"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Lis ce tableau fictif.",
+     "corrige": [
+      "Kola a le revenu moyen le plus élevé.",
+      "Néré scolarise davantage d’enfants.",
+      "On ne peut pas dire lequel est le plus développé avec ces deux chiffres seulement : il faut la santé, la répartition, la sécurité."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour parler d’un vrai pays, note toujours l’année et la source du chiffre. Un indicateur ancien peut décrire une situation qui a changé."
+    },
+    {
+     "t": "titre",
+     "texte": "Les inégalités"
+    },
+    {
+     "t": "p",
+     "texte": "Une moyenne peut tromper. Exemple fictif : quatre personnes gagnent 10, 10, 10 et 70. La moyenne est 25, mais trois sur quatre gagnent 10."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la moyenne de 20, 30, 40, 110 et compare à la plupart des revenus.",
+     "corrige": [
+      "Somme : 200. Moyenne : $\\dfrac{200}{4} = 50$.",
+      "Trois personnes sur quatre sont sous la moyenne."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La pauvreté absolue est le manque des moyens nécessaires pour se nourrir, se loger et se soigner. La pauvreté relative compare le niveau de vie à celui de la société."
+    },
+    {
+     "t": "titre",
+     "texte": "Transformer l’économie"
+    },
+    {
+     "t": "p",
+     "texte": "Le développement s’accompagne souvent d’un changement de structure : l’agriculture devient plus productive, des industries de transformation et des services se développent, des personnes rejoignent les villes."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Secteur primaire : agriculture, élevage, pêche, extraction.",
+      "Secteur secondaire : industrie et construction.",
+      "Secteur tertiaire : services."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Exporter une matière brute rapporte moins de valeur ajoutée que l’exporter transformée. La valeur ajoutée est la différence entre la production et les produits utilisés pour la réaliser."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une coopérative vend du coton brut 500 000 F, ou le transforme en tissu vendu 1 400 000 F en utilisant 700 000 F de coton et d’énergie.",
+     "corrige": [
+      "Valeur ajoutée par la transformation : 1 400 000 - 700 000 = 700 000 F.",
+      "La transformation peut aussi créer des emplois, mais demande machines, énergie et débouchés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Éducation, santé, égalité"
+    },
+    {
+     "t": "p",
+     "texte": "Une personne en bonne santé et instruite travaille mieux, mais ces biens ont aussi une valeur en eux-mêmes. Savoir lire permet de comprendre un contrat ou une notice. Se soigner permet de vivre ses projets."
+    },
+    {
+     "t": "p",
+     "texte": "Quand les filles quittent l’école plus tôt, la société perd des compétences et ces filles perdent des choix. L’égalité entre femmes et hommes est donc à la fois une question de justice et de développement."
+    },
+    {
+     "t": "p",
+     "texte": "Le travail domestique, porter l’eau ou ramasser le bois prend du temps, souvent aux femmes et aux enfants. Un point d’eau proche libère des heures pour l’école, le repos ou une activité rémunérée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une famille met 3 heures par jour pour chercher l’eau. Un puits réduit ce temps à 30 minutes. Combien d’heures gagnées en 30 jours ?",
+     "corrige": [
+      "Gain par jour : 2 heures 30 minutes, soit 2,5 heures.",
+      "En 30 jours : 2,5 fois 30 = 75 heures.",
+      "Cet effet améliore la vie même s’il apparaît peu dans le PIB."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois dimensions de l’IDH.",
+     "corrige": [
+      "La santé, l’éducation et le niveau de vie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la croissance ne suffit-elle pas au développement ?",
+     "corrige": [
+      "Ses fruits peuvent être très inégalement répartis.",
+      "Elle peut abîmer l’environnement, et l’argent peut ne pas aller à la santé ou à l’école."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-croissance-3",
+   "groupe": "Croissance et développement",
+   "titre": "Leçon 3 : durabilité, obstacles et stratégies",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un champ coupé sans arbres donne beaucoup cette année. Puis la terre s’épuise. Une croissance qui détruit ses propres moyens ne dure pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Le développement durable"
+    },
+    {
+     "t": "definition",
+     "texte": "Le développement durable répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Pilier",
+      "Question"
+     ],
+     "lignes": [
+      [
+       "Économique",
+       "Produit-on de quoi vivre ?"
+      ],
+      [
+       "Social",
+       "La répartition est-elle acceptable ?"
+      ],
+      [
+       "Environnemental",
+       "La nature pourra-t-elle suivre ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette définition a été popularisée par le rapport Brundtland de 1987. Le climat montre la difficulté : des pays qui ont peu contribué au réchauffement peuvent en subir fortement les effets, comme les sécheresses."
+    },
+    {
+     "t": "titre",
+     "texte": "Les obstacles fréquents"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Faible productivité agricole et dépendance à la pluie.",
+      "Manque d’énergie, de routes et d’entrepôts.",
+      "Peu de financements et coût élevé du crédit.",
+      "Accès inégal à l’école et aux soins.",
+      "Dépendance à quelques produits exportés dont le prix varie.",
+      "Conflits et insécurité."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Aucun de ces obstacles n’est une fatalité, et leur poids diffère d’un pays à l’autre. Certains tiennent aussi aux relations avec l’extérieur : dettes, règles du commerce, prix mondiaux."
+    },
+    {
+     "t": "titre",
+     "texte": "Des stratégies et leurs débats"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Stratégie",
+      "Intérêt",
+      "Risque"
+     ],
+     "lignes": [
+      [
+       "Agriculture",
+       "Nourrir et employer",
+       "Dépendre du climat"
+      ],
+      [
+       "Industrie locale",
+       "Plus de valeur ajoutée",
+       "Coût au départ"
+      ],
+      [
+       "Exporter",
+       "Gagner des devises",
+       "Dépendre des prix"
+      ],
+      [
+       "Éducation",
+       "Capital humain",
+       "Effets lents"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une devise est une monnaie étrangère. Les économistes débattent aussi du rôle de l’État : planifier, investir, protéger certaines industries, ou surtout laisser agir le marché. La réponse dépend du secteur et de la qualité des institutions."
+    },
+    {
+     "t": "p",
+     "texte": "L’intégration régionale agrandit le marché. L’UEMOA réunit huit pays d’Afrique de l’Ouest, dont le Mali. Elle permet en principe de vendre plus facilement entre voisins, mais les routes, les contrôles et les crises peuvent freiner les échanges."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier un document sur le développement",
+     "etapes": [
+      "Lis le titre, la source, la date et l’unité.",
+      "Distingue ce qui mesure la production et ce qui mesure les conditions de vie.",
+      "Calcule une variation utile.",
+      "Dis ce que le document ne montre pas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Financer le développement"
+    },
+    {
+     "t": "p",
+     "texte": "Les investissements peuvent être financés par l’épargne nationale, les impôts, les emprunts, l’argent envoyé par les membres de la famille qui travaillent à l’étranger, l’aide extérieure et les investissements d’entreprises étrangères. Chaque source a une condition."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Source",
+      "Atout",
+      "Limite"
+     ],
+     "lignes": [
+      [
+       "Impôts",
+       "Ressource durable",
+       "Demande une bonne collecte"
+      ],
+      [
+       "Emprunt",
+       "Fonds immédiats",
+       "À rembourser"
+      ],
+      [
+       "Envois de famille",
+       "Soutient des ménages",
+       "Dépend des émigrés"
+      ],
+      [
+       "Aide",
+       "Finance des projets",
+       "Peut être irrégulière"
+      ],
+      [
+       "Investisseurs",
+       "Capital et savoir-faire",
+       "Profits en partie sortis"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un emprunt peut aider si le projet produit assez pour rembourser. Une dette trop lourde, au contraire, réduit ce qui reste pour les écoles et les soins."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un État reçoit 200 milliards de recettes et paie 50 milliards pour sa dette. Quelle part des recettes cela représente-t-il ?",
+     "corrige": [
+      "$\\dfrac{50}{200} \\times 100 = 25$ %.",
+      "Il reste 150 milliards pour les autres dépenses."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Agir à l’échelle locale"
+    },
+    {
+     "t": "p",
+     "texte": "Le développement ne se décide pas seulement dans les capitales. Une commune peut entretenir un marché, une piste ou un puits. Un groupement de femmes ou de producteurs peut acheter un moulin en commun. La participation des habitants aide à choisir des projets utiles et à les entretenir."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un moulin coûte 600 000 F. Vingt membres partagent le coût à parts égales. Il rapporte 25 000 F par mois après les dépenses. En combien de mois rembourse-t-il son coût ?",
+     "corrige": [
+      "Part de chaque membre : $\\dfrac{600\\,000}{20} = 30\\,000$ F.",
+      "Temps de remboursement : $\\dfrac{600\\,000}{25\\,000} = 24$ mois.",
+      "Il faut vérifier que les pannes et l’entretien sont bien inclus dans les dépenses."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un projet se juge sur trois questions : répond-il à un besoin ? Peut-on le faire durer ? Qui en profite ?"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi associer les habitants au choix d’un puits ?",
+     "corrige": [
+      "Ils connaissent l’usage de l’eau et les lieux adaptés.",
+      "Ils sont plus prêts à l’entretenir s’ils l’ont choisi, ce qui le rend durable."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Étude de document"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Indicateur (fictif)",
+      "Année 1",
+      "Année 10"
+     ],
+     "lignes": [
+      [
+       "PIB réel (milliards F)",
+       "1 000",
+       "1 600"
+      ],
+      [
+       "Population (millions)",
+       "10",
+       "13"
+      ],
+      [
+       "Enfants scolarisés (%)",
+       "55",
+       "62"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Lecture rédigée. Le PIB réel augmente de 60 %. Par habitant, il passe de 100 000 F à environ 123 100 F, soit environ 23 % de plus. La scolarisation progresse de 7 points. On ne sait rien de la répartition, ni de la santé, ni de l’environnement. La croissance est réelle, le développement demande davantage d’informations."
+    },
+    {
+     "t": "titre",
+     "texte": "Plan de composition"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : La croissance suffit-elle au développement ? Introduction rédigée : un pays peut produire davantage tandis que beaucoup de ses habitants vivent comme avant. La croissance est la hausse durable de la production, le développement l’amélioration des conditions de vie. Produire plus entraîne-t-il vivre mieux ? Nous verrons en quoi la croissance aide, puis ses limites, enfin les conditions qui la transforment en développement."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "I. Elle crée des revenus et des ressources publiques.",
+      "II. Elle peut être inégale, polluante, sans emplois.",
+      "III. Santé, école, institutions et répartition orientent ses effets."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle. La croissance est utile mais insuffisante. En effet, elle augmente les ressources disponibles sans décider de leur usage. Si, dans notre exemple fictif, les gains restaient à quelques familles, la moyenne monterait sans que la plupart voient un changement. Il faut donc des choix sur la répartition et les services."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que le développement durable ?",
+     "corrige": [
+      "Un développement qui répond aux besoins présents sans compromettre ceux des générations futures."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi un pays qui exporte surtout un seul produit est-il fragile ?",
+     "corrige": [
+      "Si le prix de ce produit baisse, les recettes d’exportation chutent.",
+      "Les revenus et les dépenses publiques peuvent alors baisser."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-croissance-4",
+   "groupe": "Croissance et développement",
+   "titre": "Exercices corrigés : croissance et développement",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Toutes les données sont fictives. Calcule avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue croissance et développement en une phrase.",
+     "corrige": [
+      "La croissance est la hausse durable de la production, le développement l’amélioration durable des conditions de vie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Le PIB passe de 800 à 880. Calcule la croissance.",
+     "corrige": [
+      "$\\dfrac{80}{800} \\times 100 = 10$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "20 travailleurs produisent 900 unités. Quelle est la productivité par travailleur ?",
+     "corrige": [
+      "$\\dfrac{900}{20} = 45$ unités."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le PIB est de 1 200 milliards et la population de 6 millions. Puis le PIB monte à 1 320 et la population à 6,3 millions. Comment évolue le PIB par habitant ?",
+     "corrige": [
+      "Avant : $\\dfrac{1\\,200 \\text{ milliards}}{6 \\text{ millions}} = 200\\,000$ F.",
+      "Après : $\\dfrac{1\\,320 \\text{ milliards}}{6{,}3 \\text{ millions}} \\approx 209\\,524$ F.",
+      "Il augmente d’environ 4,8 %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une production de 500 croît de 10 % par an pendant 2 ans. Quelle valeur ?",
+     "corrige": [
+      "$500 \\times 1{,}1^2 = 605$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Classe dans les secteurs : éleveur, maçon, enseignante, pêcheur.",
+     "corrige": [
+      "Primaire : éleveur et pêcheur.",
+      "Secondaire : maçon.",
+      "Tertiaire : enseignante."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une production passe de 100 à 80 puis remonte de 20 %. A-t-elle retrouvé son niveau ?",
+     "corrige": [
+      "$80 \\times 1{,}2 = 96$.",
+      "Non : il manque 4. Les pourcentages ne s’appliquent pas à la même base."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne un atout et une limite de l’emprunt pour financer une route.",
+     "corrige": [
+      "Atout : la route peut être construite maintenant et servir la production.",
+      "Limite : il faut rembourser avec intérêts, même si les recettes attendues ne viennent pas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Deux pays fictifs ont le même PIB par habitant. Le pays A a une espérance de vie et une scolarisation plus élevées que le pays B. Que conclure ?",
+     "corrige": [
+      "Leur niveau de vie moyen mesuré en revenu est voisin.",
+      "A est plus avancé en santé et en éducation.",
+      "Le développement ne se réduit pas au revenu. Il faudrait aussi connaître la répartition et l’environnement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’un texte fabriqué : « La mine a fait monter la production. Les champs voisins manquent d’eau et peu d’habitants y travaillent. » Analyse.",
+     "corrige": [
+      "La croissance du PIB est possible.",
+      "Les emplois sont limités et l’eau est affectée : des effets sur des tiers.",
+      "Questions : qui reçoit les revenus, que finance l’État, comment protéger l’eau ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « Peut-on se développer sans protéger la nature ? »",
+     "corrige": [
+      "I. Des productions rapides peuvent augmenter les revenus à court terme.",
+      "II. L’épuisement des sols, de l’eau et des forêts réduit la production future et la santé.",
+      "III. Des choix durables demandent des moyens et un partage équitable des efforts.",
+      "Conclusion : le développement qui détruit ses bases ne dure pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un pays veut choisir entre construire des entrepôts et subventionner les produits importés. Argumente pour les entrepôts avec une réserve.",
+     "corrige": [
+      "Les entrepôts réduisent les pertes après récolte et lissent les prix : ils soutiennent la production locale.",
+      "Réserve : ils coûtent cher à construire et à entretenir, et ne servent que s’ils sont bien placés et gérés.",
+      "Une aide ciblée reste utile aux familles pauvres en attendant."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « La croissance réduit-elle toujours la pauvreté ? »",
+     "corrige": [
+      "I. Elle peut la réduire : emplois, revenus, recettes pour les services publics.",
+      "II. Pas toujours : si les gains vont à peu de personnes, si la population croît plus vite, ou si les prix des aliments montent.",
+      "III. Elle la réduit davantage avec des emplois pour le plus grand nombre, l’accès à l’école, aux soins et au crédit.",
+      "Conclusion : la croissance aide, à condition d’être partagée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe modèle : « L’école favorise-t-elle la croissance ? »",
+     "corrige": [
+      "L’école peut favoriser la croissance, mais elle n’agit pas seule ni tout de suite.",
+      "En effet, elle développe le capital humain, qui aide à utiliser des méthodes plus productives.",
+      "Par exemple, dans un atelier imaginaire, une ouvrière qui lit un plan commet moins d’erreurs et gaspille moins de tissu.",
+      "Cependant, si les diplômés ne trouvent ni outils ni emplois, ces savoirs servent peu. Il faut associer formation et investissement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La production est de 900 avec 30 travailleurs, puis de 1 050 avec 35. La productivité change-t-elle ?",
+     "corrige": [
+      "Avant : 900 divisé par 30 = 30. Après : 1 050 divisé par 35 = 30.",
+      "La productivité ne change pas : la croissance vient du nombre de travailleurs, elle est extensive."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En copie, ne conclus jamais au développement à partir du seul PIB. Ajoute au moins une information sur la santé, l’école ou la répartition."
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Croissance",
+       "Hausse durable de la production"
+      ],
+      [
+       "Développement",
+       "Amélioration durable des vies"
+      ],
+      [
+       "Productivité",
+       "Production par unité de moyen"
+      ],
+      [
+       "IDH",
+       "Santé, éducation, niveau de vie"
+      ],
+      [
+       "Récession",
+       "Baisse durable de l’activité"
+      ],
+      [
+       "Capital humain",
+       "Santé et savoir-faire des personnes"
+      ],
+      [
+       "Population active",
+       "Personnes en emploi ou en recherche"
+      ],
+      [
+       "Devise",
+       "Monnaie étrangère"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer un taux de croissance et le PIB par habitant.",
+      "Je sais distinguer croissance et développement.",
+      "Je sais citer les facteurs de la croissance.",
+      "Je connais les dimensions de l’IDH et ses limites.",
+      "Je sais expliquer le développement durable et rédiger un plan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-marche-1",
+   "groupe": "Le marché, l’offre et la demande",
+   "titre": "Leçon 1 : le marché et la demande",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au marché, la mangue est chère en début de saison. Quelques semaines plus tard, les paniers débordent et le prix baisse. Personne n’a donné l’ordre de baisser. Comment un prix se forme-t-il ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Le marché"
+    },
+    {
+     "t": "definition",
+     "texte": "Un marché est le lieu, réel ou non, où se rencontrent les vendeurs et les acheteurs d’un bien ou d’un service, et où se forme un prix."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Marché des biens : riz, téléphones, tissus.",
+      "Marché des services : transport, coiffure.",
+      "Marché du travail : les entreprises demandent du travail, les personnes l’offrent.",
+      "Marché financier : on y échange des titres et des capitaux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La demande"
+    },
+    {
+     "t": "definition",
+     "texte": "La demande est la quantité d’un bien que les acheteurs veulent et peuvent acheter à un prix donné, pendant une période donnée."
+    },
+    {
+     "t": "p",
+     "texte": "En général, quand le prix d’un bien monte, la quantité demandée baisse, toutes choses égales par ailleurs. L’expression « toutes choses égales par ailleurs » veut dire qu’on ne change que le prix."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Prix du kilo (F)",
+      "Quantité demandée (kg)"
+     ],
+     "lignes": [
+      [
+       "100",
+       "80"
+      ],
+      [
+       "200",
+       "60"
+      ],
+      [
+       "300",
+       "40"
+      ],
+      [
+       "400",
+       "20"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives. La courbe de demande, avec le prix et la quantité, descend. Deux raisons : avec le même revenu on peut acheter moins quand le prix monte, et on remplace le bien devenu cher par un autre."
+    },
+    {
+     "t": "p",
+     "texte": "On peut écrire cette demande avec une formule, où p est le prix du kilo et Qd la quantité demandée."
+    },
+    {
+     "t": "formule",
+     "texte": "Q_d = 100 - 0{,}2p"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Vérifie la formule pour p = 300.",
+     "corrige": [
+      "$Q_d = 100 - 0{,}2 \\times 300 = 100 - 60 = 40$ kg."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Déplacement sur la courbe ou de la courbe ?"
+    },
+    {
+     "t": "p",
+     "texte": "Si seul le prix du bien change, on se déplace le long de la courbe. Si autre chose change, toute la courbe se déplace : à chaque prix, on demande une autre quantité."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cause",
+      "Effet sur la demande"
+     ],
+     "lignes": [
+      [
+       "Revenu en hausse (bien normal)",
+       "Augmente"
+      ],
+      [
+       "Prix d’un substitut en hausse",
+       "Augmente"
+      ],
+      [
+       "Prix d’un complément en hausse",
+       "Diminue"
+      ],
+      [
+       "Goût ou mode favorable",
+       "Augmente"
+      ],
+      [
+       "Plus d’acheteurs",
+       "Augmente"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un substitut est un bien qui peut en remplacer un autre, comme le mil et le maïs. Un bien complémentaire s’utilise avec un autre, comme le thé et le sucre."
+    },
+    {
+     "t": "definition",
+     "texte": "Un bien normal est un bien dont on achète davantage quand le revenu augmente. Un bien inférieur est un bien qu’on achète moins quand on devient plus riche."
+    },
+    {
+     "t": "attention",
+     "texte": "« La demande augmente » désigne un déplacement de la courbe. « La quantité demandée augmente » peut désigner un simple effet d’une baisse du prix."
+    },
+    {
+     "t": "titre",
+     "texte": "De la demande individuelle à la demande du marché"
+    },
+    {
+     "t": "p",
+     "texte": "La demande du marché est la somme des demandes de tous les acheteurs, prix par prix. On additionne des quantités, jamais des prix."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Prix (F)",
+      "Ami 1 et ami 2 (kg)",
+      "Total (kg)"
+     ],
+     "lignes": [
+      [
+       "200",
+       "3 et 5",
+       "8"
+      ],
+      [
+       "300",
+       "2 et 4",
+       "6"
+      ],
+      [
+       "400",
+       "1 et 2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives : deux acheteurs imaginaires. À 200 F, le premier veut 3 kg et le second 5 kg, soit 8 kg en tout. La courbe de demande du marché descend elle aussi."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un changement sur un marché",
+     "etapes": [
+      "Quel marché et quel bien ?",
+      "L’événement change-t-il le prix du bien, ou une autre condition ?",
+      "Si c’est une autre condition, quelle courbe se déplace, et dans quel sens ?",
+      "Compare l’ancien et le nouvel équilibre : prix puis quantité."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un reportage imaginaire dit que boire du jus de bissap devient à la mode. Analyse le marché du bissap.",
+     "corrige": [
+      "Le goût change, ce n’est pas le prix du bissap.",
+      "La demande augmente : la courbe se déplace vers la droite.",
+      "Si l’offre ne bouge pas, le prix et la quantité échangée tendent à monter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’élasticité"
+    },
+    {
+     "t": "definition",
+     "texte": "L’élasticité-prix de la demande mesure la réaction de la quantité demandée à une variation du prix. C’est le rapport entre la variation en pourcentage de la quantité et celle du prix."
+    },
+    {
+     "t": "formule",
+     "texte": "e = \\dfrac{\\text{variation de la quantité en \\%}}{\\text{variation du prix en \\%}}"
+    },
+    {
+     "t": "p",
+     "texte": "Elle est en général négative. Si sa valeur sans le signe dépasse 1, la demande est élastique : elle réagit fortement. Sinon, elle est peu élastique, souvent pour les biens de première nécessité."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Le prix passe de 200 à 220 F et la quantité de 60 à 51.",
+     "corrige": [
+      "Variation du prix : 20 sur 200, soit +10 %.",
+      "Variation de la quantité : -9 sur 60, soit -15 %.",
+      "$e = \\dfrac{-15}{10} = -1{,}5$. La demande est élastique."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La recette des vendeurs"
+    },
+    {
+     "t": "definition",
+     "texte": "La recette totale est le prix multiplié par la quantité vendue."
+    },
+    {
+     "t": "p",
+     "texte": "L’élasticité indique comment la recette réagit. Si la demande est élastique, une hausse du prix fait fuir beaucoup d’acheteurs et la recette baisse. Si elle est peu élastique, la recette monte."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec le prix qui passe de 200 à 220 F et la quantité de 60 à 51.",
+     "corrige": [
+      "Recette avant : 200 fois 60 = 12 000 F.",
+      "Recette après : 220 fois 51 = 11 220 F.",
+      "La recette baisse, ce qui est cohérent avec une demande élastique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Avec la formule ci-dessus, calcule la quantité demandée pour p = 150.",
+     "corrige": [
+      "$Q_d = 100 - 0{,}2 \\times 150 = 70$ kg."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le revenu des ménages augmente. Que devient la demande d’un bien normal, et la courbe ?",
+     "corrige": [
+      "La demande augmente à chaque prix.",
+      "La courbe se déplace vers la droite."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-marche-2",
+   "groupe": "Le marché, l’offre et la demande",
+   "titre": "Leçon 2 : l’offre et l’équilibre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une vendeuse de beignets prépare plus de pâte quand le prix du beignet est bon. Si la farine devient chère, elle en prépare moins au même prix. C’est le comportement d’offre."
+    },
+    {
+     "t": "titre",
+     "texte": "L’offre"
+    },
+    {
+     "t": "definition",
+     "texte": "L’offre est la quantité d’un bien que les producteurs veulent vendre à un prix donné, pendant une période donnée."
+    },
+    {
+     "t": "p",
+     "texte": "En général, quand le prix monte, la quantité offerte augmente : vendre devient plus intéressant. La courbe d’offre monte."
+    },
+    {
+     "t": "formule",
+     "texte": "Q_o = 0{,}3p - 20"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Prix du kilo (F)",
+      "Quantité offerte (kg)"
+     ],
+     "lignes": [
+      [
+       "100",
+       "10"
+      ],
+      [
+       "200",
+       "40"
+      ],
+      [
+       "300",
+       "70"
+      ],
+      [
+       "400",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La formule, fictive, vaut pour des prix d’au moins 67 F environ, sinon elle donnerait une quantité négative."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cause",
+      "Effet sur l’offre"
+     ],
+     "lignes": [
+      [
+       "Coûts de production en hausse",
+       "Diminue"
+      ],
+      [
+       "Progrès technique",
+       "Augmente"
+      ],
+      [
+       "Mauvaise récolte",
+       "Diminue"
+      ],
+      [
+       "Plus de vendeurs",
+       "Augmente"
+      ],
+      [
+       "Nouvelle taxe sur la vente",
+       "Diminue"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Construire un tableau et lire un graphique"
+    },
+    {
+     "t": "p",
+     "texte": "Sur un graphique d’économie, on place souvent la quantité sur l’axe horizontal et le prix sur l’axe vertical. La courbe de demande descend de gauche à droite, la courbe d’offre monte. Leur point de rencontre donne l’équilibre."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer les deux courbes",
+     "etapes": [
+      "Fais un tableau avec plusieurs prix et les deux quantités.",
+      "Place les quantités à l’horizontale et les prix à la verticale.",
+      "Relie les points de la demande, puis ceux de l’offre.",
+      "Lis le point de croisement et vérifie-le par le calcul."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Prix (F)",
+      "Demande et offre (kg)",
+      "Situation"
+     ],
+     "lignes": [
+      [
+       "100",
+       "80 et 10",
+       "Manque 70"
+      ],
+      [
+       "200",
+       "60 et 40",
+       "Manque 20"
+      ],
+      [
+       "240",
+       "52 et 52",
+       "Équilibre"
+      ],
+      [
+       "300",
+       "40 et 70",
+       "Surplus 30"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Offre individuelle et coût"
+    },
+    {
+     "t": "p",
+     "texte": "Un producteur vend une unité de plus quand le prix couvre ce que cette unité lui coûte en plus. Quand on produit beaucoup, il faut souvent des moyens plus chers : travailler la nuit, cultiver des terres moins bonnes. C’est pourquoi un prix plus élevé est nécessaire pour faire produire davantage."
+    },
+    {
+     "t": "titre",
+     "texte": "L’équilibre"
+    },
+    {
+     "t": "definition",
+     "texte": "Le prix d’équilibre est le prix pour lequel la quantité demandée est égale à la quantité offerte. La quantité échangée à ce prix est la quantité d’équilibre."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver l’équilibre",
+     "etapes": [
+      "Écris l’égalité entre quantité demandée et quantité offerte.",
+      "Résous l’équation pour trouver le prix.",
+      "Remplace le prix dans l’une des formules pour obtenir la quantité.",
+      "Vérifie avec l’autre formule."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec les deux formules fictives.",
+     "corrige": [
+      "$100 - 0{,}2p = 0{,}3p - 20$.",
+      "$120 = 0{,}5p$, donc $p = 240$ F.",
+      "$Q = 100 - 0{,}2 \\times 240 = 52$ kg.",
+      "Vérification : $0{,}3 \\times 240 - 20 = 52$ kg."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Excès d’offre, excès de demande"
+    },
+    {
+     "t": "p",
+     "texte": "Au-dessus du prix d’équilibre, les vendeurs proposent plus que ce que les acheteurs veulent : excès d’offre, des invendus, une pression à la baisse. En dessous, les acheteurs veulent plus : excès de demande, des pénuries, une pression à la hausse."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Au prix de 300 F, avec les mêmes formules.",
+     "corrige": [
+      "Quantité demandée : 40 kg. Quantité offerte : 70 kg.",
+      "Excès d’offre de 30 kg : les vendeurs vont baisser leur prix."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand une courbe se déplace"
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives. Une bonne récolte augmente l’offre : au même prix, on propose plus. La nouvelle offre est 0,3p plus 5. L’équilibre devient :"
+    },
+    {
+     "t": "formule",
+     "texte": "100 - 0{,}2p = 0{,}3p + 5"
+    },
+    {
+     "t": "p",
+     "texte": "On trouve un prix de 190 F et une quantité de 62 kg. Le prix baisse, la quantité échangée augmente."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Choc",
+      "Prix",
+      "Quantité"
+     ],
+     "lignes": [
+      [
+       "Demande en hausse",
+       "Monte",
+       "Monte"
+      ],
+      [
+       "Demande en baisse",
+       "Baisse",
+       "Baisse"
+      ],
+      [
+       "Offre en hausse",
+       "Baisse",
+       "Monte"
+      ],
+      [
+       "Offre en baisse",
+       "Monte",
+       "Baisse"
+      ]
      ]
     },
     {
      "t": "retenir",
-     "texte": "Le PIB ne dit pas comment les richesses sont réparties, et il compte mal le travail domestique et une partie de l’économie informelle."
+     "texte": "Ce tableau vaut quand une seule courbe bouge et que les courbes ont leur forme habituelle."
     },
     {
      "t": "exercice",
-     "enonce": "Une boulangère vend pour 500 000 F de pain. Elle a utilisé 200 000 F de farine et 50 000 F d’électricité et d’eau. Quelle est sa valeur ajoutée ?",
-     "corrige": "$500\\,000 - (200\\,000 + 50\\,000) = 250\\,000$. Sa valeur ajoutée est 250 000 F."
+     "niveau": 1,
+     "enonce": "Au prix de 200 F, y a-t-il excès d’offre ou de demande ?",
+     "corrige": [
+      "Demande : 60 kg. Offre : 40 kg.",
+      "Excès de demande de 20 kg."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Le PIB réel d’un pays imaginaire passe de 800 à 840 milliards. Calcule son taux de croissance.",
-     "corrige": "$\\dfrac{840 - 800}{800} \\times 100 = 5$. La croissance est de 5 %."
+     "niveau": 2,
+     "enonce": "Le carburant devient plus cher. Que se passe-t-il sur le marché du transport ?",
+     "corrige": [
+      "Le coût des transporteurs augmente : l’offre diminue.",
+      "Le prix du transport tend à monter et le nombre de trajets à baisser."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-marche-3",
+   "groupe": "Le marché, l’offre et la demande",
+   "titre": "Leçon 3 : concurrence, prix réglementés et limites",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un marché ne règle pas tout seul tous les problèmes. L’État intervient parfois sur les prix, la concurrence peut être absente, et certains effets touchent des personnes qui n’ont rien acheté."
+    },
+    {
+     "t": "titre",
+     "texte": "La concurrence"
+    },
+    {
+     "t": "definition",
+     "texte": "Il y a concurrence quand plusieurs vendeurs et plusieurs acheteurs sont libres, de sorte qu’aucun ne décide seul du prix."
+    },
+    {
+     "t": "p",
+     "texte": "Le modèle de la concurrence parfaite suppose de nombreux acteurs, un produit identique, une entrée libre sur le marché, une information complète et la libre circulation des moyens de production. Peu de marchés réels remplissent toutes ces conditions : c’est un point de comparaison."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Structure",
+      "Nombre de vendeurs",
+      "Pouvoir sur le prix"
+     ],
+     "lignes": [
+      [
+       "Concurrence",
+       "Beaucoup",
+       "Très faible"
+      ],
+      [
+       "Oligopole",
+       "Quelques-uns",
+       "Notable"
+      ],
+      [
+       "Monopole",
+       "Un seul",
+       "Fort"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une entente est un accord secret entre entreprises pour fixer les prix ou se partager les clients. Elle nuit aux acheteurs et les lois sur la concurrence cherchent à l’empêcher."
+    },
+    {
+     "t": "titre",
+     "texte": "Prix plafond et prix plancher"
+    },
+    {
+     "t": "definition",
+     "texte": "Un prix plafond est un prix maximal autorisé. Un prix plancher est un prix minimal garanti."
+    },
+    {
+     "t": "p",
+     "texte": "Un plafond fixé sous le prix d’équilibre aide les acheteurs qui trouvent le produit, mais crée un excès de demande : files d’attente, vente cachée à prix élevé. Un plancher au-dessus de l’équilibre protège les producteurs, mais crée un excès d’offre : il faut alors acheter ou stocker les surplus."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec nos formules, l’État plafonne le prix à 200 F.",
+     "corrige": [
+      "Demande : 60 kg. Offre : 40 kg.",
+      "Il manque 20 kg. Seuls 40 kg sont échangés, au lieu de 52.",
+      "Il faudrait par exemple augmenter l’offre ou organiser la distribution."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "L’État garantit 300 F aux producteurs.",
+     "corrige": [
+      "Offre : 70 kg. Demande : 40 kg.",
+      "Surplus : 30 kg. Si l’État l’achète à 300 F, la dépense est 30 fois 300, soit 9 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’information"
+    },
+    {
+     "t": "p",
+     "texte": "Un marché fonctionne mal quand l’un sait beaucoup plus que l’autre. Celui qui achète une moto d’occasion ne connaît pas toujours l’état du moteur ; le vendeur, oui. Par méfiance, les acheteurs proposent un prix faible, et les vendeurs de bonnes motos peuvent se retirer. On parle d’asymétrie d’information."
+    },
+    {
+     "t": "definition",
+     "texte": "Il y a asymétrie d’information quand une partie d’un échange connaît mieux que l’autre la qualité ou les risques."
+    },
+    {
+     "t": "p",
+     "texte": "Les garanties, les étiquettes, les contrôles de poids et la réputation réduisent ce problème. Sur un marché de quartier, la confiance entre une cliente et sa vendeuse joue aussi ce rôle."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer les outils de l’État"
+    },
+    {
+     "t": "p",
+     "texte": "Pour aider des acheteurs modestes, l’État a plusieurs choix. Un plafond agit directement sur le prix, mais peut créer une pénurie. Une subvention aux producteurs augmente l’offre et fait baisser le prix, mais coûte de l’argent public. Une aide versée aux familles pauvres soutient leur achat sans bloquer le prix, à condition de savoir qui aider."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Outil",
+      "Avantage",
+      "Coût ou risque"
+     ],
+     "lignes": [
+      [
+       "Plafond",
+       "Prix bas immédiat",
+       "Pénurie"
+      ],
+      [
+       "Subvention",
+       "Plus de produit",
+       "Dépense publique"
+      ],
+      [
+       "Aide ciblée",
+       "Aide les plus pauvres",
+       "Difficile à cibler"
+      ],
+      [
+       "Stocks publics",
+       "Lisse les prix",
+       "Stockage coûteux"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. L’État donne aux vendeurs 25 F par kilo vendu. L’offre devient Qo = 0,3(p + 25) - 20, où p est le prix payé par l’acheteur. Trouve l’équilibre.",
+     "corrige": [
+      "Qo = 0,3p - 12,5.",
+      "$100 - 0{,}2p = 0{,}3p - 12{,}5$, donc $0{,}5p = 112{,}5$ et $p = 225$ F.",
+      "Q = 100 - 45 = 55 kg.",
+      "Le prix payé baisse de 15 F, le vendeur reçoit 250 F, soit 10 F de plus qu’avant. La subvention coûte 25 fois 55 = 1 375 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les limites du marché"
+    },
+    {
+     "t": "definition",
+     "texte": "Une externalité est un effet d’une activité sur des tiers, sans paiement ni compensation."
+    },
+    {
+     "t": "p",
+     "texte": "La fumée d’un atelier qui gêne les voisins est une externalité négative. La vaccination qui protège aussi les autres est une externalité positive. Le marché produit trop de la première et trop peu de la seconde, car le prix n’en tient pas compte."
+    },
+    {
+     "t": "p",
+     "texte": "Les biens publics, comme l’éclairage d’une rue, profitent à tous sans qu’on puisse facilement exclure celui qui ne paie pas. Les entreprises privées en fournissent peu : l’État ou la collectivité s’en charge."
+    },
+    {
+     "t": "attention",
+     "texte": "Constater une limite du marché ne prouve pas que toute intervention réussit. Il faut comparer les effets attendus et les coûts."
+    },
+    {
+     "t": "titre",
+     "texte": "Le marché du travail"
+    },
+    {
+     "t": "p",
+     "texte": "Sur ce marché, les rôles sont inversés par rapport au marché des biens pour un ménage : la personne offre son travail et l’entreprise le demande. Le prix est le salaire. Quand le nombre de personnes qui cherchent un emploi dépasse les postes proposés, il y a du chômage."
+    },
+    {
+     "t": "p",
+     "texte": "Le travail n’est pas un bien comme un sac de riz : il est inséparable d’une personne. C’est pourquoi des lois encadrent la durée du travail, la sécurité et parfois un salaire minimal. Un salaire minimal est un prix plancher ; ses effets sur l’emploi sont débattus par les économistes et dépendent de son niveau et du contexte."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Sur le marché du travail, qui demande et qui offre ?",
+     "corrige": [
+      "Les entreprises demandent du travail.",
+      "Les personnes l’offrent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Modèle de composition"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : Le marché fixe-t-il toujours le juste prix ? Introduction : on dit d’un prix élevé qu’il est injuste. Le marché forme le prix par la rencontre de l’offre et de la demande ; juste signifie équitable. L’équilibre du marché est-il forcément juste ?"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "I. Le prix d’équilibre coordonne les décisions et signale la rareté.",
+      "II. Mais il peut exclure les pauvres et ignorer les externalités.",
+      "III. L’État peut corriger, avec des effets à surveiller."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle. Un prix d’équilibre n’est pas forcément un prix juste. En effet, il indique seulement le prix où les quantités se rejoignent parmi ceux qui peuvent payer. Une famille sans revenu a un besoin, mais pas une demande au sens économique. On peut donc juger l’équilibre efficace pour échanger et insuffisant pour satisfaire les besoins."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis externalité et donne un exemple négatif.",
+     "corrige": [
+      "C’est un effet sur des tiers sans compensation.",
+      "Exemple : le bruit d’un atelier la nuit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi un plafond trop bas peut-il faire apparaître des ventes cachées ?",
+     "corrige": [
+      "Au prix imposé, des acheteurs ne trouvent pas le produit.",
+      "Certains acceptent de payer plus cher hors des règles, et des vendeurs en profitent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-marche-4",
+   "groupe": "Le marché, l’offre et la demande",
+   "titre": "Exercices corrigés : offre et demande",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Les prix sont en francs CFA et les quantités en kilos ou en unités."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Sur le marché du travail, qui offre du travail et qui en demande ?",
+     "corrige": [
+      "Sur le marché du travail, ce sont les personnes qui offrent leur travail et les entreprises qui le demandent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qd = 500 - 2p. Calcule la quantité demandée pour p = 100 et p = 150.",
+     "corrige": [
+      "Pour 100 : 500 - 200 = 300.",
+      "Pour 150 : 500 - 300 = 200."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Le thé devient très cher. Effet sur la demande de sucre, pour des ménages qui les consomment ensemble ?",
+     "corrige": [
+      "Ce sont des compléments : la demande de sucre tend à baisser."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Qd = 500 - 2p et Qo = 3p - 100. Trouve l’équilibre.",
+     "corrige": [
+      "500 - 2p = 3p - 100, donc 600 = 5p et p = 120.",
+      "Q = 500 - 240 = 260. Vérification : 360 - 100 = 260."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Avec les mêmes formules, l’État plafonne à 100. Décris la situation.",
+     "corrige": [
+      "Demande : 300. Offre : 200.",
+      "Excès de demande de 100 unités ; 200 sont échangées."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le prix d’un bien passe de 500 à 600 F et la quantité demandée de 200 à 180. Calcule l’élasticité.",
+     "corrige": [
+      "Prix : +20 %. Quantité : -10 %.",
+      "$e = \\dfrac{-10}{20} = -0{,}5$. La demande est peu élastique."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Qd = 500 - 2p, Qo = 3p - 100. La demande augmente : Qd = 600 - 2p. Compare les équilibres.",
+     "corrige": [
+      "Ancien : p = 120, Q = 260.",
+      "Nouveau : 600 - 2p = 3p - 100, donc p = 140 et Q = 320.",
+      "Le prix et la quantité montent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une taxe de 20 F par unité est payée par les vendeurs. L’offre devient Qo = 3(p - 20) - 100, p étant le prix payé par l’acheteur. Trouve l’équilibre avec Qd = 500 - 2p et dis qui supporte la taxe.",
+     "corrige": [
+      "Qo = 3p - 160.",
+      "500 - 2p = 3p - 160, donc p = 132 et Q = 236.",
+      "L’acheteur paie 132 au lieu de 120, soit 12 F de plus. Le vendeur garde 112, soit 8 F de moins.",
+      "La taxe de 20 F est partagée entre les deux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document fabriqué : « Cette année, la récolte d’oignons a doublé. Faute de lieux de stockage, les producteurs vendent tout en même temps. » Prévois le prix et propose une mesure.",
+     "corrige": [
+      "L’offre augmente fortement à la même période : le prix tend à chuter.",
+      "Des entrepôts adaptés permettraient d’étaler les ventes dans le temps.",
+      "Il faut aussi compter le coût des entrepôts et leur entretien."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Qd = 100 - 0,2p et Qo = 0,3p - 20. L’État garantit 260 F. Calcule le surplus et la dépense si l’État l’achète.",
+     "corrige": [
+      "Demande : 100 - 52 = 48 kg. Offre : 78 - 20 = 58 kg.",
+      "Surplus : 10 kg.",
+      "Dépense : 10 fois 260 = 2 600 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Additionne les demandes. À 500 F, trois acheteurs imaginaires veulent 4, 1 et 0 unités. Quelle est la demande du marché ?",
+     "corrige": [
+      "4 + 1 + 0 = 5 unités à 500 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan de composition : « L’État doit-il fixer les prix ? »",
+     "corrige": [
+      "I. Le prix libre informe et incite : une hausse signale la rareté et pousse à produire.",
+      "II. Il peut écarter les plus pauvres des biens nécessaires, ce qui justifie une intervention.",
+      "III. Fixer le prix a des effets : pénurie ou surplus. D’autres outils existent : subvention, aide ciblée, stocks.",
+      "Conclusion : intervenir selon le bien et la situation, en évaluant les coûts."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi des balances contrôlées sont-elles utiles aux acheteurs et aux vendeurs honnêtes ?",
+     "corrige": [
+      "L’acheteur ne peut pas toujours vérifier le poids : le contrôle réduit l’asymétrie d’information.",
+      "Le vendeur honnête n’est plus concurrencé par celui qui triche sur la quantité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Qd = 800 - 4p et Qo = 6p - 200. Trouve l’équilibre, puis la situation si le prix est 130.",
+     "corrige": [
+      "800 - 4p = 6p - 200, donc 1 000 = 10p et p = 100. Q = 400.",
+      "À 130 : demande 280, offre 580. Excès d’offre de 300 unités : le prix tend à baisser."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans un exercice, précise toujours les unités : un prix en francs par kilo, une quantité en kilos, une recette ou une dépense en francs."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Qd = 100 - 0,2p. Calcule la recette des vendeurs à p = 200, si tout ce qui est demandé est vendu.",
+     "corrige": [
+      "Quantité : 100 - 40 = 60 kg.",
+      "Recette : 200 fois 60 = 12 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Demande",
+       "Quantité voulue à un prix donné"
+      ],
+      [
+       "Offre",
+       "Quantité proposée à un prix donné"
+      ],
+      [
+       "Équilibre",
+       "Offre égale à la demande"
+      ],
+      [
+       "Élasticité",
+       "Réaction de la quantité au prix"
+      ],
+      [
+       "Externalité",
+       "Effet sur des tiers sans compensation"
+      ],
+      [
+       "Monopole",
+       "Un seul vendeur"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais définir offre, demande et prix d’équilibre.",
+      "Je sais distinguer déplacement sur la courbe et de la courbe.",
+      "Je sais résoudre un équilibre avec deux formules.",
+      "Je sais calculer une élasticité simple.",
+      "Je sais expliquer les effets d’un prix plafond ou plancher et les limites du marché."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-monnaie-1",
+   "groupe": "Monnaie, banques et inflation",
+   "titre": "Leçon 1 : la monnaie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un éleveur imaginaire veut des chaussures et n’a qu’une chèvre. Le cordonnier ne veut pas de chèvre. Que faire ? Sans monnaie, il faut trouver quelqu’un qui veut exactement ce qu’on offre et qui offre exactement ce qu’on veut. La monnaie lève cette difficulté."
+    },
+    {
+     "t": "titre",
+     "texte": "Le troc et ses limites"
+    },
+    {
+     "t": "definition",
+     "texte": "Le troc est l’échange direct d’un bien contre un autre, sans monnaie."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Il faut une double coïncidence des besoins.",
+      "Certains biens ne se divisent pas : on ne coupe pas une chèvre vivante.",
+      "Il est difficile de comparer les valeurs.",
+      "Certains biens se conservent mal."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les trois fonctions de la monnaie"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Elle permet de",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Unité de compte",
+       "Exprimer les prix",
+       "Une table à 25 000 F"
+      ],
+      [
+       "Intermédiaire des échanges",
+       "Payer",
+       "Acheter du riz"
+      ],
+      [
+       "Réserve de valeur",
+       "Garder pour plus tard",
+       "Épargner"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La monnaie est l’ensemble des moyens de paiement acceptés par tous dans une économie."
+    },
+    {
+     "t": "p",
+     "texte": "La monnaie vaut surtout par la confiance : chacun l’accepte parce qu’il sait que les autres l’accepteront. Les lois l’appuient en la désignant comme moyen de paiement."
+    },
+    {
+     "t": "titre",
+     "texte": "Les formes de la monnaie"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Les pièces et les billets, appelés monnaie fiduciaire. Fiduciaire vient d’un mot latin qui évoque la confiance.",
+      "La monnaie scripturale : les sommes inscrites sur les comptes en banque, qui circulent par virement ou par carte.",
+      "La monnaie électronique : une valeur stockée sur un support, comme un porte-monnaie mobile sur téléphone."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une carte bancaire ou un chèque ne sont pas la monnaie : ce sont des instruments pour faire circuler l’argent du compte."
+    },
+    {
+     "t": "p",
+     "texte": "La masse monétaire est la quantité de monnaie en circulation dans une économie. On la mesure avec des ensembles plus ou moins larges, qui contiennent les billets, les dépôts à vue et certains placements faciles à transformer en argent."
+    },
+    {
+     "t": "definition",
+     "texte": "Un dépôt à vue est de l’argent sur un compte qu’on peut retirer à tout moment."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives : billets 300, dépôts à vue 500, dépôts à terme 200, en milliards de F. Calcule la monnaie immédiatement disponible et l’ensemble avec les dépôts à terme.",
+     "corrige": [
+      "Disponible tout de suite : 300 + 500 = 800.",
+      "Avec les dépôts à terme : 800 + 200 = 1 000."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Petite histoire des formes de paiement"
+    },
+    {
+     "t": "p",
+     "texte": "Des sociétés ont utilisé comme monnaie des objets que tous acceptaient : coquillages, sel, barres de métal. En Afrique de l’Ouest, les cauris, de petits coquillages, ont longtemps servi aux échanges. Viennent ensuite les pièces, puis les billets, qui représentaient d’abord une somme de métal conservée. Aujourd’hui, l’essentiel de la monnaie est fait d’écritures sur des comptes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Qualité attendue",
+      "Pourquoi"
+     ],
+     "lignes": [
+      [
+       "Acceptée par tous",
+       "Pour payer partout"
+      ],
+      [
+       "Divisible",
+       "Pour rendre la monnaie"
+      ],
+      [
+       "Durable",
+       "Pour être gardée"
+      ],
+      [
+       "Difficile à imiter",
+       "Pour éviter la fraude"
+      ],
+      [
+       "Assez rare",
+       "Pour garder sa valeur"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Reconnaître la fonction utilisée",
+     "etapes": [
+      "Demande ce que la personne fait avec la monnaie.",
+      "Elle compare ou affiche des valeurs : unité de compte.",
+      "Elle paie : intermédiaire des échanges.",
+      "Elle garde pour plus tard : réserve de valeur."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une couturière imaginaire note le prix d’une robe, reçoit le paiement, puis garde une partie pour acheter une machine l’an prochain. Quelles fonctions apparaissent ?",
+     "corrige": [
+      "Noter le prix : unité de compte.",
+      "Recevoir le paiement : intermédiaire des échanges.",
+      "Garder pour l’an prochain : réserve de valeur."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Liquidité"
+    },
+    {
+     "t": "definition",
+     "texte": "La liquidité d’un bien est la facilité avec laquelle on peut l’utiliser pour payer, sans perte et sans délai."
+    },
+    {
+     "t": "p",
+     "texte": "Le billet est parfaitement liquide. Une parcelle de terre ne l’est pas : il faut trouver un acheteur, négocier, parfois vendre moins cher. Garder des billets est pratique mais ne rapporte rien ; placer son argent rapporte, mais on le retrouve moins vite."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Bien",
+      "Liquidité"
+     ],
+     "lignes": [
+      [
+       "Billet",
+       "Totale"
+      ],
+      [
+       "Dépôt à vue",
+       "Très forte"
+      ],
+      [
+       "Dépôt à terme",
+       "Moyenne"
+      ],
+      [
+       "Maison",
+       "Faible"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une famille veut se protéger d’une dépense imprévue. Elle hésite entre garder 50 000 F sur un dépôt à vue et acheter un objet à revendre. Conseille.",
+     "corrige": [
+      "Une dépense imprévue demande de l’argent disponible tout de suite.",
+      "Le dépôt à vue est très liquide ; l’objet demande de trouver un acheteur et peut se vendre à perte.",
+      "Le dépôt à vue répond mieux à ce besoin."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La monnaie mobile"
+    },
+    {
+     "t": "p",
+     "texte": "Avec un téléphone, on peut déposer de l’argent chez un agent, l’envoyer à un proche ou payer un marchand. La valeur envoyée correspond à de l’argent remis au service : elle change de support et de main. Ce système facilite les envois vers les villages éloignés des banques."
+    },
+    {
+     "t": "p",
+     "texte": "Il a aussi des risques : frais, panne de réseau, erreur de numéro, tromperie. Garde ton code secret pour toi et vérifie le numéro avant de valider."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle fonction de la monnaie joue-t-on quand on affiche le prix d’un téléphone ?",
+     "corrige": [
+      "La fonction d’unité de compte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une forte hausse des prix affaiblit quelle fonction surtout ? Explique.",
+     "corrige": [
+      "La réserve de valeur.",
+      "La somme gardée permet d’acheter moins de biens plus tard."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-monnaie-2",
+   "groupe": "Monnaie, banques et inflation",
+   "titre": "Leçon 2 : les banques et la banque centrale",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une marchande imaginaire dépose 100 000 F à la banque. La banque ne garde pas tout dans son coffre. Elle en prête une partie à un tailleur, qui paie son fournisseur, qui dépose à son tour. De la monnaie nouvelle apparaît."
+    },
+    {
+     "t": "titre",
+     "texte": "Le rôle des banques"
+    },
+    {
+     "t": "p",
+     "texte": "Une banque reçoit les dépôts, fait des prêts et gère les paiements. Elle est rémunérée par des intérêts et des frais."
+    },
+    {
+     "t": "definition",
+     "texte": "Un intérêt est le prix payé pour emprunter de l’argent, ou reçu pour l’avoir prêté."
+    },
+    {
+     "t": "formule",
+     "texte": "I = C \\times t \\times n"
+    },
+    {
+     "t": "p",
+     "texte": "Formule des intérêts simples : C est le capital, t le taux par an écrit en nombre décimal, n le nombre d’années."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On emprunte 200 000 F à 9 % par an pendant 2 ans, intérêts simples.",
+     "corrige": [
+      "$I = 200\\,000 \\times 0{,}09 \\times 2 = 36\\,000$ F.",
+      "Somme à rendre : 236 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Intérêts composés"
+    },
+    {
+     "t": "p",
+     "texte": "Avec les intérêts composés, les intérêts d’une année s’ajoutent au capital et produisent à leur tour des intérêts."
+    },
+    {
+     "t": "formule",
+     "texte": "C_n = C \\times (1+t)^n"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On place 100 000 F à 5 % pendant 2 ans, intérêts composés.",
+     "corrige": [
+      "Après un an : 105 000 F.",
+      "Après deux ans : $105\\,000 \\times 1{,}05 = 110\\,250$ F.",
+      "En intérêts simples, on aurait 110 000 F : la différence de 250 F est l’intérêt sur l’intérêt."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le crédit : utile et risqué"
+    },
+    {
+     "t": "p",
+     "texte": "Le crédit permet d’acheter une charrue avant d’avoir gagné la somme, et de rembourser avec ce qu’elle rapporte. Il devient dangereux quand le revenu attendu ne vient pas. Le prêteur étudie donc le projet et demande souvent une garantie, c’est-à-dire un bien ou une personne qui couvre la dette en cas de défaut."
+    },
+    {
+     "t": "p",
+     "texte": "La microfinance propose de petits prêts et de l’épargne à des personnes que les banques classiques servent peu. La tontine, très pratiquée, réunit des membres qui cotisent et reçoivent la somme chacun à son tour. Elle aide à épargner, mais elle repose sur la confiance et ne crée pas, à elle seule, de monnaie nouvelle : elle fait circuler celle des membres."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Banque",
+      "Tontine"
+     ],
+     "lignes": [
+      [
+       "Cadre",
+       "Contrôlé par des règles",
+       "Accord du groupe"
+      ],
+      [
+       "Argent",
+       "Dépôts et prêts",
+       "Cotisations tournantes"
+      ],
+      [
+       "Force",
+       "Grandes sommes",
+       "Simplicité, solidarité"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La création de monnaie par le crédit"
+    },
+    {
+     "t": "p",
+     "texte": "Quand une banque accorde un prêt, elle inscrit la somme sur le compte de l’emprunteur : ce dépôt est de la monnaie nouvelle. Au remboursement, cette monnaie est détruite. On dit que les crédits font les dépôts."
+    },
+    {
+     "t": "p",
+     "texte": "Un modèle simple illustre la multiplication. Supposons que chaque banque garde 10 % de chaque dépôt comme réserve et prête le reste, et que tout revienne en dépôt."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Étape",
+      "Dépôt (F)",
+      "Prêt (F)"
+     ],
+     "lignes": [
+      [
+       "1",
+       "100 000",
+       "90 000"
+      ],
+      [
+       "2",
+       "90 000",
+       "81 000"
+      ],
+      [
+       "3",
+       "81 000",
+       "72 900"
+      ]
+     ]
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Dépôts totaux} = \\dfrac{\\text{dépôt initial}}{\\text{taux de réserve}}"
+    },
+    {
+     "t": "p",
+     "texte": "Ici 100 000 divisés par 0,1 donnent 1 000 000 F de dépôts au maximum, dont 900 000 F créés en plus du dépôt de départ."
+    },
+    {
+     "t": "attention",
+     "texte": "Ce calcul est un maximum théorique. En réalité, des gens gardent des billets, les banques ne prêtent pas tout ce qu’elles peuvent et il faut des emprunteurs solvables, capables de rembourser."
+    },
+    {
+     "t": "titre",
+     "texte": "La confiance et les risques"
+    },
+    {
+     "t": "p",
+     "texte": "Une banque ne conserve qu’une partie des dépôts en caisse. Si tous les clients réclamaient leur argent le même jour, elle ne pourrait pas tout rendre d’un coup, même avec de bons prêts. C’est la panique bancaire : la peur suffit à la provoquer."
+    },
+    {
+     "t": "p",
+     "texte": "Pour l’éviter, les banques doivent garder assez de ressources propres et liquides, des autorités les contrôlent, et la banque centrale peut leur prêter en urgence."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi une simple rumeur peut-elle mettre en difficulté une banque ?",
+     "corrige": [
+      "Les dépôts ont été en partie prêtés.",
+      "Si beaucoup de clients les retirent en même temps à cause de la rumeur, les réserves ne suffisent pas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La banque centrale"
+    },
+    {
+     "t": "definition",
+     "texte": "La banque centrale est l’institution qui émet les billets, veille à la monnaie et agit sur le crédit."
+    },
+    {
+     "t": "p",
+     "texte": "Dans l’UEMOA, c’est la Banque centrale des États de l’Afrique de l’Ouest, la BCEAO, dont le siège est à Dakar. Elle émet le franc CFA de cette zone, dont la parité avec l’euro est fixe : 1 euro vaut 655,957 F."
+    },
+    {
+     "t": "definition",
+     "texte": "Une parité fixe est un taux de change maintenu constant entre deux monnaies."
+    },
+    {
+     "t": "p",
+     "texte": "La banque centrale agit par plusieurs outils : le taux d’intérêt auquel elle prête aux banques, appelé taux directeur, et les réserves obligatoires, part des dépôts que les banques doivent conserver."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Décision",
+      "Effet attendu sur le crédit"
+     ],
+     "lignes": [
+      [
+       "Hausse du taux directeur",
+       "Freine"
+      ],
+      [
+       "Baisse du taux directeur",
+       "Encourage"
+      ],
+      [
+       "Hausse des réserves obligatoires",
+       "Freine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces effets ne sont pas immédiats et dépendent de la réaction des banques et des emprunteurs."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule les intérêts simples de 50 000 F à 6 % pendant 3 ans.",
+     "corrige": [
+      "$50\\,000 \\times 0{,}06 \\times 3 = 9\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Avec une réserve de 20 %, quel maximum de dépôts un dépôt initial de 40 000 F permet-il dans le modèle ?",
+     "corrige": [
+      "$\\dfrac{40\\,000}{0{,}2} = 200\\,000$ F, dont 160 000 F créés."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-monnaie-3",
+   "groupe": "Monnaie, banques et inflation",
+   "titre": "Leçon 3 : l’inflation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Il y a un an, imaginons, 1 000 F achetaient deux kilos de riz. Aujourd’hui ils n’en achètent plus qu’un kilo et demi. La monnaie a perdu une partie de son pouvoir d’achat."
+    },
+    {
+     "t": "titre",
+     "texte": "L’inflation"
+    },
+    {
+     "t": "definition",
+     "texte": "L’inflation est une hausse générale et durable des prix. La déflation est une baisse générale et durable des prix."
+    },
+    {
+     "t": "p",
+     "texte": "La hausse d’un seul produit n’est pas l’inflation. On la mesure avec l’indice des prix à la consommation, calculé à partir d’un panier de biens et services représentatif des achats des ménages."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Inflation} = \\dfrac{I_2 - I_1}{I_1} \\times 100"
+    },
+    {
+     "t": "exemple",
+     "enonce": "L’indice passe de 120 à 126.",
+     "corrige": [
+      "$\\dfrac{126 - 120}{120} \\times 100 = 5$ %."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Quand l’inflation passe de 6 % à 2 %, les prix montent encore, mais moins vite. C’est la désinflation, pas la baisse des prix."
+    },
+    {
+     "t": "titre",
+     "texte": "Le pouvoir d’achat"
+    },
+    {
+     "t": "definition",
+     "texte": "Le pouvoir d’achat est la quantité de biens et de services qu’un revenu permet d’acheter."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Revenu réel} = \\dfrac{\\text{revenu nominal}}{\\text{indice des prix}} \\times 100"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un salaire passe de 100 000 à 104 000 F et l’indice de 100 à 108.",
+     "corrige": [
+      "Revenu réel : $\\dfrac{104\\,000}{108} \\times 100 \\approx 96\\,296$ F.",
+      "Le pouvoir d’achat baisse d’environ 3,7 %, alors que le salaire a monté."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les causes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cause",
+      "Mécanisme"
+     ],
+     "lignes": [
+      [
+       "Demande",
+       "Elle dépasse ce qu’on peut produire"
+      ],
+      [
+       "Coûts",
+       "Matières ou carburant plus chers"
+      ],
+      [
+       "Importations",
+       "Prix étrangers ou change"
+      ],
+      [
+       "Monnaie",
+       "Crédit trop rapide face à la production"
+      ],
+      [
+       "Récoltes",
+       "Aliments plus rares"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Plusieurs causes agissent souvent ensemble. Une spirale peut apparaître : les prix montent, les salaires sont relevés, les coûts montent, les prix montent encore."
+    },
+    {
+     "t": "titre",
+     "texte": "Gagnants et perdants"
+    },
+    {
+     "t": "p",
+     "texte": "Ceux dont le revenu ne suit pas, comme certaines personnes à revenu fixe, perdent. Les épargnants qui gardent des billets perdent. Un emprunteur à taux fixe peut gagner, car il rembourse avec une monnaie qui vaut moins."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{taux réel} \\approx \\text{taux nominal} - \\text{inflation}"
+    },
+    {
+     "t": "p",
+     "texte": "Avec un placement à 4 % et une inflation de 6 %, le taux réel est d’environ -2 % : le placement perd du pouvoir d’achat."
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer un indice avec un panier"
+    },
+    {
+     "t": "p",
+     "texte": "Exemple fictif. Une famille achète chaque mois 20 kilos de riz et 5 litres d’huile. L’année de base, le riz coûte 400 F le kilo et l’huile 1 000 F le litre. L’année suivante, ils coûtent 440 F et 1 100 F."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Produit",
+      "Base (F)",
+      "Suivante (F)"
+     ],
+     "lignes": [
+      [
+       "Riz, 20 kg",
+       "8 000",
+       "8 800"
+      ],
+      [
+       "Huile, 5 L",
+       "5 000",
+       "5 500"
+      ],
+      [
+       "Total",
+       "13 000",
+       "14 300"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’indice vaut 14 300 divisé par 13 000, fois 100, soit 110. L’inflation de ce panier est de 10 %. Les quantités restent les mêmes : seuls les prix changent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Même panier, mais le riz passe à 480 F et l’huile reste à 1 000 F. Calcule l’indice.",
+     "corrige": [
+      "Coût : 20 fois 480 + 5 fois 1 000 = 9 600 + 5 000 = 14 600 F.",
+      "Indice : $\\dfrac{14\\,600}{13\\,000} \\times 100 \\approx 112{,}3$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le riz pèse beaucoup dans ce panier : sa hausse compte plus que celle d’un produit rarement acheté. Ce poids de chaque produit s’appelle sa pondération."
+    },
+    {
+     "t": "titre",
+     "texte": "Inflation et vie quotidienne"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque famille a son propre panier. Celle qui dépense surtout pour la nourriture ressent fortement une hausse des céréales, même si l’indice général monte peu. L’indice publié est une moyenne : il ne décrit pas exactement chaque foyer."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une famille dépense 60 % de son budget en nourriture et 40 % pour le reste. La nourriture monte de 10 % et le reste de 0 %. Quelle hausse subit-elle ?",
+     "corrige": [
+      "$0{,}6 \\times 10 + 0{,}4 \\times 0 = 6$ %.",
+      "Une famille qui ne consacre que 20 % de son budget à la nourriture ne subirait que 2 %."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour se protéger, on peut comparer les prix, acheter en commun ou stocker ce qui se conserve. Si beaucoup de personnes stockent par peur, la demande monte d’un coup et peut pousser encore les prix."
+    },
+    {
+     "t": "titre",
+     "texte": "Le taux de change"
+    },
+    {
+     "t": "p",
+     "texte": "Le taux de change est le prix d’une monnaie dans une autre. La parité fixe avec l’euro supprime les variations entre ces deux monnaies, mais le franc CFA varie face au dollar quand l’euro varie face au dollar. Si le dollar devient plus cher, un produit importé payé en dollars coûte plus de francs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une pièce coûte 100 dollars. Le dollar passe de 600 à 660 F.",
+     "corrige": [
+      "Avant : 100 fois 600 = 60 000 F.",
+      "Après : 100 fois 660 = 66 000 F.",
+      "La pièce coûte 10 % de plus, sans que son prix en dollars ait changé."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La parité fixe fait débat. Ses partisans soulignent la stabilité des prix et des échanges. Ses critiques jugent que la zone ne peut pas ajuster son taux de change à ses besoins et que la monnaie dépend des choix d’autrui. Une bonne copie présente les deux côtés."
+    },
+    {
+     "t": "titre",
+     "texte": "Lutter contre l’inflation"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La banque centrale relève son taux pour freiner le crédit.",
+      "L’État peut réduire un déficit, c’est-à-dire l’écart entre ses dépenses et ses recettes.",
+      "Améliorer la production, le transport et le stockage pour augmenter l’offre."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La BCEAO vise une inflation située entre 1 % et 3 %. Freiner trop fort peut aussi ralentir l’activité et l’emploi : il faut arbitrer."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un indice passe de 200 à 210. Calcule l’inflation.",
+     "corrige": [
+      "$\\dfrac{210 - 200}{200} \\times 100 = 5$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Placement à 7 %, inflation 2 %. Donne le taux réel approché.",
+     "corrige": [
+      "7 - 2 = 5 % environ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--f-monnaie-4",
+   "groupe": "Monnaie, banques et inflation",
+   "titre": "Exercices corrigés : monnaie et inflation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Toutes les données sont fictives, sauf les noms des institutions."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois fonctions de la monnaie.",
+     "corrige": [
+      "Unité de compte, intermédiaire des échanges, réserve de valeur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe : billet, dépôt sur compte, carte bancaire.",
+     "corrige": [
+      "Billet : monnaie fiduciaire.",
+      "Dépôt : monnaie scripturale.",
+      "Carte : instrument de paiement, pas de la monnaie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Intérêts simples de 80 000 F à 5 % pendant 4 ans ?",
+     "corrige": [
+      "$80\\,000 \\times 0{,}05 \\times 4 = 16\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Avec une réserve de 25 %, un dépôt de 60 000 F : quel maximum de dépôts, et quelle monnaie créée ?",
+     "corrige": [
+      "$\\dfrac{60\\,000}{0{,}25} = 240\\,000$ F.",
+      "Créée en plus : 180 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un panier coûtait 15 000 F, il coûte 16 200 F. Quel taux d’inflation pour ce panier, et quel indice si la base est 100 ?",
+     "corrige": [
+      "$\\dfrac{1\\,200}{15\\,000} \\times 100 = 8$ %.",
+      "Indice : 108."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi un prix qui monte pour une seule marchandise n’est-il pas l’inflation ?",
+     "corrige": [
+      "L’inflation est une hausse générale et durable.",
+      "Une mauvaise récolte d’un produit peut monter son prix sans que l’ensemble des prix bouge."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une famille consacre 70 % de son budget à la nourriture, qui monte de 8 %, et 30 % au reste, qui monte de 2 %. Calcule la hausse subie.",
+     "corrige": [
+      "$0{,}7 \\times 8 + 0{,}3 \\times 2 = 6{,}2$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Qu’est-ce que la liquidité ? Compare un billet et une parcelle.",
+     "corrige": [
+      "C’est la facilité à payer avec un bien sans délai ni perte.",
+      "Le billet paie tout de suite ; la parcelle doit d’abord être vendue."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un salaire de 150 000 F augmente de 5 %, l’indice passe de 100 à 110. Que devient le pouvoir d’achat ?",
+     "corrige": [
+      "Nouveau salaire : 157 500 F.",
+      "Revenu réel : $\\dfrac{157\\,500}{110} \\times 100 \\approx 143\\,182$ F.",
+      "Variation : $\\dfrac{143\\,182 - 150\\,000}{150\\,000} \\times 100 \\approx -4{,}5$ %.",
+      "Le pouvoir d’achat diminue."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document fabriqué : « Le carburant augmente, les transporteurs relèvent leurs tarifs, les vivres arrivent plus chers au marché. » Identifie le type d’inflation et propose une mesure.",
+     "corrige": [
+      "C’est une inflation par les coûts : la hausse du carburant se transmet.",
+      "Mesures possibles : améliorer le transport et le stockage, aider de façon ciblée les ménages modestes.",
+      "Une hausse du taux directeur n’agit pas directement sur la cause."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction et le plan : « Les banques créent-elles la richesse ? »",
+     "corrige": [
+      "Introduction : un prêt fait apparaître de l’argent sur un compte. Une richesse est un bien ou un service utile ; la monnaie est un moyen de paiement. Créer de la monnaie, est-ce créer de la richesse ?",
+      "I. Le crédit crée de la monnaie.",
+      "II. La richesse vient de la production : le crédit ne la crée que s’il finance une activité utile.",
+      "III. Un crédit mal utilisé nourrit des dettes et des hausses de prix.",
+      "Conclusion : la banque facilite la production, elle ne la remplace pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un emprunteur reçoit 100 000 F et rend 108 000 F un an plus tard. L’inflation a été de 8 %. Que peut-on dire ?",
+     "corrige": [
+      "Taux nominal : 8 %.",
+      "Valeur réelle rendue : $\\dfrac{108\\,000}{108} \\times 100 = 100\\,000$ F.",
+      "Le taux réel est nul : le prêteur retrouve le même pouvoir d’achat, sans gain."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Intérêts composés : 200 000 F à 10 % pendant 2 ans. Combien obtient-on ?",
+     "corrige": [
+      "$200\\,000 \\times 1{,}1^2 = 242\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un panier de 10 kg de mil et 2 L de lait coûte d’abord 10 fois 300 + 2 fois 500, puis le mil passe à 330 F et le lait à 600 F. Calcule l’indice.",
+     "corrige": [
+      "Base : 4 000 F.",
+      "Ensuite : 3 300 + 1 200 = 4 500 F.",
+      "Indice : $\\dfrac{4\\,500}{4\\,000} \\times 100 = 112{,}5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « L’inflation est-elle toujours un mal ? »",
+     "corrige": [
+      "I. Elle réduit le pouvoir d’achat et brouille les prévisions, surtout quand elle est forte.",
+      "II. Une hausse modérée et régulière laisse de la marge et évite que l’on repousse les achats comme pendant une déflation.",
+      "III. Tout dépend du niveau, de la cause et de la protection des revenus modestes.",
+      "Conclusion : on cherche la stabilité plutôt que des prix qui ne bougent jamais."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une tontine fictive réunit 10 membres qui cotisent 5 000 F par mois. Combien reçoit le bénéficiaire du mois ? Que reçoit chacun sur le cycle complet ? A-t-on créé de la monnaie ?",
+     "corrige": [
+      "Chaque mois : 10 fois 5 000 = 50 000 F.",
+      "Sur 10 mois, chacun verse 50 000 F et reçoit une fois 50 000 F.",
+      "La tontine fait circuler l’argent des membres, elle n’en crée pas. Son avantage est de disposer d’une grande somme plus tôt, sauf pour le dernier."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Fiduciaire",
+       "Pièces et billets"
+      ],
+      [
+       "Scripturale",
+       "Argent inscrit sur un compte"
+      ],
+      [
+       "Taux directeur",
+       "Taux fixé par la banque centrale"
+      ],
+      [
+       "Liquidité",
+       "Facilité à payer avec un bien"
+      ],
+      [
+       "Inflation",
+       "Hausse générale et durable des prix"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer les fonctions et formes de la monnaie.",
+      "Je sais calculer des intérêts simples.",
+      "Je sais expliquer la création monétaire par le crédit et ses limites.",
+      "Je sais calculer une inflation et un pouvoir d’achat.",
+      "Je sais citer le rôle de la banque centrale dans l’UEMOA."
+     ]
     }
    ]
   }
  ],
  "quiz": [
   {
-   "id": "TERM-TSECO-economie--q-bases",
-   "titre": "Quiz : marché, PIB et croissance",
+   "id": "TERM-TSECO-economie--q-circuit-pib",
+   "groupe": "Le circuit économique et le PIB",
+   "titre": "Quiz : circuit économique et PIB",
    "questions": [
     {
-     "q": "Le prix d’équilibre est celui pour lequel :",
+     "q": "Quel flux est monétaire ?",
      "choix": [
-      "le vendeur fait le plus grand bénéfice possible",
-      "la quantité offerte est égale à la quantité demandée",
-      "l’État fixe le montant"
+      "Une heure de travail",
+      "Le paiement d’un salaire",
+      "La livraison d’un sac",
+      "Une consultation"
      ],
      "bonne": 1,
-     "explication": "À ce prix, tout ce qui est offert trouve un acheteur, et inversement."
+     "explication": "Le paiement est en argent ; les autres sont des biens ou des services."
     },
     {
-     "q": "Le prix est fixé au-dessous du prix d’équilibre. On observe en général :",
+     "q": "La valeur ajoutée est égale à :",
      "choix": [
-      "une surproduction",
-      "aucun changement",
-      "une pénurie"
-     ],
-     "bonne": 2,
-     "explication": "Le prix bas attire plus d’acheteurs et décourage des vendeurs : la demande dépasse l’offre."
-    },
-    {
-     "q": "Une entreprise produit pour 900 000 F et utilise 350 000 F de consommations intermédiaires. Sa valeur ajoutée est :",
-     "choix": [
-      "550 000 F",
-      "1 250 000 F",
-      "350 000 F",
-      "900 000 F"
+      "production moins consommations intermédiaires",
+      "ventes plus achats",
+      "salaires moins impôts"
      ],
      "bonne": 0,
-     "explication": "$900\\,000 - 350\\,000 = 550\\,000$ F."
+     "explication": "On retire ce que l’entreprise a acheté et transformé."
     },
     {
-     "q": "Pour mesurer la croissance sans l’effet de la hausse des prix, on utilise :",
+     "q": "Une entreprise achète 40 000 F de tissu et vend 100 000 F d’habits. Sa valeur ajoutée est :",
      "choix": [
-      "le PIB nominal",
-      "le total des ventes",
-      "le budget de l’État",
-      "le PIB réel"
+      "140 000 F",
+      "100 000 F",
+      "60 000 F",
+      "40 000 F"
+     ],
+     "bonne": 2,
+     "explication": "100 000 - 40 000 = 60 000 F."
+    },
+    {
+     "q": "Dans le PIB par les dépenses, les importations sont :",
+     "choix": [
+      "ajoutées",
+      "ignorées dans tous les cas",
+      "ajoutées deux fois",
+      "soustraites"
      ],
      "bonne": 3,
-     "explication": "Le PIB réel est calculé en retirant l’effet de la variation des prix."
+     "explication": "Elles sont contenues dans C, I, G et ne sont pas produites dans le pays."
+    },
+    {
+     "q": "C = 50, I = 10, G = 20, X = 15, M = 5. Le PIB vaut :",
+     "choix": [
+      "90",
+      "100",
+      "80",
+      "70"
+     ],
+     "bonne": 0,
+     "explication": "50 + 10 + 20 + 15 - 5 = 90."
+    },
+    {
+     "q": "Le PIB réel sert à retirer :",
+     "choix": [
+      "l’effet de la population",
+      "l’effet des prix",
+      "l’effet des impôts"
+     ],
+     "bonne": 1,
+     "explication": "Il est calculé avec les prix d’une année de référence."
+    },
+    {
+     "q": "Le PIB réel passe de 500 à 520. La croissance est :",
+     "choix": [
+      "20 %",
+      "3,8 %",
+      "4 %",
+      "5 %"
+     ],
+     "bonne": 2,
+     "explication": "20 divisé par 500 donne 0,04, soit 4 %."
+    },
+    {
+     "q": "Quelle est une fuite du circuit ?",
+     "choix": [
+      "L’exportation",
+      "La dépense publique",
+      "L’investissement",
+      "L’épargne"
+     ],
+     "bonne": 3,
+     "explication": "L’épargne est un revenu non dépensé ; les trois autres sont des injections."
+    },
+    {
+     "q": "« Intérieur » dans PIB signifie :",
+     "choix": [
+      "produit sur le territoire",
+      "produit par les nationaux partout",
+      "vendu dans le pays"
+     ],
+     "bonne": 0,
+     "explication": "La nationalité du producteur ne compte pas."
+    },
+    {
+     "q": "Lequel n’est pas compté dans le PIB ?",
+     "choix": [
+      "Un repas vendu au restaurant",
+      "La cuisine faite chez soi sans paiement",
+      "Un transport payé"
+     ],
+     "bonne": 1,
+     "explication": "Le travail domestique non rémunéré n’entre pas dans le calcul."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--q-croissance",
+   "groupe": "Croissance et développement",
+   "titre": "Quiz : croissance et développement",
+   "questions": [
+    {
+     "q": "La croissance se mesure surtout avec :",
+     "choix": [
+      "le PIB réel",
+      "le PIB en valeur seulement",
+      "le nombre d’habitants"
+     ],
+     "bonne": 0,
+     "explication": "Le PIB réel retire l’effet des prix."
+    },
+    {
+     "q": "Un PIB passe de 400 à 420. La croissance est :",
+     "choix": [
+      "20 %",
+      "5 %",
+      "4,8 %",
+      "2 %"
+     ],
+     "bonne": 1,
+     "explication": "20 divisé par 400 donne 0,05."
+    },
+    {
+     "q": "Le PIB croît de 2 % et la population de 3 %. Le PIB par habitant :",
+     "choix": [
+      "augmente",
+      "reste le même",
+      "diminue"
+     ],
+     "bonne": 2,
+     "explication": "1,02 divisé par 1,03 est inférieur à 1."
+    },
+    {
+     "q": "Quel élément ne fait pas partie des dimensions de l’IDH ?",
+     "choix": [
+      "La santé",
+      "L’éducation",
+      "Le niveau de vie",
+      "La valeur des exportations"
+     ],
+     "bonne": 3,
+     "explication": "L’IDH combine santé, éducation et revenu."
+    },
+    {
+     "q": "La croissance intensive vient :",
+     "choix": [
+      "d’une meilleure productivité",
+      "seulement de plus de travailleurs",
+      "d’une hausse des prix"
+     ],
+     "bonne": 0,
+     "explication": "On produit davantage avec les mêmes moyens."
+    },
+    {
+     "q": "Trois ans à 10 % de croissance multiplient la production par :",
+     "choix": [
+      "1,30",
+      "1,331",
+      "3"
+     ],
+     "bonne": 1,
+     "explication": "1,1 au cube vaut 1,331."
+    },
+    {
+     "q": "Un éleveur travaille dans le secteur :",
+     "choix": [
+      "tertiaire",
+      "secondaire",
+      "primaire"
+     ],
+     "bonne": 2,
+     "explication": "L’élevage relève du secteur primaire."
+    },
+    {
+     "q": "Le développement durable pense aussi :",
+     "choix": [
+      "aux générations futures",
+      "au seul profit immédiat",
+      "à la seule industrie"
+     ],
+     "bonne": 0,
+     "explication": "Il répond au présent sans compromettre l’avenir."
+    },
+    {
+     "q": "Revenus : 5, 5, 5 et 25. La moyenne est :",
+     "choix": [
+      "5",
+      "10",
+      "25",
+      "40"
+     ],
+     "bonne": 1,
+     "explication": "La somme 40 divisée par 4 donne 10, au-dessus de trois revenus sur quatre."
+    },
+    {
+     "q": "Transformer une matière sur place permet surtout :",
+     "choix": [
+      "d’éviter tout coût",
+      "de supprimer les prix",
+      "d’ajouter de la valeur"
+     ],
+     "bonne": 2,
+     "explication": "La transformation crée de la valeur ajoutée, mais demande des investissements."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--q-marche",
+   "groupe": "Le marché, l’offre et la demande",
+   "titre": "Quiz : marché, offre et demande",
+   "questions": [
+    {
+     "q": "Quand le prix d’un bien monte, toutes choses égales, la quantité demandée en général :",
+     "choix": [
+      "baisse",
+      "monte",
+      "ne change jamais"
+     ],
+     "bonne": 0,
+     "explication": "C’est la loi de la demande dans le cas courant."
+    },
+    {
+     "q": "Qd = 100 - 0,2p. Pour p = 250, Qd vaut :",
+     "choix": [
+      "75",
+      "50",
+      "25",
+      "150"
+     ],
+     "bonne": 1,
+     "explication": "0,2 fois 250 vaut 50, et 100 - 50 = 50."
+    },
+    {
+     "q": "Qd = 80 - p et Qo = p - 20. Le prix d’équilibre est :",
+     "choix": [
+      "30",
+      "60",
+      "50",
+      "20"
+     ],
+     "bonne": 2,
+     "explication": "80 - p = p - 20 donne 100 = 2p, donc p = 50."
+    },
+    {
+     "q": "Une mauvaise récolte provoque d’abord :",
+     "choix": [
+      "une hausse de l’offre",
+      "une hausse de la demande",
+      "aucun changement",
+      "une baisse de l’offre"
+     ],
+     "bonne": 3,
+     "explication": "À chaque prix, les producteurs ont moins à vendre."
+    },
+    {
+     "q": "Au-dessus du prix d’équilibre, on observe :",
+     "choix": [
+      "un excès d’offre",
+      "un excès de demande",
+      "une égalité"
+     ],
+     "bonne": 0,
+     "explication": "Les vendeurs proposent plus que ce que les acheteurs veulent."
+    },
+    {
+     "q": "Une élasticité de -0,3 indique une demande :",
+     "choix": [
+      "très élastique",
+      "peu élastique",
+      "impossible"
+     ],
+     "bonne": 1,
+     "explication": "La valeur sans le signe est inférieure à 1."
+    },
+    {
+     "q": "Le maïs et le mil, pour beaucoup de ménages, sont :",
+     "choix": [
+      "des compléments",
+      "des taxes",
+      "des substituts"
+     ],
+     "bonne": 2,
+     "explication": "L’un peut remplacer l’autre."
+    },
+    {
+     "q": "Un prix plafond sous l’équilibre crée :",
+     "choix": [
+      "un excès de demande",
+      "un excès d’offre",
+      "une hausse de l’offre"
+     ],
+     "bonne": 0,
+     "explication": "Les acheteurs veulent plus que ce que les vendeurs proposent à ce prix."
+    },
+    {
+     "q": "Un marché avec un seul vendeur est :",
+     "choix": [
+      "un oligopole",
+      "un monopole",
+      "une concurrence parfaite"
+     ],
+     "bonne": 1,
+     "explication": "Le monopole désigne le vendeur unique."
+    },
+    {
+     "q": "La pollution d’un atelier subie par les voisins est :",
+     "choix": [
+      "un bien public",
+      "une subvention",
+      "une externalité négative"
+     ],
+     "bonne": 2,
+     "explication": "Des tiers subissent un effet sans compensation."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--q-monnaie",
+   "groupe": "Monnaie, banques et inflation",
+   "titre": "Quiz : monnaie, banques et inflation",
+   "questions": [
+    {
+     "q": "Afficher un prix, c’est utiliser la monnaie comme :",
+     "choix": [
+      "unité de compte",
+      "réserve de valeur",
+      "bien de consommation"
+     ],
+     "bonne": 0,
+     "explication": "Elle sert à mesurer et comparer les valeurs."
+    },
+    {
+     "q": "Les sommes sur un compte bancaire sont de la monnaie :",
+     "choix": [
+      "fiduciaire",
+      "scripturale",
+      "métallique"
+     ],
+     "bonne": 1,
+     "explication": "Elles sont inscrites en écritures et circulent par virement."
+    },
+    {
+     "q": "Intérêts simples de 100 000 F à 7 % sur 2 ans :",
+     "choix": [
+      "7 000 F",
+      "14 490 F",
+      "14 000 F",
+      "140 000 F"
+     ],
+     "bonne": 2,
+     "explication": "100 000 fois 0,07 fois 2 = 14 000 F."
+    },
+    {
+     "q": "Dans l’UEMOA, la banque centrale est :",
+     "choix": [
+      "la BOAD",
+      "la Banque mondiale",
+      "le FMI",
+      "la BCEAO"
+     ],
+     "bonne": 3,
+     "explication": "La BCEAO émet le franc CFA de l’Union."
+    },
+    {
+     "q": "Réserve de 10 %, dépôt initial 5 000 F : maximum de dépôts dans le modèle :",
+     "choix": [
+      "50 000 F",
+      "5 500 F",
+      "500 F"
+     ],
+     "bonne": 0,
+     "explication": "5 000 divisés par 0,1 = 50 000 F."
+    },
+    {
+     "q": "Un indice passe de 100 à 104. L’inflation est :",
+     "choix": [
+      "104 %",
+      "4 %",
+      "0,4 %"
+     ],
+     "bonne": 1,
+     "explication": "(104 - 100) divisé par 100 donne 4 %."
+    },
+    {
+     "q": "L’inflation passe de 5 % à 2 %. Les prix :",
+     "choix": [
+      "baissent",
+      "restent fixes",
+      "montent moins vite"
+     ],
+     "bonne": 2,
+     "explication": "C’est la désinflation."
+    },
+    {
+     "q": "Que se passe-t-il au remboursement d’un crédit ?",
+     "choix": [
+      "De la monnaie est détruite",
+      "De la monnaie est créée",
+      "Rien ne change jamais"
+     ],
+     "bonne": 0,
+     "explication": "La monnaie créée à l’octroi du prêt disparaît au remboursement."
+    },
+    {
+     "q": "Taux nominal 3 %, inflation 5 %. Le taux réel approché est :",
+     "choix": [
+      "8 %",
+      "-2 %",
+      "2 %"
+     ],
+     "bonne": 1,
+     "explication": "3 - 5 = -2 %."
+    },
+    {
+     "q": "Pour freiner le crédit, la banque centrale peut :",
+     "choix": [
+      "baisser son taux",
+      "supprimer les réserves",
+      "relever son taux directeur"
+     ],
+     "bonne": 2,
+     "explication": "Emprunter devient plus cher."
     }
    ]
   }

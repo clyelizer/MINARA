@@ -48,7 +48,7 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
     })
     if (!lots && !x.blocs.some((b) => b.t === 'exercice')) non(ou, 'au moins un exercice corrigé')
     x.ressource = `r-${x.id}`
-    fiches.push({ id: x.ressource, titre: x.titre, type: 'course', classes: [m.classe], matieres: [m.id], chapitres: x.chapitre ? [x.chapitre] : [], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: x.redige_le ?? ref.verifie_le, interne: x.id, demo: true, octets: Buffer.byteLength(JSON.stringify(x)) })
+    fiches.push({ id: x.ressource, titre: x.titre, groupe: chapitres.get(x.chapitre)?.titre ?? x.groupe, type: 'course', classes: [m.classe], matieres: [m.id], chapitres: x.chapitre ? [x.chapitre] : [], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: x.redige_le ?? ref.verifie_le, interne: x.id, demo: true, octets: Buffer.byteLength(JSON.stringify(x)) })
   }
   for (const x of l.quiz ?? []) {
     const ou = `${f} > ${x.id}`
@@ -62,7 +62,7 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
     })
     const places = x.questions?.map((q) => q.bonne) ?? []
     if (places.length > 3 && new Set(places).size === 1) non(ou, 'la bonne réponse est toujours à la même place')
-    quiz.push({ id: x.id, titre: x.titre, matiere: m.id, ...(x.chapitre && { chapitre: x.chapitre }), questions: x.questions?.length ?? 0 })
+    quiz.push({ id: x.id, titre: x.titre, ...(x.groupe && { groupe: x.groupe }), matiere: m.id, ...(x.chapitre && { chapitre: x.chapitre }), questions: x.questions?.length ?? 0 })
   }
   for (const x of l.sujets ?? []) {
     const ou = `${f} > ${x.id}`
@@ -82,7 +82,9 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
 }
 if (erreurs.length) { console.error(`${erreurs.length} erreur(s) :\n${erreurs.map((e) => `  ${e}`).join('\n')}`); process.exit(1) }
 if (lots) { console.log('Aucune erreur de forme.'); process.exit(0) }
-writeFileSync('src/data/contenu.index.json', JSON.stringify({ fiches, quiz }) + '\n')
+// Forme courte, car chaque téléphone charge cet index : voir src/data/ressources.ts.
+const groupes = [...new Set(fiches.map((x) => x.groupe ?? ''))]
+writeFileSync('src/data/contenu.index.json', JSON.stringify({ groupes, fiches: fiches.map((x) => [x.interne, x.titre, groupes.indexOf(x.groupe ?? ''), x.chapitres[0]?.slice(x.matieres[0].length + 1) ?? 0, x.controle, x.octets]), quiz }) + '\n')
 writeFileSync('src/data/contenu.sujets.json', JSON.stringify(sujets) + '\n')
 const vides = ref.matieres.filter((m) => !fiches.some((x) => x.matieres.includes(m.id)))
 console.log(`${fiches.length} fiches, ${quiz.length} quiz, ${sujets.length} sujets. Matières sans fiche rédigée : ${vides.length} sur ${ref.matieres.length}.`)

@@ -5128,6 +5128,908 @@
    ]
   },
   {
+   "id": "TERM-TSEXP-svt--f-reproduction-homme-1",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Leçon 1 : fabriquer les gamètes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un être humain commence par la rencontre de deux cellules : un spermatozoïde du père et un ovocyte de la mère. Chacune ne porte que la moitié des chromosomes d’une cellule ordinaire. Comment ces cellules particulières sont-elles fabriquées ? Dans cette leçon, tu étudies la gamétogenèse chez l’homme puis chez la femme, et tu compares les deux."
+    },
+    {
+     "t": "titre",
+     "texte": "Les mots de départ"
+    },
+    {
+     "t": "definition",
+     "texte": "La gamétogenèse est la fabrication des gamètes, les cellules reproductrices, dans les gonades. Chez l’homme, c’est la spermatogenèse, dans les testicules. Chez la femme, c’est l’ovogenèse, dans les ovaires."
+    },
+    {
+     "t": "definition",
+     "texte": "Une cellule diploïde, notée $2n$, possède les chromosomes par paires. Chez l’être humain, $2n = 46$, soit 23 paires. Une cellule haploïde, notée $n$, possède un seul chromosome de chaque paire, donc $n = 23$."
+    },
+    {
+     "t": "definition",
+     "texte": "La mitose donne deux cellules identiques à la cellule de départ. La méiose est une suite de deux divisions qui donne, à partir d’une cellule diploïde, des cellules haploïdes. Elle est précédée d’une seule copie de l’ADN."
+    },
+    {
+     "t": "p",
+     "texte": "Avant de se diviser, la cellule copie son ADN. Chaque chromosome est alors formé de deux chromatides, deux copies identiques attachées ensemble. La première division de méiose sépare les deux chromosomes de chaque paire. La seconde sépare les chromatides."
+    },
+    {
+     "t": "titre",
+     "texte": "Les testicules et la spermatogenèse"
+    },
+    {
+     "t": "p",
+     "texte": "Le testicule contient de très nombreux tubes séminifères, des tubes fins et enroulés. La paroi d’un tube se lit de l’extérieur vers la lumière, c’est-à-dire vers le creux central. Les cellules les plus jeunes sont contre l’extérieur. Les plus avancées sont près de la lumière. Entre les tubes se trouvent les cellules de Leydig, qui sécrètent la testostérone. Dans la paroi, les grandes cellules de Sertoli soutiennent et nourrissent les cellules en formation."
+    },
+    {
+     "t": "methode",
+     "titre": "Les quatre étapes de la spermatogenèse",
+     "etapes": [
+      "Multiplication : les spermatogonies, diploïdes, se divisent par mitoses. Une partie reste comme réserve.",
+      "Accroissement : certaines spermatogonies grossissent un peu, copient leur ADN et deviennent des spermatocytes I.",
+      "Maturation, ou méiose : un spermatocyte I donne deux spermatocytes II, puis ceux-ci donnent quatre spermatides haploïdes.",
+      "Différenciation, ou spermiogenèse : sans se diviser, chaque spermatide se transforme en spermatozoïde."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cellule",
+      "Chromosomes",
+      "ADN"
+     ],
+     "lignes": [
+      [
+       "Spermatogonie avant copie",
+       "46, à 1 chromatide",
+       "$2Q$"
+      ],
+      [
+       "Spermatocyte I",
+       "46, à 2 chromatides",
+       "$4Q$"
+      ],
+      [
+       "Spermatocyte II",
+       "23, à 2 chromatides",
+       "$2Q$"
+      ],
+      [
+       "Spermatide",
+       "23, à 1 chromatide",
+       "$Q$"
+      ],
+      [
+       "Spermatozoïde",
+       "23, à 1 chromatide",
+       "$Q$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La lettre $Q$ désigne la quantité d’ADN contenue dans un lot de 23 chromosomes à une chromatide. Elle permet de suivre les divisions sans compter en grammes."
+    },
+    {
+     "t": "titre",
+     "texte": "La forme du spermatozoïde"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Contenu",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Tête",
+       "Noyau et acrosome",
+       "Apporter les chromosomes, traverser les enveloppes"
+      ],
+      [
+       "Pièce intermédiaire",
+       "Mitochondries",
+       "Fournir l’énergie (ATP)"
+      ],
+      [
+       "Flagelle",
+       "Filaments mobiles",
+       "Se déplacer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’acrosome est un petit sac placé à l’avant de la tête. Il contient des enzymes, des protéines qui accélèrent une réaction, ici la digestion des enveloppes qui entourent l’ovocyte. Pendant la spermiogenèse, la spermatide perd presque tout son cytoplasme : le spermatozoïde est léger et mobile."
+    },
+    {
+     "t": "p",
+     "texte": "La spermatogenèse commence à la puberté et se poursuit ensuite en continu. Un cycle complet, de la spermatogonie au spermatozoïde, dure environ 72 à 74 jours. Les spermatozoïdes finissent ensuite de mûrir dans l’épididyme, où ils acquièrent leur mobilité."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un spermatocyte I entre en méiose. Combien de spermatozoïdes obtient-on ? Combien de ces spermatozoïdes portent un chromosome sexuel X ?",
+     "corrige": [
+      "La première division donne deux spermatocytes II : l’un reçoit le chromosome X, l’autre le chromosome Y, puisque ce sont les deux chromosomes d’une même paire.",
+      "La seconde division donne quatre spermatides, qui deviennent quatre spermatozoïdes.",
+      "Deux spermatozoïdes portent X et deux portent Y."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’ovogenèse : une histoire qui commence avant la naissance"
+    },
+    {
+     "t": "p",
+     "texte": "Chez la femme, les futurs gamètes sont préparés très tôt. Ils se trouvent dans la zone périphérique de l’ovaire, chacun entouré de cellules qui forment avec lui un follicule."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Moment",
+      "Ce qui se passe",
+      "Cellule obtenue"
+     ],
+     "lignes": [
+      [
+       "Avant la naissance",
+       "Mitoses, puis copie de l’ADN",
+       "Ovocytes I"
+      ],
+      [
+       "Avant la naissance",
+       "Méiose commencée puis arrêtée en prophase I",
+       "Ovocytes I bloqués"
+      ],
+      [
+       "Puberté à ménopause",
+       "Juste avant l’ovulation, fin de la première division",
+       "Ovocyte II et 1er globule polaire"
+      ],
+      [
+       "Jusqu’à une éventuelle fécondation",
+       "Arrêt en métaphase II",
+       "Ovocyte II bloqué"
+      ],
+      [
+       "Si fécondation",
+       "Fin de la seconde division",
+       "Ovule et 2e globule polaire"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un globule polaire est une très petite cellule qui reçoit un lot de chromosomes mais presque pas de cytoplasme. Il ne sert pas à la reproduction et dégénère."
+    },
+    {
+     "t": "p",
+     "texte": "Les divisions de l’ovocyte sont inégales. Une seule cellule garde presque tout le cytoplasme, avec ses réserves et ses mitochondries. Ces réserves feront vivre l’embryon pendant ses premiers jours, avant qu’il puisse recevoir de la nourriture de sa mère."
+    },
+    {
+     "t": "p",
+     "texte": "Le stock d’ovocytes ne se renouvelle pas. Il diminue au cours de la vie, car la grande majorité des follicules dégénèrent. Seuls quelques centaines d’ovocytes seront libérés au total. La ménopause, arrêt définitif des cycles, correspond à l’épuisement des follicules."
+    },
+    {
+     "t": "attention",
+     "texte": "À l’ovulation, l’ovaire ne libère pas un ovule. Il libère un ovocyte II bloqué en métaphase II. La méiose ne se termine que si un spermatozoïde pénètre."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer les deux gamétogenèses"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Homme",
+      "Femme"
+     ],
+     "lignes": [
+      [
+       "Début",
+       "À la puberté",
+       "Avant la naissance"
+      ],
+      [
+       "Rythme",
+       "Continu",
+       "Un ovocyte par cycle en général"
+      ],
+      [
+       "Fin",
+       "Peut durer toute la vie",
+       "Ménopause"
+      ],
+      [
+       "Produit d’un départ",
+       "4 spermatozoïdes",
+       "1 ovule et des globules polaires"
+      ],
+      [
+       "Gamète",
+       "Petit et mobile",
+       "Gros, immobile, riche en réserves"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Au microscope, on voit dans un ovaire une grande cellule à 23 chromosomes doubles, avec une petite cellule accolée. De quelle étape s’agit-il ?",
+     "corrige": [
+      "23 chromosomes doubles : la cellule est haploïde, la première division de méiose est faite, pas la seconde.",
+      "La petite cellule accolée est le premier globule polaire.",
+      "Il s’agit d’un ovocyte II."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "La spermatogenèse donne 4 gamètes par spermatocyte I, en continu depuis la puberté. L’ovogenèse donne 1 seul gamète par ovocyte I, avec des arrêts en prophase I puis en métaphase II."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le nombre de chromosomes et la quantité d’ADN d’un spermatocyte I, d’un spermatocyte II et d’une spermatide chez l’être humain.",
+     "corrige": [
+      "Spermatocyte I : 46 chromosomes à 2 chromatides, $4Q$.",
+      "Spermatocyte II : 23 chromosomes à 2 chromatides, $2Q$.",
+      "Spermatide : 23 chromosomes à 1 chromatide, $Q$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi la spermiogenèse n’est pas une division et dis ce qu’elle change.",
+     "corrige": [
+      "Pendant la spermiogenèse, le nombre de cellules et de chromosomes reste le même : une spermatide donne un seul spermatozoïde.",
+      "Seule la forme change : condensation du noyau, formation de l’acrosome et du flagelle, regroupement des mitochondries, perte du cytoplasme."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--f-reproduction-homme-2",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Leçon 2 : la fécondation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À chaque rapport sexuel, des millions de spermatozoïdes sont déposés dans le vagin. Un seul au plus entrera dans un ovocyte. Cette leçon suit leur trajet, puis les étapes de la fécondation."
+    },
+    {
+     "t": "definition",
+     "texte": "La fécondation est l’union d’un spermatozoïde et d’un ovocyte. Elle donne une cellule unique et diploïde, le zygote, ou cellule-œuf, première cellule d’un nouvel individu."
+    },
+    {
+     "t": "titre",
+     "texte": "Le trajet des gamètes"
+    },
+    {
+     "t": "p",
+     "texte": "Après l’ovulation, l’ovocyte est recueilli par le pavillon, l’extrémité en entonnoir de la trompe. Il est poussé par des cils et par les contractions de la trompe. Les spermatozoïdes traversent le col de l’utérus, grâce à la glaire cervicale, un liquide qui devient fluide vers l’ovulation. Ils remontent l’utérus puis les trompes. La rencontre a lieu en général dans le tiers supérieur d’une trompe."
+    },
+    {
+     "t": "p",
+     "texte": "Pendant ce trajet, les spermatozoïdes subissent la capacitation : leur membrane se modifie et ils deviennent capables de féconder. Leur nombre diminue énormément en chemin."
+    },
+    {
+     "t": "p",
+     "texte": "Les gamètes ne vivent pas longtemps. L’ovocyte peut être fécondé pendant environ un jour après l’ovulation. Les spermatozoïdes survivent plusieurs jours dans les voies génitales féminines, parfois jusqu’à environ 5 jours. La période fertile commence donc avant l’ovulation."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qui entoure l’ovocyte"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Des cellules du follicule, restées autour de lui.",
+      "La zone pellucide, une enveloppe épaisse faite de glycoprotéines, des protéines portant des sucres.",
+      "La membrane de l’ovocyte, avec juste en dessous les granules corticaux, de petits sacs remplis d’enzymes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les étapes de la fécondation"
+    },
+    {
+     "t": "methode",
+     "titre": "La fécondation dans l’ordre",
+     "etapes": [
+      "Les spermatozoïdes traversent les cellules qui entourent l’ovocyte.",
+      "Ils se fixent sur la zone pellucide, qui reconnaît les spermatozoïdes de la même espèce.",
+      "Réaction acrosomique : l’acrosome libère ses enzymes, qui ouvrent un passage dans la zone pellucide.",
+      "La membrane d’un spermatozoïde fusionne avec celle de l’ovocyte.",
+      "Réaction corticale : les granules corticaux déversent leur contenu et la zone pellucide devient imperméable aux autres spermatozoïdes.",
+      "L’ovocyte termine sa méiose et expulse le second globule polaire.",
+      "Les noyaux mâle et femelle gonflent : ce sont les pronucléus. Leurs chromosomes, déjà copiés, se réunissent à la première mitose."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La polyspermie est l’entrée de plusieurs spermatozoïdes dans un même ovocyte. La réaction corticale l’empêche. Un œuf à trois lots de chromosomes ne se développe pas normalement."
+    },
+    {
+     "t": "titre",
+     "texte": "Les trois résultats de la fécondation"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Le nombre de 46 chromosomes est rétabli : 23 d’origine paternelle et 23 d’origine maternelle.",
+      "Le sexe chromosomique est déterminé : le spermatozoïde apporte X, ce qui donne XX, ou Y, ce qui donne XY. L’ovocyte apporte toujours X.",
+      "Un assortiment nouveau de gènes apparaît, différent de ceux du père et de la mère."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La méiose brasse déjà les chromosomes : avec 23 paires, un parent peut fabriquer $2^{23}$ assortiments différents, soit plus de 8 millions, sans compter les échanges entre chromosomes. La fécondation associe au hasard un gamète de chaque parent."
+    },
+    {
+     "t": "formule",
+     "texte": "2^{23} = 8\\,388\\,608"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un spermatozoïde portant le chromosome Y féconde un ovocyte. Quelle est la formule chromosomique du zygote ?",
+     "corrige": [
+      "Le spermatozoïde apporte 22 autosomes, les chromosomes non sexuels, et Y.",
+      "L’ovocyte apporte 22 autosomes et X.",
+      "Le zygote possède 44 autosomes et XY, soit 46 chromosomes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand la fécondation est difficile"
+    },
+    {
+     "t": "p",
+     "texte": "Des trompes bouchées, une production de spermatozoïdes trop faible ou des cycles sans ovulation peuvent empêcher la fécondation. Des examens dans un centre de santé permettent de chercher la cause. Elle peut se trouver chez la femme, chez l’homme ou chez les deux."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une femme a des cycles avec ovulation, mais ses deux trompes sont bouchées. Pourquoi la fécondation ne peut-elle pas avoir lieu naturellement ?",
+     "corrige": [
+      "La rencontre des gamètes se fait dans la trompe.",
+      "Si les trompes sont bouchées, les spermatozoïdes ne peuvent pas rejoindre l’ovocyte. L’ovulation normale ne suffit pas."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas que la méiose de l’ovocyte est finie avant la fécondation. C’est la pénétration du spermatozoïde qui la relance."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range dans l’ordre : réaction corticale, réaction acrosomique, fusion des membranes, expulsion du second globule polaire.",
+     "corrige": [
+      "Réaction acrosomique, puis fusion des membranes, puis réaction corticale.",
+      "L’expulsion du second globule polaire suit : elle achève la méiose."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. On mélange au laboratoire des ovocytes et des spermatozoïdes. Lot 1 : ovocytes entiers, 80 % sont fécondés. Lot 2 : spermatozoïdes sans acrosome fonctionnel, 0 % de fécondation. Lot 3 : mêmes spermatozoïdes anormaux, ovocytes débarrassés de leur zone pellucide, fécondation observée. Que conclure ?",
+     "corrige": [
+      "Lot 1 : c’est le témoin, le résultat de référence.",
+      "Lot 2 : sans acrosome, la fécondation échoue.",
+      "Lot 3 : quand la zone pellucide est retirée, l’acrosome n’est plus indispensable. Il sert donc surtout à traverser la zone pellucide."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--f-reproduction-homme-3",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Leçon 3 : les premiers jours et l’embryon",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le zygote se trouve dans la trompe. Il ne ressemble pas encore à un être humain : c’est une seule cellule. En quelques jours, il se divise, voyage jusqu’à l’utérus et s’y fixe. Cette leçon suit ces étapes puis la mise en place des organes."
+    },
+    {
+     "t": "titre",
+     "texte": "La segmentation"
+    },
+    {
+     "t": "definition",
+     "texte": "La segmentation est la série des premières mitoses du zygote. Le nombre de cellules augmente, mais l’ensemble ne grossit presque pas : les cellules deviennent de plus en plus petites."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Temps environ",
+      "Stade",
+      "Lieu"
+     ],
+     "lignes": [
+      [
+       "Jour 0",
+       "Zygote",
+       "Trompe"
+      ],
+      [
+       "Jour 1 à 2",
+       "2 puis 4 cellules",
+       "Trompe"
+      ],
+      [
+       "Jour 3 à 4",
+       "Morula, petite boule pleine",
+       "Fin de la trompe"
+      ],
+      [
+       "Jour 5",
+       "Blastocyste",
+       "Utérus"
+      ],
+      [
+       "Jour 6 à 12",
+       "Nidation",
+       "Muqueuse utérine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le blastocyste est une sphère creuse. Il comporte une couche externe, le trophoblaste, un amas de cellules à l’intérieur, le bouton embryonnaire, et une cavité remplie de liquide. Le bouton embryonnaire donnera l’embryon. Le trophoblaste participera à la formation du placenta."
+    },
+    {
+     "t": "titre",
+     "texte": "La nidation"
+    },
+    {
+     "t": "definition",
+     "texte": "La nidation, ou implantation, est la pénétration du blastocyste dans la muqueuse de l’utérus. Elle commence vers le sixième jour après la fécondation et s’achève quelques jours plus tard."
+    },
+    {
+     "t": "p",
+     "texte": "Le blastocyste sort d’abord de la zone pellucide. Le trophoblaste adhère à la muqueuse puis s’y enfonce en la digérant localement. La muqueuse est alors épaisse et riche en vaisseaux grâce à la progestérone."
+    },
+    {
+     "t": "p",
+     "texte": "Problème : si le corps jaune dégénérait comme à la fin d’un cycle ordinaire, la progestérone chuterait et les règles emporteraient l’embryon. Le trophoblaste sécrète une hormone, la hCG, qui maintient le corps jaune en activité."
+    },
+    {
+     "t": "definition",
+     "texte": "La hCG, ou hormone chorionique gonadotrope, est produite par les cellules issues du trophoblaste. Elle passe dans le sang puis dans les urines de la mère. Les tests de grossesse la détectent."
+    },
+    {
+     "t": "attention",
+     "texte": "Une grossesse extra-utérine est une nidation hors de l’utérus, le plus souvent dans la trompe. Elle est dangereuse. Des douleurs ou des saignements pendant une grossesse doivent conduire sans attendre à un centre de santé."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique pourquoi les règles ne surviennent pas quand une grossesse commence.",
+     "corrige": [
+      "Le trophoblaste libère de la hCG.",
+      "La hCG maintient le corps jaune, qui continue à sécréter progestérone et œstradiol.",
+      "La muqueuse utérine est conservée : il n’y a pas de règles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois feuillets, puis les organes"
+    },
+    {
+     "t": "p",
+     "texte": "Vers la troisième semaine, la gastrulation réorganise les cellules de l’embryon en trois couches superposées, les feuillets."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Feuillet",
+      "Position",
+      "Exemples d’organes formés"
+     ],
+     "lignes": [
+      [
+       "Ectoderme",
+       "Externe",
+       "Peau (épiderme), système nerveux"
+      ],
+      [
+       "Mésoderme",
+       "Moyen",
+       "Muscles, squelette, cœur, reins"
+      ],
+      [
+       "Endoderme",
+       "Interne",
+       "Revêtement interne du tube digestif et des poumons"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La mise en place des ébauches d’organes s’appelle l’organogenèse. Le cœur commence à battre très tôt, vers la troisième ou la quatrième semaine. À la fin de la huitième semaine, les principaux organes sont ébauchés et la forme humaine est reconnaissable."
+    },
+    {
+     "t": "definition",
+     "texte": "De la fécondation à la fin de la huitième semaine, on parle d’embryon. Ensuite, jusqu’à la naissance, on parle de fœtus. La période fœtale est surtout celle de la croissance et de la maturation des organes."
+    },
+    {
+     "t": "retenir",
+     "texte": "La période embryonnaire est la plus sensible : les organes se forment. Certains virus, l’alcool et certains médicaments peuvent alors provoquer des malformations."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une femme dont l’embryon a 4 semaines prend un médicament sans avis médical. Pourquoi est-ce risqué ?",
+     "corrige": [
+      "À 4 semaines, l’organogenèse est en cours.",
+      "Une substance toxique qui atteint l’embryon peut perturber la formation d’un organe.",
+      "Pendant une grossesse, ou si elle est possible, il faut demander l’avis d’un agent de santé avant de prendre un produit."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les jumeaux"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Vrais jumeaux",
+      "Faux jumeaux"
+     ],
+     "lignes": [
+      [
+       "Origine",
+       "Un zygote, l’embryon se sépare",
+       "Deux ovocytes, deux spermatozoïdes"
+      ],
+      [
+       "Gènes",
+       "Pratiquement identiques",
+       "Comme des frères et sœurs"
+      ],
+      [
+       "Sexe",
+       "Le même",
+       "Le même ou différent"
+      ]
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’un blastocyste ? Indique le devenir de ses deux ensembles de cellules.",
+     "corrige": [
+      "C’est le stade en sphère creuse atteint vers le cinquième jour.",
+      "Le bouton embryonnaire donne l’embryon. Le trophoblaste participe à la formation du placenta."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Chez une femme, le taux de hCG dans le sang vaut 50 unités, puis 100 deux jours plus tard, puis 200 encore deux jours après. Que montre ce résultat et que vaudrait le taux deux jours plus tard si l’évolution continuait ?",
+     "corrige": [
+      "Le taux double tous les deux jours : les cellules issues du trophoblaste se multiplient, une grossesse évolue.",
+      "Deux jours plus tard, il vaudrait 400 unités. Cette prévision n’est valable que si le rythme reste le même, ce qui n’est pas le cas pendant toute la grossesse."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--f-reproduction-homme-4",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Leçon 4 : le placenta, la grossesse et la naissance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pendant environ neuf mois, le futur enfant ne respire pas, ne mange pas et n’urine pas vers l’extérieur comme après la naissance. Pourtant il grandit et produit des déchets. Tout passe par un organe temporaire, le placenta."
+    },
+    {
+     "t": "definition",
+     "texte": "Le placenta est un organe formé à la fois de tissus venant de l’embryon et de la muqueuse utérine de la mère. Il assure les échanges entre les deux et sécrète des hormones."
+    },
+    {
+     "t": "titre",
+     "texte": "Organisation"
+    },
+    {
+     "t": "p",
+     "texte": "Du côté fœtal, le placenta envoie de nombreuses villosités, des replis en doigts qui contiennent des capillaires, les vaisseaux les plus fins. Ces villosités baignent dans des espaces remplis de sang maternel. Le cordon ombilical relie le fœtus au placenta. Il contient deux artères et une veine."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Vaisseau du cordon",
+      "Sens",
+      "Sang transporté"
+     ],
+     "lignes": [
+      [
+       "Les 2 artères ombilicales",
+       "Fœtus vers placenta",
+       "Pauvre en dioxygène, chargé de déchets"
+      ],
+      [
+       "La veine ombilicale",
+       "Placenta vers fœtus",
+       "Riche en dioxygène et en nutriments"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une artère est un vaisseau qui part du cœur, pas un vaisseau qui porte forcément du sang riche en dioxygène. Dans le cordon, c’est la veine qui apporte le dioxygène."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le sang de la mère et le sang du fœtus ne se mélangent pas. Une fine barrière les sépare. Les substances la traversent."
+    },
+    {
+     "t": "titre",
+     "texte": "Les échanges à travers le placenta"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Substance",
+      "Sens",
+      "Mécanisme principal"
+     ],
+     "lignes": [
+      [
+       "Dioxygène",
+       "Mère vers fœtus",
+       "Diffusion"
+      ],
+      [
+       "Dioxyde de carbone",
+       "Fœtus vers mère",
+       "Diffusion"
+      ],
+      [
+       "Eau",
+       "Dans les deux sens",
+       "Osmose"
+      ],
+      [
+       "Glucose",
+       "Mère vers fœtus",
+       "Diffusion facilitée"
+      ],
+      [
+       "Acides aminés",
+       "Mère vers fœtus",
+       "Transport actif"
+      ],
+      [
+       "Urée",
+       "Fœtus vers mère",
+       "Diffusion"
+      ],
+      [
+       "Anticorps IgG",
+       "Mère vers fœtus",
+       "Transport par vésicules"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La diffusion est le passage d’une substance du milieu le plus concentré vers le moins concentré, sans dépense d’énergie. La diffusion facilitée utilise en plus une protéine de la membrane. Le transport actif consomme de l’énergie et peut aller contre la différence de concentration."
+    },
+    {
+     "t": "p",
+     "texte": "Les villosités offrent une très grande surface, la barrière est mince et le sang circule sans arrêt des deux côtés. Ces trois caractères rendent les échanges efficaces. Les anticorps IgG reçus de la mère protègent le nouveau-né pendant ses premiers mois : c’est une immunité passive."
+    },
+    {
+     "t": "titre",
+     "texte": "Une barrière incomplète"
+    },
+    {
+     "t": "p",
+     "texte": "Le placenta arrête beaucoup de bactéries, mais pas tout. L’alcool, la nicotine du tabac, plusieurs médicaments et certains agents infectieux, comme le virus de la rubéole ou le parasite de la toxoplasmose, peuvent passer. C’est pourquoi le suivi de la grossesse dans un centre de santé est important."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La concentration d’un acide aminé vaut 30 unités dans le sang maternel et 60 unités dans le sang fœtal. Il continue pourtant de passer vers le fœtus. Quel mécanisme est en jeu ?",
+     "corrige": [
+      "Le passage va du milieu le moins concentré vers le plus concentré.",
+      "La diffusion seule irait en sens contraire. Il s’agit d’un transport actif, qui consomme de l’énergie."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le placenta, glande endocrine"
+    },
+    {
+     "t": "p",
+     "texte": "Le placenta sécrète de la hCG au début, puis de plus en plus de progestérone et d’œstrogènes. La progestérone maintient la muqueuse et limite les contractions du muscle de l’utérus. Après quelques mois, le placenta produit assez d’hormones : le corps jaune n’est plus indispensable."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Au début de la grossesse, l’ablation de l’ovaire portant le corps jaune provoque son interruption. Plus tard, elle ne la provoque plus. Explique.",
+     "corrige": [
+      "Au début, la progestérone vient surtout du corps jaune. Sans lui, la muqueuse n’est plus maintenue.",
+      "Plus tard, le placenta en sécrète assez : il a pris le relais."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La naissance"
+    },
+    {
+     "t": "p",
+     "texte": "La grossesse dure environ 38 semaines après la fécondation, soit environ 40 semaines comptées à partir du premier jour des dernières règles. À la fin, l’utérus se contracte de plus en plus fort. L’ocytocine, hormone libérée par l’hypophyse, renforce ces contractions. Les contractions poussent la tête contre le col, ce qui provoque une nouvelle libération d’ocytocine : c’est un rétrocontrôle positif."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Dilatation : le col de l’utérus s’ouvre.",
+      "Expulsion : l’enfant sort par le vagin.",
+      "Délivrance : le placenta est expulsé à son tour."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "À la naissance, les poumons se gonflent et prennent en charge les échanges gazeux. La circulation du nouveau-né se réorganise et le cordon ne sert plus. L’accouchement dans un centre de santé, avec une personne formée, permet de réagir vite en cas de problème."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois substances qui passent de la mère au fœtus et deux qui passent du fœtus à la mère.",
+     "corrige": [
+      "De la mère au fœtus : dioxygène, glucose, acides aminés. On peut aussi citer l’eau et les anticorps IgG.",
+      "Du fœtus à la mère : dioxyde de carbone et urée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre que le placenta remplace à la fois plusieurs organes du fœtus.",
+     "corrige": [
+      "Il apporte le dioxygène et retire le dioxyde de carbone : il joue le rôle des poumons.",
+      "Il apporte les nutriments : il remplace la fonction d’absorption de l’intestin.",
+      "Il évacue l’urée : il supplée la fonction des reins."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--f-reproduction-homme-5",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Exercices corrigés : la reproduction chez l’Homme",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Traite chaque exercice sur ton cahier avant de lire le corrigé. Les données chiffrées des exercices sont fictives, sauf les durées vues en leçon."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis : gamète, haploïde, zygote, nidation.",
+     "corrige": [
+      "Gamète : cellule reproductrice, spermatozoïde ou ovocyte.",
+      "Haploïde : qui possède un seul chromosome de chaque paire.",
+      "Zygote : cellule diploïde issue de la fécondation.",
+      "Nidation : implantation du blastocyste dans la muqueuse utérine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Combien de spermatozoïdes donnent 50 spermatocytes I ? Combien d’ovules au maximum donnent 50 ovocytes I ?",
+     "corrige": [
+      "Chaque spermatocyte I donne 4 spermatozoïdes : $50 \\times 4 = 200$.",
+      "Chaque ovocyte I donne au plus 1 ovule : $50 \\times 1 = 50$, et seulement s’il y a fécondation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe chaque structure à son rôle : acrosome, mitochondries, zone pellucide, granules corticaux.",
+     "corrige": [
+      "Acrosome : libérer des enzymes pour traverser la zone pellucide.",
+      "Mitochondries : fournir l’énergie au flagelle.",
+      "Zone pellucide : entourer l’ovocyte et reconnaître les spermatozoïdes de l’espèce.",
+      "Granules corticaux : empêcher l’entrée d’autres spermatozoïdes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On mesure la quantité d’ADN d’une cellule de la lignée mâle au cours du temps : 6,6 puis 13,2 puis 6,6 puis 3,3 unités. Explique chaque changement. Les unités sont des picogrammes, et ces valeurs sont données pour l’exercice.",
+     "corrige": [
+      "De 6,6 à 13,2 : la cellule copie son ADN avant la méiose. La spermatogonie devient spermatocyte I.",
+      "De 13,2 à 6,6 : première division de méiose, les chromosomes de chaque paire se séparent. On obtient des spermatocytes II.",
+      "De 6,6 à 3,3 : seconde division, les chromatides se séparent. On obtient des spermatides.",
+      "On retrouve $Q = 3{,}3$, $2Q = 6{,}6$ et $4Q = 13{,}2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une ovulation a lieu un jeudi. Des spermatozoïdes ont été déposés le lundi de la même semaine. Une fécondation est-elle possible ? Justifie.",
+     "corrige": [
+      "Entre lundi et jeudi, il y a 3 jours.",
+      "Les spermatozoïdes peuvent survivre jusqu’à environ 5 jours dans les voies génitales féminines.",
+      "La fécondation est donc possible. Cela montre qu’on ne peut pas compter avec certitude sur un calendrier pour éviter une grossesse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Chez une femelle de mammifère gestante, on injecte au début de la gestation des anticorps qui neutralisent l’équivalent de la hCG. Que prévois-tu si, dans cette espèce, cette hormone maintient le corps jaune ?",
+     "corrige": [
+      "L’hormone neutralisée ne peut plus stimuler le corps jaune.",
+      "Le corps jaune régresse, la progestérone chute.",
+      "La muqueuse utérine n’est plus maintenue : la gestation s’interrompt."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux enfants nés le même jour sont une fille et un garçon. Peuvent-ils être de vrais jumeaux ? Décris leur origine la plus probable.",
+     "corrige": [
+      "Des vrais jumeaux viennent d’un seul zygote et ont en règle générale le même sexe.",
+      "Ce sont des faux jumeaux : deux ovocytes libérés au même cycle, fécondés chacun par un spermatozoïde, l’un porteur de X et l’autre de Y."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Exploiter un tableau. Concentrations relevées, en unités par litre : glucose, 90 dans le sang maternel et 70 dans le sang fœtal ; urée, 20 chez la mère et 25 chez le fœtus ; acide aminé, 40 chez la mère et 65 chez le fœtus. a) Indique le sens du passage attendu par diffusion pour le glucose et l’urée. b) Sachant que l’acide aminé va de la mère au fœtus, déduis le mécanisme. c) Explique pourquoi la différence pour le glucose se maintient.",
+     "corrige": [
+      "a) Glucose : de 90 vers 70, donc de la mère vers le fœtus. Urée : de 25 vers 20, donc du fœtus vers la mère.",
+      "b) L’acide aminé va de 40 vers 65, contre la différence de concentration : c’est un transport actif.",
+      "c) Le fœtus consomme sans cesse du glucose et la mère en apporte sans cesse : la différence ne disparaît pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Raisonnement à partir d’expériences décrites. On marque des globules rouges d’une souris gestante : on ne les retrouve pas dans le sang des fœtus. On injecte à la mère un colorant à petites molécules : on le retrouve chez les fœtus. Que montrent ces deux résultats ? Quelle conséquence pratique en tires-tu pour une femme enceinte ?",
+     "corrige": [
+      "Les globules rouges ne passent pas : les deux sangs ne se mélangent pas.",
+      "Le colorant passe : la barrière placentaire laisse traverser certaines petites molécules.",
+      "Des substances nocives prises par la mère peuvent atteindre le fœtus. Elle doit éviter alcool et tabac et demander l’avis d’un agent de santé avant tout produit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Question de synthèse. En une quinzaine de lignes, explique comment on passe de deux cellules haploïdes à un embryon fixé dans l’utérus.",
+     "corrige": [
+      "Introduction : la reproduction humaine part de deux gamètes à 23 chromosomes et aboutit à un embryon à 46 chromosomes implanté dans l’utérus.",
+      "Dans la trompe, le spermatozoïde capacité traverse les cellules entourant l’ovocyte, fait sa réaction acrosomique puis fusionne avec la membrane. La réaction corticale bloque les autres spermatozoïdes.",
+      "L’ovocyte II achève sa méiose. Les deux pronucléus apportent chacun 23 chromosomes : le zygote est diploïde.",
+      "Le zygote subit la segmentation : 2, 4, 8 cellules, morula, puis blastocyste, tout en descendant vers l’utérus.",
+      "Vers le sixième jour, le trophoblaste pénètre dans la muqueuse. Il libère la hCG, qui maintient le corps jaune.",
+      "Conclusion : la nidation réussit parce que l’embryon signale sa présence et que la muqueuse est conservée. Le placenta prendra ensuite le relais."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais suivre le nombre de chromosomes et la quantité d’ADN au cours de la gamétogenèse.",
+      "Je sais comparer spermatogenèse et ovogenèse.",
+      "Je sais raconter la fécondation dans l’ordre et donner ses résultats.",
+      "Je sais décrire la segmentation, la nidation et le rôle de la hCG.",
+      "Je sais distinguer embryon et fœtus.",
+      "Je sais expliquer les échanges et le rôle hormonal du placenta."
+     ]
+    }
+   ]
+  },
+  {
    "id": "TERM-TSEXP-svt--f-brassage-1",
    "chapitre": "TERM-TSEXP-svt-m2-brassage-genetique",
    "titre": "Leçon 1 : le brassage interchromosomique",
@@ -17656,6 +18558,122 @@
      ],
      "bonne": 2,
      "explication": "Les gènes sont les mêmes, mais leur expression est réglée."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-svt--q-reproduction-homme",
+   "chapitre": "TERM-TSEXP-svt-m2-reproduction-chez-l-homme",
+   "titre": "Quiz : la reproduction chez l’Homme",
+   "questions": [
+    {
+     "q": "Chez l’être humain, combien de chromosomes contient un spermatocyte II ?",
+     "choix": [
+      "46 chromosomes à 2 chromatides",
+      "23 chromosomes à 2 chromatides",
+      "23 chromosomes à 1 chromatide",
+      "46 chromosomes à 1 chromatide"
+     ],
+     "bonne": 1,
+     "explication": "La première division de méiose a séparé les paires. Les chromatides ne sont pas encore séparées."
+    },
+    {
+     "q": "Que libère l’ovaire à l’ovulation ?",
+     "choix": [
+      "Un ovocyte II bloqué en métaphase II",
+      "Un ovocyte I bloqué en prophase I",
+      "Un ovule qui a fini sa méiose",
+      "Une ovogonie"
+     ],
+     "bonne": 0,
+     "explication": "La méiose ne s’achève que si un spermatozoïde pénètre."
+    },
+    {
+     "q": "Quelle structure du spermatozoïde contient les enzymes qui attaquent la zone pellucide ?",
+     "choix": [
+      "Le flagelle",
+      "La pièce intermédiaire",
+      "L’acrosome",
+      "Le noyau"
+     ],
+     "bonne": 2,
+     "explication": "L’acrosome libère ses enzymes lors de la réaction acrosomique."
+    },
+    {
+     "q": "À quoi sert la réaction corticale ?",
+     "choix": [
+      "À activer le flagelle",
+      "À provoquer l’ovulation",
+      "À fabriquer le placenta",
+      "À empêcher l’entrée d’autres spermatozoïdes"
+     ],
+     "bonne": 3,
+     "explication": "Le contenu des granules corticaux rend la zone pellucide imperméable aux autres spermatozoïdes."
+    },
+    {
+     "q": "Où a lieu en général la fécondation ?",
+     "choix": [
+      "Dans l’utérus",
+      "Dans le tiers supérieur de la trompe",
+      "Dans l’ovaire",
+      "Dans le vagin"
+     ],
+     "bonne": 1,
+     "explication": "L’ovocyte est recueilli par la trompe, où les spermatozoïdes le rejoignent."
+    },
+    {
+     "q": "Quelle partie du blastocyste donne l’embryon ?",
+     "choix": [
+      "Le bouton embryonnaire",
+      "Le trophoblaste",
+      "La zone pellucide",
+      "La cavité"
+     ],
+     "bonne": 0,
+     "explication": "Le trophoblaste participe au placenta, le bouton embryonnaire donne l’embryon."
+    },
+    {
+     "q": "Quelle hormone maintient le corps jaune au début de la grossesse ?",
+     "choix": [
+      "La LH de l’embryon",
+      "L’ocytocine",
+      "La hCG",
+      "La testostérone"
+     ],
+     "bonne": 2,
+     "explication": "La hCG est produite par les cellules issues du trophoblaste."
+    },
+    {
+     "q": "À partir de quand parle-t-on de fœtus ?",
+     "choix": [
+      "Dès la fécondation",
+      "Dès la nidation",
+      "À la naissance",
+      "Après la huitième semaine"
+     ],
+     "bonne": 3,
+     "explication": "Avant, on parle d’embryon : les organes sont en train de se mettre en place."
+    },
+    {
+     "q": "Dans le cordon ombilical, quel vaisseau apporte au fœtus un sang riche en dioxygène ?",
+     "choix": [
+      "Une artère ombilicale",
+      "La veine ombilicale",
+      "L’artère utérine"
+     ],
+     "bonne": 1,
+     "explication": "La veine ombilicale va du placenta vers le fœtus."
+    },
+    {
+     "q": "Que se passe-t-il au niveau du placenta ?",
+     "choix": [
+      "Les deux sangs se mélangent",
+      "Aucune substance nocive ne passe",
+      "Des échanges ont lieu sans mélange des sangs",
+      "Seul le dioxygène traverse"
+     ],
+     "bonne": 2,
+     "explication": "Une fine barrière sépare les sangs, mais de nombreuses substances la traversent."
     }
    ]
   },

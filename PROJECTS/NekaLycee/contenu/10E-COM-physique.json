@@ -1,0 +1,3366 @@
+{
+ "matiere": "10E-COM-physique",
+ "fiches": [
+  {
+   "id": "10E-COM-physique--f-courant-ohm-1",
+   "groupe": "Courant, tension et loi d’Ohm",
+   "titre": "Leçon 1 : le circuit et l’intensité",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu allumes une lampe torche. La pile est dans le manche, l’ampoule à l’avant. Entre les deux, rien ne bouge en apparence, et pourtant l’ampoule brille. Quelque chose circule dans les fils et dans les pièces métalliques : c’est le courant électrique."
+    },
+    {
+     "t": "titre",
+     "texte": "Le circuit électrique"
+    },
+    {
+     "t": "definition",
+     "texte": "Un circuit électrique est une suite d’éléments reliés par des conducteurs. Il contient au moins un générateur, qui fournit l’énergie, et un récepteur, qui la reçoit. On dit qu’il est fermé quand le courant peut faire une boucle complète."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Pile ou batterie",
+       "Générateur"
+      ],
+      [
+       "Lampe, moteur",
+       "Récepteur"
+      ],
+      [
+       "Interrupteur",
+       "Ouvre ou ferme"
+      ],
+      [
+       "Fil métallique",
+       "Relie les éléments"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un matériau qui laisse passer le courant est un conducteur : les métaux, l’eau salée. Un matériau qui ne le laisse presque pas passer est un isolant : le plastique, le verre, le bois sec."
+    },
+    {
+     "t": "p",
+     "texte": "Dans un métal, le courant est un déplacement d’ensemble d’électrons, de petites particules chargées négativement. Par convention, le sens du courant va de la borne positive à la borne négative du générateur, à l’extérieur du générateur. Les électrons, eux, vont dans le sens contraire."
+    },
+    {
+     "t": "titre",
+     "texte": "L’intensité du courant"
+    },
+    {
+     "t": "definition",
+     "texte": "L’intensité mesure la quantité de charge électrique qui traverse un fil pendant une seconde. Son unité est l’ampère, noté A. La charge se mesure en coulombs, notés C."
+    },
+    {
+     "t": "formule",
+     "texte": "I = \\dfrac{Q}{t}"
+    },
+    {
+     "t": "p",
+     "texte": "$Q$ est en coulombs, $t$ en secondes, $I$ en ampères. Un ampère, c’est un coulomb par seconde. On utilise souvent le milliampère : $1\\ \\text{A} = 1\\,000\\ \\text{mA}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une charge de 30 C traverse une lampe en 2 min. Calcule l’intensité.",
+     "corrige": [
+      "$t = 120\\ \\text{s}$.",
+      "$I = \\dfrac{30}{120} = 0{,}25\\ \\text{A} = 250\\ \\text{mA}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On mesure une intensité avec un ampèremètre, branché en série, c’est-à-dire dans la boucle, de sorte que le courant le traverse."
+    },
+    {
+     "t": "titre",
+     "texte": "La loi des nœuds"
+    },
+    {
+     "t": "p",
+     "texte": "Un nœud est un point où au moins trois fils se rejoignent. Une branche est un chemin entre deux nœuds."
+    },
+    {
+     "t": "retenir",
+     "texte": "La somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités des courants qui en partent."
+    },
+    {
+     "t": "p",
+     "texte": "La charge ne s’accumule pas et ne disparaît pas : tout ce qui arrive repart. Dans une boucle unique, sans nœud, l’intensité est donc la même partout. La lampe n’use pas le courant : elle prend de l’énergie."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un courant de 0,8 A arrive à un nœud et se partage en deux branches. La première porte 0,5 A. Que porte la seconde ?",
+     "corrige": [
+      "$0{,}8 = 0{,}5 + I_2$.",
+      "$I_2 = 0{,}3\\ \\text{A}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un ampèremètre ne se branche jamais directement aux bornes d’une pile ou d’une prise. Sa résistance est presque nulle : il crée un court-circuit, le courant devient très grand et l’appareil peut être détruit."
+    },
+    {
+     "t": "titre",
+     "texte": "Schématiser un circuit"
+    },
+    {
+     "t": "p",
+     "texte": "Pour dessiner un circuit, on n’imite pas la forme des objets. On utilise un schéma, avec un symbole pour chaque élément et des traits droits pour les fils. Ainsi, tout le monde lit le même dessin."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Symbole à dessiner"
+     ],
+     "lignes": [
+      [
+       "Pile",
+       "Deux traits : un long (+), un court"
+      ],
+      [
+       "Lampe",
+       "Cercle barré d’une croix"
+      ],
+      [
+       "Résistance",
+       "Petit rectangle"
+      ],
+      [
+       "Interrupteur ouvert",
+       "Trait relevé"
+      ],
+      [
+       "Ampèremètre",
+       "Cercle avec A"
+      ],
+      [
+       "Voltmètre",
+       "Cercle avec V"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Mesurer une intensité sans danger",
+     "etapes": [
+      "Ouvre l’interrupteur avant de modifier le montage.",
+      "Coupe la boucle à l’endroit voulu et place l’ampèremètre dans la coupure.",
+      "Choisis d’abord le plus grand calibre, c’est-à-dire la plus grande valeur mesurable.",
+      "Ferme l’interrupteur et lis la valeur. Si elle est trop petite, ouvre l’interrupteur, choisis un calibre plus petit mais encore supérieur à cette valeur, puis referme."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le courant entre par la borne notée A ou mA de l’appareil et sort par la borne COM. Si l’appareil affiche un signe moins, les deux branchements sont inversés : la valeur reste bonne, seul le sens change."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une boucle contient une pile, deux lampes et un interrupteur. Un ampèremètre placé avant la première lampe indique 0,2 A. Qu’indique-t-il entre les deux lampes, puis après la seconde ?",
+     "corrige": [
+      "Il n’y a pas de nœud : l’intensité est la même partout.",
+      "Il indique 0,2 A aux trois endroits."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ordres de grandeur et précautions"
+    },
+    {
+     "t": "p",
+     "texte": "Les courants qu’on rencontre sont très différents. Une petite diode témoin se contente de quelques milliampères, une lampe de poche de quelques dixièmes d’ampère, un réchaud électrique de plusieurs ampères. Avant de mesurer, on estime donc ce qu’on attend."
+    },
+    {
+     "t": "p",
+     "texte": "Le corps humain conduit le courant, surtout quand la peau est mouillée. C’est pourquoi l’eau et l’électricité du secteur forment un mélange très dangereux. Face à une personne électrisée, on ne la touche pas : on coupe d’abord le courant et on appelle les secours."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un courant de 2 A circule pendant 5 min. Quelle charge a traversé le fil ?",
+     "corrige": [
+      "$t = 300\\ \\text{s}$.",
+      "$Q = I \\times t = 2 \\times 300 = 600\\ \\text{C}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trois courants partent d’un nœud : 120 mA, 250 mA et 0,4 A. Quelle intensité arrive au nœud ?",
+     "corrige": [
+      "$0{,}4\\ \\text{A} = 400\\ \\text{mA}$.",
+      "$I = 120 + 250 + 400 = 770\\ \\text{mA} = 0{,}77\\ \\text{A}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-courant-ohm-2",
+   "groupe": "Courant, tension et loi d’Ohm",
+   "titre": "Leçon 2 : la tension, série et dérivation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "L’eau coule dans un tuyau quand un bout est plus haut que l’autre. De même, le courant circule dans un circuit parce qu’il existe une différence entre les deux bornes du générateur. Cette différence s’appelle la tension."
+    },
+    {
+     "t": "titre",
+     "texte": "La tension"
+    },
+    {
+     "t": "definition",
+     "texte": "La tension électrique entre deux points mesure la différence d’état électrique entre ces points. Son unité est le volt, noté V. On la mesure avec un voltmètre, branché en dérivation, c’est-à-dire entre les deux points."
+    },
+    {
+     "t": "p",
+     "texte": "La tension se note avec une lettre et les deux points : $U_{AB}$ est la tension entre A et B. On a $U_{BA} = -U_{AB}$. Une pile bâton fournit environ 1,5 V, une batterie de moto ou de voiture souvent 12 V."
+    },
+    {
+     "t": "p",
+     "texte": "Attention : il peut y avoir une tension sans courant, par exemple aux bornes d’une pile posée sur la table. Il ne peut pas y avoir de courant dans une lampe sans tension à ses bornes."
+    },
+    {
+     "t": "titre",
+     "texte": "Montage en série et en dérivation"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Série",
+      "Dérivation"
+     ],
+     "lignes": [
+      [
+       "Branchement",
+       "Une seule boucle",
+       "Plusieurs branches"
+      ],
+      [
+       "Intensité",
+       "La même partout",
+       "Elle se partage"
+      ],
+      [
+       "Tension",
+       "Elle se partage",
+       "La même"
+      ],
+      [
+       "Une lampe grille",
+       "Tout s’éteint",
+       "Les autres brillent"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans une maison, les appareils sont branchés en dérivation. Chacun reçoit la même tension et fonctionne indépendamment des autres."
+    },
+    {
+     "t": "titre",
+     "texte": "La loi des mailles"
+    },
+    {
+     "t": "p",
+     "texte": "En série, les tensions s’ajoutent. La tension aux bornes du générateur est égale à la somme des tensions aux bornes des récepteurs placés dans la même boucle."
+    },
+    {
+     "t": "formule",
+     "texte": "U = U_1 + U_2 + U_3"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une batterie de 12 V alimente en série deux lampes. La tension aux bornes de la première vaut 7 V. Trouve celle de la seconde.",
+     "corrige": [
+      "$12 = 7 + U_2$.",
+      "$U_2 = 5\\ \\text{V}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux lampes sont branchées en dérivation sur une batterie de 12 V. La première est traversée par 0,5 A et la seconde par 0,3 A. Donne la tension de chaque lampe et le courant fourni par la batterie.",
+     "corrige": [
+      "En dérivation, chaque lampe a la tension de la batterie : 12 V.",
+      "Loi des nœuds : $I = 0{,}5 + 0{,}3 = 0{,}8\\ \\text{A}$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un circuit",
+     "etapes": [
+      "Repère les nœuds, puis les branches.",
+      "Dis quels éléments sont en série et lesquels sont en dérivation.",
+      "Applique la loi des nœuds pour les intensités.",
+      "Applique la loi des mailles pour les tensions."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne mets pas un voltmètre en série : le courant ne passerait presque plus et le circuit ne fonctionnerait pas normalement."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que la tension nous dit"
+    },
+    {
+     "t": "p",
+     "texte": "La tension aux bornes d’un fil de bonne qualité et aux bornes d’un interrupteur fermé est presque nulle. Aux bornes d’un interrupteur ouvert, on retrouve au contraire la tension du générateur si le reste de la boucle est intact. Cette remarque aide à trouver une panne avec un voltmètre."
+    },
+    {
+     "t": "p",
+     "texte": "Chaque appareil porte une tension nominale, la tension pour laquelle il est fait. En dessous, une lampe brille faiblement. Bien au-dessus, elle grille. Avant de brancher, on compare la tension nominale à celle du générateur."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une lampe marquée 6 V est branchée seule sur une pile de 1,5 V, puis sur une batterie de 12 V. Que se passe-t-il ?",
+     "corrige": [
+      "Sur 1,5 V, la tension est très insuffisante : elle brille très peu ou pas du tout.",
+      "Sur 12 V, la tension est le double de la tension nominale : la lampe risque de griller."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quatre lampes identiques sont branchées en série sur 12 V. Quelle tension reçoit chacune ?",
+     "corrige": [
+      "Lampes identiques : elles se partagent également la tension. $U = \\dfrac{12}{4} = 3\\ \\text{V}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une pile de 4,5 V alimente une lampe et un moteur en série. Le moteur reçoit 1,8 V et le courant vaut 150 mA. Trouve la tension et l’intensité pour la lampe.",
+     "corrige": [
+      "$U_{lampe} = 4{,}5 - 1{,}8 = 2{,}7\\ \\text{V}$.",
+      "En série, l’intensité est la même : 150 mA."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-courant-ohm-3",
+   "groupe": "Courant, tension et loi d’Ohm",
+   "titre": "Leçon 3 : la loi d’Ohm et la puissance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sur une pièce électronique, tu vois un petit cylindre avec des anneaux de couleur. C’est un conducteur ohmique, souvent appelé résistance. Il sert à limiter le courant. La loi qui le décrit est l’une des plus utiles de l’électricité."
+    },
+    {
+     "t": "titre",
+     "texte": "La résistance et la loi d’Ohm"
+    },
+    {
+     "t": "definition",
+     "texte": "Un conducteur ohmique est un dipôle pour lequel la tension à ses bornes est proportionnelle à l’intensité qui le traverse. Un dipôle est un élément à deux bornes. Le coefficient de proportionnalité est sa résistance, en ohms, notés Ω."
+    },
+    {
+     "t": "formule",
+     "texte": "U = R \\times I"
+    },
+    {
+     "t": "p",
+     "texte": "$U$ est en volts, $R$ en ohms et $I$ en ampères. À tension égale, plus la résistance est grande, plus le courant est faible. Le kilo-ohm vaut $1\\,000$ ohms."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cherché",
+      "Formule"
+     ],
+     "lignes": [
+      [
+       "Tension",
+       "$U = RI$"
+      ],
+      [
+       "Intensité",
+       "$I = \\dfrac{U}{R}$"
+      ],
+      [
+       "Résistance",
+       "$R = \\dfrac{U}{I}$"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "U (V)",
+      "I (A)"
+     ],
+     "lignes": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "0,04"
+      ],
+      [
+       "4",
+       "0,08"
+      ],
+      [
+       "6",
+       "0,12"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Le tableau ci-dessus donne des mesures sur un dipôle. Est-il ohmique ? Que vaut sa résistance ?",
+     "corrige": [
+      "$\\dfrac{2}{0{,}04} = 50$, $\\dfrac{4}{0{,}08} = 50$ et $\\dfrac{6}{0{,}12} = 50$.",
+      "Le quotient est constant : le dipôle est ohmique.",
+      "$R = 50\\ \\Omega$. Sur un graphique, les points sont alignés sur une droite qui passe par zéro."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une lampe à filament n’obéit pas simplement à cette loi : en chauffant, son filament change de résistance."
+    },
+    {
+     "t": "titre",
+     "texte": "Associer des résistances"
+    },
+    {
+     "t": "retenir",
+     "texte": "En série : $R_{eq} = R_1 + R_2$. En dérivation : $\\dfrac{1}{R_{eq}} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$."
+    },
+    {
+     "t": "p",
+     "texte": "Démonstration en série. La même intensité $I$ traverse les deux, et les tensions s’ajoutent : $U = R_1 I + R_2 I = (R_1 + R_2) I$."
+    },
+    {
+     "t": "p",
+     "texte": "Démonstration en dérivation. La tension $U$ est la même et les intensités s’ajoutent : $I = \\dfrac{U}{R_1} + \\dfrac{U}{R_2}$. Or $I = \\dfrac{U}{R_{eq}}$."
+    },
+    {
+     "t": "p",
+     "texte": "La résistance équivalente est la résistance unique qui pourrait remplacer les deux. En série, elle est plus grande que chacune. En dérivation, elle est plus petite que la plus petite."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la résistance équivalente de 60 $\\Omega$ et 30 $\\Omega$, en série puis en dérivation.",
+     "corrige": [
+      "En série : $60 + 30 = 90\\ \\Omega$.",
+      "En dérivation : $\\dfrac{1}{R} = \\dfrac{1}{60} + \\dfrac{1}{30} = \\dfrac{3}{60}$.",
+      "$R = 20\\ \\Omega$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La puissance et l’énergie"
+    },
+    {
+     "t": "definition",
+     "texte": "La puissance électrique reçue par un appareil est le produit de sa tension par son intensité. Elle se mesure en watts, notés W."
+    },
+    {
+     "t": "formule",
+     "texte": "P = U \\times I \\qquad E = P \\times t"
+    },
+    {
+     "t": "p",
+     "texte": "Avec $P$ en watts et $t$ en secondes, l’énergie $E$ est en joules. Avec $P$ en kilowatts et $t$ en heures, $E$ est en kilowattheures, notés kWh : c’est l’unité des factures."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une lampe de 12 V est traversée par 0,5 A pendant 4 h. Calcule sa puissance et l’énergie reçue.",
+     "corrige": [
+      "$P = 12 \\times 0{,}5 = 6\\ \\text{W}$.",
+      "$E = 6 \\times 4 = 24\\ \\text{Wh} = 0{,}024\\ \\text{kWh}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La sécurité"
+    },
+    {
+     "t": "p",
+     "texte": "Le courant du secteur, celui des prises, peut tuer. On ne touche jamais un fil dénudé, on ne manipule pas un appareil les mains mouillées, et on coupe le courant avant toute réparation, qui doit être faite par une personne compétente. Les expériences du cours se font avec des piles."
+    },
+    {
+     "t": "p",
+     "texte": "Un court-circuit se produit quand les deux bornes d’un générateur sont reliées par un fil de résistance presque nulle. Le courant devient très grand, les fils chauffent et peuvent mettre le feu. Un fusible ou un disjoncteur coupe alors le circuit."
+    },
+    {
+     "t": "titre",
+     "texte": "Mesurer une résistance"
+    },
+    {
+     "t": "methode",
+     "titre": "Méthode du voltmètre et de l’ampèremètre",
+     "etapes": [
+      "Branche le conducteur sur un générateur de piles, avec un ampèremètre en série.",
+      "Branche le voltmètre en dérivation aux bornes du conducteur.",
+      "Relève la tension et l’intensité.",
+      "Calcule $R = \\dfrac{U}{I}$, avec $I$ en ampères.",
+      "Recommence avec une autre tension et vérifie que tu trouves à peu près la même valeur."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire la plaque d’un appareil"
+    },
+    {
+     "t": "p",
+     "texte": "Les appareils portent une plaque qui indique leur tension et leur puissance. Ces deux nombres suffisent pour trouver l’intensité qu’ils demandent et, pour un appareil qui ne fait que chauffer, sa résistance en fonctionnement."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une bouilloire porte la mention 220 V et 1 100 W. Trouve l’intensité et la résistance en fonctionnement.",
+     "corrige": [
+      "$I = \\dfrac{P}{U} = \\dfrac{1\\,100}{220} = 5\\ \\text{A}$.",
+      "$R = \\dfrac{U}{I} = \\dfrac{220}{5} = 44\\ \\Omega$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une résistance traversée par un courant chauffe : c’est l’effet Joule. Sa puissance s’écrit aussi $P = R I^2$, puisque $U = RI$. Cet effet est utile dans un fer à repasser, et gênant dans les fils d’une rallonge trop fine."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle puissance est dissipée dans une résistance de $10\\ \\Omega$ traversée par 2 A ?",
+     "corrige": [
+      "$P = R I^2 = 10 \\times 2^2 = 40\\ \\text{W}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une résistance de $220\\ \\Omega$ est traversée par 20 mA. Calcule la tension à ses bornes.",
+     "corrige": [
+      "$I = 0{,}02\\ \\text{A}$.",
+      "$U = 220 \\times 0{,}02 = 4{,}4\\ \\text{V}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sous 9 V, un conducteur ohmique est traversé par 30 mA. Calcule sa résistance, puis l’intensité sous 6 V.",
+     "corrige": [
+      "$R = \\dfrac{9}{0{,}03} = 300\\ \\Omega$.",
+      "$I = \\dfrac{6}{300} = 0{,}02\\ \\text{A} = 20\\ \\text{mA}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-courant-ohm-4",
+   "groupe": "Courant, tension et loi d’Ohm",
+   "titre": "Exercices corrigés : courant, tension et résistance",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dessine toujours le circuit avant de calculer. Écris les intensités sur les branches et les tensions entre les bornes."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une charge de 90 C traverse un appareil en 1 min. Quelle est l’intensité ?",
+     "corrige": [
+      "$I = \\dfrac{90}{60} = 1{,}5\\ \\text{A}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une résistance de $47\\ \\Omega$ est traversée par $0{,}1$ A. Quelle est la tension ?",
+     "corrige": [
+      "$U = 47 \\times 0{,}1 = 4{,}7\\ \\text{V}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un appareil branché sur 12 V est traversé par 2 A. Quelle est sa puissance ?",
+     "corrige": [
+      "$P = 12 \\times 2 = 24\\ \\text{W}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux résistances de 100 $\\Omega$ et 200 $\\Omega$ sont en série sur 6 V. Calcule la résistance équivalente, l’intensité et la tension de chacune.",
+     "corrige": [
+      "$R_{eq} = 300\\ \\Omega$.",
+      "$I = \\dfrac{6}{300} = 0{,}02\\ \\text{A}$.",
+      "$U_1 = 100 \\times 0{,}02 = 2\\ \\text{V}$ et $U_2 = 200 \\times 0{,}02 = 4\\ \\text{V}$.",
+      "Contrôle : 2 V plus 4 V font bien 6 V."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux résistances de 40 $\\Omega$ et 60 $\\Omega$ sont en dérivation sur 12 V. Calcule les intensités et la résistance équivalente.",
+     "corrige": [
+      "$I_1 = \\dfrac{12}{40} = 0{,}3\\ \\text{A}$ et $I_2 = \\dfrac{12}{60} = 0{,}2\\ \\text{A}$.",
+      "$I = 0{,}3 + 0{,}2 = 0{,}5\\ \\text{A}$.",
+      "$R_{eq} = \\dfrac{12}{0{,}5} = 24\\ \\Omega$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une famille utilise chaque soir 4 lampes de 10 W pendant 5 h. Quelle énergie consomme-t-elle en 30 jours, en kWh ?",
+     "corrige": [
+      "Puissance : $4 \\times 10 = 40\\ \\text{W} = 0{,}04\\ \\text{kW}$.",
+      "Durée : $5 \\times 30 = 150\\ \\text{h}$.",
+      "$E = 0{,}04 \\times 150 = 6\\ \\text{kWh}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trois lampes sont branchées en dérivation sur une batterie de 12 V. Elles sont traversées par 0,25 A, 0,5 A et 1 A. Calcule le courant total et la puissance fournie. La première lampe grille : qu’en est-il des autres ?",
+     "corrige": [
+      "$I = 0{,}25 + 0{,}5 + 1 = 1{,}75\\ \\text{A}$.",
+      "$P = 12 \\times 1{,}75 = 21\\ \\text{W}$.",
+      "Les autres branches restent fermées : les deux autres lampes continuent de briller avec la même intensité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux lampes identiques de résistance 24 $\\Omega$ sont branchées sur une batterie de 12 V, d’abord en série puis en dérivation. Dans quel montage brillent-elles le plus ? On suppose que leur résistance ne change pas.",
+     "corrige": [
+      "En série, chacune reçoit 6 V : $I = \\dfrac{6}{24} = 0{,}25\\ \\text{A}$ et $P = 6 \\times 0{,}25 = 1{,}5\\ \\text{W}$.",
+      "En dérivation, chacune reçoit 12 V : $I = \\dfrac{12}{24} = 0{,}5\\ \\text{A}$ et $P = 12 \\times 0{,}5 = 6\\ \\text{W}$.",
+      "Elles brillent beaucoup plus en dérivation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une guirlande contient 20 petites lampes identiques en série, branchées sur 220 V. Quelle tension reçoit chaque lampe ? Une lampe grille et coupe la boucle : que se passe-t-il, et quelle précaution faut-il prendre avant de la changer ?",
+     "corrige": [
+      "Les lampes sont identiques et en série : $U = \\dfrac{220}{20} = 11\\ \\text{V}$ chacune.",
+      "La boucle est ouverte : le courant ne circule plus et toute la guirlande s’éteint.",
+      "La tension du secteur peut alors se retrouver aux bornes de la coupure. Il faut débrancher la guirlande avant de la toucher, et confier la réparation à une personne compétente."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une petite lampe fonctionne normalement sous 3 V avec 0,1 A. On ne dispose que d’une pile de 9 V. Quelle résistance placer en série avec la lampe ?",
+     "corrige": [
+      "La tension en trop doit être prise par la résistance.",
+      "$U_R = 9 - 3 = 6\\ \\text{V}$.",
+      "En série, l’intensité vaut $0{,}1$ A partout.",
+      "$R = \\dfrac{6}{0{,}1} = 60\\ \\Omega$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sur une pile de 12 V, on branche une résistance $R_1 = 10\\ \\Omega$ en série avec un groupe de deux résistances de $30\\ \\Omega$ et $15\\ \\Omega$ en dérivation. Calcule toutes les intensités et les tensions.",
+     "corrige": [
+      "Groupe : $\\dfrac{1}{R} = \\dfrac{1}{30} + \\dfrac{1}{15} = \\dfrac{3}{30}$, donc $R = 10\\ \\Omega$.",
+      "Total : $R_{eq} = 10 + 10 = 20\\ \\Omega$ et $I = \\dfrac{12}{20} = 0{,}6\\ \\text{A}$.",
+      "$U_1 = 10 \\times 0{,}6 = 6\\ \\text{V}$, et la tension du groupe vaut $12 - 6 = 6\\ \\text{V}$.",
+      "$I_{30} = \\dfrac{6}{30} = 0{,}2\\ \\text{A}$ et $I_{15} = \\dfrac{6}{15} = 0{,}4\\ \\text{A}$.",
+      "Contrôle : $0{,}2 + 0{,}4 = 0{,}6$ A."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une batterie porte la mention 12 V et 7 Ah. Un ampère-heure est la charge transportée par 1 A pendant 1 h. Elle alimente une lampe de 6 W. Calcule l’intensité, puis la durée théorique de fonctionnement.",
+     "corrige": [
+      "$I = \\dfrac{P}{U} = \\dfrac{6}{12} = 0{,}5\\ \\text{A}$.",
+      "$t = \\dfrac{7}{0{,}5} = 14\\ \\text{h}$.",
+      "En pratique la durée est plus courte : on ne vide pas entièrement une batterie et elle vieillit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un fusible de 10 A protège une prise de 220 V. On branche ensemble un réchaud de 1 500 W et un fer à repasser de 1 000 W. Le fusible résiste-t-il ?",
+     "corrige": [
+      "$I_1 = \\dfrac{1\\,500}{220} \\approx 6{,}8\\ \\text{A}$.",
+      "$I_2 = \\dfrac{1\\,000}{220} \\approx 4{,}5\\ \\text{A}$.",
+      "En dérivation, les courants s’ajoutent : $I = \\dfrac{2\\,500}{220} \\approx 11{,}4\\ \\text{A}$.",
+      "C’est plus que 10 A : la limite est dépassée et le fusible est fait pour fondre et couper le circuit, parfois après un moment. On ne branche pas les deux ensemble."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On veut obtenir une résistance de 25 $\\Omega$ avec des résistances de 50 $\\Omega$, puis une résistance de 150 $\\Omega$. Comment faire dans chaque cas ?",
+     "corrige": [
+      "Deux résistances de 50 $\\Omega$ en dérivation : $\\dfrac{1}{R} = \\dfrac{2}{50}$, donc $R = 25\\ \\Omega$.",
+      "Trois résistances de 50 $\\Omega$ en série : $3 \\times 50 = 150\\ \\Omega$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un panneau solaire charge une batterie de 12 V avec un courant de 3 A pendant 6 h. Quelle charge, en ampères-heures, reçoit la batterie ? Quelle énergie cela représente-t-il ? Combien d’heures une lampe de 9 W pourrait-elle ensuite fonctionner avec cette énergie, sans compter les pertes ?",
+     "corrige": [
+      "Charge : $3 \\times 6 = 18\\ \\text{Ah}$.",
+      "Énergie : $E = U \\times I \\times t = 12 \\times 18 = 216\\ \\text{Wh}$.",
+      "Durée : $t = \\dfrac{216}{9} = 24\\ \\text{h}$.",
+      "En réalité la durée est plus courte, car une partie de l’énergie est perdue en chaleur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une rallonge a deux fils dont la résistance totale vaut $0{,}5\\ \\Omega$. Elle alimente un appareil qui demande 8 A. Quelle tension est perdue dans la rallonge, et quelle puissance la chauffe ? Que se passe-t-il si le courant double ?",
+     "corrige": [
+      "$U = R I = 0{,}5 \\times 8 = 4\\ \\text{V}$.",
+      "$P = U I = 4 \\times 8 = 32\\ \\text{W}$.",
+      "Avec 16 A : $U = 8\\ \\text{V}$ et $P = 8 \\times 16 = 128\\ \\text{W}$.",
+      "Le courant double mais l’échauffement est multiplié par quatre : c’est pourquoi on ne surcharge pas une rallonge."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour finir"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais schématiser un circuit et placer les appareils de mesure.",
+      "Je sais utiliser $I = \\dfrac{Q}{t}$.",
+      "Je sais appliquer la loi des nœuds et la loi des mailles.",
+      "Je sais utiliser la loi d’Ohm.",
+      "Je sais calculer une résistance équivalente.",
+      "Je sais calculer une puissance et une énergie, et je connais les règles de sécurité."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-forces-equilibre-1",
+   "groupe": "Forces et équilibre",
+   "titre": "Leçon 1 : reconnaître et représenter une force",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une charrette est arrêtée. L’âne tire, et elle démarre. Un enfant reçoit un ballon et le renvoie : le ballon change de direction. Tu presses une boule d’argile : elle change de forme. Dans les trois cas, quelque chose agit sur un objet. En physique, on appelle cette action une force."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qu’est une force"
+    },
+    {
+     "t": "definition",
+     "texte": "Une force est une action exercée par un objet sur un autre, capable de mettre en mouvement, d’arrêter, de dévier ou de déformer. L’objet qui agit est le donneur, celui qui subit est le receveur."
+    },
+    {
+     "t": "p",
+     "texte": "Une force n’existe jamais seule : il y a toujours quelqu’un ou quelque chose qui agit. On la nomme en disant qui agit sur qui : « force exercée par l’âne sur la charrette »."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Mettre en mouvement : pousser une porte.",
+      "Arrêter ou freiner : le gardien bloque le ballon.",
+      "Dévier : le pied change la direction du ballon.",
+      "Déformer : le doigt enfonce un coussin."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Forces de contact et forces à distance"
+    },
+    {
+     "t": "p",
+     "texte": "Une force de contact exige que les deux objets se touchent : la main qui pousse, la corde qui tire, le sol qui soutient. Une force à distance agit sans contact : la Terre qui attire une mangue, un aimant qui attire un clou, une règle frottée qui attire des bouts de papier."
+    },
+    {
+     "t": "titre",
+     "texte": "Les quatre caractéristiques"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Caractéristique",
+      "Question"
+     ],
+     "lignes": [
+      [
+       "Point d’application",
+       "Où la force agit-elle ?"
+      ],
+      [
+       "Direction",
+       "Suivant quelle droite ?"
+      ],
+      [
+       "Sens",
+       "Vers où sur cette droite ?"
+      ],
+      [
+       "Intensité",
+       "Quelle est sa valeur ?"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "L’intensité d’une force se mesure en newtons, notés N, avec un appareil appelé dynamomètre. Un dynamomètre contient un ressort qui s’allonge quand on le tire."
+    },
+    {
+     "t": "p",
+     "texte": "Pour avoir une idée : tenir dans la main un objet de 100 grammes demande une force d’environ 1 N. On représente une force par une flèche, appelée vecteur, notée $\\vec F$. La flèche part du point d’application, suit la direction, montre le sens, et sa longueur est proportionnelle à l’intensité."
+    },
+    {
+     "t": "methode",
+     "titre": "Représenter une force à l’échelle",
+     "etapes": [
+      "Choisis une échelle, par exemple 1 cm pour 10 N.",
+      "Divise l’intensité par la valeur de 1 cm : tu as la longueur de la flèche.",
+      "Place le début de la flèche au point d’application.",
+      "Trace dans la bonne direction et le bon sens, puis écris le nom de la force."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un garçon tire une caisse avec une corde horizontale, vers la droite, avec 60 N. Donne les quatre caractéristiques et la longueur de la flèche à l’échelle 1 cm pour 20 N.",
+     "corrige": [
+      "Point d’application : le point où la corde est attachée.",
+      "Direction : horizontale, celle de la corde. Sens : vers la droite.",
+      "Intensité : 60 N.",
+      "Longueur : $\\dfrac{60}{20} = 3\\ \\text{cm}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas direction et sens. La direction est la droite, par exemple la verticale. Le sens dit si on va vers le haut ou vers le bas. Une même direction a deux sens."
+    },
+    {
+     "t": "titre",
+     "texte": "Faire le bilan des forces"
+    },
+    {
+     "t": "p",
+     "texte": "Avant tout calcul, on dresse la liste des forces subies par le système. C’est le bilan des forces. Une règle simple évite les oublis : commence par le poids, puis cherche tout ce qui touche l’objet. Chaque contact peut donner une force. Ajoute enfin les autres actions à distance, comme un aimant."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Contact",
+      "Force",
+      "Direction habituelle"
+     ],
+     "lignes": [
+      [
+       "Fil ou corde",
+       "Tension",
+       "Celle du fil"
+      ],
+      [
+       "Support",
+       "Réaction",
+       "Vers l’extérieur"
+      ],
+      [
+       "Sol rugueux",
+       "Frottement",
+       "Le long du sol"
+      ],
+      [
+       "Eau",
+       "Poussée",
+       "Vers le haut"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On ne met dans le bilan que les forces subies par le système. Les forces que le système exerce sur les autres objets n’y figurent pas. Une force de la vitesse ou de l’élan n’existe pas : un ballon en vol n’est plus poussé par le pied qui l’a lancé."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un garçon tire un seau sur le sol avec une corde horizontale. Fais le bilan des forces subies par le seau.",
+     "corrige": [
+      "Le poids, exercé par la Terre, vertical vers le bas.",
+      "La réaction du sol, qui le soutient, vers le haut.",
+      "La tension de la corde, horizontale, du côté du garçon.",
+      "Le frottement du sol, horizontal, opposé au mouvement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe en forces de contact ou à distance : le vent qui pousse une voile, la Terre qui attire la Lune, le frein qui serre une roue, un aimant qui attire une aiguille.",
+     "corrige": [
+      "Contact : le vent sur la voile, car l’air touche la voile ; le frein sur la roue.",
+      "À distance : la Terre sur la Lune ; l’aimant sur l’aiguille."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "À l’échelle 1 cm pour 50 N, une flèche mesure 4,5 cm. Quelle est l’intensité de la force ?",
+     "corrige": [
+      "$F = 4{,}5 \\times 50 = 225\\ \\text{N}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-forces-equilibre-2",
+   "groupe": "Forces et équilibre",
+   "titre": "Leçon 2 : composer des forces et équilibrer",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux personnes poussent une voiture en panne. Si elles poussent dans le même sens, leurs efforts s’ajoutent. Si elles poussent l’une contre l’autre, leurs efforts se contrarient. Pour connaître l’effet total, on remplace les deux forces par une seule, qui ferait la même chose."
+    },
+    {
+     "t": "titre",
+     "texte": "La résultante"
+    },
+    {
+     "t": "definition",
+     "texte": "La résultante de plusieurs forces est la force unique qui aurait le même effet que toutes ces forces ensemble. On la note $\\vec R = \\vec F_1 + \\vec F_2$."
+    },
+    {
+     "t": "p",
+     "texte": "C’est une addition de vecteurs, pas seulement de nombres. Le résultat dépend des directions et des sens."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cas",
+      "Intensité de R"
+     ],
+     "lignes": [
+      [
+       "Même sens",
+       "$R = F_1 + F_2$"
+      ],
+      [
+       "Sens contraires",
+       "$R = F_1 - F_2$"
+      ],
+      [
+       "Perpendiculaires",
+       "$R = \\sqrt{F_1^2 + F_2^2}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour des sens contraires, on écrit la plus grande moins la plus petite. La résultante a alors le sens de la plus grande. Pour deux forces perpendiculaires, les deux flèches et la résultante forment un triangle rectangle : le théorème de Pythagore donne la formule."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux élèves poussent un bureau dans le même sens avec 80 N et 120 N. Le frottement s’oppose au mouvement avec 150 N. Trouve la résultante horizontale.",
+     "corrige": [
+      "Les deux poussées s’ajoutent : $80 + 120 = 200\\ \\text{N}$.",
+      "Le frottement est de sens contraire : $R = 200 - 150 = 50\\ \\text{N}$.",
+      "La résultante est dirigée dans le sens de la poussée."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux cordes horizontales perpendiculaires tirent une caisse avec 30 N et 40 N. Calcule l’intensité de la résultante.",
+     "corrige": [
+      "$R^2 = 30^2 + 40^2 = 900 + 1\\,600 = 2\\,500$.",
+      "$R = \\sqrt{2\\,500} = 50\\ \\text{N}$.",
+      "On ne trouve pas 70 N, car les forces n’ont pas la même direction."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équilibre sous deux forces"
+    },
+    {
+     "t": "definition",
+     "texte": "Un solide est en équilibre, par rapport à la Terre, s’il reste immobile."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un solide immobile soumis à deux forces seulement reçoit deux forces de même droite d’action, de sens contraires et de même intensité. Leur somme est nulle."
+    },
+    {
+     "t": "formule",
+     "texte": "\\vec F_1 + \\vec F_2 = \\vec 0"
+    },
+    {
+     "t": "p",
+     "texte": "La droite d’action est la droite qui porte la flèche. Pense à une lampe suspendue à un fil : la Terre la tire vers le bas, le fil la retient vers le haut. Si le fil tirait moins, la lampe tomberait."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une lampe de poids 6 N est suspendue, immobile, à un fil. Donne les caractéristiques de la force exercée par le fil.",
+     "corrige": [
+      "La lampe subit deux forces : son poids et la force du fil, appelée tension.",
+      "Comme elle est immobile, la tension est opposée au poids.",
+      "Point d’application : l’attache du fil. Direction : verticale. Sens : vers le haut. Intensité : 6 N."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le ressort"
+    },
+    {
+     "t": "p",
+     "texte": "Quand tu suspends un objet à un ressort, le ressort s’allonge jusqu’à l’équilibre. Tant qu’on ne le tire pas trop, l’allongement est proportionnel à la force."
+    },
+    {
+     "t": "formule",
+     "texte": "T = k \\times x"
+    },
+    {
+     "t": "p",
+     "texte": "$T$ est la tension du ressort en N, $x$ son allongement en m, c’est-à-dire la longueur étirée moins la longueur à vide, et $k$ la raideur en N/m. Plus $k$ est grande, plus le ressort est dur."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un ressort de 20 cm à vide mesure 25 cm quand on y suspend un objet de poids 4 N. Calcule sa raideur.",
+     "corrige": [
+      "$x = 25 - 20 = 5\\ \\text{cm} = 0{,}05\\ \\text{m}$.",
+      "À l’équilibre, $T = 4\\ \\text{N}$.",
+      "$k = \\dfrac{4}{0{,}05} = 80\\ \\text{N/m}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans $T = kx$, $x$ est l’allongement, pas la longueur du ressort. Convertis aussi les centimètres en mètres."
+    },
+    {
+     "t": "titre",
+     "texte": "Construire la résultante avec un dessin"
+    },
+    {
+     "t": "p",
+     "texte": "Quand les deux forces ne sont ni alignées ni perpendiculaires, on peut mesurer la résultante sur un dessin à l’échelle. C’est la règle du parallélogramme."
+    },
+    {
+     "t": "methode",
+     "titre": "Règle du parallélogramme",
+     "etapes": [
+      "Trace les deux flèches à l’échelle, à partir du même point.",
+      "Par le bout de la première, trace une parallèle à la seconde.",
+      "Par le bout de la seconde, trace une parallèle à la première.",
+      "La résultante est la diagonale qui part du point commun. Mesure-la et convertis en newtons."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La résultante de deux forces est toujours comprise entre leur différence et leur somme. Avec 30 N et 40 N, elle vaut au moins 10 N et au plus 70 N. Plus l’angle entre les deux forces est petit, plus la résultante est grande. Ce contrôle permet de repérer un résultat impossible."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux forces de 5 N et 12 N agissent au même point. Entre quelles valeurs se trouve leur résultante ? Que vaut-elle si elles sont perpendiculaires ?",
+     "corrige": [
+      "Entre $12 - 5 = 7\\ \\text{N}$ et $12 + 5 = 17\\ \\text{N}$.",
+      "Perpendiculaires : $\\sqrt{25 + 144} = \\sqrt{169} = 13\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Deux forces de sens contraires, de 45 N et 70 N, agissent sur le même objet, sur la même droite. Donne la résultante.",
+     "corrige": [
+      "$R = 70 - 45 = 25\\ \\text{N}$.",
+      "Elle a le sens de la force de 70 N."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le ressort de raideur 80 N/m reçoit un objet de poids 6 N. Quel est son allongement ?",
+     "corrige": [
+      "$x = \\dfrac{T}{k} = \\dfrac{6}{80} = 0{,}075\\ \\text{m}$, soit 7,5 cm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-forces-equilibre-3",
+   "groupe": "Forces et équilibre",
+   "titre": "Leçon 3 : inertie, action et réaction",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un car qui freine brusquement, tu es projeté vers l’avant. Personne ne t’a poussé. Ton corps tend simplement à continuer son mouvement. Cette tendance a un nom : l’inertie."
+    },
+    {
+     "t": "titre",
+     "texte": "Le principe d’inertie"
+    },
+    {
+     "t": "definition",
+     "texte": "Si les forces qui agissent sur un corps se compensent, ou s’il n’y en a pas, ce corps reste au repos, ou garde un mouvement rectiligne uniforme, par rapport à la Terre."
+    },
+    {
+     "t": "p",
+     "texte": "C’est un principe : on ne le démontre pas, on constate que ses conséquences sont toujours confirmées par l’expérience. Il dit une chose surprenante : un mouvement à vitesse constante en ligne droite n’a pas besoin d’une force totale pour continuer. La force totale sert à changer la vitesse ou la direction."
+    },
+    {
+     "t": "p",
+     "texte": "Sur le sol, un ballon qui roule finit par s’arrêter parce que le sol et l’air le freinent. Ce freinage s’appelle le frottement. Sur une surface très lisse, le ballon roule beaucoup plus loin."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une caisse glisse tout droit à vitesse constante. On la tire avec 90 N. Quelle est l’intensité du frottement ?",
+     "corrige": [
+      "Mouvement rectiligne uniforme : les forces se compensent.",
+      "Horizontalement, la traction et le frottement sont opposés et égaux.",
+      "Le frottement vaut 90 N."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Conséquence utile : si la vitesse ou la direction change, les forces ne se compensent pas. Un objet en mouvement circulaire subit donc une force, même à vitesse constante."
+    },
+    {
+     "t": "titre",
+     "texte": "Action et réaction"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si un objet A exerce une force sur un objet B, alors B exerce sur A une force de même droite d’action, de sens contraire et de même intensité : $\\vec F_{A/B} = -\\vec F_{B/A}$."
+    },
+    {
+     "t": "p",
+     "texte": "La notation se lit « force de A sur B ». Quand tu marches, ton pied pousse le sol vers l’arrière et le sol te pousse vers l’avant. Une pirogue avance parce que la pagaie pousse l’eau vers l’arrière et que l’eau pousse la pagaie vers l’avant."
+    },
+    {
+     "t": "attention",
+     "texte": "L’action et la réaction agissent sur deux objets différents. Elles ne s’annulent donc pas. Les deux forces d’un équilibre, au contraire, agissent sur le même objet."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un livre est posé sur une table. Nomme les forces subies par le livre et la réaction de chacune.",
+     "corrige": [
+      "Forces sur le livre : son poids, exercé par la Terre, et la force de la table, vers le haut.",
+      "Elles s’exercent sur le même objet et se compensent : le livre est en équilibre.",
+      "Réaction du poids : le livre attire la Terre. Réaction de la table : le livre appuie sur la table."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équilibre sous trois forces"
+    },
+    {
+     "t": "retenir",
+     "texte": "Un solide immobile soumis à trois forces non parallèles reçoit trois forces dont les droites d’action se coupent en un même point, sont dans un même plan, et dont la somme est nulle."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un problème d’équilibre",
+     "etapes": [
+      "Choisis le système : l’objet étudié.",
+      "Fais la liste des forces qu’il subit : le poids, puis une force par contact.",
+      "Fais un schéma avec les flèches.",
+      "Écris que la somme des forces est nulle, puis sépare l’horizontal et le vertical.",
+      "Calcule et vérifie que le résultat est positif et raisonnable."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un seau de poids 100 N est tenu par deux cordes. La première est horizontale, la seconde inclinée. La corde horizontale tire avec 75 N. Calcule la force de la corde inclinée.",
+     "corrige": [
+      "La corde inclinée doit compenser à la fois le poids, vers le bas, et la corde horizontale.",
+      "Ses deux parties sont donc 100 N vers le haut et 75 N à l’horizontale.",
+      "$F = \\sqrt{100^2 + 75^2} = \\sqrt{15\\,625} = 125\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le frottement, gênant et utile"
+    },
+    {
+     "t": "p",
+     "texte": "Le frottement est une force de contact qui s’oppose au glissement d’un objet sur un autre. Il est parfois gênant : il use les pièces et les échauffe. On le diminue avec de l’huile, des roues ou des surfaces lisses."
+    },
+    {
+     "t": "p",
+     "texte": "Il est aussi indispensable. Sans frottement entre ta chaussure et le sol, tu ne pourrais pas marcher. Les freins d’un vélo ralentissent la roue par frottement. Sur un sol mouillé ou boueux, le frottement diminue et on glisse plus facilement : il faut rouler moins vite et freiner plus tôt."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une armoire ne bouge pas alors que tu la pousses à l’horizontale avec 120 N. Quelle est l’intensité du frottement ?",
+     "corrige": [
+      "L’armoire est immobile : les forces se compensent.",
+      "Le frottement est opposé à la poussée et vaut 120 N.",
+      "Si tu pousses moins fort, le frottement diminue aussi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un parachutiste de poids 800 N, parachute compris, descend tout droit à vitesse constante. Quelle force l’air exerce-t-il ?",
+     "corrige": [
+      "La vitesse est constante sur une droite : les forces se compensent.",
+      "L’air exerce 800 N vers le haut."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un cycliste pédale sur une route droite. Sa vitesse augmente. Compare la force motrice et la somme des frottements.",
+     "corrige": [
+      "La vitesse change : les forces ne se compensent pas.",
+      "Elle augmente : la force motrice est plus grande que les frottements."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-forces-equilibre-4",
+   "groupe": "Forces et équilibre",
+   "titre": "Exercices corrigés : forces et équilibre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour chaque exercice, commence par un petit schéma avec des flèches. Beaucoup d’erreurs disparaissent quand on voit les forces."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une femme porte un seau immobile avec une force de 150 N vers le haut. Quel est le poids du seau ?",
+     "corrige": [
+      "Le seau est en équilibre sous deux forces : la main et la Terre.",
+      "Elles ont la même intensité : le poids vaut 150 N."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Deux forces perpendiculaires de 60 N et 80 N s’appliquent au même point. Calcule la résultante.",
+     "corrige": [
+      "$R = \\sqrt{60^2 + 80^2} = \\sqrt{10\\,000} = 100\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un ressort de raideur 200 N/m est étiré de 3 cm. Quelle force exerce-t-il ?",
+     "corrige": [
+      "$x = 0{,}03\\ \\text{m}$.",
+      "$T = 200 \\times 0{,}03 = 6\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trois garçons tirent sur une corde d’un côté avec 200 N, 250 N et 180 N. De l’autre côté, deux garçons tirent avec 320 N et 300 N. Qui gagne et quelle est la résultante ?",
+     "corrige": [
+      "Premier côté : $200 + 250 + 180 = 630\\ \\text{N}$.",
+      "Second côté : $320 + 300 = 620\\ \\text{N}$.",
+      "$R = 630 - 620 = 10\\ \\text{N}$, du côté des trois garçons."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un ressort mesure 12 cm avec une charge de 2 N et 16 cm avec une charge de 4 N. Calcule sa raideur et sa longueur à vide.",
+     "corrige": [
+      "Quand la charge augmente de 2 N, la longueur augmente de 4 cm, soit $0{,}04$ m.",
+      "$k = \\dfrac{2}{0{,}04} = 50\\ \\text{N/m}$.",
+      "Avec 2 N, l’allongement vaut $\\dfrac{2}{50} = 0{,}04\\ \\text{m} = 4\\ \\text{cm}$.",
+      "Longueur à vide : $12 - 4 = 8\\ \\text{cm}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une caisse de poids 300 N est posée sur le sol. Une corde verticale la tire vers le haut avec 120 N, sans la soulever. Quelle force le sol exerce-t-il ?",
+     "corrige": [
+      "La caisse est immobile. Vers le haut : la corde et le sol. Vers le bas : le poids.",
+      "$R_{sol} + 120 = 300$.",
+      "$R_{sol} = 180\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une charrette avance tout droit à vitesse constante. L’âne tire avec une force horizontale de 350 N. Le poids de la charrette est de 2 000 N. Donne la somme des frottements et la force verticale exercée par le sol.",
+     "corrige": [
+      "La vitesse est constante en ligne droite : les forces se compensent.",
+      "Horizontalement, les frottements valent 350 N.",
+      "Verticalement, le sol exerce 2 000 N vers le haut."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une pirogue avance en ligne droite à vitesse constante. Le pagayeur la pousse par l’intermédiaire de l’eau avec 90 N vers l’avant. Que vaut la résistance de l’eau et de l’air ? Que se passe-t-il s’il arrête de pagayer ?",
+     "corrige": [
+      "Vitesse constante en ligne droite : les forces horizontales se compensent. La résistance vaut 90 N vers l’arrière.",
+      "Sans pagaie, il ne reste que la résistance : les forces ne se compensent plus.",
+      "La pirogue ralentit. Elle ne s’arrête pas d’un coup, à cause de son inertie."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une lampe de poids 24 N est tenue par un fil vertical. Un enfant la tire ensuite à l’horizontale avec 7 N et la maintient immobile. Calcule la tension du fil, puis dis si elle a augmenté.",
+     "corrige": [
+      "La lampe subit le poids, la traction horizontale et la tension du fil.",
+      "La tension doit compenser les deux autres : 24 N vers le haut et 7 N à l’horizontale.",
+      "$T = \\sqrt{24^2 + 7^2} = \\sqrt{625} = 25\\ \\text{N}$.",
+      "La tension est passée de 24 N à 25 N : elle a augmenté."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un traîneau est tiré tout droit sur le sable à vitesse constante avec une corde horizontale. La traction vaut 160 N. On tire ensuite avec 200 N sans que le frottement change. Que devient le mouvement ?",
+     "corrige": [
+      "À vitesse constante, le frottement compense la traction : il vaut 160 N.",
+      "Avec 200 N, la résultante vaut $200 - 160 = 40\\ \\text{N}$ dans le sens du mouvement.",
+      "Les forces ne se compensent plus : la vitesse augmente."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Deux amis portent une caisse de 400 N avec deux cordes verticales. L’un tire avec 250 N. La caisse est immobile. Quelle force l’autre exerce-t-il ? Si le premier lâche la corde, que se passe-t-il au début ?",
+     "corrige": [
+      "$F_1 + F_2 = P$, donc $F_2 = 400 - 250 = 150\\ \\text{N}$.",
+      "Si le premier lâche, il ne reste que 150 N vers le haut contre 400 N vers le bas.",
+      "La résultante vaut $400 - 150 = 250\\ \\text{N}$ vers le bas : la caisse part vers le bas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un moteur tire un wagonnet avec 500 N. Les frottements valent 500 N. Le wagonnet roulait à 3 m/s. Que fait-il ? Quelle distance parcourt-il en 1 min ?",
+     "corrige": [
+      "La traction et les frottements se compensent : la résultante est nulle.",
+      "D’après le principe d’inertie, il garde un mouvement rectiligne uniforme à 3 m/s.",
+      "$d = 3 \\times 60 = 180\\ \\text{m}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un ressort de raideur 500 N/m tient un panier immobile. L’allongement du ressort est de 4 cm quand le panier est vide et de 9 cm quand il contient des mangues. Calcule le poids du panier seul, puis celui des mangues.",
+     "corrige": [
+      "Panier seul : $P_1 = 500 \\times 0{,}04 = 20\\ \\text{N}$.",
+      "Panier plein : $P_2 = 500 \\times 0{,}09 = 45\\ \\text{N}$.",
+      "Mangues : $45 - 20 = 25\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un lustre de poids 60 N est suspendu, immobile, par deux chaînes verticales identiques attachées de part et d’autre. Trouve la force exercée par chaque chaîne. On remplace ensuite les deux chaînes par une seule : que vaut sa tension ? Explique quelle chaîne doit être la plus solide.",
+     "corrige": [
+      "Le lustre subit trois forces verticales : son poids et les deux tensions. Il est immobile.",
+      "Les chaînes sont identiques et placées de la même façon : elles tirent autant l’une que l’autre. $2T = 60$, donc $T = 30\\ \\text{N}$.",
+      "Avec une seule chaîne, le lustre est en équilibre sous deux forces : la tension vaut 60 N.",
+      "La chaîne unique doit supporter deux fois plus : elle doit être plus solide."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour finir"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais donner les quatre caractéristiques d’une force.",
+      "Je sais représenter une force à l’échelle.",
+      "Je sais calculer la résultante de deux forces.",
+      "Je sais utiliser la condition d’équilibre.",
+      "Je sais appliquer le principe d’inertie.",
+      "Je sais distinguer action, réaction et équilibre."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-mouvement-vitesse-1",
+   "groupe": "Mouvement et vitesse",
+   "titre": "Leçon 1 : décrire un mouvement",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu es assis dans un car qui roule de Bamako vers une autre ville. Ton voisin dort à côté de toi. Est-il immobile ? Pour toi, oui : il reste à la même place. Pour une vendeuse debout au bord de la route, non : il passe devant elle et s’éloigne. Les deux ont raison. Avant de dire qu’un objet bouge, il faut donc dire par rapport à quoi."
+    },
+    {
+     "t": "titre",
+     "texte": "Le référentiel"
+    },
+    {
+     "t": "definition",
+     "texte": "Le référentiel est l’objet de référence par rapport auquel on étudie un mouvement. Un objet est en mouvement si sa position change par rapport au référentiel. Il est au repos, ou immobile, si sa position ne change pas."
+    },
+    {
+     "t": "p",
+     "texte": "Le référentiel le plus utilisé est la Terre : le sol, une maison, un arbre. On parle de référentiel terrestre. On peut aussi choisir un car, un train, une pirogue. Quand aucun référentiel n’est donné dans un exercice de la vie courante, on prend le sol."
+    },
+    {
+     "t": "p",
+     "texte": "Avant de parler de mouvement, on choisit aussi l’objet étudié. On l’appelle le système. Quand sa taille ne compte pas, on le remplace par un seul point, par exemple son centre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un car roule sur la route. Un passager est assis. Dis s’il est en mouvement par rapport au car, puis par rapport au sol.",
+     "corrige": [
+      "Par rapport au car : sa position dans le car ne change pas. Il est au repos.",
+      "Par rapport au sol : sa position change à chaque instant. Il est en mouvement."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Le mouvement est relatif : il dépend du référentiel choisi. Une phrase comme « il bouge » est incomplète sans référentiel."
+    },
+    {
+     "t": "titre",
+     "texte": "La trajectoire"
+    },
+    {
+     "t": "definition",
+     "texte": "La trajectoire est l’ensemble des positions successives occupées par un point au cours de son mouvement. C’est la ligne qu’il dessine."
+    },
+    {
+     "t": "p",
+     "texte": "Imagine une craie attachée au point étudié : la trace laissée est la trajectoire. Sa forme donne le nom du mouvement."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Trajectoire",
+      "Mouvement",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Droite",
+       "Rectiligne",
+       "Une mangue qui tombe"
+      ],
+      [
+       "Cercle",
+       "Circulaire",
+       "Le bout d’une aiguille"
+      ],
+      [
+       "Courbe",
+       "Curviligne",
+       "Un ballon lancé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La trajectoire dépend elle aussi du référentiel. Prends la valve d’une roue de vélo. Par rapport au cadre du vélo, elle décrit un cercle. Par rapport au sol, quand le vélo avance, elle dessine une suite d’arches."
+    },
+    {
+     "t": "titre",
+     "texte": "Repérer le temps : instant et durée"
+    },
+    {
+     "t": "definition",
+     "texte": "Un instant, aussi appelé date, est un moment précis : 7 h 15. Une durée est le temps écoulé entre deux instants."
+    },
+    {
+     "t": "formule",
+     "texte": "\\Delta t = t_2 - t_1"
+    },
+    {
+     "t": "p",
+     "texte": "Le signe $\\Delta$ se lit « delta ». Il veut dire « variation de » : la valeur à la fin moins la valeur au début. L’unité de temps du système international est la seconde, notée s. On utilise aussi la minute, $1\\ \\text{min} = 60\\ \\text{s}$, et l’heure, $1\\ \\text{h} = 3\\,600\\ \\text{s}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une élève part à 7 h 15 et arrive à 8 h 05. Calcule la durée du trajet en minutes puis en secondes.",
+     "corrige": [
+      "De 7 h 15 à 8 h 00, il y a 45 min. De 8 h 00 à 8 h 05, il y a 5 min.",
+      "$\\Delta t = 45 + 5 = 50\\ \\text{min}$.",
+      "$50 \\times 60 = 3\\,000\\ \\text{s}$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Décrire un mouvement",
+     "etapes": [
+      "Nomme le système : quel objet étudies-tu ?",
+      "Choisis le référentiel : par rapport à quoi ?",
+      "Donne la forme de la trajectoire : droite, cercle ou courbe.",
+      "Dis comment évolue la vitesse : constante, croissante ou décroissante."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne calcule pas une durée comme une soustraction de nombres à virgule. De 7 h 50 à 8 h 10, il y a 20 min, et non 8,10 moins 7,50. Une heure contient 60 minutes, pas 100."
+    },
+    {
+     "t": "titre",
+     "texte": "Repérer une position"
+    },
+    {
+     "t": "p",
+     "texte": "Pour dire où se trouve le point étudié, il faut un repère : un point de départ, appelé origine, un sens et une unité de longueur. Sur une route droite, un seul nombre suffit. Par exemple, l’origine est à l’entrée du village et la position est la distance à cette entrée."
+    },
+    {
+     "t": "formule",
+     "texte": "d = x_2 - x_1"
+    },
+    {
+     "t": "p",
+     "texte": "Pour un mobile qui avance toujours dans le même sens sur une droite, la distance parcourue $d$ est la différence entre la position d’arrivée $x_2$ et la position de départ $x_1$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Les bornes d’une route indiquent la distance depuis une ville. Un car passe à la borne 12 km, puis à la borne 47 km. Quelle distance a-t-il parcourue ?",
+     "corrige": [
+      "$d = 47 - 12 = 35\\ \\text{km}$.",
+      "Le car n’a pas parcouru 47 km : il n’est pas parti de la borne zéro."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Attention à la différence entre la distance parcourue et l’écart entre le départ et l’arrivée. Si tu vas au puits, à 300 m, puis reviens chez toi, tu as parcouru 600 m, alors que ta position finale est la même que ta position de départ."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une femme est assise dans une pirogue qui descend le fleuve. Son panier est posé à ses pieds. Le panier est-il en mouvement par rapport à la pirogue ? Par rapport à la rive ?",
+     "corrige": [
+      "Par rapport à la pirogue, le panier garde la même place : il est au repos.",
+      "Par rapport à la rive, il se déplace avec la pirogue : il est en mouvement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la nature de la trajectoire dans le référentiel terrestre : un siège d’un manège qui tourne à plat, une pierre lâchée sans vitesse, un ballon tiré vers le but en cloche.",
+     "corrige": [
+      "Le siège du manège reste à la même distance de l’axe : trajectoire circulaire.",
+      "La pierre tombe à la verticale : trajectoire rectiligne.",
+      "Le ballon monte puis redescend en avançant : trajectoire curviligne."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-mouvement-vitesse-2",
+   "groupe": "Mouvement et vitesse",
+   "titre": "Leçon 2 : la vitesse",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux camarades vont à l’école. L’un met 20 minutes pour 2 kilomètres, l’autre 15 minutes pour 1,2 kilomètre. Lequel est le plus rapide ? La durée seule ne répond pas, la distance seule non plus. Il faut comparer la distance parcourue pendant une même durée : c’est la vitesse."
+    },
+    {
+     "t": "titre",
+     "texte": "La vitesse moyenne"
+    },
+    {
+     "t": "definition",
+     "texte": "La vitesse moyenne d’un mobile est le quotient de la distance parcourue par la durée du parcours. Un mobile est un objet qui se déplace."
+    },
+    {
+     "t": "formule",
+     "texte": "v = \\dfrac{d}{t}"
+    },
+    {
+     "t": "p",
+     "texte": "Ici $d$ est la distance, $t$ la durée et $v$ la vitesse. Si $d$ est en mètres et $t$ en secondes, $v$ est en mètres par seconde, noté m/s. Si $d$ est en kilomètres et $t$ en heures, $v$ est en kilomètres par heure, noté km/h."
+    },
+    {
+     "t": "p",
+     "texte": "On parle de vitesse moyenne car pendant le trajet le mobile peut accélérer, freiner, s’arrêter. La formule donne la vitesse qu’il faudrait garder sans changement pour faire le même trajet dans le même temps."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Compare les deux camarades : 2 km en 20 min pour le premier, 1,2 km en 15 min pour le second.",
+     "corrige": [
+      "Premier : $d = 2\\,000\\ \\text{m}$ et $t = 20 \\times 60 = 1\\,200\\ \\text{s}$.",
+      "$v_1 = \\dfrac{2\\,000}{1\\,200} \\approx 1{,}67\\ \\text{m/s}$.",
+      "Second : $d = 1\\,200\\ \\text{m}$ et $t = 900\\ \\text{s}$.",
+      "$v_2 = \\dfrac{1\\,200}{900} \\approx 1{,}33\\ \\text{m/s}$.",
+      "Le premier est le plus rapide."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Changer d’unité de vitesse"
+    },
+    {
+     "t": "p",
+     "texte": "Un kilomètre vaut 1 000 mètres et une heure vaut 3 600 secondes. Voici la démonstration."
+    },
+    {
+     "t": "formule",
+     "texte": "1\\ \\text{m/s} = \\dfrac{3\\,600\\ \\text{m}}{3\\,600\\ \\text{s}}"
+    },
+    {
+     "t": "formule",
+     "texte": "1\\ \\text{m/s} = \\dfrac{3{,}6\\ \\text{km}}{1\\ \\text{h}} = 3{,}6\\ \\text{km/h}"
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour passer des m/s aux km/h, multiplie par 3,6. Pour passer des km/h aux m/s, divise par 3,6."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une moto roule à 54 km/h. Exprime sa vitesse en m/s. Une personne court à 5 m/s. Exprime sa vitesse en km/h.",
+     "corrige": [
+      "Moto : $\\dfrac{54}{3{,}6} = 15\\ \\text{m/s}$.",
+      "Coureur : $5 \\times 3{,}6 = 18\\ \\text{km/h}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver la distance ou la durée"
+    },
+    {
+     "t": "p",
+     "texte": "À partir de $v = \\dfrac{d}{t}$, on isole la grandeur cherchée."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cherché",
+      "Formule",
+      "Unités possibles"
+     ],
+     "lignes": [
+      [
+       "Vitesse",
+       "$v = \\dfrac{d}{t}$",
+       "m/s ou km/h"
+      ],
+      [
+       "Distance",
+       "$d = v \\times t$",
+       "m ou km"
+      ],
+      [
+       "Durée",
+       "$t = \\dfrac{d}{v}$",
+       "s ou h"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un car roule à la vitesse moyenne de 60 km/h. Quelle distance parcourt-il en 2 h 30 min ?",
+     "corrige": [
+      "On convertit la durée : $30\\ \\text{min} = 0{,}5\\ \\text{h}$, donc $t = 2{,}5\\ \\text{h}$.",
+      "$d = 60 \\times 2{,}5 = 150\\ \\text{km}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un son parcourt l’air à environ 340 m/s. Tu vois un éclair puis tu entends le tonnerre 6 s plus tard. À quelle distance a frappé la foudre ?",
+     "corrige": [
+      "La lumière est tellement rapide qu’on voit l’éclair presque au moment où il se produit.",
+      "$d = v \\times t = 340 \\times 6 = 2\\,040\\ \\text{m}$.",
+      "La foudre a frappé à environ 2 km."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un problème de vitesse",
+     "etapes": [
+      "Écris les données avec leurs unités.",
+      "Convertis pour avoir des unités compatibles : m avec s, ou km avec h.",
+      "Choisis la formule qui donne la grandeur cherchée.",
+      "Calcule, écris l’unité, puis demande-toi si le résultat est raisonnable."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mobile",
+      "Ordre de grandeur"
+     ],
+     "lignes": [
+      [
+       "Personne qui marche",
+       "environ 5 km/h"
+      ],
+      [
+       "Vélo",
+       "environ 15 km/h"
+      ],
+      [
+       "Car sur route",
+       "environ 80 km/h"
+      ],
+      [
+       "Son dans l’air",
+       "environ 340 m/s"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La vitesse moyenne d’un aller-retour n’est pas la moyenne des deux vitesses. Il faut diviser la distance totale par la durée totale, arrêts compris si on parle du voyage entier."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un cycliste fait 12 km à 12 km/h, puis revient par la même route à 24 km/h. Calcule sa vitesse moyenne sur tout le trajet.",
+     "corrige": [
+      "Aller : $t_1 = \\dfrac{12}{12} = 1\\ \\text{h}$. Retour : $t_2 = \\dfrac{12}{24} = 0{,}5\\ \\text{h}$.",
+      "$v = \\dfrac{12 + 12}{1 + 0{,}5} = \\dfrac{24}{1{,}5} = 16\\ \\text{km/h}$.",
+      "Ce n’est pas 18 km/h, la moyenne de 12 et 24, car le cycliste passe plus de temps à la petite vitesse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un piéton parcourt 900 m en 12 min. Calcule sa vitesse en m/s puis en km/h.",
+     "corrige": [
+      "$t = 12 \\times 60 = 720\\ \\text{s}$.",
+      "$v = \\dfrac{900}{720} = 1{,}25\\ \\text{m/s}$.",
+      "$1{,}25 \\times 3{,}6 = 4{,}5\\ \\text{km/h}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un camion doit parcourir 210 km à la vitesse moyenne de 60 km/h. Il part à 6 h 45. À quelle heure arrive-t-il ?",
+     "corrige": [
+      "$t = \\dfrac{210}{60} = 3{,}5\\ \\text{h}$, soit 3 h 30 min.",
+      "6 h 45 plus 3 h 30 donne 10 h 15."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-mouvement-vitesse-3",
+   "groupe": "Mouvement et vitesse",
+   "titre": "Leçon 3 : mouvement uniforme et mouvement varié",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sur un goudron droit et vide, un chauffeur garde son aiguille sur le même chiffre pendant plusieurs minutes. En ville, au contraire, il freine, repart, ralentit. Les deux mouvements sont différents : dans le premier la vitesse ne change pas, dans le second elle change sans cesse."
+    },
+    {
+     "t": "titre",
+     "texte": "Uniforme, accéléré, ralenti"
+    },
+    {
+     "t": "definition",
+     "texte": "Un mouvement est uniforme si la vitesse reste constante. Il est accéléré si la vitesse augmente. Il est retardé, ou ralenti, si la vitesse diminue."
+    },
+    {
+     "t": "p",
+     "texte": "On combine ce mot avec la forme de la trajectoire. Un mouvement rectiligne uniforme se fait en ligne droite à vitesse constante. Un mouvement circulaire uniforme se fait sur un cercle à vitesse constante, comme le bout de l’aiguille des secondes."
+    },
+    {
+     "t": "p",
+     "texte": "Pour le reconnaître, on note la position à intervalles de temps égaux. Si les distances parcourues pendant ces intervalles sont égales, le mouvement est uniforme. Si elles grandissent, il est accéléré. Si elles diminuent, il est ralenti."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On note la distance parcourue par un chariot toutes les 2 s : 0 m, 3 m, 6 m, 9 m, 12 m. Quelle est la nature du mouvement, et quelle est la vitesse ?",
+     "corrige": [
+      "Pendant chaque intervalle de 2 s, le chariot avance de 3 m.",
+      "Les distances sont égales : le mouvement est uniforme.",
+      "$v = \\dfrac{3}{2} = 1{,}5\\ \\text{m/s}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’équation du mouvement uniforme"
+    },
+    {
+     "t": "p",
+     "texte": "Sur une droite, repère la position par une distance $x$ à partir d’un point de départ. Appelle $x_0$ la position à l’instant $t = 0$. Pendant la durée $t$, le mobile avance de $v \\times t$. Sa position est donc :"
+    },
+    {
+     "t": "formule",
+     "texte": "x = v\\,t + x_0"
+    },
+    {
+     "t": "p",
+     "texte": "C’est une fonction affine du temps. Sa représentation graphique est une droite. La pente de la droite, c’est-à-dire la hausse de $x$ pour 1 s, est la vitesse $v$. Plus la droite est raide, plus le mobile est rapide. Une droite horizontale veut dire que le mobile ne bouge pas."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un cycliste passe à 20 m du portail à $t = 0$ et s’en éloigne à 4 m/s. Donne sa position en fonction du temps, puis le moment où il est à 100 m.",
+     "corrige": [
+      "$x = 4t + 20$, avec $x$ en m et $t$ en s.",
+      "$4t + 20 = 100$ donne $4t = 80$, donc $t = 20\\ \\text{s}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Deux mobiles qui se rencontrent"
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver le lieu d’une rencontre",
+     "etapes": [
+      "Choisis un même point de départ et un même instant zéro pour les deux mobiles.",
+      "Écris la position de chacun en fonction du temps.",
+      "Écris que les deux positions sont égales, puis résous.",
+      "Calcule la position à cet instant et vérifie avec les deux formules."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux villages sont distants de 18 km. Une personne part du premier à 5 km/h. Au même moment, une autre part du second vers elle à 4 km/h. Quand et où se rencontrent-elles ?",
+     "corrige": [
+      "Origine au premier village. $x_1 = 5t$ et $x_2 = 18 - 4t$.",
+      "$5t = 18 - 4t$ donne $9t = 18$, donc $t = 2\\ \\text{h}$.",
+      "$x_1 = 10\\ \\text{km}$ et $x_2 = 18 - 8 = 10\\ \\text{km}$.",
+      "Elles se rencontrent après 2 h, à 10 km du premier village."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand la vitesse change : l’accélération moyenne"
+    },
+    {
+     "t": "definition",
+     "texte": "L’accélération moyenne mesure de combien la vitesse change en une seconde."
+    },
+    {
+     "t": "formule",
+     "texte": "a = \\dfrac{v_2 - v_1}{\\Delta t}"
+    },
+    {
+     "t": "p",
+     "texte": "La vitesse est en m/s et la durée en s. L’accélération est en mètres par seconde au carré, notée $\\text{m/s}^2$. Si $a$ est positive, la vitesse augmente. Si $a$ est négative, le mobile freine. Ici on suppose un mouvement en ligne droite, toujours dans le même sens."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une voiture passe de 0 à 20 m/s en 8 s. Calcule son accélération moyenne.",
+     "corrige": [
+      "$a = \\dfrac{20 - 0}{8} = 2{,}5\\ \\text{m/s}^2$.",
+      "La vitesse augmente en moyenne de 2,5 m/s chaque seconde."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette notion explique le danger de la vitesse sur la route. Avant de freiner, le conducteur met un moment à réagir. Dans les exercices, on compte une seconde. Pendant ce temps, le véhicule continue tout droit à la même vitesse. Plus on roule vite, plus cette distance est grande."
+    },
+    {
+     "t": "attention",
+     "texte": "Uniforme veut dire vitesse constante, pas vitesse nulle ni trajectoire droite. Un manège qui tourne régulièrement a un mouvement uniforme et pourtant circulaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un graphique distance et temps"
+    },
+    {
+     "t": "p",
+     "texte": "Sur un graphique, on place le temps en abscisse, l’axe horizontal, et la position en ordonnée, l’axe vertical. Chaque point dit où est le mobile à un instant. La forme de la ligne raconte le mouvement."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme de la ligne",
+      "Ce que fait le mobile"
+     ],
+     "lignes": [
+      [
+       "Droite qui monte",
+       "Uniforme, il s’éloigne"
+      ],
+      [
+       "Droite horizontale",
+       "Il est arrêté"
+      ],
+      [
+       "Droite qui descend",
+       "Uniforme, il revient"
+      ],
+      [
+       "Courbe de plus en plus raide",
+       "Il accélère"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La position d’un marcheur est : 0 m à 0 min, 200 m à 4 min, 200 m à 6 min, 0 m à 10 min. Décris son trajet.",
+     "corrige": [
+      "De 0 à 4 min, il s’éloigne de 200 m : $v = \\dfrac{200}{4} = 50\\ \\text{m/min}$.",
+      "De 4 à 6 min, la position ne change pas : il est arrêté pendant 2 min.",
+      "De 6 à 10 min, il revient à son point de départ, encore à $\\dfrac{200}{4} = 50\\ \\text{m/min}$.",
+      "Il a parcouru 400 m en tout."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une moto roule à 72 km/h. Le conducteur met 1 s à réagir. Quelle distance parcourt-il avant de commencer à freiner ?",
+     "corrige": [
+      "$v = \\dfrac{72}{3{,}6} = 20\\ \\text{m/s}$.",
+      "$d = 20 \\times 1 = 20\\ \\text{m}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La même moto, à 20 m/s, s’arrête en 4 s après le début du freinage. Calcule son accélération moyenne et interprète son signe.",
+     "corrige": [
+      "$a = \\dfrac{0 - 20}{4} = -5\\ \\text{m/s}^2$.",
+      "Le signe moins montre que la vitesse diminue : la moto perd 5 m/s chaque seconde."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-mouvement-vitesse-4",
+   "groupe": "Mouvement et vitesse",
+   "titre": "Exercices corrigés : mouvement et vitesse",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Fais chaque exercice sur ton cahier avant de lire le corrigé. Écris toujours l’unité. Un nombre sans unité n’a pas de sens en physique."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Convertis : 90 km/h en m/s ; 12 m/s en km/h ; 1 h 45 min en secondes.",
+     "corrige": [
+      "$\\dfrac{90}{3{,}6} = 25\\ \\text{m/s}$.",
+      "$12 \\times 3{,}6 = 43{,}2\\ \\text{km/h}$.",
+      "$1\\ \\text{h}\\ 45\\ \\text{min} = 105\\ \\text{min} = 6\\,300\\ \\text{s}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un athlète court 100 m en 12,5 s. Calcule sa vitesse moyenne en m/s et en km/h.",
+     "corrige": [
+      "$v = \\dfrac{100}{12{,}5} = 8\\ \\text{m/s}$.",
+      "$8 \\times 3{,}6 = 28{,}8\\ \\text{km/h}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "La lumière parcourt environ 300 000 km en une seconde. Le Soleil est à environ 150 000 000 km de la Terre. Combien de temps la lumière met-elle pour nous arriver ?",
+     "corrige": [
+      "$t = \\dfrac{150\\,000\\,000}{300\\,000} = 500\\ \\text{s}$.",
+      "$500 = 8 \\times 60 + 20$, soit environ 8 min 20 s."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un car parcourt 90 km en 1 h 30 min, s’arrête 30 min, puis parcourt 60 km en 1 h. Calcule la vitesse moyenne pendant le premier tronçon, puis sur tout le voyage.",
+     "corrige": [
+      "Premier tronçon : $v_1 = \\dfrac{90}{1{,}5} = 60\\ \\text{km/h}$.",
+      "Distance totale : $90 + 60 = 150\\ \\text{km}$.",
+      "Durée totale, arrêt compris : $1{,}5 + 0{,}5 + 1 = 3\\ \\text{h}$.",
+      "$v = \\dfrac{150}{3} = 50\\ \\text{km/h}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. On relève la position d’un mobile toutes les secondes : 0 m, 2 m, 8 m, 18 m, 32 m. Le mouvement est-il uniforme ? Calcule la vitesse moyenne de chaque seconde.",
+     "corrige": [
+      "Les distances parcourues chaque seconde sont 2 m, 6 m, 10 m et 14 m.",
+      "Elles ne sont pas égales : le mouvement n’est pas uniforme.",
+      "Les vitesses moyennes sont 2, 6, 10 et 14 m/s. Elles augmentent : le mouvement est accéléré."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une grande aiguille d’horloge mesure 10 cm. Elle fait un tour en 60 min. Calcule la distance parcourue par sa pointe en un tour, puis sa vitesse en cm/min. Prends 3,14 pour π.",
+     "corrige": [
+      "La distance est la longueur du cercle : $d = 2\\pi R = 2 \\times 3{,}14 \\times 10 = 62{,}8\\ \\text{cm}$.",
+      "$v = \\dfrac{62{,}8}{60} \\approx 1{,}05\\ \\text{cm/min}$.",
+      "Le mouvement de la pointe est circulaire et uniforme."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un élève habite à 1,8 km de son lycée. Il marche à 1,2 m/s. Les cours commencent à 8 h. À quelle heure doit-il partir au plus tard ?",
+     "corrige": [
+      "$d = 1\\,800\\ \\text{m}$, donc $t = \\dfrac{1\\,800}{1{,}2} = 1\\,500\\ \\text{s}$.",
+      "$\\dfrac{1\\,500}{60} = 25\\ \\text{min}$.",
+      "Il doit partir au plus tard à 7 h 35."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une charrette quitte un marché à 7 h à la vitesse constante de 6 km/h. Un vélo part du même marché à 8 h sur la même route, à 18 km/h. À quelle heure le vélo rattrape-t-il la charrette, et à quelle distance du marché ?",
+     "corrige": [
+      "On prend $t = 0$ à 8 h. La charrette a déjà 1 h d’avance, soit 6 km.",
+      "Charrette : $x_1 = 6t + 6$. Vélo : $x_2 = 18t$.",
+      "$18t = 6t + 6$ donne $12t = 6$, donc $t = 0{,}5\\ \\text{h}$.",
+      "$x_2 = 18 \\times 0{,}5 = 9\\ \\text{km}$.",
+      "Le vélo rattrape la charrette à 8 h 30, à 9 km du marché."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un conducteur roule à 90 km/h. Il voit un troupeau sur la route à 80 m devant lui. Il réagit en 1 s, puis freine avec une accélération de −5 m/s². Pendant le freinage, la vitesse moyenne est la moitié de la vitesse de départ. Le véhicule s’arrête-t-il à temps ?",
+     "corrige": [
+      "$v = \\dfrac{90}{3{,}6} = 25\\ \\text{m/s}$.",
+      "Distance de réaction : $25 \\times 1 = 25\\ \\text{m}$.",
+      "Durée du freinage : la vitesse perd 5 m/s par seconde, donc $t = \\dfrac{25}{5} = 5\\ \\text{s}$.",
+      "Distance de freinage : $\\dfrac{25}{2} \\times 5 = 62{,}5\\ \\text{m}$.",
+      "Distance d’arrêt : $25 + 62{,}5 = 87{,}5\\ \\text{m}$. C’est plus que 80 m : le véhicule ne s’arrête pas à temps."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une pirogue va à 8 km/h par rapport à l’eau. Le courant va à 2 km/h par rapport à la rive. Calcule la durée d’un trajet de 30 km dans le sens du courant puis contre le courant. Calcule la vitesse moyenne de l’aller-retour.",
+     "corrige": [
+      "Dans le sens du courant, les vitesses s’ajoutent : 10 km/h par rapport à la rive.",
+      "Contre le courant, elles se retranchent : 6 km/h.",
+      "Descente : $t_1 = \\dfrac{30}{10} = 3\\ \\text{h}$. Montée : $t_2 = \\dfrac{30}{6} = 5\\ \\text{h}$.",
+      "Aller-retour : $v = \\dfrac{60}{8} = 7{,}5\\ \\text{km/h}$.",
+      "La vitesse moyenne est plus petite que 8 km/h, car la pirogue passe plus de temps à aller lentement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un car de 12 m de long traverse un pont de 228 m à 36 km/h. Combien de temps s’écoule entre le moment où l’avant du car entre sur le pont et le moment où l’arrière en sort ?",
+     "corrige": [
+      "L’avant doit parcourir la longueur du pont, puis encore la longueur du car pour que l’arrière sorte.",
+      "$d = 228 + 12 = 240\\ \\text{m}$.",
+      "$v = \\dfrac{36}{3{,}6} = 10\\ \\text{m/s}$.",
+      "$t = \\dfrac{240}{10} = 24\\ \\text{s}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour finir"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais dire si un objet est en mouvement en précisant le référentiel.",
+      "Je sais nommer une trajectoire rectiligne, circulaire ou curviligne.",
+      "Je sais calculer une vitesse, une distance ou une durée avec les bonnes unités.",
+      "Je sais passer des m/s aux km/h et inversement.",
+      "Je sais reconnaître un mouvement uniforme, accéléré ou ralenti.",
+      "Je sais trouver le moment et le lieu d’une rencontre."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-poids-archimede-1",
+   "groupe": "Poids, masse et poussée d’Archimède",
+   "titre": "Leçon 1 : la masse et le poids",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au marché, tu demandes « un kilo de riz » et la vendeuse dit qu’elle va le peser. Dans la vie courante, on appelle cela le poids. En physique, le kilogramme ne mesure pas le poids, mais la masse. Les deux notions sont liées, mais différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "La masse"
+    },
+    {
+     "t": "definition",
+     "texte": "La masse d’un objet mesure la quantité de matière qu’il contient. Son unité est le kilogramme, noté kg. On la mesure avec une balance."
+    },
+    {
+     "t": "p",
+     "texte": "La masse ne change pas quand on déplace l’objet : un sac de 50 kg reste un sac de 50 kg à Bamako, à la montagne ou sur la Lune. On utilise aussi le gramme et la tonne."
+    },
+    {
+     "t": "formule",
+     "texte": "1\\ \\text{kg} = 1\\,000\\ \\text{g} \\qquad 1\\ \\text{t} = 1\\,000\\ \\text{kg}"
+    },
+    {
+     "t": "titre",
+     "texte": "Le poids"
+    },
+    {
+     "t": "definition",
+     "texte": "Le poids d’un objet est la force d’attraction que la Terre exerce sur lui. C’est une force : on la mesure en newtons, avec un dynamomètre."
+    },
+    {
+     "t": "p",
+     "texte": "Ses caractéristiques sont les suivantes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Caractéristique",
+      "Pour le poids"
+     ],
+     "lignes": [
+      [
+       "Point d’application",
+       "Le centre de gravité"
+      ],
+      [
+       "Direction",
+       "La verticale"
+      ],
+      [
+       "Sens",
+       "Vers le bas"
+      ],
+      [
+       "Intensité",
+       "$P = m \\times g$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le centre de gravité est le point où l’on place le poids. Pour un objet régulier et fait d’une seule matière, comme une boule ou une brique, il est au centre."
+    },
+    {
+     "t": "formule",
+     "texte": "P = m \\times g"
+    },
+    {
+     "t": "p",
+     "texte": "$P$ est en newtons, $m$ en kilogrammes. $g$ est l’intensité de la pesanteur, en newtons par kilogramme. Sur Terre, $g$ vaut environ $9{,}8\\ \\text{N/kg}$. Dans les exercices, on prend souvent $10\\ \\text{N/kg}$ pour calculer plus vite : lis toujours la valeur donnée."
+    },
+    {
+     "t": "p",
+     "texte": "La valeur de $g$ change un peu d’un lieu à l’autre et baisse quand on monte. Sur la Lune, elle est d’environ 1,6 N/kg, soit environ six fois moins que sur Terre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un sac de riz a une masse de 50 kg. Calcule son poids sur Terre avec $g = 9{,}8$ N/kg, puis sur la Lune avec $g = 1{,}6$ N/kg.",
+     "corrige": [
+      "Sur Terre : $P = 50 \\times 9{,}8 = 490\\ \\text{N}$.",
+      "Sur la Lune : $P = 50 \\times 1{,}6 = 80\\ \\text{N}$.",
+      "La masse reste 50 kg aux deux endroits."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Masse",
+      "Poids"
+     ],
+     "lignes": [
+      [
+       "Nature",
+       "Quantité de matière",
+       "Force"
+      ],
+      [
+       "Unité",
+       "kg",
+       "N"
+      ],
+      [
+       "Appareil",
+       "Balance",
+       "Dynamomètre"
+      ],
+      [
+       "Selon le lieu",
+       "Ne change pas",
+       "Change"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Passer de la masse au poids et inversement",
+     "etapes": [
+      "Convertis la masse en kilogrammes.",
+      "Pour le poids, calcule $P = mg$.",
+      "Pour la masse, calcule $m = \\dfrac{P}{g}$.",
+      "Écris l’unité : N pour le poids, kg pour la masse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un objet a un poids de 3,5 N. Quelle est sa masse, avec $g = 10$ N/kg ?",
+     "corrige": [
+      "$m = \\dfrac{P}{g} = \\dfrac{3{,}5}{10} = 0{,}35\\ \\text{kg} = 350\\ \\text{g}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris jamais « le poids est de 50 kg ». Et ne multiplie pas des grammes par $g$ : 200 g font $0{,}2$ kg, donc un poids de 2 N avec $g = 10$, et non 2 000 N."
+    },
+    {
+     "t": "titre",
+     "texte": "Le poids est proportionnel à la masse"
+    },
+    {
+     "t": "p",
+     "texte": "Accroche successivement à un dynamomètre des objets de masses différentes et note ce qu’il indique. Quand la masse double, le poids double. Quand la masse est multipliée par dix, le poids aussi. Le quotient $\\dfrac{P}{m}$ garde la même valeur au même endroit : c’est $g$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Masse (kg)",
+      "Poids (N), avec g = 10"
+     ],
+     "lignes": [
+      [
+       "0,1",
+       "1"
+      ],
+      [
+       "0,5",
+       "5"
+      ],
+      [
+       "2",
+       "20"
+      ],
+      [
+       "50",
+       "500"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si tu places ces valeurs sur un graphique, la masse en abscisse et le poids en ordonnée, les points sont alignés sur une droite qui passe par zéro. La pente de cette droite est la valeur de g."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un élève mesure 2,0 N pour 0,2 kg, puis 4,9 N pour 0,5 kg et 9,8 N pour 1 kg. Que vaut g d’après ces mesures ?",
+     "corrige": [
+      "$\\dfrac{2{,}0}{0{,}2} = 10$, $\\dfrac{4{,}9}{0{,}5} = 9{,}8$ et $\\dfrac{9{,}8}{1} = 9{,}8$.",
+      "Les trois valeurs sont proches. La petite différence vient de la précision de la mesure.",
+      "On retient environ 9,8 N/kg."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La verticale et le fil à plomb"
+    },
+    {
+     "t": "p",
+     "texte": "La verticale d’un lieu est la direction d’un fil tendu par une masse au repos. C’est le fil à plomb du maçon : il lui sert à vérifier qu’un mur monte bien droit. Toute droite perpendiculaire à la verticale est horizontale, comme la surface de l’eau calme dans une bassine."
+    },
+    {
+     "t": "titre",
+     "texte": "Le centre de gravité et la stabilité"
+    },
+    {
+     "t": "p",
+     "texte": "Un objet posé tient debout tant que la verticale qui passe par son centre de gravité tombe à l’intérieur de sa base, la surface d’appui. Si elle tombe à côté, l’objet bascule. C’est pourquoi une base large et une charge placée bas rendent un objet plus stable."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux camions portent la même masse de sacs. Sur le premier, les sacs sont empilés très haut. Sur le second, ils sont bas et répartis. Lequel risque le plus de se renverser dans un virage ?",
+     "corrige": [
+      "Le premier : son centre de gravité est plus haut.",
+      "Quand le camion penche, la verticale de ce centre sort plus vite de la base."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le poids d’une mangue de 300 g avec $g = 10$ N/kg.",
+     "corrige": [
+      "$m = 0{,}3\\ \\text{kg}$, donc $P = 0{,}3 \\times 10 = 3\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sur une planète inconnue, un objet de 4 kg pèse 14,8 N. Que vaut $g$ ?",
+     "corrige": [
+      "$g = \\dfrac{P}{m} = \\dfrac{14{,}8}{4} = 3{,}7\\ \\text{N/kg}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-poids-archimede-2",
+   "groupe": "Poids, masse et poussée d’Archimède",
+   "titre": "Leçon 2 : masse volumique et densité",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un bidon d’un litre rempli d’eau n’a pas la même masse que le même bidon rempli d’huile ou de sable. Le volume est le même, mais la matière est plus ou moins serrée. La grandeur qui le dit est la masse volumique."
+    },
+    {
+     "t": "titre",
+     "texte": "La masse volumique"
+    },
+    {
+     "t": "definition",
+     "texte": "La masse volumique d’une substance est la masse d’une unité de volume de cette substance."
+    },
+    {
+     "t": "formule",
+     "texte": "\\rho = \\dfrac{m}{V}"
+    },
+    {
+     "t": "p",
+     "texte": "La lettre $\\rho$ se lit « rho ». Avec $m$ en kg et $V$ en $\\text{m}^3$, $\\rho$ est en $\\text{kg/m}^3$. Avec $m$ en g et $V$ en $\\text{cm}^3$, elle est en $\\text{g/cm}^3$."
+    },
+    {
+     "t": "formule",
+     "texte": "1\\ \\text{g/cm}^3 = 1\\,000\\ \\text{kg/m}^3"
+    },
+    {
+     "t": "p",
+     "texte": "Démonstration : un mètre cube contient un million de centimètres cubes. S’il y a 1 g dans chaque centimètre cube, il y a un million de grammes, soit 1 000 kg, dans le mètre cube."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Volume",
+      "Équivalent"
+     ],
+     "lignes": [
+      [
+       "1 L",
+       "$1\\,000\\ \\text{cm}^3$"
+      ],
+      [
+       "1 mL",
+       "$1\\ \\text{cm}^3$"
+      ],
+      [
+       "$1\\ \\text{m}^3$",
+       "1 000 L"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Substance",
+      "$\\rho$ en $\\text{kg/m}^3$"
+     ],
+     "lignes": [
+      [
+       "Eau douce",
+       "1 000"
+      ],
+      [
+       "Eau de mer",
+       "environ 1 025"
+      ],
+      [
+       "Glace",
+       "environ 920"
+      ],
+      [
+       "Aluminium",
+       "environ 2 700"
+      ],
+      [
+       "Fer",
+       "environ 7 800"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un bloc de métal de $200\\ \\text{cm}^3$ a une masse de 540 g. Calcule sa masse volumique et propose le métal.",
+     "corrige": [
+      "$\\rho = \\dfrac{540}{200} = 2{,}7\\ \\text{g/cm}^3$.",
+      "$2{,}7 \\times 1\\,000 = 2\\,700\\ \\text{kg/m}^3$.",
+      "C’est la valeur de l’aluminium."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle est la masse de 25 L d’eau douce ?",
+     "corrige": [
+      "$V = 25\\ \\text{L} = 0{,}025\\ \\text{m}^3$.",
+      "$m = \\rho V = 1\\,000 \\times 0{,}025 = 25\\ \\text{kg}$.",
+      "Un litre d’eau douce a une masse d’environ 1 kg."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La densité"
+    },
+    {
+     "t": "definition",
+     "texte": "La densité d’un solide ou d’un liquide est le quotient de sa masse volumique par celle de l’eau. C’est un nombre sans unité."
+    },
+    {
+     "t": "formule",
+     "texte": "d = \\dfrac{\\rho}{\\rho_{eau}}"
+    },
+    {
+     "t": "p",
+     "texte": "Une densité de 2,7 veut dire : à volume égal, cette matière est 2,7 fois plus lourde que l’eau. Pour comparer deux liquides qui ne se mélangent pas, comme l’huile et l’eau : le moins dense reste au-dessus."
+    },
+    {
+     "t": "methode",
+     "titre": "Mesurer la masse volumique d’un caillou",
+     "etapes": [
+      "Pèse le caillou sur une balance.",
+      "Verse de l’eau dans un récipient gradué et lis le volume.",
+      "Plonge le caillou entièrement et lis le nouveau volume.",
+      "La différence des deux volumes est le volume du caillou.",
+      "Divise la masse par ce volume."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un caillou de 75 g fait monter le niveau d’eau de 50 mL à 80 mL. Calcule sa masse volumique.",
+     "corrige": [
+      "$V = 80 - 50 = 30\\ \\text{mL} = 30\\ \\text{cm}^3$.",
+      "$\\rho = \\dfrac{75}{30} = 2{,}5\\ \\text{g/cm}^3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$1\\ \\text{L}$ n’est pas $1\\ \\text{m}^3$ : un mètre cube contient 1 000 litres."
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer la masse ou le volume"
+    },
+    {
+     "t": "p",
+     "texte": "La même formule se lit de trois façons, selon la grandeur cherchée."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cherché",
+      "Formule"
+     ],
+     "lignes": [
+      [
+       "Masse volumique",
+       "$\\rho = \\dfrac{m}{V}$"
+      ],
+      [
+       "Masse",
+       "$m = \\rho \\times V$"
+      ],
+      [
+       "Volume",
+       "$V = \\dfrac{m}{\\rho}$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une barre de fer a une masse de 15,6 kg. Quel est son volume ? Prends $\\rho = 7\\,800\\ \\text{kg/m}^3$.",
+     "corrige": [
+      "$V = \\dfrac{15{,}6}{7\\,800} = 0{,}002\\ \\text{m}^3$.",
+      "Cela fait 2 L."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une masse volumique aide aussi à contrôler une matière. Un bijou annoncé en métal plein, mais dont la masse volumique est très différente de celle de ce métal, contient autre chose ou un creux. Le calcul ne dit pas ce qu’il contient, seulement que l’annonce ne convient pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Les gaz aussi ont une masse"
+    },
+    {
+     "t": "p",
+     "texte": "Un gaz occupe tout le volume disponible et il est beaucoup moins dense qu’un liquide. La masse volumique de l’air est d’environ $1{,}2\\ \\text{kg/m}^3$ près du sol. Elle change avec la température et la pression."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Estime la masse de l’air d’une salle de classe de 8 m sur 6 m sur 3 m, avec $\\rho = 1{,}2\\ \\text{kg/m}^3$.",
+     "corrige": [
+      "$V = 8 \\times 6 \\times 3 = 144\\ \\text{m}^3$.",
+      "$m = 1{,}2 \\times 144 = 172{,}8\\ \\text{kg}$.",
+      "L’air d’une salle pèse autant que deux ou trois personnes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un liquide de $0{,}5$ L a une masse de 450 g. Calcule sa masse volumique en $\\text{g/cm}^3$ et sa densité.",
+     "corrige": [
+      "$V = 500\\ \\text{cm}^3$, donc $\\rho = \\dfrac{450}{500} = 0{,}9\\ \\text{g/cm}^3$.",
+      "La densité vaut $0{,}9$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une cuve mesure 2 m sur 1,5 m sur 1 m. Quelle masse d’eau douce contient-elle quand elle est pleine ? Quel est le poids de cette eau, avec $g = 10$ N/kg ?",
+     "corrige": [
+      "$V = 2 \\times 1{,}5 \\times 1 = 3\\ \\text{m}^3$.",
+      "$m = 1\\,000 \\times 3 = 3\\,000\\ \\text{kg}$.",
+      "$P = 3\\,000 \\times 10 = 30\\,000\\ \\text{N}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-poids-archimede-3",
+   "groupe": "Poids, masse et poussée d’Archimède",
+   "titre": "Leçon 3 : la poussée d’Archimède",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand tu soulèves un seau dans un puits, il semble léger tant qu’il est dans l’eau, puis lourd dès qu’il en sort. Son poids n’a pourtant pas changé. L’eau l’aidait à monter. Cette aide s’appelle la poussée d’Archimède, du nom d’un savant de l’Antiquité."
+    },
+    {
+     "t": "titre",
+     "texte": "La poussée d’Archimède"
+    },
+    {
+     "t": "definition",
+     "texte": "Tout corps plongé dans un fluide au repos reçoit une force verticale, dirigée vers le haut, dont l’intensité est égale au poids du fluide déplacé. Un fluide est un liquide ou un gaz."
+    },
+    {
+     "t": "formule",
+     "texte": "F_A = \\rho \\times V \\times g"
+    },
+    {
+     "t": "p",
+     "texte": "$\\rho$ est la masse volumique du fluide, et non celle de l’objet. $V$ est le volume de fluide déplacé, c’est-à-dire le volume de la partie de l’objet qui est dans le fluide. Avec $\\rho$ en $\\text{kg/m}^3$, $V$ en $\\text{m}^3$ et $g$ en N/kg, $F_A$ est en N."
+    },
+    {
+     "t": "p",
+     "texte": "D’où vient la formule ? Le fluide déplacé a une masse $\\rho V$, donc un poids $\\rho V g$. Avant que l’objet arrive, ce fluide était immobile à cette place : le reste du fluide le soutenait avec une force égale à son poids. L’objet, mis à la même place, reçoit la même poussée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une pierre de volume $2$ L est entièrement plongée dans l’eau douce. Calcule la poussée, avec $g = 10$ N/kg.",
+     "corrige": [
+      "$V = 2\\ \\text{L} = 0{,}002\\ \\text{m}^3$.",
+      "$F_A = 1\\,000 \\times 0{,}002 \\times 10 = 20\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le poids apparent"
+    },
+    {
+     "t": "p",
+     "texte": "Le dynamomètre qui soutient un objet plongé dans l’eau indique moins que le poids. La valeur lue s’appelle le poids apparent."
+    },
+    {
+     "t": "formule",
+     "texte": "P_{app} = P - F_A"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un objet pèse 8 N dans l’air et 5 N entièrement plongé dans l’eau douce. Trouve la poussée et le volume de l’objet.",
+     "corrige": [
+      "$F_A = 8 - 5 = 3\\ \\text{N}$.",
+      "$V = \\dfrac{F_A}{\\rho g} = \\dfrac{3}{1\\,000 \\times 10}$.",
+      "$V = 0{,}0003\\ \\text{m}^3 = 0{,}3\\ \\text{L}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Couler ou flotter"
+    },
+    {
+     "t": "p",
+     "texte": "Un objet entièrement plongé subit deux forces : son poids vers le bas et la poussée vers le haut. On les compare."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Comparaison",
+      "Ce qui arrive"
+     ],
+     "lignes": [
+      [
+       "$P > F_A$",
+       "Il coule"
+      ],
+      [
+       "$P = F_A$",
+       "Il reste entre deux eaux"
+      ],
+      [
+       "$P < F_A$",
+       "Il remonte puis flotte"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour un objet plein, fait d’une seule matière, cela revient à comparer les masses volumiques : s’il est plus dense que le fluide, il coule ; s’il est moins dense, il flotte. En effet, $P = \\rho_{objet} V g$ et $F_A = \\rho_{fluide} V g$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un objet qui flotte, immobile, est en équilibre : la poussée est égale à son poids. Seule la partie immergée compte dans la poussée."
+    },
+    {
+     "t": "p",
+     "texte": "Une pirogue en bois ou un bateau en fer flottent parce que leur coque creuse déplace beaucoup d’eau. Plus on charge la pirogue, plus elle s’enfonce, pour déplacer davantage d’eau."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un bloc de bois de masse volumique $600\\ \\text{kg/m}^3$ flotte sur l’eau douce. Quelle fraction de son volume est immergée ?",
+     "corrige": [
+      "Équilibre : $\\rho_{eau} V_{im}\\, g = \\rho_{bois} V g$.",
+      "$\\dfrac{V_{im}}{V} = \\dfrac{600}{1\\,000} = 0{,}6$.",
+      "60 % du volume est sous l’eau."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La poussée ne dépend ni de la masse de l’objet, ni de sa forme quand il est entièrement plongé. Elle dépend du volume immergé et du fluide."
+    },
+    {
+     "t": "titre",
+     "texte": "La poussée dans les gaz"
+    },
+    {
+     "t": "p",
+     "texte": "L’air est aussi un fluide : il exerce une poussée sur tout ce qu’il entoure. Pour une pierre ou pour toi, elle est très petite devant le poids et on la néglige. Elle devient visible pour un ballon gonflé avec un gaz plus léger que l’air : son poids total est plus petit que le poids de l’air déplacé, et il monte."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un exercice de flottaison",
+     "etapes": [
+      "Calcule le poids de l’objet.",
+      "Calcule la poussée quand il est entièrement plongé.",
+      "Compare : si le poids est plus grand, il coule.",
+      "Sinon il flotte : écris que la poussée égale le poids.",
+      "Déduis-en le volume immergé."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une bouée de volume $30$ L et de masse 3 kg flotte sur l’eau douce. Quel volume est immergé ? Quelle charge peut-elle soutenir avant d’être entièrement sous l’eau ? Prends $g = 10$ N/kg.",
+     "corrige": [
+      "$P = 30\\ \\text{N}$. La poussée maximale est $1\\,000 \\times 0{,}03 \\times 10 = 300\\ \\text{N}$.",
+      "Elle flotte. $V_{im} = \\dfrac{30}{1\\,000 \\times 10} = 0{,}003\\ \\text{m}^3$, soit 3 L.",
+      "Force supplémentaire possible : $300 - 30 = 270\\ \\text{N}$, soit une charge de 27 kg."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un ballon de 3 L est maintenu entièrement sous l’eau douce. Calcule la poussée avec $g = 10$ N/kg. Son poids est de 4 N. Que fait-il quand on le lâche ?",
+     "corrige": [
+      "$F_A = 1\\,000 \\times 0{,}003 \\times 10 = 30\\ \\text{N}$.",
+      "$30 > 4$ : le ballon remonte, puis flotte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi flotte-t-on plus facilement dans l’eau de mer que dans un fleuve ? Calcule la poussée sur 60 L immergés dans chaque cas, avec $g = 10$ N/kg.",
+     "corrige": [
+      "Eau douce : $F_A = 1\\,000 \\times 0{,}06 \\times 10 = 600\\ \\text{N}$.",
+      "Eau de mer : $F_A = 1\\,025 \\times 0{,}06 \\times 10 = 615\\ \\text{N}$.",
+      "L’eau de mer est plus dense : à volume immergé égal, elle pousse plus."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--f-poids-archimede-4",
+   "groupe": "Poids, masse et poussée d’Archimède",
+   "titre": "Exercices corrigés : poids, masse et poussée",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans toute cette feuille, sauf indication contraire, $g = 10$ N/kg et la masse volumique de l’eau douce vaut $1\\,000\\ \\text{kg/m}^3$."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le poids d’un élève de 55 kg avec $g = 9{,}8$ N/kg.",
+     "corrige": [
+      "$P = 55 \\times 9{,}8 = 539\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un bloc de $50\\ \\text{cm}^3$ a une masse de 390 g. Calcule sa masse volumique. Quel métal du tableau de la leçon 2 cela peut-il être ?",
+     "corrige": [
+      "$\\rho = \\dfrac{390}{50} = 7{,}8\\ \\text{g/cm}^3 = 7\\,800\\ \\text{kg/m}^3$.",
+      "C’est la valeur du fer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la poussée sur un objet de volume $500\\ \\text{cm}^3$ entièrement plongé dans l’eau.",
+     "corrige": [
+      "$V = 0{,}0005\\ \\text{m}^3$.",
+      "$F_A = 1\\,000 \\times 0{,}0005 \\times 10 = 5\\ \\text{N}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range du moins dense au plus dense : huile à $900\\ \\text{kg/m}^3$, eau de mer à $1\\,025\\ \\text{kg/m}^3$, eau douce à $1\\,000\\ \\text{kg/m}^3$.",
+     "corrige": [
+      "L’huile, puis l’eau douce, puis l’eau de mer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un bidon vide a une masse de 1,2 kg. On y verse 20 L d’huile de densité 0,9. Calcule la masse et le poids du bidon plein.",
+     "corrige": [
+      "$\\rho = 900\\ \\text{kg/m}^3$ et $V = 0{,}02\\ \\text{m}^3$.",
+      "Masse de l’huile : $900 \\times 0{,}02 = 18\\ \\text{kg}$.",
+      "Total : $18 + 1{,}2 = 19{,}2\\ \\text{kg}$, soit un poids de 192 N."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une bille métallique pèse 2,7 N dans l’air et 1,7 N dans l’eau. Calcule son volume puis sa masse volumique.",
+     "corrige": [
+      "$F_A = 2{,}7 - 1{,}7 = 1\\ \\text{N}$.",
+      "$V = \\dfrac{1}{1\\,000 \\times 10} = 0{,}0001\\ \\text{m}^3$.",
+      "$m = \\dfrac{2{,}7}{10} = 0{,}27\\ \\text{kg}$.",
+      "$\\rho = \\dfrac{0{,}27}{0{,}0001} = 2\\,700\\ \\text{kg/m}^3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un glaçon flotte sur l’eau douce. Sa masse volumique est de $920\\ \\text{kg/m}^3$. Quelle fraction dépasse de l’eau ?",
+     "corrige": [
+      "Fraction immergée : $\\dfrac{920}{1\\,000} = 0{,}92$.",
+      "Il dépasse $1 - 0{,}92 = 0{,}08$, soit 8 %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un vendeur propose un « bloc de fer » de 3,9 kg et de volume $1{,}3$ L. Est-il en fer plein ?",
+     "corrige": [
+      "$V = 0{,}0013\\ \\text{m}^3$.",
+      "$\\rho = \\dfrac{3{,}9}{0{,}0013} = 3\\,000\\ \\text{kg/m}^3$.",
+      "C’est bien moins que $7\\,800\\ \\text{kg/m}^3$ : le bloc n’est pas en fer plein."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un seau de 2 kg contient 8 L d’eau douce. Quelle force faut-il pour le tenir hors de l’eau, avec $g = 10$ N/kg ? Explique pourquoi on le sent beaucoup plus léger quand il est encore plongé dans le puits.",
+     "corrige": [
+      "L’eau : $m = 8\\ \\text{kg}$. Avec le seau : $10\\ \\text{kg}$, soit $P = 100\\ \\text{N}$.",
+      "Il faut donc 100 N vers le haut.",
+      "Ce résultat vaut pour un seau tenu immobile : la main et la Terre exercent alors deux forces opposées.",
+      "Pour le faire monter en accélérant, il faut tirer un peu plus fort que son poids.",
+      "Dans le puits, l’eau qu’il contient est entourée d’eau : la poussée compense presque son poids. Il reste surtout à soutenir la matière du seau, diminuée de sa propre poussée."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une pirogue vide a une masse de 150 kg. Elle peut déplacer au maximum 0,9 m³ d’eau avant que l’eau n’entre. Quelle masse de charge peut-elle porter au plus ? Combien de sacs de 50 kg ?",
+     "corrige": [
+      "Poussée maximale : $1\\,000 \\times 0{,}9 \\times 10 = 9\\,000\\ \\text{N}$.",
+      "La masse totale maximale est donc $\\dfrac{9\\,000}{10} = 900\\ \\text{kg}$.",
+      "Charge : $900 - 150 = 750\\ \\text{kg}$.",
+      "$\\dfrac{750}{50} = 15$ sacs au plus. En pratique, on charge moins pour garder une marge de sécurité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un cube en bois d’arête 10 cm a une masse de 700 g. Il est posé sur l’eau. Calcule son volume, sa masse volumique, puis la hauteur sous l’eau.",
+     "corrige": [
+      "$V = 10^3 = 1\\,000\\ \\text{cm}^3$.",
+      "$\\rho = \\dfrac{700}{1\\,000} = 0{,}7\\ \\text{g/cm}^3$.",
+      "Il est moins dense que l’eau : il flotte.",
+      "La fraction immergée vaut $0{,}7$, donc la hauteur sous l’eau est $0{,}7 \\times 10 = 7\\ \\text{cm}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une pierre de $4$ L et de masse 10 kg est au fond d’un puits, dans l’eau. Quelle force faut-il pour la soulever lentement tant qu’elle reste dans l’eau ? Et hors de l’eau ?",
+     "corrige": [
+      "$P = 10 \\times 10 = 100\\ \\text{N}$.",
+      "$F_A = 1\\,000 \\times 0{,}004 \\times 10 = 40\\ \\text{N}$.",
+      "Dans l’eau : $100 - 40 = 60\\ \\text{N}$.",
+      "Hors de l’eau, il faut 100 N, car la poussée de l’air est négligeable."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un objet de volume $250\\ \\text{cm}^3$ pèse 4 N. On le plonge dans l’eau, puis dans une huile de masse volumique $900\\ \\text{kg/m}^3$. Dans chaque liquide, coule-t-il ?",
+     "corrige": [
+      "$V = 0{,}00025\\ \\text{m}^3$.",
+      "Eau : $F_A = 1\\,000 \\times 0{,}00025 \\times 10 = 2{,}5\\ \\text{N}$.",
+      "Huile : $F_A = 900 \\times 0{,}00025 \\times 10 = 2{,}25\\ \\text{N}$.",
+      "Le poids de 4 N est plus grand que les deux poussées : il coule dans les deux liquides."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un même objet est suspendu à un dynamomètre. Il indique 6 N dans l’air, 4 N entièrement dans l’eau et 4,4 N entièrement dans un liquide inconnu. Trouve la masse volumique du liquide.",
+     "corrige": [
+      "Dans l’eau : $F_A = 6 - 4 = 2\\ \\text{N}$, donc $V = \\dfrac{2}{1\\,000 \\times 10} = 0{,}0002\\ \\text{m}^3$.",
+      "Dans le liquide : $F'_A = 6 - 4{,}4 = 1{,}6\\ \\text{N}$.",
+      "$\\rho = \\dfrac{F'_A}{V g} = \\dfrac{1{,}6}{0{,}0002 \\times 10} = 800\\ \\text{kg/m}^3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un radeau est fait de 6 bidons vides et fermés de 200 L chacun. La masse totale du radeau est de 90 kg. Quelle masse peut-il porter avant que les bidons soient entièrement sous l’eau ? Pourquoi faut-il en porter moins en réalité ?",
+     "corrige": [
+      "Volume total : $6 \\times 200 = 1\\,200\\ \\text{L} = 1{,}2\\ \\text{m}^3$.",
+      "Poussée maximale : $1\\,000 \\times 1{,}2 \\times 10 = 12\\,000\\ \\text{N}$.",
+      "Masse totale maximale : $1\\,200\\ \\text{kg}$. Charge : $1\\,200 - 90 = 1\\,110\\ \\text{kg}$.",
+      "En réalité, il faut garder le plancher et les passagers au-dessus de l’eau, et les vagues ou un déséquilibre peuvent faire chavirer le radeau."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour finir"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer la masse et le poids.",
+      "Je sais utiliser $P = mg$.",
+      "Je sais calculer une masse volumique et une densité.",
+      "Je sais convertir les litres, les centimètres cubes et les mètres cubes.",
+      "Je sais calculer la poussée d’Archimède.",
+      "Je sais dire si un objet coule ou flotte."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "10E-COM-physique--q-courant-ohm",
+   "groupe": "Courant, tension et loi d’Ohm",
+   "titre": "Quiz : courant, tension et loi d’Ohm",
+   "questions": [
+    {
+     "q": "L’unité de l’intensité du courant est :",
+     "choix": [
+      "le volt",
+      "l’ampère",
+      "l’ohm",
+      "le watt"
+     ],
+     "bonne": 1,
+     "explication": "L’intensité se mesure en ampères."
+    },
+    {
+     "q": "Un ampèremètre se branche :",
+     "choix": [
+      "en dérivation",
+      "aux bornes du générateur",
+      "en série",
+      "sans contact"
+     ],
+     "bonne": 2,
+     "explication": "Le courant à mesurer doit le traverser."
+    },
+    {
+     "q": "Une charge de 60 C passe en 30 s. L’intensité vaut :",
+     "choix": [
+      "2 A",
+      "0,5 A",
+      "90 A",
+      "1 800 A"
+     ],
+     "bonne": 0,
+     "explication": "$I = \\dfrac{60}{30} = 2$ A."
+    },
+    {
+     "q": "Un courant de 1 A se divise en deux branches. L’une porte 0,6 A. L’autre porte :",
+     "choix": [
+      "1,6 A",
+      "0,6 A",
+      "1 A",
+      "0,4 A"
+     ],
+     "bonne": 3,
+     "explication": "Loi des nœuds : 1 − 0,6 = 0,4 A."
+    },
+    {
+     "q": "Deux lampes en dérivation sur 12 V reçoivent chacune :",
+     "choix": [
+      "6 V",
+      "12 V",
+      "24 V"
+     ],
+     "bonne": 1,
+     "explication": "En dérivation, la tension est la même pour chaque branche."
+    },
+    {
+     "q": "Une résistance de $100\\ \\Omega$ sous 5 V est traversée par :",
+     "choix": [
+      "500 A",
+      "20 A",
+      "0,05 A",
+      "0,5 A"
+     ],
+     "bonne": 2,
+     "explication": "$I = \\dfrac{5}{100} = 0{,}05$ A."
+    },
+    {
+     "q": "La résistance équivalente de deux résistances de $50\\ \\Omega$ en dérivation est :",
+     "choix": [
+      "$25\\ \\Omega$",
+      "$100\\ \\Omega$",
+      "$50\\ \\Omega$",
+      "$2\\,500\\ \\Omega$"
+     ],
+     "bonne": 0,
+     "explication": "Deux résistances identiques en dérivation : la moitié de l’une."
+    },
+    {
+     "q": "Une lampe sous 12 V est traversée par 2 A. Sa puissance vaut :",
+     "choix": [
+      "6 W",
+      "14 W",
+      "10 W",
+      "24 W"
+     ],
+     "bonne": 3,
+     "explication": "$P = UI = 12 \\times 2 = 24$ W."
+    },
+    {
+     "q": "Un appareil de 2 kW fonctionne 3 h. Il consomme :",
+     "choix": [
+      "5 kWh",
+      "6 kWh",
+      "1,5 kWh"
+     ],
+     "bonne": 1,
+     "explication": "$E = 2 \\times 3 = 6$ kWh."
+    },
+    {
+     "q": "Un court-circuit est dangereux parce que :",
+     "choix": [
+      "la tension disparaît sans effet",
+      "le courant devient très faible",
+      "le courant devient très grand et les fils chauffent",
+      "la résistance devient très grande"
+     ],
+     "bonne": 2,
+     "explication": "La résistance est presque nulle, donc l’intensité est très grande."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--q-forces-equilibre",
+   "groupe": "Forces et équilibre",
+   "titre": "Quiz : forces et équilibre",
+   "questions": [
+    {
+     "q": "L’intensité d’une force s’exprime en :",
+     "choix": [
+      "kilogrammes",
+      "mètres",
+      "newtons",
+      "secondes"
+     ],
+     "bonne": 2,
+     "explication": "Le newton, noté N, est l’unité de force."
+    },
+    {
+     "q": "L’appareil qui mesure une force est :",
+     "choix": [
+      "le dynamomètre",
+      "la balance",
+      "le thermomètre",
+      "le chronomètre"
+     ],
+     "bonne": 0,
+     "explication": "Le dynamomètre contient un ressort dont l’allongement indique la force."
+    },
+    {
+     "q": "Deux forces de même sens, 30 N et 50 N, ont pour résultante :",
+     "choix": [
+      "20 N",
+      "40 N",
+      "58 N",
+      "80 N"
+     ],
+     "bonne": 3,
+     "explication": "Dans le même sens, on ajoute : $30 + 50 = 80$ N."
+    },
+    {
+     "q": "Deux forces perpendiculaires de 6 N et 8 N ont pour résultante :",
+     "choix": [
+      "2 N",
+      "10 N",
+      "14 N",
+      "48 N"
+     ],
+     "bonne": 1,
+     "explication": "$\\sqrt{36 + 64} = 10$ N."
+    },
+    {
+     "q": "Un objet immobile soumis à deux forces : ces forces sont",
+     "choix": [
+      "de même sens",
+      "perpendiculaires",
+      "opposées et de même intensité"
+     ],
+     "bonne": 2,
+     "explication": "Même droite d’action, sens contraires, même intensité."
+    },
+    {
+     "q": "Un car roule en ligne droite à vitesse constante. Les forces qu’il subit :",
+     "choix": [
+      "se compensent",
+      "ont une résultante vers l’avant",
+      "sont toutes nulles",
+      "ont une résultante vers l’arrière"
+     ],
+     "bonne": 0,
+     "explication": "C’est le principe d’inertie. Les forces existent mais leur somme est nulle."
+    },
+    {
+     "q": "Un ressort de raideur 100 N/m est allongé de 5 cm. Sa tension vaut :",
+     "choix": [
+      "500 N",
+      "20 N",
+      "5 N",
+      "0,05 N"
+     ],
+     "bonne": 2,
+     "explication": "$T = 100 \\times 0{,}05 = 5$ N."
+    },
+    {
+     "q": "Quand un nageur pousse le mur vers l’arrière, le mur :",
+     "choix": [
+      "ne fait rien",
+      "le pousse vers l’avant avec la même intensité",
+      "le pousse vers l’avant avec une intensité plus faible"
+     ],
+     "bonne": 1,
+     "explication": "Action et réaction ont la même intensité et des sens contraires."
+    },
+    {
+     "q": "Dans un car qui freine, le passager part vers l’avant à cause :",
+     "choix": [
+      "d’une force du moteur",
+      "du poids",
+      "d’une force de l’air",
+      "de son inertie"
+     ],
+     "bonne": 3,
+     "explication": "Son corps tend à garder sa vitesse."
+    },
+    {
+     "q": "Laquelle est une force à distance ?",
+     "choix": [
+      "La tension d’une corde",
+      "L’attraction d’un aimant",
+      "Le frottement du sol",
+      "La poussée d’une main"
+     ],
+     "bonne": 1,
+     "explication": "L’aimant attire le fer sans le toucher."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--q-mouvement-vitesse",
+   "groupe": "Mouvement et vitesse",
+   "titre": "Quiz : mouvement et vitesse",
+   "questions": [
+    {
+     "q": "Un passager est assis dans un car qui roule. Par rapport à quel référentiel est-il au repos ?",
+     "choix": [
+      "La route",
+      "Le car",
+      "Un arbre",
+      "Un village"
+     ],
+     "bonne": 1,
+     "explication": "Sa position ne change pas par rapport au car."
+    },
+    {
+     "q": "La trajectoire d’un point est :",
+     "choix": [
+      "la durée de son mouvement",
+      "sa vitesse moyenne",
+      "l’ensemble de ses positions successives",
+      "la distance au départ"
+     ],
+     "bonne": 2,
+     "explication": "C’est la ligne dessinée par le point au cours du mouvement."
+    },
+    {
+     "q": "Une vitesse de 10 m/s vaut :",
+     "choix": [
+      "36 km/h",
+      "10 km/h",
+      "100 km/h",
+      "2,8 km/h"
+     ],
+     "bonne": 0,
+     "explication": "On multiplie par 3,6 : $10 \\times 3{,}6 = 36$."
+    },
+    {
+     "q": "Un car roule à 80 km/h pendant 3 h. Quelle distance parcourt-il ?",
+     "choix": [
+      "27 km",
+      "83 km",
+      "160 km",
+      "240 km"
+     ],
+     "bonne": 3,
+     "explication": "$d = 80 \\times 3 = 240$ km."
+    },
+    {
+     "q": "Quelle durée faut-il pour parcourir 450 m à 1,5 m/s ?",
+     "choix": [
+      "30 s",
+      "300 s",
+      "675 s"
+     ],
+     "bonne": 1,
+     "explication": "$t = \\dfrac{450}{1{,}5} = 300$ s, soit 5 min."
+    },
+    {
+     "q": "Un mouvement est uniforme quand :",
+     "choix": [
+      "la trajectoire est une droite",
+      "la vitesse augmente",
+      "la vitesse reste constante",
+      "le mobile est immobile"
+     ],
+     "bonne": 2,
+     "explication": "Uniforme désigne une vitesse constante, quelle que soit la forme de la trajectoire."
+    },
+    {
+     "q": "La position d’un mobile est $x = 3t + 2$, en mètres et secondes. Quelle est sa vitesse ?",
+     "choix": [
+      "2 m/s",
+      "5 m/s",
+      "1,5 m/s",
+      "3 m/s"
+     ],
+     "bonne": 3,
+     "explication": "Dans $x = vt + x_0$, la vitesse est le nombre qui multiplie $t$."
+    },
+    {
+     "q": "Un cycliste fait un aller à 10 km/h et un retour sur la même route à 30 km/h. Sa vitesse moyenne est :",
+     "choix": [
+      "15 km/h",
+      "20 km/h",
+      "40 km/h"
+     ],
+     "bonne": 0,
+     "explication": "Pour 30 km aller et 30 km retour : durées 3 h et 1 h, donc $\\dfrac{60}{4} = 15$ km/h."
+    },
+    {
+     "q": "La vitesse d’un mobile passe de 4 m/s à 16 m/s en 4 s. Son accélération moyenne est :",
+     "choix": [
+      "$4\\ \\text{m/s}^2$",
+      "$3\\ \\text{m/s}^2$",
+      "$12\\ \\text{m/s}^2$"
+     ],
+     "bonne": 1,
+     "explication": "$a = \\dfrac{16 - 4}{4} = 3\\ \\text{m/s}^2$."
+    },
+    {
+     "q": "De 9 h 40 à 11 h 10, la durée est de :",
+     "choix": [
+      "1 h 70 min",
+      "2 h 30 min",
+      "1 h 30 min",
+      "1 h 10 min"
+     ],
+     "bonne": 2,
+     "explication": "De 9 h 40 à 10 h 40 il y a 1 h, puis 30 min jusqu’à 11 h 10."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-physique--q-poids-archimede",
+   "groupe": "Poids, masse et poussée d’Archimède",
+   "titre": "Quiz : poids, masse et poussée d’Archimède",
+   "questions": [
+    {
+     "q": "La masse s’exprime en :",
+     "choix": [
+      "newtons",
+      "kilogrammes",
+      "litres",
+      "N/kg"
+     ],
+     "bonne": 1,
+     "explication": "Le newton est l’unité du poids, qui est une force."
+    },
+    {
+     "q": "Sur la Lune, par rapport à la Terre, un objet a :",
+     "choix": [
+      "la même masse et un poids plus petit",
+      "une masse plus petite et le même poids",
+      "une masse et un poids plus petits",
+      "une masse et un poids égaux"
+     ],
+     "bonne": 0,
+     "explication": "La masse ne dépend pas du lieu. Le poids dépend de la valeur de g."
+    },
+    {
+     "q": "Avec $g = 10$ N/kg, un objet de 250 g pèse :",
+     "choix": [
+      "2 500 N",
+      "25 N",
+      "250 N",
+      "2,5 N"
+     ],
+     "bonne": 3,
+     "explication": "250 g font $0{,}25$ kg, et $0{,}25 \\times 10 = 2{,}5$ N."
+    },
+    {
+     "q": "La masse volumique d’un liquide de 800 g et $1$ L est :",
+     "choix": [
+      "$800\\ \\text{kg/m}^3$",
+      "$8\\,000\\ \\text{kg/m}^3$",
+      "$80\\ \\text{kg/m}^3$"
+     ],
+     "bonne": 0,
+     "explication": "$\\dfrac{0{,}8}{0{,}001} = 800\\ \\text{kg/m}^3$."
+    },
+    {
+     "q": "Un mètre cube vaut :",
+     "choix": [
+      "100 L",
+      "10 L",
+      "1 000 L",
+      "1 000 000 L"
+     ],
+     "bonne": 2,
+     "explication": "Un mètre cube contient 1 000 litres."
+    },
+    {
+     "q": "La poussée d’Archimède est égale :",
+     "choix": [
+      "au poids de l’objet",
+      "au poids du fluide déplacé",
+      "à la masse de l’objet",
+      "au volume de l’objet"
+     ],
+     "bonne": 1,
+     "explication": "C’est le principe d’Archimède."
+    },
+    {
+     "q": "La poussée sur 5 L immergés dans l’eau, avec $g = 10$ N/kg, vaut :",
+     "choix": [
+      "5 N",
+      "500 N",
+      "50 N"
+     ],
+     "bonne": 2,
+     "explication": "$1\\,000 \\times 0{,}005 \\times 10 = 50$ N."
+    },
+    {
+     "q": "Un objet pèse 12 N dans l’air et 9 N dans l’eau. La poussée vaut :",
+     "choix": [
+      "21 N",
+      "9 N",
+      "12 N",
+      "3 N"
+     ],
+     "bonne": 3,
+     "explication": "$F_A = 12 - 9 = 3$ N."
+    },
+    {
+     "q": "L’huile reste au-dessus de l’eau parce qu’elle :",
+     "choix": [
+      "est plus chaude",
+      "a une densité plus petite",
+      "a une masse plus grande",
+      "contient de l’air"
+     ],
+     "bonne": 1,
+     "explication": "Le liquide le moins dense se place au-dessus."
+    },
+    {
+     "q": "Un bois de densité $0{,}4$ flotte sur l’eau. La fraction immergée est :",
+     "choix": [
+      "0,4",
+      "0,6",
+      "1",
+      "0,25"
+     ],
+     "bonne": 0,
+     "explication": "Pour un corps qui flotte sur l’eau, la fraction immergée est égale à sa densité."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

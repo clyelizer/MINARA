@@ -2,145 +2,1941 @@
  "matiere": "TERM-TSECO-comptabilite-et-commerce",
  "fiches": [
   {
-   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan",
-   "titre": "Le bilan : actif et passif",
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-amortissements-provisions-1",
+   "groupe": "Amortissements et provisions",
+   "titre": "Leçon 1 : l’amortissement linéaire",
    "redige_le": "2026-12-29",
    "blocs": [
     {
      "t": "p",
-     "texte": "Le bilan est une photo de l’entreprise à une date donnée. Il montre ce qu’elle possède et d’où vient l’argent."
+     "texte": "Données fictives. Un atelier de couture achète une machine 600 000 F. Il s’en servira plusieurs années. Mettre les 600 000 F en charge la première année serait faux : la machine sert aussi les années suivantes. On répartit donc son coût sur la durée d’utilisation. C’est l’amortissement."
     },
     {
-     "t": "liste",
-     "items": [
-      "Actif : les emplois. Terrain, matériel, stocks, créances sur les clients, argent en banque et en caisse.",
-      "Passif : les ressources. Capital apporté, résultat, emprunts, dettes envers les fournisseurs."
-     ]
+     "t": "titre",
+     "texte": "Définitions"
+    },
+    {
+     "t": "definition",
+     "texte": "Amortir un bien, c’est répartir son montant amortissable sur sa durée d’utilité, selon un plan fixé à l’avance."
+    },
+    {
+     "t": "p",
+     "texte": "La durée d’utilité est la durée pendant laquelle l’entreprise compte utiliser le bien. Elle dépend de l’usage prévu, de l’usure, du vieillissement technique et parfois d’une limite, comme la fin d’un contrat. La valeur résiduelle est le montant qu’on espère tirer du bien à la fin, après les frais de sortie."
     },
     {
      "t": "formule",
-     "texte": "\\text{Total de l’actif} = \\text{Total du passif}"
-    },
-    {
-     "t": "titre",
-     "texte": "Capitaux propres"
+     "texte": "\\text{Base} = \\text{coût d’entrée} - \\text{valeur résiduelle}"
     },
     {
      "t": "p",
-     "texte": "Les capitaux propres comprennent notamment le capital et le résultat. On les retrouve aussi en retirant les dettes du total de l’actif."
-    },
-    {
-     "t": "titre",
-     "texte": "Le résultat"
-    },
-    {
-     "t": "p",
-     "texte": "Le résultat est la différence entre les produits et les charges. Positif, c’est un bénéfice. Négatif, c’est une perte."
+     "texte": "Le coût d’entrée est le coût d’achat du bien, avec les frais nécessaires pour le mettre en état de marche, comme le transport et l’installation. La base amortissable est ce qu’on répartit."
     },
     {
      "t": "retenir",
-     "texte": "Un achat à crédit augmente en même temps l’actif (le bien reçu) et le passif (la dette). L’égalité est conservée."
+     "texte": "L’amortissement commence à la date de mise en service, c’est-à-dire quand le bien est prêt à être utilisé là où il doit l’être, et non à la date de la facture."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une machine coûte 1 500 000 F, avec 60 000 F de transport et 40 000 F d’installation. On pense la revendre 100 000 F à la fin. Calcule la base amortissable.",
+     "corrige": [
+      "Coût d’entrée : $1\\,600\\,000$ F.",
+      "Base : $1\\,600\\,000 - 100\\,000 = 1\\,500\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’amortissement linéaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Avec le mode linéaire, la dotation est la même chaque année complète."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Annuité} = \\dfrac{\\text{base}}{\\text{durée en années}}"
+    },
+    {
+     "t": "p",
+     "texte": "Le taux linéaire vaut $\\dfrac{100}{\\text{durée}}$ en pourcentage : 20 % pour 5 ans, 25 % pour 4 ans. La valeur nette comptable, notée VNC, est le coût d’entrée moins les amortissements déjà pratiqués."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reprends la machine précédente sur 5 ans, mise en service le 1er janvier 2024. Dresse le plan d’amortissement.",
+     "corrige": [
+      "Annuité : $\\dfrac{1\\,500\\,000}{5} = 300\\,000$ F.",
+      "Le tableau donne la VNC en fin d’année."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Année",
+      "Annuité",
+      "VNC"
+     ],
+     "lignes": [
+      [
+       "2024",
+       "300 000",
+       "1 300 000"
+      ],
+      [
+       "2025",
+       "300 000",
+       "1 000 000"
+      ],
+      [
+       "2026",
+       "300 000",
+       "700 000"
+      ],
+      [
+       "2027",
+       "300 000",
+       "400 000"
+      ],
+      [
+       "2028",
+       "300 000",
+       "100 000"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "À la fin, la VNC est égale à la valeur résiduelle de 100 000 F. C’est un bon contrôle."
+    },
+    {
+     "t": "titre",
+     "texte": "Le prorata temporis"
+    },
+    {
+     "t": "p",
+     "texte": "Si le bien est mis en service en cours d’année, on ne compte que la part de l’année pendant laquelle il a servi. On compte ici en mois entiers, comme dans la plupart des exercices scolaires."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Annuité}_1 = \\text{annuité} \\times \\dfrac{\\text{mois d’usage}}{12}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Matériel de 960 000 F, sans valeur résiduelle, durée 4 ans, mis en service le 1er avril 2025. Dresse le plan.",
+     "corrige": [
+      "Annuité pleine : $240\\,000$ F.",
+      "2025 : 9 mois, soit $240\\,000 \\times \\dfrac{9}{12} = 180\\,000$ F.",
+      "2026, 2027, 2028 : $240\\,000$ F chaque année.",
+      "2029 : les 3 mois restants, soit $60\\,000$ F.",
+      "Total : $180\\,000 + 3 \\times 240\\,000 + 60\\,000 = 960\\,000$ F."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Avec une mise en service en cours d’année, le plan s’étale sur une année civile de plus. Ne l’oublie pas."
+    },
+    {
+     "t": "methode",
+     "titre": "Établir un plan d’amortissement linéaire",
+     "etapes": [
+      "Calcule le coût d’entrée en ajoutant les frais nécessaires.",
+      "Retire la valeur résiduelle pour obtenir la base.",
+      "Divise la base par la durée pour l’annuité pleine.",
+      "Calcule le prorata de la première année à partir de la mise en service.",
+      "Vérifie que la somme des annuités est égale à la base."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un appareil de 720 000 F, sans valeur résiduelle, est amorti sur 6 ans à partir du 1er juillet. Calcule la première dotation, la dernière et la VNC après la deuxième année civile.",
+     "corrige": [
+      "Annuité pleine : $120\\,000$ F.",
+      "Première année : 6 mois, soit $60\\,000$ F. Dernière année : les 6 mois restants, soit $60\\,000$ F.",
+      "Après deux années civiles, le cumul est $60\\,000 + 120\\,000 = 180\\,000$ F.",
+      "VNC : $720\\,000 - 180\\,000 = 540\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’écriture comptable"
+    },
+    {
+     "t": "p",
+     "texte": "À la fin de l’exercice, on enregistre la charge sans sortie d’argent. On débite un compte de dotation et on crédite un compte d’amortissement."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sens",
+      "Compte"
+     ],
+     "lignes": [
+      [
+       "Débit",
+       "681, dotations d’exploitation aux amortissements"
+      ],
+      [
+       "Crédit",
+       "28, amortissements"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le compte 28 n’est pas une dette : il se retranche de la valeur brute du bien, à l’actif du bilan. Le bien reste inscrit à son coût d’entrée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Comment le matériel de 960 000 F, mis en service le 1er avril 2025, apparaît-il au bilan au 31 décembre 2026 ?",
+     "corrige": [
+      "Brut : 960 000 F.",
+      "Amortissements cumulés : $180\\,000 + 240\\,000 = 420\\,000$ F.",
+      "Net : $540\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi amortir ?"
+    },
+    {
+     "t": "p",
+     "texte": "Trois raisons. D’abord, le résultat de chaque année supporte sa part du coût. Ensuite, le bilan montre une valeur plus proche de la réalité. Enfin, la charge rappelle que le bien s’use et devra un jour être remplacé. Mais l’amortissement ne met aucun argent de côté : c’est à l’entreprise de prévoir son épargne."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Effet de la dotation"
+     ],
+     "lignes": [
+      [
+       "Résultat",
+       "diminue"
+      ],
+      [
+       "Actif net",
+       "diminue"
+      ],
+      [
+       "Trésorerie",
+       "ne change pas"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Une boutique possède 300 000 F de matériel, 450 000 F de marchandises et 150 000 F en caisse. Elle doit 200 000 F à un fournisseur. Calcule ses capitaux propres.",
-     "corrige": "Total de l’actif : $300\\,000 + 450\\,000 + 150\\,000 = 900\\,000$. Capitaux propres : $900\\,000 - 200\\,000 = 700\\,000$ F."
+     "niveau": 1,
+     "enonce": "Un ordinateur de 450 000 F, sans valeur résiduelle, est amorti sur 3 ans dès le 1er janvier. Quelle est l’annuité, et la VNC après 2 ans ?",
+     "corrige": [
+      "Annuité : $150\\,000$ F.",
+      "VNC : $450\\,000 - 300\\,000 = 150\\,000$ F."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Dans l’année, une entreprise a 2 400 000 F de produits et 2 150 000 F de charges. Quel est son résultat ?",
-     "corrige": "$2\\,400\\,000 - 2\\,150\\,000 = 250\\,000$ : c’est un bénéfice de 250 000 F."
+     "niveau": 2,
+     "enonce": "Un mobilier de 800 000 F, valeur résiduelle nulle, est mis en service le 1er septembre, sur 5 ans. Dotation de la première année ?",
+     "corrige": [
+      "Annuité : $160\\,000$ F.",
+      "Septembre à décembre : 4 mois. Dotation : $160\\,000 \\times \\dfrac{4}{12} \\approx 53\\,333$ F."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-comptabilite-et-commerce--f-marge",
-   "titre": "Coût d’achat, marge et prix de vente",
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-amortissements-provisions-2",
+   "groupe": "Amortissements et provisions",
+   "titre": "Leçon 2 : autres modes et cession",
    "redige_le": "2026-12-29",
    "blocs": [
     {
+     "t": "p",
+     "texte": "Certains biens perdent beaucoup de valeur au début, comme un véhicule neuf. D’autres s’usent selon ce qu’ils produisent, comme une presse. Le SYSCOHADA permet de choisir le mode qui reflète le mieux la façon dont le bien est consommé."
+    },
+    {
      "t": "titre",
-     "texte": "Du prix d’achat au prix de vente"
+     "texte": "Le dégressif à taux décroissant"
+    },
+    {
+     "t": "definition",
+     "texte": "Ce mode, appelé aussi méthode des chiffres des années, fait porter une dotation forte au début et faible à la fin. On applique à la base une fraction dont le numérateur est le nombre d’années restantes et le dénominateur la somme des chiffres des années."
     },
     {
      "t": "p",
-     "texte": "Le coût d’achat est le prix d’achat net augmenté des frais sur achat, comme le transport. La marge est ce que le commerçant ajoute."
+     "texte": "Pour 5 ans, la somme des chiffres vaut $1+2+3+4+5 = 15$. La première année prend $\\dfrac{5}{15}$, la deuxième $\\dfrac{4}{15}$, et ainsi de suite jusqu’à $\\dfrac{1}{15}$. La somme des fractions vaut 1 : on amortit donc bien toute la base."
     },
     {
-     "t": "formule",
-     "texte": "\\text{Prix de vente hors taxes} = \\text{Coût d’achat} + \\text{Marge}"
+     "t": "exemple",
+     "enonce": "Une machine de 650 000 F, mise en service le 1er janvier, a une valeur résiduelle de 50 000 F et une durée de 5 ans. Dresse le plan dégressif.",
+     "corrige": [
+      "Base : $600\\,000$ F. Un quinzième vaut $40\\,000$ F.",
+      "Les annuités sont 5, 4, 3, 2 puis 1 fois 40 000 F."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Année",
+      "Annuité",
+      "VNC"
+     ],
+     "lignes": [
+      [
+       "1",
+       "200 000",
+       "450 000"
+      ],
+      [
+       "2",
+       "160 000",
+       "290 000"
+      ],
+      [
+       "3",
+       "120 000",
+       "170 000"
+      ],
+      [
+       "4",
+       "80 000",
+       "90 000"
+      ],
+      [
+       "5",
+       "40 000",
+       "50 000"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La fraction s’applique à la base de départ, et non à la VNC de l’année précédente."
     },
     {
      "t": "titre",
-     "texte": "Deux taux à ne pas confondre"
+     "texte": "Les unités d’œuvre"
+    },
+    {
+     "t": "definition",
+     "texte": "Avec ce mode, la dotation suit l’utilisation réelle : pièces produites, heures de marche ou kilomètres."
     },
     {
      "t": "formule",
-     "texte": "\\text{Taux de marge} = \\frac{\\text{Marge}}{\\text{Coût d’achat}} \\times 100 \\qquad \\text{Taux de marque} = \\frac{\\text{Marge}}{\\text{Prix de vente hors taxes}} \\times 100"
+     "texte": "\\text{Dotation} = \\text{base} \\times \\dfrac{\\text{unités de l’année}}{\\text{unités totales prévues}}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une presse, base 900 000 F, doit produire 300 000 pièces. Elle en produit 60 000 la première année et 90 000 la deuxième. Calcule les dotations.",
+     "corrige": [
+      "Coût par pièce : $\\dfrac{900\\,000}{300\\,000} = 3$ F.",
+      "Année 1 : $60\\,000 \\times 3 = 180\\,000$ F.",
+      "Année 2 : $90\\,000 \\times 3 = 270\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir son mode"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mode",
+      "Convient à"
+     ],
+     "lignes": [
+      [
+       "Linéaire",
+       "Usage régulier : mobilier, bâtiment"
+      ],
+      [
+       "Dégressif",
+       "Perte forte au début"
+      ],
+      [
+       "Unités d’œuvre",
+       "Usure liée à la production"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Compare le linéaire et le dégressif pour une base de 600 000 F sur 3 ans, puis dis lequel charge le plus la première année.",
+     "corrige": [
+      "Linéaire : $200\\,000$ F chaque année.",
+      "Dégressif : $300\\,000$, puis $200\\,000$, puis $100\\,000$ F.",
+      "Dans les deux cas, le total est $600\\,000$ F. Le dégressif charge le plus la première année."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Dresser un plan dégressif à taux décroissant",
+     "etapes": [
+      "Calcule la base amortissable.",
+      "Additionne les chiffres des années de la durée.",
+      "Pour chaque année, multiplie la base par le nombre d’années restantes, puis divise par la somme.",
+      "Contrôle que les annuités additionnées redonnent la base."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’approche par composants"
+    },
+    {
+     "t": "p",
+     "texte": "Si un bien est fait de parties importantes qui n’ont pas la même durée d’utilité, on amortit chaque partie séparément. Par exemple, le moteur d’un engin peut être remplacé avant la carcasse."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un car de 12 000 000 F comprend un moteur de 3 000 000 F à changer après 4 ans ; le reste dure 9 ans. Sans valeur résiduelle, calcule la dotation annuelle des premières années.",
+     "corrige": [
+      "Moteur : $\\dfrac{3\\,000\\,000}{4} = 750\\,000$ F.",
+      "Reste : $\\dfrac{9\\,000\\,000}{9} = 1\\,000\\,000$ F.",
+      "Total : $1\\,750\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La sortie d’un bien"
+    },
+    {
+     "t": "p",
+     "texte": "Quand on vend une immobilisation, il faut d’abord amortir jusqu’à la date de sortie, puis retirer le bien et ses amortissements des comptes. Le résultat de la cession compare le prix de vente à la VNC."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Résultat de cession} = \\text{prix de vente} - \\text{VNC}"
+    },
+    {
+     "t": "p",
+     "texte": "Si le résultat est positif, c’est une plus-value ; s’il est négatif, une moins-value. Quand la cession est courante dans l’activité de l’entreprise, la VNC va au compte 654 et le prix au compte 754. Quand elle est hors activités ordinaires (HAO), la VNC va au compte 81 et le prix au compte 82. Dans ce chapitre, on suppose par convention que les cessions sont HAO."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un matériel acheté 1 000 000 F, amorti de 700 000 F, est vendu 380 000 F. Calcule le résultat et passe les écritures.",
+     "corrige": [
+      "VNC : $300\\,000$ F. Résultat : $80\\,000$ F de plus-value.",
+      "Sortie : débit 28 pour 700 000 F et débit 81 pour 300 000 F, crédit 24 pour 1 000 000 F.",
+      "Vente : débit 52 pour 380 000 F, crédit 82 pour 380 000 F."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces écritures supposent que la vente est encaissée tout de suite par la banque."
+    },
+    {
+     "t": "titre",
+     "texte": "La cession en cours d’année"
+    },
+    {
+     "t": "p",
+     "texte": "Si la vente a lieu en cours d’année, il faut d’abord calculer la dotation jusqu’au mois de la cession, puis la VNC à cette date."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un bien de 1 200 000 F, sans valeur résiduelle, sur 4 ans, mis en service le 1er janvier 2024, est vendu le 30 juin 2026 pour 500 000 F. Résultat ?",
+     "corrige": [
+      "Annuité : $300\\,000$ F.",
+      "Cumul : $300\\,000 + 300\\,000 + 150\\,000 = 750\\,000$ F.",
+      "VNC : $450\\,000$ F.",
+      "Résultat : $500\\,000 - 450\\,000 = 50\\,000$ F de plus-value."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Base 300 000 F sur 3 ans, dégressif à taux décroissant. Calcule les annuités.",
+     "corrige": [
+      "Somme des chiffres : 6.",
+      "Annuités : $150\\,000$, $100\\,000$ et $50\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un camion de base 8 000 000 F doit parcourir 400 000 km. La première année, il fait 70 000 km. Dotation ? VNC, sans valeur résiduelle ?",
+     "corrige": [
+      "Coût au km : $20$ F.",
+      "Dotation : $1\\,400\\,000$ F. VNC : $6\\,600\\,000$ F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-amortissements-provisions-3",
+   "groupe": "Amortissements et provisions",
+   "titre": "Leçon 3 : dépréciations et provisions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un commerçant apprend qu’un client ne paiera sans doute pas tout ce qu’il doit. Un autre est poursuivi en justice par un ancien fournisseur. Rien n’est encore certain, mais il serait trompeur de ne rien écrire. La comptabilité prévoit les pertes probables."
+    },
+    {
+     "t": "titre",
+     "texte": "Dépréciation ou provision ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Une dépréciation constate qu’un élément de l’actif vaut moins que sa valeur inscrite, pour une raison qui n’est pas jugée définitive."
+    },
+    {
+     "t": "definition",
+     "texte": "Une provision pour risques et charges est une dette probable dont le montant ou la date ne sont pas encore fixés."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Dépréciation",
+      "Provision"
+     ],
+     "lignes": [
+      [
+       "Porte sur",
+       "un actif",
+       "un risque ou une charge"
+      ],
+      [
+       "Place au bilan",
+       "en moins à l’actif",
+       "au passif"
+      ],
+      [
+       "Exemple",
+       "client douteux",
+       "procès en cours"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’amortissement, lui, étale un coût prévu et certain sur plusieurs années. La dépréciation répond à une perte de valeur qui n’était pas prévue et qui peut disparaître."
+    },
+    {
+     "t": "titre",
+     "texte": "Les trois conditions d’une provision"
     },
     {
      "t": "retenir",
-     "texte": "Le taux de marge se calcule sur le coût d’achat. Le taux de marque se calcule sur le prix de vente."
+     "texte": "On constitue une provision seulement si trois conditions sont réunies : une obligation actuelle née d’un événement passé, une sortie probable de ressources pour l’éteindre, et une estimation fiable du montant."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un salarié licencié a attaqué l’entreprise en justice. L’avocat juge probable une condamnation d’environ 800 000 F. Faut-il une provision ?",
+     "corrige": [
+      "Obligation née d’un événement passé : oui, le licenciement.",
+      "Sortie probable : oui, selon l’avocat.",
+      "Montant estimable : environ 800 000 F.",
+      "Les trois conditions sont réunies : on constitue une provision de 800 000 F."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une entreprise pense qu’un concurrent pourrait ouvrir l’an prochain et lui faire perdre des ventes. Provision ?",
+     "corrige": [
+      "Il n’y a ni obligation actuelle ni événement passé qui oblige à payer.",
+      "On ne constitue pas de provision."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les numéros de comptes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Compte",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "19",
+       "Provisions pour risques et charges"
+      ],
+      [
+       "29",
+       "Dépréciations des immobilisations"
+      ],
+      [
+       "39",
+       "Dépréciations des stocks"
+      ],
+      [
+       "49",
+       "Dépréciations et risques à court terme, tiers"
+      ],
+      [
+       "59",
+       "Dépréciations et risques à court terme, trésorerie"
+      ],
+      [
+       "691",
+       "Dotations d’exploitation : provisions du compte 19, dépréciations des immobilisations"
+      ],
+      [
+       "791",
+       "Reprises de ce qui a été doté au compte 691"
+      ],
+      [
+       "659",
+       "Charges de dépréciation et de risques à court terme d’exploitation : stocks, clients"
+      ],
+      [
+       "759",
+       "Reprises de ce qui a été passé au compte 659"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le chiffre 9 placé en deuxième position signale une dépréciation ou une provision. Le compte 19 concerne les risques à plus long terme ; les risques à court terme sont suivis dans les comptes en 49 et 59."
+    },
+    {
+     "t": "titre",
+     "texte": "La constitution"
+    },
+    {
+     "t": "p",
+     "texte": "À la clôture, on débite un compte de charge et on crédite le compte de dépréciation ou de provision. Pour un stock ou un client, c’est le compte 659. Pour une provision du compte 19 ou la dépréciation d’une immobilisation, c’est le compte 691."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Passe l’écriture de la provision pour le procès de 800 000 F, sachant que le jugement est attendu dans plus d’un an.",
+     "corrige": [
+      "Débit 691 : 800 000 F.",
+      "Crédit 19 : 800 000 F.",
+      "La charge réduit le résultat ; la provision apparaît au passif."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La dépréciation d’une créance"
+    },
+    {
+     "t": "p",
+     "texte": "On estime la partie de la créance qu’on risque de perdre. Si la créance comprend une taxe, on travaille sur le montant hors taxe dans la plupart des exercices, car la taxe ne fait pas partie de la perte de l’entreprise."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un client doit 500 000 F, hors taxe. On pense récupérer 60 % seulement. Calcule la dépréciation et passe l’écriture.",
+     "corrige": [
+      "Perte probable : $40\\,\\% \\times 500\\,000 = 200\\,000$ F.",
+      "Débit 659 : 200 000 F. Crédit 49 : 200 000 F.",
+      "Au bilan : créance $500\\,000$ F, dépréciation $200\\,000$ F, net $300\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La dépréciation d’un stock"
+    },
+    {
+     "t": "p",
+     "texte": "Si un stock peut se vendre moins cher que ce qu’il a coûté, on déprécie la différence."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Des marchandises ont coûté 900 000 F. Leur prix de vente probable, frais déduits, est 750 000 F. Que fait-on ?",
+     "corrige": [
+      "Dépréciation : $150\\,000$ F.",
+      "Débit 659 : 150 000 F. Crédit 39 : 150 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que les écritures changent au bilan"
+    },
+    {
+     "t": "p",
+     "texte": "La dépréciation n’efface pas la créance : le client doit toujours la somme entière. Elle se lit à côté, en moins, pour montrer ce que l’entreprise pense réellement recevoir. La provision, elle, ajoute une ligne au passif, sans toucher à un actif."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avant la clôture, créances clients 2 000 000 F. On enregistre une dépréciation de 200 000 F et une provision de 800 000 F. Que montre le bilan ?",
+     "corrige": [
+      "Actif : clients $2\\,000\\,000$, dépréciation $200\\,000$, net $1\\,800\\,000$ F.",
+      "Passif : une provision de $800\\,000$ F.",
+      "Le résultat diminue de $1\\,000\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ajuster et reprendre"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque année, on recalcule le montant nécessaire et on le compare à celui déjà inscrit. S’il faut plus, on ajoute une dotation. S’il faut moins, on fait une reprise, qui est un produit. Quand le risque se réalise ou disparaît, on reprend tout."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Ajustement} = \\text{montant nécessaire} - \\text{montant existant}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "La provision du procès est de 800 000 F. Un an plus tard, l’avocat estime le risque à 500 000 F. Que fait-on ?",
+     "corrige": [
+      "Ajustement : $500\\,000 - 800\\,000 = -300\\,000$ F.",
+      "Reprise : débit 19 et crédit 791 pour 300 000 F."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "L’année suivante, le jugement condamne à 450 000 F, payés par banque. Que fait-on ?",
+     "corrige": [
+      "On reprend la provision restante : débit 19, crédit 791 pour 500 000 F.",
+      "On enregistre la dépense réelle : débit d’un compte de charge et crédit 52 pour 450 000 F.",
+      "Le résultat de l’année supporte une charge de 450 000 F et profite d’une reprise de 500 000 F."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "On ne provisionne pas pour se constituer une réserve. Sans les trois conditions, pas de provision. Une provision ne crée aucune épargne : l’argent n’est pas mis de côté."
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter une dépréciation à la clôture",
+     "etapes": [
+      "Calcule la valeur nécessaire aujourd’hui.",
+      "Relève la dépréciation déjà inscrite.",
+      "Fais la différence.",
+      "Positive : dotation. Négative : reprise. Nulle : rien."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Un commerçant achète un article 18 000 F et paie 2 000 F de transport. Il le vend 25 000 F hors taxes. Calcule la marge, le taux de marge et le taux de marque.",
-     "corrige": "Coût d’achat : $20\\,000$ F. Marge : $5\\,000$ F. Taux de marge : $\\dfrac{5\\,000}{20\\,000} = 25\\,\\%$. Taux de marque : $\\dfrac{5\\,000}{25\\,000} = 20\\,\\%$."
+     "niveau": 1,
+     "enonce": "Dépréciation existante sur un client : 100 000 F. Nécessaire : 160 000 F. Écriture ?",
+     "corrige": [
+      "Ajustement : $+60\\,000$ F.",
+      "Débit 659 et crédit 49 pour 60 000 F."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Le coût d’achat est 12 000 F et le taux de marge voulu 30 %. Quel est le prix de vente hors taxes ?",
-     "corrige": "$12\\,000 \\times 1{,}30 = 15\\,600$ F."
+     "niveau": 2,
+     "enonce": "Un stock déprécié de 120 000 F est entièrement vendu l’année suivante. Que devient la dépréciation ?",
+     "corrige": [
+      "Elle n’a plus d’objet : on la reprend entièrement.",
+      "Débit 39 et crédit 759 pour 120 000 F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-amortissements-provisions-4",
+   "groupe": "Amortissements et provisions",
+   "titre": "Exercices corrigés : amortir et provisionner",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Toutes les données sont fictives. Écris le calcul avant l’écriture comptable, puis contrôle que le total des débits est égal au total des crédits dans chaque écriture."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Bien de 2 000 000 F, valeur résiduelle 200 000 F, 6 ans, linéaire, mis en service le 1er janvier. Annuité ?",
+     "corrige": [
+      "Base : $1\\,800\\,000$ F.",
+      "Annuité : $300\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Passe l’écriture d’une dotation aux amortissements de 300 000 F.",
+     "corrige": [
+      "Débit 681 : 300 000 F.",
+      "Crédit 28 : 300 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un véhicule de 5 000 000 F, sans valeur résiduelle, linéaire sur 5 ans, est mis en service le 1er juillet 2024. Quelle est sa VNC au 31 décembre 2026 ?",
+     "corrige": [
+      "Annuité pleine : $1\\,000\\,000$ F.",
+      "2024 : 6 mois, $500\\,000$ F. 2025 et 2026 : $1\\,000\\,000$ F chacune.",
+      "Cumul : $2\\,500\\,000$ F. VNC : $2\\,500\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Ce véhicule est vendu le 31 décembre 2026 pour 2 200 000 F. Résultat de la cession ?",
+     "corrige": [
+      "VNC : $2\\,500\\,000$ F.",
+      "$2\\,200\\,000 - 2\\,500\\,000 = -300\\,000$ F : moins-value de $300\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un atelier amortit une machine de base 1 000 000 F sur 4 ans. Compare la première annuité en linéaire et en dégressif à taux décroissant.",
+     "corrige": [
+      "Linéaire : $250\\,000$ F.",
+      "Dégressif : $1\\,000\\,000 \\times \\dfrac{4}{10} = 400\\,000$ F.",
+      "Le dégressif charge davantage le début. Sur 4 ans, le total est le même."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Au 31 décembre, trois clients sont douteux. A doit 300 000 F, perte probable 50 %. B doit 450 000 F, perte probable 20 %, avec une dépréciation existante de 120 000 F. C a payé en entier sa dette, qui avait une dépréciation de 80 000 F. Calcule les écritures.",
+     "corrige": [
+      "A : dotation de $150\\,000$ F.",
+      "B : nécessaire $90\\,000$ F, existant $120\\,000$ F : reprise de $30\\,000$ F.",
+      "C : reprise de $80\\,000$ F.",
+      "Écritures : débit 659, crédit 49 pour $150\\,000$ F. Débit 49, crédit 759 pour $110\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une société achète le 1er mars 2025 une machine : prix 4 600 000 F, transport 250 000 F, installation 150 000 F. Elle la met en service le 1er mai 2025. Valeur résiduelle 200 000 F, durée 4 ans, linéaire. Calcule la base, les dotations de 2025 et 2026 et la VNC fin 2026.",
+     "corrige": [
+      "Coût d’entrée : $5\\,000\\,000$ F. Base : $4\\,800\\,000$ F.",
+      "Annuité : $1\\,200\\,000$ F.",
+      "2025 : de mai à décembre, 8 mois : $800\\,000$ F.",
+      "2026 : $1\\,200\\,000$ F.",
+      "VNC : $5\\,000\\,000 - 2\\,000\\,000 = 3\\,000\\,000$ F.",
+      "La date d’achat ne compte pas : c’est la mise en service qui déclenche l’amortissement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Avant les écritures de fin d’année, le résultat est de 3 000 000 F. Il faut enregistrer : dotation aux amortissements 900 000 F, provision pour procès 400 000 F, reprise d’une dépréciation de stock 150 000 F, dépréciation de créance 250 000 F. Calcule le résultat après ces écritures et la variation de trésorerie due à ces écritures.",
+     "corrige": [
+      "Charges ajoutées : $900\\,000 + 400\\,000 + 250\\,000 = 1\\,550\\,000$ F.",
+      "Produit ajouté : $150\\,000$ F.",
+      "Résultat : $3\\,000\\,000 - 1\\,550\\,000 + 150\\,000 = 1\\,600\\,000$ F.",
+      "La trésorerie ne change pas : aucune de ces écritures ne fait sortir ni entrer d’argent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une dépréciation de stock était de 200 000 F à la fin de l’année précédente. À la clôture, le stock coûte 1 500 000 F et pourrait se vendre 1 250 000 F, frais déduits. Que passes-tu ?",
+     "corrige": [
+      "Dépréciation nécessaire : $250\\,000$ F.",
+      "Ajustement : $250\\,000 - 200\\,000 = 50\\,000$ F.",
+      "Débit 659 et crédit 39 pour 50 000 F. Valeur nette du stock : 1 250 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un client doit 1 000 000 F hors taxe. Fin 2025, on estime perdre 30 %. Fin 2026, il a payé 400 000 F et on estime perdre 50 % du solde. Calcule les dépréciations et les écritures de 2025 et 2026.",
+     "corrige": [
+      "2025 : $300\\,000$ F. Débit 659 et crédit 49 pour $300\\,000$ F.",
+      "Fin 2026, le solde dû est $600\\,000$ F. Nécessaire : $50\\,\\% \\times 600\\,000 = 300\\,000$ F.",
+      "L’existant est $300\\,000$ F : l’ajustement est nul. On ne passe aucune écriture.",
+      "Le montant de la créance a baissé, mais la proportion risquée a augmenté."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer une base amortissable et dresser un plan linéaire avec prorata.",
+      "Je sais faire un plan dégressif à taux décroissant et un calcul par unités d’œuvre.",
+      "Je sais calculer un résultat de cession.",
+      "Je sais distinguer amortissement, dépréciation et provision.",
+      "Je sais ajuster une dépréciation ou une provision et passer l’écriture."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan-resultat-1",
+   "groupe": "Le bilan et le compte de résultat",
+   "titre": "Leçon 1 : le bilan",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Fanta, personnage de cet exercice, ouvre une boutique de tissus. Elle y met 2 000 000 F de ses économies et emprunte 1 000 000 F à une banque. Avec cet argent, elle achète des étagères, des tissus, et garde une partie en caisse. Pour savoir ce que possède la boutique et d’où vient l’argent, on dresse un bilan."
+    },
+    {
+     "t": "p",
+     "texte": "Dans ce chapitre, on suit le système comptable utilisé dans les pays de l’OHADA, dont le Mali fait partie : le SYSCOHADA révisé. L’OHADA est une organisation qui harmonise le droit des affaires entre ses États membres."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qu’est un bilan"
+    },
+    {
+     "t": "definition",
+     "texte": "Le bilan est le tableau qui montre, à une date donnée, ce que l’entreprise possède ou doit recevoir, appelé l’actif, et l’origine de ces moyens, appelée le passif."
+    },
+    {
+     "t": "p",
+     "texte": "Le bilan est une photo : il est arrêté à un jour précis, par exemple le 31 décembre. L’actif répond à la question : à quoi sert l’argent ? Le passif répond à : d’où vient-il ?"
+    },
+    {
+     "t": "retenir",
+     "texte": "Total de l’actif = total du passif. Chaque franc utilisé a forcément une origine."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dresse le bilan de départ de Fanta : apport 2 000 000 F, emprunt 1 000 000 F, étagères 500 000 F, tissus 1 800 000 F, le reste en banque et en caisse, dont 100 000 F en caisse.",
+     "corrige": [
+      "Banque : $3\\,000\\,000 - 500\\,000 - 1\\,800\\,000 - 100\\,000 = 600\\,000$ F.",
+      "Actif : $500\\,000 + 1\\,800\\,000 + 600\\,000 + 100\\,000 = 3\\,000\\,000$ F.",
+      "Passif : $2\\,000\\,000 + 1\\,000\\,000 = 3\\,000\\,000$ F.",
+      "Les deux totaux sont égaux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les grandes masses de l’actif"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Masse",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Actif immobilisé",
+       "Biens durables de l’entreprise"
+      ],
+      [
+       "Actif circulant",
+       "Stocks et créances"
+      ],
+      [
+       "Trésorerie-actif",
+       "Argent en banque et en caisse, titres de placement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’actif immobilisé rassemble les biens destinés à rester plusieurs années : immobilisations incorporelles, comme un logiciel ou une licence, terrains, bâtiments, matériel. L’actif circulant change vite : les marchandises se vendent, les clients paient. Une créance est une somme qu’on te doit."
+    },
+    {
+     "t": "p",
+     "texte": "L’actif est classé du moins liquide au plus liquide, c’est-à-dire du plus difficile au plus facile à transformer en argent."
+    },
+    {
+     "t": "titre",
+     "texte": "Les grandes masses du passif"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Masse",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Capitaux propres",
+       "Capital, réserves, résultat"
+      ],
+      [
+       "Dettes financières",
+       "Emprunts, provisions pour risques et charges"
+      ],
+      [
+       "Passif circulant",
+       "Fournisseurs, impôts, salaires à payer"
+      ],
+      [
+       "Trésorerie-passif",
+       "Découverts et crédits bancaires à court terme"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les capitaux propres appartiennent aux propriétaires. Les capitaux propres et les dettes financières forment ensemble les ressources stables : elles restent longtemps dans l’entreprise. Le passif circulant regroupe les dettes qui se renouvellent vite avec l’activité."
+    },
+    {
+     "t": "titre",
+     "texte": "Les comptes du bilan"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque élément est suivi dans un compte numéroté. Le premier chiffre donne la classe. Les classes 1 à 5 concernent le bilan."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Classe",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "1",
+       "Ressources durables"
+      ],
+      [
+       "2",
+       "Actif immobilisé"
+      ],
+      [
+       "3",
+       "Stocks"
+      ],
+      [
+       "4",
+       "Tiers : fournisseurs, clients, État"
+      ],
+      [
+       "5",
+       "Trésorerie"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Compte",
+      "Intitulé"
+     ],
+     "lignes": [
+      [
+       "101",
+       "Capital social"
+      ],
+      [
+       "11",
+       "Réserves"
+      ],
+      [
+       "13",
+       "Résultat net de l’exercice"
+      ],
+      [
+       "16",
+       "Emprunts et dettes assimilées"
+      ],
+      [
+       "24",
+       "Matériel, mobilier et actifs biologiques"
+      ],
+      [
+       "31",
+       "Marchandises"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Compte",
+      "Intitulé"
+     ],
+     "lignes": [
+      [
+       "40",
+       "Fournisseurs et comptes rattachés"
+      ],
+      [
+       "41",
+       "Clients et comptes rattachés"
+      ],
+      [
+       "52",
+       "Banques"
+      ],
+      [
+       "57",
+       "Caisse"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un tiers est une personne avec qui l’entreprise est en relation de dette ou de créance."
+    },
+    {
+     "t": "titre",
+     "texte": "Les colonnes brut, amortissements et net"
+    },
+    {
+     "t": "p",
+     "texte": "À l’actif, les biens durables perdent de la valeur avec l’usage. Le bilan montre la valeur d’achat, appelée brut, ce qu’il faut retirer, les amortissements et dépréciations, et la valeur nette. Seule la valeur nette entre dans le total."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un véhicule acheté 6 000 000 F a été amorti de 2 400 000 F. Que met-on au bilan ?",
+     "corrige": [
+      "Brut : 6 000 000 F.",
+      "Amortissements : 2 400 000 F.",
+      "Net : $6\\,000\\,000 - 2\\,400\\,000 = 3\\,600\\,000$ F."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Construire un bilan",
+     "etapes": [
+      "Pour chaque élément, demande-toi : est-ce un bien ou une créance, ou bien une origine de l’argent ?",
+      "Range les biens à l’actif, les origines au passif.",
+      "Classe chaque élément dans sa masse.",
+      "Calcule les deux totaux. S’ils diffèrent, cherche l’oubli."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un emprunt n’est pas un produit : l’argent reçu devra être rendu. Il va au passif. Le découvert bancaire n’est pas un avoir : c’est une dette, en trésorerie-passif."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment un bilan change après une opération"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque opération modifie au moins deux éléments du bilan, et l’égalité des totaux reste vraie. C’est le principe de la partie double : toute ressource trouve un emploi, et, dans chaque écriture, le total inscrit au débit d’un ou plusieurs comptes est égal au total inscrit au crédit d’autres comptes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Opération",
+      "Effet sur le bilan"
+     ],
+     "lignes": [
+      [
+       "Achat de matériel payé par banque",
+       "Matériel en hausse, banque en baisse"
+      ],
+      [
+       "Achat de tissus à crédit",
+       "Stock et fournisseurs en hausse"
+      ],
+      [
+       "Remboursement d’un emprunt",
+       "Banque et emprunt en baisse"
+      ],
+      [
+       "Client qui paie sa dette",
+       "Banque en hausse, clients en baisse"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Fanta achète à crédit 400 000 F de tissus. Que deviennent les totaux de son bilan de départ ?",
+     "corrige": [
+      "Actif : le stock passe à $2\\,200\\,000$ F, et le total à $3\\,400\\,000$ F.",
+      "Passif : une dette fournisseurs de $400\\,000$ F apparaît, et le total passe à $3\\,400\\,000$ F.",
+      "Les deux totaux augmentent du même montant."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range à l’actif ou au passif : clients, emprunt, matériel, dettes envers les fournisseurs, caisse, capital.",
+     "corrige": [
+      "Actif : clients, matériel, caisse.",
+      "Passif : emprunt, dettes envers les fournisseurs, capital."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Bilan : capital 4 000 000 F, emprunt 1 500 000 F, fournisseurs 700 000 F, matériel net 2 800 000 F, marchandises 1 900 000 F, clients 600 000 F. Le reste est en banque. Calcule le solde en banque.",
+     "corrige": [
+      "Total du passif : $4\\,000\\,000 + 1\\,500\\,000 + 700\\,000 = 6\\,200\\,000$ F.",
+      "Actif sans la banque : $2\\,800\\,000 + 1\\,900\\,000 + 600\\,000 = 5\\,300\\,000$ F.",
+      "Banque : $6\\,200\\,000 - 5\\,300\\,000 = 900\\,000$ F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan-resultat-2",
+   "groupe": "Le bilan et le compte de résultat",
+   "titre": "Leçon 2 : le compte de résultat",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au bout d’un an, Fanta veut savoir si sa boutique a gagné ou perdu de l’argent. Le bilan ne suffit pas : il faut suivre tout ce qui a enrichi et appauvri l’entreprise pendant l’année. C’est le rôle du compte de résultat."
+    },
+    {
+     "t": "titre",
+     "texte": "Charges et produits"
+    },
+    {
+     "t": "definition",
+     "texte": "Une charge est une consommation ou un coût qui diminue la richesse de l’entreprise. Un produit est une ressource créée par l’activité, qui augmente sa richesse."
+    },
+    {
+     "t": "p",
+     "texte": "Acheter des marchandises à revendre, payer un loyer ou des salaires, ce sont des charges. Vendre des marchandises ou recevoir des intérêts, ce sont des produits. Acheter du matériel n’est pas une charge : on échange de l’argent contre un bien qui reste, il va à l’actif."
+    },
+    {
+     "t": "definition",
+     "texte": "Le compte de résultat est le tableau des charges et des produits d’une période, appelée exercice, qui dure en général un an. Il se termine par le résultat."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Résultat} = \\text{Produits} - \\text{Charges}"
+    },
+    {
+     "t": "retenir",
+     "texte": "Résultat positif : bénéfice. Résultat négatif : perte. Le résultat apparaît aussi au passif du bilan, dans les capitaux propres ; une perte y est inscrite avec le signe moins."
+    },
+    {
+     "t": "titre",
+     "texte": "Les classes du compte de résultat"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Classe",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "6",
+       "Charges des activités ordinaires"
+      ],
+      [
+       "7",
+       "Produits des activités ordinaires"
+      ],
+      [
+       "8",
+       "Autres charges et autres produits"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Compte",
+      "Intitulé"
+     ],
+     "lignes": [
+      [
+       "60",
+       "Achats"
+      ],
+      [
+       "70",
+       "Ventes"
+      ],
+      [
+       "68",
+       "Dotations aux amortissements"
+      ],
+      [
+       "69",
+       "Dotations aux provisions et dépréciations"
+      ],
+      [
+       "79",
+       "Reprises"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les activités ordinaires sont celles que l’entreprise fait habituellement. La classe 8 reçoit surtout des opérations hors activités ordinaires, notées HAO : elles sortent du cours normal, comme certaines cessions de biens."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Pendant l’année, Fanta a vendu pour 7 500 000 F. Elle a acheté des tissus pour 4 200 000 F, payé 600 000 F de loyer, 900 000 F de salaires et 100 000 F d’intérêts. Tous les tissus achetés ont été vendus et le stock n’a pas changé. Calcule le résultat.",
+     "corrige": [
+      "Charges : $4\\,200\\,000 + 600\\,000 + 900\\,000 + 100\\,000 = 5\\,800\\,000$ F.",
+      "Résultat : $7\\,500\\,000 - 5\\,800\\,000 = 1\\,700\\,000$ F de bénéfice."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La variation des stocks"
+    },
+    {
+     "t": "p",
+     "texte": "Les marchandises achetées ne sont pas toutes vendues dans l’année. La charge qui compte est le coût des marchandises vendues. Une partie vient du stock de départ, et une partie des achats reste en stock à la fin."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Coût des ventes} = \\text{Achats} + S_i - S_f"
+    },
+    {
+     "t": "p",
+     "texte": "$S_i$ est le stock initial, au début, et $S_f$ le stock final, à la fin."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Achats : 3 000 000 F. Stock initial : 500 000 F. Stock final : 800 000 F. Ventes : 4 100 000 F. Quelle marge ?",
+     "corrige": [
+      "Coût des ventes : $3\\,000\\,000 + 500\\,000 - 800\\,000 = 2\\,700\\,000$ F.",
+      "Marge : $4\\,100\\,000 - 2\\,700\\,000 = 1\\,400\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les dettes et créances ne sont pas des charges"
+    },
+    {
+     "t": "p",
+     "texte": "Le compte de résultat enregistre la naissance d’une charge ou d’un produit, pas le moment du paiement. Une facture d’électricité de décembre, payée en janvier, est une charge de l’année de décembre. Le bilan du 31 décembre montre alors une dette."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une entreprise reçoit en décembre une facture de 80 000 F pour l’électricité de décembre et la paie en janvier. Où apparaît-elle au 31 décembre ?",
+     "corrige": [
+      "Au compte de résultat de l’année : une charge de 80 000 F.",
+      "Au bilan, au passif : une dette de 80 000 F.",
+      "En janvier, le paiement réduit la banque et la dette, sans nouvelle charge."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le lien entre les deux tableaux"
+    },
+    {
+     "t": "p",
+     "texte": "Le résultat du compte de résultat doit être égal au résultat du bilan. C’est un excellent contrôle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. En début d’année, capitaux propres 2 000 000 F. Aucun apport ni retrait. Résultat de l’année : 1 700 000 F. Que valent les capitaux propres en fin d’année, résultat compris ?",
+     "corrige": [
+      "Ils valent $2\\,000\\,000 + 1\\,700\\,000 = 3\\,700\\,000$ F.",
+      "Le résultat augmente la richesse des propriétaires."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Trésorerie et résultat ne sont pas la même chose. Une vente à crédit est un produit, même si le client n’a pas encore payé. Une entreprise peut faire un bénéfice et manquer d’argent en caisse."
+    },
+    {
+     "t": "methode",
+     "titre": "Établir un compte de résultat",
+     "etapes": [
+      "Retiens seulement les charges et les produits de l’exercice.",
+      "Écarte les achats de biens durables, les emprunts et les remboursements du capital emprunté.",
+      "Calcule la variation de stock.",
+      "Fais la différence : produits moins charges, et nomme bénéfice ou perte."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Charge, produit ou ni l’un ni l’autre : loyer payé, vente, achat d’un camion, intérêts reçus, remboursement d’un emprunt ?",
+     "corrige": [
+      "Charge : loyer. Produits : vente, intérêts reçus.",
+      "Ni l’un ni l’autre : le camion est une immobilisation ; le remboursement du capital réduit une dette."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Ventes 9 000 000 F, achats 5 500 000 F, stock initial 1 000 000 F, stock final 700 000 F, autres charges 2 600 000 F. Résultat ?",
+     "corrige": [
+      "Coût des ventes : $5\\,500\\,000 + 1\\,000\\,000 - 700\\,000 = 5\\,800\\,000$ F.",
+      "Charges totales : $5\\,800\\,000 + 2\\,600\\,000 = 8\\,400\\,000$ F.",
+      "Bénéfice : $600\\,000$ F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan-resultat-3",
+   "groupe": "Le bilan et le compte de résultat",
+   "titre": "Leçon 3 : les soldes intermédiaires de gestion",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le résultat final dit si l’entreprise gagne. Mais il ne dit pas où : dans la vente, dans l’organisation, dans les intérêts ? Le SYSCOHADA calcule des étapes, appelées soldes intermédiaires de gestion. Chacune répond à une question."
+    },
+    {
+     "t": "titre",
+     "texte": "La marge commerciale et le chiffre d’affaires"
+    },
+    {
+     "t": "definition",
+     "texte": "La marge commerciale est la différence entre les ventes de marchandises et le coût d’achat de ces marchandises vendues."
+    },
+    {
+     "t": "definition",
+     "texte": "Le chiffre d’affaires est le total des ventes : marchandises, produits fabriqués, travaux, services et produits accessoires."
+    },
+    {
+     "t": "formule",
+     "texte": "MC = V - (A + S_i - S_f)"
+    },
+    {
+     "t": "p",
+     "texte": "Ici V désigne les ventes de marchandises et A les achats de marchandises."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Ventes de marchandises 12 000 000 F, achats 7 000 000 F, stock initial 1 500 000 F, stock final 1 000 000 F. Marge ?",
+     "corrige": [
+      "Coût des ventes : $7\\,000\\,000 + 1\\,500\\,000 - 1\\,000\\,000 = 7\\,500\\,000$ F.",
+      "Marge commerciale : $4\\,500\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La valeur ajoutée"
+    },
+    {
+     "t": "definition",
+     "texte": "La valeur ajoutée est la richesse que l’entreprise crée elle-même : ce qu’elle produit et vend, moins ce qu’elle achète à d’autres pour le faire."
+    },
+    {
+     "t": "p",
+     "texte": "Pour calculer la richesse créée, on part des ventes et de la production. On retire les consommations : matières, autres achats, transports, services extérieurs. Dans le modèle du SYSCOHADA, les impôts et taxes, hors impôt sur le résultat, sont aussi retirés avant la valeur ajoutée. Il en va de même des autres charges, dont les dépréciations à court terme des stocks et des clients (compte 659) ; les autres produits et les reprises correspondantes (compte 759) s’ajoutent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec une marge commerciale de 4 500 000 F, des services extérieurs de 900 000 F, des transports de 200 000 F et des impôts et taxes de 150 000 F, et aucune autre opération, calcule la valeur ajoutée.",
+     "corrige": [
+      "$VA = 4\\,500\\,000 - 900\\,000 - 200\\,000 - 150\\,000$.",
+      "$VA = 3\\,250\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’excédent brut d’exploitation"
+    },
+    {
+     "t": "definition",
+     "texte": "L’excédent brut d’exploitation, noté EBE, est la valeur ajoutée moins les charges de personnel."
+    },
+    {
+     "t": "p",
+     "texte": "Il mesure ce que l’activité dégage avant les dotations aux amortissements (compte 68), les dotations du compte 69, les intérêts et l’impôt. C’est le résultat de l’exploitation courante, vu sans ces éléments."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Les charges de personnel sont de 1 800 000 F. Calcule l’EBE.",
+     "corrige": [
+      "$EBE = 3\\,250\\,000 - 1\\,800\\,000 = 1\\,450\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Du résultat d’exploitation au résultat net"
+    },
+    {
+     "t": "p",
+     "texte": "On ajoute ensuite les reprises et on retire les dotations aux amortissements, aux provisions et aux dépréciations : on obtient le résultat d’exploitation. Il s’agit ici des dotations et reprises d’exploitation : celles qui sont financières vont dans le résultat financier. Puis on ajoute le résultat financier, qui est la différence entre produits financiers et charges financières."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Solde",
+      "Calcul"
+     ],
+     "lignes": [
+      [
+       "Marge commerciale",
+       "Ventes − coût des ventes"
+      ],
+      [
+       "Valeur ajoutée",
+       "Production et ventes − consommations et impôts et taxes"
+      ],
+      [
+       "EBE",
+       "Valeur ajoutée − personnel"
+      ],
+      [
+       "Résultat d’exploitation",
+       "EBE + reprises − dotations"
+      ],
+      [
+       "Résultat financier",
+       "Produits − charges financières"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Solde",
+      "Calcul"
+     ],
+     "lignes": [
+      [
+       "Résultat des activités ordinaires",
+       "Exploitation + financier"
+      ],
+      [
+       "Résultat HAO",
+       "Produits HAO − charges HAO"
+      ],
+      [
+       "Résultat net",
+       "Ordinaire + HAO − participation − impôt"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La participation des travailleurs est la part du bénéfice qui leur revient quand elle existe. L’impôt sur le résultat est calculé sur le bénéfice."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Poursuis : dotations 400 000 F, reprises 50 000 F, produits financiers 30 000 F, charges financières 180 000 F, aucune opération HAO, impôt supposé de 285 000 F. Calcule le résultat net.",
+     "corrige": [
+      "Résultat d’exploitation : $1\\,450\\,000 + 50\\,000 - 400\\,000 = 1\\,100\\,000$ F.",
+      "Résultat financier : $30\\,000 - 180\\,000 = -150\\,000$ F.",
+      "Résultat des activités ordinaires : $950\\,000$ F.",
+      "Résultat net : $950\\,000 - 285\\,000 = 665\\,000$ F."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer les soldes dans l’ordre",
+     "etapes": [
+      "Ne saute aucune étape : chaque solde part du précédent.",
+      "Écris la formule avant les nombres.",
+      "Garde le signe moins quand un solde est négatif.",
+      "Contrôle le résultat net avec total des produits moins total des charges."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer deux années"
+    },
+    {
+     "t": "p",
+     "texte": "Un solde seul dit peu de choses. On le compare avec l’année précédente, ou avec une entreprise semblable. Le taux de marge aide à comparer : c’est la marge divisée par le coût d’achat. Le taux de marque est la marge divisée par le prix de vente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une marchandise coûte 8 000 F à l’achat et se vend 10 000 F. Calcule la marge, le taux de marge et le taux de marque.",
+     "corrige": [
+      "Marge : $2\\,000$ F.",
+      "Taux de marge : $\\dfrac{2\\,000}{8\\,000} = 25\\,\\%$.",
+      "Taux de marque : $\\dfrac{2\\,000}{10\\,000} = 20\\,\\%$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Interpréter les soldes"
+    },
+    {
+     "t": "p",
+     "texte": "Une valeur ajoutée faible signifie que l’entreprise achète presque tout à l’extérieur. Un EBE négatif est grave : l’activité ne paie même pas le personnel. Un résultat d’exploitation positif mais un résultat net négatif montre souvent que les intérêts ou des événements exceptionnels pèsent lourd."
+    },
+    {
+     "t": "attention",
+     "texte": "Les dotations aux amortissements ne font pas sortir d’argent. Elles diminuent le résultat, mais pas la trésorerie."
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Valeur ajoutée 5 000 000 F, personnel 3 200 000 F. EBE ?",
+     "corrige": [
+      "$EBE = 1\\,800\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "EBE 2 000 000 F, dotations 700 000 F, reprises 100 000 F, résultat financier −250 000 F. Quel est le résultat des activités ordinaires ?",
+     "corrige": [
+      "Exploitation : $2\\,000\\,000 + 100\\,000 - 700\\,000 = 1\\,400\\,000$ F.",
+      "Ordinaires : $1\\,400\\,000 - 250\\,000 = 1\\,150\\,000$ F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--f-bilan-resultat-4",
+   "groupe": "Le bilan et le compte de résultat",
+   "titre": "Exercices corrigés : bilan et résultat",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Toutes les données de ces exercices sont fictives. Fais un tableau à la main avant de regarder le corrigé, puis compare chaque total avec le tien."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe par masse : terrain, marchandises, banque, emprunt à cinq ans, fournisseurs, logiciel, capital.",
+     "corrige": [
+      "Actif immobilisé : terrain, logiciel.",
+      "Actif circulant : marchandises. Trésorerie-actif : banque.",
+      "Capitaux propres : capital. Dettes financières : emprunt. Passif circulant : fournisseurs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la classe des comptes 31, 52, 16, 70 et 60.",
+     "corrige": [
+      "31 : classe 3, stocks. 52 : classe 5, trésorerie. 16 : classe 1, ressources durables.",
+      "70 : classe 7, produits. 60 : classe 6, charges."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dresse le bilan : capital 3 000 000 F, réserves 500 000 F, résultat 400 000 F, emprunt 900 000 F, fournisseurs 600 000 F, matériel net 2 200 000 F, marchandises 1 700 000 F, clients 800 000 F, banque 550 000 F, caisse 150 000 F.",
+     "corrige": [
+      "Actif immobilisé : $2\\,200\\,000$. Actif circulant : $1\\,700\\,000 + 800\\,000 = 2\\,500\\,000$. Trésorerie : $700\\,000$.",
+      "Total actif : $5\\,400\\,000$ F.",
+      "Capitaux propres : $3\\,900\\,000$. Dettes financières : $900\\,000$. Passif circulant : $600\\,000$.",
+      "Total passif : $5\\,400\\,000$ F. Le bilan est équilibré."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pour ce bilan, calcule les ressources stables et compare-les à l’actif immobilisé.",
+     "corrige": [
+      "Ressources stables : $3\\,900\\,000 + 900\\,000 = 4\\,800\\,000$ F.",
+      "Elles dépassent l’actif immobilisé de $2\\,600\\,000$ F.",
+      "Cet excédent sert à financer une partie de l’actif circulant. C’est un signe de sécurité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une entreprise vend pour 5 000 000 F, dont 1 200 000 F à crédit non encore payés. Ses charges, toutes payées, sont de 4 100 000 F. Résultat ? Variation de trésorerie ?",
+     "corrige": [
+      "Résultat : $5\\,000\\,000 - 4\\,100\\,000 = 900\\,000$ F.",
+      "Trésorerie : encaissements $3\\,800\\,000$ moins décaissements $4\\,100\\,000$, soit $-300\\,000$ F.",
+      "Il y a un bénéfice, mais la trésorerie baisse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données : ventes de marchandises 20 000 000 F, achats 13 000 000 F, stock initial 2 000 000 F, stock final 3 000 000 F, services extérieurs et transports 2 500 000 F, impôts et taxes 300 000 F, personnel 3 400 000 F, dotations 800 000 F, charges financières 400 000 F, produit HAO 200 000 F, charge HAO 50 000 F, impôt sur le résultat supposé 30 % du résultat avant impôt. Calcule tous les soldes.",
+     "corrige": [
+      "Coût des ventes : $13 + 2 - 3 = 12$ millions. Marge commerciale : $8\\,000\\,000$ F.",
+      "Valeur ajoutée : $8\\,000\\,000 - 2\\,500\\,000 - 300\\,000 = 5\\,200\\,000$ F.",
+      "EBE : $5\\,200\\,000 - 3\\,400\\,000 = 1\\,800\\,000$ F.",
+      "Exploitation : $1\\,800\\,000 - 800\\,000 = 1\\,000\\,000$ F.",
+      "Financier : $-400\\,000$ F. Ordinaires : $600\\,000$ F.",
+      "HAO : $200\\,000 - 50\\,000 = 150\\,000$ F.",
+      "Avant impôt : $750\\,000$ F. Impôt : $225\\,000$ F. Résultat net : $525\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Vérifie ce résultat net en faisant total des produits moins total des charges.",
+     "corrige": [
+      "Produits : $20\\,000\\,000 + 200\\,000 = 20\\,200\\,000$ F.",
+      "Charges : $12\\,000\\,000 + 2\\,500\\,000 + 300\\,000 + 3\\,400\\,000 = 18\\,200\\,000$ F.",
+      "Plus $800\\,000 + 400\\,000 + 50\\,000 + 225\\,000 = 1\\,475\\,000$ F.",
+      "Total : $19\\,675\\,000$ F. Résultat : $525\\,000$ F. Les deux méthodes concordent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données : au 1er janvier, bilan avec matériel 4 000 000 F et banque 1 000 000 F ; capital 5 000 000 F. Pendant l’année : achat à crédit, non encore payé, de marchandises 2 000 000 F ; vente de toutes ces marchandises 3 500 000 F, encaissée ; loyer payé 400 000 F ; amortissement du matériel 500 000 F. Établis le résultat et le bilan final.",
+     "corrige": [
+      "Résultat : $3\\,500\\,000 - 2\\,000\\,000 - 400\\,000 - 500\\,000 = 600\\,000$ F.",
+      "Matériel net : $3\\,500\\,000$ F. Banque : $1\\,000\\,000 + 3\\,500\\,000 - 400\\,000 = 4\\,100\\,000$ F.",
+      "Actif : $7\\,600\\,000$ F.",
+      "Passif : capital $5\\,000\\,000$, résultat $600\\,000$, fournisseurs $2\\,000\\,000$, soit $7\\,600\\,000$ F.",
+      "L’amortissement diminue le matériel et le résultat, sans toucher la banque."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Au 31 décembre, une entreprise a un actif de 8 500 000 F, dont 5 000 000 F immobilisé. Ses capitaux propres sont de 4 200 000 F et ses dettes financières de 1 800 000 F. Calcule les ressources stables et le passif circulant, sachant qu’il n’y a pas de trésorerie-passif.",
+     "corrige": [
+      "Ressources stables : $4\\,200\\,000 + 1\\,800\\,000 = 6\\,000\\,000$ F.",
+      "Passif circulant : $8\\,500\\,000 - 6\\,000\\,000 = 2\\,500\\,000$ F.",
+      "Les ressources stables dépassent l’actif immobilisé de $1\\,000\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Ventes de marchandises 6 000 000 F, coût des ventes 4 000 000 F, services extérieurs 700 000 F, personnel 1 500 000 F. Analyse la situation à l’aide des soldes.",
+     "corrige": [
+      "Marge commerciale : $2\\,000\\,000$ F.",
+      "Valeur ajoutée : $2\\,000\\,000 - 700\\,000 = 1\\,300\\,000$ F.",
+      "EBE : $1\\,300\\,000 - 1\\,500\\,000 = -200\\,000$ F.",
+      "L’EBE est négatif : la valeur ajoutée ne couvre pas le personnel. Il faut vendre plus, augmenter la marge ou réduire des coûts."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer ce que montrent l’actif et le passif.",
+      "Je sais classer un élément dans sa masse et dans sa classe de comptes.",
+      "Je sais distinguer charge, produit, immobilisation et dette.",
+      "Je sais calculer les soldes intermédiaires de gestion dans l’ordre.",
+      "Je sais contrôler que le résultat est le même dans les deux tableaux."
+     ]
     }
    ]
   }
  ],
  "quiz": [
   {
-   "id": "TERM-TSECO-comptabilite-et-commerce--q-bases",
-   "titre": "Quiz : bilan et marge",
+   "id": "TERM-TSECO-comptabilite-et-commerce--q-amortissements-provisions",
+   "groupe": "Amortissements et provisions",
+   "titre": "Quiz : amortissements et provisions",
    "questions": [
     {
-     "q": "Dans un bilan, un emprunt à la banque se place :",
+     "q": "La base amortissable est égale :",
      "choix": [
-      "à l’actif",
-      "au passif",
-      "dans les charges seulement"
-     ],
-     "bonne": 1,
-     "explication": "Un emprunt est une ressource que l’entreprise devra rembourser : il est au passif."
-    },
-    {
-     "q": "Les marchandises en stock se placent :",
-     "choix": [
-      "à l’actif",
-      "au passif",
-      "dans le capital"
-     ],
-     "bonne": 0,
-     "explication": "Ce sont des biens que l’entreprise possède."
-    },
-    {
-     "q": "Un article a un coût d’achat de 8 000 F et se vend 10 000 F hors taxes. Son taux de marge est :",
-     "choix": [
-      "20 %",
-      "80 %",
-      "25 %",
-      "2 %"
+      "au prix de vente futur",
+      "à la valeur nette comptable",
+      "au coût d’entrée moins la valeur résiduelle",
+      "au coût d’entrée plus les intérêts"
      ],
      "bonne": 2,
-     "explication": "La marge est $2\\,000$ F, rapportée au coût d’achat : $\\dfrac{2\\,000}{8\\,000} = 25\\,\\%$. Le taux de marque, lui, est de 20 %."
+     "explication": "On ne répartit pas la partie qu’on compte récupérer."
     },
     {
-     "q": "L’actif vaut 1 500 000 F et les dettes 600 000 F. Les capitaux propres valent :",
+     "q": "L’amortissement commence :",
      "choix": [
-      "2 100 000 F",
-      "600 000 F",
-      "1 500 000 F",
-      "900 000 F"
+      "à la commande",
+      "à la mise en service",
+      "à la date de la facture",
+      "au paiement complet"
+     ],
+     "bonne": 1,
+     "explication": "C’est le moment où le bien est prêt à être utilisé."
+    },
+    {
+     "q": "Bien de 1 200 000 F sans valeur résiduelle, 4 ans, linéaire, mis en service le 1er octobre. La première dotation est :",
+     "choix": [
+      "300 000 F",
+      "225 000 F",
+      "100 000 F",
+      "75 000 F"
      ],
      "bonne": 3,
-     "explication": "$1\\,500\\,000 - 600\\,000 = 900\\,000$ F."
+     "explication": "$300\\,000 \\times \\dfrac{3}{12} = 75\\,000$."
+    },
+    {
+     "q": "En dégressif à taux décroissant sur 4 ans, la première fraction vaut :",
+     "choix": [
+      "4/10",
+      "1/4",
+      "1/10",
+      "4/15"
+     ],
+     "bonne": 0,
+     "explication": "La somme des chiffres de 1 à 4 vaut 10 et il reste 4 années."
+    },
+    {
+     "q": "La dotation aux amortissements :",
+     "choix": [
+      "réduit le résultat sans sortie d’argent",
+      "fait sortir de l’argent de la banque",
+      "augmente le passif des dettes",
+      "est un produit"
+     ],
+     "bonne": 0,
+     "explication": "C’est une charge calculée."
+    },
+    {
+     "q": "Un procès en cours avec perte probable et montant estimable donne lieu à :",
+     "choix": [
+      "une provision pour risques et charges",
+      "une dépréciation de stock",
+      "un amortissement",
+      "aucune écriture"
+     ],
+     "bonne": 0,
+     "explication": "Les trois conditions d’une provision sont réunies."
+    },
+    {
+     "q": "Le compte 39 sert aux :",
+     "choix": [
+      "dépréciations des immobilisations",
+      "provisions pour risques à long terme",
+      "dépréciations des stocks",
+      "amortissements"
+     ],
+     "bonne": 2,
+     "explication": "Le 3 rappelle la classe des stocks, le 9 la dépréciation."
+    },
+    {
+     "q": "Une dépréciation de 90 000 F existe. Il faut maintenant 50 000 F. On passe :",
+     "choix": [
+      "une reprise de 40 000 F",
+      "une dotation de 40 000 F",
+      "une dotation de 50 000 F",
+      "une reprise de 90 000 F"
+     ],
+     "bonne": 0,
+     "explication": "$50\\,000 - 90\\,000 = -40\\,000$."
+    },
+    {
+     "q": "Un matériel de VNC 400 000 F est vendu 350 000 F. Le résultat de cession est :",
+     "choix": [
+      "une plus-value de 50 000 F",
+      "une moins-value de 50 000 F",
+      "une plus-value de 350 000 F",
+      "nul"
+     ],
+     "bonne": 1,
+     "explication": "Le prix de vente est inférieur à la VNC."
+    },
+    {
+     "q": "Au bilan, les amortissements figurent :",
+     "choix": [
+      "à l’actif, en déduction de la valeur brute",
+      "dans la trésorerie",
+      "au passif, en dettes",
+      "dans les capitaux propres"
+     ],
+     "bonne": 0,
+     "explication": "Ils réduisent la valeur brute pour donner la valeur nette."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-comptabilite-et-commerce--q-bilan-resultat",
+   "groupe": "Le bilan et le compte de résultat",
+   "titre": "Quiz : bilan et compte de résultat",
+   "questions": [
+    {
+     "q": "Le bilan montre :",
+     "choix": [
+      "ce que l’entreprise possède et l’origine de ses moyens à une date",
+      "les charges et les produits de l’année",
+      "seulement l’argent en caisse",
+      "la liste des salariés"
+     ],
+     "bonne": 0,
+     "explication": "Le bilan est une photo à une date donnée, avec actif et passif."
+    },
+    {
+     "q": "Un emprunt bancaire à plusieurs années figure :",
+     "choix": [
+      "à l’actif immobilisé",
+      "dans les charges",
+      "à l’actif, en trésorerie",
+      "au passif, en dettes financières"
+     ],
+     "bonne": 3,
+     "explication": "C’est une ressource stable qui devra être remboursée."
+    },
+    {
+     "q": "Parmi ces éléments, lequel est une charge ?",
+     "choix": [
+      "L’achat d’un ordinateur utilisé plusieurs années",
+      "Le remboursement du capital d’un emprunt",
+      "L’apport d’un associé",
+      "Le loyer du magasin"
+     ],
+     "bonne": 3,
+     "explication": "Le loyer est consommé dans l’exercice. Les autres changent le bilan sans être des charges."
+    },
+    {
+     "q": "La classe 5 concerne :",
+     "choix": [
+      "la trésorerie",
+      "les stocks",
+      "les ventes",
+      "les fournisseurs"
+     ],
+     "bonne": 0,
+     "explication": "La classe 5 regroupe banques, caisse et titres de placement."
+    },
+    {
+     "q": "Achats 800 000 F, stock initial 200 000 F, stock final 300 000 F. Le coût des ventes vaut :",
+     "choix": [
+      "900 000 F",
+      "700 000 F",
+      "1 300 000 F",
+      "500 000 F"
+     ],
+     "bonne": 1,
+     "explication": "$800\\,000 + 200\\,000 - 300\\,000 = 700\\,000$."
+    },
+    {
+     "q": "La valeur ajoutée moins les charges de personnel donne :",
+     "choix": [
+      "l’excédent brut d’exploitation",
+      "le résultat financier",
+      "la marge commerciale",
+      "le chiffre d’affaires"
+     ],
+     "bonne": 0,
+     "explication": "C’est la définition de l’EBE."
+    },
+    {
+     "q": "Une entreprise a 6 000 000 F de produits et 6 500 000 F de charges. Elle a :",
+     "choix": [
+      "un bénéfice de 500 000 F",
+      "un bénéfice de 6 000 000 F",
+      "un résultat nul",
+      "une perte de 500 000 F"
+     ],
+     "bonne": 3,
+     "explication": "Les charges dépassent les produits."
+    },
+    {
+     "q": "Matériel brut 2 000 000 F, amortissements 800 000 F. La valeur nette est :",
+     "choix": [
+      "1 200 000 F",
+      "2 800 000 F",
+      "800 000 F",
+      "2 000 000 F"
+     ],
+     "bonne": 0,
+     "explication": "$2\\,000\\,000 - 800\\,000 = 1\\,200\\,000$."
+    },
+    {
+     "q": "Une vente à crédit non encore payée :",
+     "choix": [
+      "est un produit et crée une créance",
+      "n’est pas un produit",
+      "est une dette",
+      "augmente la caisse"
+     ],
+     "bonne": 0,
+     "explication": "Le produit est acquis à la vente ; le client doit encore la somme."
+    },
+    {
+     "q": "Total actif 9 000 000 F, capitaux propres 5 000 000 F, dettes financières 1 500 000 F, aucune trésorerie-passif. Le passif circulant vaut :",
+     "choix": [
+      "3 500 000 F",
+      "2 500 000 F",
+      "4 000 000 F",
+      "6 500 000 F"
+     ],
+     "bonne": 1,
+     "explication": "$9\\,000\\,000 - 5\\,000\\,000 - 1\\,500\\,000 = 2\\,500\\,000$."
     }
    ]
   }

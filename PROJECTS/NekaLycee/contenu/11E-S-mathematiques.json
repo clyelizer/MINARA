@@ -4715,6 +4715,2573 @@
      ]
     }
    ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-suites-1",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Leçon 1 : définir une suite et étudier sa monotonie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un commerçant de Sikasso note chaque soir le nombre de sacs de maïs qui restent dans son magasin : 120, puis 112, puis 104, puis 96. Il obtient une liste de nombres rangés dans un ordre précis. En mathématiques, une telle liste s’appelle une suite. Dans cette leçon, tu apprends à la définir, à calculer ses termes et à dire si elle monte ou descend. Données fictives."
+    },
+    {
+     "t": "titre",
+     "texte": "Définir une suite"
+    },
+    {
+     "t": "definition",
+     "texte": "Une suite numérique est une fonction qui, à chaque entier naturel $n$ (ou à chaque entier à partir d’un certain rang), associe un nombre réel noté $u_n$. Ce nombre est le terme de rang $n$. La suite elle-même se note $(u_n)$."
+    },
+    {
+     "t": "p",
+     "texte": "L’écriture $u_n$ se lit « u indice n ». Le mot indice désigne le petit nombre écrit en bas : il donne la position du terme. Si la suite commence à $u_0$, alors $u_0$ est le premier terme, $u_1$ le deuxième et $u_2$ le troisième."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas $u_{n+1}$ et $u_n + 1$. Le premier est le terme qui vient après $u_n$. Le second est le terme $u_n$ auquel on ajoute 1. De même, $(u_n)$ désigne toute la liste, alors que $u_n$ est un seul nombre."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Façon de la donner",
+      "Ce que tu reçois",
+      "Pour avoir un terme"
+     ],
+     "lignes": [
+      [
+       "Formule explicite",
+       "$u_n = f(n)$",
+       "Tu remplaces n"
+      ],
+      [
+       "Récurrence",
+       "$u_0$ et $u_{n+1} = f(u_n)$",
+       "Tu avances pas à pas"
+      ],
+      [
+       "Description",
+       "Une phrase",
+       "Tu traduis la phrase"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $u_n = n^2 - 3n + 1$. Calcule $u_0$, $u_4$ et $u_{10}$.",
+     "corrige": [
+      "Tu remplaces $n$ par 0 : $u_0 = 1$.",
+      "Pour $n = 4$ : $u_4 = 16 - 12 + 1 = 5$.",
+      "Pour $n = 10$ : $u_{10} = 100 - 30 + 1 = 71$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $u_0 = 1$ et, pour tout $n$, $u_{n+1} = 2u_n + 3$. Calcule $u_1$, $u_2$ et $u_3$.",
+     "corrige": [
+      "$u_1 = 2 \\times 1 + 3 = 5$.",
+      "$u_2 = 2 \\times 5 + 3 = 13$.",
+      "$u_3 = 2 \\times 13 + 3 = 29$.",
+      "Ici tu ne peux pas trouver $u_{10}$ sans calculer les termes précédents."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Représenter une suite sur un graphique"
+    },
+    {
+     "t": "p",
+     "texte": "Pour une suite explicite $u_n = f(n)$, on place les points de coordonnées $(n ; u_n)$. On obtient des points isolés, qu’on ne relie pas : la suite n’existe qu’aux entiers. Pour une suite $u_{n+1} = f(u_n)$, on trace la courbe de $f$ et la droite $y = x$. On part de $u_0$ sur l’axe des abscisses, on monte jusqu’à la courbe, on rejoint la droite à l’horizontale, puis on recommence. On lit ainsi les termes les uns après les autres."
+    },
+    {
+     "t": "titre",
+     "texte": "Suite monotone"
+    },
+    {
+     "t": "definition",
+     "texte": "La suite $(u_n)$ est croissante si $u_{n+1} \\ge u_n$ pour tout $n$, et décroissante si $u_{n+1} \\le u_n$ pour tout $n$. Elle est constante si $u_{n+1} = u_n$. Une suite croissante ou décroissante est dite monotone."
+    },
+    {
+     "t": "p",
+     "texte": "Il faut que l’inégalité soit vraie pour tous les rangs. Vérifier les trois premiers termes permet de deviner, mais ne prouve rien. Une suite peut monter au début puis redescendre."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier la monotonie",
+     "etapes": [
+      "Méthode de la différence : calcule $u_{n+1} - u_n$, factorise si possible, puis étudie son signe.",
+      "Méthode du quotient, seulement si tous les termes sont strictement positifs : compare $\\dfrac{u_{n+1}}{u_n}$ à 1.",
+      "Méthode de la fonction, si $u_n = f(n)$ : si $f$ est croissante sur $[0 ; +\\infty[$, la suite l’est aussi."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la monotonie de $u_n = \\dfrac{n}{n+1}$.",
+     "corrige": [
+      "On calcule : $u_{n+1} - u_n = \\dfrac{n+1}{n+2} - \\dfrac{n}{n+1}$.",
+      "Au même dénominateur, le numérateur est $(n+1)^2 - n(n+2) = 1$.",
+      "Donc $u_{n+1} - u_n = \\dfrac{1}{(n+1)(n+2)}$, strictement positif.",
+      "La suite est strictement croissante."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la monotonie de $v_n = \\dfrac{5}{2^n}$.",
+     "corrige": [
+      "Tous les termes sont strictement positifs.",
+      "$\\dfrac{v_{n+1}}{v_n} = \\dfrac{2^n}{2^{n+1}} = \\dfrac{1}{2}$.",
+      "Le quotient est inférieur à 1, donc la suite est strictement décroissante."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Suite majorée, minorée, bornée"
+    },
+    {
+     "t": "definition",
+     "texte": "$(u_n)$ est majorée s’il existe un réel $M$ tel que $u_n \\le M$ pour tout $n$. Elle est minorée s’il existe un réel $m$ tel que $u_n \\ge m$. Elle est bornée si elle est à la fois majorée et minorée."
+    },
+    {
+     "t": "p",
+     "texte": "Le nombre $M$ s’appelle un majorant. Il n’est pas unique : si tous les termes sont plus petits que 1, ils sont aussi plus petits que 2. Pour $u_n = \\dfrac{n}{n+1}$, on a $0 \\le u_n$ et $1 - u_n = \\dfrac{1}{n+1}$, qui est positif. Donc $0 \\le u_n \\le 1$ : la suite est bornée."
+    },
+    {
+     "t": "retenir",
+     "texte": "Une suite croissante est minorée par son premier terme. Une suite décroissante est majorée par son premier terme."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On pose $u_n = 7 - 3n$. Calcule $u_0$ et $u_5$, puis étudie la monotonie.",
+     "corrige": [
+      "$u_0 = 7$ et $u_5 = 7 - 15 = -8$.",
+      "$u_{n+1} - u_n = 7 - 3(n+1) - 7 + 3n = -3$.",
+      "La différence est négative : la suite est strictement décroissante."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $u_n = n^2 - 4n$. La suite est-elle monotone ?",
+     "corrige": [
+      "$u_{n+1} - u_n = (n+1)^2 - 4(n+1) - n^2 + 4n = 2n - 3$.",
+      "Pour $n = 0$ et $n = 1$, ce nombre est négatif. Pour $n \\ge 2$, il est positif.",
+      "La suite n’est donc pas monotone sur $\\mathbb{N}$. Elle est croissante à partir du rang 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-suites-2",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Leçon 2 : comparaison et suites tendant vers l’infini",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux cultivateurs épargnent chaque mois. Awa met plus d’argent au début, Binta augmente ses dépôts plus vite. Qui aura le plus au bout d’un an ? Au bout de trois ans ? Pour répondre, il faut comparer deux suites terme à terme. Ensuite, tu verras ce qui arrive quand les termes deviennent aussi grands qu’on veut. Données fictives."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer deux suites"
+    },
+    {
+     "t": "definition",
+     "texte": "On dit que $(u_n)$ est inférieure à $(v_n)$ à partir du rang $p$ si $u_n \\le v_n$ pour tout $n \\ge p$."
+    },
+    {
+     "t": "methode",
+     "titre": "Comparer deux suites",
+     "etapes": [
+      "Forme la différence $d_n = v_n - u_n$.",
+      "Étudie le signe de $d_n$ selon $n$ : factorise ou cherche les racines.",
+      "Conclus en précisant à partir de quel rang l’inégalité est vraie."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Compare $u_n = n^2$ et $v_n = 4n + 5$.",
+     "corrige": [
+      "On calcule $u_n - v_n = n^2 - 4n - 5 = (n-5)(n+1)$.",
+      "Comme $n+1$ est positif, le signe est celui de $n - 5$.",
+      "Pour $n \\le 4$, $u_n$ est plus petit que $v_n$. Pour $n = 5$, ils sont égaux. Pour $n \\ge 6$, $u_n$ est plus grand que $v_n$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La récurrence pour comparer"
+    },
+    {
+     "t": "p",
+     "texte": "Quand la différence ne se factorise pas, on raisonne par récurrence : on vérifie la propriété au premier rang, puis on montre que si elle est vraie au rang $k$, elle est vraie au rang $k+1$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que $2^n \\ge n + 1$ pour tout entier $n \\ge 0$.",
+     "corrige": [
+      "Au rang 0 : $2^0 = 1$ et $0 + 1 = 1$. La propriété est vraie.",
+      "Supposons $2^k \\ge k + 1$. En multipliant par 2 : $2^{k+1} \\ge 2k + 2$.",
+      "Or $2k + 2 \\ge k + 2$, car $k$ est positif. Donc $2^{k+1} \\ge k + 2$.",
+      "La propriété est vraie pour tout $n \\ge 0$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Suites tendant vers l’infini"
+    },
+    {
+     "t": "p",
+     "texte": "Regarde $u_n = n^2$ : 0, 1, 4, 9, 16. Les termes dépassent 100 à partir du rang 11, ils dépassent 10 000 à partir du rang 101. Quel que soit le nombre choisi, les termes finissent par le dépasser et restent au-dessus."
+    },
+    {
+     "t": "definition",
+     "texte": "$(u_n)$ tend vers $+\\infty$ si, pour tout réel $A$, il existe un rang $N$ tel que $u_n > A$ pour tout $n \\ge N$. Elle tend vers $-\\infty$ si, pour tout réel $A$, on a $u_n < A$ à partir d’un certain rang. On note $\\lim u_n = +\\infty$ ou $\\lim u_n = -\\infty$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour $u_n = 3n + 2$, trouve un rang à partir duquel $u_n > 1\\,000$.",
+     "corrige": [
+      "On résout $3n + 2 > 1\\,000$, soit $n > \\dfrac{998}{3}$.",
+      "$\\dfrac{998}{3} \\approx 332{,}7$, donc il suffit de prendre $n \\ge 333$.",
+      "On peut refaire ce calcul avec n’importe quel $A$ : la suite tend vers $+\\infty$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Suite",
+      "Limite"
+     ],
+     "lignes": [
+      [
+       "$n$, $n^2$, $n^3$",
+       "$+\\infty$"
+      ],
+      [
+       "$\\sqrt{n}$",
+       "$+\\infty$"
+      ],
+      [
+       "$-n$, $-n^2$",
+       "$-\\infty$"
+      ],
+      [
+       "$q^n$ avec $q > 1$",
+       "$+\\infty$"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Théorème de comparaison : si $u_n \\ge v_n$ à partir d’un certain rang et si $\\lim v_n = +\\infty$, alors $\\lim u_n = +\\infty$."
+    },
+    {
+     "t": "p",
+     "texte": "La raison est simple. Pour un nombre $A$ choisi, les $v_n$ finissent par dépasser $A$. Comme les $u_n$ sont au-dessus des $v_n$, ils dépassent aussi $A$. Avec $\\lim v_n = -\\infty$ et $u_n \\le v_n$, on obtient de même $\\lim u_n = -\\infty$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $w_n = n + (-1)^n$.",
+     "corrige": [
+      "Comme $(-1)^n$ vaut 1 ou $-1$, on a $w_n \\ge n - 1$.",
+      "Or $\\lim (n - 1) = +\\infty$.",
+      "Donc $\\lim w_n = +\\infty$. Pourtant la suite n’est pas croissante : $w_2 = 3$ et $w_3 = 2$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les formes qu’on ne peut pas lire directement"
+    },
+    {
+     "t": "p",
+     "texte": "La somme de deux suites qui tendent vers $+\\infty$ tend vers $+\\infty$. En revanche, la différence de deux telles suites ne se devine pas : c’est une forme indéterminée, notée $\\infty - \\infty$. Il faut alors mettre en facteur le terme le plus fort."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $u_n = n^2 - 10n$.",
+     "corrige": [
+      "On écrit $u_n = n^2\\left(1 - \\dfrac{10}{n}\\right)$ pour $n \\ge 1$.",
+      "Le premier facteur tend vers $+\\infty$, le second vers 1.",
+      "Par produit, $\\lim u_n = +\\infty$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une suite croissante ne tend pas forcément vers $+\\infty$. La suite $\\dfrac{n}{n+1}$ est croissante et reste sous 1."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Compare $u_n = 3n + 1$ et $v_n = 2n + 7$.",
+     "corrige": [
+      "$u_n - v_n = n - 6$.",
+      "Pour $n \\le 5$, $u_n$ est plus petit que $v_n$. Au rang 6, ils sont égaux, avec la valeur 19. Pour $n \\ge 7$, $u_n$ est plus grand."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre que $u_n = n^2 - n$ tend vers $+\\infty$ de deux façons : par comparaison, puis en factorisant.",
+     "corrige": [
+      "Pour $n \\ge 2$, $u_n = n(n-1) \\ge n$. Comme $\\lim n = +\\infty$, on a $\\lim u_n = +\\infty$.",
+      "Autre façon : $u_n = n^2\\left(1 - \\dfrac{1}{n}\\right)$. Le produit de $n^2$ par un nombre qui tend vers 1 tend vers $+\\infty$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-suites-3",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Leçon 3 : suites convergentes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "On pose un verre d’eau chaude sur une table. Minute après minute, sa température baisse et se rapproche de celle de la pièce, sans descendre plus bas. La suite des températures relevées s’approche d’un nombre fixe. C’est l’idée d’une suite convergente."
+    },
+    {
+     "t": "titre",
+     "texte": "Suite convergente"
+    },
+    {
+     "t": "definition",
+     "texte": "$(u_n)$ converge vers le réel $\\ell$ si, pour tout nombre $\\varepsilon > 0$, aussi petit soit-il, il existe un rang à partir duquel $|u_n - \\ell| < \\varepsilon$. On note $\\lim u_n = \\ell$. Une suite qui ne converge pas est dite divergente."
+    },
+    {
+     "t": "p",
+     "texte": "La lettre $\\varepsilon$ se lit « epsilon ». Elle représente la marge d’erreur que tu acceptes. L’écart $|u_n - \\ell|$ finit par être plus petit que cette marge, quelle qu’elle soit. Quand la limite existe, elle est unique."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour $u_n = 2 + \\dfrac{1}{n}$, à partir de quel rang a-t-on $|u_n - 2| < 0{,}001$ ?",
+     "corrige": [
+      "$|u_n - 2| = \\dfrac{1}{n}$.",
+      "On veut $\\dfrac{1}{n} < 0{,}001$, soit $n > 1\\,000$.",
+      "C’est vrai à partir du rang 1 001. La suite converge vers 2."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Suite",
+      "Comportement"
+     ],
+     "lignes": [
+      [
+       "$\\dfrac{1}{n}$, $\\dfrac{1}{n^2}$, $\\dfrac{1}{\\sqrt{n}}$",
+       "Tend vers 0"
+      ],
+      [
+       "$q^n$ avec $-1 < q < 1$",
+       "Tend vers 0"
+      ],
+      [
+       "$n^2$",
+       "Diverge vers l’infini"
+      ],
+      [
+       "$(-1)^n$",
+       "N’a pas de limite"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Une suite divergente n’est pas forcément une suite qui tend vers l’infini. La suite $(-1)^n$ saute entre 1 et $-1$ sans se fixer."
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer une limite"
+    },
+    {
+     "t": "p",
+     "texte": "Si $\\lim u_n = a$ et $\\lim v_n = b$, alors la somme tend vers $a + b$, le produit vers $ab$, et le quotient vers $\\dfrac{a}{b}$ quand $b$ n’est pas nul."
+    },
+    {
+     "t": "methode",
+     "titre": "Limite d’un quotient de polynômes en n",
+     "etapes": [
+      "Mets en facteur la plus grande puissance de $n$ au numérateur, puis au dénominateur.",
+      "Simplifie les puissances.",
+      "Utilise $\\lim \\dfrac{1}{n} = 0$ pour les termes restants."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $u_n = \\dfrac{4n + 1}{2n + 3}$.",
+     "corrige": [
+      "$u_n = \\dfrac{n\\left(4 + \\frac{1}{n}\\right)}{n\\left(2 + \\frac{3}{n}\\right)} = \\dfrac{4 + \\frac{1}{n}}{2 + \\frac{3}{n}}$.",
+      "Le numérateur tend vers 4 et le dénominateur vers 2.",
+      "Donc $\\lim u_n = 2$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $v_n = \\dfrac{n + 2}{n^2 + 1}$.",
+     "corrige": [
+      "$v_n = \\dfrac{\\frac{1}{n} + \\frac{2}{n^2}}{1 + \\frac{1}{n^2}}$, en divisant haut et bas par $n^2$.",
+      "Le numérateur tend vers 0, le dénominateur vers 1.",
+      "Donc $\\lim v_n = 0$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le théorème des gendarmes"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $v_n \\le u_n \\le w_n$ à partir d’un certain rang et si $(v_n)$ et $(w_n)$ convergent vers le même réel $\\ell$, alors $(u_n)$ converge vers $\\ell$."
+    },
+    {
+     "t": "p",
+     "texte": "Les deux suites extérieures sont comme deux personnes qui marchent de chaque côté d’une troisième et se rejoignent à la même porte : celle du milieu n’a pas d’autre choix que d’y arriver."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $u_n = \\dfrac{(-1)^n}{n}$ pour $n \\ge 1$.",
+     "corrige": [
+      "On a $-\\dfrac{1}{n} \\le u_n \\le \\dfrac{1}{n}$.",
+      "Les deux suites qui encadrent tendent vers 0.",
+      "D’après le théorème des gendarmes, $\\lim u_n = 0$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Convergence des suites monotones"
+    },
+    {
+     "t": "retenir",
+     "texte": "Toute suite croissante et majorée converge. Toute suite décroissante et minorée converge. On admet ce résultat."
+    },
+    {
+     "t": "attention",
+     "texte": "Ce théorème prouve que la limite existe, mais ne donne pas sa valeur. Une suite croissante majorée par 10 n’a pas forcément pour limite 10."
+    },
+    {
+     "t": "p",
+     "texte": "Pour une suite $u_{n+1} = f(u_n)$ qui converge vers $\\ell$, avec $f$ continue en $\\ell$, on a $f(\\ell) = \\ell$. On résout donc $f(x) = x$, puis on garde la solution compatible avec les termes de la suite."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $u_0 = 0$ et $u_{n+1} = \\dfrac{1}{2}u_n + 1$. On admet que la suite converge. Trouve sa limite.",
+     "corrige": [
+      "La fonction $x \\mapsto \\dfrac{1}{2}x + 1$ est continue.",
+      "La limite vérifie $\\ell = \\dfrac{1}{2}\\ell + 1$, donc $\\ell = 2$.",
+      "Les premiers termes 0, 1, 1,5 puis 1,75 se rapprochent bien de 2."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la limite de $u_n = \\dfrac{5n - 2}{n + 4}$.",
+     "corrige": [
+      "$u_n = \\dfrac{5 - \\frac{2}{n}}{1 + \\frac{4}{n}}$ pour $n \\ge 1$.",
+      "Donc $\\lim u_n = 5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $u_n = 3 - \\dfrac{2}{n+1}$. Montre qu’elle est croissante et majorée, puis donne sa limite.",
+     "corrige": [
+      "$u_{n+1} - u_n = \\dfrac{2}{n+1} - \\dfrac{2}{n+2} = \\dfrac{2}{(n+1)(n+2)}$, positif. La suite est croissante.",
+      "On retire un nombre positif à 3, donc $u_n < 3$. Elle est majorée, donc elle converge.",
+      "Comme $\\dfrac{2}{n+1}$ tend vers 0, $\\lim u_n = 3$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-suites-4",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Leçon 4 : approcher un zéro avec des suites",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un maçon veut découper un carré de 2 mètres carrés. Le côté doit mesurer $\\sqrt{2}$ mètre. Mais aucune règle ne porte la marque $\\sqrt{2}$ : il faut une valeur approchée. Beaucoup d’équations ne se résolvent pas par une formule. Les suites permettent alors d’approcher la solution aussi près qu’on veut."
+    },
+    {
+     "t": "titre",
+     "texte": "Zéro d’une fonction"
+    },
+    {
+     "t": "definition",
+     "texte": "Un zéro de la fonction $f$ est un nombre $\\alpha$ tel que $f(\\alpha) = 0$. Approcher $\\alpha$ à $10^{-2}$ près, c’est donner une valeur dont l’écart avec $\\alpha$ est au plus $0{,}01$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $f$ est continue sur $[a ; b]$ et si $f(a)$ et $f(b)$ sont de signes contraires, alors $f$ a au moins un zéro dans $[a ; b]$. Si de plus $f$ est strictement monotone, ce zéro est unique."
+    },
+    {
+     "t": "p",
+     "texte": "Une fonction continue est une fonction dont la courbe se trace sans lever le crayon. Si la courbe part sous l’axe des abscisses et arrive au-dessus, elle doit forcément le traverser."
+    },
+    {
+     "t": "titre",
+     "texte": "Le balayage"
+    },
+    {
+     "t": "methode",
+     "titre": "Encadrer un zéro par balayage",
+     "etapes": [
+      "Calcule $f$ pour des valeurs régulièrement espacées.",
+      "Repère les deux valeurs voisines entre lesquelles $f$ change de signe.",
+      "Recommence dans cet intervalle avec un pas dix fois plus petit."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Encadre à $0{,}1$ près le zéro positif de $f(x) = x^2 - 5$.",
+     "corrige": [
+      "$f(2) = -1$ et $f(3) = 4$, donc le zéro est entre 2 et 3.",
+      "Avec un pas de $0{,}1$ : $f(2{,}2) = -0{,}16$ et $f(2{,}3) = 0{,}29$.",
+      "Donc $2{,}2 < \\alpha < 2{,}3$. C’est un encadrement de $\\sqrt{5}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La dichotomie"
+    },
+    {
+     "t": "p",
+     "texte": "Dichotomie veut dire « couper en deux ». On part d’un intervalle qui contient le zéro, on calcule $f$ au milieu, et on garde la moitié où le signe change."
+    },
+    {
+     "t": "methode",
+     "titre": "Une étape de dichotomie",
+     "etapes": [
+      "Calcule le milieu $m = \\dfrac{a+b}{2}$ et le nombre $f(m)$.",
+      "Si $f(a)$ et $f(m)$ sont de signes contraires, le nouvel intervalle est $[a ; m]$.",
+      "Sinon, le nouvel intervalle est $[m ; b]$. Si $f(m) = 0$, tu as trouvé le zéro."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On obtient ainsi deux suites : la suite $(a_n)$ des bornes de gauche est croissante, la suite $(b_n)$ des bornes de droite est décroissante, et $b_n - a_n = \\dfrac{b_0 - a_0}{2^n}$. L’écart tend vers 0 et les deux suites convergent vers $\\alpha$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Approche le zéro de $f(x) = x^3 + x - 1$ sur $[0 ; 1]$ avec quatre étapes.",
+     "corrige": [
+      "$f$ est continue et strictement croissante, $f(0) = -1$ et $f(1) = 1$ : un seul zéro.",
+      "Étape 1 : $f(0{,}5) = -0{,}375$. On garde $[0{,}5 ; 1]$.",
+      "Étape 2 : $f(0{,}75) \\approx 0{,}17$. On garde $[0{,}5 ; 0{,}75]$.",
+      "Étape 3 : $f(0{,}625) \\approx -0{,}13$. On garde $[0{,}625 ; 0{,}75]$.",
+      "Étape 4 : $f(0{,}6875) \\approx 0{,}012$. On garde $[0{,}625 ; 0{,}6875]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une suite rapide : la méthode de Héron"
+    },
+    {
+     "t": "p",
+     "texte": "Pour approcher $\\sqrt{a}$, avec $a > 0$, on part d’un nombre positif $u_0$ et on pose :"
+    },
+    {
+     "t": "formule",
+     "texte": "u_{n+1} = \\dfrac{1}{2}\\left(u_n + \\dfrac{a}{u_n}\\right)"
+    },
+    {
+     "t": "p",
+     "texte": "L’idée : si $u_n$ est trop grand, alors $\\dfrac{a}{u_n}$ est trop petit, et leur moyenne est bien meilleure. Si la suite converge vers $\\ell > 0$, alors $\\ell = \\dfrac{1}{2}\\left(\\ell + \\dfrac{a}{\\ell}\\right)$, ce qui donne $\\ell^2 = a$. La limite est donc $\\sqrt{a}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec $a = 2$ et $u_0 = 2$, calcule $u_1$, $u_2$ et $u_3$.",
+     "corrige": [
+      "$u_1 = \\dfrac{1}{2}(2 + 1) = 1{,}5$.",
+      "$u_2 = \\dfrac{1}{2}\\left(\\dfrac{3}{2} + \\dfrac{4}{3}\\right) = \\dfrac{17}{12} \\approx 1{,}4167$.",
+      "$u_3 = \\dfrac{577}{408} \\approx 1{,}414216$.",
+      "Or $\\sqrt{2} \\approx 1{,}414214$. Trois étapes donnent déjà cinq décimales justes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’approximation par une suite récurrente"
+    },
+    {
+     "t": "p",
+     "texte": "Pour résoudre $f(x) = 0$, on peut écrire l’équation sous la forme $x = g(x)$, puis calculer $u_{n+1} = g(u_n)$. Si la suite converge et si $g$ est continue, sa limite est une solution. Toutes les écritures ne conviennent pas : certaines donnent une suite qui s’éloigne de la solution."
+    },
+    {
+     "t": "attention",
+     "texte": "Une valeur approchée n’est pas une valeur exacte. Écris toujours le signe environ égal et précise la précision obtenue."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Fais deux étapes de dichotomie pour $f(x) = x^2 - 3$ sur $[1 ; 2]$.",
+     "corrige": [
+      "$f(1) = -2$ et $f(2) = 1$.",
+      "$f(1{,}5) = -0{,}75$, on garde $[1{,}5 ; 2]$.",
+      "$f(1{,}75) = 0{,}0625$, on garde $[1{,}5 ; 1{,}75]$. C’est un encadrement de $\\sqrt{3}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Combien d’étapes de dichotomie faut-il, à partir de $[0 ; 1]$, pour que l’intervalle ait une longueur inférieure à $0{,}01$ ?",
+     "corrige": [
+      "Après $n$ étapes, la longueur est $\\dfrac{1}{2^n}$.",
+      "On veut $2^n > 100$.",
+      "$2^6 = 64$ ne suffit pas, $2^7 = 128$ convient. Il faut 7 étapes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-suites-5",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Exercices corrigés : les suites numériques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche chaque exercice seul avant de lire le corrigé. Commence par le niveau 1. Si tu bloques, lis la première ligne du corrigé, ferme le téléphone et reprends ton brouillon."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On pose $u_n = \\dfrac{2n-1}{n+2}$. Calcule $u_0$, $u_1$ et $u_8$.",
+     "corrige": [
+      "$u_0 = -\\dfrac{1}{2}$.",
+      "$u_1 = \\dfrac{1}{3}$.",
+      "$u_8 = \\dfrac{15}{10} = 1{,}5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On pose $u_0 = 4$ et $u_{n+1} = \\dfrac{u_n}{2} + 3$. Calcule les trois termes suivants. Que remarques-tu ?",
+     "corrige": [
+      "$u_1 = 5$, $u_2 = 5{,}5$ et $u_3 = 5{,}75$.",
+      "Les termes augmentent et se rapprochent de 6. C’est une conjecture, c’est-à-dire une idée à prouver."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Étudie la monotonie de $u_n = n^2 + n$.",
+     "corrige": [
+      "$u_{n+1} - u_n = (n+1)^2 + (n+1) - n^2 - n = 2n + 2$.",
+      "Ce nombre est strictement positif : la suite est strictement croissante."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Reprends $u_0 = 4$, $u_{n+1} = \\dfrac{u_n}{2} + 3$. Montre que $u_n < 6$, que la suite est croissante, puis trouve sa limite.",
+     "corrige": [
+      "Récurrence : $u_0 = 4 < 6$. Si $u_k < 6$, alors $u_{k+1} = \\dfrac{u_k}{2} + 3 < 3 + 3 = 6$.",
+      "$u_{n+1} - u_n = 3 - \\dfrac{u_n}{2} = \\dfrac{6 - u_n}{2}$, positif. La suite est croissante.",
+      "Croissante et majorée, elle converge vers $\\ell$ avec $\\ell = \\dfrac{\\ell}{2} + 3$, donc $\\ell = 6$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Compare $u_n = 2n^2$ et $v_n = 3n + 9$.",
+     "corrige": [
+      "$u_n - v_n = 2n^2 - 3n - 9 = (n - 3)(2n + 3)$.",
+      "Le facteur $2n + 3$ est positif.",
+      "Donc $u_n$ est plus petit avant le rang 3, égal au rang 3 (valeur 18), plus grand après."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule les limites de $a_n = \\dfrac{3n^2 + 2}{n^2 - n + 1}$ et de $b_n = 5n - n^2$.",
+     "corrige": [
+      "$a_n = \\dfrac{3 + \\frac{2}{n^2}}{1 - \\frac{1}{n} + \\frac{1}{n^2}}$, donc $\\lim a_n = 3$.",
+      "$b_n = n^2\\left(\\dfrac{5}{n} - 1\\right)$. Le second facteur tend vers $-1$, donc $\\lim b_n = -\\infty$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule la limite de $u_n = \\sqrt{n+4} - \\sqrt{n}$.",
+     "corrige": [
+      "C’est une forme $\\infty - \\infty$. On multiplie et divise par $\\sqrt{n+4} + \\sqrt{n}$, qu’on appelle l’expression conjuguée.",
+      "$u_n = \\dfrac{(n+4) - n}{\\sqrt{n+4} + \\sqrt{n}} = \\dfrac{4}{\\sqrt{n+4} + \\sqrt{n}}$.",
+      "Le dénominateur tend vers $+\\infty$, donc $\\lim u_n = 0$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On pose $u_0 = 2$ et $u_{n+1} = \\dfrac{3u_n + 2}{u_n + 2}$. a) Montre que $u_{n+1} = 3 - \\dfrac{4}{u_n + 2}$. b) Montre que $u_n \\ge 2$ pour tout $n$. c) La suite est-elle constante ?",
+     "corrige": [
+      "a) $3 - \\dfrac{4}{u_n+2} = \\dfrac{3u_n + 6 - 4}{u_n + 2} = \\dfrac{3u_n+2}{u_n+2}$.",
+      "b) $u_0 = 2$. Si $u_k \\ge 2$, alors $\\dfrac{4}{u_k+2} \\le 1$, donc $u_{k+1} \\ge 2$.",
+      "c) $u_1 = \\dfrac{8}{4} = 2$. Comme $f(2) = 2$, on a par récurrence $u_n = 2$ pour tout $n$ : la suite est constante."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On pose $u_0 = 5$ et $u_{n+1} = \\dfrac{3u_n + 2}{u_n + 2}$. a) Montre que $u_n \\ge 2$. b) Étudie la monotonie. c) Déduis que la suite converge et trouve sa limite.",
+     "corrige": [
+      "a) $u_0 = 5 \\ge 2$. Comme $u_{n+1} = 3 - \\dfrac{4}{u_n+2}$, si $u_k \\ge 2$ alors $u_{k+1} \\ge 3 - 1 = 2$.",
+      "b) $u_{n+1} - u_n = \\dfrac{3u_n + 2 - u_n^2 - 2u_n}{u_n + 2} = \\dfrac{-(u_n - 2)(u_n + 1)}{u_n + 2}$.",
+      "Comme $u_n \\ge 2$, cette différence est négative ou nulle : la suite est décroissante.",
+      "c) Décroissante et minorée par 2, elle converge vers $\\ell \\ge 2$. La fonction est continue, donc $\\ell = \\dfrac{3\\ell+2}{\\ell+2}$, soit $\\ell^2 - \\ell - 2 = 0$. Les solutions sont 2 et $-1$. Donc $\\ell = 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = x^3 - 2x - 5$. a) Montre que $f$ a un zéro entre 2 et 3. b) Encadre-le à $0{,}1$ près. c) On admet que $f$ est strictement croissante sur $[2 ; 3]$. Pourquoi le zéro est-il unique sur cet intervalle ?",
+     "corrige": [
+      "a) $f(2) = -1$ et $f(3) = 16$. La fonction est continue et change de signe.",
+      "b) $f(2{,}1) = 0{,}061$, qui est positif, alors que $f(2) = -1$. Donc $2 < \\alpha < 2{,}1$.",
+      "c) Une fonction strictement croissante ne prend la valeur 0 qu’une fois."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que tu dois savoir faire"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer les termes d’une suite explicite ou récurrente.",
+      "Je sais étudier la monotonie par différence, quotient ou fonction.",
+      "Je sais comparer deux suites et préciser à partir de quel rang.",
+      "Je sais reconnaître une suite qui tend vers l’infini et utiliser la comparaison.",
+      "Je sais calculer une limite et utiliser le théorème des gendarmes.",
+      "Je sais approcher un zéro par balayage, dichotomie ou suite récurrente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-denombrement-1",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Leçon 1 : arbres et principes de comptage",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au marché de Ségou, Fanta veut s’habiller avec un pagne et un foulard. Elle a 3 pagnes et 4 foulards. Combien de tenues différentes peut-elle faire ? Compter à la main est facile ici, mais devient vite impossible quand les choix se multiplient. Le dénombrement, c’est l’art de compter sans énumérer un par un. Données fictives."
+    },
+    {
+     "t": "titre",
+     "texte": "Ensemble et cardinal"
+    },
+    {
+     "t": "definition",
+     "texte": "Un ensemble fini est un ensemble dont on peut compter les éléments. Le nombre de ses éléments s’appelle son cardinal. On le note $\\text{Card}(E)$."
+    },
+    {
+     "t": "p",
+     "texte": "Par exemple, si $E = \\{a ; b ; c\\}$, alors $\\text{Card}(E) = 3$. L’ensemble sans élément, noté $\\varnothing$, a pour cardinal 0."
+    },
+    {
+     "t": "titre",
+     "texte": "Le principe additif"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $A$ et $B$ n’ont aucun élément commun, alors $\\text{Card}(A \\cup B) = \\text{Card}(A) + \\text{Card}(B)$. En général, on retire les éléments comptés deux fois :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Card}(A \\cup B) = \\text{Card}(A) + \\text{Card}(B) - \\text{Card}(A \\cap B)"
+    },
+    {
+     "t": "p",
+     "texte": "Le symbole $\\cup$ se lit « union » : les éléments qui sont dans $A$ ou dans $B$. Le symbole $\\cap$ se lit « intersection » : les éléments qui sont à la fois dans les deux."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans une classe, 25 élèves aiment le football, 18 aiment le basket et 7 aiment les deux. Combien aiment au moins un des deux sports ? Données fictives.",
+     "corrige": [
+      "Les 7 élèves qui aiment les deux sont comptés deux fois dans $25 + 18$.",
+      "Résultat : $25 + 18 - 7 = 36$ élèves."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le principe multiplicatif"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si une expérience se fait en plusieurs étapes, avec $n_1$ choix à la première, puis $n_2$ choix à la deuxième, et ainsi de suite, le nombre total de résultats est $n_1 \\times n_2 \\times \\dots$"
+    },
+    {
+     "t": "p",
+     "texte": "Le nombre de choix à une étape ne doit pas dépendre de ce qui a été choisi avant. Les choix eux-mêmes peuvent changer, mais pas leur nombre. On dit « et puis » : un pagne, et puis un foulard."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Fanta a 3 pagnes et 4 foulards. Combien de tenues ?",
+     "corrige": [
+      "Étape 1 : choisir un pagne, 3 choix.",
+      "Étape 2 : choisir un foulard, 4 choix.",
+      "Total : $3 \\times 4 = 12$ tenues."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’arbre"
+    },
+    {
+     "t": "p",
+     "texte": "Un arbre est un schéma où chaque branche représente un choix. On part d’un point, on dessine une branche par choix de la première étape, puis de chaque bout, les branches de la deuxième étape. Le nombre de chemins complets est le nombre de résultats."
+    },
+    {
+     "t": "p",
+     "texte": "Pour une pièce lancée deux fois, avec P pour pile et F pour face, le premier lancer a deux branches, et chacune se divise en deux. Les quatre chemins sont donnés dans le tableau."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "1er lancer",
+      "2e lancer",
+      "Résultat"
+     ],
+     "lignes": [
+      [
+       "P",
+       "P",
+       "PP"
+      ],
+      [
+       "P",
+       "F",
+       "PF"
+      ],
+      [
+       "F",
+       "P",
+       "FP"
+      ],
+      [
+       "F",
+       "F",
+       "FF"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Combien de nombres à deux chiffres différents peut-on écrire avec 1, 2 et 3 ? Liste-les avec un arbre.",
+     "corrige": [
+      "Chiffre des dizaines : 3 choix.",
+      "Chiffre des unités : il reste 2 choix.",
+      "On obtient $3 \\times 2 = 6$ nombres : 12, 13, 21, 23, 31, 32."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Choisir la bonne méthode",
+     "etapes": [
+      "Peu de cas : fais la liste ou un arbre.",
+      "Des étapes successives : multiplie.",
+      "Des cas séparés qui ne se recouvrent pas : additionne.",
+      "Des cas qui se recouvrent : retire les doublons."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas « ou » et « et puis ». Choisir une chemise ou un boubou (parmi 3 chemises et 2 boubous) donne $3 + 2 = 5$ choix. Choisir une chemise et puis un pantalon donne une multiplication."
+    },
+    {
+     "t": "titre",
+     "texte": "Un problème entièrement résolu"
+    },
+    {
+     "t": "p",
+     "texte": "Les plaques d’un parc de motos d’une entreprise fictive portent une lettre suivie de deux chiffres. La lettre est A, B ou C. Le premier chiffre ne peut pas être 0. Données fictives."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Combien de plaques différentes peut-on fabriquer ? Combien finissent par 5 ?",
+     "corrige": [
+      "Étape 1 : la lettre, 3 choix.",
+      "Étape 2 : le premier chiffre, de 1 à 9, soit 9 choix.",
+      "Étape 3 : le second chiffre, de 0 à 9, soit 10 choix.",
+      "Total : $3 \\times 9 \\times 10 = 270$ plaques.",
+      "Si la plaque finit par 5, la dernière étape n’a qu’un choix : $3 \\times 9 \\times 1 = 27$ plaques."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Remarque la méthode : quand une condition porte sur une position, occupe-toi d’abord de cette position et compte ses choix. Les autres suivent. Si tu commences par les positions libres, tu risques de ne plus savoir combien de choix il reste."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec les chiffres 1, 2, 3, 4 et sans répétition, combien de nombres de trois chiffres sont pairs ?",
+     "corrige": [
+      "Le chiffre des unités doit être 2 ou 4 : 2 choix.",
+      "Les dizaines : 3 chiffres restants.",
+      "Les centaines : 2 chiffres restants.",
+      "Total : $2 \\times 3 \\times 2 = 12$ nombres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un menu propose 3 entrées, 4 plats et 2 desserts. Combien de menus complets sont possibles ?",
+     "corrige": [
+      "On choisit une entrée, puis un plat, puis un dessert.",
+      "$3 \\times 4 \\times 2 = 24$ menus."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Combien de codes de 3 chiffres existe-t-il, de 000 à 999, dont les trois chiffres sont différents ?",
+     "corrige": [
+      "Premier chiffre : 10 choix.",
+      "Deuxième : 9 choix, il faut un chiffre différent.",
+      "Troisième : 8 choix.",
+      "Total : $10 \\times 9 \\times 8 = 720$ codes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-denombrement-2",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Leçon 2 : arrangements et permutations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cinq élèves se présentent pour trois postes dans le club de lecture : président, secrétaire, trésorier. Choisir Ali puis Mariam n’est pas la même chose que choisir Mariam puis Ali : les postes sont différents. Ici, l’ordre compte."
+    },
+    {
+     "t": "titre",
+     "texte": "La factorielle"
+    },
+    {
+     "t": "definition",
+     "texte": "Pour un entier $n \\ge 1$, la factorielle de $n$ est le produit $n! = n \\times (n-1) \\times \\dots \\times 2 \\times 1$. Par convention, $0! = 1$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "n",
+      "n!"
+     ],
+     "lignes": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1"
+      ],
+      [
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "6"
+      ],
+      [
+       "4",
+       "24"
+      ],
+      [
+       "5",
+       "120"
+      ],
+      [
+       "6",
+       "720"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une relation utile : $(n+1)! = (n+1) \\times n!$. Ainsi, $\\dfrac{8!}{6!} = 8 \\times 7 = 56$ sans calculer 8! ni 6!."
+    },
+    {
+     "t": "titre",
+     "texte": "Les arrangements"
+    },
+    {
+     "t": "definition",
+     "texte": "On a $n$ objets distincts et on en choisit $p$, l’un après l’autre, sans remise, l’ordre comptant. Chaque résultat est un arrangement de $p$ objets parmi $n$. Leur nombre se note $A_n^p$."
+    },
+    {
+     "t": "p",
+     "texte": "Le premier objet se choisit de $n$ façons, le deuxième de $n-1$ façons, et ainsi de suite jusqu’au $p$-ième, qui se choisit de $n - p + 1$ façons. Par le principe multiplicatif :"
+    },
+    {
+     "t": "formule",
+     "texte": "A_n^p = n(n-1)\\dots(n-p+1) = \\dfrac{n!}{(n-p)!}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Cinq candidats pour les trois postes. Combien de bureaux possibles ?",
+     "corrige": [
+      "L’ordre compte et personne ne prend deux postes : c’est un arrangement.",
+      "$A_5^3 = 5 \\times 4 \\times 3 = 60$ bureaux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les permutations"
+    },
+    {
+     "t": "definition",
+     "texte": "Une permutation de $n$ objets distincts est un rangement de tous ces objets. C’est un arrangement avec $p = n$."
+    },
+    {
+     "t": "formule",
+     "texte": "P_n = A_n^n = n!"
+    },
+    {
+     "t": "exemple",
+     "enonce": "De combien de façons peut-on ranger 4 livres différents sur une étagère ?",
+     "corrige": [
+      "On range les 4 livres : c’est une permutation.",
+      "$4! = 24$ rangements."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Combien de mots, avec ou sans sens, peut-on former avec les 4 lettres du mot LAIT ?",
+     "corrige": [
+      "Les 4 lettres sont différentes.",
+      "$4! = 24$ mots."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lettres répétées"
+    },
+    {
+     "t": "p",
+     "texte": "Si des objets sont identiques, les échanger ne change rien. On divise par le nombre de façons de permuter les objets identiques entre eux. Pour le mot BABA, avec deux B et deux A :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{4!}{2! \\times 2!} = 6"
+    },
+    {
+     "t": "p",
+     "texte": "Les six mots sont AABB, ABAB, ABBA, BAAB, BABA et BBAA."
+    },
+    {
+     "t": "titre",
+     "texte": "Tirages avec remise"
+    },
+    {
+     "t": "retenir",
+     "texte": "Avec remise, on remet l’objet après l’avoir tiré. L’ordre compte et on peut tirer plusieurs fois le même. Le nombre de résultats pour $p$ tirages parmi $n$ objets est $n^p$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un code de 4 chiffres utilise les chiffres de 0 à 9, répétitions permises. Combien de codes ?",
+     "corrige": [
+      "Chaque chiffre a 10 choix.",
+      "$10^4 = 10\\,000$ codes."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Demande toujours deux choses : l’ordre compte-t-il, et peut-on reprendre le même objet ? La réponse change la formule."
+    },
+    {
+     "t": "titre",
+     "texte": "Placer une condition"
+    },
+    {
+     "t": "p",
+     "texte": "Beaucoup d’exercices imposent une règle : une personne à une place précise, deux objets qui ne doivent pas se toucher. Traite d’abord la contrainte, puis range librement le reste. Quand la contrainte est difficile à compter directement, compte tous les cas, puis retire ceux qui sont interdits."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Six élèves s’assoient sur un banc de 6 places. Combien de façons si Sira doit être à une extrémité ?",
+     "corrige": [
+      "Sira choisit une extrémité : 2 choix.",
+      "Les 5 autres se rangent sur les 5 places restantes : $5! = 120$.",
+      "Total : $2 \\times 120 = 240$ façons."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Six élèves s’assoient sur un banc. Combien de façons si Ali et Baba ne doivent pas être voisins ?",
+     "corrige": [
+      "Sans règle : $6! = 720$ façons.",
+      "Voisins : on les colle en un bloc. Il y a $5! = 120$ ordres, et 2 ordres dans le bloc, soit 240.",
+      "Non voisins : $720 - 240 = 480$ façons."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Compter un rangement",
+     "etapes": [
+      "Note ce qu’on choisit et parmi combien d’objets.",
+      "Demande si on peut reprendre le même objet.",
+      "Traite d’abord les places qui ont une condition.",
+      "Multiplie les nombres de choix, ou utilise $n^p$, $A_n^p$ ou $n!$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Huit coureurs participent à une course sans ex aequo. Combien de podiums (1er, 2e, 3e) sont possibles ?",
+     "corrige": [
+      "L’ordre compte, sans répétition.",
+      "$A_8^3 = 8 \\times 7 \\times 6 = 336$ podiums."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "De combien de façons peut-on placer 3 filles et 2 garçons en file si les 3 filles doivent rester côte à côte ?",
+     "corrige": [
+      "On colle les 3 filles en un seul bloc. Il y a alors 3 objets : le bloc et les 2 garçons, soit $3! = 6$ ordres.",
+      "Dans le bloc, les filles se rangent de $3! = 6$ façons.",
+      "Total : $6 \\times 6 = 36$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-denombrement-3",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Leçon 3 : combinaisons et triangle de Pascal",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le professeur choisit 2 élèves parmi 5 pour nettoyer la salle. Désigner Moussa et Kadi ou Kadi et Moussa revient au même : ils font le même travail. Ici, l’ordre ne compte pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Les combinaisons"
+    },
+    {
+     "t": "definition",
+     "texte": "Une combinaison de $p$ objets parmi $n$ est un choix de $p$ objets sans tenir compte de l’ordre. Leur nombre se note $C_n^p$, ou $\\dbinom{n}{p}$."
+    },
+    {
+     "t": "p",
+     "texte": "Comment le calculer ? Chaque combinaison de $p$ objets donne $p!$ arrangements différents, car on peut ordonner ces objets de $p!$ façons. Donc $A_n^p = C_n^p \\times p!$. On en déduit :"
+    },
+    {
+     "t": "formule",
+     "texte": "C_n^p = \\dfrac{A_n^p}{p!} = \\dfrac{n!}{p!\\,(n-p)!}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Combien de binômes peut-on former avec 5 élèves ?",
+     "corrige": [
+      "L’ordre ne compte pas.",
+      "$C_5^2 = \\dfrac{5 \\times 4}{2} = 10$ binômes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On forme une équipe de 3 filles et 2 garçons parmi 6 filles et 5 garçons. Combien d’équipes ?",
+     "corrige": [
+      "Choix des filles : $C_6^3 = 20$.",
+      "Choix des garçons : $C_5^2 = 10$.",
+      "On choisit les filles et puis les garçons : $20 \\times 10 = 200$ équipes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les propriétés"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Propriété",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "$C_n^0 = C_n^n = 1$",
+       "Rien, ou tout"
+      ],
+      [
+       "$C_n^1 = n$",
+       "Un seul objet"
+      ],
+      [
+       "$C_n^p = C_n^{n-p}$",
+       "Prendre ou laisser"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La troisième propriété s’explique sans calcul : choisir les $p$ objets qu’on prend revient à choisir les $n-p$ objets qu’on laisse."
+    },
+    {
+     "t": "titre",
+     "texte": "La formule de Pascal"
+    },
+    {
+     "t": "formule",
+     "texte": "C_n^p = C_{n-1}^{p-1} + C_{n-1}^{p}"
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi ? Parmi les $n$ objets, on en marque un. Les choix de $p$ objets qui le contiennent sont au nombre de $C_{n-1}^{p-1}$ : il reste $p-1$ objets à choisir parmi les $n-1$ autres. Les choix qui ne le contiennent pas sont au nombre de $C_{n-1}^{p}$. On additionne les deux cas, pour $1 \\le p \\le n-1$."
+    },
+    {
+     "t": "titre",
+     "texte": "Le triangle de Pascal"
+    },
+    {
+     "t": "p",
+     "texte": "On écrit les $C_n^p$ ligne par ligne. Chaque ligne commence et finit par 1. Les autres nombres s’obtiennent en additionnant les deux nombres voisins de la ligne précédente."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ligne n",
+      "Nombres"
+     ],
+     "lignes": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1  1"
+      ],
+      [
+       "2",
+       "1  2  1"
+      ],
+      [
+       "3",
+       "1  3  3  1"
+      ],
+      [
+       "4",
+       "1  4  6  4  1"
+      ],
+      [
+       "5",
+       "1  5  10  10  5  1"
+      ],
+      [
+       "6",
+       "1  6  15  20  15  6  1"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Lis $C_6^2$ dans le triangle et vérifie avec la formule de Pascal.",
+     "corrige": [
+      "Ligne 6, position 2 (on commence à 0) : 15.",
+      "$C_5^1 + C_5^2 = 5 + 10 = 15$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le binôme de Newton"
+    },
+    {
+     "t": "p",
+     "texte": "Les nombres de la ligne $n$ sont les coefficients du développement de $(a+b)^n$. On choisit, dans chaque parenthèse, $a$ ou $b$ ; le terme en $a^{n-p}b^p$ apparaît autant de fois qu’il y a de façons de choisir les $p$ parenthèses qui donnent $b$."
+    },
+    {
+     "t": "formule",
+     "texte": "(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Développe $(x+2)^4$.",
+     "corrige": [
+      "Ligne 4 : 1, 4, 6, 4, 1.",
+      "$x^4 + 4x^3 \\times 2 + 6x^2 \\times 4 + 4x \\times 8 + 16$.",
+      "Résultat : $x^4 + 8x^3 + 24x^2 + 32x + 16$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec $a = b = 1$, on obtient que la somme d’une ligne vaut $2^n$. C’est aussi le nombre de sous-ensembles d’un ensemble à $n$ éléments."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Situation",
+      "Ordre",
+      "Formule"
+     ],
+     "lignes": [
+      [
+       "Avec remise",
+       "Oui",
+       "$n^p$"
+      ],
+      [
+       "Sans remise",
+       "Oui",
+       "$A_n^p$"
+      ],
+      [
+       "Sans remise",
+       "Non",
+       "$C_n^p$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Au moins, au plus"
+    },
+    {
+     "t": "p",
+     "texte": "Les mots « au moins » et « au plus » cachent plusieurs cas. Au moins 2 sur 3 veut dire : exactement 2 ou exactement 3. On compte chaque cas avec des combinaisons, puis on additionne. Il est parfois plus court de compter le contraire."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Parmi 5 filles et 4 garçons, on choisit 3 personnes. Combien de groupes contiennent au moins 2 filles ?",
+     "corrige": [
+      "Exactement 2 filles et 1 garçon : $C_5^2 \\times C_4^1 = 10 \\times 4 = 40$.",
+      "Exactement 3 filles : $C_5^3 = 10$.",
+      "Total : $40 + 10 = 50$ groupes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Parmi les mêmes 9 personnes, combien de groupes de 3 contiennent au moins un garçon ?",
+     "corrige": [
+      "Tous les groupes : $C_9^3 = 84$.",
+      "Groupes sans garçon : $C_5^3 = 10$.",
+      "Au moins un garçon : $84 - 10 = 74$ groupes."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Pour « au moins un garçon », ne choisis pas d’abord un garçon puis 2 personnes au hasard. Tu compterais plusieurs fois les groupes qui ont deux ou trois garçons."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un problème de choix sans ordre",
+     "etapes": [
+      "Vérifie que changer l’ordre ne change pas le résultat.",
+      "Sépare les groupes d’où l’on tire : filles et garçons, rouges et vertes.",
+      "Compte chaque choix avec une combinaison.",
+      "Multiplie dans un même cas, additionne les cas différents."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $C_7^3$ et $C_{10}^8$.",
+     "corrige": [
+      "$C_7^3 = \\dfrac{7 \\times 6 \\times 5}{6} = 35$.",
+      "$C_{10}^8 = C_{10}^2 = \\dfrac{10 \\times 9}{2} = 45$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une urne contient 4 boules rouges et 5 boules vertes. On tire 3 boules en même temps. Combien de tirages contiennent exactement 2 rouges ?",
+     "corrige": [
+      "Choisir 2 rouges parmi 4 : $C_4^2 = 6$.",
+      "Choisir 1 verte parmi 5 : $C_5^1 = 5$.",
+      "Total : $6 \\times 5 = 30$ tirages."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-denombrement-4",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Leçon 4 : premières probabilités",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu lances un dé à six faces. Est-ce plus facile d’obtenir un nombre pair ou un nombre inférieur à 3 ? La probabilité mesure la chance qu’un événement se produise, par un nombre entre 0 et 1."
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Une expérience aléatoire est une expérience dont on ne peut pas prévoir le résultat. L’ensemble de tous les résultats possibles s’appelle l’univers, noté $\\Omega$ (lire « oméga »). Un événement est une partie de $\\Omega$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "Événement certain",
+       "C’est $\\Omega$"
+      ],
+      [
+       "Événement impossible",
+       "C’est $\\varnothing$"
+      ],
+      [
+       "Contraire $\\bar{A}$",
+       "Il se produit quand A ne se produit pas"
+      ],
+      [
+       "Incompatibles",
+       "Ils ne peuvent pas arriver ensemble"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’équiprobabilité"
+    },
+    {
+     "t": "definition",
+     "texte": "Il y a équiprobabilité quand tous les résultats ont la même chance. Les mots « dé équilibré », « boules indiscernables au toucher » ou « au hasard » l’indiquent."
+    },
+    {
+     "t": "formule",
+     "texte": "p(A) = \\dfrac{\\text{Card}(A)}{\\text{Card}(\\Omega)}"
+    },
+    {
+     "t": "p",
+     "texte": "On lit : nombre de cas favorables divisé par nombre de cas possibles. Une probabilité est toujours comprise entre 0 et 1."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On lance un dé équilibré. Calcule la probabilité d’obtenir un nombre pair, puis un nombre inférieur à 3.",
+     "corrige": [
+      "$\\Omega$ a 6 résultats.",
+      "Pairs : 2, 4, 6. La probabilité vaut $\\dfrac{3}{6} = \\dfrac{1}{2}$.",
+      "Inférieurs à 3 : 1 et 2. La probabilité vaut $\\dfrac{2}{6} = \\dfrac{1}{3}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les règles de calcul"
+    },
+    {
+     "t": "formule",
+     "texte": "p(\\bar{A}) = 1 - p(A)"
+    },
+    {
+     "t": "formule",
+     "texte": "p(A \\cup B) = p(A) + p(B) - p(A \\cap B)"
+    },
+    {
+     "t": "p",
+     "texte": "Ces deux règles viennent des cardinaux : on divise les formules de dénombrement par $\\text{Card}(\\Omega)$. Si $A$ et $B$ sont incompatibles, $p(A \\cap B) = 0$."
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer une probabilité",
+     "etapes": [
+      "Décris l’expérience et vérifie l’équiprobabilité.",
+      "Choisis le modèle : liste, $n^p$, arrangements ou combinaisons.",
+      "Compte $\\Omega$, puis compte $A$ avec le même modèle.",
+      "Pour « au moins un », passe par le contraire."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une urne contient 3 boules blanches et 7 noires. On tire 2 boules en même temps. Quelle est la probabilité d’avoir au moins une blanche ?",
+     "corrige": [
+      "Nombre de tirages : $C_{10}^2 = 45$.",
+      "Contraire : aucune blanche, soit 2 noires : $C_7^2 = 21$ tirages.",
+      "$p = 1 - \\dfrac{21}{45} = \\dfrac{24}{45} = \\dfrac{8}{15}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Compte le haut et le bas avec la même règle. Si tu comptes les tirages sans ordre en bas, ne les compte pas avec ordre en haut."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un tableau à deux entrées"
+    },
+    {
+     "t": "p",
+     "texte": "Quand on étudie deux caractères, un tableau aide à ne rien oublier. Voici la répartition de 50 membres d’une association selon le sexe et la présence à une réunion. Données fictives."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Présents",
+      "Absents"
+     ],
+     "lignes": [
+      [
+       "Femmes",
+       "18",
+       "7"
+      ],
+      [
+       "Hommes",
+       "12",
+       "13"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On choisit un membre au hasard. Calcule la probabilité que ce soit une femme, puis une femme présente, puis une femme ou une personne présente.",
+     "corrige": [
+      "Femmes : $18 + 7 = 25$, donc $p = \\dfrac{25}{50} = \\dfrac{1}{2}$.",
+      "Femmes présentes : 18, donc $p = \\dfrac{18}{50} = \\dfrac{9}{25}$.",
+      "Présents : $18 + 12 = 30$. Femme ou présent : $25 + 30 - 18 = 37$, donc $p = \\dfrac{37}{50}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On tire au hasard une carte parmi 20 cartes numérotées de 1 à 20. Quelle est la probabilité de tirer un multiple de 4 ?",
+     "corrige": [
+      "Multiples de 4 : 4, 8, 12, 16, 20, soit 5 cartes.",
+      "$p = \\dfrac{5}{20} = \\dfrac{1}{4}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On lance deux dés équilibrés. Quelle est la probabilité que la somme soit égale à 7 ?",
+     "corrige": [
+      "Il y a $6 \\times 6 = 36$ résultats.",
+      "Sommes 7 : (1;6), (2;5), (3;4), (4;3), (5;2), (6;1), soit 6 cas.",
+      "$p = \\dfrac{6}{36} = \\dfrac{1}{6}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-denombrement-5",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Exercices corrigés : dénombrement et probabilité",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Devant chaque exercice, pose-toi d’abord les deux questions : l’ordre compte-t-il, et peut-on répéter ? Écris ta réponse avant de calculer."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $5!$, $\\dfrac{10!}{8!}$ et $A_6^2$.",
+     "corrige": [
+      "$5! = 120$.",
+      "$\\dfrac{10!}{8!} = 10 \\times 9 = 90$.",
+      "$A_6^2 = 6 \\times 5 = 30$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une personne veut aller de Bamako à une ville par une autre ville. Il y a 3 routes pour la première partie et 2 pour la seconde. Combien de trajets ? Données fictives.",
+     "corrige": [
+      "Le trajet se fait en deux étapes.",
+      "$3 \\times 2 = 6$ trajets."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dix personnes se serrent la main, chacune une fois avec chacune des autres. Combien de poignées de main ?",
+     "corrige": [
+      "Une poignée est un choix de 2 personnes, sans ordre.",
+      "$C_{10}^2 = 45$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Combien de mots peut-on former avec les lettres du mot BANANE ?",
+     "corrige": [
+      "Il y a 6 lettres : B, A, A, E, N, N.",
+      "Les deux A et les deux N sont identiques.",
+      "$\\dfrac{6!}{2! \\times 2!} = \\dfrac{720}{4} = 180$ mots."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $C_n^2 = 28$, avec $n \\ge 2$.",
+     "corrige": [
+      "$\\dfrac{n(n-1)}{2} = 28$, donc $n^2 - n - 56 = 0$.",
+      "Les solutions sont 8 et $-7$. On garde $n = 8$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Développe $(2x - 1)^3$.",
+     "corrige": [
+      "On écrit $(a+b)^3$ avec $a = 2x$ et $b = -1$.",
+      "$(2x)^3 + 3(2x)^2(-1) + 3(2x)(-1)^2 + (-1)^3$.",
+      "Résultat : $8x^3 - 12x^2 + 6x - 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un sac contient 5 jetons numérotés de 1 à 5. On tire successivement, sans remise, deux jetons pour former un nombre à deux chiffres. Quelle est la probabilité que ce nombre soit pair ?",
+     "corrige": [
+      "Nombre de tirages : $A_5^2 = 20$.",
+      "Le nombre est pair si le second jeton est 2 ou 4 : 2 choix.",
+      "Le premier jeton est alors l’un des 4 autres. Cas favorables : $4 \\times 2 = 8$.",
+      "$p = \\dfrac{8}{20} = \\dfrac{2}{5}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On écrit au hasard les trois lettres du mot MIL, chacune une fois. Quelle est la probabilité que le mot commence par M ?",
+     "corrige": [
+      "Il y a $3! = 6$ mots possibles.",
+      "Si M est au début, les deux autres lettres se rangent de $2! = 2$ façons.",
+      "$p = \\dfrac{2}{6} = \\dfrac{1}{3}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une coopérative compte 7 femmes et 5 hommes. On choisit au hasard 4 personnes pour une délégation. a) Combien de délégations possibles ? b) Probabilité qu’il y ait exactement 2 femmes. c) Probabilité qu’il y ait au moins une femme.",
+     "corrige": [
+      "a) $C_{12}^4 = 495$ délégations.",
+      "b) $C_7^2 \\times C_5^2 = 21 \\times 10 = 210$. Donc $p = \\dfrac{210}{495} = \\dfrac{14}{33}$.",
+      "c) Contraire : aucune femme, soit 4 hommes : $C_5^4 = 5$. Donc $p = 1 - \\dfrac{5}{495} = \\dfrac{98}{99}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une urne contient 5 boules rouges et 3 bleues. On tire une boule, on la remet, puis on en tire une seconde. a) Probabilité de deux rouges. b) Probabilité de deux boules de couleurs différentes.",
+     "corrige": [
+      "Avec remise, il y a $8^2 = 64$ tirages ordonnés.",
+      "a) $5 \\times 5 = 25$ cas, donc $p = \\dfrac{25}{64}$.",
+      "b) Rouge puis bleue : $15$ cas. Bleue puis rouge : $15$ cas. Donc $p = \\dfrac{30}{64} = \\dfrac{15}{32}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dans une classe de 40 élèves, 22 étudient l’anglais renforcé, 15 l’arabe renforcé et 6 les deux. On choisit un élève au hasard. a) Probabilité qu’il suive au moins un des deux. b) Probabilité qu’il n’en suive aucun. Données fictives.",
+     "corrige": [
+      "a) Au moins un : $22 + 15 - 6 = 31$ élèves. Donc $p = \\dfrac{31}{40}$.",
+      "b) C’est le contraire : $p = 1 - \\dfrac{31}{40} = \\dfrac{9}{40}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Montre que $C_n^1 + C_n^2 = \\dfrac{n(n+1)}{2}$, puis vérifie pour $n = 6$.",
+     "corrige": [
+      "$C_n^1 + C_n^2 = n + \\dfrac{n(n-1)}{2}$.",
+      "On réduit : $\\dfrac{2n + n^2 - n}{2} = \\dfrac{n(n+1)}{2}$.",
+      "Pour $n = 6$ : $6 + 15 = 21$ et $\\dfrac{6 \\times 7}{2} = 21$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une classe élit un bureau de 3 postes différents parmi 8 candidats, dont Oumar. Tous les bureaux ont la même chance. a) Combien de bureaux sont possibles ? b) Quelle est la probabilité qu’Oumar soit élu à l’un des trois postes ? Données fictives.",
+     "corrige": [
+      "a) L’ordre compte : $A_8^3 = 336$ bureaux.",
+      "b) Bureaux sans Oumar : $A_7^3 = 7 \\times 6 \\times 5 = 210$.",
+      "Bureaux avec Oumar : $336 - 210 = 126$.",
+      "$p = \\dfrac{126}{336} = \\dfrac{3}{8}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que tu dois savoir faire"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais utiliser un arbre et les principes additif et multiplicatif.",
+      "Je sais distinguer arrangements, permutations et combinaisons.",
+      "Je sais calculer avec les factorielles et compter avec des lettres répétées.",
+      "Je sais construire le triangle de Pascal et développer un binôme.",
+      "Je sais calculer une probabilité en situation d’équiprobabilité.",
+      "Je sais utiliser le contraire et la formule de la réunion."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-fonctions-1",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Leçon 1 : les fonctions polynômes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un jardinier de Koulikoro veut fabriquer une boîte sans couvercle avec une plaque carrée, en coupant un petit carré de côté $x$ à chaque coin et en relevant les bords. Le volume de la boîte est donné par un polynôme en $x$. Pour quelle découpe le volume est-il le plus grand ? Il faut étudier la fonction. Données fictives."
+    },
+    {
+     "t": "titre",
+     "texte": "Étudier une fonction"
+    },
+    {
+     "t": "p",
+     "texte": "Étudier une fonction, c’est décrire ce qu’elle fait : où elle existe, où elle monte, où elle descend, comment elle se comporte très loin. On suit toujours le même plan."
+    },
+    {
+     "t": "methode",
+     "titre": "Plan d’étude d’une fonction",
+     "etapes": [
+      "Ensemble de définition : les valeurs de $x$ pour lesquelles $f(x)$ existe.",
+      "Parité ou périodicité, pour réduire l’étude.",
+      "Limites aux bornes et asymptotes.",
+      "Dérivée, signe de la dérivée, tableau de variation.",
+      "Points particuliers, puis courbe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les fonctions polynômes"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction polynôme est définie par $f(x) = a_nx^n + \\dots + a_1x + a_0$, où les $a_i$ sont des réels. Elle est définie, continue et dérivable sur $\\mathbb{R}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "En $+\\infty$ et en $-\\infty$, un polynôme a la même limite que son terme de plus haut degré."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi ? On met ce terme en facteur : $x^3 - 3x = x^3\\left(1 - \\dfrac{3}{x^2}\\right)$. La parenthèse tend vers 1, donc la limite est celle de $x^3$."
+    },
+    {
+     "t": "formule",
+     "texte": "(x^n)' = n\\,x^{n-1}"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si la dérivée est positive sur un intervalle, la fonction est croissante sur cet intervalle. Si elle est négative, la fonction est décroissante. Si la dérivée s’annule en changeant de signe, on a un maximum ou un minimum local."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = x^3 - 3x$.",
+     "corrige": [
+      "$f$ est définie sur $\\mathbb{R}$. Elle est impaire : $f(-x) = -f(x)$, donc la courbe est symétrique par rapport à l’origine.",
+      "$\\lim_{x \\to -\\infty} f(x) = -\\infty$ et $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
+      "$f'(x) = 3x^2 - 3 = 3(x-1)(x+1)$, positive hors de $[-1 ; 1]$, négative entre $-1$ et 1.",
+      "$f(-1) = 2$ est un maximum local et $f(1) = -2$ un minimum local."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "x",
+      "Signe de f’",
+      "Variation de f"
+     ],
+     "lignes": [
+      [
+       "avant $-1$",
+       "+",
+       "monte jusqu’à 2"
+      ],
+      [
+       "de $-1$ à 1",
+       "moins",
+       "descend à $-2$"
+      ],
+      [
+       "après 1",
+       "+",
+       "monte"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La courbe coupe l’axe des abscisses quand $x(x^2 - 3) = 0$, soit en $0$, $\\sqrt{3}$ et $-\\sqrt{3}$. Quelques points pour le tracé : $(2 ; 2)$ et $(-2 ; -2)$."
+    },
+    {
+     "t": "titre",
+     "texte": "La boîte du jardinier"
+    },
+    {
+     "t": "exemple",
+     "enonce": "La plaque mesure 12 cm de côté. Le volume de la boîte est $V(x) = x(12 - 2x)^2$ pour $x$ dans $[0 ; 6]$. Trouve le volume maximal.",
+     "corrige": [
+      "On développe : $V(x) = 4x^3 - 48x^2 + 144x$.",
+      "$V'(x) = 12x^2 - 96x + 144 = 12(x-2)(x-6)$.",
+      "Sur $[0 ; 2]$, $V'$ est positive. Sur $[2 ; 6]$, elle est négative.",
+      "Le maximum est en $x = 2$ : $V(2) = 2 \\times 8^2 = 128$ cm$^3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une dérivée qui s’annule ne donne pas toujours un extremum. Pour $f(x) = x^3$, $f'(0) = 0$, mais la fonction continue de monter."
+    },
+    {
+     "t": "titre",
+     "texte": "Le second degré, pour se rappeler"
+    },
+    {
+     "t": "p",
+     "texte": "Pour $f(x) = ax^2 + bx + c$ avec $a \\ne 0$, la courbe est une parabole. Sa dérivée $2ax + b$ s’annule en $x = -\\dfrac{b}{2a}$ : c’est l’abscisse du sommet. Si $a > 0$, le sommet est un minimum. Si $a < 0$, c’est un maximum."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un vendeur gagne $B(x) = -2x^2 + 40x - 50$ milliers de francs en vendant $x$ dizaines d’articles, pour $x$ entre 0 et 20. Quelle vente donne le plus grand bénéfice ? Données fictives.",
+     "corrige": [
+      "$B'(x) = -4x + 40$, nulle en $x = 10$.",
+      "$B'$ est positive avant 10 et négative après : maximum en 10.",
+      "$B(10) = -200 + 400 - 50 = 150$. Le bénéfice maximal est 150 000 F, pour 100 articles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La tangente, pour mieux tracer"
+    },
+    {
+     "t": "formule",
+     "texte": "y = f'(a)(x - a) + f(a)"
+    },
+    {
+     "t": "p",
+     "texte": "La tangente est la droite qui colle à la courbe au point d’abscisse a. Elle donne la direction de la courbe à cet endroit. Aux maximums et aux minimums, elle est horizontale."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à la courbe de $f(x) = x^3 - 3x$ au point d’abscisse 0.",
+     "corrige": [
+      "$f(0) = 0$ et $f'(0) = -3$.",
+      "La tangente est $y = -3x$.",
+      "À cet endroit, la courbe traverse sa tangente : c’est aussi son centre de symétrie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne les variations de $f(x) = x^2 - 4x + 1$.",
+     "corrige": [
+      "$f'(x) = 2x - 4$, nulle en 2.",
+      "$f$ décroît avant 2 et croît après.",
+      "Le minimum est $f(2) = -3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie les variations de $g(x) = -x^3 + 3x^2$.",
+     "corrige": [
+      "$g'(x) = -3x^2 + 6x = -3x(x - 2)$.",
+      "$g'$ est positive entre 0 et 2, négative ailleurs.",
+      "Minimum local $g(0) = 0$, maximum local $g(2) = 4$.",
+      "En $-\\infty$, $g$ tend vers $+\\infty$. En $+\\infty$, vers $-\\infty$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-fonctions-2",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Leçon 2 : les fonctions homographiques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une association loue une salle 30 000 F et partage la dépense entre les $x$ personnes présentes, en ajoutant 500 F de repas par personne. La part de chacun est $\\dfrac{30\\,000 + 500x}{x}$. Plus il y a de monde, plus la part baisse, sans jamais passer sous 500 F. Données fictives."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’une fonction homographique ?"
+    },
+    {
+     "t": "definition",
+     "texte": "C’est une fonction $f(x) = \\dfrac{ax + b}{cx + d}$, avec $c \\ne 0$ et $ad - bc \\ne 0$. Elle est définie pour tous les réels sauf $x = -\\dfrac{d}{c}$."
+    },
+    {
+     "t": "p",
+     "texte": "La condition $ad - bc \\ne 0$ évite une fonction constante. La valeur interdite est celle qui annule le dénominateur."
+    },
+    {
+     "t": "titre",
+     "texte": "La dérivée d’un quotient"
+    },
+    {
+     "t": "formule",
+     "texte": "\\left(\\dfrac{u}{v}\\right)' = \\dfrac{u'v - uv'}{v^2}"
+    },
+    {
+     "t": "p",
+     "texte": "Appliquée à la fonction homographique, elle donne $f'(x) = \\dfrac{ad - bc}{(cx+d)^2}$. Le dénominateur est positif, donc la dérivée garde le signe de $ad - bc$ : la fonction est monotone sur chacun des deux intervalles de définition."
+    },
+    {
+     "t": "titre",
+     "texte": "Les asymptotes"
+    },
+    {
+     "t": "definition",
+     "texte": "Une asymptote est une droite dont la courbe se rapproche de plus en plus quand on s’éloigne à l’infini."
+    },
+    {
+     "t": "retenir",
+     "texte": "La courbe d’une fonction homographique a une asymptote verticale $x = -\\dfrac{d}{c}$ et une asymptote horizontale $y = \\dfrac{a}{c}$. Leur point de rencontre est le centre de symétrie de la courbe."
+    },
+    {
+     "t": "p",
+     "texte": "La courbe est formée de deux branches, appelées ensemble une hyperbole."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = \\dfrac{2x + 1}{x - 1}$.",
+     "corrige": [
+      "$f$ est définie pour $x \\ne 1$.",
+      "En $\\pm\\infty$, $f(x)$ tend vers 2 : asymptote $y = 2$.",
+      "À droite de 1, le numérateur tend vers 3 et le dénominateur vers 0 par valeurs positives : $f$ tend vers $+\\infty$. À gauche, vers $-\\infty$. Asymptote $x = 1$.",
+      "$f'(x) = \\dfrac{2(x-1) - (2x+1)}{(x-1)^2} = \\dfrac{-3}{(x-1)^2}$, négative.",
+      "$f$ est décroissante sur $]-\\infty ; 1[$ et sur $]1 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "x",
+      "$f(x)$"
+     ],
+     "lignes": [
+      [
+       "$-2$",
+       "1"
+      ],
+      [
+       "0",
+       "$-1$"
+      ],
+      [
+       "2",
+       "5"
+      ],
+      [
+       "4",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces quatre points et les deux asymptotes suffisent pour tracer la courbe. Le centre de symétrie est $I(1 ; 2)$."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver rapidement la forme réduite",
+     "etapes": [
+      "Fais apparaître le dénominateur au numérateur.",
+      "Sépare la fraction en deux.",
+      "On obtient $f(x) = \\dfrac{a}{c} + \\dfrac{k}{cx+d}$, avec $k$ constant."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris $f(x) = \\dfrac{2x+1}{x-1}$ sous forme réduite.",
+     "corrige": [
+      "$2x + 1 = 2(x - 1) + 3$.",
+      "Donc $f(x) = 2 + \\dfrac{3}{x - 1}$.",
+      "On voit tout de suite que la limite à l’infini vaut 2."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas que $f$ est décroissante sur tout son ensemble de définition. Ici $f(0) = -1$ et $f(2) = 5$ : entre les deux, la valeur est montée en sautant la valeur interdite."
+    },
+    {
+     "t": "titre",
+     "texte": "Retour à la salle louée"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec $p(x) = \\dfrac{30\\,000 + 500x}{x}$ pour $x \\ge 1$, combien faut-il de personnes pour que la part ne dépasse pas 1 100 F ?",
+     "corrige": [
+      "On écrit $p(x) = \\dfrac{30\\,000}{x} + 500$.",
+      "On résout $\\dfrac{30\\,000}{x} + 500 \\le 1\\,100$, soit $\\dfrac{30\\,000}{x} \\le 600$.",
+      "Comme $x$ est positif, on obtient $x \\ge 50$. Il faut au moins 50 personnes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équations et intersections"
+    },
+    {
+     "t": "p",
+     "texte": "Pour savoir où deux courbes se coupent, on résout l’égalité des deux fonctions, en gardant seulement les valeurs autorisées."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Où la courbe de $f(x) = \\dfrac{2x+1}{x-1}$ coupe-t-elle la droite $y = x + 1$ ?",
+     "corrige": [
+      "On résout $2x + 1 = (x + 1)(x - 1)$ avec $x \\ne 1$.",
+      "Cela donne $x^2 - 2x - 2 = 0$.",
+      "Le discriminant vaut 12. Les solutions sont $1 - \\sqrt{3}$ et $1 + \\sqrt{3}$.",
+      "Aucune ne vaut 1 : il y a deux points d’intersection."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne l’ensemble de définition et les asymptotes de $g(x) = \\dfrac{x + 4}{2x - 6}$.",
+     "corrige": [
+      "$2x - 6 = 0$ pour $x = 3$. Domaine : tous les réels sauf 3.",
+      "Asymptote verticale $x = 3$.",
+      "Asymptote horizontale $y = \\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie les variations de $h(x) = \\dfrac{x - 1}{x + 2}$.",
+     "corrige": [
+      "Valeur interdite $-2$.",
+      "$h'(x) = \\dfrac{(x+2) - (x-1)}{(x+2)^2} = \\dfrac{3}{(x+2)^2}$, positive.",
+      "$h$ est croissante sur chaque intervalle.",
+      "Asymptotes $x = -2$ et $y = 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-fonctions-3",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Leçon 3 : les fonctions rationnelles",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une coopérative de teinture paie des frais fixes, puis une dépense qui augmente plus vite quand l’atelier est surchargé. Le coût par pagne s’écrit alors comme un quotient de deux polynômes. Données fictives."
+    },
+    {
+     "t": "p",
+     "texte": "Une fonction rationnelle est le quotient de deux polynômes. La fonction homographique en est le cas le plus simple. Ici, on passe à un numérateur de degré 2, avec un dénominateur de degré 1. La nouveauté est que la courbe peut suivre une droite penchée quand on s’éloigne."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction rationnelle est $f(x) = \\dfrac{P(x)}{Q(x)}$, où $P$ et $Q$ sont des polynômes. Elle est définie pour les $x$ tels que $Q(x) \\ne 0$."
+    },
+    {
+     "t": "retenir",
+     "texte": "En $\\pm\\infty$, une fonction rationnelle a la même limite que le quotient des termes de plus haut degré."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite en $+\\infty$ de $\\dfrac{3x^2 - 1}{x^2 + 5}$ puis de $\\dfrac{x + 1}{x^2}$.",
+     "corrige": [
+      "Premier cas : $\\dfrac{3x^2}{x^2} = 3$, limite 3.",
+      "Second cas : $\\dfrac{x}{x^2} = \\dfrac{1}{x}$, limite 0."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’asymptote oblique"
+    },
+    {
+     "t": "definition",
+     "texte": "La droite $y = ax + b$, avec $a \\ne 0$, est asymptote oblique à la courbe de $f$ si $f(x) - (ax + b)$ tend vers 0 en $+\\infty$ ou en $-\\infty$."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver une asymptote oblique",
+     "etapes": [
+      "Effectue la division euclidienne du numérateur par le dénominateur.",
+      "Écris $f(x) = ax + b + \\dfrac{k}{x - c}$.",
+      "Comme $\\dfrac{k}{x-c}$ tend vers 0, la droite $y = ax + b$ est asymptote.",
+      "Le signe de $\\dfrac{k}{x-c}$ dit si la courbe est au-dessus ou au-dessous de la droite."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = \\dfrac{x^2 - x + 1}{x - 1}$.",
+     "corrige": [
+      "Valeur interdite : 1. On écrit $x^2 - x + 1 = x(x-1) + 1$.",
+      "Donc $f(x) = x + \\dfrac{1}{x - 1}$.",
+      "Asymptotes : $x = 1$ et $y = x$. Si $x > 1$, la courbe est au-dessus de la droite ; si $x < 1$, au-dessous.",
+      "$f'(x) = 1 - \\dfrac{1}{(x-1)^2} = \\dfrac{x(x-2)}{(x-1)^2}$.",
+      "$f'$ s’annule en 0 et 2 : maximum local $f(0) = -1$, minimum local $f(2) = 3$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "x",
+      "Signe de f’",
+      "Variation"
+     ],
+     "lignes": [
+      [
+       "avant 0",
+       "+",
+       "monte à $-1$"
+      ],
+      [
+       "de 0 à 1",
+       "moins",
+       "descend vers $-\\infty$"
+      ],
+      [
+       "de 1 à 2",
+       "moins",
+       "descend de $+\\infty$ à 3"
+      ],
+      [
+       "après 2",
+       "+",
+       "monte"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le point $I(1 ; 1)$, où se croisent les deux asymptotes, est le centre de symétrie de la courbe. En effet, $f(1+h) + f(1-h) = 2$ pour tout $h \\ne 0$."
+    },
+    {
+     "t": "attention",
+     "texte": "Le maximum local $-1$ est plus petit que le minimum local 3. Ce n’est pas une erreur : ils sont sur deux branches différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "Position et intersections"
+    },
+    {
+     "t": "p",
+     "texte": "Pour trouver les points où la courbe coupe l’axe des abscisses, on résout $P(x) = 0$ parmi les valeurs autorisées. Ici, $x^2 - x + 1 = 0$ n’a pas de solution, car son discriminant vaut $-3$. La courbe ne coupe jamais l’axe des abscisses."
+    },
+    {
+     "t": "titre",
+     "texte": "Un second exemple"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $g(x) = \\dfrac{-x^2 + 4}{x}$.",
+     "corrige": [
+      "Domaine : $x \\ne 0$. Forme réduite : $g(x) = -x + \\dfrac{4}{x}$.",
+      "Asymptotes : $x = 0$ et $y = -x$.",
+      "$g(-x) = -g(x)$ : la fonction est impaire.",
+      "$g'(x) = -1 - \\dfrac{4}{x^2}$, toujours négative : $g$ décroît sur chaque intervalle.",
+      "$g(x) = 0$ pour $x = 2$ et $x = -2$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce deuxième exemple montre qu’une courbe à asymptote oblique n’a pas toujours de maximum ni de minimum. Calcule toujours le signe de la dérivée avant de conclure."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris $g(x) = \\dfrac{x^2 + 2x + 3}{x}$ sous la forme $x + b + \\dfrac{k}{x}$ et donne les asymptotes.",
+     "corrige": [
+      "$g(x) = x + 2 + \\dfrac{3}{x}$.",
+      "Asymptote verticale $x = 0$.",
+      "Asymptote oblique $y = x + 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie les variations de $h(x) = x + \\dfrac{4}{x}$ pour $x > 0$.",
+     "corrige": [
+      "$h'(x) = 1 - \\dfrac{4}{x^2} = \\dfrac{(x-2)(x+2)}{x^2}$.",
+      "Sur $]0 ; 2]$, $h$ décroît. Sur $[2 ; +\\infty[$, elle croît.",
+      "Le minimum est $h(2) = 4$.",
+      "Asymptotes : $x = 0$ et $y = x$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-fonctions-4",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Leçon 4 : les fonctions sinus et cosinus",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "La roue d’une charrette tourne. La hauteur d’un clou planté sur la jante monte, redescend, puis recommence à chaque tour. Les fonctions sinus et cosinus décrivent ces phénomènes qui se répètent."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition et premières propriétés"
+    },
+    {
+     "t": "definition",
+     "texte": "Sur le cercle trigonométrique, de centre O et de rayon 1, le point $M$ associé au réel $x$ (angle en radians) a pour abscisse $\\cos x$ et pour ordonnée $\\sin x$."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "$-1 \\le \\cos x \\le 1$ et $-1 \\le \\sin x \\le 1$.",
+      "$\\cos^2 x + \\sin^2 x = 1$.",
+      "Les deux fonctions sont définies sur $\\mathbb{R}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Périodicité et parité"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction est périodique de période $T$ si $f(x + T) = f(x)$ pour tout $x$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Sinus et cosinus ont pour période $2\\pi$. Le cosinus est pair : $\\cos(-x) = \\cos x$. Le sinus est impair : $\\sin(-x) = -\\sin x$."
+    },
+    {
+     "t": "p",
+     "texte": "Il suffit donc d’étudier ces fonctions sur $[0 ; \\pi]$. La parité donne la courbe sur $[-\\pi ; 0]$, et la période la répète partout."
+    },
+    {
+     "t": "titre",
+     "texte": "Les dérivées"
+    },
+    {
+     "t": "formule",
+     "texte": "(\\sin x)' = \\cos x \\qquad (\\cos x)' = -\\sin x"
+    },
+    {
+     "t": "p",
+     "texte": "Ces deux formules sont admises ici."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "x",
+      "$\\sin x$",
+      "$\\cos x$"
+     ],
+     "lignes": [
+      [
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "$\\frac{\\pi}{6}$",
+       "$\\frac{1}{2}$",
+       "$\\frac{\\sqrt{3}}{2}$"
+      ],
+      [
+       "$\\frac{\\pi}{4}$",
+       "$\\frac{\\sqrt{2}}{2}$",
+       "$\\frac{\\sqrt{2}}{2}$"
+      ],
+      [
+       "$\\frac{\\pi}{3}$",
+       "$\\frac{\\sqrt{3}}{2}$",
+       "$\\frac{1}{2}$"
+      ],
+      [
+       "$\\frac{\\pi}{2}$",
+       "1",
+       "0"
+      ],
+      [
+       "$\\pi$",
+       "0",
+       "$-1$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne les variations de $\\cos$ sur $[0 ; \\pi]$.",
+     "corrige": [
+      "La dérivée est $-\\sin x$.",
+      "Sur $[0 ; \\pi]$, $\\sin x \\ge 0$, donc la dérivée est négative ou nulle.",
+      "Le cosinus décroît de 1 à $-1$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne les variations de $\\sin$ sur $[0 ; \\pi]$.",
+     "corrige": [
+      "La dérivée est $\\cos x$.",
+      "Elle est positive sur $[0 ; \\frac{\\pi}{2}]$ et négative sur $[\\frac{\\pi}{2} ; \\pi]$.",
+      "Le sinus monte de 0 à 1, puis redescend à 0."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avec un coefficient"
+    },
+    {
+     "t": "retenir",
+     "texte": "La dérivée de $\\sin(ax + b)$ est $a\\cos(ax+b)$, celle de $\\cos(ax+b)$ est $-a\\sin(ax+b)$. La période de ces fonctions, si $a \\ne 0$, est $\\dfrac{2\\pi}{|a|}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne la période et la dérivée de $f(x) = 3\\sin(2x)$.",
+     "corrige": [
+      "Période : $\\dfrac{2\\pi}{2} = \\pi$.",
+      "$f'(x) = 6\\cos(2x)$.",
+      "Les valeurs de $f$ restent entre $-3$ et 3."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En trigonométrie des fonctions, l’angle est en radians. Règle ta calculatrice : $\\pi$ radians valent 180 degrés. Sinon, tes valeurs seront fausses."
+    },
+    {
+     "t": "titre",
+     "texte": "Pas de limite à l’infini"
+    },
+    {
+     "t": "p",
+     "texte": "Le sinus et le cosinus oscillent sans fin entre $-1$ et 1. Ils n’ont donc pas de limite en $+\\infty$ ni en $-\\infty$. Leur courbe n’a pas d’asymptote."
+    },
+    {
+     "t": "titre",
+     "texte": "Étude complète d’un exemple"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = \\cos(2x)$.",
+     "corrige": [
+      "Définie sur $\\mathbb{R}$, paire, de période $\\pi$ : on étudie sur $[0 ; \\frac{\\pi}{2}]$.",
+      "$f'(x) = -2\\sin(2x)$.",
+      "Pour $x$ dans $[0 ; \\frac{\\pi}{2}]$, $2x$ est dans $[0 ; \\pi]$, donc $\\sin(2x) \\ge 0$.",
+      "$f$ décroît de $f(0) = 1$ à $f(\\frac{\\pi}{2}) = -1$.",
+      "Par parité, $f$ croît sur $[-\\frac{\\pi}{2} ; 0]$. La période répète ensuite la courbe."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer une courbe trigonométrique",
+     "etapes": [
+      "Trouve la période et la parité.",
+      "Place les points remarquables sur la demi-période.",
+      "Trace une courbe souple, avec des tangentes horizontales aux maximums et minimums.",
+      "Complète par symétrie, puis reproduis le motif."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $\\cos(-\\frac{\\pi}{3})$, $\\sin(-\\frac{\\pi}{6})$ et $\\cos(2\\pi + \\frac{\\pi}{4})$.",
+     "corrige": [
+      "$\\cos(-\\frac{\\pi}{3}) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$.",
+      "$\\sin(-\\frac{\\pi}{6}) = -\\frac{1}{2}$.",
+      "$\\cos(2\\pi + \\frac{\\pi}{4}) = \\frac{\\sqrt{2}}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie la parité et la période de $g(x) = \\cos(3x)$, puis calcule $g'(x)$.",
+     "corrige": [
+      "$g(-x) = \\cos(-3x) = \\cos(3x)$ : $g$ est paire.",
+      "Période $\\dfrac{2\\pi}{3}$.",
+      "$g'(x) = -3\\sin(3x)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m2-fonctions-5",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Exercices corrigés : étude de fonctions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices mélangent les quatre familles. Commence toujours par l’ensemble de définition : une erreur à cette étape fausse tout le reste."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la dérivée de $f(x) = 2x^3 - 5x + 1$ et de $g(x) = \\dfrac{1}{x - 3}$.",
+     "corrige": [
+      "$f'(x) = 6x^2 - 5$.",
+      "$g'(x) = -\\dfrac{1}{(x-3)^2}$ pour $x \\ne 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve les limites en $+\\infty$ de $-2x^3 + x$ et de $\\dfrac{5x - 1}{x + 2}$.",
+     "corrige": [
+      "La première a la limite de $-2x^3$, soit $-\\infty$.",
+      "La seconde a la limite de $\\dfrac{5x}{x} = 5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "La fonction $f(x) = x^4 - 2x^2$ est-elle paire ou impaire ?",
+     "corrige": [
+      "$f(-x) = x^4 - 2x^2 = f(x)$.",
+      "Elle est paire : sa courbe est symétrique par rapport à l’axe des ordonnées."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie les variations de $f(x) = x^4 - 2x^2$.",
+     "corrige": [
+      "$f'(x) = 4x^3 - 4x = 4x(x-1)(x+1)$.",
+      "$f'$ est négative avant $-1$, positive entre $-1$ et 0, négative entre 0 et 1, positive après 1.",
+      "Minimums $f(-1) = f(1) = -1$ et maximum local $f(0) = 0$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $f(x) = 0$ puis $f(x) > 0$ pour $f(x) = \\dfrac{2x - 4}{x + 1}$.",
+     "corrige": [
+      "$f(x) = 0$ si $2x - 4 = 0$, donc $x = 2$.",
+      "Signe du quotient : les racines sont $-1$ (interdite) et 2.",
+      "$f(x) > 0$ pour $x < -1$ ou $x > 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sur $[0 ; 2\\pi]$, résous $\\cos x = \\frac{1}{2}$ puis $\\sin x = 1$.",
+     "corrige": [
+      "$\\cos x = \\frac{1}{2}$ : $x = \\frac{\\pi}{3}$ ou $x = \\frac{5\\pi}{3}$.",
+      "$\\sin x = 1$ : $x = \\frac{\\pi}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La fonction $f(x) = \\dfrac{x^2 - 4}{x - 2}$ est-elle un polynôme ? Trouve son domaine et simplifie.",
+     "corrige": [
+      "Domaine : $x \\ne 2$.",
+      "$x^2 - 4 = (x-2)(x+2)$, donc $f(x) = x + 2$ pour $x \\ne 2$.",
+      "La courbe est la droite $y = x + 2$ privée du point d’abscisse 2. Il n’y a pas d’asymptote verticale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = x^3 - 6x^2 + 9x$. a) Étudie ses variations. b) Factorise et trouve les points sur l’axe des abscisses. c) Écris la tangente au point d’abscisse 2.",
+     "corrige": [
+      "a) $f'(x) = 3(x-1)(x-3)$. $f$ croît avant 1, décroît de 1 à 3, croît après. $f(1) = 4$ et $f(3) = 0$.",
+      "b) $f(x) = x(x-3)^2$. La courbe touche l’axe en 0 et en 3.",
+      "c) $f(2) = 2$ et $f'(2) = -3$. La tangente est $y = -3(x - 2) + 2$, soit $y = -3x + 8$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $g(x) = \\dfrac{x^2 + 3}{x + 1}$. a) Domaine. b) Trouve $a$, $b$, $k$ tels que $g(x) = ax + b + \\dfrac{k}{x+1}$. c) Asymptotes et variations.",
+     "corrige": [
+      "a) $x \\ne -1$.",
+      "b) $x^2 + 3 = (x+1)(x-1) + 4$, donc $g(x) = x - 1 + \\dfrac{4}{x+1}$.",
+      "c) Asymptotes $x = -1$ et $y = x - 1$.",
+      "$g'(x) = 1 - \\dfrac{4}{(x+1)^2} = \\dfrac{(x-1)(x+3)}{(x+1)^2}$.",
+      "$g$ croît avant $-3$, décroît de $-3$ à $-1$ puis de $-1$ à 1, croît après. $g(-3) = -6$ et $g(1) = 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une entreprise fictive produit $x$ centaines de briques. Le coût moyen, en milliers de francs, est $C(x) = x + \\dfrac{9}{x}$ pour $x$ entre 1 et 10. Quelle production donne le coût moyen le plus bas ? Données fictives.",
+     "corrige": [
+      "$C'(x) = 1 - \\dfrac{9}{x^2} = \\dfrac{(x-3)(x+3)}{x^2}$.",
+      "$C$ décroît sur $[1 ; 3]$ et croît sur $[3 ; 10]$.",
+      "Minimum en $x = 3$, soit 300 briques, avec $C(3) = 6$, soit 6 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = 2\\sin x + 1$ sur $[0 ; 2\\pi]$. Trouve son maximum, son minimum, puis résous $f(x) = 0$.",
+     "corrige": [
+      "$-1 \\le \\sin x \\le 1$, donc $-1 \\le f(x) \\le 3$.",
+      "Maximum 3 en $\\frac{\\pi}{2}$, minimum $-1$ en $\\frac{3\\pi}{2}$.",
+      "$f(x) = 0$ équivaut à $\\sin x = -\\frac{1}{2}$, soit $x = \\frac{7\\pi}{6}$ ou $x = \\frac{11\\pi}{6}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = \\dfrac{3x + 2}{x - 2}$. a) Écris $f(x)$ sous la forme $\\alpha + \\dfrac{k}{x - 2}$. b) Étudie les variations. c) Pour quels $x > 2$ a-t-on $f(x) < 4$ ?",
+     "corrige": [
+      "a) $3x + 2 = 3(x - 2) + 8$, donc $f(x) = 3 + \\dfrac{8}{x - 2}$.",
+      "b) $f'(x) = -\\dfrac{8}{(x-2)^2}$, négative : $f$ décroît sur chaque intervalle. Asymptotes $x = 2$ et $y = 3$.",
+      "c) Il faut $\\dfrac{8}{x-2} < 1$. Comme $x - 2 > 0$, cela donne $8 < x - 2$, soit $x > 10$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On veut fabriquer un enclos rectangulaire de 100 m$^2$. On note $x$ la largeur en mètres. a) Exprime le périmètre $p(x)$. b) Pour quelle largeur le grillage nécessaire est-il le plus court ?",
+     "corrige": [
+      "a) La longueur vaut $\\dfrac{100}{x}$, donc $p(x) = 2x + \\dfrac{200}{x}$ avec $x > 0$.",
+      "b) $p'(x) = 2 - \\dfrac{200}{x^2} = \\dfrac{2(x-10)(x+10)}{x^2}$.",
+      "$p$ décroît sur $]0 ; 10]$ puis croît. Le minimum est en $x = 10$ m.",
+      "Le périmètre vaut alors $p(10) = 40$ m : l’enclos est un carré."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que tu dois savoir faire"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais suivre le plan d’étude d’une fonction.",
+      "Je sais trouver les variations d’un polynôme avec sa dérivée.",
+      "Je sais étudier une fonction homographique et donner ses asymptotes.",
+      "Je sais trouver une asymptote oblique.",
+      "Je sais utiliser la parité et la période du sinus et du cosinus."
+     ]
+    }
+   ]
   }
  ],
  "quiz": [
@@ -5417,6 +7984,354 @@
      ],
      "bonne": 1,
      "explication": "$x^2 = 36$ et $x > 0$, donc $x = 6$."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m2-suites",
+   "chapitre": "11E-S-mathematiques-m2-suites-numeriques",
+   "titre": "Quiz : les suites numériques",
+   "questions": [
+    {
+     "q": "$u_n = 2n^2 - 1$. Que vaut $u_3$ ?",
+     "choix": [
+      "11",
+      "17",
+      "35",
+      "5"
+     ],
+     "bonne": 1,
+     "explication": "$u_3 = 2 \\times 9 - 1 = 17$."
+    },
+    {
+     "q": "$u_0 = 3$ et $u_{n+1} = 2u_n - 4$. Que vaut $u_2$ ?",
+     "choix": [
+      "2",
+      "4",
+      "0",
+      "8"
+     ],
+     "bonne": 2,
+     "explication": "$u_1 = 6 - 4 = 2$, puis $u_2 = 4 - 4 = 0$."
+    },
+    {
+     "q": "La suite $u_n = \\dfrac{1}{n+1}$ est :",
+     "choix": [
+      "croissante",
+      "constante",
+      "non monotone",
+      "décroissante"
+     ],
+     "bonne": 3,
+     "explication": "Le dénominateur augmente avec $n$, donc la fraction diminue."
+    },
+    {
+     "q": "Une suite est croissante et majorée. Alors :",
+     "choix": [
+      "elle converge",
+      "elle tend vers $+\\infty$",
+      "elle est constante",
+      "elle n’a pas de limite"
+     ],
+     "bonne": 0,
+     "explication": "C’est le théorème de convergence des suites monotones. Il ne donne pas la valeur de la limite."
+    },
+    {
+     "q": "Quelle est la limite de $\\dfrac{6n + 1}{3n - 2}$ ?",
+     "choix": [
+      "0",
+      "2",
+      "6",
+      "$+\\infty$"
+     ],
+     "bonne": 1,
+     "explication": "Les termes les plus forts sont $6n$ et $3n$, donc la limite est $\\dfrac{6}{3} = 2$."
+    },
+    {
+     "q": "Quelle suite n’a pas de limite ?",
+     "choix": [
+      "$\\dfrac{(-1)^n}{n+1}$",
+      "$n + (-1)^n$",
+      "$(-1)^n$",
+      "$\\left(\\dfrac{1}{3}\\right)^n$"
+     ],
+     "bonne": 2,
+     "explication": "$(-1)^n$ prend sans fin les valeurs 1 et $-1$."
+    },
+    {
+     "q": "À partir de quel rang a-t-on $n^2 > 4n$ ?",
+     "choix": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "bonne": 3,
+     "explication": "$n^2 - 4n = n(n-4)$ est strictement positif pour $n > 4$, donc à partir de 5."
+    },
+    {
+     "q": "$f$ est continue sur $[1 ; 2]$, $f(1) = -3$, $f(2) = 4$. En dichotomie, $f(1{,}5) = 1$. On garde :",
+     "choix": [
+      "$[1 ; 1{,}5]$",
+      "$[1{,}5 ; 2]$",
+      "$[1 ; 2]$"
+     ],
+     "bonne": 0,
+     "explication": "Le signe change entre 1 et $1{,}5$."
+    },
+    {
+     "q": "Si $u_n \\ge n^2$ pour tout $n$, alors :",
+     "choix": [
+      "on ne peut rien dire",
+      "$\\lim u_n = +\\infty$",
+      "la suite converge",
+      "la suite est croissante"
+     ],
+     "bonne": 1,
+     "explication": "C’est le théorème de comparaison. Il ne dit rien sur la monotonie."
+    },
+    {
+     "q": "La méthode de Héron $u_{n+1} = \\dfrac{1}{2}\\left(u_n + \\dfrac{7}{u_n}\\right)$, avec $u_0 = 3$, approche :",
+     "choix": [
+      "$\\dfrac{7}{2}$",
+      "7",
+      "$\\sqrt{7}$",
+      "$\\sqrt{3}$"
+     ],
+     "bonne": 2,
+     "explication": "La limite positive vérifie $\\ell^2 = 7$."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m2-denombrement",
+   "chapitre": "11E-S-mathematiques-m2-denombrement-probabilite",
+   "titre": "Quiz : dénombrement et probabilité",
+   "questions": [
+    {
+     "q": "Que vaut $4!$ ?",
+     "choix": [
+      "10",
+      "16",
+      "24",
+      "12"
+     ],
+     "bonne": 2,
+     "explication": "$4! = 4 \\times 3 \\times 2 \\times 1 = 24$."
+    },
+    {
+     "q": "On a 2 pantalons et 5 chemises. Combien de tenues (un pantalon et une chemise) ?",
+     "choix": [
+      "10",
+      "7",
+      "25",
+      "32"
+     ],
+     "bonne": 0,
+     "explication": "On multiplie : $2 \\times 5 = 10$."
+    },
+    {
+     "q": "Choisir 3 délégués sans rôle distinct parmi 20 élèves relève :",
+     "choix": [
+      "d’un arrangement",
+      "d’une combinaison",
+      "d’une permutation"
+     ],
+     "bonne": 1,
+     "explication": "L’ordre ne compte pas, c’est une combinaison."
+    },
+    {
+     "q": "Que vaut $A_5^2$ ?",
+     "choix": [
+      "10",
+      "25",
+      "7",
+      "20"
+     ],
+     "bonne": 3,
+     "explication": "$A_5^2 = 5 \\times 4 = 20$."
+    },
+    {
+     "q": "Que vaut $C_6^3$ ?",
+     "choix": [
+      "18",
+      "20",
+      "120",
+      "15"
+     ],
+     "bonne": 1,
+     "explication": "$\\dfrac{6 \\times 5 \\times 4}{6} = 20$."
+    },
+    {
+     "q": "La ligne 4 du triangle de Pascal est :",
+     "choix": [
+      "1 3 3 1",
+      "1 4 4 4 1",
+      "1 4 5 4 1",
+      "1 4 6 4 1"
+     ],
+     "bonne": 3,
+     "explication": "On additionne les voisins de la ligne 3."
+    },
+    {
+     "q": "De combien de façons ranger 5 photos en ligne ?",
+     "choix": [
+      "120",
+      "25",
+      "5",
+      "60"
+     ],
+     "bonne": 0,
+     "explication": "C’est une permutation : $5! = 120$."
+    },
+    {
+     "q": "Avec un dé équilibré, probabilité d’obtenir un 5 ou un 6 :",
+     "choix": [
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{2}{3}$"
+     ],
+     "bonne": 2,
+     "explication": "Deux cas sur six : $\\dfrac{2}{6} = \\dfrac{1}{3}$."
+    },
+    {
+     "q": "Si $p(A) = 0{,}35$, que vaut $p(\\bar{A})$ ?",
+     "choix": [
+      "0,35",
+      "0,65",
+      "1,35",
+      "0"
+     ],
+     "bonne": 1,
+     "explication": "$p(\\bar{A}) = 1 - 0{,}35 = 0{,}65$."
+    },
+    {
+     "q": "Combien de codes de 3 lettres, avec répétitions, avec les lettres A, B, C, D ?",
+     "choix": [
+      "12",
+      "24",
+      "64",
+      "81"
+     ],
+     "bonne": 2,
+     "explication": "$4^3 = 64$."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m2-fonctions",
+   "chapitre": "11E-S-mathematiques-m2-etude-de-quelques-exemples-de-fonctions",
+   "titre": "Quiz : étude de fonctions",
+   "questions": [
+    {
+     "q": "Quelle est la limite de $-x^3 + 5x^2$ en $+\\infty$ ?",
+     "choix": [
+      "$+\\infty$",
+      "0",
+      "$-\\infty$",
+      "5"
+     ],
+     "bonne": 2,
+     "explication": "C’est la limite du terme de plus haut degré, $-x^3$."
+    },
+    {
+     "q": "La dérivée de $x^3 - 3x$ s’annule en :",
+     "choix": [
+      "$-1$ et 1",
+      "0 seulement",
+      "$-3$ et 3",
+      "0 et 3"
+     ],
+     "bonne": 0,
+     "explication": "$3x^2 - 3 = 0$ donne $x = \\pm 1$."
+    },
+    {
+     "q": "La valeur interdite de $\\dfrac{x + 1}{2x - 8}$ est :",
+     "choix": [
+      "$-1$",
+      "8",
+      "2",
+      "4"
+     ],
+     "bonne": 3,
+     "explication": "$2x - 8 = 0$ donne $x = 4$."
+    },
+    {
+     "q": "L’asymptote horizontale de $\\dfrac{3x - 1}{x + 5}$ est :",
+     "choix": [
+      "$y = -5$",
+      "$y = 3$",
+      "$y = -\\frac{1}{5}$",
+      "$x = 3$"
+     ],
+     "bonne": 1,
+     "explication": "La limite à l’infini est $\\dfrac{3}{1} = 3$."
+    },
+    {
+     "q": "La dérivée de $\\dfrac{1}{x}$ est :",
+     "choix": [
+      "$\\dfrac{1}{x^2}$",
+      "$x$",
+      "$-\\dfrac{1}{x^2}$",
+      "0"
+     ],
+     "bonne": 2,
+     "explication": "Avec la formule du quotient, on obtient $-\\dfrac{1}{x^2}$."
+    },
+    {
+     "q": "L’asymptote oblique de $2x + 1 + \\dfrac{5}{x}$ est :",
+     "choix": [
+      "$y = 2x$",
+      "$y = 2x + 1$",
+      "$x = 0$"
+     ],
+     "bonne": 1,
+     "explication": "$\\dfrac{5}{x}$ tend vers 0, il reste la droite $y = 2x + 1$."
+    },
+    {
+     "q": "La fonction cosinus est :",
+     "choix": [
+      "impaire",
+      "ni paire ni impaire",
+      "paire",
+      "constante"
+     ],
+     "bonne": 2,
+     "explication": "$\\cos(-x) = \\cos x$."
+    },
+    {
+     "q": "La période de $\\sin(4x)$ est :",
+     "choix": [
+      "$\\frac{\\pi}{2}$",
+      "$2\\pi$",
+      "$8\\pi$",
+      "$\\frac{\\pi}{4}$"
+     ],
+     "bonne": 0,
+     "explication": "$\\dfrac{2\\pi}{4} = \\dfrac{\\pi}{2}$."
+    },
+    {
+     "q": "La dérivée de $\\cos x$ est :",
+     "choix": [
+      "$\\sin x$",
+      "$\\cos x$",
+      "$-\\cos x$",
+      "$-\\sin x$"
+     ],
+     "bonne": 3,
+     "explication": "C’est une formule à connaître."
+    },
+    {
+     "q": "Le minimum de $x^2 - 6x$ est :",
+     "choix": [
+      "3",
+      "$-9$",
+      "0",
+      "$-6$"
+     ],
+     "bonne": 1,
+     "explication": "La dérivée $2x - 6$ s’annule en 3, et $f(3) = -9$."
     }
    ]
   }

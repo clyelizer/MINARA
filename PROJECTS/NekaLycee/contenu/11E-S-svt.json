@@ -1,0 +1,2821 @@
+{
+ "matiere": "11E-S-svt",
+ "fiches": [
+  {
+   "id": "11E-S-svt--f-digestion-absorption-1",
+   "groupe": "Digestion et absorption",
+   "titre": "Leçon 1 : des aliments aux nutriments",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu manges à midi un plat de tô avec une sauce aux feuilles et un morceau de poisson. Quelques heures plus tard, une partie de ce repas est passée dans ton sang et sert à tes muscles, à ton cerveau, à ta croissance. Comment un aliment solide peut-il entrer dans le sang ? Il doit d’abord être transformé. C’est le rôle de la digestion."
+    },
+    {
+     "t": "definition",
+     "texte": "La digestion est la transformation des aliments en molécules assez petites pour traverser la paroi de l’intestin et passer dans le sang ou la lymphe."
+    },
+    {
+     "t": "titre",
+     "texte": "Les aliments simples"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Aliment simple",
+      "Où on le trouve",
+      "Rôle principal"
+     ],
+     "lignes": [
+      [
+       "Glucides",
+       "Mil, riz, maïs, igname",
+       "Énergie"
+      ],
+      [
+       "Protéines",
+       "Poisson, viande, niébé, lait",
+       "Construction et réparation"
+      ],
+      [
+       "Lipides",
+       "Huile d’arachide, beurre de karité",
+       "Réserve d’énergie"
+      ],
+      [
+       "Vitamines",
+       "Fruits, légumes, feuilles",
+       "Bon fonctionnement"
+      ],
+      [
+       "Sels minéraux",
+       "Sel, lait, légumes",
+       "Os, sang, équilibre"
+      ],
+      [
+       "Eau",
+       "Boisson, aliments",
+       "Transport et milieu des réactions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le tô est une pâte à base de farine de céréale, souvent du mil ou du maïs : il apporte surtout de l’amidon, un glucide. Le poisson apporte des protéines. L’huile apporte des lipides. La sauce aux feuilles apporte des vitamines et des sels minéraux."
+    },
+    {
+     "t": "titre",
+     "texte": "Grandes et petites molécules"
+    },
+    {
+     "t": "p",
+     "texte": "L’amidon, les protéines et les graisses sont formés de grosses molécules. On peut les comparer à des colliers ou à des assemblages de perles. La digestion les découpe en perles séparées."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Grosse molécule",
+      "Petite molécule obtenue"
+     ],
+     "lignes": [
+      [
+       "Amidon (glucide)",
+       "Glucose"
+      ],
+      [
+       "Protéine",
+       "Acides aminés"
+      ],
+      [
+       "Lipide (triglycéride)",
+       "Acides gras et monoglycérides"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’eau, les sels minéraux, les vitamines et le glucose sont déjà assez petits : ils n’ont pas besoin d’être digérés."
+    },
+    {
+     "t": "titre",
+     "texte": "Mettre en évidence les aliments"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "On cherche",
+      "Réactif",
+      "Résultat positif"
+     ],
+     "lignes": [
+      [
+       "Amidon",
+       "Eau iodée",
+       "Bleu-noir"
+      ],
+      [
+       "Sucres réducteurs, dont le glucose",
+       "Liqueur de Fehling, à chaud",
+       "Précipité rouge brique"
+      ],
+      [
+       "Protéines",
+       "Réactif du biuret",
+       "Couleur violette"
+      ],
+      [
+       "Lipides",
+       "Papier",
+       "Tache translucide qui reste"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un précipité est un solide qui se forme dans un liquide. Les réactifs chimiques se manipulent avec un adulte et des lunettes de protection."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une farine de mil délayée dans l’eau devient bleu-noir avec l’eau iodée et ne donne pas de précipité rouge brique avec la liqueur de Fehling chauffée. Que peut-on dire ?",
+     "corrige": [
+      "Le bleu-noir montre la présence d’amidon.",
+      "L’absence de précipité montre qu’il n’y a pas, en quantité détectable, de sucre réducteur comme le glucose."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’appareil digestif"
+    },
+    {
+     "t": "p",
+     "texte": "Les aliments suivent un long tube : bouche, œsophage, estomac, intestin grêle, gros intestin, anus. Des glandes annexes versent leurs sucs dans ce tube : les glandes salivaires, le foie et le pancréas."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Organe",
+      "Ce qui s’y passe",
+      "Suc"
+     ],
+     "lignes": [
+      [
+       "Bouche",
+       "Mastication, début sur l’amidon",
+       "Salive"
+      ],
+      [
+       "Œsophage",
+       "Transport",
+       "Aucune digestion propre"
+      ],
+      [
+       "Estomac",
+       "Brassage, début sur les protéines",
+       "Suc gastrique"
+      ],
+      [
+       "Intestin grêle",
+       "Digestion achevée et absorption",
+       "Bile, suc pancréatique, suc intestinal"
+      ],
+      [
+       "Gros intestin",
+       "Récupération d’eau",
+       "Microbes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les muscles de la paroi se contractent par vagues et poussent les aliments : c’est le péristaltisme. C’est pourquoi on peut avaler même la tête en bas."
+    },
+    {
+     "t": "retenir",
+     "texte": "La digestion découpe les grosses molécules en petites : amidon en glucose, protéines en acides aminés, lipides en acides gras et monoglycérides."
+    },
+    {
+     "t": "titre",
+     "texte": "Les dents, premier outil"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Dent",
+      "Forme",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Incisive",
+       "Plate et tranchante",
+       "Couper"
+      ],
+      [
+       "Canine",
+       "Pointue",
+       "Déchirer"
+      ],
+      [
+       "Prémolaire et molaire",
+       "Large à bosses",
+       "Broyer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un adulte peut avoir jusqu’à 32 dents. Des microbes de la bouche transforment les sucres restés sur les dents en acides qui attaquent l’émail, la couche dure qui couvre la dent. C’est le début de la carie. Se brosser les dents et limiter les sucreries protège. Le bâtonnet à mâcher, utilisé dans beaucoup de familles, frotte aussi les dents, mais il faut atteindre toutes les faces."
+    },
+    {
+     "t": "titre",
+     "texte": "L’équilibre du repas"
+    },
+    {
+     "t": "p",
+     "texte": "Aucun aliment ne contient tout ce qu’il faut. Un repas équilibré associe une source d’énergie, comme le mil ou le riz, une source de protéines, comme le niébé, le poisson, la viande ou les œufs, des légumes ou des feuilles, des fruits et de l’eau potable. Associer une céréale et une légumineuse, par exemple du riz et des haricots, apporte des acides aminés qui se complètent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un repas ne contient que du riz blanc. Quels groupes manquent en bonne partie et que proposer ?",
+     "corrige": [
+      "Le riz apporte surtout de l’amidon.",
+      "Les protéines sont limitées, et les vitamines et sels insuffisants.",
+      "Ajouter du poisson ou du niébé, une sauce aux feuilles et un fruit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Indique le rôle principal de chacun de ces aliments simples : glucides, protéines, lipides. Donne un exemple d’aliment pour chacun.",
+     "corrige": [
+      "Glucides : énergie, par exemple le mil.",
+      "Protéines : construction, par exemple le niébé.",
+      "Lipides : réserve d’énergie, par exemple l’huile d’arachide."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi le glucose n’a-t-il pas besoin d’être digéré, contrairement à l’amidon ?",
+     "corrige": [
+      "Le glucose est déjà une petite molécule, qui peut traverser la paroi de l’intestin.",
+      "L’amidon est une très grosse molécule formée de nombreuses unités de glucose : il doit être découpé."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-digestion-absorption-2",
+   "groupe": "Digestion et absorption",
+   "titre": "Leçon 2 : les enzymes à l’œuvre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Si tu mâches longtemps un morceau de pain sans rien ajouter, il prend un goût légèrement sucré. Quelque chose dans ta bouche transforme l’amidon. Cette leçon explique ce que c’est et comment on l’a prouvé."
+    },
+    {
+     "t": "titre",
+     "texte": "Digestion mécanique et chimique"
+    },
+    {
+     "t": "definition",
+     "texte": "La digestion mécanique coupe, broie et mélange les aliments : les dents, les mouvements de l’estomac et de l’intestin. La digestion chimique transforme les molécules grâce aux enzymes des sucs digestifs."
+    },
+    {
+     "t": "p",
+     "texte": "La digestion mécanique prépare la digestion chimique. Des petits morceaux offrent une plus grande surface aux enzymes."
+    },
+    {
+     "t": "definition",
+     "texte": "Une enzyme est une protéine qui accélère une transformation chimique sans être consommée. Chaque enzyme agit sur une substance précise et travaille le mieux à une température et à une acidité données."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Enzyme",
+      "Lieu",
+      "Action"
+     ],
+     "lignes": [
+      [
+       "Amylase",
+       "Bouche, intestin",
+       "Amidon en sucres plus petits (maltose)"
+      ],
+      [
+       "Pepsine",
+       "Estomac",
+       "Protéines en fragments"
+      ],
+      [
+       "Trypsine",
+       "Intestin",
+       "Protéines en fragments plus petits"
+      ],
+      [
+       "Lipase",
+       "Intestin",
+       "Lipides en acides gras et monoglycérides"
+      ],
+      [
+       "Maltase",
+       "Paroi de l’intestin",
+       "Maltose en glucose"
+      ],
+      [
+       "Peptidases",
+       "Paroi de l’intestin",
+       "Fragments en acides aminés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le maltose est un sucre formé de deux glucoses. La bile, fabriquée par le foie et stockée dans la vésicule biliaire, n’est pas une enzyme. Elle disperse les graisses en fines gouttelettes, ce qui aide la lipase. L’estomac est très acide, ce qui convient à la pepsine et détruit de nombreux microbes."
+    },
+    {
+     "t": "titre",
+     "texte": "L’expérience avec la salive"
+    },
+    {
+     "t": "p",
+     "texte": "On prépare des tubes contenant de l’empois d’amidon, de l’amidon cuit dans l’eau. On ajoute différents contenus, on les place au bain-marie, puis on teste après 30 minutes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Tube",
+      "Contenu et température",
+      "Résultats"
+     ],
+     "lignes": [
+      [
+       "1",
+       "Empois et eau, 37 °C",
+       "Amidon présent, pas de sucre réducteur"
+      ],
+      [
+       "2",
+       "Empois et salive, 37 °C",
+       "Amidon disparu, sucre réducteur"
+      ],
+      [
+       "3",
+       "Empois et salive bouillie, 37 °C",
+       "Amidon présent, pas de sucre réducteur"
+      ],
+      [
+       "4",
+       "Empois et salive, dans la glace",
+       "Amidon presque inchangé"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Exploiter cette expérience",
+     "etapes": [
+      "Tube 1, témoin : sans salive, l’amidon ne se transforme pas en 30 minutes.",
+      "Tube 2 comparé à 1 : la salive transforme l’amidon en sucres réducteurs.",
+      "Tube 3 comparé à 2 : l’ébullition détruit l’action de la salive. L’agent actif est une enzyme, qui est déformée par la chaleur.",
+      "Tube 4 comparé à 2 : le froid ralentit fortement l’enzyme sans la détruire."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On sort le tube 4 de la glace et on le place à 37 °C pendant 30 minutes. Que prévois-tu ? Et pour le tube 3 refroidi à 37 °C ?",
+     "corrige": [
+      "Tube 4 : l’enzyme n’est pas détruite par le froid. Elle redevient active, l’amidon disparaît et des sucres apparaissent.",
+      "Tube 3 : l’enzyme a été détruite par l’ébullition. Refroidir ne la répare pas : l’amidon reste."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le trajet d’un repas"
+    },
+    {
+     "t": "p",
+     "texte": "Dans la bouche, l’amylase salivaire commence à découper l’amidon du tô. Dans l’estomac, les protéines du poisson commencent à être découpées par la pepsine. Dans l’intestin grêle, le suc pancréatique et les enzymes de la paroi achèvent le travail. La bile aide à digérer l’huile de la sauce. Le liquide obtenu contient des nutriments."
+    },
+    {
+     "t": "definition",
+     "texte": "Un nutriment est une petite molécule directement utilisable par l’organisme après absorption : glucose, acides aminés, acides gras, mais aussi eau, sels et vitamines."
+    },
+    {
+     "t": "p",
+     "texte": "Les fibres des végétaux ne sont pas digérées par nos enzymes. Elles gonflent avec l’eau et aident le transit, c’est-à-dire l’avancée des matières dans l’intestin. Des microbes du gros intestin en dégradent une partie."
+    },
+    {
+     "t": "attention",
+     "texte": "La bile ne contient pas d’enzyme. Et la digestion ne se fait pas seulement dans l’estomac : l’essentiel se passe dans l’intestin grêle."
+    },
+    {
+     "t": "retenir",
+     "texte": "Les enzymes sont spécifiques, sensibles à la température et à l’acidité. L’ébullition les détruit, le froid les ralentit."
+    },
+    {
+     "t": "titre",
+     "texte": "Température et acidité"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Condition",
+      "Effet sur une enzyme"
+     ],
+     "lignes": [
+      [
+       "Froid",
+       "Très lente, mais intacte"
+      ],
+      [
+       "Environ 37 °C",
+       "Très active, chez l’être humain"
+      ],
+      [
+       "Forte chaleur",
+       "Détruite"
+      ],
+      [
+       "Acidité inadaptée",
+       "Activité faible ou nulle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Chaque enzyme a ses conditions préférées. La pepsine agit en milieu acide, dans l’estomac. Les enzymes du pancréas agissent en milieu à peu près neutre ou légèrement basique, dans l’intestin, où le suc pancréatique neutralise l’acide venu de l’estomac. Une enzyme est aussi spécifique : l’amylase découpe l’amidon mais pas les protéines."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une enzyme est testée à différentes températures. Quantité de produit en 10 minutes : à 10 °C, 2 unités ; à 25 °C, 8 ; à 37 °C, 15 ; à 50 °C, 6 ; à 70 °C, 0. Décris et explique.",
+     "corrige": [
+      "La production augmente de 10 à 37 °C, puis diminue jusqu’à zéro à 70 °C.",
+      "En chauffant modérément, les molécules se rencontrent plus souvent : la réaction s’accélère.",
+      "Au-delà, l’enzyme se déforme et perd son activité. Parmi les valeurs testées, le maximum est à 37 °C."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Concevoir une expérience sur la digestion",
+     "etapes": [
+      "Choisis un seul facteur à tester : température, acidité, présence du suc.",
+      "Prépare un tube témoin identique, sauf pour ce facteur.",
+      "Garde les mêmes quantités et la même durée.",
+      "Teste l’aliment de départ et le produit attendu avec des réactifs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Indique l’enzyme qui agit sur : l’amidon, les protéines dans l’estomac, les lipides.",
+     "corrige": [
+      "Amidon : amylase.",
+      "Protéines dans l’estomac : pepsine.",
+      "Lipides : lipase."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On met du blanc d’œuf coagulé avec du suc gastrique à 37 °C. Il disparaît. Avec de l’eau acidifiée seule, il reste. Que conclure ?",
+     "corrige": [
+      "L’acidité seule ne suffit pas à faire disparaître le blanc d’œuf dans la durée de l’expérience.",
+      "Le suc gastrique contient autre chose, une enzyme, la pepsine, qui découpe les protéines du blanc d’œuf."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-digestion-absorption-3",
+   "groupe": "Digestion et absorption",
+   "titre": "Leçon 3 : l’absorption intestinale",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une fois le repas découpé en nutriments, il reste à le faire entrer dans le corps. Tant qu’il est dans le tube digestif, il est encore à l’extérieur des tissus. C’est l’intestin grêle qui réalise ce passage."
+    },
+    {
+     "t": "definition",
+     "texte": "L’absorption est le passage des nutriments de l’intestin vers le sang ou la lymphe."
+    },
+    {
+     "t": "definition",
+     "texte": "La lymphe est un liquide clair qui circule dans des vaisseaux à part, les vaisseaux lymphatiques, et finit par rejoindre le sang."
+    },
+    {
+     "t": "titre",
+     "texte": "Une surface immense"
+    },
+    {
+     "t": "p",
+     "texte": "L’intestin grêle est un tube de plusieurs mètres. Sa paroi forme des replis. Sur ces replis se dressent de petits doigts, les villosités. Les cellules de leur surface portent elles-mêmes des prolongements minuscules, les microvillosités."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Caractère",
+      "Avantage"
+     ],
+     "lignes": [
+      [
+       "Replis, villosités, microvillosités",
+       "Très grande surface"
+      ],
+      [
+       "Paroi d’une seule couche de cellules",
+       "Trajet court"
+      ],
+      [
+       "Nombreux capillaires",
+       "Les nutriments sont vite emportés"
+      ],
+      [
+       "Un vaisseau lymphatique central",
+       "Prise en charge des graisses"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Imagine une serviette-éponge : ses petites boucles lui permettent de toucher beaucoup plus d’eau qu’un tissu lisse de même taille. Les villosités jouent un rôle semblable."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux voies"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Nutriment",
+      "Voie",
+      "Première destination"
+     ],
+     "lignes": [
+      [
+       "Glucose, acides aminés",
+       "Sang",
+       "Foie"
+      ],
+      [
+       "Eau, sels, vitamines solubles dans l’eau",
+       "Sang",
+       "Foie"
+      ],
+      [
+       "La plupart des graisses, vitamines des graisses",
+       "Lymphe",
+       "Sang, près du cœur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le sang qui quitte l’intestin passe d’abord par le foie grâce à la veine porte hépatique. Le foie stocke une partie du glucose sous forme de glycogène, une réserve, et transforme des substances."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On mesure la concentration en glucose, en grammes par litre, après un repas riche en amidon : 1,8 dans le sang qui sort de l’intestin et 1,2 dans le sang qui sort du foie. Que montre ce résultat ?",
+     "corrige": [
+      "Le sang qui arrive au foie par la veine porte est très riche en glucose, absorbé par l’intestin.",
+      "Il sort du foie avec moins de glucose : le foie en a retenu une partie.",
+      "La différence vaut $1{,}8 - 1{,}2 = 0{,}6$ g par litre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Passage à travers la paroi"
+    },
+    {
+     "t": "p",
+     "texte": "Une partie des nutriments passe par diffusion, du milieu concentré vers le moins concentré. D’autres, comme une partie du glucose, sont pompés activement avec une dépense d’énergie. L’eau suit par osmose, le passage de l’eau vers le côté le plus riche en substances dissoutes."
+    },
+    {
+     "t": "titre",
+     "texte": "Et le reste ?"
+    },
+    {
+     "t": "p",
+     "texte": "Le gros intestin récupère encore de l’eau et des sels. Les restes non digérés et de nombreux microbes forment les selles, évacuées par l’anus."
+    },
+    {
+     "t": "p",
+     "texte": "En cas de diarrhée, l’eau et les sels sont perdus en grande quantité. Chez les jeunes enfants surtout, la déshydratation peut être grave. Il faut consulter rapidement un centre de santé."
+    },
+    {
+     "t": "titre",
+     "texte": "L’hygiène protège la digestion"
+    },
+    {
+     "t": "p",
+     "texte": "Des microbes et des vers peuvent entrer avec l’eau ou les aliments sales. Se laver les mains au savon avant de manger et après les toilettes, boire une eau potable et couvrir les aliments réduisent ces risques."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un enfant mange suffisamment mais grandit mal et souffre de diarrhées fréquentes. Pourquoi des maladies de l’intestin peuvent-elles gêner sa croissance, même avec assez de nourriture ?",
+     "corrige": [
+      "Une paroi intestinale abîmée, avec des villosités réduites, offre moins de surface.",
+      "Des nutriments passent sans être absorbés ou sont pris par des parasites.",
+      "Un examen au centre de santé est nécessaire pour trouver la cause."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "L’intestin grêle absorbe grâce à une surface très grande, une paroi mince et une riche circulation. Le glucose et les acides aminés vont au sang, la plupart des graisses à la lymphe."
+    },
+    {
+     "t": "titre",
+     "texte": "Que deviennent les nutriments dans les cellules ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Nutriment",
+      "Utilisations principales"
+     ],
+     "lignes": [
+      [
+       "Glucose",
+       "Énergie par la respiration, réserve de glycogène"
+      ],
+      [
+       "Acides aminés",
+       "Fabrication des protéines de l’organisme"
+      ],
+      [
+       "Acides gras",
+       "Énergie, membranes, réserves"
+      ],
+      [
+       "Calcium",
+       "Os et dents"
+      ],
+      [
+       "Fer",
+       "Hémoglobine du sang"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’hémoglobine est la protéine des globules rouges qui transporte le dioxygène. Un manque de fer peut entraîner une anémie, c’est-à-dire une quantité trop faible d’hémoglobine, avec fatigue et pâleur. Seul un agent de santé peut le confirmer par un examen."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une personne mange du niébé. Ses cellules musculaires contiennent-elles des protéines de niébé ? Explique.",
+     "corrige": [
+      "Non. Les protéines du niébé sont découpées en acides aminés dans le tube digestif.",
+      "Ces acides aminés sont absorbés, puis réassemblés par les cellules selon leurs propres instructions, portées par l’ADN.",
+      "La cellule fabrique des protéines humaines."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois caractères de l’intestin grêle qui favorisent l’absorption.",
+     "corrige": [
+      "Une grande surface grâce aux villosités, une paroi fine, de nombreux capillaires."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique le trajet d’une molécule de glucose issue d’un grain de riz jusqu’au muscle.",
+     "corrige": [
+      "L’amidon du riz est découpé en glucose par les enzymes dans la bouche et l’intestin.",
+      "Le glucose traverse la paroi des villosités et entre dans un capillaire sanguin.",
+      "La veine porte l’amène au foie, puis le sang, poussé par le cœur, l’apporte au muscle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-digestion-absorption-4",
+   "groupe": "Digestion et absorption",
+   "titre": "Exercices corrigés : digestion et absorption",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Traite chaque question avant de regarder le corrigé. Les valeurs chiffrées sont des données fictives."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis : digestion, enzyme, nutriment, absorption.",
+     "corrige": [
+      "Digestion : transformation des aliments en petites molécules.",
+      "Enzyme : protéine qui accélère une transformation sans être consommée.",
+      "Nutriment : petite molécule utilisable après absorption.",
+      "Absorption : passage des nutriments vers le sang ou la lymphe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Remets dans l’ordre : intestin grêle, bouche, gros intestin, estomac, œsophage.",
+     "corrige": [
+      "Bouche, œsophage, estomac, intestin grêle, gros intestin."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que devient la farine de mil testée à l’eau iodée après une longue action de salive à 37 °C ? Justifie.",
+     "corrige": [
+      "La couleur bleu-noir n’apparaît plus : l’eau iodée reste jaune-brun.",
+      "L’amylase a découpé l’amidon."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi est-il utile de bien mâcher ?",
+     "corrige": [
+      "La mastication réduit les aliments en petits morceaux, ce qui augmente la surface de contact avec les enzymes.",
+      "Elle mélange aussi la salive à l’amidon, dont la digestion commence plus tôt."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Chez une personne, un canal bouché empêche la bile d’arriver dans l’intestin. Quel aliment sera le plus mal digéré ? Explique.",
+     "corrige": [
+      "Les lipides.",
+      "Sans bile, les graisses restent en grosses gouttes : la lipase les atteint mal. Une telle situation demande des soins médicaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule : une ration contient 300 g de glucides, 80 g de protéines et 60 g de lipides. On prend 17 kJ par gramme pour les glucides et les protéines et 37 kJ par gramme pour les lipides. Quelle énergie apporte-t-elle ?",
+     "corrige": [
+      "Glucides : $300 \\times 17 = 5\\,100$ kJ.",
+      "Protéines : $80 \\times 17 = 1\\,360$ kJ.",
+      "Lipides : $60 \\times 37 = 2\\,220$ kJ.",
+      "Total : $5\\,100 + 1\\,360 + 2\\,220 = 8\\,680$ kJ."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Expérience. On place dans un sac en membrane fine, qui laisse passer les petites molécules, de l’empois d’amidon et de la salive, puis on plonge le sac dans de l’eau tiède. Au début, l’eau ne contient ni amidon ni sucre. Après 45 minutes, l’eau contient des sucres réducteurs mais pas d’amidon. a) Explique. b) De quoi cette expérience est-elle un modèle ? c) Cite une limite du modèle.",
+     "corrige": [
+      "a) La salive découpe l’amidon en petites molécules de sucre. Elles traversent la membrane, pas l’amidon, trop gros.",
+      "b) Le sac représente l’intestin et l’eau autour représente le sang : la digestion permet l’absorption.",
+      "c) La paroi de l’intestin est vivante, possède des villosités, pompe des substances, et le sang circule. Le sac ne fait rien de cela."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document. Surfaces fictives d’absorption pour un même segment d’intestin : tube lisse, 1 unité ; avec replis, 3 unités ; avec replis et villosités, 30 unités ; avec en plus des microvillosités, 600 unités. a) Par combien chaque niveau multiplie-t-il la surface ? b) Conclus. c) Que se passe-t-il si les villosités sont détruites ?",
+     "corrige": [
+      "a) Replis : $\\times 3$. Villosités : $30 \\div 3 = 10$. Microvillosités : $600 \\div 30 = 20$.",
+      "b) Chaque niveau de plissement augmente fortement la surface, pour 600 fois au total.",
+      "c) La surface diminue fortement : l’absorption est réduite et la personne peut manquer de nutriments."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Synthèse. En un paragraphe, montre comment le poisson d’un repas fournit des matériaux aux muscles.",
+     "corrige": [
+      "Le poisson contient des protéines, trop grosses pour être absorbées.",
+      "Mâché puis brassé, il subit dans l’estomac l’action de la pepsine, puis dans l’intestin celle de la trypsine et des peptidases, qui donnent des acides aminés.",
+      "Les acides aminés traversent la paroi des villosités, passent dans le sang, puis par le foie.",
+      "Les cellules musculaires les prélèvent et les assemblent en leurs propres protéines, dans un ordre qui leur est propre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un intestin absorbe 250 g de glucose en 5 heures. Quelle est la quantité moyenne absorbée par heure ?",
+     "corrige": [
+      "$250 \\div 5 = 50$ g par heure.",
+      "C’est une moyenne : en réalité, l’absorption est plus forte quelque temps après le repas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Deux lots de jeunes rats reçoivent la même ration. Le lot 2 a des vers intestinaux. Après un mois, le lot 1 a pris en moyenne 40 g et le lot 2 25 g. Calcule l’écart, puis explique. Quelle précaution faut-il pour conclure ?",
+     "corrige": [
+      "Écart : $40 - 25 = 15$ g.",
+      "Les vers prennent une partie des nutriments et peuvent abîmer la paroi : l’absorption utile diminue.",
+      "Il faut des lots nombreux, de même âge et de même poids au départ, avec la seule différence des vers, et vérifier que les deux lots mangent la même quantité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève affirme que les aliments passent dans le sang dès l’estomac, sans transformation. Réfute cette idée avec deux arguments.",
+     "corrige": [
+      "Les grosses molécules, comme l’amidon et les protéines, ne traversent pas la paroi : elles doivent d’abord être découpées par des enzymes.",
+      "L’essentiel de l’absorption se fait dans l’intestin grêle, dont la paroi offre une très grande surface, après l’action des sucs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On veut savoir si la bile aide la lipase. On prépare trois tubes d’huile dans l’eau à 37 °C : A avec bile seule, B avec lipase seule, C avec bile et lipase. Après 30 minutes, on mesure les acides gras formés, en unités fictives : A, 0 ; B, 4 ; C, 12. Interprète chaque résultat.",
+     "corrige": [
+      "A : la bile seule ne découpe pas les graisses, elle n’est pas une enzyme.",
+      "B : la lipase découpe les graisses, mais lentement.",
+      "C : avec la bile, la quantité formée est trois fois plus grande. La bile disperse l’huile en gouttelettes et offre plus de surface à la lipase."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais associer chaque aliment à ses nutriments.",
+      "Je sais décrire le trajet des aliments et le rôle de chaque organe.",
+      "Je sais interpréter l’expérience de l’amidon et de la salive.",
+      "Je sais expliquer ce qu’est une enzyme.",
+      "Je sais relier la structure de l’intestin à l’absorption.",
+      "Je sais distinguer la voie sanguine et la voie lymphatique."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-excretion-rein-1",
+   "groupe": "L’excrétion et le rôle du rein",
+   "titre": "Leçon 1 : les déchets et l’appareil urinaire",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Par une journée très chaude, tu transpires beaucoup et tu vas peu aux toilettes. Tes urines sont foncées. Après avoir bu beaucoup d’eau, elles deviennent claires et abondantes. Qui règle cela ? Et que contiennent ces urines ? Cette leçon présente les déchets du corps et les organes qui les éliminent."
+    },
+    {
+     "t": "definition",
+     "texte": "L’excrétion est l’élimination des déchets produits par le fonctionnement des cellules, ainsi que des substances en excès dans le sang."
+    },
+    {
+     "t": "titre",
+     "texte": "D’où viennent les déchets"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Déchet",
+      "Origine",
+      "Principale sortie"
+     ],
+     "lignes": [
+      [
+       "Dioxyde de carbone",
+       "Respiration cellulaire",
+       "Poumons"
+      ],
+      [
+       "Urée",
+       "Dégradation des acides aminés",
+       "Reins"
+      ],
+      [
+       "Eau en excès",
+       "Boisson, aliments, respiration",
+       "Reins, peau, poumons"
+      ],
+      [
+       "Sels en excès",
+       "Aliments",
+       "Reins, sueur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les protéines apportent des acides aminés. Ceux que le corps n’utilise pas pour construire sont dégradés. Leur azote forme de l’ammoniaque, très toxique. Le foie la transforme en urée, beaucoup moins toxique, que les reins éliminent."
+    },
+    {
+     "t": "attention",
+     "texte": "La sortie des selles n’est pas une excrétion au sens strict pour l’essentiel : les restes non digérés n’ont jamais traversé la paroi ni participé au fonctionnement des cellules."
+    },
+    {
+     "t": "titre",
+     "texte": "L’appareil urinaire"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Organe",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Deux reins",
+       "Fabriquent l’urine à partir du sang"
+      ],
+      [
+       "Deux uretères",
+       "Conduisent l’urine à la vessie"
+      ],
+      [
+       "Vessie",
+       "Stocke l’urine"
+      ],
+      [
+       "Urètre",
+       "Conduit l’urine vers l’extérieur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les reins sont deux organes en forme de haricot, placés contre le dos, de part et d’autre de la colonne vertébrale, au niveau des dernières côtes. Chaque rein reçoit du sang par une artère rénale et le rend par une veine rénale."
+    },
+    {
+     "t": "titre",
+     "texte": "La structure du rein"
+    },
+    {
+     "t": "p",
+     "texte": "Coupé en long, un rein montre trois régions : à l’extérieur, le cortex ; à l’intérieur, la médulla, faite de sortes de pyramides ; au centre, le bassinet, une cavité en entonnoir qui recueille l’urine et la conduit dans l’uretère."
+    },
+    {
+     "t": "definition",
+     "texte": "Le néphron est l’unité qui fabrique l’urine. Chaque rein en contient environ un million."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie du néphron",
+      "Description"
+     ],
+     "lignes": [
+      [
+       "Glomérule",
+       "Pelote de capillaires"
+      ],
+      [
+       "Capsule de Bowman",
+       "Coupe qui entoure le glomérule"
+      ],
+      [
+       "Tube urinifère",
+       "Long tube avec des parties contournées et une anse"
+      ],
+      [
+       "Canal collecteur",
+       "Reçoit l’urine de plusieurs néphrons"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le glomérule et la capsule se trouvent dans le cortex. L’anse du tube plonge dans la médulla. Autour du tube s’enroule un réseau de capillaires, qui reprend les substances récupérées."
+    },
+    {
+     "t": "methode",
+     "titre": "Disséquer un rein de mouton avec la classe",
+     "etapes": [
+      "Procure un rein frais chez un boucher et travaille avec le professeur, avec des gants.",
+      "Repère la forme, les vaisseaux et l’uretère.",
+      "Coupe le rein dans la longueur.",
+      "Identifie cortex, médulla et bassinet, puis lave tout le matériel et tes mains."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur un rein coupé, où cherches-tu les glomérules et où s’accumule l’urine avant de partir ?",
+     "corrige": [
+      "Les glomérules sont dans le cortex, la région externe.",
+      "L’urine se rassemble dans le bassinet, puis passe dans l’uretère."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "L’excrétion débarrasse le sang de ses déchets. Les reins fabriquent l’urine grâce à leurs néphrons."
+    },
+    {
+     "t": "titre",
+     "texte": "La peau et la sueur"
+    },
+    {
+     "t": "p",
+     "texte": "La peau participe aussi à l’excrétion. Les glandes sudoripares, de petites glandes enroulées sous la surface, produisent la sueur : surtout de l’eau, des sels et un peu d’urée. Son rôle principal n’est pourtant pas d’éliminer des déchets mais de refroidir le corps : en s’évaporant, elle emporte de la chaleur. Quand il fait chaud, on perd donc de l’eau et du sel même sans s’en rendre compte, car la sueur s’évapore vite dans l’air sec."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer les voies d’élimination"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Organe",
+      "Élimine",
+      "Peut-on le régler ?"
+     ],
+     "lignes": [
+      [
+       "Rein",
+       "Urée, eau, sels",
+       "Oui, finement"
+      ],
+      [
+       "Poumon",
+       "Dioxyde de carbone, vapeur d’eau",
+       "Selon la respiration"
+      ],
+      [
+       "Peau",
+       "Eau, sels, un peu d’urée",
+       "Selon la température"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le rein est le seul de ces organes qui ajuste précisément la composition du sang. C’est pourquoi son arrêt complet met la vie en danger en quelques jours, alors que la peau peut transpirer peu sans conséquence immédiate sur les déchets."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Après un long travail au champ, le maillot d’un cultivateur porte des traces blanches une fois sec. Qu’est-ce que c’est et qu’a-t-il perdu ?",
+     "corrige": [
+      "L’eau de la sueur s’est évaporée.",
+      "Les traces blanches sont les sels restés sur le tissu.",
+      "Il a perdu de l’eau et des sels, qu’il doit remplacer en buvant et en mangeant normalement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range dans l’ordre du trajet de l’urine : vessie, uretère, urètre, rein.",
+     "corrige": [
+      "Rein, uretère, vessie, urètre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi une alimentation très riche en protéines augmente-t-elle la quantité d’urée ?",
+     "corrige": [
+      "Les acides aminés en excès ne sont pas stockés sous forme de protéines.",
+      "Ils sont dégradés, et leur azote est transformé en urée par le foie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-excretion-rein-2",
+   "groupe": "L’excrétion et le rôle du rein",
+   "titre": "Leçon 2 : comment se forme l’urine",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le sang qui entre dans le rein contient des globules, des protéines, du glucose, de l’eau, des sels et de l’urée. L’urine normale ne contient ni globules, ni protéines en quantité notable, ni glucose. Comment le rein fait-il ce tri ? Il procède en plusieurs temps."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer le plasma et l’urine"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Substance, en g/L",
+      "Plasma",
+      "Urine"
+     ],
+     "lignes": [
+      [
+       "Eau",
+       "environ 900",
+       "environ 950"
+      ],
+      [
+       "Protéines",
+       "environ 70",
+       "0"
+      ],
+      [
+       "Glucose",
+       "environ 1",
+       "0"
+      ],
+      [
+       "Urée",
+       "environ 0,3",
+       "environ 20"
+      ],
+      [
+       "Sels minéraux",
+       "environ 7 à 9",
+       "variable"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces valeurs sont des ordres de grandeur, elles varient selon la personne et la journée. Le plasma est la partie liquide du sang. On remarque que les protéines et le glucose manquent dans l’urine, et que l’urée y est beaucoup plus concentrée."
+    },
+    {
+     "t": "titre",
+     "texte": "Étape 1 : la filtration"
+    },
+    {
+     "t": "definition",
+     "texte": "La filtration glomérulaire est le passage d’une partie du plasma du glomérule vers la capsule, sous l’effet de la pression du sang."
+    },
+    {
+     "t": "p",
+     "texte": "La paroi du glomérule agit comme une passoire très fine. L’eau et les petites molécules passent. Les cellules du sang et la plupart des grosses protéines restent. Le liquide obtenu est l’urine primitive : il ressemble au plasma sans les protéines."
+    },
+    {
+     "t": "p",
+     "texte": "Chez un adulte, les reins forment environ 180 litres d’urine primitive par jour. Pourtant on n’élimine qu’environ 1 à 2 litres d’urine. Presque tout est donc récupéré."
+    },
+    {
+     "t": "formule",
+     "texte": "180 - 1{,}5 = 178{,}5 \\text{ L récupérés}"
+    },
+    {
+     "t": "titre",
+     "texte": "Étape 2 : la réabsorption"
+    },
+    {
+     "t": "definition",
+     "texte": "La réabsorption est le retour de substances du tube urinifère vers le sang."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Substance",
+      "Devenir dans le tube"
+     ],
+     "lignes": [
+      [
+       "Glucose",
+       "Entièrement repris, si la glycémie est normale"
+      ],
+      [
+       "Eau",
+       "Reprise en très grande partie"
+      ],
+      [
+       "Sels",
+       "Repris selon les besoins"
+      ],
+      [
+       "Urée",
+       "Reprise en partie seulement"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La glycémie est la concentration du glucose dans le sang. Quand elle est très élevée, comme dans un diabète mal équilibré, le tube ne peut pas tout reprendre : du glucose apparaît dans l’urine."
+    },
+    {
+     "t": "titre",
+     "texte": "Étape 3 : la sécrétion"
+    },
+    {
+     "t": "definition",
+     "texte": "La sécrétion tubulaire est le passage de substances du sang vers le tube, en plus de la filtration : certains ions, des déchets et des médicaments."
+    },
+    {
+     "t": "p",
+     "texte": "Ainsi, une substance peut être filtrée, reprise ou ajoutée. L’urine est le résultat de ces trois opérations."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{élimination} = \\text{filtration} - \\text{réabsorption} + \\text{sécrétion}"
+    },
+    {
+     "t": "methode",
+     "titre": "Déduire ce que fait le rein à une substance",
+     "etapes": [
+      "Compare la quantité filtrée et la quantité présente dans l’urine sur la même durée.",
+      "Si l’urine n’en contient pas : tout a été réabsorbé, ou elle n’a pas été filtrée.",
+      "Si l’urine en contient moins que ce qui est filtré : il y a réabsorption.",
+      "Si elle en contient plus : il y a sécrétion."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. En un jour, les reins filtrent 180 g de glucose et 54 g d’urée. L’urine contient 0 g de glucose et 30 g d’urée. Que s’est-il passé ?",
+     "corrige": [
+      "Glucose : $180 - 0 = 180$ g réabsorbés, soit la totalité.",
+      "Urée : $54 - 30 = 24$ g réabsorbés.",
+      "Le rein élimine une grande partie de l’urée et garde tout le glucose."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "La concentration de l’urée est de 0,3 g/L dans le plasma et 20 g/L dans l’urine. Par combien est-elle multipliée ?",
+     "corrige": [
+      "$20 \\div 0{,}3 \\approx 67$.",
+      "L’urée est environ 67 fois plus concentrée dans l’urine, surtout parce que l’eau a été reprise."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Trois étapes : filtration au glomérule, réabsorption et sécrétion dans le tube."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment on sait ce qui se passe dans le tube"
+    },
+    {
+     "t": "p",
+     "texte": "Des chercheurs ont prélevé avec des pipettes extrêmement fines le liquide à différents endroits d’un néphron d’animal. En comparant les compositions, on voit où les substances disparaissent. Le tableau suivant donne des valeurs fictives qui illustrent ce type de résultat."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lieu du prélèvement",
+      "Glucose en g/L"
+     ],
+     "lignes": [
+      [
+       "Plasma",
+       "1"
+      ],
+      [
+       "Capsule",
+       "1"
+      ],
+      [
+       "Milieu du premier tube contourné",
+       "0,2"
+      ],
+      [
+       "Fin du tube",
+       "0"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le glucose est aussi concentré dans la capsule que dans le plasma : il est filtré librement. Il diminue puis disparaît le long du tube : il est repris, principalement au début."
+    },
+    {
+     "t": "exemple",
+     "enonce": "À partir du tableau, pourquoi peut-on dire que le filtre du glomérule ne retient pas le glucose ?",
+     "corrige": [
+      "La concentration est la même, 1 g/L, dans le plasma et dans la capsule.",
+      "Le glucose a donc traversé le filtre aussi facilement que l’eau."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le cas du diabète"
+    },
+    {
+     "t": "p",
+     "texte": "La reprise du glucose par le tube a une limite. Des transporteurs, des protéines de la membrane, le ramènent vers le sang. Quand il arrive plus de glucose qu’ils ne peuvent en transporter, le surplus reste dans le tube et sort avec l’urine. Il retient de l’eau avec lui : les urines deviennent abondantes et la personne a soif. Une soif inhabituelle, des urines fréquentes et une fatigue doivent conduire à faire mesurer sa glycémie au centre de santé."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Les reins filtrent en une minute 0,125 L de plasma. La glycémie est de 1 g/L puis de 4 g/L. Les transporteurs reprennent au maximum 0,375 g par minute. Du glucose apparaît-il dans l’urine ?",
+     "corrige": [
+      "À 1 g/L : $0{,}125 \\times 1 = 0{,}125$ g filtrés par minute, moins que 0,375 g. Tout est repris.",
+      "À 4 g/L : $0{,}125 \\times 4 = 0{,}5$ g filtrés par minute.",
+      "Le surplus, $0{,}5 - 0{,}375 = 0{,}125$ g par minute, reste dans l’urine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi les globules rouges ne passent-ils pas normalement dans l’urine ?",
+     "corrige": [
+      "Ils sont trop gros pour traverser le filtre du glomérule."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On trouve des protéines en quantité dans l’urine d’une personne. Quelle partie du néphron est probablement abîmée ?",
+     "corrige": [
+      "Le filtre du glomérule, qui retient normalement les protéines.",
+      "Seul un examen médical peut le confirmer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-excretion-rein-3",
+   "groupe": "L’excrétion et le rôle du rein",
+   "titre": "Leçon 3 : le rein et l’équilibre du corps",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ton corps perd de l’eau sans arrêt : urine, sueur, air expiré, selles. Il en gagne en buvant et en mangeant. Pourtant la composition du sang change très peu. Le rein joue un rôle central dans cet équilibre."
+    },
+    {
+     "t": "definition",
+     "texte": "Le milieu intérieur est formé des liquides qui baignent les cellules : le sang, la lymphe et le liquide entre les cellules. Maintenir sa composition à peu près constante s’appelle l’homéostasie."
+    },
+    {
+     "t": "titre",
+     "texte": "Le bilan de l’eau"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Entrées, en L",
+      "Quantité"
+     ],
+     "lignes": [
+      [
+       "Boisson",
+       "1,3"
+      ],
+      [
+       "Aliments",
+       "0,9"
+      ],
+      [
+       "Eau produite par les cellules",
+       "0,3"
+      ],
+      [
+       "Total",
+       "2,5"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sorties, en L",
+      "Quantité"
+     ],
+     "lignes": [
+      [
+       "Urine",
+       "1,5"
+      ],
+      [
+       "Peau",
+       "0,5"
+      ],
+      [
+       "Poumons",
+       "0,4"
+      ],
+      [
+       "Selles",
+       "0,1"
+      ],
+      [
+       "Total",
+       "2,5"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives d’une journée fraîche. Les entrées égalent les sorties. En saison chaude, la sueur peut atteindre plusieurs litres : il faut boire bien davantage, et plus souvent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Par une journée de forte chaleur, une personne perd 2 L par la sueur, 0,4 L par les poumons, 0,1 L par les selles et 0,8 L d’urine. Elle reçoit 0,9 L des aliments et 0,3 L des cellules. Combien doit-elle boire pour équilibrer ?",
+     "corrige": [
+      "Sorties : $2 + 0{,}4 + 0{,}1 + 0{,}8 = 3{,}3$ L.",
+      "Apports hors boisson : $0{,}9 + 0{,}3 = 1{,}2$ L.",
+      "Boisson nécessaire : $3{,}3 - 1{,}2 = 2{,}1$ L."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’hormone antidiurétique"
+    },
+    {
+     "t": "definition",
+     "texte": "L’hormone antidiurétique, ou ADH, est libérée par l’hypophyse, petite glande sous le cerveau. Elle augmente la réabsorption de l’eau par les canaux collecteurs."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Situation",
+      "ADH",
+      "Urine"
+     ],
+     "lignes": [
+      [
+       "Manque d’eau, forte chaleur",
+       "Augmente",
+       "Peu abondante, foncée"
+      ],
+      [
+       "Beaucoup d’eau bue",
+       "Diminue",
+       "Abondante, claire"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Expliquer la régulation de l’eau",
+     "etapes": [
+      "Point de départ : le sang devient plus concentré, parce que l’eau manque.",
+      "Des capteurs de l’hypothalamus le détectent : tu as soif et l’ADH est libérée.",
+      "Les canaux collecteurs reprennent davantage d’eau.",
+      "Le sang se dilue vers la normale, et la libération d’ADH diminue."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce mécanisme est un rétrocontrôle négatif : le résultat obtenu freine la cause qui l’a déclenché."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une personne boit d’un coup un litre d’eau. Décris ce que deviennent son ADH et son urine.",
+     "corrige": [
+      "Le sang devient un peu plus dilué.",
+      "La libération d’ADH diminue : les canaux collecteurs reprennent moins d’eau.",
+      "Le volume d’urine augmente et l’urine devient claire, jusqu’au retour à l’équilibre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand les reins sont malades"
+    },
+    {
+     "t": "p",
+     "texte": "Si les reins ne filtrent plus, l’urée, les sels et l’eau s’accumulent. C’est l’insuffisance rénale. La dialyse nettoie le sang à travers une membrane, avec une machine ou dans le ventre. Une greffe de rein est parfois possible. L’hypertension artérielle et le diabète sont des causes fréquentes d’atteinte des reins, d’où l’importance des contrôles au centre de santé."
+    },
+    {
+     "t": "definition",
+     "texte": "La dialyse est une technique qui retire du sang les déchets et l’eau en excès à travers une membrane, quand les reins n’y parviennent plus."
+    },
+    {
+     "t": "p",
+     "texte": "Dans certains milieux, l’eau douce abrite le parasite de la bilharziose urinaire. Il pénètre par la peau pendant la baignade et peut provoquer du sang dans les urines. Toute présence de sang dans les urines doit conduire à un centre de santé, où un traitement existe. Uriner dans l’eau entretient la transmission."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le rein règle la quantité d’eau et de sels et élimine l’urée. L’ADH augmente la réabsorption de l’eau."
+    },
+    {
+     "t": "titre",
+     "texte": "Le bilan des sels"
+    },
+    {
+     "t": "p",
+     "texte": "Le sel de cuisine est formé de sodium et de chlore. Le corps en a besoin pour les nerfs, les muscles et l’équilibre de l’eau. Le rein en garde plus quand on en mange peu et en élimine plus quand on en mange beaucoup. Manger trop salé de façon habituelle favorise l’hypertension chez de nombreuses personnes. Les bouillons en cube contiennent beaucoup de sel : ils comptent dans le total."
+    },
+    {
+     "t": "definition",
+     "texte": "L’aldostérone est une hormone fabriquée par les glandes surrénales, placées au-dessus des reins. Elle augmente la reprise du sodium par le tube."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une personne absorbe 8 g de sel en un jour, en perd 1 g par la sueur et les selles, et son bilan est équilibré. Quelle masse le rein élimine-t-il ? Et si elle transpire beaucoup et perd 4 g par la sueur et les selles ?",
+     "corrige": [
+      "Cas 1 : $8 - 1 = 7$ g dans l’urine.",
+      "Cas 2 : $8 - 4 = 4$ g dans l’urine. Le rein garde davantage de sel."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les autres rôles du rein"
+    },
+    {
+     "t": "p",
+     "texte": "Le rein ne fait pas que de l’urine. Il aide à régler la pression artérielle, à garder l’acidité du sang stable et il fabrique une hormone, l’érythropoïétine, qui stimule la production de globules rouges. C’est pourquoi une maladie grave des reins peut entraîner une anémie."
+    },
+    {
+     "t": "methode",
+     "titre": "Prendre soin de ses reins",
+     "etapes": [
+      "Boire régulièrement de l’eau potable, davantage quand il fait chaud.",
+      "Éviter de prendre des médicaments ou des préparations au hasard, car certains abîment les reins.",
+      "Faire contrôler sa tension et sa glycémie quand un agent de santé le conseille.",
+      "Consulter en cas de sang dans les urines, de douleur ou de gonflement des jambes et du visage."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que devient le volume d’urine quand on transpire beaucoup sans boire ?",
+     "corrige": [
+      "Il diminue et l’urine est plus foncée : le rein retient l’eau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la diarrhée d’un jeune enfant est-elle inquiétante pour son équilibre en eau ?",
+     "corrige": [
+      "L’enfant perd beaucoup d’eau et de sels par les selles.",
+      "Le rein peut retenir de l’eau, mais il ne peut pas en créer : il faut consulter vite un centre de santé."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-excretion-rein-4",
+   "groupe": "L’excrétion et le rôle du rein",
+   "titre": "Exercices corrigés : l’excrétion et le rein",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Travaille chaque exercice sur ton cahier avant de lire la correction. Les valeurs des exercices sont des données fictives."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis excrétion, néphron et urine primitive.",
+     "corrige": [
+      "Excrétion : élimination des déchets et des substances en excès.",
+      "Néphron : unité du rein qui fabrique l’urine.",
+      "Urine primitive : liquide filtré du plasma dans la capsule, avant réabsorption."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois organes qui participent à l’excrétion et ce que chacun élimine.",
+     "corrige": [
+      "Poumons : dioxyde de carbone. Reins : urée, eau, sels. Peau : eau et sels par la sueur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe : glomérule, tube, bassinet avec filtration, réabsorption, collecte de l’urine.",
+     "corrige": [
+      "Glomérule : filtration. Tube : réabsorption. Bassinet : collecte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sur 180 L filtrés, 1,5 L d’urine sont émis. Quel pourcentage de l’eau filtrée est récupéré ?",
+     "corrige": [
+      "Récupéré : $180 - 1{,}5 = 178{,}5$ L.",
+      "Pourcentage : $178{,}5 \\div 180 \\times 100 \\approx 99{,}2$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La concentration d’une substance est 1 g/L dans le plasma, 1 g/L dans l’urine primitive et 0 dans l’urine. Que lui arrive-t-il ? Propose un nom.",
+     "corrige": [
+      "Elle est filtrée, puis totalement réabsorbée.",
+      "C’est le cas du glucose chez une personne à glycémie normale."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dit-on que le foie et les reins travaillent ensemble pour éliminer l’azote en excès ?",
+     "corrige": [
+      "Le foie transforme l’azote des acides aminés en urée.",
+      "Le sang la transporte aux reins, qui la filtrent et l’éliminent dans l’urine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document. Volume d’urine émis toutes les 30 minutes par une personne qui boit 1 L d’eau juste après la première mesure : 30 mL, 40 mL, 250 mL, 300 mL, 90 mL, 40 mL. a) Décris. b) Explique avec l’ADH.",
+     "corrige": [
+      "a) Le volume passe de 30 à 40 mL, puis monte fortement jusqu’à 300 mL avant de revenir à 40 mL.",
+      "b) L’eau absorbée dilue le sang, l’ADH diminue, moins d’eau est réabsorbée : l’urine est abondante. Une fois l’excès éliminé, l’ADH remonte et le volume revient à la normale."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Calcul. L’urine primitive formée en un jour vaut 180 L et contient 0,3 g/L d’urée. Il se forme 1,5 L d’urine à 20 g/L d’urée. a) Masse d’urée filtrée ? b) Masse éliminée ? c) Part réabsorbée ?",
+     "corrige": [
+      "a) $180 \\times 0{,}3 = 54$ g.",
+      "b) $1{,}5 \\times 20 = 30$ g.",
+      "c) $54 - 30 = 24$ g, soit $24 \\div 54 \\approx 44$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une personne a une soif intense et émet de très grandes quantités d’urine sans glucose. Propose une explication avec l’ADH et une démarche.",
+     "corrige": [
+      "Si l’ADH manque ou n’agit pas, les canaux collecteurs reprennent peu d’eau : urine abondante et diluée, puis soif.",
+      "D’autres causes existent : seul un centre de santé peut faire les examens et conclure."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Synthèse. Explique en un paragraphe comment le rein purifie le sang sans lui faire perdre ce qui est utile.",
+     "corrige": [
+      "Au glomérule, la pression fait passer l’eau et les petites molécules, tout en gardant cellules et protéines.",
+      "Le long du tube, le glucose et l’essentiel de l’eau et des sels utiles retournent au sang.",
+      "L’urée n’est que partiellement reprise, et d’autres déchets sont sécrétés.",
+      "L’urine finale concentre ainsi les déchets, et sa quantité s’ajuste aux besoins grâce à l’ADH."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi boire dès le début d’une journée chaude est-il préférable à attendre d’avoir très soif ?",
+     "corrige": [
+      "La soif apparaît quand le sang est déjà devenu plus concentré : on a déjà un manque d’eau.",
+      "Boire régulièrement compense les pertes au fur et à mesure. Le rein élimine le surplus éventuel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une personne élimine 1,5 L d’urine contenant 10 g/L de sel. Quelle masse de sel sort par les reins ? Et avec 0,8 L à 12 g/L ?",
+     "corrige": [
+      "$1{,}5 \\times 10 = 15$ g.",
+      "$0{,}8 \\times 12 = 9{,}6$ g."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On compare deux personnes après avoir bu la même quantité d’eau. La première émet rapidement beaucoup d’urine claire. La seconde avait passé la journée au soleil sans boire et émet peu d’urine. Explique la différence.",
+     "corrige": [
+      "La première était déjà bien hydratée : l’eau en plus dilue son sang, l’ADH diminue et le rein élimine l’excès.",
+      "La seconde manquait d’eau : son corps garde l’eau bue pour reconstituer ses réserves, l’ADH reste élevée plus longtemps."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Vrai ou faux, et corrige : a) l’urine est formée dans la vessie ; b) toute l’eau filtrée est éliminée ; c) l’urée est fabriquée par le foie.",
+     "corrige": [
+      "a) Faux : l’urine est formée par les néphrons des reins ; la vessie la stocke.",
+      "b) Faux : la plus grande partie est réabsorbée.",
+      "c) Vrai."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi l’analyse d’urine aide-t-elle un agent de santé ? Donne deux exemples.",
+     "corrige": [
+      "La composition de l’urine reflète le travail des reins et la composition du sang.",
+      "Du glucose peut signaler un diabète ; des protéines ou du sang peuvent signaler une atteinte du rein ou des voies urinaires. Seul l’agent de santé interprète le résultat."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une personne donne un de ses reins à un proche. Chacun peut alors vivre avec un seul rein fonctionnel. Que peut-on en déduire sur les néphrons ? Pourquoi le suivi médical reste-t-il nécessaire ?",
+     "corrige": [
+      "Un seul rein possède assez de néphrons pour assurer l’épuration.",
+      "Les néphrons détruits ne sont pas remplacés : il faut surveiller la tension et le fonctionnement du rein restant."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais dire ce qu’est l’excrétion et d’où vient l’urée.",
+      "Je sais décrire l’appareil urinaire et le néphron.",
+      "Je sais expliquer filtration, réabsorption et sécrétion.",
+      "Je sais exploiter un tableau comparant plasma et urine.",
+      "Je sais faire un bilan d’eau et expliquer l’action de l’ADH.",
+      "Je connais les signes qui doivent conduire à un centre de santé."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-respiration-gaz-1",
+   "groupe": "Respiration et échanges gazeux",
+   "titre": "Leçon 1 : l’appareil respiratoire et la ventilation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cours quelques minutes derrière un ballon sous le soleil, puis arrête-toi. Ton cœur bat vite, ta poitrine se soulève fort et souvent. Ton corps réclame plus d’air. Pourquoi ? Et par où passe cet air ? Cette leçon décrit l’appareil respiratoire et les mouvements qui le remplissent."
+    },
+    {
+     "t": "definition",
+     "texte": "La respiration désigne à la fois les mouvements qui renouvellent l’air des poumons, les échanges de gaz entre l’air, le sang et les organes, et l’utilisation du dioxygène par les cellules pour libérer de l’énergie."
+    },
+    {
+     "t": "titre",
+     "texte": "Le trajet de l’air"
+    },
+    {
+     "t": "p",
+     "texte": "L’air entre par le nez ou la bouche, passe par le pharynx, le carrefour de la gorge, puis par le larynx, qui contient les cordes vocales. Il descend dans la trachée, qui se divise en deux bronches, une par poumon. Les bronches se ramifient en bronchioles de plus en plus fines, terminées par de petits sacs, les alvéoles pulmonaires."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Nez",
+       "Réchauffe, humidifie et filtre l’air"
+      ],
+      [
+       "Trachée",
+       "Conduit maintenu ouvert par des anneaux de cartilage"
+      ],
+      [
+       "Bronches et bronchioles",
+       "Distribuent l’air"
+      ],
+      [
+       "Alvéoles",
+       "Échanges avec le sang"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La paroi des voies respiratoires porte des cils et du mucus, un liquide épais qui colle les poussières. Les cils battent et remontent ce mucus vers la gorge. La fumée abîme ces cils. Respirer par le nez est donc préférable quand c’est possible, car l’air y est mieux filtré avant d’atteindre les poumons. Pendant l’harmattan, l’air chargé de poussière fatigue les voies respiratoires : se couvrir le nez et la bouche limite ce que l’on inhale."
+    },
+    {
+     "t": "titre",
+     "texte": "La cage thoracique et le diaphragme"
+    },
+    {
+     "t": "definition",
+     "texte": "Le diaphragme est un muscle en forme de dôme qui sépare la poitrine de l’abdomen. C’est le principal muscle de la respiration."
+    },
+    {
+     "t": "p",
+     "texte": "Les poumons n’ont pas de muscles pour se gonfler eux-mêmes. Ils sont entourés par la plèvre, deux fines membranes qui les rendent solidaires de la paroi de la poitrine. Quand la cage thoracique s’agrandit, les poumons suivent."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Inspiration",
+      "Expiration au repos"
+     ],
+     "lignes": [
+      [
+       "Diaphragme",
+       "Se contracte, s’abaisse",
+       "Se relâche, remonte"
+      ],
+      [
+       "Côtes",
+       "Montent",
+       "Redescendent"
+      ],
+      [
+       "Volume des poumons",
+       "Augmente",
+       "Diminue"
+      ],
+      [
+       "Sens de l’air",
+       "Entre",
+       "Sort"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quand le volume augmente, la pression de l’air dans les poumons devient un peu plus faible que celle de l’extérieur : l’air entre. Quand le volume diminue, la pression devient un peu plus forte : l’air sort. Au repos, l’expiration se fait sans effort. Pour souffler fort, des muscles supplémentaires s’activent, notamment ceux de l’abdomen."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire un modèle de la cage thoracique",
+     "etapes": [
+      "Coupe le fond d’une bouteille en plastique avec un adulte.",
+      "Fixe un ballon à un tube passant par le bouchon, ballon à l’intérieur.",
+      "Ferme le fond avec une membrane souple bien attachée.",
+      "Tire la membrane vers le bas : le ballon se gonfle. Relâche : il se dégonfle."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le modèle précédent, que représentent le ballon, le tube, la membrane et la bouteille ?",
+     "corrige": [
+      "Ballon : un poumon. Tube : la trachée.",
+      "Membrane : le diaphragme. Bouteille : la cage thoracique.",
+      "Limite : les côtes ne bougent pas dans ce modèle."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Mesurer la ventilation"
+    },
+    {
+     "t": "definition",
+     "texte": "La fréquence respiratoire est le nombre de cycles, une inspiration suivie d’une expiration, par minute. Le volume courant est le volume d’air d’un cycle. Le débit ventilatoire est le volume d’air renouvelé par minute."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{débit} = \\text{volume courant} \\times \\text{fréquence}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Au repos, un élève fait 14 cycles par minute de 0,5 L. Après une course, 30 cycles de 1,5 L. Compare les débits.",
+     "corrige": [
+      "Repos : $0{,}5 \\times 14 = 7$ L par minute.",
+      "Après la course : $1{,}5 \\times 30 = 45$ L par minute.",
+      "Le débit est multiplié par $45 \\div 7$, soit environ 6,4."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "L’air suit : nez, pharynx, larynx, trachée, bronches, bronchioles, alvéoles. Le diaphragme et les muscles des côtes font varier le volume de la poitrine."
+    },
+    {
+     "t": "titre",
+     "texte": "Les volumes d’air"
+    },
+    {
+     "t": "p",
+     "texte": "Tes poumons ne se vident jamais complètement. Après une expiration forcée, il reste un volume d’air appelé volume résiduel. La capacité vitale est le plus grand volume que l’on peut expirer après une inspiration maximale. On la mesure avec un appareil, le spiromètre. Elle dépend de l’âge, de la taille, du sexe et de l’entraînement."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Volume, valeurs fictives",
+      "Quantité"
+     ],
+     "lignes": [
+      [
+       "Volume courant",
+       "0,5 L"
+      ],
+      [
+       "Réserve inspiratoire",
+       "2,5 L"
+      ],
+      [
+       "Réserve expiratoire",
+       "1,2 L"
+      ],
+      [
+       "Volume résiduel",
+       "1,1 L"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La réserve inspiratoire est l’air que l’on peut encore inspirer après une inspiration normale. La réserve expiratoire est l’air que l’on peut encore souffler après une expiration normale."
+    },
+    {
+     "t": "exemple",
+     "enonce": "À partir de ce tableau, calcule la capacité vitale et le volume total des poumons.",
+     "corrige": [
+      "Capacité vitale : $2{,}5 + 0{,}5 + 1{,}2 = 4{,}2$ L.",
+      "Volume total : $4{,}2 + 1{,}1 = 5{,}3$ L."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que fait le diaphragme pendant l’inspiration ?",
+     "corrige": [
+      "Il se contracte et s’abaisse, ce qui augmente le volume de la poitrine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une blessure fait entrer de l’air entre les deux feuillets de la plèvre d’un poumon. Pourquoi ce poumon ne se gonfle-t-il plus bien ?",
+     "corrige": [
+      "Le poumon n’est plus solidaire de la paroi de la poitrine.",
+      "Quand la cage s’agrandit, il ne suit plus et se rétracte. C’est une urgence médicale."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-respiration-gaz-2",
+   "groupe": "Respiration et échanges gazeux",
+   "titre": "Leçon 2 : les échanges dans les poumons",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "L’air que tu rejettes n’est pas le même que celui que tu as inspiré. Souffle sur une vitre : de la buée apparaît. Souffle dans de l’eau de chaux : elle se trouble. Ton corps a modifié l’air. Cette leçon étudie ces changements et l’endroit où ils se font."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer l’air inspiré et l’air expiré"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Gaz",
+      "Air inspiré",
+      "Air expiré"
+     ],
+     "lignes": [
+      [
+       "Dioxygène",
+       "environ 21 %",
+       "environ 16 %"
+      ],
+      [
+       "Dioxyde de carbone",
+       "environ 0,04 %",
+       "environ 4 %"
+      ],
+      [
+       "Diazote",
+       "environ 78 %",
+       "environ 78 %"
+      ],
+      [
+       "Vapeur d’eau",
+       "variable",
+       "plus abondante"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces valeurs sont des ordres de grandeur. L’air expiré contient encore beaucoup de dioxygène. C’est pourquoi l’air soufflé par un secouriste peut aider une personne qui ne respire plus. Le diazote n’est pas utilisé par le corps : sa proportion reste presque la même."
+    },
+    {
+     "t": "definition",
+     "texte": "L’eau de chaux est un liquide clair qui devient trouble en présence de dioxyde de carbone."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On fait passer de l’air ambiant dans un tube d’eau de chaux et de l’air expiré dans un autre, pendant la même durée. Seul le second devient nettement trouble. Que conclure ?",
+     "corrige": [
+      "Les deux tubes diffèrent par l’origine de l’air.",
+      "L’air expiré contient bien plus de dioxyde de carbone que l’air ambiant."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "On n’inspire pas seulement du dioxygène et on n’expire pas seulement du dioxyde de carbone. On inspire et on expire un mélange : seules les proportions changent."
+    },
+    {
+     "t": "titre",
+     "texte": "Les alvéoles, lieu des échanges"
+    },
+    {
+     "t": "definition",
+     "texte": "Une alvéole pulmonaire est un petit sac d’air à la paroi très mince, entouré d’un réseau de capillaires sanguins."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Caractère des alvéoles",
+      "Avantage"
+     ],
+     "lignes": [
+      [
+       "Très nombreuses, des centaines de millions",
+       "Grande surface d’échange"
+      ],
+      [
+       "Paroi très mince",
+       "Trajet court pour les gaz"
+      ],
+      [
+       "Surface humide",
+       "Les gaz s’y dissolvent"
+      ],
+      [
+       "Riche réseau de capillaires",
+       "Sang renouvelé sans cesse"
+      ],
+      [
+       "Air renouvelé par la ventilation",
+       "La différence de concentration se maintient"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La diffusion des gaz"
+    },
+    {
+     "t": "definition",
+     "texte": "La diffusion est le passage d’une substance d’une zone où elle est plus concentrée vers une zone où elle l’est moins. Pour un gaz, on compare des pressions partielles : la part de la pression due à ce gaz."
+    },
+    {
+     "t": "p",
+     "texte": "Le sang qui arrive aux poumons est pauvre en dioxygène et riche en dioxyde de carbone. Dans les alvéoles, c’est l’inverse. Le dioxygène passe donc de l’air vers le sang. Le dioxyde de carbone passe du sang vers l’air."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Pression partielle",
+      "Air des alvéoles",
+      "Sang qui arrive"
+     ],
+     "lignes": [
+      [
+       "Dioxygène",
+       "13,3 kPa",
+       "5,3 kPa"
+      ],
+      [
+       "Dioxyde de carbone",
+       "5,3 kPa",
+       "6,1 kPa"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces valeurs sont des ordres de grandeur au repos. Le kilopascal, noté kPa, est une unité de pression. La différence est plus petite pour le dioxyde de carbone, mais il traverse beaucoup plus facilement : les quantités échangées restent comparables."
+    },
+    {
+     "t": "exemple",
+     "enonce": "À partir du tableau, calcule la différence de pression pour chaque gaz et indique son sens de passage.",
+     "corrige": [
+      "Dioxygène : $13{,}3 - 5{,}3 = 8$ kPa, de l’alvéole vers le sang.",
+      "Dioxyde de carbone : $6{,}1 - 5{,}3 = 0{,}8$ kPa, du sang vers l’alvéole."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Expliquer un échange de gaz",
+     "etapes": [
+      "Indique les concentrations ou pressions des deux côtés.",
+      "Déduis le sens : du plus élevé vers le plus faible.",
+      "Cite les caractères de la surface qui rendent le passage efficace."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Aux poumons, le dioxygène passe des alvéoles au sang et le dioxyde de carbone du sang aux alvéoles, par diffusion."
+    },
+    {
+     "t": "titre",
+     "texte": "Une expérience sur la surface"
+    },
+    {
+     "t": "p",
+     "texte": "Pour comprendre l’intérêt des petits sacs, imagine un cube de 2 cm de côté. Sa surface vaut 24 cm². Découpe-le en 8 petits cubes de 1 cm de côté : la surface totale devient 48 cm². Le volume est le même, mais la surface de contact a doublé. Des millions d’alvéoles minuscules offrent de la même façon une surface immense dans un volume réduit."
+    },
+    {
+     "t": "formule",
+     "texte": "6 \\times 2^2 = 24 \\qquad 8 \\times 6 \\times 1^2 = 48"
+    },
+    {
+     "t": "exemple",
+     "enonce": "On découpe un cube de 4 cm de côté en cubes de 1 cm. Par combien la surface totale est-elle multipliée ?",
+     "corrige": [
+      "Grand cube : $6 \\times 4^2 = 96$ cm².",
+      "Il y a $4^3 = 64$ petits cubes : $64 \\times 6 = 384$ cm².",
+      "La surface est multipliée par $384 \\div 96 = 4$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Respirer dans l’eau, et ailleurs"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Animal",
+      "Surface d’échange"
+     ],
+     "lignes": [
+      [
+       "Poisson",
+       "Branchies"
+      ],
+      [
+       "Insecte",
+       "Trachées, de fins tubes d’air"
+      ],
+      [
+       "Ver de terre",
+       "Peau humide"
+      ],
+      [
+       "Être humain",
+       "Alvéoles des poumons"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le capitaine du fleuve Niger respire avec ses branchies : l’eau entre par la bouche et passe sur de fines lamelles riches en sang. Malgré leurs différences, ces surfaces ont les mêmes qualités : elles sont grandes, minces, humides, et l’air ou l’eau à leur contact se renouvelle."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois caractères des alvéoles favorables aux échanges.",
+     "corrige": [
+      "Grande surface totale, paroi mince, nombreux capillaires."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La fumée du tabac peut détruire les parois entre les alvéoles et former de grandes cavités. Pourquoi la personne s’essouffle-t-elle ?",
+     "corrige": [
+      "Quelques grandes cavités offrent moins de surface que de nombreux petits sacs.",
+      "Moins de dioxygène passe dans le sang à chaque respiration."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-respiration-gaz-3",
+   "groupe": "Respiration et échanges gazeux",
+   "titre": "Leçon 3 : du sang aux cellules",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le dioxygène entré dans le sang n’y reste pas. Il est destiné aux cellules de tout le corps. Les muscles d’un coureur en consomment beaucoup. Cette leçon suit le dioxygène jusqu’aux cellules et montre à quoi il sert."
+    },
+    {
+     "t": "titre",
+     "texte": "Le transport par le sang"
+    },
+    {
+     "t": "definition",
+     "texte": "L’hémoglobine est une protéine des globules rouges qui fixe le dioxygène. Liée au dioxygène, elle s’appelle oxyhémoglobine et donne au sang une couleur rouge vif."
+    },
+    {
+     "t": "p",
+     "texte": "Une petite part du dioxygène est dissoute dans le plasma, la partie liquide du sang. La grande majorité voyage fixée à l’hémoglobine. Le dioxyde de carbone voyage surtout dans le plasma, sous une forme transformée, les ions hydrogénocarbonate. Une petite part reste dissoute et une autre est fixée à l’hémoglobine."
+    },
+    {
+     "t": "p",
+     "texte": "En altitude, l’air contient la même proportion de dioxygène mais sa pression est plus faible. Le corps s’adapte peu à peu, notamment en fabriquant plus de globules rouges."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lieu",
+      "Dioxygène",
+      "Dioxyde de carbone"
+     ],
+     "lignes": [
+      [
+       "Aux poumons",
+       "Entre dans le sang",
+       "Sort du sang"
+      ],
+      [
+       "Dans les organes",
+       "Sort du sang",
+       "Entre dans le sang"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le monoxyde de carbone, produit par un feu ou un moteur dans un lieu mal aéré, se fixe sur l’hémoglobine à la place du dioxygène. Il est invisible, sans odeur et peut tuer. N’allume jamais un fourneau à charbon dans une chambre fermée. En cas de malaise, sors à l’air libre et appelle les secours."
+    },
+    {
+     "t": "titre",
+     "texte": "La double circulation"
+    },
+    {
+     "t": "p",
+     "texte": "Le cœur droit envoie le sang pauvre en dioxygène aux poumons. Le sang revient des poumons, riche en dioxygène, dans le cœur gauche, qui l’envoie à tous les organes. Puis le sang appauvri revient au cœur droit."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Vaisseaux",
+      "Sang"
+     ],
+     "lignes": [
+      [
+       "Artères pulmonaires",
+       "Pauvre en dioxygène"
+      ],
+      [
+       "Veines pulmonaires",
+       "Riche en dioxygène"
+      ],
+      [
+       "Aorte",
+       "Riche en dioxygène"
+      ],
+      [
+       "Veines caves",
+       "Pauvre en dioxygène"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La respiration cellulaire"
+    },
+    {
+     "t": "definition",
+     "texte": "La respiration cellulaire est la dégradation de matières organiques, comme le glucose, avec du dioxygène. Elle libère de l’énergie et produit du dioxyde de carbone et de l’eau. Elle se déroule en grande partie dans les mitochondries."
+    },
+    {
+     "t": "formule",
+     "texte": "C_6H_{12}O_6 + 6\\,O_2 \\rightarrow 6\\,CO_2 + 6\\,H_2O"
+    },
+    {
+     "t": "p",
+     "texte": "Une partie de l’énergie libérée est stockée dans une molécule, l’ATP, que la cellule utilise pour se contracter, transporter ou fabriquer. Le reste devient de la chaleur. C’est pourquoi tu as chaud quand tu fais du sport."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un muscle reçoit un sang contenant 20 mL de dioxygène pour 100 mL de sang. Le sang qui en sort en contient 6 mL. Quelle quantité est prélevée pour 100 mL ? Et pour 500 mL de sang ?",
+     "corrige": [
+      "Pour 100 mL : $20 - 6 = 14$ mL.",
+      "Pour 500 mL : $14 \\times 5 = 70$ mL de dioxygène."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Sans assez de dioxygène : la fermentation"
+    },
+    {
+     "t": "p",
+     "texte": "Lors d’un effort très intense, le dioxygène peut ne pas suffire. Le muscle utilise alors en plus une voie sans dioxygène, la fermentation lactique, qui produit du lactate et peu d’ATP. Elle ne permet de tenir qu’un temps limité."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Respiration",
+      "Fermentation lactique"
+     ],
+     "lignes": [
+      [
+       "Dioxygène",
+       "Nécessaire",
+       "Non"
+      ],
+      [
+       "Produits",
+       "Dioxyde de carbone, eau",
+       "Lactate"
+      ],
+      [
+       "Énergie",
+       "Beaucoup",
+       "Peu"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Comment la respiration s’adapte"
+    },
+    {
+     "t": "p",
+     "texte": "Pendant l’effort, les muscles produisent plus de dioxyde de carbone. Des capteurs détectent ce changement du sang, et un centre situé à la base du cerveau, dans le bulbe rachidien, accélère et amplifie la respiration. Le cœur bat aussi plus vite. Tout cela se fait sans que tu y penses."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Au repos, un muscle prend 40 mL de dioxygène par minute. Pendant une course, 1 200 mL. Par combien la consommation est-elle multipliée et comment le corps fournit-il ce supplément ?",
+     "corrige": [
+      "$1\\,200 \\div 40 = 30$ : elle est multipliée par 30.",
+      "La ventilation augmente, le cœur bat plus vite et plus fort, et davantage de sang est dirigé vers les muscles actifs, qui prélèvent aussi une plus grande part du dioxygène."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Protéger ses poumons"
+    },
+    {
+     "t": "p",
+     "texte": "La fumée de tabac, la fumée des feux dans les cuisines fermées et les poussières irritent les voies respiratoires. Cuisiner dehors ou dans un lieu bien aéré protège surtout les femmes et les enfants. Une toux qui dure plus de deux semaines doit être examinée dans un centre de santé : la tuberculose, une maladie des poumons due à une bactérie, se soigne."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le sang transporte le dioxygène grâce à l’hémoglobine. Les cellules l’utilisent pour libérer l’énergie du glucose et rejettent du dioxyde de carbone."
+    },
+    {
+     "t": "titre",
+     "texte": "L’entraînement"
+    },
+    {
+     "t": "p",
+     "texte": "Une pratique régulière du sport renforce le cœur et les muscles respiratoires. Le cœur envoie plus de sang à chaque battement et les muscles utilisent mieux le dioxygène. Au repos, une personne entraînée a souvent un cœur qui bat moins vite. Bouger chaque jour, par la marche, le vélo ou le jeu, profite à tous."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Le cœur d’un élève envoie 70 mL de sang par battement à 75 battements par minute. Celui d’un coureur entraîné envoie 105 mL par battement. À combien de battements fournit-il le même débit ?",
+     "corrige": [
+      "Débit de l’élève : $70 \\times 75 = 5\\,250$ mL par minute.",
+      "Coureur : $5\\,250 \\div 105 = 50$ battements par minute."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Complète : la respiration cellulaire consomme du glucose et du ... et produit du ... , de l’eau et de l’énergie.",
+     "corrige": [
+      "Dioxygène ; dioxyde de carbone."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi le sang des artères pulmonaires est-il pauvre en dioxygène, alors que ce sont des artères ?",
+     "corrige": [
+      "Une artère est un vaisseau qui part du cœur.",
+      "Les artères pulmonaires partent du cœur droit, qui reçoit le sang revenu des organes : il a déjà cédé une partie de son dioxygène."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--f-respiration-gaz-4",
+   "groupe": "Respiration et échanges gazeux",
+   "titre": "Exercices corrigés : la respiration",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Fais chaque exercice sur ton cahier avant de regarder le corrigé. Les valeurs sont des données fictives, sauf celles des tableaux de la leçon 2."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range dans l’ordre du trajet de l’air inspiré : bronches, trachée, alvéoles, nez, bronchioles, larynx, pharynx.",
+     "corrige": [
+      "Nez, pharynx, larynx, trachée, bronches, bronchioles, alvéoles."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que devient l’eau de chaux quand on y souffle, et pourquoi ?",
+     "corrige": [
+      "Elle se trouble, car l’air expiré est riche en dioxyde de carbone."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le débit ventilatoire d’une personne qui fait 16 cycles par minute avec un volume courant de 0,45 L.",
+     "corrige": [
+      "$0{,}45 \\times 16 = 7{,}2$ L par minute."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un sportif entraîné a au repos la même quantité de dioxygène à fournir qu’une personne non entraînée. Son débit est de 6 L par minute avec 10 cycles. L’autre a le même débit avec 15 cycles. Calcule les volumes courants.",
+     "corrige": [
+      "Sportif : $6 \\div 10 = 0{,}6$ L.",
+      "Autre personne : $6 \\div 15 = 0{,}4$ L.",
+      "Le sportif respire moins souvent mais plus profondément."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans 2 000 mL d’air inspiré à 21 % de dioxygène et expirés à 16 %, quel volume de dioxygène a été absorbé, en supposant le volume d’air inchangé ?",
+     "corrige": [
+      "Différence : $21 - 16 = 5$ %.",
+      "Volume : $2\\,000 \\times 0{,}05 = 100$ mL."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi on a la respiration rapide et la peau chaude pendant un effort.",
+     "corrige": [
+      "Les muscles consomment plus de dioxygène et produisent plus de dioxyde de carbone : la respiration accélère.",
+      "La respiration cellulaire libère aussi de la chaleur, d’où la sensation de chaud et la sueur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Expérience. Deux bocaux fermés contiennent des grains de sorgho : A, des grains en germination ; B, des grains tués par ébullition puis rincés avec de l’eau désinfectée. Au bout de deux jours, l’eau de chaux se trouble avec l’air de A, pas avec celui de B. a) Conclure. b) À quoi sert B ? c) Pourquoi désinfecter ?",
+     "corrige": [
+      "a) Les grains vivants rejettent du dioxyde de carbone : ils respirent.",
+      "b) B est le témoin : il montre que le trouble vient des êtres vivants et non du bocal ou des grains morts.",
+      "c) Pour éviter que des microbes, qui respirent aussi, se développent dans B et faussent le résultat."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document. Fréquence respiratoire d’un élève, par minute : repos, 15 ; marche, 20 ; course, 32 ; une minute après, 26 ; cinq minutes après, 16. a) Décris. b) Explique le retour progressif. c) Cite une grandeur à mesurer en plus pour calculer le débit.",
+     "corrige": [
+      "a) La fréquence augmente avec l’effort, puis redescend vers la valeur de repos.",
+      "b) Après l’arrêt, les muscles ont encore besoin de dioxygène pour reconstituer leurs réserves et il faut éliminer le dioxyde de carbone en excès.",
+      "c) Le volume courant."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Raisonnement. Une personne anémiée a des poumons normaux mais s’essouffle vite. Explique.",
+     "corrige": [
+      "L’anémie est un manque d’hémoglobine.",
+      "Le sang fixe et transporte moins de dioxygène, même si les alvéoles fonctionnent bien.",
+      "Les muscles sont mal ravitaillés à l’effort : le corps accélère la respiration et le cœur. Un centre de santé doit chercher la cause."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Synthèse. Suis une molécule de dioxygène depuis l’air jusqu’à une cellule musculaire du mollet.",
+     "corrige": [
+      "Inspiration : le diaphragme s’abaisse, l’air passe par les voies respiratoires jusqu’à une alvéole.",
+      "Elle diffuse à travers la paroi mince vers un capillaire et se fixe à l’hémoglobine d’un globule rouge.",
+      "Le sang regagne le cœur gauche, part par l’aorte puis par des artères vers la jambe.",
+      "Dans un capillaire du mollet, elle quitte l’hémoglobine, diffuse jusqu’à la cellule et sert dans une mitochondrie à la respiration cellulaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi est-il dangereux de dormir dans une pièce fermée avec un fourneau à charbon allumé ?",
+     "corrige": [
+      "La combustion consomme du dioxygène et, mal alimentée en air, produit du monoxyde de carbone.",
+      "Ce gaz se fixe sur l’hémoglobine et empêche le transport du dioxygène. Endormi, on ne sent rien."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Calcul. Une personne a une fréquence de 12 cycles par minute, un volume courant de 0,5 L, et environ 0,15 L de chaque inspiration reste dans les conduits sans atteindre les alvéoles. a) Calcule le débit total. b) Calcule le débit qui atteint les alvéoles. c) Compare avec une respiration de 24 cycles de 0,25 L. Données fictives.",
+     "corrige": [
+      "a) $0{,}5 \\times 12 = 6$ L par minute.",
+      "b) $(0{,}5 - 0{,}15) \\times 12 = 4{,}2$ L par minute.",
+      "c) Débit total : $0{,}25 \\times 24 = 6$ L. Aux alvéoles : $(0{,}25 - 0{,}15) \\times 24 = 2{,}4$ L. Une respiration rapide et superficielle renouvelle moins l’air des alvéoles."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève dit : « Les plantes respirent la nuit, les humains respirent seulement quand ils sont éveillés. » Corrige les deux erreurs.",
+     "corrige": [
+      "Les plantes respirent jour et nuit ; le jour, la photosynthèse masque cet échange dans les parties vertes.",
+      "L’être humain respire aussi pendant le sommeil : un centre du cerveau commande les mouvements sans qu’on y pense, et toutes les cellules consomment du dioxygène en permanence."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais nommer le trajet de l’air et expliquer les mouvements respiratoires.",
+      "Je sais calculer un débit ventilatoire.",
+      "Je sais comparer air inspiré et air expiré.",
+      "Je sais expliquer les échanges par diffusion et les caractères des alvéoles.",
+      "Je sais décrire le transport des gaz et la respiration cellulaire.",
+      "Je connais les gestes qui protègent les poumons."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "11E-S-svt--q-digestion-absorption",
+   "groupe": "Digestion et absorption",
+   "titre": "Quiz : digestion et absorption",
+   "questions": [
+    {
+     "q": "Quel nutriment obtient-on à la fin de la digestion de l’amidon ?",
+     "choix": [
+      "Des acides aminés",
+      "Des acides gras",
+      "Du glucose",
+      "De la bile"
+     ],
+     "bonne": 2,
+     "explication": "L’amidon est une longue chaîne de glucoses."
+    },
+    {
+     "q": "Où commence la digestion chimique de l’amidon ?",
+     "choix": [
+      "Dans la bouche",
+      "Dans le gros intestin",
+      "Dans le foie"
+     ],
+     "bonne": 0,
+     "explication": "La salive contient de l’amylase."
+    },
+    {
+     "q": "Quelle enzyme agit dans l’estomac ?",
+     "choix": [
+      "La maltase",
+      "La pepsine",
+      "La trypsine",
+      "La bile"
+     ],
+     "bonne": 1,
+     "explication": "La pepsine commence à découper les protéines dans un milieu acide."
+    },
+    {
+     "q": "Que fait la bile ?",
+     "choix": [
+      "Elle découpe l’amidon",
+      "Elle absorbe l’eau",
+      "Elle transporte le glucose",
+      "Elle disperse les graisses en gouttelettes"
+     ],
+     "bonne": 3,
+     "explication": "Elle n’est pas une enzyme, mais elle aide la lipase."
+    },
+    {
+     "q": "Une enzyme qui a bouilli :",
+     "choix": [
+      "reste détruite même refroidie",
+      "redevient active au froid",
+      "devient plus rapide"
+     ],
+     "bonne": 0,
+     "explication": "La chaleur forte la déforme de manière durable."
+    },
+    {
+     "q": "Où se fait l’essentiel de l’absorption des nutriments ?",
+     "choix": [
+      "Dans la bouche",
+      "Dans l’œsophage",
+      "Dans l’intestin grêle",
+      "Dans le gros intestin"
+     ],
+     "bonne": 2,
+     "explication": "Sa surface est très grande grâce aux villosités."
+    },
+    {
+     "q": "Où passent la plupart des graisses digérées ?",
+     "choix": [
+      "Directement dans les muscles",
+      "Dans la lymphe",
+      "Dans les poumons"
+     ],
+     "bonne": 1,
+     "explication": "Elles rejoignent ensuite le sang."
+    },
+    {
+     "q": "Quel organe reçoit d’abord le sang venant de l’intestin ?",
+     "choix": [
+      "Le cerveau",
+      "Le rein",
+      "La rate seulement",
+      "Le foie"
+     ],
+     "bonne": 3,
+     "explication": "Il arrive par la veine porte hépatique."
+    },
+    {
+     "q": "Quel réactif détecte l’amidon ?",
+     "choix": [
+      "L’eau de chaux",
+      "L’eau iodée",
+      "La liqueur de Fehling"
+     ],
+     "bonne": 1,
+     "explication": "Elle devient bleu-noir avec l’amidon."
+    },
+    {
+     "q": "Que désigne le péristaltisme ?",
+     "choix": [
+      "Les vagues de contraction qui poussent les aliments",
+      "La fabrication de la salive",
+      "L’absorption de l’eau"
+     ],
+     "bonne": 0,
+     "explication": "Les muscles de la paroi du tube digestif le réalisent."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--q-excretion-rein",
+   "groupe": "L’excrétion et le rôle du rein",
+   "titre": "Quiz : l’excrétion et le rein",
+   "questions": [
+    {
+     "q": "Où est fabriquée l’urée ?",
+     "choix": [
+      "Dans le rein",
+      "Dans la vessie",
+      "Dans le foie",
+      "Dans les poumons"
+     ],
+     "bonne": 2,
+     "explication": "Le foie la fabrique, le rein l’élimine."
+    },
+    {
+     "q": "Quelle est l’unité de fonctionnement du rein ?",
+     "choix": [
+      "Le néphron",
+      "La villosité",
+      "L’alvéole",
+      "Le neurone"
+     ],
+     "bonne": 0,
+     "explication": "Chaque rein en contient environ un million."
+    },
+    {
+     "q": "Où a lieu la filtration ?",
+     "choix": [
+      "Dans le bassinet",
+      "Au glomérule",
+      "Dans l’uretère",
+      "Dans la vessie"
+     ],
+     "bonne": 1,
+     "explication": "La pression du sang pousse le plasma vers la capsule."
+    },
+    {
+     "q": "Que trouve-t-on normalement dans l’urine ?",
+     "choix": [
+      "Du glucose en quantité",
+      "Des globules rouges",
+      "Des protéines en quantité",
+      "De l’urée"
+     ],
+     "bonne": 3,
+     "explication": "L’urée est un déchet éliminé par le rein."
+    },
+    {
+     "q": "Chez une personne à glycémie normale, le glucose filtré est :",
+     "choix": [
+      "entièrement réabsorbé",
+      "entièrement éliminé",
+      "stocké dans la vessie"
+     ],
+     "bonne": 0,
+     "explication": "L’urine normale n’en contient pas."
+    },
+    {
+     "q": "Que fait l’ADH ?",
+     "choix": [
+      "Elle filtre le sang",
+      "Elle fabrique l’urée",
+      "Elle augmente la réabsorption de l’eau",
+      "Elle vide la vessie"
+     ],
+     "bonne": 2,
+     "explication": "Elle agit sur les canaux collecteurs."
+    },
+    {
+     "q": "Par forte chaleur sans boire, l’urine devient :",
+     "choix": [
+      "abondante et claire",
+      "rare et foncée",
+      "riche en glucose"
+     ],
+     "bonne": 1,
+     "explication": "Le corps économise l’eau."
+    },
+    {
+     "q": "Quel conduit relie le rein à la vessie ?",
+     "choix": [
+      "L’urètre",
+      "L’artère rénale",
+      "Le canal cholédoque",
+      "L’uretère"
+     ],
+     "bonne": 3,
+     "explication": "L’urètre, lui, conduit l’urine hors du corps."
+    },
+    {
+     "q": "Avec 160 L filtrés et 2 L d’urine, combien d’eau est récupérée ?",
+     "choix": [
+      "158 L",
+      "162 L",
+      "80 L"
+     ],
+     "bonne": 0,
+     "explication": "$160 - 2 = 158$ L."
+    },
+    {
+     "q": "À quoi sert la dialyse ?",
+     "choix": [
+      "À digérer les protéines",
+      "À retirer déchets et eau en excès du sang",
+      "À produire de l’ADH"
+     ],
+     "bonne": 1,
+     "explication": "Elle remplace en partie des reins défaillants."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-svt--q-respiration-gaz",
+   "groupe": "Respiration et échanges gazeux",
+   "titre": "Quiz : respiration et échanges gazeux",
+   "questions": [
+    {
+     "q": "Où se font les échanges de gaz entre l’air et le sang ?",
+     "choix": [
+      "Dans la trachée",
+      "Dans les bronches",
+      "Dans le larynx",
+      "Dans les alvéoles"
+     ],
+     "bonne": 3,
+     "explication": "Leur paroi est très mince et entourée de capillaires."
+    },
+    {
+     "q": "Quel muscle principal se contracte à l’inspiration ?",
+     "choix": [
+      "Le diaphragme",
+      "Le biceps",
+      "Le cœur",
+      "La langue"
+     ],
+     "bonne": 0,
+     "explication": "En s’abaissant, il augmente le volume de la poitrine."
+    },
+    {
+     "q": "L’air expiré contient environ :",
+     "choix": [
+      "0 % de dioxygène",
+      "16 % de dioxygène",
+      "21 % de dioxyde de carbone"
+     ],
+     "bonne": 1,
+     "explication": "Une partie seulement du dioxygène est prélevée."
+    },
+    {
+     "q": "Comment le dioxygène passe-t-il de l’alvéole au sang ?",
+     "choix": [
+      "Par transport dans le mucus",
+      "Par digestion",
+      "Par diffusion",
+      "Par les cils"
+     ],
+     "bonne": 2,
+     "explication": "Il va de la pression partielle la plus forte vers la plus faible."
+    },
+    {
+     "q": "Quelle molécule transporte la plus grande partie du dioxygène ?",
+     "choix": [
+      "Le glucose",
+      "L’hémoglobine",
+      "L’amidon"
+     ],
+     "bonne": 1,
+     "explication": "Elle se trouve dans les globules rouges."
+    },
+    {
+     "q": "Avec 12 cycles par minute de 0,5 L, le débit est :",
+     "choix": [
+      "6 L par minute",
+      "24 L par minute",
+      "12,5 L par minute",
+      "2,4 L par minute"
+     ],
+     "bonne": 0,
+     "explication": "$0{,}5 \\times 12 = 6$."
+    },
+    {
+     "q": "Quels sont les produits de la respiration cellulaire du glucose ?",
+     "choix": [
+      "Dioxygène et amidon",
+      "Lactate seul",
+      "Dioxyde de carbone et eau"
+     ],
+     "bonne": 2,
+     "explication": "Elle libère aussi de l’énergie."
+    },
+    {
+     "q": "Quel gaz d’un feu mal aéré prend la place du dioxygène sur l’hémoglobine ?",
+     "choix": [
+      "Le diazote",
+      "Le dioxyde de carbone",
+      "La vapeur d’eau",
+      "Le monoxyde de carbone"
+     ],
+     "bonne": 3,
+     "explication": "Il est invisible, sans odeur et dangereux."
+    },
+    {
+     "q": "Quel témoin placer face à des graines qui germent dans un bocal ?",
+     "choix": [
+      "Un bocal avec des graines mortes désinfectées",
+      "Un bocal plus grand avec les mêmes graines",
+      "Aucun"
+     ],
+     "bonne": 0,
+     "explication": "Il ne diffère que par le fait que les graines sont vivantes ou non."
+    },
+    {
+     "q": "Pendant un effort très intense, le muscle peut ajouter :",
+     "choix": [
+      "la photosynthèse",
+      "la fermentation lactique",
+      "la digestion"
+     ],
+     "bonne": 1,
+     "explication": "Elle produit du lactate et peu d’ATP, sans dioxygène."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

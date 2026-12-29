@@ -5012,6 +5012,2211 @@
      ]
     }
    ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-plane-1",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Leçon 1 : relations dans le triangle rectangle",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un maçon veut vérifier que deux murs font bien un angle droit. Il marque 3 m sur l’un, 4 m sur l’autre, puis mesure la distance entre les deux marques. S’il trouve 5 m, l’angle est droit. Il utilise sans instrument compliqué une relation entre les longueurs d’un triangle : c’est la géométrie métrique, la géométrie qui mesure."
+    },
+    {
+     "t": "titre",
+     "texte": "Le théorème de Pythagore et sa réciproque"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$. Le côté $[BC]$, opposé à l’angle droit, s’appelle l’hypoténuse. C’est le plus long côté."
+    },
+    {
+     "t": "retenir",
+     "texte": "Réciproque : si $BC^2 = AB^2 + AC^2$, alors le triangle $ABC$ est rectangle en $A$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un triangle a pour côtés 9, 12 et 15. Est-il rectangle ?",
+     "corrige": [
+      "Le plus grand côté est 15 : $15^2 = 225$.",
+      "$9^2 + 12^2 = 81 + 144 = 225$.",
+      "Les deux résultats sont égaux : le triangle est rectangle, et l’angle droit est opposé au côté de 15."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi Pythagore est vrai"
+    },
+    {
+     "t": "p",
+     "texte": "Dessine un carré de côté $b + c$. Sur chacun de ses côtés, place un point qui le partage en un morceau de longueur $b$ et un morceau de longueur $c$, toujours en tournant dans le même sens. Relie les quatre points : tu obtiens un carré de côté $a$, entouré de quatre triangles rectangles identiques de côtés $b$, $c$, $a$."
+    },
+    {
+     "t": "p",
+     "texte": "L’aire du grand carré vaut $(b+c)^2$. Elle vaut aussi l’aire du petit carré plus celle des quatre triangles, soit $a^2 + 4 \\times \\dfrac{bc}{2}$. Donc $b^2 + 2bc + c^2 = a^2 + 2bc$. Il reste $a^2 = b^2 + c^2$."
+    },
+    {
+     "t": "titre",
+     "texte": "Les relations avec la hauteur"
+    },
+    {
+     "t": "p",
+     "texte": "Trace un triangle rectangle : un segment $[BC]$ de 10 cm, son milieu $O$, le demi-cercle de centre $O$ et de rayon 5 cm, puis un point $A$ sur ce demi-cercle. Le triangle $ABC$ est rectangle en $A$. Avec l’équerre, trace la hauteur $[AH]$, perpendiculaire à $(BC)$."
+    },
+    {
+     "t": "p",
+     "texte": "Les triangles $ABH$ et $CBA$ ont tous deux un angle droit et partagent l’angle en $B$. Leurs angles sont égaux deux à deux : ils sont semblables, leurs côtés sont proportionnels. On a $\\dfrac{BA}{BC} = \\dfrac{BH}{BA}$, d’où la première relation. Les autres s’obtiennent de la même façon."
+    },
+    {
+     "t": "formule",
+     "texte": "AB^2 = BH \\times BC"
+    },
+    {
+     "t": "formule",
+     "texte": "AC^2 = CH \\times CB"
+    },
+    {
+     "t": "formule",
+     "texte": "AH^2 = BH \\times CH"
+    },
+    {
+     "t": "p",
+     "texte": "Il y a aussi une relation avec l’aire. L’aire se calcule de deux façons, $\\dfrac{AB \\times AC}{2}$ ou $\\dfrac{BC \\times AH}{2}$. Donc :"
+    },
+    {
+     "t": "formule",
+     "texte": "AB \\times AC = BC \\times AH"
+    },
+    {
+     "t": "exemple",
+     "enonce": "$ABC$ est rectangle en $A$ avec $AB = 6$ et $AC = 8$. Calcule $BC$, $AH$, $BH$ et $CH$.",
+     "corrige": [
+      "$BC = \\sqrt{36 + 64} = 10$.",
+      "$AH = \\dfrac{6 \\times 8}{10} = 4{,}8$.",
+      "$BH = \\dfrac{AB^2}{BC} = 3{,}6$ et $CH = 10 - 3{,}6 = 6{,}4$.",
+      "Contrôle : $3{,}6 \\times 6{,}4 = 23{,}04 = 4{,}8^2$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer une longueur dans un triangle rectangle",
+     "etapes": [
+      "Repère l’angle droit et nomme l’hypoténuse.",
+      "Fais la liste de ce que tu connais et de ce que tu cherches.",
+      "Choisis la relation qui contient la longueur cherchée et deux longueurs connues.",
+      "Vérifie : un côté de l’angle droit est toujours plus court que l’hypoténuse."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Deux longueurs reviennent très souvent. La diagonale d’un carré de côté $c$ vaut $c\\sqrt{2}$, car $d^2 = c^2 + c^2$. La hauteur d’un triangle équilatéral de côté $c$ vaut $\\dfrac{c\\sqrt{3}}{2}$. En effet, elle coupe la base en son milieu, donc $h^2 = c^2 - \\left(\\dfrac{c}{2}\\right)^2 = \\dfrac{3c^2}{4}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule l’aire d’un triangle équilatéral de côté 8 cm.",
+     "corrige": [
+      "La hauteur vaut $\\dfrac{8\\sqrt{3}}{2} = 4\\sqrt{3}$.",
+      "L’aire vaut $\\dfrac{8 \\times 4\\sqrt{3}}{2} = 16\\sqrt{3} \\approx 27{,}7$ cm²."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$BC^2 = AB^2 + AC^2$ ne veut pas dire $BC = AB + AC$. Avec 3 et 4, l’hypoténuse vaut 5 et non 7."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$ABC$ est rectangle en $A$ avec $BC = 13$ et $AB = 5$. Calcule $AC$ puis la hauteur $AH$.",
+     "corrige": [
+      "$AC^2 = 169 - 25 = 144$, donc $AC = 12$.",
+      "$AH = \\dfrac{5 \\times 12}{13} = \\dfrac{60}{13} \\approx 4{,}62$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans un triangle rectangle en $A$, la hauteur $[AH]$ vérifie $BH = 2$ et $CH = 8$. Calcule $AH$, $AB$ et $AC$.",
+     "corrige": [
+      "$AH^2 = 2 \\times 8 = 16$, donc $AH = 4$.",
+      "$AB^2 = 2 \\times 10 = 20$, donc $AB = 2\\sqrt{5}$.",
+      "$AC^2 = 8 \\times 10 = 80$, donc $AC = 4\\sqrt{5}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-plane-2",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Leçon 2 : le produit scalaire",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu tires une charrette avec une corde inclinée. Seule une partie de ta force fait avancer la charrette : celle qui va dans la direction de la route. Le produit scalaire mesure justement ce qu’un vecteur apporte dans la direction d’un autre."
+    },
+    {
+     "t": "p",
+     "texte": "Dans cette leçon, tu vas voir trois façons de calculer ce produit : avec l’angle, avec un projeté et avec les coordonnées. Elles donnent toujours le même nombre. Tu choisis celle qui correspond aux données."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $\\vec{u}$ et $\\vec{v}$ deux vecteurs non nuls faisant un angle $\\theta$. Leur produit scalaire est le nombre $\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos\\theta$. Si l’un des vecteurs est nul, le produit vaut 0."
+    },
+    {
+     "t": "p",
+     "texte": "La notation $\\|\\vec{u}\\|$, qui se lit « norme de u », désigne la longueur du vecteur. Le résultat est un nombre, et non un vecteur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Angle",
+      "Signe du produit scalaire"
+     ],
+     "lignes": [
+      [
+       "aigu",
+       "positif"
+      ],
+      [
+       "droit",
+       "nul"
+      ],
+      [
+       "obtus",
+       "négatif"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Deux vecteurs sont orthogonaux, c’est-à-dire perpendiculaires, si et seulement si $\\vec{u} \\cdot \\vec{v} = 0$."
+    },
+    {
+     "t": "titre",
+     "texte": "Avec le projeté orthogonal"
+    },
+    {
+     "t": "p",
+     "texte": "Pour tracer le projeté de $C$ sur la droite $(AB)$, pose l’équerre sur $(AB)$, fais passer l’autre bord par $C$ et marque le pied $H$. Alors :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\overrightarrow{AB} \\cdot \\overrightarrow{AH}"
+    },
+    {
+     "t": "p",
+     "texte": "Ce produit vaut $AB \\times AH$ si $H$ est du même côté de $A$ que $B$, et $-AB \\times AH$ sinon."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$ABCD$ est un carré de côté 4. Calcule $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$ et $\\overrightarrow{AB} \\cdot \\overrightarrow{BD}$.",
+     "corrige": [
+      "Le projeté de $C$ sur $(AB)$ est $B$ : $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 4 \\times 4 = 16$.",
+      "Le projeté de $D$ sur $(AB)$ est $A$, donc $\\overrightarrow{AB} \\cdot \\overrightarrow{BD} = \\overrightarrow{AB} \\cdot \\overrightarrow{BA} = -16$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi le projeté suffit-il ? Dans le triangle rectangle $AHC$, si l’angle en $A$ est aigu, $AH = AC\\cos\\widehat{A}$. Alors $AB \\times AH = AB \\times AC \\times \\cos\\widehat{A}$, ce qui est bien la définition. Cette méthode est la plus rapide quand la figure contient déjà un angle droit."
+    },
+    {
+     "t": "titre",
+     "texte": "Avec les coordonnées"
+    },
+    {
+     "t": "p",
+     "texte": "Dans un repère orthonormé, c’est-à-dire avec des axes perpendiculaires et la même unité, si $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\vec{u} \\cdot \\vec{v} = x x' + y y'"
+    },
+    {
+     "t": "formule",
+     "texte": "\\|\\vec{u}\\| = \\sqrt{x^2 + y^2}"
+    },
+    {
+     "t": "p",
+     "texte": "Le produit scalaire se calcule comme un produit de nombres : $\\vec{u} \\cdot (\\vec{v} + \\vec{w}) = \\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w}$, et $\\vec{u} \\cdot \\vec{v} = \\vec{v} \\cdot \\vec{u}$. De plus, $\\vec{u} \\cdot \\vec{u} = \\|\\vec{u}\\|^2$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$A(1 ; 1)$, $B(4 ; 2)$, $C(0 ; 4)$. Le triangle est-il rectangle en $A$ ?",
+     "corrige": [
+      "$\\overrightarrow{AB}(3 ; 1)$ et $\\overrightarrow{AC}(-1 ; 3)$.",
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 3 \\times (-1) + 1 \\times 3 = 0$.",
+      "Oui, il est rectangle en $A$. Il est même isocèle, car $AB = AC = \\sqrt{10}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Droite perpendiculaire à un vecteur"
+    },
+    {
+     "t": "definition",
+     "texte": "Un vecteur normal à une droite est un vecteur non nul orthogonal à la direction de cette droite."
+    },
+    {
+     "t": "p",
+     "texte": "La droite passant par $A$ de vecteur normal $\\vec{n}(a ; b)$ est l’ensemble des points $M$ tels que $\\overrightarrow{AM} \\cdot \\vec{n} = 0$. On obtient une équation de la forme $ax + by + c = 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le triangle $A(1 ; 1)$, $B(4 ; 2)$, $C(0 ; 4)$, écris l’équation de la hauteur issue de $A$.",
+     "corrige": [
+      "Cette hauteur passe par $A$ et elle est perpendiculaire à $(BC)$. $\\overrightarrow{BC}(-4 ; 2)$ est donc un vecteur normal.",
+      "$-4(x-1) + 2(y-1) = 0$, soit $-4x + 2y + 2 = 0$.",
+      "En divisant par $-2$ : $2x - y - 1 = 0$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer un angle",
+     "etapes": [
+      "Calcule $\\vec{u} \\cdot \\vec{v}$ avec les coordonnées.",
+      "Calcule les deux normes.",
+      "Déduis $\\cos\\theta = \\dfrac{\\vec{u} \\cdot \\vec{v}}{\\|\\vec{u}\\| \\times \\|\\vec{v}\\|}$ puis lis l’angle, à la calculatrice si besoin."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Pour l’angle en $B$, les deux vecteurs doivent partir de $B$ : $\\overrightarrow{BA}$ et $\\overrightarrow{BC}$. Utiliser $\\overrightarrow{AB}$ à la place donne l’angle supplémentaire."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$\\vec{u}(2 ; -3)$ et $\\vec{v}(6 ; 4)$. Calcule $\\vec{u} \\cdot \\vec{v}$ et conclus.",
+     "corrige": [
+      "$2 \\times 6 + (-3) \\times 4 = 12 - 12 = 0$.",
+      "Les vecteurs sont orthogonaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$A(0 ; 0)$, $B(2 ; 0)$, $C(3 ; 3)$. Calcule l’angle $\\widehat{BAC}$.",
+     "corrige": [
+      "$\\overrightarrow{AB}(2 ; 0)$ et $\\overrightarrow{AC}(3 ; 3)$ : le produit scalaire vaut 6.",
+      "$AB = 2$ et $AC = 3\\sqrt{2}$, donc $\\cos\\widehat{BAC} = \\dfrac{6}{6\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}$.",
+      "L’angle mesure $45^\\circ$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-plane-3",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Leçon 3 : relations dans un triangle quelconque",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un pêcheur veut connaître la distance entre deux points de la rive opposée d’un fleuve sans traverser. Il peut mesurer des angles et une distance de son côté. Il lui faut des relations qui marchent dans tous les triangles, pas seulement les triangles rectangles."
+    },
+    {
+     "t": "p",
+     "texte": "Dans un triangle $ABC$, on note $a = BC$, $b = CA$ et $c = AB$. Ainsi $a$ est le côté opposé à l’angle $\\widehat{A}$."
+    },
+    {
+     "t": "titre",
+     "texte": "La relation d’Al-Kashi"
+    },
+    {
+     "t": "p",
+     "texte": "On écrit $\\overrightarrow{BC} = \\overrightarrow{AC} - \\overrightarrow{AB}$ et on prend le carré scalaire. On obtient $BC^2 = AC^2 + AB^2 - 2\\,\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "$a^2 = b^2 + c^2 - 2bc\\cos\\widehat{A}$. Si $\\widehat{A} = 90^\\circ$, le cosinus est nul et on retrouve Pythagore."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$AB = 5$, $AC = 8$ et $\\widehat{A} = 60^\\circ$. Calcule $BC$.",
+     "corrige": [
+      "$BC^2 = 64 + 25 - 2 \\times 8 \\times 5 \\times 0{,}5 = 49$.",
+      "$BC = 7$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’aire et la loi des sinus"
+    },
+    {
+     "t": "p",
+     "texte": "La hauteur issue de $C$ vaut $b\\sin\\widehat{A}$. En effet, si $\\widehat{A}$ est aigu, c’est dans le triangle rectangle formé le côté opposé à $\\widehat{A}$. S’il est obtus, la formule reste vraie, car $\\sin(180^\\circ - \\widehat{A}) = \\sin\\widehat{A}$. L’aire est la moitié de la base fois la hauteur :"
+    },
+    {
+     "t": "formule",
+     "texte": "S = \\dfrac{1}{2}\\,bc\\sin\\widehat{A}"
+    },
+    {
+     "t": "p",
+     "texte": "On peut faire le même calcul depuis chaque sommet. En divisant les trois égalités par $\\dfrac{abc}{2}$, on obtient :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{\\sin\\widehat{A}}{a} = \\dfrac{\\sin\\widehat{B}}{b} = \\dfrac{\\sin\\widehat{C}}{c}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans $ABC$, $\\widehat{A} = 30^\\circ$, $\\widehat{B} = 45^\\circ$ et $BC = 6$. Calcule $AC$.",
+     "corrige": [
+      "On écrit $\\dfrac{AC}{\\sin\\widehat{B}} = \\dfrac{BC}{\\sin\\widehat{A}}$.",
+      "$AC = \\dfrac{6 \\times \\sin 45^\\circ}{\\sin 30^\\circ} = \\dfrac{6 \\times \\frac{\\sqrt{2}}{2}}{\\frac{1}{2}} = 6\\sqrt{2} \\approx 8{,}49$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. D’un point $A$ d’une rive, un pêcheur vise un arbre $C$ sur l’autre rive. Il marche 40 m jusqu’à $B$ sur sa rive. Il mesure $\\widehat{CAB} = 60^\\circ$ et $\\widehat{CBA} = 75^\\circ$. Calcule la distance $AC$.",
+     "corrige": [
+      "La somme des angles vaut $180^\\circ$, donc $\\widehat{C} = 45^\\circ$.",
+      "La loi des sinus donne $\\dfrac{AC}{\\sin 75^\\circ} = \\dfrac{AB}{\\sin 45^\\circ}$.",
+      "$AC = \\dfrac{40 \\times \\sin 75^\\circ}{\\sin 45^\\circ} \\approx 54{,}6$ m."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un triangle",
+     "etapes": [
+      "Fais une figure et note les trois données.",
+      "Si tu connais deux angles, calcule le troisième : leur somme vaut $180^\\circ$.",
+      "Choisis Al-Kashi ou la loi des sinus selon les données.",
+      "Vérifie que le plus grand côté est en face du plus grand angle."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le théorème de la médiane"
+    },
+    {
+     "t": "p",
+     "texte": "Soit $I$ le milieu de $[BC]$. On écrit $\\overrightarrow{AB} = \\overrightarrow{AI} + \\overrightarrow{IB}$ et $\\overrightarrow{AC} = \\overrightarrow{AI} - \\overrightarrow{IB}$. En additionnant les carrés, les doubles produits s’annulent."
+    },
+    {
+     "t": "formule",
+     "texte": "AB^2 + AC^2 = 2AI^2 + \\dfrac{BC^2}{2}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "$AB = 7$, $AC = 9$ et $BC = 8$. Calcule la médiane $AI$.",
+     "corrige": [
+      "$49 + 81 = 2AI^2 + 32$.",
+      "$AI^2 = 49$, donc $AI = 7$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Tu connais",
+      "Relation à utiliser"
+     ],
+     "lignes": [
+      [
+       "deux côtés et l’angle entre eux",
+       "Al-Kashi"
+      ],
+      [
+       "trois côtés, tu veux un angle",
+       "Al-Kashi retourné"
+      ],
+      [
+       "deux angles et un côté",
+       "loi des sinus"
+      ],
+      [
+       "trois côtés, tu veux une médiane",
+       "théorème de la médiane"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans Al-Kashi, l’angle doit être celui qui est entre les deux côtés $b$ et $c$. Et si l’angle est obtus, son cosinus est négatif : le terme $-2bc\\cos\\widehat{A}$ devient positif."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule l’aire d’un triangle avec $AB = 10$, $AC = 6$ et $\\widehat{A} = 30^\\circ$.",
+     "corrige": [
+      "$S = \\dfrac{1}{2} \\times 10 \\times 6 \\times 0{,}5 = 15$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un triangle a pour côtés 3, 5 et 7. Calcule son plus grand angle.",
+     "corrige": [
+      "Le plus grand angle est opposé au côté 7. On a $49 = 9 + 25 - 30\\cos\\theta$.",
+      "$\\cos\\theta = -\\dfrac{15}{30} = -\\dfrac{1}{2}$, donc $\\theta = 120^\\circ$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-plane-4",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Leçon 4 : le cercle",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une roue, le bord d’un puits, la piste d’une course en rond : le cercle est partout. Il se décrit lui aussi par des longueurs et des angles."
+    },
+    {
+     "t": "p",
+     "texte": "Pour tracer un cercle donné par son équation, lis d’abord le centre et le rayon, place le centre dans le repère, ouvre le compas de la longueur du rayon mesurée sur un axe, puis trace. Vérifie que les points à droite, à gauche, au-dessus et au-dessous du centre tombent bien sur la courbe."
+    },
+    {
+     "t": "titre",
+     "texte": "Équation d’un cercle"
+    },
+    {
+     "t": "definition",
+     "texte": "Le cercle de centre $\\Omega$ et de rayon $r$ est l’ensemble des points situés à la distance $r$ de $\\Omega$."
+    },
+    {
+     "t": "p",
+     "texte": "Avec $\\Omega(a ; b)$ et $M(x ; y)$, la condition $\\Omega M^2 = r^2$ s’écrit :"
+    },
+    {
+     "t": "formule",
+     "texte": "(x - a)^2 + (y - b)^2 = r^2"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve le centre et le rayon de $x^2 + y^2 - 4x + 6y - 3 = 0$.",
+     "corrige": [
+      "On complète les carrés : $(x-2)^2 - 4 + (y+3)^2 - 9 - 3 = 0$.",
+      "$(x-2)^2 + (y+3)^2 = 16$.",
+      "Le centre est $(2 ; -3)$ et le rayon 4."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Angle inscrit et angle au centre"
+    },
+    {
+     "t": "p",
+     "texte": "Trace un cercle de centre $O$, place $A$ et $B$ sur le cercle, puis un point $M$ sur le grand arc. L’angle $\\widehat{AMB}$ est un angle inscrit : son sommet est sur le cercle. L’angle $\\widehat{AOB}$ est l’angle au centre."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un angle inscrit mesure la moitié de l’angle au centre qui intercepte le même arc. Deux angles inscrits qui interceptent le même arc sont égaux."
+    },
+    {
+     "t": "p",
+     "texte": "Un cas important : si $[AB]$ est un diamètre, l’angle au centre vaut $180^\\circ$, donc $\\widehat{AMB} = 90^\\circ$. L’ensemble des points $M$ tels que $\\overrightarrow{MA} \\cdot \\overrightarrow{MB} = 0$ est le cercle de diamètre $[AB]$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$A$, $B$, $C$ sont sur un cercle de centre $O$. $\\widehat{ACB} = 40^\\circ$. Calcule $\\widehat{AOB}$ puis l’angle $\\widehat{OAB}$.",
+     "corrige": [
+      "L’angle au centre vaut le double : $\\widehat{AOB} = 80^\\circ$.",
+      "Le triangle $OAB$ est isocèle, car $OA = OB$.",
+      "$\\widehat{OAB} = \\dfrac{180 - 80}{2} = 50^\\circ$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La tangente à un cercle"
+    },
+    {
+     "t": "p",
+     "texte": "La tangente au point $T$ touche le cercle en ce seul point et elle est perpendiculaire au rayon $[\\Omega T]$. Pour la tracer, pose l’équerre sur le rayon, l’angle droit en $T$. Pour son équation, écris que $\\overrightarrow{TM} \\cdot \\overrightarrow{\\Omega T} = 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente au cercle $x^2 + y^2 = 25$ au point $T(3 ; 4)$.",
+     "corrige": [
+      "$\\overrightarrow{TM}(x-3 ; y-4)$ et $\\overrightarrow{OT}(3 ; 4)$.",
+      "$3(x-3) + 4(y-4) = 0$, soit $3x + 4y = 25$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Droite et cercle"
+    },
+    {
+     "t": "p",
+     "texte": "Compare la distance $d$ du centre à la droite avec le rayon $r$. Si $d < r$, la droite coupe le cercle en deux points. Si $d = r$, elle est tangente. Si $d > r$, elle ne le touche pas. Par le calcul, on remplace $y$ dans l’équation du cercle et on regarde le signe du discriminant."
+    },
+    {
+     "t": "exemple",
+     "enonce": "La droite $y = 5$ touche-t-elle le cercle $(x-2)^2 + (y-1)^2 = 16$ ?",
+     "corrige": [
+      "Le centre est $(2 ; 1)$ et le rayon 4.",
+      "La distance du centre à la droite horizontale $y = 5$ vaut $5 - 1 = 4$.",
+      "Elle est égale au rayon : la droite est tangente au point $(2 ; 5)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans $(x - a)^2 + (y - b)^2 = r^2$, le second membre est le carré du rayon. Pour $(x+1)^2 + y^2 = 9$, le centre est $(-1 ; 0)$ et le rayon 3, pas 9."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris l’équation du cercle de diamètre $[AB]$ avec $A(1 ; 2)$ et $B(5 ; 4)$.",
+     "corrige": [
+      "Le centre est le milieu $(3 ; 3)$. Le rayon carré vaut $(5-3)^2 + (4-3)^2 = 5$.",
+      "$(x-3)^2 + (y-3)^2 = 5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sur un cercle de centre $O$, l’angle au centre $\\widehat{AOB}$ vaut $110^\\circ$. Combien mesure $\\widehat{AMB}$ si $M$ est sur le grand arc ? sur le petit arc ?",
+     "corrige": [
+      "Sur le grand arc : $\\widehat{AMB} = 55^\\circ$.",
+      "Sur le petit arc, il intercepte l’autre arc, d’angle $360 - 110 = 250^\\circ$. Il mesure $125^\\circ$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-plane-5",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Exercices corrigés : géométrie métrique plane",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Fais une figure à main levée avant chaque calcul et reporte les données dessus. Écris la relation en lettres avant de remplacer par les nombres."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une échelle de 5 m est posée contre un mur. Son pied est à 1,4 m du mur. À quelle hauteur arrive-t-elle ?",
+     "corrige": [
+      "Le mur et le sol font un angle droit. $h^2 = 25 - 1{,}96 = 23{,}04$.",
+      "$h = 4{,}8$ m."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$A(-1 ; 2)$ et $B(5 ; 10)$. Calcule $AB$.",
+     "corrige": [
+      "$\\overrightarrow{AB}(6 ; 8)$.",
+      "$AB = \\sqrt{36 + 64} = 10$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$AB = 4$, $AC = 5$, $\\widehat{A} = 120^\\circ$. Calcule $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+     "corrige": [
+      "$\\cos 120^\\circ = -0{,}5$.",
+      "$4 \\times 5 \\times (-0{,}5) = -10$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Le point $P(4 ; 1)$ est-il à l’intérieur du cercle de centre $(1 ; 0)$ et de rayon 3 ?",
+     "corrige": [
+      "La distance au centre au carré vaut $9 + 1 = 10$.",
+      "Comme $10 > 9$, le point est à l’extérieur du cercle."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$AB = 6$, $AC = 4$, $\\widehat{A} = 60^\\circ$. Calcule $BC$ puis l’aire.",
+     "corrige": [
+      "$BC^2 = 36 + 16 - 24 = 28$, donc $BC = 2\\sqrt{7} \\approx 5{,}29$.",
+      "$S = \\dfrac{1}{2} \\times 6 \\times 4 \\times \\dfrac{\\sqrt{3}}{2} = 6\\sqrt{3} \\approx 10{,}39$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Deux sentiers partent d’un puits et font un angle de $90^\\circ$. Awa marche 300 m sur l’un, Issa 400 m sur l’autre. Quelle distance les sépare ?",
+     "corrige": [
+      "Le triangle est rectangle au puits.",
+      "$d = \\sqrt{300^2 + 400^2} = 500$ m."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve les points communs au cercle $x^2 + y^2 = 10$ et à la droite $y = x + 2$.",
+     "corrige": [
+      "$x^2 + (x+2)^2 = 10$ donne $x^2 + 2x - 3 = 0$.",
+      "Les solutions sont $x = 1$ et $x = -3$.",
+      "Les points sont $(1 ; 3)$ et $(-3 ; -1)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un losange a des diagonales de 10 cm et 24 cm. Calcule son côté et son aire.",
+     "corrige": [
+      "Les diagonales se coupent à angle droit en leur milieu.",
+      "Le côté vaut $\\sqrt{5^2 + 12^2} = 13$ cm.",
+      "L’aire vaut $\\dfrac{10 \\times 24}{2} = 120$ cm²."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ a pour côtés $AB = 4$, $AC = 6$ et la médiane $AI$ vaut 4. Calcule $BC$.",
+     "corrige": [
+      "D’après le théorème de la médiane : $16 + 36 = 2 \\times 16 + \\dfrac{BC^2}{2}$.",
+      "$52 - 32 = 20$, donc $BC^2 = 40$ et $BC = 2\\sqrt{10} \\approx 6{,}32$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Remarque sur la méthode : dans cet exercice, aucun angle n’est donné. Le théorème de la médiane évite de calculer un cosinus intermédiaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$A(1 ; 0)$, $B(7 ; 0)$, $C(5 ; 4)$. 1. Calcule les trois longueurs. 2. Calcule $\\cos\\widehat{A}$. 3. Calcule l’aire. 4. Calcule la médiane issue de $C$.",
+     "corrige": [
+      "$AB = 6$, $AC = \\sqrt{32} = 4\\sqrt{2}$, $BC = \\sqrt{20} = 2\\sqrt{5}$.",
+      "$\\overrightarrow{AB}(6 ; 0)$ et $\\overrightarrow{AC}(4 ; 4)$ : $\\cos\\widehat{A} = \\dfrac{24}{24\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}$.",
+      "La hauteur issue de $C$ vaut 4, donc l’aire est $\\dfrac{6 \\times 4}{2} = 12$.",
+      "Le milieu de $[AB]$ est $I(4 ; 0)$ et $CI = \\sqrt{1 + 16} = \\sqrt{17}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABCD$ est un rectangle avec $AB = 4$ et $AD = 2$. $E$ est le milieu de $[AB]$. Montre que $(DE)$ est perpendiculaire à $(CE)$.",
+     "corrige": [
+      "On place $A(0 ; 0)$, $B(4 ; 0)$, $C(4 ; 2)$, $D(0 ; 2)$, donc $E(2 ; 0)$.",
+      "$\\overrightarrow{ED}(-2 ; 2)$ et $\\overrightarrow{EC}(2 ; 2)$.",
+      "Le produit scalaire vaut $-4 + 4 = 0$ : les droites sont perpendiculaires."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$[AB]$ mesure 6. Détermine l’ensemble des points $M$ tels que $\\overrightarrow{MA} \\cdot \\overrightarrow{MB} = 7$.",
+     "corrige": [
+      "Soit $I$ le milieu de $[AB]$. $\\overrightarrow{MA} \\cdot \\overrightarrow{MB} = (\\overrightarrow{MI} + \\overrightarrow{IA}) \\cdot (\\overrightarrow{MI} - \\overrightarrow{IA})$.",
+      "Cela vaut $MI^2 - IA^2 = MI^2 - 9$.",
+      "$MI^2 = 16$ : c’est le cercle de centre $I$ et de rayon 4."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABC$ est un triangle avec $AB = 8$, $AC = 5$ et $\\widehat{A} = 60^\\circ$. 1. Calcule $BC$. 2. Calcule l’aire. 3. Déduis-en la hauteur issue de $A$. 4. Calcule le rayon $R$ du cercle passant par les trois sommets, sachant que $\\dfrac{BC}{\\sin\\widehat{A}} = 2R$.",
+     "corrige": [
+      "$BC^2 = 64 + 25 - 40 = 49$, donc $BC = 7$.",
+      "$S = \\dfrac{1}{2} \\times 8 \\times 5 \\times \\dfrac{\\sqrt{3}}{2} = 10\\sqrt{3}$.",
+      "On a aussi $S = \\dfrac{7h}{2}$, donc $h = \\dfrac{20\\sqrt{3}}{7} \\approx 4{,}95$.",
+      "$2R = \\dfrac{7}{\\frac{\\sqrt{3}}{2}} = \\dfrac{14}{\\sqrt{3}}$, donc $R = \\dfrac{7\\sqrt{3}}{3} \\approx 4{,}04$."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais utiliser Pythagore et les relations avec la hauteur.",
+      "Je sais calculer un produit scalaire de trois façons.",
+      "Je sais choisir entre Al-Kashi, la loi des sinus et la médiane.",
+      "Je sais écrire l’équation d’un cercle et d’une tangente.",
+      "Je sais utiliser l’angle inscrit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-applications-ponctuelles-1",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Leçon 1 : translations et symétries centrales",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un tisserand répète le même motif sur toute une bande de tissu. Il le glisse, le retourne ou le fait tourner. Chaque point du motif va à une place bien précise. Décrire ces déplacements avec exactitude, c’est étudier des applications ponctuelles."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’une application ponctuelle ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Une application ponctuelle du plan est une règle qui associe à chaque point $M$ du plan un point $M'$ et un seul. $M'$ est l’image de $M$, et $M$ est un antécédent de $M'$. On note $f(M) = M'$."
+    },
+    {
+     "t": "p",
+     "texte": "Ponctuelle veut dire qu’elle agit sur des points. L’image d’une figure est l’ensemble des images de tous ses points."
+    },
+    {
+     "t": "definition",
+     "texte": "Un point invariant est un point égal à sa propre image : $f(M) = M$."
+    },
+    {
+     "t": "definition",
+     "texte": "$f$ est bijective si tout point du plan a exactement un antécédent. Il existe alors une application réciproque, notée $f^{-1}$, qui ramène chaque image à son point de départ."
+    },
+    {
+     "t": "p",
+     "texte": "Voici un exemple simple. Sur ton cahier quadrillé, la règle « avancer de 2 carreaux vers la droite » est une application ponctuelle : chaque point a une image, et une seule. La règle « choisir un point à 2 carreaux de $M$ » n’en est pas une, car il y aurait une infinité d’images possibles."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $f$ définie par $x' = x + 1$ et $y' = -y$. Calcule l’image de $A(2 ; 3)$, puis cherche l’antécédent de $B(5 ; 4)$.",
+     "corrige": [
+      "Image de $A$ : $(3 ; -3)$.",
+      "Antécédent de $B$ : $x + 1 = 5$ et $-y = 4$. On trouve $(4 ; -4)$.",
+      "Il y a toujours une seule solution : $f$ est bijective."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La translation"
+    },
+    {
+     "t": "definition",
+     "texte": "La translation de vecteur $\\vec{u}$, notée $t_{\\vec{u}}$, associe à $M$ le point $M'$ tel que $\\overrightarrow{MM'} = \\vec{u}$."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer l’image d’un point par une translation",
+     "etapes": [
+      "Trace par $M$ la parallèle à la direction de $\\vec{u}$ : fais glisser ton équerre le long d’une règle.",
+      "Choisis le bon sens, celui de $\\vec{u}$.",
+      "Au compas, reporte la longueur de $\\vec{u}$ à partir de $M$. Tu obtiens $M'$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec les coordonnées, si $\\vec{u}(a ; b)$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "x' = x + a \\qquad y' = y + b"
+    },
+    {
+     "t": "exemple",
+     "enonce": "La translation de vecteur $\\vec{u}(3 ; -2)$ agit sur $A(1 ; 4)$. Calcule $A'$, puis l’antécédent du point $B'(0 ; 0)$.",
+     "corrige": [
+      "$A'(1+3 ; 4-2)$, soit $A'(4 ; 2)$.",
+      "Pour l’antécédent, on recule : $x = 0 - 3$ et $y = 0 + 2$. C’est $B(-3 ; 2)$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La translation est bijective et sa réciproque est la translation de vecteur $-\\vec{u}$. Si $\\vec{u} \\ne \\vec{0}$, elle n’a aucun point invariant."
+    },
+    {
+     "t": "titre",
+     "texte": "La symétrie centrale"
+    },
+    {
+     "t": "definition",
+     "texte": "La symétrie de centre $I$ associe à $M$ le point $M'$ tel que $I$ soit le milieu de $[MM']$."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer le symétrique par rapport à un point",
+     "etapes": [
+      "Trace la droite $(MI)$ et prolonge-la au-delà de $I$.",
+      "Au compas, centre en $I$, reporte la longueur $IM$ de l’autre côté."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si $I(a ; b)$, la condition « $I$ est le milieu » donne $\\dfrac{x + x'}{2} = a$ et de même pour $y$. Donc :"
+    },
+    {
+     "t": "formule",
+     "texte": "x' = 2a - x \\qquad y' = 2b - y"
+    },
+    {
+     "t": "p",
+     "texte": "Le seul point invariant est $I$. En appliquant deux fois la symétrie, on revient au départ : elle est sa propre réciproque."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve le centre de la symétrie qui envoie $A(2 ; 5)$ sur $A'(6 ; -1)$.",
+     "corrige": [
+      "Le centre est le milieu de $[AA']$.",
+      "$I\\left(\\dfrac{2+6}{2} ; \\dfrac{5-1}{2}\\right)$, soit $I(4 ; 2)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qui est conservé"
+    },
+    {
+     "t": "p",
+     "texte": "Prenons deux points $M$, $N$ et leurs images par la translation. On a $\\overrightarrow{MM'} = \\overrightarrow{NN'}$, donc $MM'N'N$ est un parallélogramme et $\\overrightarrow{M'N'} = \\overrightarrow{MN}$. Par la symétrie centrale, on trouve $\\overrightarrow{M'N'} = -\\overrightarrow{MN}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Translation et symétrie centrale conservent les longueurs, les angles, les aires, les milieux et le parallélisme. L’image d’une droite est une droite parallèle."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire l’image d’une figure",
+     "etapes": [
+      "Repère les points qui la déterminent : deux pour un segment, trois pour un triangle, le centre et le rayon pour un cercle.",
+      "Construis l’image de chacun de ces points.",
+      "Relie les images dans le même ordre et nomme-les avec des primes."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour un cercle, il suffit donc de construire l’image du centre : le rayon ne change pas avec une translation ou une symétrie centrale."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas le vecteur $\\overrightarrow{MM'}$ avec $\\overrightarrow{M'M}$. Pour la translation de vecteur $\\overrightarrow{AB}$, on a $\\overrightarrow{MM'} = \\overrightarrow{AB}$, dans ce sens."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne séparément deux images du point $C(-1 ; 3)$ : son image par la translation de vecteur $(5 ; 5)$, et son image par la symétrie de centre $O$.",
+     "corrige": [
+      "Translation : $(4 ; 8)$.",
+      "Symétrie de centre $O$ : $(1 ; -3)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABCD$ est un parallélogramme de centre $O$. Quelle est l’image de la droite $(AB)$ par la symétrie de centre $O$ ? par la translation de vecteur $\\overrightarrow{AD}$ ?",
+     "corrige": [
+      "La symétrie envoie $A$ sur $C$ et $B$ sur $D$ : l’image est la droite $(CD)$.",
+      "La translation envoie $A$ sur $D$. Comme $\\overrightarrow{AD} = \\overrightarrow{BC}$, elle envoie $B$ sur $C$. L’image est encore $(DC)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-applications-ponctuelles-2",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Leçon 2 : réflexions et rotations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Regarde-toi dans un miroir : ton image est aussi loin derrière la glace que toi devant. La symétrie orthogonale, ou réflexion, copie exactement cette situation dans le plan."
+    },
+    {
+     "t": "definition",
+     "texte": "La réflexion d’axe $(D)$, notée $s_D$, laisse fixes les points de $(D)$. Elle envoie tout autre point $M$ sur $M'$ tel que $(D)$ soit la médiatrice de $[MM']$."
+    },
+    {
+     "t": "p",
+     "texte": "La médiatrice d’un segment est la droite qui le coupe en son milieu à angle droit."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire le symétrique par rapport à une droite",
+     "etapes": [
+      "Avec l’équerre, trace la perpendiculaire à $(D)$ passant par $M$. Note $H$ le point d’intersection.",
+      "Reporte au compas la longueur $HM$ de l’autre côté de $(D)$.",
+      "Vérifie avec la règle que $H$ est bien au milieu de $[MM']$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Axe",
+      "Image de $(x ; y)$"
+     ],
+     "lignes": [
+      [
+       "abscisses",
+       "$(x ; -y)$"
+      ],
+      [
+       "ordonnées",
+       "$(-x ; y)$"
+      ],
+      [
+       "$y = x$",
+       "$(y ; x)$"
+      ],
+      [
+       "$y = -x$",
+       "$(-y ; -x)$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les points invariants sont exactement les points de l’axe. La réflexion est sa propre réciproque. Elle conserve les longueurs et les angles, mais elle retourne les figures : un triangle parcouru dans un sens a une image parcourue dans l’autre sens."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données : $A(3 ; 1)$ et $B(1 ; 4)$. Calcule leurs images par la réflexion d’axe $y = x$, puis compare $AB$ et $A'B'$.",
+     "corrige": [
+      "$A'(1 ; 3)$ et $B'(4 ; 1)$.",
+      "$AB^2 = 4 + 9 = 13$ et $A'B'^2 = 9 + 4 = 13$. La longueur est conservée."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une figure a un axe de symétrie si la réflexion par rapport à cet axe la laisse globalement inchangée. Le rectangle non carré en a 2, le carré 4, le triangle équilatéral 3, le cercle une infinité."
+    },
+    {
+     "t": "p",
+     "texte": "Comment prouver qu’une réflexion conserve les distances ? Choisis un repère dont l’axe des abscisses est l’axe de la réflexion. Alors $M(x ; y)$ et $N(u ; v)$ deviennent $M'(x ; -y)$ et $N'(u ; -v)$. On a $M'N'^2 = (u-x)^2 + (-v+y)^2$. Comme un carré ne dépend pas du signe, c’est exactement $MN^2$."
+    },
+    {
+     "t": "titre",
+     "texte": "La méthode du plus court chemin"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une bergère part de $A$, doit faire boire son troupeau à la rivière, droite $(D)$, puis rejoindre $B$, situé du même côté. Où doit-elle toucher la rivière ?",
+     "corrige": [
+      "Construis $B'$, symétrique de $B$ par rapport à $(D)$.",
+      "Pour tout point $M$ de $(D)$, $MB = MB'$, donc le trajet vaut $AM + MB'$.",
+      "Il est le plus court quand $A$, $M$, $B'$ sont alignés.",
+      "Le point cherché est l’intersection de $(AB')$ avec $(D)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La rotation"
+    },
+    {
+     "t": "definition",
+     "texte": "La rotation de centre $O$ et d’angle $\\alpha$, dans un sens donné, laisse $O$ fixe et envoie $M \\ne O$ sur $M'$ tel que $OM' = OM$ et $\\widehat{MOM'} = \\alpha$ en tournant dans ce sens."
+    },
+    {
+     "t": "p",
+     "texte": "Le sens direct est le sens contraire des aiguilles d’une montre. L’autre est le sens indirect."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire l’image d’un point par une rotation",
+     "etapes": [
+      "Trace le segment $[OM]$.",
+      "Place le rapporteur en $O$ et marque l’angle $\\alpha$ à partir de $[OM]$, dans le bon sens.",
+      "Trace la demi-droite et reporte au compas la longueur $OM$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour un quart de tour direct autour de l’origine, $(x ; y)$ devient $(-y ; x)$. Essaie avec $(1 ; 0)$, qui va en $(0 ; 1)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique le quart de tour direct de centre $O$ à $A(4 ; 1)$.",
+     "corrige": [
+      "$A'(-1 ; 4)$.",
+      "Contrôle : $OA^2 = 17 = OA'^2$, et $\\overrightarrow{OA} \\cdot \\overrightarrow{OA'} = -4 + 4 = 0$, donc l’angle est droit."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La rotation conserve les longueurs et les angles. Si l’angle n’est pas nul, son seul point invariant est le centre. Sa réciproque est la rotation de même centre et de même angle, en sens contraire. La rotation de $180^\\circ$ est la symétrie centrale."
+    },
+    {
+     "t": "attention",
+     "texte": "Donner l’angle sans le sens ne suffit pas, sauf pour $180^\\circ$."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle est l’image de $(2 ; -5)$ par la réflexion d’axe des abscisses, puis celle du résultat par la réflexion d’axe des ordonnées ?",
+     "corrige": [
+      "On obtient $(2 ; 5)$, puis $(-2 ; 5)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABCD$ est un carré de centre $O$, avec les sommets placés dans le sens direct. Quelle est l’image de $A$, de $B$ et du côté $[AB]$ par le quart de tour direct de centre $O$ ?",
+     "corrige": [
+      "$A$ va sur $B$ et $B$ va sur $C$.",
+      "L’image du côté $[AB]$ est le côté $[BC]$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-applications-ponctuelles-3",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Leçon 3 : homothéties et projections",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une photo d’identité agrandie garde la même forme : seules les longueurs changent, toutes dans le même rapport. L’homothétie réalise ces agrandissements et ces réductions."
+    },
+    {
+     "t": "definition",
+     "texte": "L’homothétie de centre $O$ et de rapport $k \\ne 0$ envoie $M$ sur $M'$ tel que $\\overrightarrow{OM'} = k\\,\\overrightarrow{OM}$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rapport",
+      "Effet"
+     ],
+     "lignes": [
+      [
+       "$k > 1$",
+       "agrandissement, même côté"
+      ],
+      [
+       "$0 < k < 1$",
+       "réduction, même côté"
+      ],
+      [
+       "$k = 1$",
+       "rien ne bouge"
+      ],
+      [
+       "$k = -1$",
+       "symétrie de centre $O$"
+      ],
+      [
+       "$k < 0$",
+       "l’image passe de l’autre côté"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer une homothétie",
+     "etapes": [
+      "Trace la droite $(OM)$.",
+      "Mesure $OM$ et multiplie par $|k|$.",
+      "Reporte cette longueur depuis $O$ : du côté de $M$ si $k > 0$, à l’opposé si $k < 0$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec $O$ comme origine du repère, les formules sont $x' = kx$ et $y' = ky$. Avec un centre $(a ; b)$ : $x' = a + k(x - a)$ et $y' = b + k(y - b)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $h$ de centre $I(1 ; 2)$ et de rapport 2. Calcule l’image de $A(4 ; 0)$.",
+     "corrige": [
+      "$x' = 1 + 2 \\times 3 = 7$ et $y' = 2 + 2 \\times (-2) = -2$.",
+      "L’image est $(7 ; -2)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les propriétés"
+    },
+    {
+     "t": "p",
+     "texte": "De $\\overrightarrow{OM'} = k\\overrightarrow{OM}$ et $\\overrightarrow{ON'} = k\\overrightarrow{ON}$, on tire par différence :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\overrightarrow{M'N'} = k\\,\\overrightarrow{MN}"
+    },
+    {
+     "t": "retenir",
+     "texte": "L’image d’une droite est une droite parallèle. Les longueurs sont multipliées par $|k|$, les aires par $k^2$. Les angles et les milieux sont conservés."
+    },
+    {
+     "t": "p",
+     "texte": "Sa réciproque est l’homothétie de même centre et de rapport $\\dfrac{1}{k}$. Si $k \\ne 1$, le seul point invariant est le centre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un triangle d’aire 6 cm² a pour image, par une homothétie de rapport $-3$, un triangle. Quelle est son aire ? Un côté de 4 cm devient quelle longueur ?",
+     "corrige": [
+      "Aire : $(-3)^2 \\times 6 = 54$ cm².",
+      "Longueur : $|-3| \\times 4 = 12$ cm."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour tracer l’image d’un cercle de centre $\\Omega$ et de rayon $r$, construis l’image $\\Omega'$ du centre, puis trace le cercle de centre $\\Omega'$ et de rayon $|k| \\times r$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "L’homothétie de centre $O$ et de rapport 3 agit sur le cercle de centre $(1 ; -2)$ et de rayon 2. Écris l’équation de l’image.",
+     "corrige": [
+      "Le centre devient $(3 ; -6)$ et le rayon devient 6.",
+      "L’équation est $(x-3)^2 + (y+6)^2 = 36$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La projection, une application non bijective"
+    },
+    {
+     "t": "definition",
+     "texte": "La projection orthogonale sur une droite $(D)$ associe à $M$ le pied $M'$ de la perpendiculaire à $(D)$ passant par $M$."
+    },
+    {
+     "t": "p",
+     "texte": "Tous les points d’une même perpendiculaire à $(D)$ ont la même image. Un point de $(D)$ a donc une infinité d’antécédents, et un point hors de $(D)$ n’en a aucun. Elle n’est pas bijective. Ses points invariants sont les points de $(D)$."
+    },
+    {
+     "t": "p",
+     "texte": "Elle conserve les milieux, mais pas les longueurs : si l’on projette sur l’axe des abscisses, le segment qui joint $(0 ; 0)$ à $(3 ; 4)$, de longueur 5, a une image de longueur 3."
+    },
+    {
+     "t": "attention",
+     "texte": "Une homothétie de rapport négatif ne donne jamais de longueur négative. La longueur est multipliée par $|k|$."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Détermine le rapport de l’homothétie de centre $O$ qui envoie $A(2 ; -4)$ sur $A'(-1 ; 2)$.",
+     "corrige": [
+      "On cherche $k$ tel que $-1 = 2k$ et $2 = -4k$.",
+      "Les deux donnent $k = -\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est un triangle, $I$ et $J$ les milieux de $[AB]$ et $[AC]$. Quelle homothétie de centre $A$ envoie $B$ sur $I$ ? Déduis-en une propriété de $(IJ)$.",
+     "corrige": [
+      "$\\overrightarrow{AI} = \\dfrac{1}{2}\\overrightarrow{AB}$ : le rapport est $\\dfrac{1}{2}$.",
+      "Elle envoie aussi $C$ sur $J$, donc $\\overrightarrow{IJ} = \\dfrac{1}{2}\\overrightarrow{BC}$.",
+      "$(IJ)$ est parallèle à $(BC)$ et $IJ$ vaut la moitié de $BC$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-applications-ponctuelles-4",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Leçon 4 : composées et lieux de points",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "On peut appliquer deux transformations l’une après l’autre. On obtient leur composée. Cela permet aussi de résoudre des problèmes de construction et de lieux, c’est-à-dire d’ensembles de points."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi est-ce utile ? Une frise, un carrelage, le motif d’un tissu répètent souvent la même pièce. Pour passer d’une pièce à une autre, il faut parfois deux mouvements de suite, par exemple retourner puis glisser."
+    },
+    {
+     "t": "titre",
+     "texte": "Composer"
+    },
+    {
+     "t": "definition",
+     "texte": "La composée $g \\circ f$ est l’application qui envoie $M$ sur $g(f(M))$ : on applique d’abord $f$, puis $g$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Composée",
+      "Résultat"
+     ],
+     "lignes": [
+      [
+       "translations $\\vec{u}$ puis $\\vec{v}$",
+       "translation $\\vec{u} + \\vec{v}$"
+      ],
+      [
+       "symétries de centres $I$ puis $J$",
+       "translation $2\\overrightarrow{IJ}$"
+      ],
+      [
+       "réflexion puis la même",
+       "identité"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Prouvons la deuxième ligne. Soit $M_1$ l’image de $M$ par la symétrie de centre $I$, puis $M'$ l’image de $M_1$ par celle de centre $J$. Dans le triangle $MM_1M'$, $I$ et $J$ sont les milieux de deux côtés. Donc $\\overrightarrow{MM'} = 2\\overrightarrow{IJ}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Vérifie ce résultat avec $I(0 ; 0)$, $J(3 ; 1)$ et $M(2 ; 5)$.",
+     "corrige": [
+      "$M_1(-2 ; -5)$.",
+      "$M'(6 + 2 ; 2 + 5)$, soit $(8 ; 7)$.",
+      "$\\overrightarrow{MM'}(6 ; 2) = 2\\overrightarrow{IJ}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’ordre compte souvent. Prends la translation de vecteur $(1 ; 0)$ et la réflexion d’axe des ordonnées. Translater puis réfléchir envoie $(x ; y)$ sur $(-x-1 ; y)$. Réfléchir puis translater donne $(-x+1 ; y)$. Les deux résultats sont différents."
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver un lieu de points"
+    },
+    {
+     "t": "methode",
+     "titre": "Utiliser une transformation pour un lieu",
+     "etapes": [
+      "Repère le point qui bouge, $M$, et le point $M'$ qui en dépend.",
+      "Trouve la transformation qui envoie $M$ sur $M'$.",
+      "Prends l’image de l’ensemble décrit par $M$ : c’est le lieu de $M'$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "$A$ est fixe et $M$ décrit un cercle de centre $O$ et de rayon 6. Quel est le lieu du milieu $M'$ de $[AM]$ ?",
+     "corrige": [
+      "$\\overrightarrow{AM'} = \\dfrac{1}{2}\\overrightarrow{AM}$ : $M'$ est l’image de $M$ par l’homothétie de centre $A$ et de rapport $\\dfrac{1}{2}$.",
+      "Le lieu est un cercle de rayon 3, dont le centre est le milieu de $[AO]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la composée de la translation de vecteur $(2 ; 1)$ et de la translation de vecteur $(-2 ; 4)$.",
+     "corrige": [
+      "On ajoute les vecteurs : translation de vecteur $(0 ; 5)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$B$ et $C$ sont fixes, $A$ décrit un cercle de centre $O$ et de rayon 4. On construit $D$ tel que $ABCD$ soit un parallélogramme. Quel est le lieu de $D$ ?",
+     "corrige": [
+      "$\\overrightarrow{AD} = \\overrightarrow{BC}$ : $D$ est l’image de $A$ par la translation de vecteur $\\overrightarrow{BC}$.",
+      "Le lieu est le cercle de rayon 4 dont le centre $O'$ vérifie $\\overrightarrow{OO'} = \\overrightarrow{BC}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-applications-ponctuelles-5",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Exercices corrigés : les applications ponctuelles",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour chaque exercice, fais la figure sur papier quadrillé. Elle te permet de contrôler le résultat d’un calcul d’un seul regard."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne les images de $A(5 ; -2)$ par la translation de vecteur $(-5 ; 2)$ et par la réflexion d’axe des ordonnées.",
+     "corrige": [
+      "Translation : $(0 ; 0)$.",
+      "Réflexion : $(-5 ; -2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$h$ a pour centre $O$ et pour rapport $-2$. Calcule les images de $B(1 ; 3)$ et $C(4 ; -1)$, puis compare $\\overrightarrow{B'C'}$ et $\\overrightarrow{BC}$.",
+     "corrige": [
+      "$B'(-2 ; -6)$ et $C'(-8 ; 2)$.",
+      "$\\overrightarrow{BC}(3 ; -4)$ et $\\overrightarrow{B'C'}(-6 ; 8) = -2\\overrightarrow{BC}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Combien d’axes de symétrie a un losange qui n’est pas un carré ? Lesquels ?",
+     "corrige": [
+      "Il en a deux.",
+      "Ce sont les droites qui portent ses deux diagonales."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La symétrie de centre $I(2 ; -1)$ agit sur la droite d’équation $y = 2x + 1$. Trouve l’équation de l’image.",
+     "corrige": [
+      "$x' = 4 - x$ et $y' = -2 - y$, donc $x = 4 - x'$ et $y = -2 - y'$.",
+      "$-2 - y' = 2(4 - x') + 1$, soit $y' = 2x' - 11$.",
+      "L’image est parallèle à la droite de départ, comme prévu."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est un triangle de centre de gravité $G$ et $A'$ le milieu de $[BC]$. Quelle homothétie de centre $G$ envoie $A$ sur $A'$ ?",
+     "corrige": [
+      "On sait que $\\overrightarrow{GA'} = -\\dfrac{1}{2}\\overrightarrow{GA}$.",
+      "C’est l’homothétie de centre $G$ et de rapport $-\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Construis un triangle équilatéral $ABC$ de côté 5 cm, placé dans le sens direct. Quelle est l’image de $B$ par la rotation de centre $A$, d’angle $60^\\circ$, dans le sens direct ?",
+     "corrige": [
+      "$AB = AC$ et $\\widehat{BAC} = 60^\\circ$ dans le sens direct.",
+      "L’image de $B$ est $C$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve l’image de la droite $x + y = 2$ par l’homothétie de centre $O$ et de rapport 3.",
+     "corrige": [
+      "$x' = 3x$ et $y' = 3y$, donc $x = \\dfrac{x'}{3}$ et $y = \\dfrac{y'}{3}$.",
+      "On obtient $x' + y' = 6$ : une droite parallèle à la première."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve l’image du cercle $x^2 + y^2 = 4$ par la translation de vecteur $(3 ; -1)$.",
+     "corrige": [
+      "Le centre $(0 ; 0)$ devient $(3 ; -1)$ et le rayon reste 2.",
+      "L’équation est $(x-3)^2 + (y+1)^2 = 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$s_1$ est la réflexion d’axe des abscisses et $s_2$ la réflexion d’axe des ordonnées. Quelle est la composée $s_2 \\circ s_1$ ?",
+     "corrige": [
+      "$(x ; y)$ devient $(x ; -y)$, puis $(-x ; -y)$.",
+      "C’est la symétrie de centre $O$, c’est-à-dire la rotation de $180^\\circ$.",
+      "Les axes des deux réflexions sont perpendiculaires : voilà pourquoi on obtient un demi-tour."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$A(1 ; 1)$, $B(3 ; 1)$, $C(1 ; 4)$. On applique l’homothétie de centre $O$ et de rapport 2, puis la translation de vecteur $(-1 ; 0)$. 1. Calcule les images. 2. Compare les aires. 3. Montre que la composée est une homothétie et trouve son centre.",
+     "corrige": [
+      "Images : $A'(1 ; 2)$, $B'(5 ; 2)$, $C'(1 ; 8)$.",
+      "Aire de $ABC$ : $\\dfrac{2 \\times 3}{2} = 3$. Aire de l’image : $\\dfrac{4 \\times 6}{2} = 12$, soit 4 fois plus.",
+      "La composée s’écrit $x' = 2x - 1$ et $y' = 2y$.",
+      "Le point invariant vérifie $x = 2x - 1$ et $y = 2y$ : c’est $(1 ; 0)$.",
+      "On a $x' - 1 = 2(x - 1)$ et $y' = 2y$ : homothétie de centre $(1 ; 0)$ et de rapport 2."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Deux droites $(D)$ et $(D')$ se coupent, et $I$ est un point hors de ces droites. Construis un segment $[MN]$ de milieu $I$ avec $M$ sur $(D)$ et $N$ sur $(D')$.",
+     "corrige": [
+      "$N$ est le symétrique de $M$ par rapport à $I$. Il est donc sur l’image de $(D)$ par cette symétrie.",
+      "Construis cette image $(\\Delta)$ : c’est la parallèle à $(D)$ obtenue avec le symétrique d’un de ses points.",
+      "$N$ est l’intersection de $(\\Delta)$ et $(D')$.",
+      "Trace $(NI)$ : elle coupe $(D)$ en $M$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABC$ et $ADE$ sont deux triangles équilatéraux placés dans le sens direct, avec le seul sommet $A$ commun. Montre que $BD = CE$.",
+     "corrige": [
+      "Considère la rotation de centre $A$, d’angle $60^\\circ$, dans le sens direct.",
+      "Elle envoie $B$ sur $C$ et $D$ sur $E$.",
+      "Une rotation conserve les longueurs, donc $BD = CE$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avant de terminer, compare les cinq transformations dans un tableau. Refais-le de mémoire."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Transformation",
+      "Ce qui reste fixe"
+     ],
+     "lignes": [
+      [
+       "translation non nulle",
+       "aucun point"
+      ],
+      [
+       "symétrie centrale",
+       "le centre"
+      ],
+      [
+       "réflexion",
+       "tous les points de l’axe"
+      ],
+      [
+       "rotation d’angle non nul",
+       "le centre"
+      ],
+      [
+       "homothétie avec $k \\ne 1$",
+       "le centre"
+      ]
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais construire l’image d’un point par les cinq transformations étudiées.",
+      "Je sais écrire les images avec des coordonnées.",
+      "Je sais dire ce qui est conservé et quels points sont invariants.",
+      "Je sais trouver une composée simple.",
+      "Je sais utiliser une transformation pour démontrer ou construire."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-espace-1",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+   "titre": "Leçon 1 : droites et plans de l’espace",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Regarde la pièce où tu es. Le sol, les murs et le plafond sont des morceaux de plans. Les arêtes où ils se rejoignent sont des morceaux de droites. Un coin est un point. La géométrie dans l’espace étudie comment ces objets sont placés les uns par rapport aux autres."
+    },
+    {
+     "t": "titre",
+     "texte": "Dessiner un cube"
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer un cube en perspective cavalière",
+     "etapes": [
+      "Trace un carré $ABCD$ de côté 4 cm : $A$ en bas à gauche, puis $B$, $C$, $D$ en tournant.",
+      "Depuis chaque sommet, trace un segment oblique vers le haut à droite, incliné à $45^\\circ$, de longueur 2 cm.",
+      "Nomme les extrémités $E$, $F$, $G$, $H$ : $E$ part de $A$, $F$ de $B$, $G$ de $C$, $H$ de $D$.",
+      "Relie $E$, $F$, $G$, $H$. Mets en pointillés les trois arêtes cachées, qui partent de $E$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La perspective cavalière est une manière de dessiner un solide sur une feuille. La face de devant garde sa vraie forme. Les arêtes qui vont vers l’arrière sont raccourcies. Des droites parallèles restent parallèles, et un milieu reste un milieu. Mais les angles droits ne paraissent pas toujours droits."
+    },
+    {
+     "t": "p",
+     "texte": "Dans tout ce chapitre, le carré $ABCD$ est la face avant du cube et $EFGH$ la face arrière. Garde ton dessin sous les yeux. Tu peux aussi prendre une boîte et écrire les huit lettres sur ses coins : tourner un vrai objet aide beaucoup à voir les positions."
+    },
+    {
+     "t": "titre",
+     "texte": "Dessiner un tétraèdre"
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer un tétraèdre",
+     "etapes": [
+      "Trace un triangle $BCD$, avec le côté $[BD]$ en pointillés.",
+      "Place un point $A$ au-dessus du triangle.",
+      "Relie $A$ à $B$, à $C$ et à $D$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un tétraèdre a 4 sommets, 6 arêtes et 4 faces triangulaires. Deux arêtes sans sommet commun, comme $[AB]$ et $[CD]$, sont portées par des droites non coplanaires."
+    },
+    {
+     "t": "titre",
+     "texte": "Déterminer un plan"
+    },
+    {
+     "t": "retenir",
+     "texte": "Un plan est déterminé par trois points non alignés, ou par une droite et un point hors d’elle, ou par deux droites sécantes, ou par deux droites strictement parallèles."
+    },
+    {
+     "t": "p",
+     "texte": "Sécantes veut dire qu’elles ont un seul point commun. Si deux points d’une droite sont dans un plan, la droite entière est dans ce plan."
+    },
+    {
+     "t": "titre",
+     "texte": "Positions relatives"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Deux droites",
+      "Points communs"
+     ],
+     "lignes": [
+      [
+       "sécantes",
+       "un seul"
+      ],
+      [
+       "strictement parallèles",
+       "aucun, même plan"
+      ],
+      [
+       "confondues",
+       "tous"
+      ],
+      [
+       "non coplanaires",
+       "aucun, aucun plan commun"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Droite et plan",
+      "Points communs"
+     ],
+     "lignes": [
+      [
+       "sécants",
+       "un seul"
+      ],
+      [
+       "droite strictement parallèle",
+       "aucun"
+      ],
+      [
+       "droite contenue dans le plan",
+       "tous ceux de la droite"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Deux plans",
+      "Points communs"
+     ],
+     "lignes": [
+      [
+       "sécants",
+       "une droite"
+      ],
+      [
+       "strictement parallèles",
+       "aucun"
+      ],
+      [
+       "confondus",
+       "tout le plan"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le cube $ABCDEFGH$ tracé ci-dessus, donne la position de $(AB)$ et $(HG)$, puis de $(AB)$ et $(CG)$.",
+     "corrige": [
+      "$(AB)$ est parallèle à $(EF)$, elle-même parallèle à $(HG)$. Donc $(AB)$ et $(HG)$ sont parallèles.",
+      "$(AB)$ et $(CG)$ n’ont pas de point commun et ne sont pas parallèles. Elles sont non coplanaires."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Deux droites qui se croisent sur le dessin ne se coupent pas forcément dans l’espace. Vérifie toujours qu’elles sont dans un même plan."
+    },
+    {
+     "t": "p",
+     "texte": "Pour montrer que deux droites sont non coplanaires, on raisonne par l’absurde : on suppose qu’elles sont dans un même plan et on montre que c’est impossible. Dans le tétraèdre, si $(AB)$ et $(CD)$ étaient dans un même plan, les quatre sommets y seraient, et le solide serait plat."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le tétraèdre $ABCD$, $I$ est un point de l’arête $[AB]$ et $J$ un point de l’arête $[AC]$, avec $(IJ)$ non parallèle à $(BC)$. Où la droite $(IJ)$ perce-t-elle le plan $(BCD)$ ?",
+     "corrige": [
+      "Les droites $(IJ)$ et $(BC)$ sont dans le même plan $(ABC)$ et ne sont pas parallèles : elles se coupent en un point $K$.",
+      "$K$ est sur $(BC)$, donc dans le plan $(BCD)$.",
+      "$K$ est sur $(IJ)$ : c’est le point cherché. Pour le tracer, prolonge les deux droites sur ton dessin."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver l’intersection de deux plans",
+     "etapes": [
+      "Cherche un premier point commun aux deux plans.",
+      "Cherche un second point commun.",
+      "La droite qui joint ces deux points est l’intersection."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans le cube, quelle est l’intersection des plans $(ABCD)$ et $(BCGF)$ ?",
+     "corrige": [
+      "$B$ et $C$ appartiennent aux deux plans.",
+      "L’intersection est la droite $(BC)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans le cube, les droites $(AF)$ et $(DG)$ sont-elles parallèles ?",
+     "corrige": [
+      "$AD = FG$ et $(AD)$ est parallèle à $(FG)$ : $ADGF$ est un parallélogramme.",
+      "Donc $(AF)$ est parallèle à $(DG)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-espace-2",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+   "titre": "Leçon 2 : parallélisme, orthogonalité, longueurs",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour poser une étagère, le menuisier veut qu’elle soit parallèle au sol. Pour planter un poteau, on veut qu’il soit bien droit, perpendiculaire au sol. Voici les règles qui permettent de le prouver."
+    },
+    {
+     "t": "titre",
+     "texte": "Le parallélisme"
+    },
+    {
+     "t": "retenir",
+     "texte": "Une droite est parallèle à un plan si elle est parallèle à une droite de ce plan."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si un plan contient deux droites sécantes parallèles à un autre plan, les deux plans sont parallèles."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si deux plans sont parallèles, tout plan qui coupe l’un coupe l’autre, et les deux droites d’intersection sont parallèles."
+    },
+    {
+     "t": "p",
+     "texte": "Théorème du toit : deux plans sécants qui contiennent chacun une de deux droites parallèles se coupent suivant une droite parallèle à ces droites. Pense aux deux pans d’un toit : la ligne du sommet est parallèle aux gouttières."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le cube, montre que $(AC)$ est parallèle au plan $(EFGH)$, puis que les plans $(ACF)$ et $(ADH)$ sont sécants.",
+     "corrige": [
+      "$(AC)$ est parallèle à $(EG)$, car $ACGE$ est un parallélogramme. $(EG)$ est dans le plan $(EFGH)$, donc $(AC)$ est parallèle à ce plan.",
+      "Le point $A$ appartient aux plans $(ACF)$ et $(ADH)$. Ces plans ne sont pas confondus, car $C$ n’est pas dans $(ADH)$. Ils se coupent donc suivant une droite passant par $A$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Prouver qu’une droite est parallèle à un plan",
+     "etapes": [
+      "Cherche dans le plan une droite qui semble avoir la même direction.",
+      "Prouve que les deux droites sont parallèles avec la géométrie plane : parallélogramme, segment des milieux ou Thalès.",
+      "Précise que cette droite est bien dans le plan, puis conclus."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le tétraèdre $ABCD$, $I$, $J$, $K$ sont les milieux de $[AB]$, $[AC]$, $[AD]$. Montre que les plans $(IJK)$ et $(BCD)$ sont parallèles.",
+     "corrige": [
+      "Dans le triangle $ABC$, $(IJ)$ est parallèle à $(BC)$.",
+      "Dans le triangle $ABD$, $(IK)$ est parallèle à $(BD)$.",
+      "Le plan $(IJK)$ contient deux droites sécantes parallèles au plan $(BCD)$ : les deux plans sont parallèles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Tracer la section d’un cube"
+    },
+    {
+     "t": "methode",
+     "titre": "Construire la section d’un cube par un plan donné par trois points",
+     "etapes": [
+      "Joins deux des points qui sont sur une même face : ce segment est un côté de la section.",
+      "Sur la face opposée, si tu y connais un point de la section, trace la parallèle à ce côté passant par ce point. Sinon, prolonge le côté jusqu’à une arête du cube pour trouver un nouveau point dans une face voisine.",
+      "Continue de face en face jusqu’à revenir au point de départ.",
+      "Vérifie que chaque côté est bien tracé sur une face, jamais à travers l’intérieur du cube."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le cube, $I$ est le milieu de $[AE]$. Trace la section par le plan $(IBC)$.",
+     "corrige": [
+      "$[IB]$ est sur la face $ABFE$ et $[BC]$ sur la face $BCGF$.",
+      "La face $ADHE$ est opposée à la face $BCGF$, qui contient $(BC)$. La section y suit la parallèle à $(BC)$ passant par $I$.",
+      "Cette parallèle coupe $[DH]$ en son milieu $J$.",
+      "La section est le quadrilatère $IBCJ$. Comme $(BC)$ est orthogonale à la face $ABFE$, c’est un rectangle."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’orthogonalité"
+    },
+    {
+     "t": "definition",
+     "texte": "Deux droites sont orthogonales si la parallèle à l’une menée par un point de l’autre lui est perpendiculaire. Elles ne se coupent pas forcément. On dit perpendiculaires quand elles se coupent."
+    },
+    {
+     "t": "retenir",
+     "texte": "Une droite est orthogonale à un plan si elle est orthogonale à deux droites sécantes de ce plan. Elle est alors orthogonale à toutes les droites du plan."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le cube, montre que $(BF)$ est orthogonale à la diagonale $(AC)$.",
+     "corrige": [
+      "$(BF)$ est perpendiculaire à $(BA)$ et à $(BC)$, car les faces sont des carrés.",
+      "Ces deux droites sont sécantes dans le plan $(ABC)$ : $(BF)$ est orthogonale à ce plan.",
+      "Elle est donc orthogonale à $(AC)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une seule droite du plan ne suffit pas. Sur le sol, un bâton penché peut faire un angle droit avec une ligne sans être vertical."
+    },
+    {
+     "t": "p",
+     "texte": "Deux conséquences utiles : deux droites orthogonales à un même plan sont parallèles, et deux plans orthogonaux à une même droite sont parallèles. Ainsi, deux poteaux bien verticaux sur un sol plat sont parallèles."
+    },
+    {
+     "t": "titre",
+     "texte": "Longueurs dans le cube et le pavé"
+    },
+    {
+     "t": "p",
+     "texte": "Un pavé droit est une boîte dont les six faces sont des rectangles. Notons $a$, $b$, $c$ ses trois dimensions. La diagonale d’une face de côtés $a$ et $b$ vaut $\\sqrt{a^2 + b^2}$. Le triangle formé par cette diagonale, une arête de longueur $c$ et la grande diagonale est rectangle."
+    },
+    {
+     "t": "formule",
+     "texte": "d = \\sqrt{a^2 + b^2 + c^2}"
+    },
+    {
+     "t": "p",
+     "texte": "Pour un cube d’arête $a$, la diagonale d’une face vaut $a\\sqrt{2}$ et la grande diagonale $a\\sqrt{3}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une boîte mesure 12 cm, 4 cm et 3 cm. Une baguette de 13,5 cm peut-elle y entrer en entier ?",
+     "corrige": [
+      "$d = \\sqrt{144 + 16 + 9} = \\sqrt{169} = 13$ cm.",
+      "La baguette est plus longue que la plus grande diagonale : elle n’entre pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la grande diagonale d’un cube d’arête 5 cm.",
+     "corrige": [
+      "$d = 5\\sqrt{3} \\approx 8{,}66$ cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans un cube d’arête 6, quelle est la nature du triangle $ACF$ ? Calcule son aire.",
+     "corrige": [
+      "Ses trois côtés sont des diagonales de faces : $6\\sqrt{2}$. Il est équilatéral.",
+      "La hauteur vaut $6\\sqrt{2} \\times \\dfrac{\\sqrt{3}}{2} = 3\\sqrt{6}$.",
+      "L’aire vaut $\\dfrac{6\\sqrt{2} \\times 3\\sqrt{6}}{2} = 18\\sqrt{3}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-espace-3",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+   "titre": "Leçon 3 : volumes, aires et sections",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un commerçant veut savoir combien de litres contient sa cuve. Un peintre veut savoir quelle surface il doit couvrir. Il faut savoir calculer des volumes et des aires."
+    },
+    {
+     "t": "titre",
+     "texte": "Les formules"
+    },
+    {
+     "t": "p",
+     "texte": "Le volume mesure la place occupée par un solide. L’aire latérale est l’aire des côtés, sans les bases. On note $B$ l’aire de la base, $h$ la hauteur et $r$ le rayon."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Solide",
+      "Volume"
+     ],
+     "lignes": [
+      [
+       "cube d’arête $a$",
+       "$a^3$"
+      ],
+      [
+       "pavé droit",
+       "$abc$"
+      ],
+      [
+       "prisme ou cylindre",
+       "$B \\times h$"
+      ],
+      [
+       "pyramide ou cône",
+       "$\\dfrac{1}{3}\\,B \\times h$"
+      ],
+      [
+       "boule",
+       "$\\dfrac{4}{3}\\pi r^3$"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Surface",
+      "Aire"
+     ],
+     "lignes": [
+      [
+       "latérale du cylindre",
+       "$2\\pi r h$"
+      ],
+      [
+       "latérale du cône",
+       "$\\pi r g$"
+      ],
+      [
+       "sphère",
+       "$4\\pi r^2$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans le cône, $g$ est la génératrice, le segment qui joint le sommet à un point du cercle de base. Comme le triangle formé par la hauteur, un rayon et la génératrice est rectangle, $g^2 = r^2 + h^2$."
+    },
+    {
+     "t": "retenir",
+     "texte": "$1$ dm³ $= 1$ L et $1$ m³ $= 1\\,000$ L."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une cuve cylindrique a un rayon de 0,5 m et une hauteur de 1,2 m. Combien de litres contient-elle pleine ?",
+     "corrige": [
+      "$V = \\pi \\times 0{,}5^2 \\times 1{,}2 = 0{,}3\\pi$ m³.",
+      "$0{,}3\\pi \\approx 0{,}942$ m³, soit environ 942 L."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi le tiers ? Une expérience simple le montre : remplis d’eau un cône et verse-le dans un cylindre de même base et de même hauteur. Il faut trois cônes pleins pour remplir le cylindre. Cette expérience illustre la formule sans la démontrer."
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer un volume",
+     "etapes": [
+      "Reconnais le solide. S’il est composé, découpe-le en solides simples.",
+      "Mets toutes les longueurs dans la même unité.",
+      "Calcule l’aire de la base, puis le volume.",
+      "Écris l’unité, au cube, et vérifie que l’ordre de grandeur est raisonnable."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un bac à eau a la forme d’un pavé de 80 cm sur 50 cm, et contient de l’eau sur 30 cm de haut. On y verse encore 20 L. Quelle est la nouvelle hauteur d’eau, si le bac est assez profond ?",
+     "corrige": [
+      "En décimètres, la base mesure $8 \\times 5 = 40$ dm².",
+      "20 L font 20 dm³. La hauteur ajoutée vaut $\\dfrac{20}{40} = 0{,}5$ dm, soit 5 cm.",
+      "La nouvelle hauteur est 35 cm."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La pyramide"
+    },
+    {
+     "t": "p",
+     "texte": "Pour dessiner une pyramide à base carrée : trace un parallélogramme pour la base, repère son centre $O$ avec les diagonales, monte un segment vertical $[OS]$, puis relie $S$ aux quatre sommets. Mets en pointillés les arêtes cachées."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une pyramide régulière a pour base un carré de côté 6 m et pour hauteur 4 m. Calcule son volume et une arête latérale.",
+     "corrige": [
+      "$V = \\dfrac{1}{3} \\times 36 \\times 4 = 48$ m³.",
+      "La moitié de la diagonale vaut $\\dfrac{6\\sqrt{2}}{2} = 3\\sqrt{2}$.",
+      "$SA^2 = 4^2 + 18 = 34$, donc $SA = \\sqrt{34} \\approx 5{,}83$ m."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Attention à l’ordre de grandeur. Une bouteille contient environ 1 L, soit 1 dm³. Un seau contient une dizaine de litres. Un bassin familial se compte en mètres cubes, donc en milliers de litres. Si ton résultat est très loin de cette idée, cherche une erreur d’unité."
+    },
+    {
+     "t": "titre",
+     "texte": "Sections et agrandissements"
+    },
+    {
+     "t": "definition",
+     "texte": "La section d’un solide par un plan est la figure formée par les points communs au solide et au plan."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Coupe parallèle à la base",
+      "Section"
+     ],
+     "lignes": [
+      [
+       "prisme",
+       "polygone égal à la base"
+      ],
+      [
+       "cylindre",
+       "disque égal à la base"
+      ],
+      [
+       "pyramide",
+       "polygone réduit"
+      ],
+      [
+       "cône",
+       "disque réduit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La section d’une boule par un plan qui la traverse est un disque. Si le plan est à la distance $d$ du centre d’une boule de rayon $R$, le rayon du disque est $\\sqrt{R^2 - d^2}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Dans un agrandissement ou une réduction de rapport $k$, les longueurs sont multipliées par $k$, les aires par $k^2$ et les volumes par $k^3$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On coupe la pyramide précédente à mi-hauteur, parallèlement à la base. Calcule le volume de la petite pyramide.",
+     "corrige": [
+      "Le rapport de réduction est $\\dfrac{1}{2}$.",
+      "Le volume est multiplié par $\\dfrac{1}{8}$ : $\\dfrac{48}{8} = 6$ m³."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer une longueur dans un solide",
+     "etapes": [
+      "Repère un plan qui contient la longueur cherchée.",
+      "Dessine à part la figure plane, en vraie forme.",
+      "Trouve l’angle droit et applique Pythagore ou Thalès."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’oublie pas le $\\dfrac{1}{3}$ dans le volume d’une pyramide ou d’un cône. Et convertis les unités avant de calculer."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le volume d’un cône de rayon 3 cm et de hauteur 4 cm, puis sa génératrice.",
+     "corrige": [
+      "$V = \\dfrac{1}{3} \\times \\pi \\times 9 \\times 4 = 12\\pi \\approx 37{,}7$ cm³.",
+      "$g = \\sqrt{9 + 16} = 5$ cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une boule de rayon 10 cm est coupée par un plan à 6 cm du centre. Quel est le rayon de la section ?",
+     "corrige": [
+      "$r = \\sqrt{100 - 36} = 8$ cm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--f-geometrie-espace-4",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+   "titre": "Exercices corrigés : géométrie dans l’espace",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dessine chaque solide avant de calculer. Pour un calcul de longueur, redessine à part le triangle utile."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Combien un cube a-t-il de faces, d’arêtes et de sommets ?",
+     "corrige": [
+      "Il a 6 faces, 12 arêtes et 8 sommets."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un bassin en forme de pavé mesure 3 m, 2 m et 1,5 m. Quel est son volume en litres ?",
+     "corrige": [
+      "$V = 3 \\times 2 \\times 1{,}5 = 9$ m³.",
+      "Cela fait 9 000 L."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans le cube $ABCDEFGH$, donne une droite non coplanaire avec $(AD)$ passant par $F$.",
+     "corrige": [
+      "$(FB)$ convient : elle n’est pas parallèle à $(AD)$ et ne la coupe pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule l’aire latérale d’un cylindre de rayon 2 m et de hauteur 3 m.",
+     "corrige": [
+      "$A = 2\\pi \\times 2 \\times 3 = 12\\pi \\approx 37{,}7$ m²."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le volume d’une boule de rayon 3 dm, puis sa contenance en litres.",
+     "corrige": [
+      "$V = \\dfrac{4}{3} \\times \\pi \\times 27 = 36\\pi \\approx 113$ dm³.",
+      "Cela fait environ 113 L."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$I$ et $J$ sont les milieux de $[AB]$ et $[AC]$ dans un tétraèdre $ABCD$, un solide à quatre faces triangulaires. Montre que $(IJ)$ est parallèle au plan $(BCD)$.",
+     "corrige": [
+      "Dans le triangle $ABC$, le segment des milieux $[IJ]$ est parallèle à $[BC]$.",
+      "$(BC)$ est dans le plan $(BCD)$ et $(IJ)$ n’y est pas. Donc $(IJ)$ est parallèle à ce plan."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un grenier a la forme d’un cylindre de rayon 1 m et de hauteur 2 m, surmonté d’un cône de même rayon et de hauteur 0,9 m. Calcule son volume.",
+     "corrige": [
+      "Cylindre : $\\pi \\times 1^2 \\times 2 = 2\\pi$.",
+      "Cône : $\\dfrac{1}{3} \\times \\pi \\times 1 \\times 0{,}9 = 0{,}3\\pi$.",
+      "Total : $2{,}3\\pi \\approx 7{,}23$ m³."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On double toutes les dimensions d’une caisse. Par combien sont multipliés son volume et la surface de bois ?",
+     "corrige": [
+      "Le volume est multiplié par $2^3 = 8$.",
+      "La surface est multipliée par $2^2 = 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans le cube $ABCDEFGH$ d’arête 4, $I$ est le milieu de $[AB]$. Calcule la longueur $IG$.",
+     "corrige": [
+      "Dans la face avant, $IC^2 = IB^2 + BC^2 = 4 + 16 = 20$.",
+      "$(CG)$ est orthogonale à la face avant, donc le triangle $ICG$ est rectangle en $C$.",
+      "$IG^2 = 20 + 16 = 36$, donc $IG = 6$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une pyramide de volume 270 cm³ est coupée par un plan parallèle à la base, au tiers de la hauteur en partant du sommet. Quel est le volume de la petite pyramide ?",
+     "corrige": [
+      "Le rapport de réduction est $\\dfrac{1}{3}$.",
+      "Le volume vaut $270 \\times \\dfrac{1}{27} = 10$ cm³."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans le cube d’arête 4, $I$ est le milieu de $[AE]$. La section par le plan $(IBC)$ est un rectangle. Calcule son aire.",
+     "corrige": [
+      "$IB$ est l’hypoténuse du triangle $ABI$, rectangle en $A$ : $IB = \\sqrt{16 + 4} = 2\\sqrt{5}$.",
+      "L’autre côté est $BC = 4$.",
+      "L’aire vaut $8\\sqrt{5} \\approx 17{,}9$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un cylindre et un cône ont le même rayon de 3 cm et le même volume. Le cylindre a une hauteur de 5 cm. Quelle est la hauteur du cône ?",
+     "corrige": [
+      "Le volume du cylindre vaut $\\pi \\times 9 \\times 5 = 45\\pi$.",
+      "Pour le cône : $\\dfrac{1}{3} \\times \\pi \\times 9 \\times h = 3\\pi h$.",
+      "$3\\pi h = 45\\pi$ donne $h = 15$ cm."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABCDEFGH$ est un cube d’arête 4. 1. Calcule $AC$ et $AG$. 2. Montre que le triangle $ACG$ est rectangle. 3. Calcule le volume de la pyramide de sommet $G$ et de base $ABCD$.",
+     "corrige": [
+      "$AC = 4\\sqrt{2}$ et $AG = 4\\sqrt{3}$.",
+      "$(CG)$ est orthogonale au plan $(ABC)$, donc à $(AC)$ : le triangle est rectangle en $C$. On vérifie que $32 + 16 = 48$.",
+      "La hauteur est $GC = 4$ : $V = \\dfrac{1}{3} \\times 16 \\times 4 = \\dfrac{64}{3}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$SABCD$ est une pyramide de base carrée de centre $O$, de côté 8 cm, avec $[SO]$ hauteur de 3 cm. 1. Calcule le volume. 2. Soit $I$ le milieu de $[BC]$ : calcule $SI$. 3. Déduis-en l’aire latérale.",
+     "corrige": [
+      "$V = \\dfrac{1}{3} \\times 64 \\times 3 = 64$ cm³.",
+      "$OI = 4$ et le triangle $SOI$ est rectangle en $O$ : $SI = \\sqrt{9 + 16} = 5$ cm.",
+      "Chaque face a pour aire $\\dfrac{8 \\times 5}{2} = 20$ cm².",
+      "L’aire latérale vaut $4 \\times 20 = 80$ cm²."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un cône de hauteur 12 cm et de rayon 6 cm est rempli d’eau jusqu’à la hauteur 8 cm, la pointe en bas. Quel est le volume d’eau ? Quelle fraction du cône est remplie ?",
+     "corrige": [
+      "L’eau forme un cône réduit de rapport $k = \\dfrac{8}{12} = \\dfrac{2}{3}$.",
+      "Le cône entier a pour volume $\\dfrac{1}{3} \\times \\pi \\times 36 \\times 12 = 144\\pi$.",
+      "L’eau occupe $k^3 = \\dfrac{8}{27}$ du cône.",
+      "Son volume vaut $144\\pi \\times \\dfrac{8}{27} = \\dfrac{128\\pi}{3} \\approx 134$ cm³."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour réviser, prends une boîte et montre du doigt deux arêtes parallèles, deux sécantes, puis deux non coplanaires. Ensuite, refais les calculs de diagonales sans regarder le cours."
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABCD$ est un tétraèdre tel que $(AB)$ est orthogonale au plan $(BCD)$, avec $AB = 4$, $BC = 3$, $BD = 12$ et $\\widehat{CBD} = 90^\\circ$. 1. Calcule le volume. 2. Calcule $AC$ et $AD$.",
+     "corrige": [
+      "La base $BCD$ est un triangle rectangle d’aire $\\dfrac{3 \\times 12}{2} = 18$.",
+      "La hauteur est $AB = 4$ : $V = \\dfrac{1}{3} \\times 18 \\times 4 = 24$.",
+      "$(AB)$ est orthogonale à toutes les droites de $(BCD)$ : les angles en $B$ sont droits.",
+      "$AC = \\sqrt{16 + 9} = 5$ et $AD = \\sqrt{16 + 144} = \\sqrt{160} = 4\\sqrt{10}$."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais dessiner un cube, un tétraèdre et une pyramide.",
+      "Je sais donner la position relative de droites et de plans.",
+      "Je sais prouver un parallélisme ou une orthogonalité.",
+      "Je sais calculer des longueurs, des aires et des volumes.",
+      "Je sais utiliser les rapports dans un agrandissement."
+     ]
+    }
+   ]
   }
  ],
  "quiz": [
@@ -5711,6 +7916,357 @@
      ],
      "bonne": 0,
      "explication": "Le quotient vaut 1 partout où il existe, donc pour tout réel sauf 5."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--q-geometrie-plane",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-metrique-plane",
+   "titre": "Quiz : géométrie métrique plane",
+   "questions": [
+    {
+     "q": "$ABC$ rectangle en $A$ avec $AB = 8$ et $AC = 15$. $BC$ vaut :",
+     "choix": [
+      "23",
+      "17",
+      "$\\sqrt{161}$",
+      "289"
+     ],
+     "bonne": 1,
+     "explication": "$BC^2 = 64 + 225 = 289$, donc $BC = 17$."
+    },
+    {
+     "q": "Dans un triangle rectangle en $A$ de hauteur $[AH]$, on a $AH^2$ égal à :",
+     "choix": [
+      "$BH \\times BC$",
+      "$AB \\times AC$",
+      "$BH + CH$",
+      "$BH \\times CH$"
+     ],
+     "bonne": 3,
+     "explication": "La hauteur au carré est le produit des deux morceaux de l’hypoténuse."
+    },
+    {
+     "q": "$\\vec{u}(1 ; 5)$ et $\\vec{v}(3 ; -2)$. $\\vec{u} \\cdot \\vec{v}$ vaut :",
+     "choix": [
+      "$-7$",
+      "13",
+      "$-10$",
+      "7"
+     ],
+     "bonne": 0,
+     "explication": "$1 \\times 3 + 5 \\times (-2) = -7$."
+    },
+    {
+     "q": "Un produit scalaire négatif indique un angle :",
+     "choix": [
+      "aigu",
+      "droit",
+      "obtus",
+      "nul"
+     ],
+     "bonne": 2,
+     "explication": "Le cosinus d’un angle obtus est négatif."
+    },
+    {
+     "q": "$AB = 3$, $AC = 4$, $\\widehat{A} = 60^\\circ$. $BC^2$ vaut :",
+     "choix": [
+      "25",
+      "13",
+      "37",
+      "1"
+     ],
+     "bonne": 1,
+     "explication": "$9 + 16 - 2 \\times 3 \\times 4 \\times 0{,}5 = 13$."
+    },
+    {
+     "q": "L’aire avec $AB = 8$, $AC = 5$, $\\widehat{A} = 30^\\circ$ est :",
+     "choix": [
+      "20",
+      "40",
+      "10",
+      "5"
+     ],
+     "bonne": 2,
+     "explication": "$\\dfrac{1}{2} \\times 8 \\times 5 \\times 0{,}5 = 10$."
+    },
+    {
+     "q": "Le cercle $(x-4)^2 + (y+1)^2 = 25$ a pour centre et rayon :",
+     "choix": [
+      "$(-4 ; 1)$ et 5",
+      "$(4 ; -1)$ et 25",
+      "$(4 ; 1)$ et 5",
+      "$(4 ; -1)$ et 5"
+     ],
+     "bonne": 3,
+     "explication": "Le centre annule les carrés et le rayon est $\\sqrt{25}$."
+    },
+    {
+     "q": "$M$ est sur le cercle de diamètre $[AB]$, distinct de $A$ et $B$. $\\widehat{AMB}$ mesure :",
+     "choix": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+     ],
+     "bonne": 0,
+     "explication": "C’est la moitié de l’angle au centre, qui vaut $180^\\circ$."
+    },
+    {
+     "q": "La tangente à un cercle au point $T$ est :",
+     "choix": [
+      "parallèle au rayon en $T$",
+      "perpendiculaire au rayon en $T$",
+      "un diamètre",
+      "une corde"
+     ],
+     "bonne": 1,
+     "explication": "Elle touche le cercle en un seul point et fait un angle droit avec le rayon."
+    },
+    {
+     "q": "Pour calculer un côté connaissant deux angles et un autre côté, on utilise :",
+     "choix": [
+      "la loi des sinus",
+      "le théorème de la médiane",
+      "la réciproque de Pythagore",
+      "l’équation du cercle"
+     ],
+     "bonne": 0,
+     "explication": "La loi des sinus relie chaque côté au sinus de l’angle opposé."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--q-applications-ponctuelles",
+   "chapitre": "10E-COM-mathematiques-m1-applications-ponctuelles-planes",
+   "titre": "Quiz : applications ponctuelles planes",
+   "questions": [
+    {
+     "q": "La translation de vecteur $(2 ; 3)$ envoie $(1 ; 1)$ sur :",
+     "choix": [
+      "$(3 ; 4)$",
+      "$(1 ; 2)$",
+      "$(-1 ; -2)$",
+      "$(2 ; 3)$"
+     ],
+     "bonne": 0,
+     "explication": "On ajoute le vecteur : $(1+2 ; 1+3)$."
+    },
+    {
+     "q": "La symétrie de centre $O$ envoie $(4 ; -7)$ sur :",
+     "choix": [
+      "$(4 ; 7)$",
+      "$(-4 ; 7)$",
+      "$(-4 ; -7)$",
+      "$(-7 ; 4)$"
+     ],
+     "bonne": 1,
+     "explication": "Les deux coordonnées changent de signe."
+    },
+    {
+     "q": "Les points invariants d’une réflexion sont :",
+     "choix": [
+      "aucun",
+      "un seul point",
+      "tous les points du plan",
+      "les points de son axe"
+     ],
+     "bonne": 3,
+     "explication": "Seuls les points de l’axe restent en place."
+    },
+    {
+     "q": "Une homothétie de rapport 3 multiplie les aires par :",
+     "choix": [
+      "3",
+      "6",
+      "9",
+      "27"
+     ],
+     "bonne": 2,
+     "explication": "Les aires sont multipliées par $k^2 = 9$."
+    },
+    {
+     "q": "Laquelle de ces applications n’est pas bijective ?",
+     "choix": [
+      "la translation",
+      "la rotation",
+      "la projection orthogonale",
+      "la réflexion"
+     ],
+     "bonne": 2,
+     "explication": "Plusieurs points ont la même image."
+    },
+    {
+     "q": "La rotation de $180^\\circ$ de centre $I$ est :",
+     "choix": [
+      "la symétrie de centre $I$",
+      "une translation",
+      "une réflexion",
+      "l’identité"
+     ],
+     "bonne": 0,
+     "explication": "Un demi-tour place le point de l’autre côté du centre, à la même distance."
+    },
+    {
+     "q": "La réflexion d’axe $y = x$ envoie $(6 ; 2)$ sur :",
+     "choix": [
+      "$(-6 ; -2)$",
+      "$(2 ; 6)$",
+      "$(6 ; -2)$",
+      "$(-2 ; -6)$"
+     ],
+     "bonne": 1,
+     "explication": "Elle échange les coordonnées."
+    },
+    {
+     "q": "La composée de deux translations de vecteurs $\\vec{u}$ et $-\\vec{u}$ est :",
+     "choix": [
+      "une translation de vecteur $2\\vec{u}$",
+      "une symétrie centrale",
+      "une homothétie de rapport $-1$",
+      "l’identité"
+     ],
+     "bonne": 3,
+     "explication": "Le vecteur total est $\\vec{0}$."
+    },
+    {
+     "q": "Par une homothétie de rapport $-2$, un segment de 5 cm devient un segment de :",
+     "choix": [
+      "10 cm",
+      "$-10$ cm",
+      "2,5 cm",
+      "7 cm"
+     ],
+     "bonne": 0,
+     "explication": "La longueur est multipliée par $|-2| = 2$."
+    },
+    {
+     "q": "L’image d’une droite par une translation est :",
+     "choix": [
+      "une droite perpendiculaire",
+      "un segment",
+      "une droite parallèle",
+      "un cercle"
+     ],
+     "bonne": 2,
+     "explication": "La translation garde les directions."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-mathematiques--q-geometrie-espace",
+   "chapitre": "10E-COM-mathematiques-m1-geometrie-dans-l-espace",
+   "titre": "Quiz : géométrie dans l’espace",
+   "questions": [
+    {
+     "q": "Combien faut-il de points non alignés pour déterminer un plan ?",
+     "choix": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "bonne": 2,
+     "explication": "Trois points non alignés fixent un seul plan."
+    },
+    {
+     "q": "Deux droites sans point commun sont forcément :",
+     "choix": [
+      "parallèles",
+      "parallèles ou non coplanaires",
+      "orthogonales",
+      "sécantes"
+     ],
+     "bonne": 1,
+     "explication": "Dans l’espace, elles peuvent ne pas être dans un même plan."
+    },
+    {
+     "q": "L’intersection de deux plans sécants est :",
+     "choix": [
+      "une droite",
+      "un point",
+      "un segment unique",
+      "un plan"
+     ],
+     "bonne": 0,
+     "explication": "Deux plans sécants ont en commun toute une droite."
+    },
+    {
+     "q": "La grande diagonale d’un cube d’arête 2 mesure :",
+     "choix": [
+      "$2\\sqrt{2}$",
+      "6",
+      "4",
+      "$2\\sqrt{3}$"
+     ],
+     "bonne": 3,
+     "explication": "Elle vaut $a\\sqrt{3}$."
+    },
+    {
+     "q": "Une droite est orthogonale à un plan si elle est orthogonale à :",
+     "choix": [
+      "une droite du plan",
+      "deux droites parallèles du plan",
+      "deux droites sécantes du plan",
+      "une droite extérieure au plan"
+     ],
+     "bonne": 2,
+     "explication": "Il faut deux directions différentes dans le plan."
+    },
+    {
+     "q": "Le volume d’une pyramide de base 30 cm² et de hauteur 5 cm est :",
+     "choix": [
+      "50 cm³",
+      "150 cm³",
+      "75 cm³",
+      "35 cm³"
+     ],
+     "bonne": 0,
+     "explication": "$\\dfrac{1}{3} \\times 30 \\times 5 = 50$."
+    },
+    {
+     "q": "Un volume de 2 m³ correspond à :",
+     "choix": [
+      "20 L",
+      "200 L",
+      "20 000 L",
+      "2 000 L"
+     ],
+     "bonne": 3,
+     "explication": "1 m³ vaut $1\\,000$ L."
+    },
+    {
+     "q": "Un solide est agrandi avec un rapport 3. Son volume est multiplié par :",
+     "choix": [
+      "3",
+      "27",
+      "9",
+      "6"
+     ],
+     "bonne": 1,
+     "explication": "Le volume est multiplié par $3^3 = 27$."
+    },
+    {
+     "q": "La section d’une boule par un plan qui la traverse est :",
+     "choix": [
+      "un carré",
+      "une ellipse de foyers distincts",
+      "un disque",
+      "un triangle"
+     ],
+     "bonne": 2,
+     "explication": "Toute coupe plane d’une boule est un disque."
+    },
+    {
+     "q": "Dans le cube $ABCDEFGH$ décrit dans le cours, $(AE)$ et $(CG)$ sont :",
+     "choix": [
+      "parallèles",
+      "sécantes",
+      "non coplanaires",
+      "confondues"
+     ],
+     "bonne": 0,
+     "explication": "Les deux arêtes relient la face avant à la face arrière, donc elles sont parallèles."
     }
    ]
   }

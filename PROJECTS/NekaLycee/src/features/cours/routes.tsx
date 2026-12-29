@@ -45,6 +45,21 @@ function Cartes({ liste, vide }: { liste: Ressource[]; vide?: string }) {
     {liste.length > n && <button type="button" className="btn" onClick={() => setN(n + 20)}>Voir la suite, {liste.length - n} de plus</button>}</div>
 }
 
+/** Les leçons rédigées d'abord, en lignes : un seul geste pour lire. Les documents d'autres sites ensuite. */
+function Lecons({ liste, titres }: { liste: Ressource[]; titres?: boolean }) {
+  const { donnees: dl } = useTelechargements()
+  const groupes = [...new Set(liste.map((r) => r.groupe ?? ''))]
+  return <div className="pile-l">{groupes.map((g) => <section key={g} className="pile">{titres && g && <h2>{g}</h2>}
+    <ul className="lignes">{liste.filter((r) => (r.groupe ?? '') === g).map((r) => <li key={r.id} className="ligne"><Link to={`/bibliotheque/lire/${r.interne}`}><Icone nom={/^Exercices/.test(r.titre) ? 'pencil-simple' : 'book-open'} /><span className="txt"><strong>{r.titre}</strong>{dl?.some((t) => t.ressource === r.id) && <span>Disponible sans connexion</span>}</span><Icone nom="caret-right" /></Link></li>)}</ul></section>)}
+    <p className="prov at"><Icone nom="warning-circle" />Brouillons NekaLycee, à relire par un enseignant</p></div>
+}
+const redige = (r: Ressource) => r.type === 'course' && !!r.interne
+function Contenus({ liste, vide, titres }: { liste: Ressource[]; vide?: string; titres?: boolean }) {
+  const a = liste.filter(redige), b = liste.filter((r) => !redige(r))
+  if (!a.length) return <Cartes liste={b} vide={vide} />
+  return <div className="pile-l"><Lecons liste={a} titres={titres} />{b.length > 0 && <section className="pile"><h2>Sur d’autres sites</h2><Cartes liste={b} /></section>}</div>
+}
+
 function UneMatiere() {
   const id = useParams().matiere
   const m = matiere(id)
@@ -64,11 +79,12 @@ function DetailMatiere({ m }: { m: Matiere }) {
     {epreuves.length > 0 && <p>Au bac : {epreuves.map((e) => `${epreuves.length > 1 ? `${e.epreuve.toLowerCase()}, ` : ''}coefficient ${e.coefficient}, ${e.minutes / 60} h`).join(' ; ')}. <Link to={`/examens/regles?classe=${m.classe}`}>Voir toutes les épreuves</Link><br /><span className="petit second">Texte de 2014, à confirmer pour la session en cours.</span></p>}
     <Telecharger ressources={ressources} texte="Télécharger la matière" />
     <Onglets nom="Contenus de la matière" actif={onglet} choisir={setOnglet} onglets={[{ id: 'chapitres', texte: `Chapitres ${chapitresDe(m).length}` }, ...onglets.map((o) => ({ id: o.id as string, texte: `${o.nom} ${o.n}` }))]}>
-      {actif ? <div className="pile-l">{actif.quiz.length > 0 && <ListeQuiz liste={actif.quiz} />}<Cartes key={actif.id} liste={actif.liste} /></div> : <div className="pile-l"><Avis icone="warning-circle">{NATURE[m.nature]}</Avis>
+      {actif ? <div className="pile-l">{actif.quiz.length > 0 && <ListeQuiz liste={actif.quiz} />}<Contenus key={actif.id} liste={actif.liste} titres /></div> : <div className="pile-l"><Avis icone="warning-circle">{NATURE[m.nature]}</Avis>
         {m.modules.map((mo) => <section key={mo.id} aria-labelledby={mo.id}><h2 id={mo.id} style={{ marginBlockEnd: 12 }}>{mo.titre}</h2>
           <ul className="lignes">{mo.chapitres.map((ch) => {
             const r = ressourcesDeChapitre(ch.id); const hors = r.some((x) => dl?.some((t) => t.ressource === x.id)); const v = r.filter((x) => x.type === 'video').length
-            const d = [r.length - v && pluriel(r.length - v, 'document'), v && pluriel(v, 'vidéo'), faits?.has(ch.id) && 'travaillé', hors && 'sans connexion'].filter(Boolean).join(', ')
+            const l = r.filter(redige).length
+            const d = [l && pluriel(l, 'leçon'), r.length - v - l && pluriel(r.length - v - l, 'document'), v && pluriel(v, 'vidéo'), faits?.has(ch.id) && 'travaillé', hors && 'sans connexion'].filter(Boolean).join(', ')
             return <li key={ch.id} className="ligne"><Link to={`/cours/chapitre/${ch.id}`}><Icone nom={faits?.has(ch.id) ? 'check-circle' : 'circle'} plein={faits?.has(ch.id)} /><span className="txt"><strong>{ch.titre}</strong>{d && <span>{d}</span>}</span><Icone nom="caret-right" /></Link></li>
           })}</ul></section>)}
         {!m.modules.length && !onglets.length && <Link className="btn" style={{ justifySelf: 'start' }} to={`/bibliotheque?classe=${m.classe}`}>Voir la bibliothèque</Link>}</div>}
@@ -97,9 +113,9 @@ function UnChapitre() {
     {ch.themes.length > 0 && <section className="pile"><h2>Au programme</h2><ul className="puces">{ch.themes.map((t) => <li key={t}>{t}</li>)}</ul></section>}
     <section><Onglets nom="Contenus du chapitre" actif={onglet} choisir={setOnglet} onglets={ONGLETS.map((o) => ({ id: o.id, texte: `${o.nom} ${du(ici, o).length + du(generales, o).length + (o.id === 'exercices' ? quiz.length : 0)}` }))}>
       <div className="pile-l">{onglet === 'exercices' && quiz.length > 0 && <ListeQuiz liste={quiz} />}
-        {liste.length > 0 && <Cartes key={`${ch.id}${onglet}`} liste={liste} />}
+        {liste.length > 0 && <Contenus key={`${ch.id}${onglet}`} liste={liste} />}
         {!liste.length && !ailleurs.length && !(onglet === 'exercices' && quiz.length) && <Vide action={<Link className="btn" to={`/bibliotheque?classe=${m.classe}&matiere=${m.id}`}>Chercher dans la bibliothèque</Link>}>Rien dans « {actif.nom} » à ce jour, ni pour ce chapitre, ni pour la matière.</Vide>}
-        {ailleurs.length > 0 && <section className="pile" aria-labelledby="gen"><h2 id="gen">Pour toute la matière</h2><Cartes key={onglet} liste={ailleurs} /></section>}</div>
+        {ailleurs.length > 0 && <section className="pile" aria-labelledby="gen"><h2 id="gen">Pour toute la matière</h2><Contenus key={onglet} liste={ailleurs} titres /></section>}</div>
     </Onglets></section>
     <div className="rangee"><button type="button" className={`btn ${fait ? '' : 'principal'}`} aria-pressed={fait} onClick={() => void marquer(ch.id, !fait)}><Icone nom={fait ? 'check-circle' : 'circle'} plein={fait} />{fait ? 'Chapitre travaillé' : 'Marquer comme travaillé'}</button><Telecharger ressources={ici} />
       {suivant && <Link className="btn discret" to={`/cours/chapitre/${suivant.id}`}>Chapitre suivant<Icone nom="caret-right" /></Link>}</div>

@@ -2,49 +2,448 @@
  "matiere": "TERM-TSECO-mathematiques",
  "fiches": [
   {
-   "id": "TERM-TSECO-mathematiques--f-proportions",
+   "id": "TERM-TSECO-mathematiques--f-rapports-partages-1",
    "chapitre": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
-   "titre": "Proportions et partages : l’essentiel",
+   "titre": "Leçon 1 : rapports, proportions et pourcentages",
    "redige_le": "2026-12-29",
    "blocs": [
     {
-     "t": "titre",
-     "texte": "Proportion"
-    },
-    {
      "t": "p",
-     "texte": "Une proportion est l’égalité de deux rapports : $\\dfrac ab = \\dfrac cd$, avec $b$ et $d$ non nuls."
-    },
-    {
-     "t": "formule",
-     "texte": "\\frac ab = \\frac cd \\iff ad = bc"
-    },
-    {
-     "t": "p",
-     "texte": "On peut aussi ajouter les numérateurs et les dénominateurs : si $b + d \\neq 0$, alors $\\dfrac ab = \\dfrac cd = \\dfrac{a + c}{b + d}$."
+     "texte": "Au marché, une commerçante prépare un mélange d’arachide et de sésame. Elle met toujours 3 mesures d’arachide pour 2 mesures de sésame. Qu’elle prépare un petit sac ou un grand, le goût reste le même, parce que la comparaison entre les deux quantités ne change pas. Cette comparaison s’appelle un rapport. Dans cette leçon, tu apprends à manier les rapports, les proportions et les pourcentages, qui servent partout en économie."
     },
     {
      "t": "titre",
-     "texte": "Grandeurs proportionnelles"
+     "texte": "Le rapport de deux nombres"
     },
     {
-     "t": "liste",
-     "items": [
-      "Directement proportionnelles : le quotient $\\dfrac yx$ reste constant. Si $x$ double, $y$ double.",
-      "Inversement proportionnelles : le produit $xy$ reste constant. Si $x$ double, $y$ est divisé par 2."
+     "t": "definition",
+     "texte": "Le rapport d’un nombre $a$ à un nombre $b$ non nul est le quotient $\\dfrac{a}{b}$. Il dit combien de fois $b$ est contenu dans $a$."
+    },
+    {
+     "t": "p",
+     "texte": "Les deux nombres doivent être exprimés dans la même unité pour que le rapport n’ait pas d’unité. Comparer 50 cm à 2 m, c’est comparer 50 cm à 200 cm : le rapport vaut $\\dfrac{50}{200} = \\dfrac{1}{4}$. Si les unités sont différentes par nature, le quotient a une unité : des francs divisés par des kilogrammes donnent un prix au kilo."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une classe compte 24 filles et 36 garçons. Calcule le rapport du nombre de filles au nombre de garçons, puis la part des filles dans la classe.",
+     "corrige": [
+      "Rapport filles sur garçons : $\\dfrac{24}{36} = \\dfrac{2}{3}$. Il y a 2 filles pour 3 garçons.",
+      "Effectif total : $24 + 36 = 60$.",
+      "Part des filles : $\\dfrac{24}{60} = \\dfrac{2}{5} = 40\\,\\%$.",
+      "Attention, les deux résultats sont différents : $\\dfrac{2}{3}$ compare les filles aux garçons, $\\dfrac{2}{5}$ compare les filles à toute la classe."
      ]
     },
     {
      "t": "titre",
-     "texte": "Partager une somme"
+     "texte": "La proportion"
     },
     {
-     "t": "p",
-     "texte": "Pour partager une somme $S$ en parts $x$, $y$, $z$ directement proportionnelles à $a$, $b$, $c$, on calcule d’abord $k = \\dfrac{S}{a + b + c}$. Les parts sont $ka$, $kb$ et $kc$."
+     "t": "definition",
+     "texte": "Une proportion est une égalité entre deux rapports : $\\dfrac{a}{b} = \\dfrac{c}{d}$, avec $b$ et $d$ non nuls. Les nombres $a$ et $d$ sont les extrêmes, $b$ et $c$ sont les moyens."
     },
     {
      "t": "retenir",
-     "texte": "Un partage inversement proportionnel à $a$, $b$, $c$ est un partage directement proportionnel à $\\dfrac1a$, $\\dfrac1b$, $\\dfrac1c$."
+     "texte": "Dans une proportion, le produit des extrêmes est égal au produit des moyens : $\\dfrac{a}{b} = \\dfrac{c}{d}$ équivaut à $ad = bc$."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi ? Multiplie les deux membres de l’égalité par $bd$, qui n’est pas nul. À gauche, $\\dfrac{a}{b} \\times bd = ad$. À droite, $\\dfrac{c}{d} \\times bd = bc$. Le chemin inverse se fait en divisant par $bd$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve la quatrième proportionnelle $x$ telle que $\\dfrac{7}{5} = \\dfrac{x}{45}$.",
+     "corrige": [
+      "On écrit les produits en croix : $5x = 7 \\times 45 = 315$.",
+      "Donc $x = \\dfrac{315}{5} = 63$.",
+      "Vérification : $\\dfrac{63}{45} = 1{,}4$ et $\\dfrac{7}{5} = 1{,}4$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La propriété des sommes"
+    },
+    {
+     "t": "p",
+     "texte": "Supposons $\\dfrac{a}{b} = \\dfrac{c}{d} = k$. Alors $a = kb$ et $c = kd$. En additionnant, $a + c = k(b + d)$. Si $b + d \\ne 0$, on obtient :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a+c}{b+d}"
+    },
+    {
+     "t": "p",
+     "texte": "On peut donc additionner les numérateurs entre eux et les dénominateurs entre eux, à condition que les rapports soient égaux au départ. Cette propriété est la clé des partages."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux nombres $x$ et $y$ vérifient $\\dfrac{x}{3} = \\dfrac{y}{5}$ et $x + y = 96$. Trouve-les.",
+     "corrige": [
+      "D’après la propriété, $\\dfrac{x}{3} = \\dfrac{y}{5} = \\dfrac{x+y}{8} = \\dfrac{96}{8} = 12$.",
+      "Donc $x = 3 \\times 12 = 36$ et $y = 5 \\times 12 = 60$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les pourcentages"
+    },
+    {
+     "t": "definition",
+     "texte": "Un pourcentage de $t\\,\\%$ est le rapport $\\dfrac{t}{100}$. Prendre $t\\,\\%$ d’une quantité $Q$, c’est calculer $\\dfrac{t}{100} \\times Q$."
+    },
+    {
+     "t": "p",
+     "texte": "Augmenter une quantité de $t\\,\\%$, c’est la multiplier par $1 + \\dfrac{t}{100}$. En effet, $Q + \\dfrac{t}{100}Q = Q\\left(1 + \\dfrac{t}{100}\\right)$. De même, la diminuer de $t\\,\\%$, c’est la multiplier par $1 - \\dfrac{t}{100}$. Ce nombre s’appelle le coefficient multiplicateur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Évolution",
+      "On multiplie par"
+     ],
+     "lignes": [
+      [
+       "Hausse de 25 %",
+       "$1{,}25$"
+      ],
+      [
+       "Baisse de 25 %",
+       "$0{,}75$"
+      ],
+      [
+       "Hausse de 3 %",
+       "$1{,}03$"
+      ],
+      [
+       "Baisse de 3 %",
+       "$0{,}97$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un sac de riz coûte 20 000 F. Son prix augmente de 10 %, puis baisse de 10 %. Quel est le prix final ?",
+     "corrige": [
+      "Après la hausse : $20\\,000 \\times 1{,}10 = 22\\,000$ F.",
+      "Après la baisse : $22\\,000 \\times 0{,}90 = 19\\,800$ F.",
+      "Le prix final n’est pas 20 000 F. La baisse porte sur 22 000 F, une base plus grande que la base de la hausse."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Retrouver la valeur de départ",
+     "etapes": [
+      "Écris le coefficient multiplicateur de l’évolution.",
+      "Écris : valeur finale = coefficient × valeur de départ.",
+      "Divise la valeur finale par le coefficient. N’enlève pas le pourcentage à la valeur finale."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Après une hausse de 20 %, un article coûte 9 000 F. Combien coûtait-il avant ?",
+     "corrige": [
+      "$1{,}20 \\times p = 9\\,000$.",
+      "$p = \\dfrac{9\\,000}{1{,}20} = 7\\,500$ F."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Les pourcentages d’évolutions successives ne s’additionnent pas. On multiplie les coefficients. Une hausse de 50 % suivie d’une baisse de 50 % donne 1,5 × 0,5 = 0,75, soit une baisse de 25 %."
+    },
+    {
+     "t": "titre",
+     "texte": "L’échelle, un rapport très utile"
+    },
+    {
+     "t": "definition",
+     "texte": "L’échelle d’un plan ou d’une carte est le rapport d’une longueur sur le dessin à la longueur réelle correspondante, les deux étant exprimées dans la même unité."
+    },
+    {
+     "t": "p",
+     "texte": "Une échelle de $\\dfrac{1}{50\\,000}$ signifie que 1 cm sur la carte représente 50 000 cm sur le terrain, c’est-à-dire 500 m. La longueur sur la carte et la longueur réelle sont directement proportionnelles."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur une carte à l’échelle $\\dfrac{1}{200\\,000}$, deux villages sont séparés de 7 cm. Quelle est la distance réelle à vol d’oiseau ?",
+     "corrige": [
+      "La longueur réelle est $7 \\times 200\\,000 = 1\\,400\\,000$ cm.",
+      "On convertit : $1\\,400\\,000$ cm font $14\\,000$ m, soit $14$ km."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer avec une échelle",
+     "etapes": [
+      "Écris l’échelle sous la forme : 1 cm sur le dessin pour un certain nombre de centimètres réels.",
+      "Pour passer du dessin au réel, multiplie. Pour passer du réel au dessin, divise.",
+      "Convertis seulement à la fin, puis vérifie que l’ordre de grandeur est raisonnable."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Une coopérative vend 150 litres de lait le matin et 100 litres le soir. Donne le rapport matin sur soir, puis le pourcentage de la production vendue le matin.",
+     "corrige": [
+      "Rapport : $\\dfrac{150}{100} = \\dfrac{3}{2}$.",
+      "Total : 250 litres. Part du matin : $\\dfrac{150}{250} = 0{,}6 = 60\\,\\%$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un prix baisse de 20 %. De quel pourcentage faut-il ensuite l’augmenter pour revenir au prix de départ ?",
+     "corrige": [
+      "Après la baisse, le prix est $0{,}8p$.",
+      "On cherche $c$ tel que $0{,}8p \\times c = p$, soit $c = \\dfrac{1}{0{,}8} = 1{,}25$.",
+      "Il faut une hausse de 25 %, et non de 20 %."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-rapports-partages-2",
+   "chapitre": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
+   "titre": "Leçon 2 : grandeurs directement et inversement proportionnelles",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un transporteur livre des sacs de ciment. Deux fois plus de sacs coûtent deux fois plus cher : le prix suit la quantité. Sur la route de Bamako à une ville voisine, rouler deux fois plus vite demande deux fois moins de temps : la durée va en sens contraire de la vitesse. Ce sont les deux grands types de proportionnalité."
+    },
+    {
+     "t": "titre",
+     "texte": "Grandeurs directement proportionnelles"
+    },
+    {
+     "t": "definition",
+     "texte": "Deux grandeurs $x$ et $y$ sont directement proportionnelles s’il existe un nombre $k$ non nul tel que $y = kx$. Le nombre $k$ est le coefficient de proportionnalité."
+    },
+    {
+     "t": "p",
+     "texte": "Pour deux couples $(x_1 ; y_1)$ et $(x_2 ; y_2)$ avec $x_1$ et $x_2$ non nuls, on a $\\dfrac{y_1}{x_1} = \\dfrac{y_2}{x_2} = k$. Sur un graphique, les points sont alignés sur une droite qui passe par l’origine."
+    },
+    {
+     "t": "methode",
+     "titre": "Reconnaître une proportionnalité directe dans un tableau",
+     "etapes": [
+      "Calcule le quotient $\\dfrac{y}{x}$ pour chaque colonne.",
+      "Si tous les quotients sont égaux, les grandeurs sont directement proportionnelles.",
+      "Si un seul quotient diffère, elles ne le sont pas."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un taxi fait payer 500 F au départ, puis 200 F par kilomètre. Le prix est-il proportionnel à la distance ?",
+     "corrige": [
+      "Pour 2 km, le prix est $500 + 400 = 900$ F, soit 450 F par km.",
+      "Pour 5 km, le prix est $500 + 1\\,000 = 1\\,500$ F, soit 300 F par km.",
+      "Les quotients diffèrent : il n’y a pas proportionnalité. La somme fixe de départ casse la proportion."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Exemple de coefficient : si le mètre de tissu coûte 1 500 F, alors le prix $y$ de $x$ mètres est $y = 1\\,500x$. Le coefficient 1 500 est le prix unitaire. Dans un tableau de proportionnalité, on passe d’une ligne à l’autre en multipliant toujours par ce nombre."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mètres",
+      "Prix en F"
+     ],
+     "lignes": [
+      [
+       "2",
+       "$3\\,000$"
+      ],
+      [
+       "5",
+       "$7\\,500$"
+      ],
+      [
+       "9",
+       "$13\\,500$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La règle de trois"
+    },
+    {
+     "t": "p",
+     "texte": "Si 8 cahiers coûtent 2 400 F, combien coûtent 13 cahiers ? On passe par l’unité : un cahier coûte $\\dfrac{2\\,400}{8} = 300$ F, donc 13 cahiers coûtent $13 \\times 300 = 3\\,900$ F. C’est la règle de trois directe : $y = \\dfrac{2\\,400 \\times 13}{8}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec 45 litres de carburant, un camion parcourt 180 km. Quelle distance parcourt-il avec 70 litres, dans les mêmes conditions ?",
+     "corrige": [
+      "La distance est proportionnelle au carburant : $\\dfrac{180}{45} = 4$ km par litre.",
+      "Avec 70 litres : $4 \\times 70 = 280$ km."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Grandeurs inversement proportionnelles"
+    },
+    {
+     "t": "definition",
+     "texte": "Deux grandeurs positives $x$ et $y$ sont inversement proportionnelles s’il existe un nombre $k$ tel que $xy = k$, c’est-à-dire $y = \\dfrac{k}{x}$."
+    },
+    {
+     "t": "p",
+     "texte": "Ici, c’est le produit qui reste constant. Quand $x$ est multiplié par 3, $y$ est divisé par 3. La courbe qui représente $y$ est une branche d’hyperbole : elle descend et ne passe pas par l’origine. Remarque : $y$ est directement proportionnel à $\\dfrac{1}{x}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "6 ouvriers construisent un mur en 10 jours. En combien de jours 15 ouvriers le construisent-ils, s’ils travaillent au même rythme ?",
+     "corrige": [
+      "Le travail total vaut $6 \\times 10 = 60$ journées d’ouvrier.",
+      "Avec 15 ouvriers : $\\dfrac{60}{15} = 4$ jours.",
+      "Contrôle de bon sens : plus d’ouvriers, moins de jours."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Avant tout calcul, demande-toi : si la première grandeur augmente, la seconde augmente-t-elle ou diminue-t-elle ? Appliquer la règle de trois directe à une situation inverse donnerait 25 jours pour 15 ouvriers, ce qui est absurde."
+    },
+    {
+     "t": "titre",
+     "texte": "La règle de trois composée"
+    },
+    {
+     "t": "p",
+     "texte": "Parfois une grandeur dépend de plusieurs autres à la fois. On les fait varier une par une, les autres restant fixes. Si $y$ est directement proportionnel à $a$ et à $b$, et inversement proportionnel à $c$, alors $y = k\\dfrac{ab}{c}$."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une règle de trois composée",
+     "etapes": [
+      "Écris la situation connue et la situation cherchée sur deux lignes.",
+      "Pour chaque grandeur, dis si le résultat varie dans le même sens ou en sens contraire.",
+      "Partant du résultat connu, multiplie par une fraction pour chaque grandeur : nouveau sur ancien si c’est direct, ancien sur nouveau si c’est inverse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. 4 machines fabriquent 600 briques en 5 heures. Combien de briques fabriquent 6 machines en 8 heures ?",
+     "corrige": [
+      "Plus de machines : plus de briques, on multiplie par $\\dfrac{6}{4}$.",
+      "Plus d’heures : plus de briques, on multiplie par $\\dfrac{8}{5}$.",
+      "Résultat : $600 \\times \\dfrac{6}{4} \\times \\dfrac{8}{5} = 1\\,440$ briques.",
+      "Contrôle : une machine fait $\\dfrac{600}{4 \\times 5} = 30$ briques par heure, et $30 \\times 6 \\times 8 = 1\\,440$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "5 couturières cousent 120 uniformes en 6 jours. Combien de jours faut-il à 8 couturières pour en coudre 256 ?",
+     "corrige": [
+      "Plus de couturières : moins de jours, on multiplie par $\\dfrac{5}{8}$.",
+      "Plus d’uniformes : plus de jours, on multiplie par $\\dfrac{256}{120}$.",
+      "Résultat : $6 \\times \\dfrac{5}{8} \\times \\dfrac{256}{120} = 8$ jours."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une réserve de vivres nourrit 40 personnes pendant 18 jours. Combien de jours dure-t-elle pour 30 personnes, avec la même ration ?",
+     "corrige": [
+      "Moins de personnes, plus de jours : proportionnalité inverse.",
+      "$40 \\times 18 = 720$ rations. $\\dfrac{720}{30} = 24$ jours."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. 3 pompes identiques remplissent 90 mètres cubes en 4 heures. Combien d’heures faut-il à 5 pompes pour 225 mètres cubes ?",
+     "corrige": [
+      "Une pompe débite $\\dfrac{90}{3 \\times 4} = 7{,}5$ mètres cubes par heure.",
+      "5 pompes débitent $37{,}5$ mètres cubes par heure.",
+      "Durée : $\\dfrac{225}{37{,}5} = 6$ heures."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-rapports-partages-3",
+   "chapitre": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
+   "titre": "Leçon 3 : les partages proportionnels",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Trois associés ouvrent une boutique. Ils n’ont pas apporté la même somme, et l’un d’eux s’est joint plus tard. À la fin de l’année, comment partager le bénéfice de façon juste ? La réponse s’appelle le partage proportionnel."
+    },
+    {
+     "t": "titre",
+     "texte": "Partage directement proportionnel"
+    },
+    {
+     "t": "definition",
+     "texte": "Partager une somme $S$ proportionnellement aux nombres $a$, $b$, $c$, c’est trouver des parts $x$, $y$, $z$ telles que $x + y + z = S$ et $\\dfrac{x}{a} = \\dfrac{y}{b} = \\dfrac{z}{c}$."
+    },
+    {
+     "t": "p",
+     "texte": "La propriété des sommes donne la valeur commune : $\\dfrac{x}{a} = \\dfrac{y}{b} = \\dfrac{z}{c} = \\dfrac{S}{a+b+c}$. D’où :"
+    },
+    {
+     "t": "formule",
+     "texte": "x = S \\times \\dfrac{a}{a+b+c}"
+    },
+    {
+     "t": "methode",
+     "titre": "Faire un partage proportionnel",
+     "etapes": [
+      "Simplifie les nombres $a$, $b$, $c$ en les divisant par un même nombre : le partage ne change pas.",
+      "Calcule la valeur d’une part : la somme à partager divisée par le total des nombres.",
+      "Multiplie la valeur d’une part par le nombre de chacun.",
+      "Vérifie que les parts s’additionnent bien à la somme de départ."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Awa, Binta et Coumba sont des personnages d’exercice. Elles apportent 200 000 F, 300 000 F et 500 000 F. Partage un bénéfice de 180 000 F proportionnellement aux apports.",
+     "corrige": [
+      "Les apports sont proportionnels à 2, 3 et 5, de total 10.",
+      "Une part vaut $\\dfrac{180\\,000}{10} = 18\\,000$ F.",
+      "Parts : $36\\,000$ F, $54\\,000$ F et $90\\,000$ F.",
+      "Vérification : $36\\,000 + 54\\,000 + 90\\,000 = 180\\,000$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi peut-on simplifier les nombres ? Partager proportionnellement à 200 000, 300 000 et 500 000 ou à 2, 3 et 5 revient au même : on divise les trois dénominateurs par le même nombre, et les rapports entre les parts ne changent pas. La part d’Awa reste les deux dixièmes du total, soit un cinquième."
+    },
+    {
+     "t": "titre",
+     "texte": "Partage inversement proportionnel"
+    },
+    {
+     "t": "definition",
+     "texte": "Partager $S$ inversement proportionnellement à $a$, $b$, $c$ (strictement positifs), c’est partager $S$ proportionnellement à $\\dfrac{1}{a}$, $\\dfrac{1}{b}$ et $\\dfrac{1}{c}$."
+    },
+    {
+     "t": "p",
+     "texte": "Cela sert quand celui qui a le plus petit nombre doit recevoir la plus grande part : par exemple, une prime qui récompense le moins d’absences. Pour éviter les fractions, on multiplie les inverses par le plus petit multiple commun des nombres."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Partage une prime de 130 000 F entre trois employés, inversement proportionnellement à leurs nombres de jours d’absence : 2, 3 et 4.",
+     "corrige": [
+      "Les inverses sont $\\dfrac{1}{2}$, $\\dfrac{1}{3}$, $\\dfrac{1}{4}$. En multipliant par 12, on obtient 6, 4 et 3.",
+      "Total : $13$. Une part vaut $\\dfrac{130\\,000}{13} = 10\\,000$ F.",
+      "Primes : 60 000 F, 40 000 F et 30 000 F. Le moins absent reçoit le plus."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le partage inverse de 2, 3 et 4 n’est pas le partage direct pris dans l’autre ordre. Avec 4, 3 et 2, on obtiendrait d’autres montants. Il faut passer par les inverses."
     },
     {
      "t": "titre",
@@ -52,560 +451,3781 @@
     },
     {
      "t": "p",
-     "texte": "Quand la part dépend de deux grandeurs, par exemple du capital et de la durée, on partage proportionnellement à leur produit."
+     "texte": "Le partage est composé quand chaque part dépend de plusieurs critères. On calcule pour chaque personne un seul nombre, son poids, puis on fait un partage proportionnel aux poids."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "La part varie",
+      "Dans le poids, on"
+     ],
+     "lignes": [
+      [
+       "Dans le même sens que le critère",
+       "multiplie par le critère"
+      ],
+      [
+       "En sens contraire",
+       "divise par le critère"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans une société, on partage souvent le bénéfice selon le capital apporté et la durée du placement. Le poids de chaque associé est le produit capital × durée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Associé A : 600 000 F pendant 12 mois. Associé B : 900 000 F pendant 8 mois. Associé C : 1 200 000 F pendant 3 mois. Partage un bénéfice de 500 000 F.",
+     "corrige": [
+      "Poids en centaines de milliers de francs et en mois : A vaut $6 \\times 12 = 72$, B vaut $9 \\times 8 = 72$, C vaut $12 \\times 3 = 36$.",
+      "On simplifie par 36 : 2, 2 et 1, de total 5.",
+      "Une part vaut $\\dfrac{500\\,000}{5} = 100\\,000$ F.",
+      "A reçoit 200 000 F, B reçoit 200 000 F et C reçoit 100 000 F."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Partage 310 000 F entre deux équipes, proportionnellement au nombre de colis livrés (40 et 30) et inversement au nombre de retards (2 et 5).",
+     "corrige": [
+      "Poids de la première : $\\dfrac{40}{2} = 20$. Poids de la seconde : $\\dfrac{30}{5} = 6$.",
+      "On simplifie : 10 et 3, de total 13.",
+      "Une part vaut $\\dfrac{310\\,000}{13}$, qui ne tombe pas juste.",
+      "Parts arrondies au franc : $\\dfrac{10 \\times 310\\,000}{13} \\approx 238\\,462$ F et $\\dfrac{3 \\times 310\\,000}{13} \\approx 71\\,538$ F. Leur somme vaut bien 310 000 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Trois associés apportent 200 000 F, 300 000 F et 500 000 F. Ils se partagent un bénéfice de 150 000 F proportionnellement aux apports. Combien reçoit chacun ?",
-     "corrige": "Les apports sont proportionnels à $2$, $3$ et $5$, de somme $10$. Donc $k = \\dfrac{150\\,000}{10} = 15\\,000$. Les parts sont 30 000 F, 45 000 F et 75 000 F. Leur somme fait bien 150 000 F."
+     "niveau": 1,
+     "enonce": "Partage 84 000 F proportionnellement à 3, 4 et 7.",
+     "corrige": [
+      "Total : 14. Une part vaut $6\\,000$ F.",
+      "Parts : 18 000 F, 24 000 F et 42 000 F."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Partage 130 000 F en deux parts inversement proportionnelles à 5 et 8.",
-     "corrige": "On partage proportionnellement à $\\dfrac15$ et $\\dfrac18$, c’est-à-dire à $8$ et $5$, en multipliant par $40$. $k = \\dfrac{130\\,000}{13} = 10\\,000$. Les parts sont 80 000 F et 50 000 F."
-    },
-    {
-     "t": "exercice",
-     "enonce": "Awa place 100 000 F pendant 6 mois et Moussa 150 000 F pendant 8 mois dans la même affaire. Le bénéfice est 90 000 F. Partage-le selon le capital et la durée.",
-     "corrige": "Les produits sont $100\\,000 \\times 6 = 600\\,000$ et $150\\,000 \\times 8 = 1\\,200\\,000$, donc proportionnels à $1$ et $2$. Awa reçoit 30 000 F et Moussa 60 000 F."
+     "niveau": 2,
+     "enonce": "Partage 94 000 F inversement proportionnellement à 3, 4 et 5.",
+     "corrige": [
+      "On multiplie les inverses par 60 : 20, 15 et 12, de total 47.",
+      "Une part vaut $\\dfrac{94\\,000}{47} = 2\\,000$ F.",
+      "Parts : 40 000 F, 30 000 F et 24 000 F."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--f-suites",
+   "id": "TERM-TSECO-mathematiques--f-rapports-partages-4",
+   "chapitre": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
+   "titre": "Exercices corrigés : proportions et partages",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche chaque exercice avant de lire son corrigé. Écris toujours une phrase qui dit dans quel sens les grandeurs varient, puis vérifie ton résultat."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve $x$ : $\\dfrac{x}{12} = \\dfrac{35}{20}$.",
+     "corrige": [
+      "$20x = 12 \\times 35 = 420$.",
+      "$x = 21$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un article de 15 000 F est soldé avec une remise de 30 %. Quel est le nouveau prix ?",
+     "corrige": [
+      "Coefficient : $1 - 0{,}30 = 0{,}70$.",
+      "Nouveau prix : $15\\,000 \\times 0{,}70 = 10\\,500$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "7 mètres de tissu coûtent 10 500 F. Combien coûtent 12 mètres ?",
+     "corrige": [
+      "Le prix est directement proportionnel à la longueur. Un mètre coûte $1\\,500$ F.",
+      "12 mètres coûtent $18\\,000$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un car roule à 60 km/h et met 5 heures pour un trajet. À quelle vitesse moyenne faut-il rouler pour le faire en 4 heures ?",
+     "corrige": [
+      "La distance est fixe : vitesse et durée sont inversement proportionnelles.",
+      "Distance : $60 \\times 5 = 300$ km.",
+      "Vitesse : $\\dfrac{300}{4} = 75$ km/h."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Le prix d’un produit augmente de 8 % la première année et de 5 % la seconde. Calcule le taux global d’augmentation.",
+     "corrige": [
+      "Coefficient global : $1{,}08 \\times 1{,}05 = 1{,}134$.",
+      "La hausse globale est de $13{,}4\\,\\%$, et non de $13\\,\\%$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trois nombres sont proportionnels à 4, 5 et 9. La différence entre le plus grand et le plus petit vaut 35. Trouve ces nombres.",
+     "corrige": [
+      "$\\dfrac{x}{4} = \\dfrac{y}{5} = \\dfrac{z}{9} = k$, donc $x = 4k$, $y = 5k$, $z = 9k$.",
+      "$z - x = 5k = 35$, donc $k = 7$.",
+      "Les nombres sont 28, 35 et 63."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. 12 ouvriers travaillant 8 heures par jour creusent un canal de 360 m en 15 jours. Combien de jours faut-il à 16 ouvriers travaillant 9 heures par jour pour creuser 540 m du même canal ?",
+     "corrige": [
+      "Plus d’ouvriers : moins de jours, facteur $\\dfrac{12}{16}$.",
+      "Plus d’heures par jour : moins de jours, facteur $\\dfrac{8}{9}$.",
+      "Plus de mètres : plus de jours, facteur $\\dfrac{540}{360}$.",
+      "$15 \\times \\dfrac{12}{16} \\times \\dfrac{8}{9} = 10$.",
+      "Puis $10 \\times \\dfrac{540}{360} = 15$ jours.",
+      "Contrôle : $12 \\times 8 \\times 15 = 1\\,440$ heures pour 360 m, soit 4 heures par mètre. Pour 540 m, il faut $2\\,160$ heures, et $\\dfrac{2\\,160}{16 \\times 9} = 15$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une société est créée le 1er janvier par deux associés : M apporte 800 000 F et N apporte 1 000 000 F. Le 1er juillet, un troisième associé, P, apporte 1 600 000 F. Au 31 décembre, le bénéfice est de 624 000 F. 10 % vont d’abord à une réserve, le reste est partagé selon le capital et la durée. Calcule chaque part.",
+     "corrige": [
+      "Réserve : $10\\,\\% \\times 624\\,000 = 62\\,400$ F. Reste : $561\\,600$ F.",
+      "Durées : M et N, 12 mois ; P, 6 mois.",
+      "Poids en centaines de milliers : M $8 \\times 12 = 96$, N $10 \\times 12 = 120$, P $16 \\times 6 = 96$.",
+      "On simplifie par 24 : 4, 5 et 4, de total 13.",
+      "Une part : $\\dfrac{561\\,600}{13} = 43\\,200$ F.",
+      "M : 172 800 F. N : 216 000 F. P : 172 800 F.",
+      "Vérification : la somme des parts et de la réserve redonne 624 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un grossiste achète 2 tonnes de mil à 250 F le kilogramme. Le transport coûte 40 000 F. Il veut un bénéfice égal à 20 % du coût total. Quel prix de vente au kilogramme doit-il fixer ?",
+     "corrige": [
+      "Achat : $2\\,000 \\times 250 = 500\\,000$ F.",
+      "Coût total : $500\\,000 + 40\\,000 = 540\\,000$ F.",
+      "Prix de vente total : $540\\,000 \\times 1{,}20 = 648\\,000$ F.",
+      "Prix au kilogramme : $\\dfrac{648\\,000}{2\\,000} = 324$ F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Sur un plan à l’échelle $\\dfrac{1}{500}$, un terrain rectangulaire mesure 6 cm sur 4 cm. Quelle est son aire réelle ?",
+     "corrige": [
+      "Longueur réelle : $6 \\times 500 = 3\\,000$ cm, soit 30 m. Largeur réelle : $4 \\times 500 = 2\\,000$ cm, soit 20 m.",
+      "Aire : $30 \\times 20 = 600$ mètres carrés.",
+      "Attention : l’aire du dessin, 24 cm², est multipliée par $500^2$ et non par 500."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un commerçant partage une prime de 236 000 F entre deux vendeurs, proportionnellement à leurs ventes (3 000 000 F et 2 000 000 F) et proportionnellement à leur ancienneté (2 ans et 5 ans). Combien reçoit chacun ? Qui reçoit le plus, et pourquoi ?",
+     "corrige": [
+      "Poids : le premier $3 \\times 2 = 6$, le second $2 \\times 5 = 10$, en millions de francs et années.",
+      "On simplifie : 3 et 5, de total 8.",
+      "Une part vaut $\\dfrac{236\\,000}{8} = 29\\,500$ F.",
+      "Le premier reçoit $88\\,500$ F et le second $147\\,500$ F.",
+      "Le second reçoit plus : son ancienneté compense largement ses ventes plus faibles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer une quatrième proportionnelle et utiliser la propriété des sommes.",
+      "Je sais utiliser un coefficient multiplicateur et retrouver une valeur de départ.",
+      "Je sais dire si deux grandeurs sont directement ou inversement proportionnelles.",
+      "Je sais résoudre une règle de trois composée.",
+      "Je sais faire un partage direct, inverse ou composé, et vérifier la somme des parts."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-suites-interets-1",
    "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
-   "titre": "Suites et placements : l’essentiel",
+   "titre": "Leçon 1 : les suites arithmétiques",
    "redige_le": "2026-12-29",
    "blocs": [
     {
+     "t": "p",
+     "texte": "Données fictives. Une couturière met de côté 5 000 F le premier mois. Chaque mois suivant, elle met 1 000 F de plus que le mois précédent : 5 000, 6 000, 7 000, et ainsi de suite. La liste de ses versements est une suite de nombres qui avance d’un pas constant. C’est une suite arithmétique."
+    },
+    {
      "t": "titre",
-     "texte": "Suite arithmétique"
+     "texte": "Qu’est-ce qu’une suite ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Une suite numérique associe à chaque entier naturel $n$ un nombre noté $u_n$, appelé terme de rang $n$. La suite entière se note $(u_n)$."
     },
     {
      "t": "p",
-     "texte": "On ajoute toujours la même raison $r$ : $u_{n+1} = u_n + r$, donc $u_n = u_0 + nr$."
-    },
-    {
-     "t": "formule",
-     "texte": "u_0 + u_1 + \\dots + u_n = (n + 1)\\,\\frac{u_0 + u_n}{2}"
-    },
-    {
-     "t": "titre",
-     "texte": "Suite géométrique"
+     "texte": "Attention à l’écriture : $u_n$ est un seul nombre, $(u_n)$ est la liste complète. Et $u_{n+1}$ est le terme qui suit $u_n$, ce qui n’est pas la même chose que $u_n + 1$."
     },
     {
      "t": "p",
-     "texte": "On multiplie toujours par la même raison $q$ : $u_{n+1} = q\\,u_n$, donc $u_n = u_0\\,q^n$."
+     "texte": "Une suite peut être donnée par une formule, comme $u_n = 2n + 3$ : on remplace $n$ pour obtenir le terme. Elle peut aussi être donnée par récurrence : un premier terme et une règle pour passer d’un terme au suivant."
     },
     {
-     "t": "formule",
-     "texte": "u_0 + u_1 + \\dots + u_n = u_0\\,\\frac{1 - q^{n+1}}{1 - q} \\qquad (q \\neq 1)"
-    },
-    {
-     "t": "titre",
-     "texte": "Intérêts"
-    },
-    {
-     "t": "liste",
-     "items": [
-      "Intérêts simples : chaque année rapporte la même somme. Le capital suit une suite arithmétique.",
-      "Intérêts composés : les intérêts rapportent à leur tour. Au taux annuel $t$, le capital est multiplié par $1 + t$ chaque année. Il suit une suite géométrique."
+     "t": "exemple",
+     "enonce": "On pose $u_0 = 4$ et $u_{n+1} = 2u_n - 3$. Calcule $u_1$, $u_2$ et $u_3$.",
+     "corrige": [
+      "$u_1 = 2 \\times 4 - 3 = 5$.",
+      "$u_2 = 2 \\times 5 - 3 = 7$.",
+      "$u_3 = 2 \\times 7 - 3 = 11$."
      ]
     },
     {
-     "t": "retenir",
-     "texte": "Capital à intérêts composés après $n$ années : $C_n = C_0(1 + t)^n$."
+     "t": "titre",
+     "texte": "La suite arithmétique"
+    },
+    {
+     "t": "definition",
+     "texte": "La suite $(u_n)$ est arithmétique s’il existe un nombre $r$, appelé raison, tel que $u_{n+1} = u_n + r$ pour tout $n$."
+    },
+    {
+     "t": "methode",
+     "titre": "Montrer qu’une suite est arithmétique",
+     "etapes": [
+      "Calcule $u_{n+1} - u_n$ avec $n$ quelconque.",
+      "Si le résultat est un nombre qui ne dépend pas de $n$, la suite est arithmétique et ce nombre est la raison.",
+      "Pour montrer qu’elle ne l’est pas, il suffit de trouver $u_1 - u_0 \\ne u_2 - u_1$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "La suite définie par $u_n = 7 - 3n$ est-elle arithmétique ?",
+     "corrige": [
+      "$u_{n+1} - u_n = 7 - 3(n+1) - (7 - 3n) = -3$.",
+      "La différence est constante : la suite est arithmétique de raison $-3$ et de premier terme $u_0 = 7$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le terme général"
+    },
+    {
+     "t": "p",
+     "texte": "Pour aller de $u_0$ à $u_n$, on ajoute $n$ fois la raison. Pour aller de $u_p$ à $u_n$, on l’ajoute $n - p$ fois. D’où les deux formules :"
+    },
+    {
+     "t": "formule",
+     "texte": "u_n = u_0 + nr"
+    },
+    {
+     "t": "formule",
+     "texte": "u_n = u_p + (n-p)r"
+    },
+    {
+     "t": "p",
+     "texte": "Le sens de variation se lit sur la raison. Comme $u_{n+1} - u_n = r$, la suite est croissante si $r > 0$, décroissante si $r < 0$, constante si $r = 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est arithmétique avec $u_4 = 23$ et $u_9 = 48$. Trouve $r$, $u_0$, puis $u_{20}$.",
+     "corrige": [
+      "$u_9 = u_4 + 5r$, donc $5r = 25$ et $r = 5$.",
+      "$u_0 = u_4 - 4r = 23 - 20 = 3$.",
+      "$u_{20} = 3 + 20 \\times 5 = 103$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La somme de termes"
+    },
+    {
+     "t": "p",
+     "texte": "Pour additionner $1 + 2 + \\dots + 100$, écris la somme dans un sens, puis dans l’autre, et ajoute terme à terme. Chaque colonne vaut 101, et il y a 100 colonnes. Deux fois la somme vaut donc 10 100, et la somme vaut 5 050."
+    },
+    {
+     "t": "p",
+     "texte": "La même idée marche pour toute suite arithmétique, car le premier plus le dernier, le deuxième plus l’avant-dernier, et ainsi de suite, donnent la même valeur. D’où :"
+    },
+    {
+     "t": "formule",
+     "texte": "S = N \\times \\dfrac{\\text{premier} + \\text{dernier}}{2}"
+    },
+    {
+     "t": "p",
+     "texte": "Ici $N$ est le nombre de termes. De $u_p$ à $u_n$, il y a $n - p + 1$ termes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la somme des versements de la couturière pendant 12 mois.",
+     "corrige": [
+      "Premier versement : $5\\,000$. Raison : $1\\,000$.",
+      "Douzième versement : $5\\,000 + 11 \\times 1\\,000 = 16\\,000$.",
+      "$S = 12 \\times \\dfrac{5\\,000 + 16\\,000}{2} = 126\\,000$ F."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "De $u_0$ à $u_n$, il y a $n + 1$ termes et non $n$. Le douzième versement, lui, est $u_{11}$ si le premier est $u_0$. Note toujours quel est ton premier terme."
+    },
+    {
+     "t": "titre",
+     "texte": "La moyenne de trois termes consécutifs"
+    },
+    {
+     "t": "p",
+     "texte": "Dans une suite arithmétique, chaque terme est la moyenne de celui qui le précède et de celui qui le suit. En effet, si $a$, $b$, $c$ se suivent, alors $a = b - r$ et $c = b + r$, donc $a + c = 2b$."
+    },
+    {
+     "t": "formule",
+     "texte": "b = \\dfrac{a+c}{2}"
+    },
+    {
+     "t": "p",
+     "texte": "La réciproque sert à tester trois nombres : ils sont en progression arithmétique, dans cet ordre, si et seulement si $a + c = 2b$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve $x$ pour que $2x + 1$, $4x$ et $5x + 3$ soient trois termes consécutifs d’une suite arithmétique.",
+     "corrige": [
+      "On écrit $(2x+1) + (5x+3) = 2 \\times 4x$.",
+      "Soit $7x + 4 = 8x$, donc $x = 4$.",
+      "Les termes sont 9, 16 et 23 : la raison est bien 7."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "On place 200 000 F à 5 % par an, à intérêts composés. Quel est le capital après 2 ans ?",
-     "corrige": "$C_2 = 200\\,000 \\times 1{,}05^2 = 200\\,000 \\times 1{,}1025 = 220\\,500$. Le capital est 220 500 F."
+     "niveau": 1,
+     "enonce": "$(u_n)$ est arithmétique de premier terme $u_0 = 12$ et de raison $-2{,}5$. Calcule $u_6$ et $u_0 + u_1 + \\dots + u_6$.",
+     "corrige": [
+      "$u_6 = 12 - 6 \\times 2{,}5 = -3$.",
+      "Il y a 7 termes : $S = 7 \\times \\dfrac{12 + (-3)}{2} = 31{,}5$."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Une tontine demande 1 000 F la première semaine, puis 500 F de plus chaque semaine. Combien a-t-on versé en 10 semaines ?",
-     "corrige": "Le premier versement est $1\\,000$ et le dixième $1\\,000 + 9 \\times 500 = 5\\,500$. La somme vaut $10 \\times \\dfrac{1\\,000 + 5\\,500}{2} = 32\\,500$, soit 32 500 F."
+     "niveau": 2,
+     "enonce": "La somme de trois termes consécutifs d’une suite arithmétique vaut 45 et leur produit vaut 3 000. Trouve-les.",
+     "corrige": [
+      "Note les trois termes $a - r$, $a$, $a + r$. Leur somme est $3a = 45$, donc $a = 15$.",
+      "Le produit est $15(15 - r)(15 + r) = 3\\,000$, soit $225 - r^2 = 200$.",
+      "Donc $r = 5$ ou $r = -5$. Les termes sont 10, 15 et 20."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--f-fonctions",
+   "id": "TERM-TSECO-mathematiques--f-suites-interets-2",
+   "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
+   "titre": "Leçon 2 : les suites géométriques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Un élevage compte 200 poules. Chaque année, l’effectif est multiplié par 1,5. On obtient 200, 300, 450, 675. Ici on ne rajoute pas toujours le même nombre : on multiplie toujours par le même nombre. C’est une suite géométrique."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition et terme général"
+    },
+    {
+     "t": "definition",
+     "texte": "La suite $(u_n)$ est géométrique s’il existe un nombre $q$, appelé raison, tel que $u_{n+1} = q\\,u_n$ pour tout $n$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour aller de $u_0$ à $u_n$, on multiplie $n$ fois par $q$. Donc :"
+    },
+    {
+     "t": "formule",
+     "texte": "u_n = u_0\\,q^n"
+    },
+    {
+     "t": "p",
+     "texte": "Plus généralement, $u_n = u_p\\,q^{\\,n-p}$ quand $q \\ne 0$. Pour reconnaître la suite, si ses termes ne sont pas nuls, calcule $\\dfrac{u_{n+1}}{u_n}$ : ce quotient doit rester constant."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que la suite $u_n = 3 \\times 2^n$ est géométrique.",
+     "corrige": [
+      "$\\dfrac{u_{n+1}}{u_n} = \\dfrac{3 \\times 2^{n+1}}{3 \\times 2^n} = 2$.",
+      "La suite est géométrique de raison 2 et de premier terme 3."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est géométrique à termes positifs avec $u_1 = 6$ et $u_3 = 54$. Trouve $q$, $u_0$ et $u_5$.",
+     "corrige": [
+      "$u_3 = u_1 q^2$, donc $q^2 = 9$. Les termes sont positifs, donc $q = 3$.",
+      "$u_0 = \\dfrac{6}{3} = 2$.",
+      "$u_5 = 2 \\times 3^5 = 486$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le sens de variation"
+    },
+    {
+     "t": "p",
+     "texte": "Pour $u_0 > 0$, on a $u_{n+1} - u_n = u_0 q^n (q - 1)$. Si $q > 0$, le signe est celui de $q - 1$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Avec $u_0 > 0$",
+      "La suite est"
+     ],
+     "lignes": [
+      [
+       "$q > 1$",
+       "croissante"
+      ],
+      [
+       "$0 < q < 1$",
+       "décroissante"
+      ],
+      [
+       "$q = 1$",
+       "constante"
+      ],
+      [
+       "$q < 0$",
+       "alternée, non monotone"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si $u_0 < 0$, les sens de variation s’inversent pour $q > 1$ et pour $0 < q < 1$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une machine perd 20 % de sa valeur chaque année. Elle vaut 1 000 000 F au départ. Quel est le sens de variation de sa valeur ? Que vaut-elle après 3 ans ?",
+     "corrige": [
+      "Perdre 20 %, c’est multiplier par $0{,}8$. La suite est géométrique de raison $0{,}8$.",
+      "Comme $0 < 0{,}8 < 1$ et $u_0 > 0$, elle est décroissante.",
+      "$u_3 = 1\\,000\\,000 \\times 0{,}8^3 = 512\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La somme des termes"
+    },
+    {
+     "t": "p",
+     "texte": "Pose $S = u_0 + u_0 q + \\dots + u_0 q^{n}$. Alors $qS = u_0 q + \\dots + u_0 q^{n+1}$. En soustrayant, presque tout disparaît : $S - qS = u_0 - u_0 q^{n+1}$. Pour $q \\ne 1$, on divise par $1 - q$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "S = u_0 \\times \\dfrac{1 - q^{N}}{1 - q}"
+    },
+    {
+     "t": "retenir",
+     "texte": "$N$ est le nombre de termes, ici $n + 1$. Si $q = 1$, tous les termes sont égaux et $S = N \\times u_0$. Quand $q > 1$, on écrit souvent $S = u_0 \\times \\dfrac{q^{N} - 1}{q - 1}$, ce qui évite les signes moins."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $S = 4 + 12 + 36 + 108 + 324$.",
+     "corrige": [
+      "Premier terme 4, raison 3, 5 termes.",
+      "$S = 4 \\times \\dfrac{3^5 - 1}{3 - 1} = 4 \\times 121 = 484$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Que se passe-t-il à très long terme ?"
+    },
+    {
+     "t": "p",
+     "texte": "Si $0 < q < 1$, les puissances $q^n$ deviennent de plus en plus petites et s’approchent de 0. Par exemple, $0{,}5^{10}$ vaut environ $0{,}001$. Si $q > 1$, les puissances deviennent aussi grandes que l’on veut : on dit que $q^n$ tend vers $+\\infty$."
+    },
+    {
+     "t": "p",
+     "texte": "Quand $-1 < q < 1$, la somme $u_0 + u_1 + \\dots + u_n$ s’approche donc de $\\dfrac{u_0}{1 - q}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une balle tombe et rebondit à la moitié de la hauteur précédente. La première chute est de 8 m. Vers quel nombre s’approche la somme des hauteurs de chute ?",
+     "corrige": [
+      "Les chutes valent 8, 4, 2, 1 et ainsi de suite : raison $\\dfrac{1}{2}$.",
+      "La somme s’approche de $\\dfrac{8}{1 - 0{,}5} = 16$ m."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Choisir entre arithmétique et géométrique",
+     "etapes": [
+      "Si l’énoncé dit « augmente de 2 000 F chaque mois », c’est arithmétique.",
+      "S’il dit « augmente de 4 % chaque année » ou « double », c’est géométrique.",
+      "Écris les trois premiers termes pour contrôler."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une hausse de 5 % n’est pas une raison de 5. La raison est le coefficient multiplicateur, ici 1,05."
+    },
+    {
+     "t": "titre",
+     "texte": "Le taux moyen"
+    },
+    {
+     "t": "p",
+     "texte": "Dans une suite géométrique à termes positifs, on a $b^2 = ac$ pour trois termes consécutifs $a$, $b$, $c$. Cela permet de calculer un taux moyen : le taux unique qui, répété, donnerait le même résultat final."
+    },
+    {
+     "t": "definition",
+     "texte": "Après $n$ périodes de coefficient global $k$, le coefficient moyen est le nombre positif $c$ tel que $c^n = k$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un chiffre d’affaires augmente de 20 % puis de 0 % en deux ans. Quel est le taux moyen annuel ?",
+     "corrige": [
+      "Le coefficient global est $1{,}2 \\times 1 = 1{,}2$.",
+      "On cherche $c^2 = 1{,}2$, donc $c = \\sqrt{1{,}2} \\approx 1{,}0954$.",
+      "Le taux moyen est d’environ 9,54 % par an, et non 10 %."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le taux moyen n’est pas la moyenne des taux. On passe toujours par les coefficients multiplicateurs."
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$(u_n)$ est géométrique avec $u_0 = 160$ et $q = 0{,}5$. Calcule $u_4$ et $u_0 + \\dots + u_4$.",
+     "corrige": [
+      "$u_4 = 160 \\times 0{,}5^4 = 10$.",
+      "La somme est $160 + 80 + 40 + 20 + 10 = 310$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. La production d’une entreprise est de 500 pièces la première année et augmente de 10 % par an. Combien de pièces au total sur 4 ans ?",
+     "corrige": [
+      "Suite géométrique de premier terme 500 et de raison $1{,}1$.",
+      "$S = 500 \\times \\dfrac{1{,}1^4 - 1}{0{,}1} = 500 \\times 4{,}641$.",
+      "Total : $2\\,320{,}5$, soit environ 2 320 pièces."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-suites-interets-3",
+   "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
+   "titre": "Leçon 3 : intérêts simples et intérêts composés",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Un commerçant place 600 000 F dans une caisse d’épargne. Au bout de quelques années, combien a-t-il ? Tout dépend de la façon de calculer les intérêts : toujours sur la somme de départ, ou aussi sur les intérêts déjà gagnés. Les deux cas sont des suites que tu connais."
+    },
+    {
+     "t": "titre",
+     "texte": "Le vocabulaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Le capital est la somme placée. L’intérêt est la somme gagnée en prêtant ou en plaçant ce capital. Le taux, noté ici $i$, est l’intérêt produit par 1 F pendant une période : un taux de 6 % par an donne $i = 0{,}06$. La valeur acquise est le capital augmenté des intérêts."
+    },
+    {
+     "t": "titre",
+     "texte": "Les intérêts simples"
+    },
+    {
+     "t": "p",
+     "texte": "Avec les intérêts simples, chaque période rapporte le même intérêt, calculé sur le capital de départ $C_0$. Cet intérêt vaut $C_0 i$. La valeur acquise après $n$ périodes est donc une suite arithmétique de raison $C_0 i$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "C_n = C_0 (1 + ni)"
+    },
+    {
+     "t": "p",
+     "texte": "L’intérêt total est $I = C_0 i n$. Si la durée est donnée en mois avec un taux annuel, on prend $n = \\dfrac{\\text{nombre de mois}}{12}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Place 600 000 F à 5 % par an, intérêts simples, pendant 3 ans. Calcule l’intérêt et la valeur acquise.",
+     "corrige": [
+      "$I = 600\\,000 \\times 0{,}05 \\times 3 = 90\\,000$ F.",
+      "Valeur acquise : $690\\,000$ F."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On place 400 000 F à 6 % par an, intérêts simples, pendant 9 mois. Quel est l’intérêt ?",
+     "corrige": [
+      "La durée vaut $\\dfrac{9}{12} = 0{,}75$ année.",
+      "$I = 400\\,000 \\times 0{,}06 \\times 0{,}75 = 18\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les intérêts composés"
+    },
+    {
+     "t": "definition",
+     "texte": "Les intérêts sont composés quand, à la fin de chaque période, ils s’ajoutent au capital et rapportent à leur tour des intérêts."
+    },
+    {
+     "t": "p",
+     "texte": "À la fin d’une période, le capital $C_n$ devient $C_n + C_n i = C_n(1+i)$. La suite $(C_n)$ est donc géométrique de raison $1 + i$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "C_n = C_0 (1+i)^n"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reprends 600 000 F à 5 % par an pendant 3 ans, à intérêts composés.",
+     "corrige": [
+      "$C_3 = 600\\,000 \\times 1{,}05^3$.",
+      "$1{,}05^3 = 1{,}157625$, donc $C_3 = 694\\,575$ F.",
+      "Avec les intérêts simples, on avait 690 000 F. L’écart vient des intérêts sur les intérêts."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Année",
+      "Simples",
+      "Composés"
+     ],
+     "lignes": [
+      [
+       "1",
+       "$630\\,000$",
+       "$630\\,000$"
+      ],
+      [
+       "2",
+       "$660\\,000$",
+       "$661\\,500$"
+      ],
+      [
+       "3",
+       "$690\\,000$",
+       "$694\\,575$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Actualiser : revenir en arrière"
+    },
+    {
+     "t": "p",
+     "texte": "Quelle somme placer aujourd’hui pour disposer d’une somme voulue plus tard ? On divise par le coefficient : $C_0 = \\dfrac{C_n}{(1+i)^n}$. C’est la valeur actuelle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle somme placer à 8 % par an, intérêts composés, pour avoir 1 000 000 F dans 5 ans ?",
+     "corrige": [
+      "$C_0 = \\dfrac{1\\,000\\,000}{1{,}08^5}$.",
+      "$1{,}08^5 \\approx 1{,}469328$, donc $C_0 \\approx 680\\,583$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver la durée"
+    },
+    {
+     "t": "methode",
+     "titre": "Chercher le nombre d’années",
+     "etapes": [
+      "Écris l’inéquation, par exemple $C_0(1+i)^n \\ge M$.",
+      "Isole la puissance : $(1+i)^n \\ge \\dfrac{M}{C_0}$.",
+      "Calcule les puissances une à une avec ta calculatrice, ou utilise $\\ln$ : $n \\ge \\dfrac{\\ln(M/C_0)}{\\ln(1+i)}$.",
+      "Prends le premier entier qui convient."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Au bout de combien d’années un capital placé à 10 % par an, intérêts composés, double-t-il ?",
+     "corrige": [
+      "On cherche $1{,}1^n \\ge 2$.",
+      "$1{,}1^7 \\approx 1{,}949$ et $1{,}1^8 \\approx 2{,}144$.",
+      "Il faut 8 ans."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les versements réguliers"
+    },
+    {
+     "t": "p",
+     "texte": "Si tu verses la même somme $a$ à la fin de chaque année pendant $n$ années, au taux $i$, le dernier versement ne rapporte rien, l’avant-dernier rapporte un an, et le premier rapporte $n-1$ ans. La somme des valeurs est la somme d’une suite géométrique de raison $1+i$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "V = a \\times \\dfrac{(1+i)^n - 1}{i}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "On verse 100 000 F à la fin de chaque année pendant 4 ans, à 5 %. Quel est le capital juste après le quatrième versement ?",
+     "corrige": [
+      "$1{,}05^4 = 1{,}21550625$.",
+      "$V = 100\\,000 \\times \\dfrac{0{,}21550625}{0{,}05} = 431\\,012{,}5$ F, soit environ 431 013 F."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Vérifie que le taux et la durée utilisent la même période. Un taux mensuel de 1 % n’est pas un taux annuel de 12 % en intérêts composés : sur un an, le coefficient est 1,01 à la puissance 12, soit environ 1,1268."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un énoncé de placement"
+    },
+    {
+     "t": "p",
+     "texte": "Avant de calculer, repère quatre éléments : la somme placée, le taux, la durée et le type d’intérêt. Si l’énoncé dit que les intérêts sont capitalisés, ils sont composés. S’il dit que les intérêts sont retirés chaque année, le capital ne change pas, et ce sont des intérêts simples."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Tu cherches",
+      "Simples",
+      "Composés"
+     ],
+     "lignes": [
+      [
+       "Valeur acquise",
+       "$C_0(1+ni)$",
+       "$C_0(1+i)^n$"
+      ],
+      [
+       "Capital de départ",
+       "$\\dfrac{C_n}{1+ni}$",
+       "$\\dfrac{C_n}{(1+i)^n}$"
+      ],
+      [
+       "Intérêt total",
+       "$C_0 ni$",
+       "$C_n - C_0$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un capital placé à 7 % par an à intérêts simples vaut 684 000 F au bout de 2 ans. Quel était le capital de départ ?",
+     "corrige": [
+      "$C_0(1 + 2 \\times 0{,}07) = 684\\,000$, soit $1{,}14\\,C_0 = 684\\,000$.",
+      "$C_0 = 600\\,000$ F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On place 250 000 F à 4 % par an, intérêts simples. En combien d’années l’intérêt total atteint-il 50 000 F ?",
+     "corrige": [
+      "L’intérêt annuel est $250\\,000 \\times 0{,}04 = 10\\,000$ F.",
+      "Il faut $\\dfrac{50\\,000}{10\\,000} = 5$ ans."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un capital placé à intérêts composés pendant 2 ans au même taux passe de 500 000 F à 583 200 F. Quel est le taux annuel ?",
+     "corrige": [
+      "$500\\,000 (1+i)^2 = 583\\,200$, donc $(1+i)^2 = 1{,}1664$.",
+      "$1 + i = \\sqrt{1{,}1664} = 1{,}08$. Le taux est 8 %."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-suites-interets-4",
+   "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
+   "titre": "Exercices corrigés : suites et placements",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Travaille avec une calculatrice. Pour chaque exercice, commence par dire quel type de suite tu utilises et quel est son premier terme."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$u_0 = 3$ et $u_{n+1} = u_n + 4$. Exprime $u_n$ en fonction de $n$ et calcule $u_{15}$.",
+     "corrige": [
+      "Suite arithmétique de raison 4 : $u_n = 3 + 4n$.",
+      "$u_{15} = 63$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$v_0 = 5$ et $v_{n+1} = 2v_n$. Exprime $v_n$ et calcule $v_8$.",
+     "corrige": [
+      "Suite géométrique de raison 2 : $v_n = 5 \\times 2^n$.",
+      "$v_8 = 5 \\times 256 = 1\\,280$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la somme des 30 premiers entiers impairs : $1 + 3 + 5 + \\dots + 59$.",
+     "corrige": [
+      "Suite arithmétique de raison 2, 30 termes.",
+      "$S = 30 \\times \\dfrac{1 + 59}{2} = 900$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un salarié gagne 90 000 F par mois la première année. Deux offres : A ajoute 5 000 F par mois chaque année. B augmente le salaire mensuel de 5 % chaque année. Compare les salaires mensuels à la sixième année.",
+     "corrige": [
+      "La sixième année vient après 5 augmentations.",
+      "A : $90\\,000 + 5 \\times 5\\,000 = 115\\,000$ F.",
+      "B : $90\\,000 \\times 1{,}05^5 \\approx 114\\,865$ F.",
+      "À la sixième année, A est encore légèrement plus avantageuse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pour les mêmes offres, compare à la septième année. Que remarques-tu ?",
+     "corrige": [
+      "A : $90\\,000 + 6 \\times 5\\,000 = 120\\,000$ F.",
+      "B : $90\\,000 \\times 1{,}05^6 \\approx 120\\,609$ F.",
+      "B dépasse A. Une croissance géométrique finit par dépasser une croissance arithmétique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $u_0 = 1$ et $u_{n+1} = 3u_n + 4$. On pose $v_n = u_n + 2$. Montre que $(v_n)$ est géométrique, puis exprime $u_n$.",
+     "corrige": [
+      "$v_{n+1} = u_{n+1} + 2 = 3u_n + 6 = 3(u_n + 2) = 3v_n$.",
+      "$(v_n)$ est géométrique de raison 3 et $v_0 = 3$, donc $v_n = 3^{n+1}$.",
+      "Ainsi $u_n = 3^{n+1} - 2$. On contrôle : $u_1 = 7 = 3 \\times 1 + 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une coopérative compte 1 000 membres. Chaque année, elle perd 20 % de ses membres et en gagne 300 nouveaux. On note $u_n$ le nombre de membres après $n$ ans. Montre que $u_n - 1\\,500$ est une suite géométrique, exprime $u_n$, puis dis vers quel effectif on tend.",
+     "corrige": [
+      "$u_0 = 1\\,000$ et $u_{n+1} = 0{,}8u_n + 300$.",
+      "Posons $v_n = u_n - 1\\,500$. Alors $v_{n+1} = 0{,}8u_n - 1\\,200 = 0{,}8(u_n - 1\\,500) = 0{,}8v_n$.",
+      "$v_0 = -500$, donc $u_n = 1\\,500 - 500 \\times 0{,}8^n$.",
+      "Comme $0{,}8^n$ tend vers 0, l’effectif tend vers 1 500 membres. La suite est croissante."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Pour acheter un moulin à 2 000 000 F dans 4 ans, une association verse la même somme à la fin de chaque année, au taux de 6 % à intérêts composés. Quel versement annuel faut-il ?",
+     "corrige": [
+      "$2\\,000\\,000 = a \\times \\dfrac{1{,}06^4 - 1}{0{,}06}$.",
+      "$1{,}06^4 \\approx 1{,}26247696$, donc le facteur vaut environ $4{,}374616$.",
+      "$a \\approx \\dfrac{2\\,000\\,000}{4{,}374616} \\approx 457\\,183$ F.",
+      "Sans intérêts, il aurait fallu 500 000 F par an."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Deux capitaux sont placés le même jour : 800 000 F à 9 % à intérêts simples, et 800 000 F à 7 % à intérêts composés. À partir de quelle année le second dépasse-t-il le premier ?",
+     "corrige": [
+      "Premier : $S_n = 800\\,000(1 + 0{,}09n)$. Second : $T_n = 800\\,000 \\times 1{,}07^n$.",
+      "On compare $1{,}07^n$ à $1 + 0{,}09n$.",
+      "Pour $n = 7$ : $1{,}07^7 \\approx 1{,}6058$ et $1{,}63$. Le premier reste devant.",
+      "Pour $n = 8$ : $1{,}07^8 \\approx 1{,}7182$ et $1{,}72$. Le premier reste devant, de peu.",
+      "Pour $n = 9$ : $1{,}07^9 \\approx 1{,}8385$ et $1{,}81$. Le second passe devant.",
+      "C’est à partir de la neuvième année."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une bibliothèque de lycée possède 800 livres et en acquiert 120 par an. Combien en aura-t-elle après 10 ans ? Au bout de combien d’années dépassera-t-elle 2 500 livres ?",
+     "corrige": [
+      "Suite arithmétique : $u_n = 800 + 120n$.",
+      "$u_{10} = 2\\,000$ livres.",
+      "$800 + 120n > 2\\,500$ équivaut à $n > \\dfrac{1\\,700}{120} \\approx 14{,}17$.",
+      "Il faut 15 ans."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On place 300 000 F à 8 % à intérêts composés. Un autre capital de 400 000 F est placé à 3 % à intérêts composés. Au bout de combien d’années le premier dépasse-t-il le second ?",
+     "corrige": [
+      "On cherche $300\\,000 \\times 1{,}08^n > 400\\,000 \\times 1{,}03^n$.",
+      "Soit $\\left(\\dfrac{1{,}08}{1{,}03}\\right)^n > \\dfrac{4}{3}$.",
+      "On a $\\ln\\dfrac{1{,}08}{1{,}03} \\approx 0{,}047402$ et $\\ln\\dfrac{4}{3} \\approx 0{,}287682$.",
+      "Donc $n > 6{,}07$. Il faut 7 ans."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais reconnaître une suite arithmétique et une suite géométrique.",
+      "Je sais écrire le terme général et compter les termes d’une somme.",
+      "Je sais calculer une valeur acquise à intérêts simples ou composés.",
+      "Je sais trouver une valeur actuelle, un taux ou une durée.",
+      "Je sais me ramener à une suite géométrique avec une suite auxiliaire."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-derivees-primitives-1",
    "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
-   "titre": "Dérivées, primitives et convexité : l’essentiel",
+   "titre": "Leçon 1 : dérivée seconde et convexité",
    "redige_le": "2026-12-29",
    "blocs": [
     {
-     "t": "titre",
-     "texte": "Dérivées à connaître"
+     "t": "p",
+     "texte": "Données fictives. Un atelier calcule son bénéfice $B(x)$ selon le nombre $x$ d’articles fabriqués. Savoir que le bénéfice monte ne suffit pas au patron : il veut savoir s’il monte de plus en plus vite ou de moins en moins vite. La dérivée répond à la première question, la dérivée seconde à la seconde."
     },
     {
-     "t": "liste",
-     "items": [
-      "$(x^n)^{\\prime} = n x^{n-1}$",
-      "$\\left(\\dfrac1x\\right)^{\\prime} = -\\dfrac{1}{x^2}$",
-      "$(uv)^{\\prime} = u^{\\prime}v + uv^{\\prime}$",
-      "$\\left(\\dfrac uv\\right)^{\\prime} = \\dfrac{u^{\\prime}v - uv^{\\prime}}{v^2}$"
+     "t": "titre",
+     "texte": "Rappels sur la dérivée"
+    },
+    {
+     "t": "definition",
+     "texte": "Le nombre dérivé $f'(a)$ est la pente de la tangente à la courbe de $f$ au point d’abscisse $a$. La fonction $f'$, quand elle existe, s’appelle la dérivée de $f$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Dérivée"
+     ],
+     "lignes": [
+      [
+       "$k$ (constante)",
+       "$0$"
+      ],
+      [
+       "$x^n$, $n$ entier",
+       "$n x^{n-1}$"
+      ],
+      [
+       "$\\dfrac{1}{x}$",
+       "$-\\dfrac{1}{x^2}$"
+      ],
+      [
+       "$\\sqrt{x}$",
+       "$\\dfrac{1}{2\\sqrt{x}}$"
+      ],
+      [
+       "$u + v$",
+       "$u' + v'$"
+      ],
+      [
+       "$uv$",
+       "$u'v + uv'$"
+      ],
+      [
+       "$\\dfrac{u}{v}$",
+       "$\\dfrac{u'v - uv'}{v^2}$"
+      ],
+      [
+       "$u^n$",
+       "$n u' u^{n-1}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour $n$ négatif, il faut $x \\ne 0$. Pour la racine, la dérivée existe seulement pour $x > 0$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $f'(x) > 0$ sur un intervalle, $f$ y est strictement croissante. Si $f'(x) < 0$, $f$ y est strictement décroissante. L’équation de la tangente en $a$ est $y = f'(a)(x-a) + f(a)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $f(x) = x^3 - 6x^2 + 9x + 1$ et donne ses variations.",
+     "corrige": [
+      "$f'(x) = 3x^2 - 12x + 9 = 3(x-1)(x-3)$.",
+      "Le signe est positif à l’extérieur des racines 1 et 3, négatif entre elles.",
+      "$f$ croît sur $]-\\infty ; 1]$, décroît sur $[1 ; 3]$ et croît sur $[3 ; +\\infty[$.",
+      "Maximum local $f(1) = 5$, minimum local $f(3) = 1$."
      ]
     },
     {
      "t": "titre",
-     "texte": "Dérivée seconde"
+     "texte": "Tangente et approximation"
     },
     {
      "t": "p",
-     "texte": "La dérivée seconde $f^{\\prime\\prime}$ est la dérivée de $f^{\\prime}$. Si $f^{\\prime\\prime}$ est positive sur un intervalle, la courbe y est tournée vers le haut (convexe). Si elle est négative, la courbe est tournée vers le bas (concave)."
+     "texte": "La tangente est la droite qui colle le mieux à la courbe près du point. Pour une petite valeur de $h$, on peut donc remplacer $f(a+h)$ par la valeur donnée par la tangente : $f(a+h) \\approx f(a) + h f'(a)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à la courbe de $f(x) = x^2 + 1$ en $a = 3$ et estime $f(3{,}01)$.",
+     "corrige": [
+      "$f(3) = 10$ et $f'(x) = 2x$, donc $f'(3) = 6$.",
+      "La tangente est $y = 6(x - 3) + 10 = 6x - 8$.",
+      "Estimation : $f(3{,}01) \\approx 10 + 0{,}01 \\times 6 = 10{,}06$. La valeur exacte est $10{,}0601$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La dérivée seconde"
+    },
+    {
+     "t": "definition",
+     "texte": "Si $f'$ est elle-même dérivable, sa dérivée s’appelle la dérivée seconde de $f$ et se note $f''$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la dérivée seconde de $f(x) = x^3 - 6x^2 + 9x + 1$.",
+     "corrige": [
+      "On dérive $f'(x) = 3x^2 - 12x + 9$.",
+      "$f''(x) = 6x - 12$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La convexité"
+    },
+    {
+     "t": "definition",
+     "texte": "Sur un intervalle, $f$ est convexe si sa courbe est au-dessus de ses tangentes. Elle est concave si sa courbe est en dessous de ses tangentes."
+    },
+    {
+     "t": "p",
+     "texte": "La dérivée seconde dit comment varie la pente. Si $f''(x) > 0$, la pente $f'$ augmente : la courbe se tourne vers le haut, comme un bol. Si $f''(x) < 0$, la pente diminue : la courbe ressemble à un bol retourné."
     },
     {
      "t": "retenir",
-     "texte": "Quand $f^{\\prime\\prime}$ s’annule en changeant de signe, la courbe a un point d’inflexion."
+     "texte": "Si $f'' \\ge 0$ sur un intervalle, $f$ y est convexe. Si $f'' \\le 0$, $f$ y est concave."
+    },
+    {
+     "t": "definition",
+     "texte": "Un point d’inflexion est un point où la courbe traverse sa tangente : la convexité change. Il apparaît quand $f''$ s’annule en changeant de signe."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la convexité de $f(x) = x^3 - 6x^2 + 9x + 1$.",
+     "corrige": [
+      "$f''(x) = 6(x - 2)$ est négatif pour $x < 2$ et positif pour $x > 2$.",
+      "$f$ est concave sur $]-\\infty ; 2]$ et convexe sur $[2 ; +\\infty[$.",
+      "Le point d’inflexion a pour abscisse 2 et pour ordonnée $f(2) = 3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$f''(a) = 0$ ne suffit pas pour avoir un point d’inflexion. Pour $f(x) = x^4$, on a $f''(0) = 0$, mais $f''$ reste positive : la fonction est convexe et il n’y a pas d’inflexion."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier la convexité",
+     "etapes": [
+      "Calcule $f'$ puis $f''$.",
+      "Factorise $f''$ et fais un tableau de signe.",
+      "Conclus : signe positif, convexe ; signe négatif, concave.",
+      "Cherche les changements de signe pour les points d’inflexion."
+     ]
     },
     {
      "t": "titre",
-     "texte": "Primitives"
+     "texte": "Application à l’économie"
     },
     {
      "t": "p",
-     "texte": "$F$ est une primitive de $f$ quand $F^{\\prime} = f$. Deux primitives d’une même fonction sur un intervalle diffèrent d’une constante."
+     "texte": "Si $C(x)$ est le coût de production de $x$ objets, la dérivée $C'(x)$ s’appelle le coût marginal : c’est à peu près le coût d’un objet de plus. Si $C''(x) > 0$, le coût marginal augmente."
     },
     {
-     "t": "formule",
-     "texte": "f(x) = x^n \\implies F(x) = \\frac{x^{n+1}}{n + 1} + C \\qquad (n \\neq -1)"
+     "t": "exemple",
+     "enonce": "Données fictives. Le coût, en milliers de francs, est $C(x) = x^2 + 4x + 100$ pour $x \\ge 0$. Quel est le coût marginal pour 10 objets ? La courbe est-elle convexe ?",
+     "corrige": [
+      "$C'(x) = 2x + 4$, donc $C'(10) = 24$ milliers de francs.",
+      "$C''(x) = 2 > 0$ : le coût est convexe, chaque objet de plus coûte un peu plus que le précédent."
+     ]
     },
     {
      "t": "titre",
-     "texte": "Asymptote oblique"
+     "texte": "Lire les trois signes ensemble"
     },
     {
      "t": "p",
-     "texte": "Si $f(x) - (ax + b)$ tend vers $0$ quand $x$ tend vers $+\\infty$ ou $-\\infty$, la droite d’équation $y = ax + b$ est asymptote à la courbe."
+     "texte": "Pour bien comprendre une courbe, garde en tête ce que dit chaque fonction. Le signe de f donne la position par rapport à l’axe des abscisses. Le signe de la dérivée donne le sens de variation. Le signe de la dérivée seconde donne la forme."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signes",
+      "Allure de la courbe"
+     ],
+     "lignes": [
+      [
+       "$f' > 0$ et $f'' > 0$",
+       "monte de plus en plus vite"
+      ],
+      [
+       "$f' > 0$ et $f'' < 0$",
+       "monte de moins en moins vite"
+      ],
+      [
+       "$f' < 0$ et $f'' > 0$",
+       "descend de moins en moins vite"
+      ],
+      [
+       "$f' < 0$ et $f'' < 0$",
+       "descend de plus en plus vite"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La production d’un champ est $P(x) = -x^3 + 6x^2$ pour une quantité d’engrais $x$ entre 0 et 4. Où le rendement de l’engrais commence-t-il à baisser ?",
+     "corrige": [
+      "$P'(x) = -3x^2 + 12x$ est positive sur $]0 ; 4[$ : la production augmente.",
+      "$P''(x) = -6x + 12$ change de signe en 2.",
+      "Avant 2, chaque unité ajoutée rapporte de plus en plus. Après 2, elle rapporte de moins en moins. Le point d’inflexion marque ce tournant."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Trouve le point d’inflexion de la courbe de $f(x) = x^3 - 3x^2 + 2$.",
-     "corrige": "$f^{\\prime}(x) = 3x^2 - 6x$ et $f^{\\prime\\prime}(x) = 6x - 6$. Elle s’annule en $x = 1$ en changeant de signe. $f(1) = 0$ : le point est $(1 ; 0)$."
+     "niveau": 1,
+     "enonce": "Calcule $f'(x)$ et $f''(x)$ pour $f(x) = 2x^4 - 3x^2 + 5x - 7$.",
+     "corrige": [
+      "$f'(x) = 8x^3 - 6x + 5$.",
+      "$f''(x) = 24x^2 - 6$."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Montre que la droite $y = x + 2$ est asymptote à la courbe de $f(x) = \\dfrac{x^2 + x - 1}{x - 1}$.",
-     "corrige": "$(x + 2)(x - 1) = x^2 + x - 2$, donc $f(x) = x + 2 + \\dfrac{1}{x - 1}$. Le terme $\\dfrac{1}{x - 1}$ tend vers $0$ en $+\\infty$ et en $-\\infty$ : la droite est asymptote."
-    },
-    {
-     "t": "exercice",
-     "enonce": "Le coût marginal d’un atelier est $C_m(q) = 3q^2 - 4q + 5$, et les coûts fixes sont de $10$. Trouve le coût total.",
-     "corrige": "Le coût total est la primitive de $C_m$ qui vaut $10$ en $0$ : $C(q) = q^3 - 2q^2 + 5q + 10$."
+     "niveau": 2,
+     "enonce": "Étudie la convexité de $g(x) = x^4 - 6x^2$.",
+     "corrige": [
+      "$g'(x) = 4x^3 - 12x$ et $g''(x) = 12x^2 - 12 = 12(x-1)(x+1)$.",
+      "$g''$ est positive à l’extérieur de $[-1 ; 1]$ et négative à l’intérieur.",
+      "$g$ est convexe sur $]-\\infty ; -1]$ et sur $[1 ; +\\infty[$, concave sur $[-1 ; 1]$.",
+      "Il y a deux points d’inflexion, d’abscisses $-1$ et $1$, et d’ordonnée $-5$."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--f-ln-exp",
+   "id": "TERM-TSECO-mathematiques--f-derivees-primitives-2",
+   "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
+   "titre": "Leçon 2 : les primitives",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu connais la vitesse d’une moto à chaque instant, et tu veux retrouver la distance parcourue. C’est l’opération inverse de la dérivation : on cherche une fonction dont on connaît la dérivée. Cette fonction s’appelle une primitive."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Sur un intervalle $I$, une primitive de $f$ est une fonction $F$ dérivable telle que $F'(x) = f(x)$ pour tout $x$ de $I$."
+    },
+    {
+     "t": "p",
+     "texte": "Toute fonction continue sur un intervalle admet des primitives sur cet intervalle. Si $F$ en est une, alors toutes les autres sont $F + k$, où $k$ est une constante. En effet, la dérivée d’une constante est nulle ; et deux fonctions de même dérivée sur un intervalle diffèrent d’une constante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Vérifie que $F(x) = x^2 + 3x$ et $G(x) = x^2 + 3x - 8$ sont des primitives de $f(x) = 2x + 3$.",
+     "corrige": [
+      "$F'(x) = 2x + 3$ et $G'(x) = 2x + 3$.",
+      "Elles diffèrent d’une constante, égale à 8."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les primitives usuelles"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Une primitive"
+     ],
+     "lignes": [
+      [
+       "$a$ (constante)",
+       "$ax$"
+      ],
+      [
+       "$x^n$, $n \\ne -1$",
+       "$\\dfrac{x^{n+1}}{n+1}$"
+      ],
+      [
+       "$\\dfrac{1}{x^2}$",
+       "$-\\dfrac{1}{x}$"
+      ],
+      [
+       "$\\dfrac{1}{\\sqrt{x}}$",
+       "$2\\sqrt{x}$"
+      ],
+      [
+       "$u' u^n$, $n \\ne -1$",
+       "$\\dfrac{u^{n+1}}{n+1}$"
+      ],
+      [
+       "$\\dfrac{u'}{u^2}$",
+       "$-\\dfrac{1}{u}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quand $n$ est négatif, il faut un intervalle qui ne contient pas 0. Les deux dernières lignes supposent $u$ dérivable et, quand elle est au dénominateur, jamais nulle. Une primitive d’une somme est la somme des primitives, et une constante multiplicative se garde."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve les primitives de $f(x) = 6x^2 - 4x + 5$.",
+     "corrige": [
+      "Terme par terme : $6 \\times \\dfrac{x^3}{3} - 4 \\times \\dfrac{x^2}{2} + 5x$.",
+      "$F(x) = 2x^3 - 2x^2 + 5x + k$.",
+      "Contrôle en dérivant : $F'(x) = 6x^2 - 4x + 5$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve une primitive de $f(x) = 2x(x^2 + 1)^3$.",
+     "corrige": [
+      "On reconnaît $u' u^3$ avec $u = x^2 + 1$.",
+      "$F(x) = \\dfrac{(x^2+1)^4}{4}$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Ajuster un coefficient",
+     "etapes": [
+      "Repère la fonction $u$ et calcule $u'$.",
+      "Si $f$ est proportionnelle à $u'u^n$, écris $f = c \\times u'u^n$ avec la bonne constante $c$.",
+      "Une primitive est alors $c \\times \\dfrac{u^{n+1}}{n+1}$.",
+      "Dérive le résultat pour vérifier."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve une primitive de $f(x) = x(x^2 + 3)^2$.",
+     "corrige": [
+      "Avec $u = x^2 + 3$, on a $u' = 2x$, donc $f = \\dfrac{1}{2} u' u^2$.",
+      "$F(x) = \\dfrac{1}{2} \\times \\dfrac{u^3}{3} = \\dfrac{(x^2+3)^3}{6}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les puissances d’une expression affine"
+    },
+    {
+     "t": "p",
+     "texte": "Le cas $u = ax + b$ revient souvent. Comme $u' = a$, on a une primitive de $(ax+b)^n$, pour $n \\ne -1$ et $a \\ne 0$, en divisant par $a$ et par $n+1$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "F(x) = \\dfrac{(ax+b)^{n+1}}{a(n+1)}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve une primitive de $f(x) = (5x - 1)^2$ et de $g(x) = \\dfrac{1}{(2x+1)^2}$.",
+     "corrige": [
+      "Pour $f$ : $F(x) = \\dfrac{(5x-1)^3}{5 \\times 3} = \\dfrac{(5x-1)^3}{15}$.",
+      "Pour $g = (2x+1)^{-2}$ : $G(x) = \\dfrac{(2x+1)^{-1}}{2 \\times (-1)} = -\\dfrac{1}{2(2x+1)}$.",
+      "La formule pour $g$ vaut sur un intervalle qui ne contient pas $-\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une primitive d’une fraction"
+    },
+    {
+     "t": "p",
+     "texte": "Pour une fraction, on commence souvent par la découper en morceaux simples, puis on primitive chaque morceau."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve les primitives de $f(x) = \\dfrac{x^4 + 2}{x^2}$ sur $]0 ; +\\infty[$.",
+     "corrige": [
+      "On sépare : $f(x) = x^2 + \\dfrac{2}{x^2}$.",
+      "$F(x) = \\dfrac{x^3}{3} - \\dfrac{2}{x} + k$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La primitive qui vérifie une condition"
+    },
+    {
+     "t": "p",
+     "texte": "Parmi toutes les primitives, une seule prend une valeur donnée en un point donné. La condition sert à calculer la constante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve la primitive $F$ de $f(x) = 3x^2 - 2$ telle que $F(1) = 4$.",
+     "corrige": [
+      "$F(x) = x^3 - 2x + k$.",
+      "$F(1) = 1 - 2 + k = 4$, donc $k = 5$.",
+      "$F(x) = x^3 - 2x + 5$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’oublie pas la constante $k$. Ne confonds pas dérivée et primitive : la dérivée de $x^3$ est $3x^2$, une primitive de $x^3$ est $\\dfrac{x^4}{4}$."
+    },
+    {
+     "t": "titre",
+     "texte": "Du coût marginal au coût total"
+    },
+    {
+     "t": "p",
+     "texte": "Le coût marginal est la dérivée du coût total. Le coût total est donc une primitive du coût marginal. La constante correspond aux coûts fixes, payés même sans rien produire."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Le coût marginal est $C'(x) = 2x + 3$ et les coûts fixes valent 50. Exprime $C(x)$.",
+     "corrige": [
+      "$C(x) = x^2 + 3x + k$.",
+      "$C(0) = 50$ donne $k = 50$. Donc $C(x) = x^2 + 3x + 50$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve les primitives de $f(x) = x^3 - \\dfrac{3}{x^2}$ sur $]0 ; +\\infty[$.",
+     "corrige": [
+      "$\\dfrac{x^4}{4}$ pour le premier terme.",
+      "$-\\dfrac{3}{x^2}$ a pour primitive $\\dfrac{3}{x}$.",
+      "$F(x) = \\dfrac{x^4}{4} + \\dfrac{3}{x} + k$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve la primitive $F$ de $f(x) = \\dfrac{2x}{(x^2+1)^2}$ telle que $F(0) = 2$.",
+     "corrige": [
+      "On reconnaît $\\dfrac{u'}{u^2}$ avec $u = x^2 + 1$.",
+      "$F(x) = -\\dfrac{1}{x^2+1} + k$.",
+      "$F(0) = -1 + k = 2$, donc $k = 3$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-derivees-primitives-3",
+   "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
+   "titre": "Leçon 3 : polynômes, fractions et asymptotes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand on produit de plus en plus, le coût moyen d’un objet se rapproche parfois d’une droite. On dit que cette droite est une asymptote : la courbe la suit de très près, très loin. Cette leçon étudie les fonctions polynômes et rationnelles et leurs asymptotes."
+    },
+    {
+     "t": "titre",
+     "texte": "Les fonctions polynômes"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction polynôme est une somme de termes $a x^n$, avec $n$ entier naturel. Une fonction rationnelle est le quotient de deux polynômes. Elle est définie là où le dénominateur n’est pas nul."
+    },
+    {
+     "t": "retenir",
+     "texte": "En $+\\infty$ et en $-\\infty$, un polynôme a la même limite que son terme de plus haut degré. Une fonction rationnelle a la même limite que le quotient des termes de plus haut degré."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $f(x) = -2x^3 + 5x^2 - 1$ en $+\\infty$ et celle de $g(x) = \\dfrac{3x^2 + 1}{x^2 - x}$.",
+     "corrige": [
+      "Pour $f$, on regarde $-2x^3$, qui tend vers $-\\infty$.",
+      "Pour $g$, on regarde $\\dfrac{3x^2}{x^2} = 3$, donc la limite est 3."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Asymptotes verticales et horizontales"
+    },
+    {
+     "t": "definition",
+     "texte": "Si $f(x)$ tend vers $+\\infty$ ou $-\\infty$ quand $x$ tend vers $a$, la droite $x = a$ est une asymptote verticale. Si $f(x)$ tend vers un réel $b$ en $+\\infty$ ou en $-\\infty$, la droite $y = b$ est une asymptote horizontale."
+    },
+    {
+     "t": "p",
+     "texte": "Près d’une valeur interdite, il faut regarder le signe du dénominateur à gauche et à droite."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie les asymptotes de $f(x) = \\dfrac{2x + 1}{x - 3}$.",
+     "corrige": [
+      "La valeur interdite est 3, et le numérateur y vaut 7.",
+      "Si $x > 3$, le dénominateur est positif et petit : $f(x) \\to +\\infty$. Si $x < 3$, $f(x) \\to -\\infty$.",
+      "La droite $x = 3$ est asymptote verticale.",
+      "En l’infini, $f(x)$ tend vers 2 : $y = 2$ est asymptote horizontale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’asymptote oblique"
+    },
+    {
+     "t": "definition",
+     "texte": "La droite $y = ax + b$, avec $a \\ne 0$, est asymptote oblique à la courbe de $f$ en $+\\infty$ si $f(x) - (ax + b)$ tend vers 0 quand $x$ tend vers $+\\infty$. La définition est la même en $-\\infty$."
+    },
+    {
+     "t": "p",
+     "texte": "La différence $f(x) - (ax+b)$ mesure l’écart vertical entre la courbe et la droite. Son signe dit qui est au-dessus : si elle est positive, la courbe est au-dessus de la droite."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver une asymptote oblique d’une fraction",
+     "etapes": [
+      "Quand le degré du haut dépasse de 1 celui du bas, écris la fraction sous la forme $ax + b + \\dfrac{c}{x - d}$.",
+      "Fais la division ou cherche $a$, $b$, $c$ par identification.",
+      "Comme $\\dfrac{c}{x-d}$ tend vers 0, la droite $y = ax + b$ est asymptote.",
+      "Étudie le signe de $\\dfrac{c}{x-d}$ pour la position."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = \\dfrac{x^2 - x + 2}{x - 1}$.",
+     "corrige": [
+      "On remarque que $x^2 - x + 2 = x(x - 1) + 2$. Donc $f(x) = x + \\dfrac{2}{x-1}$.",
+      "$f(x) - x = \\dfrac{2}{x-1}$ tend vers 0 en $+\\infty$ et en $-\\infty$. La droite $y = x$ est asymptote oblique.",
+      "Pour $x > 1$, l’écart est positif : la courbe est au-dessus. Pour $x < 1$, elle est en dessous.",
+      "La droite $x = 1$ est asymptote verticale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver a et b par une limite"
+    },
+    {
+     "t": "p",
+     "texte": "Si $y = ax + b$ est asymptote en $+\\infty$, alors $f(x) - ax - b$ tend vers 0. En divisant par $x$, on voit que $\\dfrac{f(x)}{x}$ tend vers $a$. Ensuite, $f(x) - ax$ tend vers $b$."
+    },
+    {
+     "t": "formule",
+     "texte": "a = \\lim \\dfrac{f(x)}{x} \\qquad b = \\lim \\bigl(f(x) - ax\\bigr)"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Retrouve l’asymptote de $f(x) = \\dfrac{3x^2 + 2}{x + 1}$ par cette méthode.",
+     "corrige": [
+      "$\\dfrac{f(x)}{x} = \\dfrac{3x^2 + 2}{x^2 + x}$ tend vers 3, donc $a = 3$.",
+      "$f(x) - 3x = \\dfrac{3x^2 + 2 - 3x^2 - 3x}{x + 1} = \\dfrac{2 - 3x}{x+1}$.",
+      "Cette expression tend vers $-3$, donc $b = -3$. L’asymptote est $y = 3x - 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une étude complète"
+    },
+    {
+     "t": "methode",
+     "titre": "Plan d’étude d’une fonction",
+     "etapes": [
+      "Ensemble de définition.",
+      "Limites aux bornes et asymptotes.",
+      "Dérivée, signe, tableau de variation.",
+      "Dérivée seconde si on demande la convexité.",
+      "Quelques points et tracé, avec les asymptotes d’abord."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Poursuis l’étude de $f(x) = x + \\dfrac{2}{x-1}$.",
+     "corrige": [
+      "$f'(x) = 1 - \\dfrac{2}{(x-1)^2} = \\dfrac{(x-1)^2 - 2}{(x-1)^2}$.",
+      "$f'$ s’annule quand $x = 1 - \\sqrt{2}$ ou $x = 1 + \\sqrt{2}$.",
+      "$f$ croît avant $1 - \\sqrt{2}$, décroît de $1 - \\sqrt{2}$ à 1, décroît de 1 à $1 + \\sqrt{2}$, puis croît.",
+      "$f(1 - \\sqrt{2}) = 1 - 2\\sqrt{2} \\approx -1{,}83$ est un maximum local et $f(1 + \\sqrt{2}) = 1 + 2\\sqrt{2} \\approx 3{,}83$ est un minimum local."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une courbe peut couper une asymptote oblique ou horizontale. L’asymptote décrit seulement le comportement très loin."
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne les asymptotes de $g(x) = \\dfrac{4}{x + 2} - 1$.",
+     "corrige": [
+      "Valeur interdite $-2$ : la droite $x = -2$ est asymptote verticale.",
+      "$\\dfrac{4}{x+2}$ tend vers 0, donc $y = -1$ est asymptote horizontale."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve l’asymptote oblique de $h(x) = \\dfrac{2x^2 + 3x - 1}{x + 1}$.",
+     "corrige": [
+      "On écrit $2x^2 + 3x - 1 = (x+1)(2x+1) - 2$.",
+      "$h(x) = 2x + 1 - \\dfrac{2}{x+1}$.",
+      "La droite $y = 2x + 1$ est asymptote. Pour $x > -1$, la courbe est en dessous."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-derivees-primitives-4",
+   "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
+   "titre": "Exercices corrigés : analyse d’une fonction",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Traite ces exercices dans l’ordre. Écris chaque fois l’ensemble de définition avant de calculer."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la dérivée de $f(x) = (3x - 2)^4$.",
+     "corrige": [
+      "C’est $u^4$ avec $u' = 3$.",
+      "$f'(x) = 4 \\times 3 (3x-2)^3 = 12(3x-2)^3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve une primitive de $f(x) = 4x^3 + 2x - 1$.",
+     "corrige": [
+      "$F(x) = x^4 + x^2 - x$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la convexité de $f(x) = -x^2 + 4x$.",
+     "corrige": [
+      "$f''(x) = -2 < 0$.",
+      "La fonction est concave sur $\\mathbb{R}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Détermine la primitive $F$ de $f(x) = (2x + 1)^3$ telle que $F(0) = 0$.",
+     "corrige": [
+      "Avec $u = 2x + 1$ et $u' = 2$, on a $f = \\dfrac{1}{2} u' u^3$.",
+      "$F(x) = \\dfrac{(2x+1)^4}{8} + k$.",
+      "$F(0) = \\dfrac{1}{8} + k = 0$, donc $k = -\\dfrac{1}{8}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve le point d’inflexion de $f(x) = x^3 + 3x^2 - 2$ et écris la tangente en ce point.",
+     "corrige": [
+      "$f'(x) = 3x^2 + 6x$ et $f''(x) = 6x + 6$, nulle en $-1$ avec changement de signe.",
+      "Le point a pour coordonnées $(-1 ; 0)$.",
+      "$f'(-1) = -3$, donc la tangente est $y = -3(x+1) = -3x - 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve $a$, $b$, $c$ tels que $\\dfrac{x^2 + 2x + 5}{x - 1} = ax + b + \\dfrac{c}{x-1}$, puis donne les asymptotes.",
+     "corrige": [
+      "$(ax+b)(x-1) + c = ax^2 + (b-a)x + c - b$.",
+      "Par identification : $a = 1$, $b - a = 2$ donne $b = 3$, $c - b = 5$ donne $c = 8$.",
+      "Asymptotes : $x = 1$ et $y = x + 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Le coût total de $x$ centaines de pièces est $C(x) = x^2 + 2x + 16$ pour $x > 0$, en milliers de francs. Le coût moyen est $M(x) = \\dfrac{C(x)}{x}$. Étudie $M$ : limites, asymptotes, variations, et le nombre de pièces qui rend le coût moyen minimal.",
+     "corrige": [
+      "$M(x) = x + 2 + \\dfrac{16}{x}$.",
+      "En $0^+$, $M$ tend vers $+\\infty$ : l’axe des ordonnées est asymptote.",
+      "En $+\\infty$, $M(x) - (x+2) = \\dfrac{16}{x}$ tend vers 0 : $y = x + 2$ est asymptote oblique.",
+      "$M'(x) = 1 - \\dfrac{16}{x^2} = \\dfrac{(x-4)(x+4)}{x^2}$.",
+      "Sur $]0 ; +\\infty[$, $M$ décroît jusqu’à 4 puis croît.",
+      "Le minimum vaut $M(4) = 10$, en milliers de francs par centaine de pièces, soit 100 F par pièce. Il est atteint pour 4 centaines de pièces, soit 400 pièces."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Pour le même atelier, la recette est $R(x) = 14x$. Détermine le bénéfice $B$, la production qui le rend maximal et les productions rentables.",
+     "corrige": [
+      "$B(x) = R(x) - C(x) = -x^2 + 12x - 16$.",
+      "$B'(x) = -2x + 12$, nulle en 6. $B''(x) = -2$ : $B$ est concave.",
+      "Maximum $B(6) = 20$, en milliers de francs.",
+      "$B(x) = 0$ donne $x = 6 - 2\\sqrt{5} \\approx 1{,}53$ ou $x = 6 + 2\\sqrt{5} \\approx 10{,}47$.",
+      "L’atelier gagne de l’argent entre ces deux valeurs, soit environ entre 153 et 1 047 pièces."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = \\dfrac{x^2 + 3}{x + 1}$. Fais son étude : domaine, limites, asymptotes, variations.",
+     "corrige": [
+      "Domaine : $x \\ne -1$.",
+      "$x^2 + 3 = (x+1)(x-1) + 4$, donc $f(x) = x - 1 + \\dfrac{4}{x+1}$.",
+      "En $-1^-$, la limite est $-\\infty$. En $-1^+$, elle est $+\\infty$.",
+      "Asymptotes : $x = -1$ et $y = x - 1$.",
+      "$f'(x) = 1 - \\dfrac{4}{(x+1)^2} = \\dfrac{(x-1)(x+3)}{(x+1)^2}$.",
+      "$f$ croît sur $]-\\infty ; -3]$, décroît sur $[-3 ; -1[$ et sur $]-1 ; 1]$, croît sur $[1 ; +\\infty[$.",
+      "Maximum local $f(-3) = -6$, minimum local $f(1) = 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Le coût marginal d’une menuiserie est $C'(x) = 3x^2 - 4x + 10$ en milliers de francs, et les coûts fixes sont de 25 milliers de francs. Exprime le coût total, puis calcule le coût de 5 meubles.",
+     "corrige": [
+      "$C(x) = x^3 - 2x^2 + 10x + k$.",
+      "Les coûts fixes donnent $C(0) = 25$, donc $k = 25$.",
+      "$C(5) = 125 - 50 + 50 + 25 = 150$, soit 150 000 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $f(x) = x^3 - 3x + 2$. Vérifie que 1 est une racine, factorise, puis donne les points où la courbe rencontre l’axe des abscisses.",
+     "corrige": [
+      "$f(1) = 1 - 3 + 2 = 0$.",
+      "On écrit $f(x) = (x - 1)(x^2 + x - 2)$.",
+      "$x^2 + x - 2 = (x - 1)(x + 2)$, donc $f(x) = (x-1)^2 (x+2)$.",
+      "La courbe rencontre l’axe en $x = -2$, où elle le traverse, et en $x = 1$, où elle le touche."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie le sens de variation et la convexité de $f(x) = \\dfrac{1}{x}$ sur $]0 ; +\\infty[$. Quelle est l’allure de la courbe ?",
+     "corrige": [
+      "$f'(x) = -\\dfrac{1}{x^2} < 0$ : la fonction est décroissante.",
+      "$f''(x) = \\dfrac{2}{x^3} > 0$ pour $x > 0$ : elle est convexe.",
+      "La courbe descend de moins en moins vite. Les deux axes sont ses asymptotes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer une dérivée seconde et étudier la convexité.",
+      "Je sais reconnaître un point d’inflexion.",
+      "Je sais trouver les primitives d’une fonction et fixer la constante.",
+      "Je sais trouver les asymptotes verticales, horizontales et obliques.",
+      "Je sais faire l’étude d’une fonction rationnelle et l’appliquer à un coût."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-logarithme-exponentielle-1",
    "chapitre": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
-   "titre": "Logarithme et exponentielle : l’essentiel",
+   "titre": "Leçon 1 : le logarithme népérien",
    "redige_le": "2026-12-29",
    "blocs": [
     {
+     "t": "p",
+     "texte": "Données fictives. Un commerçant place de l’argent à 8 % par an, intérêts composés. Au bout de combien d’années aura-t-il le double ? Il faut résoudre une équation où l’inconnue est en exposant : $1{,}08^n = 2$. La fonction qui permet de faire descendre l’exposant s’appelle le logarithme népérien, noté $\\ln$."
+    },
+    {
      "t": "titre",
-     "texte": "Logarithme népérien"
+     "texte": "La définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Le logarithme népérien $\\ln$ est la primitive de la fonction $x \\mapsto \\dfrac{1}{x}$ sur $]0 ; +\\infty[$ qui s’annule en 1."
     },
     {
      "t": "p",
-     "texte": "La fonction $\\ln$ est définie sur $]0 ; +\\infty[$. Sa dérivée est $\\dfrac1x$, et $\\ln 1 = 0$, $\\ln e = 1$."
-    },
-    {
-     "t": "formule",
-     "texte": "\\ln(ab) = \\ln a + \\ln b \\qquad \\ln\\frac ab = \\ln a - \\ln b \\qquad \\ln(a^n) = n\\ln a"
-    },
-    {
-     "t": "titre",
-     "texte": "Exponentielle"
-    },
-    {
-     "t": "p",
-     "texte": "La fonction $\\exp$ est définie sur $\\mathbb R$, toujours strictement positive, et égale à sa dérivée."
-    },
-    {
-     "t": "formule",
-     "texte": "e^{a+b} = e^a e^b \\qquad e^{-a} = \\frac{1}{e^a} \\qquad \\ln(e^x) = x"
-    },
-    {
-     "t": "titre",
-     "texte": "Limites utiles"
-    },
-    {
-     "t": "liste",
-     "items": [
-      "$\\dfrac{\\ln x}{x} \\to 0$ quand $x \\to +\\infty$",
-      "$\\dfrac{e^x}{x} \\to +\\infty$ quand $x \\to +\\infty$",
-      "$x e^x \\to 0$ quand $x \\to -\\infty$",
-      "$x\\ln x \\to 0$ quand $x \\to 0^+$"
-     ]
+     "texte": "On a donc $\\ln 1 = 0$ et, pour tout $x > 0$, $(\\ln x)' = \\dfrac{1}{x}$. Cette dérivée est positive : $\\ln$ est strictement croissante. Le nombre $e$, environ $2{,}718$, est le réel tel que $\\ln e = 1$."
     },
     {
      "t": "retenir",
-     "texte": "Avant de résoudre une équation avec $\\ln$, cherche les valeurs de $x$ pour lesquelles tous les logarithmes existent."
+     "texte": "$\\ln x$ n’existe que si $x > 0$. On a $\\ln x < 0$ si $0 < x < 1$, $\\ln 1 = 0$ et $\\ln x > 0$ si $x > 1$."
+    },
+    {
+     "t": "titre",
+     "texte": "La courbe de ln"
+    },
+    {
+     "t": "p",
+     "texte": "La courbe de $\\ln$ monte toujours, mais de moins en moins vite, puisque sa pente $\\dfrac{1}{x}$ diminue. Comme $(\\ln x)'' = -\\dfrac{1}{x^2} < 0$, la fonction est concave : la courbe est en dessous de chacune de ses tangentes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "$x$",
+      "$\\ln x$ (environ)"
+     ],
+     "lignes": [
+      [
+       "0,5",
+       "$-0{,}69$"
+      ],
+      [
+       "1",
+       "$0$"
+      ],
+      [
+       "2",
+       "$0{,}69$"
+      ],
+      [
+       "10",
+       "$2{,}30$"
+      ],
+      [
+       "100",
+       "$4{,}61$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à la courbe de $\\ln$ au point d’abscisse 1.",
+     "corrige": [
+      "$\\ln 1 = 0$ et la pente vaut $\\dfrac{1}{1} = 1$.",
+      "La tangente est $y = x - 1$.",
+      "Comme la courbe est sous sa tangente, on a $\\ln x \\le x - 1$ pour tout $x > 0$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les propriétés de calcul"
+    },
+    {
+     "t": "p",
+     "texte": "La propriété centrale est : pour $a > 0$ et $b > 0$, $\\ln(ab) = \\ln a + \\ln b$. Démonstration : fixe $a$ et pose $g(x) = \\ln(ax) - \\ln x$. Alors $g'(x) = \\dfrac{a}{ax} - \\dfrac{1}{x} = 0$. Donc $g$ est constante, égale à $g(1) = \\ln a$. Avec $x = b$, on obtient le résultat."
+    },
+    {
+     "t": "formule",
+     "texte": "\\ln(ab) = \\ln a + \\ln b"
+    },
+    {
+     "t": "p",
+     "texte": "On en déduit les autres règles."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expression",
+      "Égale à"
+     ],
+     "lignes": [
+      [
+       "$\\ln\\dfrac{a}{b}$",
+       "$\\ln a - \\ln b$"
+      ],
+      [
+       "$\\ln\\dfrac{1}{a}$",
+       "$-\\ln a$"
+      ],
+      [
+       "$\\ln(a^n)$",
+       "$n \\ln a$"
+      ],
+      [
+       "$\\ln\\sqrt{a}$",
+       "$\\dfrac{1}{2}\\ln a$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Exprime $\\ln 72$ avec $\\ln 2$ et $\\ln 3$.",
+     "corrige": [
+      "$72 = 8 \\times 9 = 2^3 \\times 3^2$.",
+      "$\\ln 72 = 3\\ln 2 + 2\\ln 3$.",
+      "Avec $\\ln 2 \\approx 0{,}6931$ et $\\ln 3 \\approx 1{,}0986$, on trouve $\\ln 72 \\approx 4{,}277$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$\\ln(a + b)$ n’est pas $\\ln a + \\ln b$. La règle concerne le produit, pas la somme."
+    },
+    {
+     "t": "titre",
+     "texte": "Équations et inéquations"
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour $a > 0$ et $b > 0$ : $\\ln a = \\ln b$ équivaut à $a = b$, et $\\ln a < \\ln b$ équivaut à $a < b$."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une équation avec ln",
+     "etapes": [
+      "Écris d’abord les conditions : chaque argument doit être strictement positif.",
+      "Regroupe pour obtenir $\\ln(A) = \\ln(B)$.",
+      "Résous $A = B$.",
+      "Garde seulement les solutions qui respectent les conditions."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\ln(x - 1) + \\ln x = \\ln 6$.",
+     "corrige": [
+      "Conditions : $x - 1 > 0$ et $x > 0$, donc $x > 1$.",
+      "$\\ln(x(x-1)) = \\ln 6$ donne $x^2 - x - 6 = 0$, soit $x = 3$ ou $x = -2$.",
+      "Seule la valeur 3 respecte $x > 1$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\ln(2x + 1) \\le \\ln 7$.",
+     "corrige": [
+      "Condition : $x > -\\dfrac{1}{2}$.",
+      "La croissance de $\\ln$ donne $2x + 1 \\le 7$, soit $x \\le 3$.",
+      "Solutions : $-\\dfrac{1}{2} < x \\le 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer avec des valeurs approchées"
+    },
+    {
+     "t": "p",
+     "texte": "Deux valeurs suffisent souvent : $\\ln 2 \\approx 0{,}693$ et $\\ln 5 \\approx 1{,}609$. Avec les règles, on obtient beaucoup d’autres logarithmes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $\\ln 10$, $\\ln 0{,}5$ et $\\ln 40$.",
+     "corrige": [
+      "$\\ln 10 = \\ln 2 + \\ln 5 \\approx 2{,}303$.",
+      "$\\ln 0{,}5 = -\\ln 2 \\approx -0{,}693$.",
+      "$\\ln 40 = 3\\ln 2 + \\ln 5 \\approx 3{,}689$. Les derniers chiffres viennent de valeurs plus précises que les valeurs arrondies."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une inéquation avec un produit"
+    },
+    {
+     "t": "p",
+     "texte": "Quand une inéquation contient plusieurs logarithmes, regroupe-les, puis compare les arguments. N’oublie pas de croiser le résultat avec les conditions."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\ln(x - 2) + \\ln 3 > \\ln(x + 4)$.",
+     "corrige": [
+      "Conditions : $x > 2$ et $x > -4$, donc $x > 2$.",
+      "L’inéquation devient $\\ln(3x - 6) > \\ln(x + 4)$, soit $3x - 6 > x + 4$.",
+      "On obtient $x > 5$. Cette condition respecte $x > 2$ : les solutions sont $]5 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Résous $\\ln(x - 1) + \\ln(x + 1) = \\ln 8$.",
-     "corrige": "Il faut $x > 1$. L’équation devient $\\ln(x^2 - 1) = \\ln 8$, donc $x^2 = 9$. On garde $x = 3$, car $-3$ n’est pas supérieur à $1$."
+     "niveau": 1,
+     "enonce": "Simplifie $A = \\ln 50 + \\ln 2 - \\ln 4$.",
+     "corrige": [
+      "$A = \\ln\\dfrac{50 \\times 2}{4} = \\ln 25$.",
+      "On peut écrire $A = 2 \\ln 5$."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Résous $e^{2x} - 3e^x + 2 = 0$.",
-     "corrige": "On pose $X = e^x$ : $X^2 - 3X + 2 = 0$ donne $X = 1$ ou $X = 2$. Donc $x = 0$ ou $x = \\ln 2$."
-    },
-    {
-     "t": "exercice",
-     "enonce": "Un capital est placé à 6 % par an, à intérêts composés. Après combien d’années entières aura-t-il doublé ?",
-     "corrige": "On cherche le plus petit entier $n$ tel que $1{,}06^n \\geq 2$, soit $n \\geq \\dfrac{\\ln 2}{\\ln 1{,}06} \\approx 11{,}9$. Il faut 12 ans."
+     "niveau": 2,
+     "enonce": "Résous $(\\ln x)^2 - 3\\ln x + 2 = 0$.",
+     "corrige": [
+      "Condition : $x > 0$. Pose $X = \\ln x$.",
+      "$X^2 - 3X + 2 = 0$ donne $X = 1$ ou $X = 2$.",
+      "Donc $x = e$ ou $x = e^2$."
+     ]
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--f-systemes",
-   "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
-   "titre": "Systèmes et matrices : l’essentiel",
+   "id": "TERM-TSECO-mathematiques--f-logarithme-exponentielle-2",
+   "chapitre": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
+   "titre": "Leçon 2 : la fonction exponentielle",
    "redige_le": "2026-12-29",
    "blocs": [
     {
-     "t": "titre",
-     "texte": "Méthode du pivot"
-    },
-    {
      "t": "p",
-     "texte": "On remplace une équation par une combinaison des autres pour faire disparaître une inconnue, puis on remonte."
+     "texte": "Quand des bactéries, une population ou un capital grandissent en proportion de leur taille, la courbe monte de plus en plus vite. On modélise cela par la fonction exponentielle."
     },
     {
      "t": "titre",
-     "texte": "Matrices"
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "La fonction exponentielle est la réciproque de $\\ln$ : pour tout réel $x$, $\\exp(x)$ est le nombre positif $y$ tel que $\\ln y = x$. On la note $e^x$."
     },
     {
      "t": "p",
-     "texte": "Le produit $AB$ existe si le nombre de colonnes de $A$ est égal au nombre de lignes de $B$. Chaque coefficient s’obtient en multipliant une ligne de $A$ par une colonne de $B$."
+     "texte": "Ainsi $\\ln(e^x) = x$ pour tout réel $x$, et $e^{\\ln x} = x$ pour tout $x > 0$. On a $e^0 = 1$, $e^1 = e$, et surtout $e^x > 0$ pour tout $x$."
     },
     {
-     "t": "formule",
-     "texte": "\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} ax + by \\\\ cx + dy \\end{pmatrix}"
+     "t": "titre",
+     "texte": "Les propriétés"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expression",
+      "Égale à"
+     ],
+     "lignes": [
+      [
+       "$e^{a+b}$",
+       "$e^a e^b$"
+      ],
+      [
+       "$e^{a-b}$",
+       "$\\dfrac{e^a}{e^b}$"
+      ],
+      [
+       "$e^{-a}$",
+       "$\\dfrac{1}{e^a}$"
+      ],
+      [
+       "$(e^a)^n$",
+       "$e^{na}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour prouver la première : $\\ln(e^a e^b) = \\ln e^a + \\ln e^b = a + b = \\ln(e^{a+b})$. Comme deux nombres positifs de même logarithme sont égaux, on a $e^a e^b = e^{a+b}$."
+    },
+    {
+     "t": "titre",
+     "texte": "La dérivée"
     },
     {
      "t": "retenir",
-     "texte": "En général $AB \\neq BA$ : l’ordre compte."
+     "texte": "$(e^x)' = e^x$. Si $u$ est dérivable, $(e^u)' = u' e^u$."
+    },
+    {
+     "t": "p",
+     "texte": "Explication : on dérive l’égalité $\\ln(e^x) = x$. Le membre de gauche a pour dérivée $\\dfrac{(e^x)'}{e^x}$, et le membre de droite a pour dérivée 1. D’où $(e^x)' = e^x$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $f(x) = e^{3x - 1}$ et $g(x) = x e^x$.",
+     "corrige": [
+      "$f'(x) = 3 e^{3x-1}$.",
+      "$g'(x) = e^x + x e^x = (x+1)e^x$."
+     ]
     },
     {
      "t": "titre",
-     "texte": "Inverse d’une matrice 2 sur 2"
+     "texte": "Équations et inéquations"
+    },
+    {
+     "t": "retenir",
+     "texte": "$e^a = e^b$ équivaut à $a = b$, et $e^a < e^b$ équivaut à $a < b$, car exp est strictement croissante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $e^{2x-3} = 5$.",
+     "corrige": [
+      "On prend le logarithme : $2x - 3 = \\ln 5$.",
+      "$x = \\dfrac{3 + \\ln 5}{2} \\approx 2{,}305$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $e^{2x} - 4e^x + 3 < 0$.",
+     "corrige": [
+      "Pose $X = e^x$, avec $X > 0$. L’inéquation devient $X^2 - 4X + 3 < 0$.",
+      "Le trinôme est négatif entre ses racines : $1 < X < 3$.",
+      "Donc $0 < x < \\ln 3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$e^x$ n’est jamais nul ni négatif : une équation comme $e^x = -2$ n’a aucune solution."
+    },
+    {
+     "t": "titre",
+     "texte": "La courbe de exp"
     },
     {
      "t": "p",
-     "texte": "Si $ad - bc \\neq 0$, la matrice $A$ est inversible et :"
+     "texte": "La courbe de $\\exp$ est toujours au-dessus de l’axe des abscisses. Elle monte de plus en plus vite : sa dérivée seconde $e^x$ est positive, donc la fonction est convexe. Les courbes de $\\exp$ et de $\\ln$ sont symétriques par rapport à la droite $y = x$, parce que ces fonctions sont réciproques l’une de l’autre."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "$x$",
+      "$e^x$ (environ)"
+     ],
+     "lignes": [
+      [
+       "$-1$",
+       "$0{,}368$"
+      ],
+      [
+       "$0$",
+       "$1$"
+      ],
+      [
+       "$1$",
+       "$2{,}718$"
+      ],
+      [
+       "$2$",
+       "$7{,}389$"
+      ],
+      [
+       "$5$",
+       "$148{,}4$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à la courbe de $\\exp$ au point d’abscisse 0.",
+     "corrige": [
+      "$e^0 = 1$ et la pente vaut $e^0 = 1$.",
+      "La tangente est $y = x + 1$. Elle donne l’estimation $e^{0{,}02} \\approx 1{,}02$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une croissance continue"
+    },
+    {
+     "t": "p",
+     "texte": "On écrit souvent une évolution sous la forme $N(t) = N_0 e^{kt}$. Si $k > 0$, la quantité grandit ; si $k < 0$, elle diminue. On a $N(0) = N_0$ et $N'(t) = k N(t)$ : la vitesse d’évolution est proportionnelle à la quantité."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une population de poissons vaut $N(t) = 2\\,000 e^{0{,}05t}$ après $t$ années. Quand atteint-elle 3 000 ?",
+     "corrige": [
+      "$2\\,000 e^{0{,}05t} = 3\\,000$ donne $e^{0{,}05t} = 1{,}5$.",
+      "$t = \\dfrac{\\ln 1{,}5}{0{,}05} \\approx 8{,}11$.",
+      "Elle atteint 3 000 au cours de la neuvième année."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Résoudre une puissance"
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver un exposant inconnu",
+     "etapes": [
+      "Isole la puissance : $q^n = k$ avec $q > 0$, $q \\ne 1$ et $k > 0$.",
+      "Prends le logarithme : $n \\ln q = \\ln k$.",
+      "Divise par $\\ln q$. S’il s’agit d’une inéquation et que $q < 1$, $\\ln q$ est négatif : le sens change."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Au bout de combien d’années le capital double-t-il au taux de 8 % ?",
+     "corrige": [
+      "$1{,}08^n \\ge 2$ donne $n \\ge \\dfrac{\\ln 2}{\\ln 1{,}08}$.",
+      "$\\dfrac{\\ln 2}{\\ln 1{,}08} \\approx 9{,}006$.",
+      "Comme $n$ est un nombre entier d’années, il faut 10 ans : après 9 ans, on est juste en dessous du double."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un système avec exponentielles"
+    },
+    {
+     "t": "p",
+     "texte": "Pour un système où apparaissent des exponentielles, pose de nouvelles inconnues, résous le système ordinaire, puis reviens aux exposants."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous le système $e^x + e^y = 5$ et $e^x - e^y = 1$.",
+     "corrige": [
+      "Pose $X = e^x$ et $Y = e^y$, positifs. $X + Y = 5$ et $X - Y = 1$.",
+      "On trouve $X = 3$ et $Y = 2$.",
+      "Donc $x = \\ln 3$ et $y = \\ln 2$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Simplifie $\\dfrac{e^{3x} \\times e^{2}}{e^{x+1}}$.",
+     "corrige": [
+      "L’exposant est $3x + 2 - x - 1 = 2x + 1$.",
+      "Résultat : $e^{2x+1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $e^{x^2} = e^{x + 6}$.",
+     "corrige": [
+      "Les exposants sont égaux : $x^2 = x + 6$.",
+      "$x^2 - x - 6 = 0$ donne $x = 3$ ou $x = -2$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-logarithme-exponentielle-3",
+   "chapitre": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
+   "titre": "Leçon 3 : limites, primitives et études de fonctions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour étudier un coût ou une demande modélisés avec $\\ln$ ou $\\exp$, il faut leurs limites, leurs variations et leurs primitives. Cette leçon rassemble ces outils."
+    },
+    {
+     "t": "titre",
+     "texte": "Les limites"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Limite",
+      "Valeur"
+     ],
+     "lignes": [
+      [
+       "$\\ln x$ en $+\\infty$",
+       "$+\\infty$"
+      ],
+      [
+       "$\\ln x$ en $0^+$",
+       "$-\\infty$"
+      ],
+      [
+       "$e^x$ en $+\\infty$",
+       "$+\\infty$"
+      ],
+      [
+       "$e^x$ en $-\\infty$",
+       "$0$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’axe des ordonnées est asymptote verticale de la courbe de $\\ln$. L’axe des abscisses est asymptote horizontale de la courbe de $\\exp$ en $-\\infty$."
+    },
+    {
+     "t": "definition",
+     "texte": "Une asymptote est une droite dont la courbe se rapproche de plus en plus quand on va très loin, ou quand on s’approche d’une valeur interdite."
+    },
+    {
+     "t": "titre",
+     "texte": "Les croissances comparées"
+    },
+    {
+     "t": "retenir",
+     "texte": "En $+\\infty$, $e^x$ grandit beaucoup plus vite que $x^n$, et $x$ grandit beaucoup plus vite que $\\ln x$. En particulier : $\\lim \\dfrac{\\ln x}{x} = 0$, $\\lim \\dfrac{e^x}{x} = +\\infty$. En $0^+$, $\\lim x \\ln x = 0$. En $-\\infty$, $\\lim x e^x = 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite de $f(x) = x - \\ln x$ en $+\\infty$.",
+     "corrige": [
+      "On écrit $f(x) = x\\left(1 - \\dfrac{\\ln x}{x}\\right)$.",
+      "La parenthèse tend vers 1 et $x$ vers $+\\infty$ : la limite est $+\\infty$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Dérivées et primitives"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Dérivée ou primitive"
+     ],
+     "lignes": [
+      [
+       "$\\ln u$, $u > 0$",
+       "dérivée $\\dfrac{u'}{u}$"
+      ],
+      [
+       "$e^u$",
+       "dérivée $u' e^u$"
+      ],
+      [
+       "$\\dfrac{u'}{u}$, $u > 0$",
+       "primitive $\\ln u$"
+      ],
+      [
+       "$u' e^u$",
+       "primitive $e^u$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $f(x) = \\ln(x^2 + 1)$ et trouve une primitive de $g(x) = \\dfrac{3}{3x+1}$ pour $x > -\\dfrac{1}{3}$.",
+     "corrige": [
+      "$f'(x) = \\dfrac{2x}{x^2+1}$.",
+      "$g$ est de la forme $\\dfrac{u'}{u}$ avec $u = 3x + 1$. Une primitive est $\\ln(3x+1)$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve une primitive de $h(x) = x e^{x^2}$.",
+     "corrige": [
+      "Avec $u = x^2$, $u' = 2x$, donc $h = \\dfrac{1}{2} u' e^u$.",
+      "$H(x) = \\dfrac{1}{2} e^{x^2}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Deux études de fonctions"
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier une fonction avec ln ou exp",
+     "etapes": [
+      "Domaine : l’argument de $\\ln$ doit être strictement positif.",
+      "Limites aux bornes et asymptotes.",
+      "Dérivée et signe. Factorise $e^x$, qui est toujours positif.",
+      "Tableau de variation et valeurs remarquables."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $f(x) = x - \\ln x$ sur $]0 ; +\\infty[$.",
+     "corrige": [
+      "En $0^+$, $f(x)$ tend vers $+\\infty$ ; en $+\\infty$, aussi.",
+      "$f'(x) = 1 - \\dfrac{1}{x} = \\dfrac{x - 1}{x}$.",
+      "$f$ décroît sur $]0 ; 1]$ et croît sur $[1 ; +\\infty[$.",
+      "Le minimum est $f(1) = 1$. Comme $f(x) \\ge 1 > 0$, on a $x > \\ln x$ pour tout $x > 0$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $g(x) = (x - 2)e^x$ sur $\\mathbb{R}$.",
+     "corrige": [
+      "En $-\\infty$, $g(x) = x e^x - 2e^x$ tend vers 0. En $+\\infty$, il tend vers $+\\infty$.",
+      "$g'(x) = e^x + (x-2)e^x = (x-1)e^x$.",
+      "$g$ décroît sur $]-\\infty ; 1]$ et croît sur $[1 ; +\\infty[$.",
+      "Le minimum vaut $g(1) = -e$. La courbe coupe l’axe des abscisses en $x = 2$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie $h(x) = \\ln(x^2 + 1)$ sur $\\mathbb{R}$.",
+     "corrige": [
+      "$x^2 + 1 > 0$ partout, donc $h$ est définie sur $\\mathbb{R}$.",
+      "$h'(x) = \\dfrac{2x}{x^2+1}$, du signe de $x$.",
+      "$h$ décroît sur $]-\\infty ; 0]$ et croît sur $[0 ; +\\infty[$. Son minimum est $h(0) = 0$.",
+      "En $+\\infty$ et en $-\\infty$, $h$ tend vers $+\\infty$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve les points d’inflexion de $h$.",
+     "corrige": [
+      "$h''(x) = \\dfrac{2(x^2+1) - 4x^2}{(x^2+1)^2} = \\dfrac{2(1 - x^2)}{(x^2+1)^2}$.",
+      "Le signe change en $-1$ et en 1.",
+      "Les points d’inflexion sont $(-1 ; \\ln 2)$ et $(1 ; \\ln 2)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne conclus jamais sur une forme comme $\\infty - \\infty$. Mets d’abord en facteur le terme qui grandit le plus vite, puis utilise les croissances comparées."
+    },
+    {
+     "t": "titre",
+     "texte": "Une demande exponentielle"
+    },
+    {
+     "t": "p",
+     "texte": "En économie, l’exponentielle sert à décrire une quantité qui diminue rapidement quand le prix augmente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La demande est $D(p) = 500 e^{-0{,}2p}$ articles pour un prix $p$ en centaines de francs. Quelle est la demande pour $p = 0$ et pour $p = 5$ ? Étudie son sens de variation.",
+     "corrige": [
+      "$D(0) = 500$ articles et $D(5) = 500 e^{-1} \\approx 184$ articles.",
+      "$D'(p) = -100 e^{-0{,}2p} < 0$ : la demande diminue quand le prix monte."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les erreurs à éviter dans une étude"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Oublier que l’argument d’un logarithme doit être strictement positif.",
+      "Chercher le signe d’une dérivée sans la factoriser.",
+      "Dire qu’une exponentielle peut être nulle.",
+      "Confondre la valeur du minimum et l’endroit où il est atteint."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour $f(x) = x - \\ln x$, où est le minimum et quelle est sa valeur ?",
+     "corrige": [
+      "Le minimum est atteint en $x = 1$.",
+      "Sa valeur est $f(1) = 1$. Ce sont deux nombres à ne pas mélanger, même s’ils sont égaux ici."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dérive $f(x) = x^2 \\ln x$ sur $]0 ; +\\infty[$.",
+     "corrige": [
+      "$f'(x) = 2x \\ln x + x^2 \\times \\dfrac{1}{x}$.",
+      "$f'(x) = x(2\\ln x + 1)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve la primitive $F$ de $f(x) = e^{2x}$ telle que $F(0) = 1$.",
+     "corrige": [
+      "$F(x) = \\dfrac{1}{2}e^{2x} + k$.",
+      "$F(0) = \\dfrac{1}{2} + k = 1$, donc $k = \\dfrac{1}{2}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-logarithme-exponentielle-4",
+   "chapitre": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
+   "titre": "Exercices corrigés : ln et exp",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pense toujours aux conditions d’existence avant de résoudre une équation avec un logarithme. Cherche chaque exercice seul, puis compare ta rédaction avec le corrigé, ligne par ligne, pour voir les étapes oubliées."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $\\ln(3x) = 0$.",
+     "corrige": [
+      "Condition : $x > 0$.",
+      "$3x = 1$, donc $x = \\dfrac{1}{3}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $e^x = 7$ et $\\ln x = -2$.",
+     "corrige": [
+      "$x = \\ln 7 \\approx 1{,}946$.",
+      "$x = e^{-2} \\approx 0{,}135$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Simplifie $B = \\ln(e^4) - e^{\\ln 3}$.",
+     "corrige": [
+      "$\\ln(e^4) = 4$ et $e^{\\ln 3} = 3$.",
+      "$B = 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\ln(x + 2) + \\ln(x - 2) = \\ln(3x)$.",
+     "corrige": [
+      "Conditions : $x > 2$.",
+      "$\\ln(x^2 - 4) = \\ln 3x$ donne $x^2 - 3x - 4 = 0$.",
+      "Les racines sont 4 et $-1$. Seule 4 convient."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $2e^{2x} + e^x - 1 = 0$.",
+     "corrige": [
+      "Avec $X = e^x > 0$ : $2X^2 + X - 1 = 0$, de racines $\\dfrac{1}{2}$ et $-1$.",
+      "On garde $X = \\dfrac{1}{2}$, donc $x = -\\ln 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. La valeur d’une machine diminue de 15 % par an. Au bout de combien d’années vaut-elle moins de la moitié de son prix d’achat ?",
+     "corrige": [
+      "On cherche $0{,}85^n < 0{,}5$.",
+      "$n \\ln 0{,}85 < \\ln 0{,}5$. Comme $\\ln 0{,}85 < 0$, le sens change : $n > \\dfrac{\\ln 0{,}5}{\\ln 0{,}85}$.",
+      "Le quotient vaut environ $4{,}27$. Il faut 5 ans."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = \\dfrac{\\ln x}{x}$ sur $]0 ; +\\infty[$. Étudie ses limites, ses variations et ses asymptotes, puis compare $e^\\pi$ et $\\pi^e$.",
+     "corrige": [
+      "En $0^+$, $\\ln x$ tend vers $-\\infty$ et $\\dfrac{1}{x}$ vers $+\\infty$ : $f$ tend vers $-\\infty$. En $+\\infty$, $f$ tend vers 0.",
+      "Asymptotes : $x = 0$ et $y = 0$.",
+      "$f'(x) = \\dfrac{1 - \\ln x}{x^2}$ : $f$ croît sur $]0 ; e]$ et décroît sur $[e ; +\\infty[$.",
+      "Le maximum est $f(e) = \\dfrac{1}{e}$.",
+      "Comme $\\pi > e$, $f(\\pi) < f(e)$, soit $\\dfrac{\\ln \\pi}{\\pi} < \\dfrac{1}{e}$. Donc $e \\ln \\pi < \\pi$.",
+      "On en déduit $\\pi^e < e^\\pi$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Le coût moyen d’un objet, en milliers de francs, est $C(x) = x - 4\\ln x + 5$ pour $1 \\le x \\le 10$, avec $x$ en centaines d’objets. Quelle production rend le coût moyen minimal, et combien vaut ce minimum ?",
+     "corrige": [
+      "$C'(x) = 1 - \\dfrac{4}{x} = \\dfrac{x - 4}{x}$.",
+      "$C$ décroît sur $[1 ; 4]$ et croît sur $[4 ; 10]$.",
+      "Le minimum vaut $C(4) = 9 - 4 \\ln 4 \\approx 3{,}455$.",
+      "Il faut produire 400 objets ; le coût moyen est d’environ 3 455 F."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $g(x) = e^x - x - 1$. Montre que $e^x \\ge x + 1$ pour tout réel $x$. Que dit cette inégalité sur la courbe de $\\exp$ ?",
+     "corrige": [
+      "$g'(x) = e^x - 1$ est négative pour $x < 0$ et positive pour $x > 0$.",
+      "Le minimum de $g$ est $g(0) = 0$, donc $g(x) \\ge 0$.",
+      "La courbe de $\\exp$ est au-dessus de sa tangente en 0, d’équation $y = x + 1$. La fonction exponentielle est convexe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dérive $f(x) = (2x + 1)e^{-x}$.",
+     "corrige": [
+      "$f'(x) = 2e^{-x} - (2x+1)e^{-x}$.",
+      "$f'(x) = (1 - 2x)e^{-x}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie les variations de $f(x) = (2x+1)e^{-x}$ sur $\\mathbb{R}$ et donne son maximum.",
+     "corrige": [
+      "$e^{-x} > 0$, donc $f'$ a le signe de $1 - 2x$.",
+      "$f$ croît sur $]-\\infty ; 0{,}5]$ et décroît sur $[0{,}5 ; +\\infty[$.",
+      "Le maximum est $f(0{,}5) = 2 e^{-0{,}5} \\approx 1{,}213$.",
+      "En $+\\infty$, $f(x)$ tend vers 0 ; en $-\\infty$, vers $-\\infty$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une entreprise a un bénéfice, en millions de francs, donné par $B(x) = 10 \\ln x - 2x + 5$ pour $x \\ge 1$, où $x$ est la production en milliers d’unités. Détermine la production qui maximise le bénéfice et ce bénéfice.",
+     "corrige": [
+      "$B'(x) = \\dfrac{10}{x} - 2 = \\dfrac{10 - 2x}{x}$.",
+      "$B$ croît sur $[1 ; 5]$ et décroît sur $[5 ; +\\infty[$.",
+      "Le maximum est $B(5) = 10 \\ln 5 - 5 \\approx 11{,}09$.",
+      "Il faut produire 5 000 unités pour un bénéfice d’environ 11,09 millions de francs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une somme de 500 000 F est placée et suit $C(t) = 500\\,000 e^{0{,}06t}$, avec $t$ en années. Quelle somme a-t-on après 4 ans ? Quand dépasse-t-elle 800 000 F ?",
+     "corrige": [
+      "$C(4) = 500\\,000 e^{0{,}24} \\approx 635\\,625$ F.",
+      "$500\\,000 e^{0{,}06t} > 800\\,000$ donne $e^{0{,}06t} > 1{,}6$.",
+      "$t > \\dfrac{\\ln 1{,}6}{0{,}06} \\approx 7{,}83$. C’est au cours de la huitième année."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = (x^2 - 3)e^x$. Étudie les variations de $f$ et donne ses extremums locaux.",
+     "corrige": [
+      "$f'(x) = 2x e^x + (x^2 - 3)e^x = (x^2 + 2x - 3)e^x$.",
+      "$x^2 + 2x - 3 = (x - 1)(x + 3)$.",
+      "$f$ croît sur $]-\\infty ; -3]$, décroît sur $[-3 ; 1]$ et croît sur $[1 ; +\\infty[$.",
+      "Maximum local $f(-3) = 6 e^{-3} \\approx 0{,}299$. Minimum local $f(1) = -2e \\approx -5{,}437$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve le domaine de définition de $f(x) = \\ln(4 - x^2)$, puis résous $f(x) = 0$.",
+     "corrige": [
+      "Il faut $4 - x^2 > 0$, c’est-à-dire $x$ strictement entre $-2$ et 2.",
+      "$f(x) = 0$ équivaut à $4 - x^2 = 1$, soit $x^2 = 3$.",
+      "Les solutions sont $-\\sqrt{3}$ et $\\sqrt{3}$, qui sont bien dans le domaine."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = e^x - 2x$ sur $\\mathbb{R}$. Étudie ses variations, donne son minimum et déduis le nombre de solutions de $f(x) = 0$.",
+     "corrige": [
+      "$f'(x) = e^x - 2$, qui s’annule en $\\ln 2$.",
+      "$f$ décroît avant $\\ln 2$ et croît après.",
+      "Le minimum est $f(\\ln 2) = 2 - 2\\ln 2 \\approx 0{,}614$.",
+      "Comme le minimum est strictement positif, $f(x) > 0$ pour tout $x$. L’équation n’a aucune solution."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour retenir l’essentiel"
+    },
+    {
+     "t": "p",
+     "texte": "Avant une évaluation, relis les tableaux de ce chapitre : les règles de calcul, les limites et les dérivées. Entraîne-toi ensuite à retrouver chaque règle sans regarder, puis à l’appliquer sur un exemple que tu inventes."
+    },
+    {
+     "t": "p",
+     "texte": "Vérifie toujours tes solutions en les remplaçant dans l’équation de départ. Avec un logarithme, contrôle aussi que chaque argument reste strictement positif. Avec une inéquation, teste une valeur dans l’ensemble trouvé et une valeur en dehors : tu repères vite un sens d’inégalité inversé."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Teste la solution $-\\dfrac{1}{2} < x \\le 3$ de l’inéquation $\\ln(2x + 1) \\le \\ln 7$.",
+     "corrige": [
+      "Avec $x = 0$ : $\\ln 1 = 0 \\le \\ln 7$, c’est vrai.",
+      "Avec $x = 4$ : $\\ln 9 > \\ln 7$, c’est faux, et 4 n’est pas dans l’ensemble.",
+      "Avec $x = -1$ : le logarithme n’existe pas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais transformer une expression avec les règles de ln et de exp.",
+      "Je sais résoudre une équation ou une inéquation en vérifiant les conditions.",
+      "Je sais trouver un exposant inconnu à l’aide de ln.",
+      "Je sais dériver et primitiver les fonctions avec ln et exp.",
+      "Je sais étudier les limites et les variations de ces fonctions."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-systemes-matrices-1",
+   "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
+   "titre": "Leçon 1 : les systèmes à deux inconnues",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Au marché, 2 kilos de tomates et 3 kilos d’oignons coûtent 1 900 F. 4 kilos de tomates et 1 kilo d’oignons coûtent 1 800 F. Combien coûte chaque kilo ? Tu as deux inconnues et deux renseignements : c’est un système linéaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Définitions"
+    },
+    {
+     "t": "definition",
+     "texte": "Une équation linéaire à deux inconnues est de la forme $ax + by = c$. Un système linéaire réunit plusieurs équations qui doivent être vraies en même temps. Une solution est un couple $(x ; y)$ qui vérifie toutes les équations."
+    },
+    {
+     "t": "titre",
+     "texte": "La substitution"
+    },
+    {
+     "t": "p",
+     "texte": "On isole une inconnue dans une équation, puis on la remplace dans l’autre. C’est commode quand un coefficient vaut 1 ou moins 1."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous le système du marché.",
+     "corrige": [
+      "Soit $x$ le prix du kilo de tomates et $y$ celui des oignons : $\\begin{cases} 2x + 3y = 1\\,900 \\\\ 4x + y = 1\\,800 \\end{cases}$",
+      "La seconde donne $y = 1\\,800 - 4x$.",
+      "On remplace : $2x + 3(1\\,800 - 4x) = 1\\,900$, donc $-10x = -3\\,500$ et $x = 350$.",
+      "$y = 1\\,800 - 4 \\times 350 = 400$.",
+      "Vérification : $2 \\times 350 + 3 \\times 400 = 1\\,900$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Choisis l’inconnue dont le coefficient est 1 ou moins 1 : tu évites les fractions. Après avoir trouvé la première inconnue, reviens dans l’expression isolée pour trouver la seconde, puis contrôle dans l’autre équation."
+    },
+    {
+     "t": "titre",
+     "texte": "La combinaison"
+    },
+    {
+     "t": "p",
+     "texte": "On multiplie les équations par des nombres choisis pour qu’une inconnue disparaisse quand on les additionne ou les soustrait."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\begin{cases} 3x + 2y = 16 \\\\ 5x - 3y = 14 \\end{cases}$",
+     "corrige": [
+      "On multiplie la première par 3 et la seconde par 2 : $9x + 6y = 48$ et $10x - 6y = 28$.",
+      "En additionnant : $19x = 76$, donc $x = 4$.",
+      "Puis $3 \\times 4 + 2y = 16$ donne $y = 2$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Combien de solutions ?"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque équation à deux inconnues est celle d’une droite. Deux droites peuvent se couper en un point, être parallèles ou être confondues. Le système a alors une seule solution, aucune, ou une infinité."
+    },
+    {
+     "t": "definition",
+     "texte": "Le déterminant du système $\\begin{cases} ax + by = e \\\\ cx + dy = f \\end{cases}$ est le nombre $\\Delta = ad - bc$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le système a une solution unique si et seulement si $\\Delta \\ne 0$."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi ? En combinant les équations, on obtient $\\Delta x = de - bf$ et $\\Delta y = af - ce$. Si $\\Delta \\ne 0$, on divise et on trouve une seule valeur de $x$ et de $y$. Si $\\Delta = 0$, on a une équation sans inconnue : il n’y a aucune solution ou une infinité."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Discute $\\begin{cases} 2x - y = 3 \\\\ 4x - 2y = 5 \\end{cases}$",
+     "corrige": [
+      "$\\Delta = 2 \\times (-2) - (-1) \\times 4 = 0$.",
+      "Le double de la première est $4x - 2y = 6$, incompatible avec $4x - 2y = 5$.",
+      "Aucune solution : les droites sont parallèles."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$\\Delta = 0$ ne veut pas dire qu’il n’y a pas de solution. Il peut y en avoir une infinité, quand les deux équations disent la même chose."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre un problème avec un système",
+     "etapes": [
+      "Nomme les inconnues avec leur unité.",
+      "Traduis chaque phrase en une équation.",
+      "Résous par substitution ou combinaison.",
+      "Vérifie dans les deux phrases de départ et réponds par une phrase."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La lecture graphique"
+    },
+    {
+     "t": "p",
+     "texte": "Pour voir un système, isole y dans chaque équation et trace les deux droites. Leur point commun a pour coordonnées la solution. Le dessin donne une valeur approchée ; le calcul donne la valeur exacte."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Droites",
+      "Nombre de solutions"
+     ],
+     "lignes": [
+      [
+       "Qui se coupent",
+       "une seule"
+      ],
+      [
+       "Parallèles distinctes",
+       "aucune"
+      ],
+      [
+       "Confondues",
+       "une infinité"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Deux forfaits de recharge coûtent $y = 500 + 25x$ et $y = 1\\,000 + 15x$ francs pour $x$ minutes. Pour quelle durée coûtent-ils le même prix ?",
+     "corrige": [
+      "On égale : $500 + 25x = 1\\,000 + 15x$, donc $10x = 500$ et $x = 50$.",
+      "Pour 50 minutes, chaque forfait coûte $1\\,750$ F.",
+      "En dessous de 50 minutes, le premier est moins cher. Au-dessus, c’est le second."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $\\begin{cases} x + y = 12 \\\\ x - y = 4 \\end{cases}$",
+     "corrige": [
+      "En additionnant : $2x = 16$, donc $x = 8$.",
+      "Puis $y = 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une salle vend 120 billets, à 500 F pour les élèves et 1 000 F pour les adultes. La recette est 80 000 F. Combien de billets de chaque sorte ?",
+     "corrige": [
+      "Avec $e$ élèves et $a$ adultes : $\\begin{cases} e + a = 120 \\\\ 500e + 1\\,000a = 80\\,000 \\end{cases}$",
+      "La seconde, divisée par 500, donne $e + 2a = 160$.",
+      "Par différence, $a = 40$ et $e = 80$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-systemes-matrices-2",
+   "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
+   "titre": "Leçon 2 : trois inconnues et pivot de Gauss",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand un problème a trois inconnues, comme trois prix ou trois quantités, on procède par élimination : on fait disparaître une inconnue à la fois. Le but est d’obtenir un système en escalier."
+    },
+    {
+     "t": "titre",
+     "texte": "La méthode du pivot de Gauss"
+    },
+    {
+     "t": "definition",
+     "texte": "Un système est triangulaire quand la première équation contient les trois inconnues, la deuxième deux, et la troisième une seule."
+    },
+    {
+     "t": "p",
+     "texte": "Trois opérations gardent les mêmes solutions : échanger deux équations, multiplier une équation par un nombre non nul, ajouter à une équation un multiple d’une autre."
+    },
+    {
+     "t": "methode",
+     "titre": "Appliquer le pivot de Gauss",
+     "etapes": [
+      "Numérote les équations $L_1$, $L_2$, $L_3$.",
+      "Avec $L_1$, élimine la première inconnue dans $L_2$ et $L_3$.",
+      "Avec la nouvelle $L_2$, élimine la deuxième inconnue dans $L_3$.",
+      "Résous en remontant, puis vérifie dans les équations de départ."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\begin{cases} x + y + z = 6 \\\\ 2x - y + z = 3 \\\\ x + 2y - z = 2 \\end{cases}$",
+     "corrige": [
+      "$L_2 - 2L_1$ donne $-3y - z = -9$.",
+      "$L_3 - L_1$ donne $y - 2z = -4$.",
+      "On échange ces deux lignes, puis on ajoute 3 fois la ligne $y - 2z = -4$ à l’autre : $-7z = -21$, donc $z = 3$.",
+      "$y = -4 + 2 \\times 3 = 2$.",
+      "$x = 6 - 2 - 3 = 1$.",
+      "Solution : $(1 ; 2 ; 3)$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\begin{cases} 2x + y - z = 3 \\\\ x - y + 2z = 5 \\\\ 3x + 2y + z = 10 \\end{cases}$",
+     "corrige": [
+      "On place en premier $x - y + 2z = 5$, dont le coefficient de $x$ vaut 1.",
+      "$2x + y - z - 2(x - y + 2z)$ donne $3y - 5z = -7$.",
+      "$3x + 2y + z - 3(x - y + 2z)$ donne $5y - 5z = -5$.",
+      "La différence des deux lignes obtenues : $2y = 2$, donc $y = 1$.",
+      "Puis $3 - 5z = -7$ donne $z = 2$, et $x = 5 + 1 - 4 = 2$.",
+      "Vérification dans la dernière : $3 \\times 2 + 2 \\times 1 + 2 = 10$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Cas particuliers"
+    },
+    {
+     "t": "p",
+     "texte": "Si l’élimination donne une ligne comme $0 = 5$, le système n’a aucune solution. Si elle donne $0 = 0$, une équation était inutile : il y a une infinité de solutions, que l’on écrit avec un paramètre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\begin{cases} x + y + z = 4 \\\\ x - y + z = 2 \\\\ 2x + 2z = 6 \\end{cases}$",
+     "corrige": [
+      "La somme des deux premières redonne la troisième.",
+      "La différence des deux premières donne $2y = 2$, donc $y = 1$.",
+      "Il reste $x + z = 3$. En posant $z = t$, on a $x = 3 - t$.",
+      "Les solutions sont les triplets $(3 - t ; 1 ; t)$, pour tout réel $t$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un problème à trois inconnues"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Trois articles coûtent : un cahier, un stylo et une règle, 800 F ; deux cahiers et un stylo, 1 100 F ; un cahier et trois règles, 900 F. Trouve chaque prix.",
+     "corrige": [
+      "Notons $c$, $s$, $r$ les prix : $\\begin{cases} c + s + r = 800 \\\\ 2c + s = 1\\,100 \\\\ c + 3r = 900 \\end{cases}$",
+      "$L_2 - L_1$ donne $c - r = 300$.",
+      "On soustrait cette équation de $L_3$ : $4r = 600$, donc $r = 150$.",
+      "Alors $c = 450$ et $s = 800 - 450 - 150 = 200$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Écris toujours l’opération que tu fais, comme L2 moins 2 L1. Cela évite les erreurs de signe et permet de relire."
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $\\begin{cases} x = 2 \\\\ x + y = 5 \\\\ x + y + z = 9 \\end{cases}$",
+     "corrige": [
+      "On remplace de proche en proche : $y = 3$, puis $z = 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\begin{cases} x + 2y + z = 8 \\\\ 2x + y + z = 7 \\\\ x + y + 2z = 9 \\end{cases}$",
+     "corrige": [
+      "$L_2 - 2L_1$ : $-3y - z = -9$.",
+      "$L_3 - L_1$ : $-y + z = 1$.",
+      "En additionnant ces deux équations : $-4y = -8$, donc $y = 2$.",
+      "Puis $z = 3$ et $x = 8 - 4 - 3 = 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-systemes-matrices-3",
+   "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
+   "titre": "Leçon 3 : les matrices",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un commerçant tient un tableau des ventes : une ligne par magasin, une colonne par produit. Ce tableau de nombres, sans les titres, s’appelle une matrice. On peut calculer avec des matrices et s’en servir pour résoudre des systèmes."
+    },
+    {
+     "t": "titre",
+     "texte": "Vocabulaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Une matrice de taille $m \\times n$ est un tableau de nombres avec $m$ lignes et $n$ colonnes. Si $m = n$, elle est carrée. Le coefficient $a_{ij}$ est à la ligne $i$ et à la colonne $j$."
+    },
+    {
+     "t": "titre",
+     "texte": "Additionner et multiplier par un nombre"
+    },
+    {
+     "t": "p",
+     "texte": "On additionne deux matrices de même taille case par case. On multiplie une matrice par un nombre en multipliant chaque case."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$ et $B = \\begin{pmatrix} 1 & 0 \\\\ 4 & 2 \\end{pmatrix}$, calcule $A + B$ et $3A$.",
+     "corrige": [
+      "$A + B = \\begin{pmatrix} 3 & 1 \\\\ 5 & 5 \\end{pmatrix}$",
+      "$3A = \\begin{pmatrix} 6 & 3 \\\\ 3 & 9 \\end{pmatrix}$"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le produit de deux matrices"
+    },
+    {
+     "t": "definition",
+     "texte": "Le produit $AB$ existe si le nombre de colonnes de $A$ égale le nombre de lignes de $B$. La case à la ligne $i$ et colonne $j$ de $AB$ s’obtient en multipliant terme à terme la ligne $i$ de $A$ et la colonne $j$ de $B$, puis en additionnant."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $AB$ et $BA$ avec les matrices précédentes.",
+     "corrige": [
+      "Première ligne de $AB$ : $2 \\times 1 + 1 \\times 4 = 6$ et $2 \\times 0 + 1 \\times 2 = 2$.",
+      "Deuxième ligne : $1 \\times 1 + 3 \\times 4 = 13$ et $1 \\times 0 + 3 \\times 2 = 6$.",
+      "$AB = \\begin{pmatrix} 6 & 2 \\\\ 13 & 6 \\end{pmatrix}$",
+      "$BA = \\begin{pmatrix} 2 & 1 \\\\ 10 & 10 \\end{pmatrix}$"
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En général $AB \\ne BA$. L’ordre des facteurs compte."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La ligne des quantités vendues est $Q = \\begin{pmatrix} 10 & 4 & 6 \\end{pmatrix}$ et la colonne des prix, en F, est $P = \\begin{pmatrix} 200 \\\\ 500 \\\\ 300 \\end{pmatrix}$. Que représente $QP$ ?",
+     "corrige": [
+      "$QP = 10 \\times 200 + 4 \\times 500 + 6 \\times 300 = 5\\,800$.",
+      "C’est la recette totale : 5 800 F."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un produit lu comme un bilan"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Deux magasins vendent des sacs et des bidons. Les quantités sont $V = \\begin{pmatrix} 10 & 5 \\\\ 8 & 12 \\end{pmatrix}$, une ligne par magasin. Les prix, en milliers de francs, sont $P = \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$. Calcule $VP$ et interprète.",
+     "corrige": [
+      "Magasin 1 : $10 \\times 2 + 5 \\times 3 = 35$.",
+      "Magasin 2 : $8 \\times 2 + 12 \\times 3 = 52$.",
+      "$VP = \\begin{pmatrix} 35 \\\\ 52 \\end{pmatrix}$ : les recettes sont de 35 000 F et 52 000 F."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avant de calculer un produit, écris les tailles côte à côte. Pour $V$ de taille $2 \\times 2$ et $P$ de taille $2 \\times 1$, les nombres du milieu sont égaux à 2 : le produit existe et sa taille est $2 \\times 1$."
+    },
+    {
+     "t": "methode",
+     "titre": "Calculer un produit de matrices",
+     "etapes": [
+      "Compare le nombre de colonnes de la première et le nombre de lignes de la seconde.",
+      "Écris la taille du résultat avant de calculer.",
+      "Pour chaque case, prends une ligne de la première et une colonne de la seconde.",
+      "Multiplie terme à terme, puis additionne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La matrice identité et l’inverse"
+    },
+    {
+     "t": "definition",
+     "texte": "La matrice identité d’ordre 2 est $I = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$. On a $AI = IA = A$. Une matrice carrée $A$ est inversible s’il existe $A^{-1}$ telle que $A A^{-1} = A^{-1} A = I$."
+    },
+    {
+     "t": "retenir",
+     "texte": "La matrice $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ est inversible si et seulement si $\\det A = ad - bc \\ne 0$. Alors :"
     },
     {
      "t": "formule",
-     "texte": "A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}"
+     "texte": "A^{-1} = \\dfrac{1}{ad - bc} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}"
     },
     {
      "t": "p",
-     "texte": "Un système s’écrit $AX = B$. Si $A$ est inversible, sa solution unique est $X = A^{-1}B$."
+     "texte": "Pour le voir, calcule le produit de $A$ par la matrice de droite, sans le facteur : on obtient $(ad - bc) I$. Il suffit donc de diviser par $ad - bc$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule l’inverse de $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$.",
+     "corrige": [
+      "$\\det A = 2 \\times 3 - 1 \\times 1 = 5$.",
+      "$A^{-1} = \\dfrac{1}{5} \\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$",
+      "Vérification : $A$ fois la matrice $\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$ donne $5I$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Résoudre un système avec une matrice"
+    },
+    {
+     "t": "p",
+     "texte": "Un système s’écrit $AX = C$, où $A$ est la matrice des coefficients, $X$ la colonne des inconnues et $C$ la colonne des seconds membres. Si $A$ est inversible, on multiplie à gauche par $A^{-1}$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "X = A^{-1} C"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous par la méthode matricielle $\\begin{cases} 2x + y = 7 \\\\ x + 3y = 11 \\end{cases}$",
+     "corrige": [
+      "Ici $C = \\begin{pmatrix} 7 \\\\ 11 \\end{pmatrix}$ et $A$ est la matrice précédente.",
+      "$X = \\dfrac{1}{5} \\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}\\begin{pmatrix} 7 \\\\ 11 \\end{pmatrix}$",
+      "$X = \\dfrac{1}{5} \\begin{pmatrix} 10 \\\\ 15 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$",
+      "Donc $x = 2$ et $y = 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Exercices de la leçon"
     },
     {
      "t": "exercice",
-     "enonce": "Deux cahiers et trois stylos coûtent 1 300 F. Quatre cahiers et un stylo coûtent 2 100 F. Trouve chaque prix.",
-     "corrige": "On résout $2c + 3s = 1\\,300$ et $4c + s = 2\\,100$. La seconde donne $s = 2\\,100 - 4c$. En remplaçant : $2c + 6\\,300 - 12c = 1\\,300$, donc $c = 500$ et $s = 100$. Un cahier coûte 500 F et un stylo 100 F."
+     "niveau": 1,
+     "enonce": "Calcule le produit de $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ par $\\begin{pmatrix} 5 \\\\ 6 \\end{pmatrix}$.",
+     "corrige": [
+      "Première ligne : $1 \\times 5 + 2 \\times 6 = 17$.",
+      "Seconde : $3 \\times 5 + 4 \\times 6 = 39$."
+     ]
     },
     {
      "t": "exercice",
-     "enonce": "Calcule l’inverse de $A = \\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$.",
-     "corrige": "$ad - bc = 6 - 5 = 1$, donc $A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$."
+     "niveau": 2,
+     "enonce": "La matrice $\\begin{pmatrix} 4 & 2 \\\\ 6 & 3 \\end{pmatrix}$ est-elle inversible ?",
+     "corrige": [
+      "Son déterminant est $4 \\times 3 - 2 \\times 6 = 0$.",
+      "Elle n’est pas inversible : la seconde ligne est 1,5 fois la première."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--f-systemes-matrices-4",
+   "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
+   "titre": "Exercices corrigés : systèmes et matrices",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Choisis ta méthode : substitution, combinaison, pivot ou matrices. Vérifie toujours la solution dans chacune des équations de départ."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $\\begin{cases} x + 2y = 7 \\\\ 3x - y = 7 \\end{cases}$",
+     "corrige": [
+      "La seconde donne $y = 3x - 7$.",
+      "Alors $x + 6x - 14 = 7$, donc $x = 3$ et $y = 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $2A - B$ avec $A = \\begin{pmatrix} 3 & 1 \\\\ 0 & 2 \\end{pmatrix}$ et $B = \\begin{pmatrix} 1 & 4 \\\\ 2 & 2 \\end{pmatrix}$.",
+     "corrige": [
+      "$2A = \\begin{pmatrix} 6 & 2 \\\\ 0 & 4 \\end{pmatrix}$",
+      "$2A - B = \\begin{pmatrix} 5 & -2 \\\\ -2 & 2 \\end{pmatrix}$"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule le déterminant de $\\begin{pmatrix} 5 & 3 \\\\ 2 & 4 \\end{pmatrix}$.",
+     "corrige": [
+      "$5 \\times 4 - 3 \\times 2 = 14$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous avec l’inverse : $\\begin{cases} 3x + 2y = 12 \\\\ 5x + 4y = 22 \\end{cases}$",
+     "corrige": [
+      "$\\det = 12 - 10 = 2$ et $A^{-1} = \\dfrac{1}{2}\\begin{pmatrix} 4 & -2 \\\\ -5 & 3 \\end{pmatrix}$",
+      "$X = \\dfrac{1}{2}\\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$",
+      "Donc $x = 2$ et $y = 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pour quelles valeurs de $m$ le système $\\begin{cases} mx + 2y = 1 \\\\ 8x + my = 2 \\end{cases}$ a-t-il une solution unique ? Que se passe-t-il pour les autres ?",
+     "corrige": [
+      "$\\Delta = m^2 - 16$, nul pour $m = 4$ ou $m = -4$. Sinon, solution unique.",
+      "Pour $m = 4$ : $4x + 2y = 1$ et $8x + 4y = 2$. La seconde est le double de la première : une infinité de solutions.",
+      "Pour $m = -4$ : $-4x + 2y = 1$ et $8x - 4y = 2$. Le double de la première, changé de signe, donne $8x - 4y = -2$ : aucune solution."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un atelier fabrique des tables et des chaises. Une table demande 4 h de menuiserie et 1 h de peinture. Une chaise demande 1 h de menuiserie et 0,5 h de peinture. On dispose de 100 h de menuiserie et 30 h de peinture, entièrement utilisées. Combien fabrique-t-on de chaque ?",
+     "corrige": [
+      "Avec $t$ tables et $c$ chaises : $\\begin{cases} 4t + c = 100 \\\\ t + 0{,}5c = 30 \\end{cases}$",
+      "La seconde, doublée : $2t + c = 60$.",
+      "Par différence : $2t = 40$, donc $t = 20$ et $c = 20$.",
+      "Vérification : $4 \\times 20 + 20 = 100$ h et $20 + 10 = 30$ h."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une entreprise produit trois articles A, B, C avec 3 matières. Un article A consomme 2, 1, 1 unités de chacune ; B consomme 1, 3, 2 ; C consomme 1, 1, 3. Le stock est de 100, 110 et 130 unités, entièrement consommé. Combien produit-on d’articles de chaque sorte ?",
+     "corrige": [
+      "Avec $a$, $b$, $c$ les quantités, une équation par matière : $\\begin{cases} 2a + b + c = 100 \\\\ a + 3b + c = 110 \\\\ a + 2b + 3c = 130 \\end{cases}$",
+      "$L_3 - L_2$ donne $-b + 2c = 20$, soit $b = 2c - 20$.",
+      "$L_1 - 2L_2$ donne $-5b - c = -120$, soit $5b + c = 120$.",
+      "On remplace : $5(2c - 20) + c = 120$, donc $11c = 220$ et $c = 20$.",
+      "Alors $b = 20$ et $a = 30$.",
+      "Vérification de la deuxième matière : $30 + 60 + 20 = 110$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une matrice $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$ est donnée. Calcule $A^2$ et $A^3$. Devine $A^n$ et vérifie que la formule reste vraie au rang suivant.",
+     "corrige": [
+      "$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$A^3 = \\begin{pmatrix} 1 & 3 \\\\ 0 & 1 \\end{pmatrix}$",
+      "On devine $A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}$",
+      "Si c’est vrai au rang $n$, alors $A^{n+1} = A^n A = \\begin{pmatrix} 1 & n+1 \\\\ 0 & 1 \\end{pmatrix}$. La formule est donc vraie pour tout $n \\ge 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\begin{cases} x - y + z = 2 \\\\ 2x + y - z = 1 \\\\ x + 2y - 2z = 3 \\end{cases}$",
+     "corrige": [
+      "$L_2 - 2L_1$ donne $3y - 3z = -3$, soit $y - z = -1$.",
+      "$L_3 - L_1$ donne $3y - 3z = 1$, soit $y - z = \\dfrac{1}{3}$.",
+      "Les deux résultats se contredisent : le système n’a aucune solution."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve la matrice $X$ telle que $\\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}X = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}$.",
+     "corrige": [
+      "Le déterminant vaut $2 - 1 = 1$.",
+      "L’inverse est $\\begin{pmatrix} 1 & -1 \\\\ -1 & 2 \\end{pmatrix}$.",
+      "$X = \\begin{pmatrix} 1 & -1 \\\\ -1 & 2 \\end{pmatrix}\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un père a 4 fois l’âge de son fils. Dans 10 ans, il aura 2 fois son âge. Quel est l’âge de chacun aujourd’hui ?",
+     "corrige": [
+      "Notons $p$ et $f$ les âges : $\\begin{cases} p = 4f \\\\ p + 10 = 2(f + 10) \\end{cases}$",
+      "On remplace : $4f + 10 = 2f + 20$, donc $f = 5$.",
+      "Le fils a 5 ans et le père 20 ans. Dans 10 ans, ils auront 15 et 30 ans : le père aura bien le double."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quelle méthode choisir ?"
+    },
+    {
+     "t": "p",
+     "texte": "Pour deux inconnues avec un coefficient simple, la substitution va vite. Si les coefficients sont plus grands, la combinaison est souvent plus propre. Pour trois inconnues, le pivot est la méthode la plus sûre. La méthode matricielle est très utile quand on doit résoudre plusieurs systèmes avec la même matrice A et des seconds membres différents : on calcule l’inverse une seule fois."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Avec $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$, résous $AX = C$ pour $C = \\begin{pmatrix} 5 \\\\ 5 \\end{pmatrix}$, sachant que $A^{-1} = \\dfrac{1}{5}\\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$.",
+     "corrige": [
+      "$A^{-1}C = \\dfrac{1}{5}\\begin{pmatrix} 10 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$",
+      "Donc $x = 2$ et $y = 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais résoudre un système par substitution, combinaison ou pivot.",
+      "Je sais reconnaître un système sans solution ou avec une infinité de solutions.",
+      "Je sais additionner et multiplier des matrices.",
+      "Je sais calculer le déterminant et l’inverse d’une matrice 2 sur 2.",
+      "Je sais traduire un problème en système et contrôler la solution."
+     ]
     }
    ]
   }
  ],
  "quiz": [
   {
-   "id": "TERM-TSECO-mathematiques--q-proportions",
+   "id": "TERM-TSECO-mathematiques--q-rapports-partages",
    "chapitre": "TERM-TSECO-mathematiques-m1-rapports-et-proportions-grandeurs-directement-in",
    "titre": "Quiz : proportions et partages",
    "questions": [
     {
-     "q": "Si $\\dfrac x6 = \\dfrac{10}{15}$, combien vaut $x$ ?",
+     "q": "Quelle valeur de $x$ vérifie $\\dfrac{x}{8} = \\dfrac{15}{6}$ ?",
      "choix": [
-      "$4$",
-      "$9$",
-      "$5$",
-      "$25$"
+      "12",
+      "18",
+      "40",
+      "20"
      ],
-     "bonne": 0,
-     "explication": "$15x = 60$, donc $x = 4$."
+     "bonne": 3,
+     "explication": "$6x = 120$, donc $x = 20$."
     },
     {
-     "q": "Quatre ouvriers finissent un mur en 6 jours. Au même rythme, combien de jours faut-il à 8 ouvriers ?",
+     "q": "Un prix augmente de 30 % puis baisse de 30 %. Au total, il :",
      "choix": [
-      "12 jours",
-      "6 jours",
-      "3 jours",
-      "2 jours"
+      "augmente de 9 %",
+      "ne change pas",
+      "baisse de 9 %",
+      "baisse de 30 %"
      ],
      "bonne": 2,
-     "explication": "Les grandeurs sont inversement proportionnelles : $4 \\times 6 = 24 = 8 \\times 3$."
+     "explication": "$1{,}3 \\times 0{,}7 = 0{,}91$, soit une baisse de 9 %."
     },
     {
-     "q": "On partage 60 000 F proportionnellement à 1, 2 et 3. Quelle est la plus grande part ?",
+     "q": "Après une remise de 25 %, un article coûte 6 000 F. Son prix de départ était :",
+     "choix": [
+      "4 500 F",
+      "7 500 F",
+      "24 000 F",
+      "8 000 F"
+     ],
+     "bonne": 3,
+     "explication": "$0{,}75p = 6\\,000$, donc $p = 8\\,000$ F."
+    },
+    {
+     "q": "Lequel de ces couples de grandeurs est inversement proportionnel, les autres conditions restant fixes ?",
+     "choix": [
+      "Masse achetée et prix payé",
+      "Durée et distance à vitesse constante",
+      "Côté d’un carré et périmètre",
+      "Nombre de robinets identiques et temps de remplissage"
+     ],
+     "bonne": 3,
+     "explication": "Deux fois plus de robinets remplissent en deux fois moins de temps. Les trois autres couples sont directement proportionnels."
+    },
+    {
+     "q": "9 ouvriers font un travail en 20 jours. En combien de jours 12 ouvriers le font-ils ?",
+     "choix": [
+      "23",
+      "18",
+      "15",
+      "27"
+     ],
+     "bonne": 2,
+     "explication": "Le travail vaut 180 journées, et $\\dfrac{180}{12} = 15$."
+    },
+    {
+     "q": "5 machines produisent 200 pièces en 4 heures. Combien de pièces produisent 8 machines en 5 heures ?",
+     "choix": [
+      "320",
+      "500",
+      "400",
+      "640"
+     ],
+     "bonne": 2,
+     "explication": "Une machine fait 10 pièces par heure. Donc 8 machines en 5 heures font 400 pièces."
+    },
+    {
+     "q": "On partage 60 000 F proportionnellement à 1, 2 et 3. La plus grande part vaut :",
      "choix": [
       "20 000 F",
       "30 000 F",
+      "25 000 F",
       "36 000 F"
      ],
      "bonne": 1,
-     "explication": "$k = \\dfrac{60\\,000}{6} = 10\\,000$, et la plus grande part est $3k = 30\\,000$ F."
+     "explication": "Une part vaut 10 000 F, et la plus grande en compte 3."
     },
     {
-     "q": "Partager une somme de façon inversement proportionnelle à 2 et 3, c’est la partager proportionnellement à :",
+     "q": "On partage 50 000 F inversement proportionnellement à 2 et 3. Celui qui a le nombre 2 reçoit :",
      "choix": [
-      "2 et 3",
-      "4 et 9",
-      "1 et 1",
-      "3 et 2"
-     ],
-     "bonne": 3,
-     "explication": "On partage selon $\\dfrac12$ et $\\dfrac13$. En multipliant par $6$, on obtient $3$ et $2$."
-    },
-    {
-     "q": "Deux associés ont le même capital, mais l’un l’a placé 4 mois et l’autre 8 mois. Quelle fraction du bénéfice revient au second ?",
-     "choix": [
-      "$\\dfrac12$",
-      "$\\dfrac23$",
-      "$\\dfrac34$"
+      "20 000 F",
+      "30 000 F",
+      "33 000 F",
+      "25 000 F"
      ],
      "bonne": 1,
-     "explication": "Les parts sont proportionnelles à $4$ et $8$, donc à $1$ et $2$. Le second reçoit $\\dfrac{2}{1 + 2} = \\dfrac23$."
-    }
-   ]
-  },
-  {
-   "id": "TERM-TSECO-mathematiques--q-suites",
-   "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
-   "titre": "Quiz : suites et placements",
-   "questions": [
-    {
-     "q": "Une suite arithmétique a pour premier terme $u_0 = 3$ et pour raison $4$. Combien vaut $u_{10}$ ?",
-     "choix": [
-      "$40$",
-      "$47$",
-      "$43$",
-      "$39$"
-     ],
-     "bonne": 2,
-     "explication": "$u_{10} = 3 + 10 \\times 4 = 43$."
+     "explication": "Les poids sont 3 et 2. Le premier reçoit $\\dfrac{3}{5}$ de 50 000 F, soit 30 000 F."
     },
     {
-     "q": "Une baisse de 20 % par an correspond à une suite géométrique de raison :",
+     "q": "Deux associés placent 300 000 F pendant 10 mois et 500 000 F pendant 6 mois. Le partage du bénéfice se fait :",
      "choix": [
-      "$0{,}8$",
-      "$0{,}2$",
-      "$1{,}2$",
-      "$-0{,}2$"
+      "dans le rapport 3 à 5",
+      "à parts égales",
+      "dans le rapport 5 à 3",
+      "dans le rapport 10 à 6"
+     ],
+     "bonne": 1,
+     "explication": "Les produits capital × durée valent $300\\,000 \\times 10$ et $500\\,000 \\times 6$, soit deux fois 3 000 000."
+    },
+    {
+     "q": "Si $\\dfrac{x}{2} = \\dfrac{y}{7}$ et $x + y = 45$, alors $y$ vaut :",
+     "choix": [
+      "35",
+      "31,5",
+      "10",
+      "38"
      ],
      "bonne": 0,
-     "explication": "Retirer 20 %, c’est garder 80 % : on multiplie par $0{,}8$."
-    },
-    {
-     "q": "100 000 F sont placés à intérêts simples de 4 % par an. Quel est le capital après 5 ans ?",
-     "choix": [
-      "121 665 F",
-      "120 000 F",
-      "104 000 F"
-     ],
-     "bonne": 1,
-     "explication": "Chaque année rapporte $4\\,000$ F. Après 5 ans : $100\\,000 + 20\\,000 = 120\\,000$ F."
-    },
-    {
-     "q": "Combien vaut $1 + 2 + 4 + 8 + 16$ ?",
-     "choix": [
-      "$30$",
-      "$32$",
-      "$28$",
-      "$31$"
-     ],
-     "bonne": 3,
-     "explication": "C’est $\\dfrac{1 - 2^5}{1 - 2} = 31$."
-    },
-    {
-     "q": "Une suite vérifie $u_{n+1} = u_n - 7$. Elle est :",
-     "choix": [
-      "géométrique et décroissante",
-      "arithmétique et décroissante",
-      "arithmétique et croissante"
-     ],
-     "bonne": 1,
-     "explication": "On ajoute toujours $-7$ : elle est arithmétique de raison négative, donc décroissante."
+     "explication": "$\\dfrac{45}{9} = 5$, donc $y = 7 \\times 5 = 35$."
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--q-fonctions",
-   "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
-   "titre": "Quiz : dérivées et primitives",
+   "id": "TERM-TSECO-mathematiques--q-suites-interets",
+   "chapitre": "TERM-TSECO-mathematiques-m1-suites-arithmetiques-et-geometriques",
+   "titre": "Quiz : suites et intérêts",
    "questions": [
     {
-     "q": "Quelle est la dérivée seconde de $f(x) = x^4$ ?",
+     "q": "$(u_n)$ est arithmétique, $u_0 = 2$ et $r = 5$. Que vaut $u_{10}$ ?",
      "choix": [
-      "$4x^3$",
+      "47",
+      "57",
+      "52",
+      "62"
+     ],
+     "bonne": 2,
+     "explication": "$u_{10} = 2 + 10 \\times 5 = 52$."
+    },
+    {
+     "q": "Quelle suite est géométrique ?",
+     "choix": [
+      "$u_n = 2n$",
+      "$u_n = n^2$",
+      "$u_n = 3 + 4n$",
+      "$u_n = 4 \\times 3^n$"
+     ],
+     "bonne": 3,
+     "explication": "Le quotient $\\dfrac{u_{n+1}}{u_n}$ vaut toujours 3."
+    },
+    {
+     "q": "Combien de termes y a-t-il de $u_5$ à $u_{20}$ compris ?",
+     "choix": [
+      "14",
+      "15",
+      "16",
+      "17"
+     ],
+     "bonne": 2,
+     "explication": "$20 - 5 + 1 = 16$."
+    },
+    {
+     "q": "$1 + 2 + 3 + \\dots + 50$ vaut :",
+     "choix": [
+      "1 225",
+      "1 250",
+      "2 550",
+      "1 275"
+     ],
+     "bonne": 3,
+     "explication": "$50 \\times \\dfrac{1 + 50}{2} = 1\\,275$."
+    },
+    {
+     "q": "On place 200 000 F à 5 % par an à intérêts simples pendant 4 ans. La valeur acquise est :",
+     "choix": [
+      "210 000 F",
+      "243 101 F",
+      "240 000 F",
+      "280 000 F"
+     ],
+     "bonne": 2,
+     "explication": "L’intérêt est $200\\,000 \\times 0{,}05 \\times 4 = 40\\,000$ F."
+    },
+    {
+     "q": "On place 100 000 F à 10 % à intérêts composés pendant 3 ans. La valeur acquise est :",
+     "choix": [
+      "133 100 F",
+      "121 000 F",
+      "130 000 F",
+      "146 410 F"
+     ],
+     "bonne": 0,
+     "explication": "$100\\,000 \\times 1{,}1^3 = 133\\,100$ F."
+    },
+    {
+     "q": "Un bien perd 10 % de sa valeur chaque année. La suite de ses valeurs est :",
+     "choix": [
+      "géométrique de raison 0,9",
+      "géométrique de raison 0,1",
+      "arithmétique de raison -0,1",
+      "arithmétique de raison -10"
+     ],
+     "bonne": 0,
+     "explication": "On multiplie par 0,9 chaque année."
+    },
+    {
+     "q": "$(u_n)$ est géométrique avec $u_2 = 5$ et $q = 2$. Que vaut $u_5$ ?",
+     "choix": [
+      "160",
+      "11",
+      "80",
+      "40"
+     ],
+     "bonne": 3,
+     "explication": "$u_5 = u_2 \\times q^3 = 5 \\times 8 = 40$."
+    },
+    {
+     "q": "Quelle somme placée à 4 % à intérêts composés vaudra 540 800 F dans 2 ans ?",
+     "choix": [
+      "500 741 F",
+      "500 000 F",
+      "498 000 F",
+      "520 000 F"
+     ],
+     "bonne": 1,
+     "explication": "$500\\,000 \\times 1{,}04^2 = 540\\,800$."
+    },
+    {
+     "q": "La somme $5 + 10 + 20 + 40 + 80 + 160$ vaut :",
+     "choix": [
+      "320",
+      "310",
+      "315",
+      "635"
+     ],
+     "bonne": 2,
+     "explication": "C’est $5 \\times \\dfrac{2^6 - 1}{2 - 1} = 5 \\times 63 = 315$."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--q-derivees-primitives",
+   "chapitre": "TERM-TSECO-mathematiques-m2-derivee-seconde-primitives-fonctions-polynomes-r",
+   "titre": "Quiz : dérivées, primitives et asymptotes",
+   "questions": [
+    {
+     "q": "La dérivée seconde de $x^4$ est :",
+     "choix": [
       "$12x^2$",
+      "$4x^3$",
+      "$12x$",
       "$24x$"
      ],
-     "bonne": 1,
-     "explication": "$f^{\\prime}(x) = 4x^3$ puis $f^{\\prime\\prime}(x) = 12x^2$."
-    },
-    {
-     "q": "Une primitive de $f(x) = 6x^2$ est :",
-     "choix": [
-      "$12x$",
-      "$3x^3$",
-      "$2x^3$",
-      "$6x^3$"
-     ],
-     "bonne": 2,
-     "explication": "La dérivée de $2x^3$ est $6x^2$."
-    },
-    {
-     "q": "La droite asymptote à la courbe de $f(x) = 2x - 1 + \\dfrac3x$ en $+\\infty$ a pour équation :",
-     "choix": [
-      "$y = 2x - 1$",
-      "$y = 2x + 3$",
-      "$y = 3$",
-      "$y = 2x$"
-     ],
      "bonne": 0,
-     "explication": "$f(x) - (2x - 1) = \\dfrac3x$, qui tend vers $0$."
+     "explication": "La dérivée est $4x^3$, puis $12x^2$."
     },
     {
-     "q": "Si $f^{\\prime\\prime}(x) > 0$ sur un intervalle, la courbe de $f$ y est :",
+     "q": "Si $f''(x) < 0$ sur un intervalle, alors $f$ est :",
      "choix": [
-      "toujours croissante",
-      "tournée vers le bas",
-      "tournée vers le haut"
-     ],
-     "bonne": 2,
-     "explication": "Une dérivée seconde positive signifie que $f^{\\prime}$ augmente : la courbe est convexe, tournée vers le haut. Elle peut pourtant descendre."
-    },
-    {
-     "q": "La dérivée de $f(x) = \\dfrac{1}{x - 1}$ est :",
-     "choix": [
-      "$\\dfrac{1}{(x-1)^2}$",
-      "$\\ln(x - 1)$",
-      "$-\\dfrac{1}{x^2}$",
-      "$-\\dfrac{1}{(x-1)^2}$"
+      "décroissante",
+      "convexe",
+      "nulle",
+      "concave"
      ],
      "bonne": 3,
-     "explication": "La dérivée de $\\dfrac1u$ est $-\\dfrac{u^{\\prime}}{u^2}$, avec $u = x - 1$ et $u^{\\prime} = 1$."
+     "explication": "Le signe de la dérivée seconde donne la convexité, pas le sens de variation."
+    },
+    {
+     "q": "Une primitive de $6x^2$ est :",
+     "choix": [
+      "$2x^3$",
+      "$6x^3$",
+      "$3x^3$",
+      "$12x$"
+     ],
+     "bonne": 0,
+     "explication": "On dérive $2x^3$ et on retrouve $6x^2$."
+    },
+    {
+     "q": "La primitive $F$ de $2x$ avec $F(1) = 5$ est :",
+     "choix": [
+      "$x^2 + 5$",
+      "$x^2 + 4$",
+      "$x^2 - 4$",
+      "$2x^2 + 3$"
+     ],
+     "bonne": 1,
+     "explication": "$F(x) = x^2 + k$ et $1 + k = 5$."
+    },
+    {
+     "q": "Une primitive de $\\dfrac{1}{x^2}$ sur $]0 ; +\\infty[$ est :",
+     "choix": [
+      "$-\\dfrac{1}{x}$",
+      "$\\dfrac{1}{x}$",
+      "$-\\dfrac{2}{x^3}$",
+      "$\\dfrac{1}{x^3}$"
+     ],
+     "bonne": 0,
+     "explication": "La dérivée de $-\\dfrac{1}{x}$ est $\\dfrac{1}{x^2}$."
+    },
+    {
+     "q": "L’asymptote oblique de $x + 4 - \\dfrac{3}{x}$ en $+\\infty$ est :",
+     "choix": [
+      "$y = x$",
+      "$y = x + 4$",
+      "$y = 4$",
+      "$y = -3x$"
+     ],
+     "bonne": 1,
+     "explication": "L’écart $-\\dfrac{3}{x}$ tend vers 0."
+    },
+    {
+     "q": "La fonction $\\dfrac{5x - 1}{x + 2}$ a pour asymptote horizontale :",
+     "choix": [
+      "$y = -2$",
+      "$y = -\\dfrac{1}{2}$",
+      "$y = 5$",
+      "$x = -2$"
+     ],
+     "bonne": 2,
+     "explication": "Le quotient des termes de plus haut degré vaut 5."
+    },
+    {
+     "q": "Le point d’inflexion de $x^3 - 3x^2$ a pour abscisse :",
+     "choix": [
+      "3",
+      "0",
+      "2",
+      "1"
+     ],
+     "bonne": 3,
+     "explication": "$f''(x) = 6x - 6$ change de signe en 1."
+    },
+    {
+     "q": "La limite de $-x^3 + 100x^2$ en $+\\infty$ est :",
+     "choix": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "100",
+      "0"
+     ],
+     "bonne": 1,
+     "explication": "Le terme de plus haut degré $-x^3$ l’emporte."
+    },
+    {
+     "q": "Pour $f(x) = x + \\dfrac{1}{x}$ sur $]0 ; +\\infty[$, le minimum vaut :",
+     "choix": [
+      "2",
+      "1",
+      "0",
+      "4"
+     ],
+     "bonne": 0,
+     "explication": "$f'(x) = 1 - \\dfrac{1}{x^2}$ s’annule en 1 et $f(1) = 2$."
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--q-ln-exp",
+   "id": "TERM-TSECO-mathematiques--q-logarithme-exponentielle",
    "chapitre": "TERM-TSECO-mathematiques-m2-fonctions-ln-et-exp",
    "titre": "Quiz : logarithme et exponentielle",
    "questions": [
     {
-     "q": "$\\ln 12 - \\ln 3$ est égal à :",
+     "q": "$\\ln 1$ vaut :",
      "choix": [
-      "$\\ln 9$",
-      "$\\ln 4$",
-      "$\\ln 36$",
-      "$\\dfrac{\\ln 12}{\\ln 3}$"
-     ],
-     "bonne": 1,
-     "explication": "$\\ln a - \\ln b = \\ln\\dfrac ab$, donc $\\ln\\dfrac{12}{3} = \\ln 4$."
-    },
-    {
-     "q": "La solution de $e^x = 5$ est :",
-     "choix": [
-      "$\\ln 5$",
-      "$e^5$",
-      "$\\dfrac5e$"
-     ],
-     "bonne": 0,
-     "explication": "On applique $\\ln$ aux deux membres : $x = \\ln 5$."
-    },
-    {
-     "q": "L’ensemble de définition de $f(x) = \\ln(4 - 2x)$ est :",
-     "choix": [
-      "$]2 ; +\\infty[$",
-      "$]-\\infty ; 2]$",
-      "$]-\\infty ; 2[$",
-      "$\\mathbb R$"
+      "1",
+      "$e$",
+      "0",
+      "Cela n’existe pas"
      ],
      "bonne": 2,
-     "explication": "Il faut $4 - 2x > 0$, donc $x < 2$. La valeur $2$ est exclue, car $\\ln 0$ n’existe pas."
+     "explication": "Par définition, $\\ln$ s’annule en 1."
     },
     {
-     "q": "La dérivée de $f(x) = e^{3x}$ est :",
+     "q": "$\\ln 6 - \\ln 2$ vaut :",
      "choix": [
-      "$e^{3x}$",
-      "$3x e^{3x}$",
-      "$e^3$",
-      "$3e^{3x}$"
-     ],
-     "bonne": 3,
-     "explication": "La dérivée de $e^u$ est $u^{\\prime}e^u$, avec $u^{\\prime} = 3$."
-    },
-    {
-     "q": "La limite de $\\dfrac{\\ln x}{x}$ en $+\\infty$ est :",
-     "choix": [
-      "$1$",
-      "$0$",
-      "$+\\infty$"
+      "$\\ln 4$",
+      "$\\ln 3$",
+      "$\\ln 12$",
+      "$\\dfrac{\\ln 6}{\\ln 2}$"
      ],
      "bonne": 1,
-     "explication": "Le logarithme augmente beaucoup moins vite que $x$ : le quotient tend vers $0$."
+     "explication": "$\\ln a - \\ln b = \\ln\\dfrac{a}{b}$."
+    },
+    {
+     "q": "La solution de $e^{x} = 4$ est :",
+     "choix": [
+      "$\\ln 4$",
+      "$e^4$",
+      "$\\dfrac{4}{e}$",
+      "$4$"
+     ],
+     "bonne": 0,
+     "explication": "On prend le logarithme des deux membres."
+    },
+    {
+     "q": "La dérivée de $e^{-2x}$ est :",
+     "choix": [
+      "$e^{-2x}$",
+      "$-2e^{-2x}$",
+      "$-2x e^{-2x}$",
+      "$2e^{-2x}$"
+     ],
+     "bonne": 1,
+     "explication": "On utilise $(e^u)' = u' e^u$ avec $u' = -2$."
+    },
+    {
+     "q": "La dérivée de $\\ln(5x)$ pour $x > 0$ est :",
+     "choix": [
+      "$\\dfrac{5}{x}$",
+      "$\\dfrac{1}{5x}$",
+      "$\\dfrac{1}{x}$",
+      "$5\\ln x$"
+     ],
+     "bonne": 2,
+     "explication": "$\\dfrac{u'}{u} = \\dfrac{5}{5x} = \\dfrac{1}{x}$."
+    },
+    {
+     "q": "L’équation $\\ln x = 3$ a pour solution :",
+     "choix": [
+      "$e^3$",
+      "$\\ln 3$",
+      "$3e$",
+      "$10^3$"
+     ],
+     "bonne": 0,
+     "explication": "$\\ln x = 3$ équivaut à $x = e^3$."
+    },
+    {
+     "q": "La limite de $\\dfrac{e^x}{x}$ en $+\\infty$ est :",
+     "choix": [
+      "$+\\infty$",
+      "1",
+      "$-\\infty$",
+      "0"
+     ],
+     "bonne": 0,
+     "explication": "L’exponentielle grandit plus vite que x."
+    },
+    {
+     "q": "L’ensemble des solutions de $\\ln(x) < 0$ est :",
+     "choix": [
+      "$]0 ; 1[$",
+      "$]-\\infty ; 1[$",
+      "$]1 ; +\\infty[$",
+      "$]-\\infty ; 0[$"
+     ],
+     "bonne": 0,
+     "explication": "Il faut $x > 0$ et $x < 1$."
+    },
+    {
+     "q": "Une primitive de $\\dfrac{2x}{x^2+1}$ est :",
+     "choix": [
+      "$\\ln(2x)$",
+      "$\\ln(x^2+1)$",
+      "$\\dfrac{1}{x^2+1}$",
+      "$e^{x^2+1}$"
+     ],
+     "bonne": 1,
+     "explication": "C’est la forme $\\dfrac{u'}{u}$ avec $u = x^2 + 1$."
+    },
+    {
+     "q": "Si $0{,}9^n < 0{,}5$, alors :",
+     "choix": [
+      "$n < \\dfrac{\\ln 0{,}5}{\\ln 0{,}9}$",
+      "$n < \\dfrac{\\ln 0{,}9}{\\ln 0{,}5}$",
+      "$n > \\dfrac{0{,}5}{0{,}9}$",
+      "$n > \\dfrac{\\ln 0{,}5}{\\ln 0{,}9}$"
+     ],
+     "bonne": 3,
+     "explication": "On divise par $\\ln 0{,}9$, qui est négatif : le sens change."
     }
    ]
   },
   {
-   "id": "TERM-TSECO-mathematiques--q-systemes",
+   "id": "TERM-TSECO-mathematiques--q-systemes-matrices",
    "chapitre": "TERM-TSECO-mathematiques-m2-systemes-lineaires-et-matrices",
    "titre": "Quiz : systèmes et matrices",
    "questions": [
     {
-     "q": "La solution du système $x + y = 7$ et $x - y = 3$ est :",
+     "q": "La solution de $\\begin{cases} x + y = 10 \\\\ x - y = 2 \\end{cases}$ est :",
      "choix": [
-      "$x = 4$ et $y = 3$",
-      "$x = 5$ et $y = 2$",
-      "$x = 10$ et $y = -3$"
+      "$(4 ; 6)$",
+      "$(6 ; 4)$",
+      "$(8 ; 2)$",
+      "$(5 ; 5)$"
      ],
      "bonne": 1,
-     "explication": "En additionnant les deux équations, $2x = 10$. Donc $x = 5$ et $y = 2$."
+     "explication": "En additionnant, $2x = 12$, donc $x = 6$ et $y = 4$."
     },
     {
-     "q": "On multiplie une matrice à 2 lignes et 3 colonnes par une matrice à 3 lignes et 4 colonnes. Le résultat a :",
+     "q": "Le déterminant de $\\begin{pmatrix} 3 & 2 \\\\ 4 & 5 \\end{pmatrix}$ vaut :",
      "choix": [
-      "3 lignes et 3 colonnes",
-      "4 lignes et 2 colonnes",
-      "2 lignes et 4 colonnes",
-      "2 lignes et 3 colonnes"
-     ],
-     "bonne": 2,
-     "explication": "On garde le nombre de lignes de la première et le nombre de colonnes de la seconde."
-    },
-    {
-     "q": "La matrice $\\begin{pmatrix} 2 & 4 \\\\ 1 & 2 \\end{pmatrix}$ est :",
-     "choix": [
-      "non inversible",
-      "égale à son inverse",
-      "inversible"
-     ],
-     "bonne": 0,
-     "explication": "$ad - bc = 2 \\times 2 - 4 \\times 1 = 0$ : elle n’a pas d’inverse."
-    },
-    {
-     "q": "Que vaut $\\begin{pmatrix} 1 & 2 \\\\ 0 & 3 \\end{pmatrix}\\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix}$ ?",
-     "choix": [
-      "$\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 6 \\\\ 7 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 5 \\\\ 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 6 \\\\ 3 \\end{pmatrix}$"
+      "23",
+      "8",
+      "15",
+      "7"
      ],
      "bonne": 3,
-     "explication": "Première ligne : $1 \\times 4 + 2 \\times 1 = 6$. Deuxième ligne : $0 \\times 4 + 3 \\times 1 = 3$."
+     "explication": "$3 \\times 5 - 2 \\times 4 = 7$."
+    },
+    {
+     "q": "Le système $\\begin{cases} x + y = 1 \\\\ 2x + 2y = 3 \\end{cases}$ a :",
+     "choix": [
+      "une solution",
+      "deux solutions",
+      "une infinité de solutions",
+      "aucune solution"
+     ],
+     "bonne": 3,
+     "explication": "Le double de la première donne 2 et non 3."
+    },
+    {
+     "q": "Le système $\\begin{cases} x - y = 1 \\\\ 3x - 3y = 3 \\end{cases}$ a :",
+     "choix": [
+      "une infinité de solutions",
+      "une seule solution",
+      "deux solutions",
+      "aucune solution"
+     ],
+     "bonne": 0,
+     "explication": "La seconde équation est 3 fois la première."
+    },
+    {
+     "q": "Si $A$ est de taille $2 \\times 3$ et $B$ de taille $3 \\times 1$, la taille de $AB$ est :",
+     "choix": [
+      "$2 \\times 1$",
+      "$3 \\times 3$",
+      "$2 \\times 3$",
+      "$1 \\times 2$"
+     ],
+     "bonne": 0,
+     "explication": "On garde les lignes de A et les colonnes de B."
+    },
+    {
+     "q": "La case en haut à gauche de $\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}\\begin{pmatrix} 3 & 0 \\\\ 4 & 1 \\end{pmatrix}$ vaut :",
+     "choix": [
+      "3",
+      "4",
+      "11",
+      "7"
+     ],
+     "bonne": 2,
+     "explication": "$1 \\times 3 + 2 \\times 4 = 11$."
+    },
+    {
+     "q": "Quelle matrice n’est pas inversible ?",
+     "choix": [
+      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 4 \\\\ 1 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$"
+     ],
+     "bonne": 2,
+     "explication": "Son déterminant vaut $2 \\times 2 - 4 \\times 1 = 0$."
+    },
+    {
+     "q": "Pour résoudre $AX = C$ avec $A$ inversible :",
+     "choix": [
+      "$X = C A^{-1}$",
+      "$X = A C$",
+      "$X = A^{-1} C$",
+      "$X = C - A$"
+     ],
+     "bonne": 2,
+     "explication": "On multiplie à gauche par l’inverse de A."
+    },
+    {
+     "q": "Si $\\begin{cases} x + y + z = 6 \\\\ y + z = 5 \\\\ z = 3 \\end{cases}$, alors $x$ vaut :",
+     "choix": [
+      "6",
+      "2",
+      "3",
+      "1"
+     ],
+     "bonne": 3,
+     "explication": "$y + z = 5$, donc $x = 6 - 5 = 1$."
+    },
+    {
+     "q": "Trois kilos de riz et un kilo de sucre coûtent 2 100 F, et le kilo de riz coûte 500 F. Le kilo de sucre coûte :",
+     "choix": [
+      "500 F",
+      "800 F",
+      "700 F",
+      "600 F"
+     ],
+     "bonne": 3,
+     "explication": "$2\\,100 - 3 \\times 500 = 600$ F."
     }
    ]
   }

@@ -25,6 +25,8 @@ export interface Ressource {
   /** Contenu écrit pour essayer l'application : ni relu, ni publié. */
   demo?: boolean
   duree?: string
+  /** Cours rédigé : le titre sous lequel ranger ses leçons. */
+  groupe?: string
   /** Langue du document, si ce n'est pas le français. */
   langue?: string
   /** Corrigé publié à part, par le même site ou un autre. */

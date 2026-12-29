@@ -1,0 +1,2554 @@
+{
+ "matiere": "10E-COM-svt",
+ "fiches": [
+  {
+   "id": "10E-COM-svt--f-ecosystemes-chaines-1",
+   "groupe": "Les écosystèmes et les chaînes alimentaires",
+   "titre": "Leçon 1 : l’écosystème",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Imagine une mare près d’un village à la fin de l’hivernage. Des herbes poussent au bord, des grenouilles chantent, des insectes volent, des petits poissons nagent, des oiseaux viennent pêcher. Tous ces êtres vivent au même endroit et dépendent les uns des autres. Cette leçon apprend à décrire un tel ensemble."
+    },
+    {
+     "t": "definition",
+     "texte": "Un écosystème est formé d’un milieu de vie et de tous les êtres vivants qui l’occupent, avec les relations qui les unissent."
+    },
+    {
+     "t": "definition",
+     "texte": "Le biotope est le milieu : sol, eau, air, lumière, température. La biocénose est l’ensemble des êtres vivants."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{Écosystème} = \\text{biotope} + \\text{biocénose}"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Biotope ou biocénose"
+     ],
+     "lignes": [
+      [
+       "Température de l’eau",
+       "Biotope"
+      ],
+      [
+       "Grenouilles",
+       "Biocénose"
+      ],
+      [
+       "Vase du fond",
+       "Biotope"
+      ],
+      [
+       "Algues",
+       "Biocénose"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Population, habitat, niche"
+    },
+    {
+     "t": "definition",
+     "texte": "Une population est l’ensemble des individus d’une même espèce qui vivent au même endroit et peuvent se reproduire entre eux. Une espèce regroupe des individus qui peuvent se reproduire et donner des descendants fertiles."
+    },
+    {
+     "t": "p",
+     "texte": "L’habitat d’une espèce est l’endroit où elle vit. Sa niche écologique est sa façon de vivre : ce qu’elle mange, quand elle est active, où elle se reproduit. Deux espèces peuvent partager un habitat en ayant des niches différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "Les facteurs du milieu"
+    },
+    {
+     "t": "definition",
+     "texte": "Les facteurs abiotiques sont les conditions non vivantes : eau, lumière, température, vent, sol. Les facteurs biotiques sont dus aux êtres vivants : se nourrir, se protéger, rivaliser."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, les pluies diminuent du sud vers le nord. Le paysage change avec elles : savanes boisées au sud, steppes du Sahel plus au nord, puis désert. L’eau est un facteur majeur qui détermine quelles plantes peuvent vivre, donc quels animaux."
+    },
+    {
+     "t": "p",
+     "texte": "Le delta intérieur du Niger, dans le centre du pays, est une vaste plaine inondée une partie de l’année. La crue y transforme le paysage. Le bourgou, une herbe aquatique, y pousse dans l’eau et sert de fourrage au bétail quand les eaux se retirent. Des pêcheurs y travaillent aussi."
+    },
+    {
+     "t": "methode",
+     "titre": "Décrire un écosystème",
+     "etapes": [
+      "Nomme le milieu et ses limites : une mare, un champ, une forêt.",
+      "Cite les facteurs du biotope.",
+      "Liste les êtres vivants, en les classant si possible.",
+      "Indique quelques relations entre eux et avec le milieu."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Décris rapidement un champ de mil comme un écosystème.",
+     "corrige": [
+      "Milieu : le champ. Biotope : le sol, la pluie, le soleil, la température, le vent.",
+      "Biocénose : le mil, les herbes, les insectes, les oiseaux, les rongeurs, les vers, les champignons et les bactéries du sol.",
+      "Relations : des criquets mangent le mil, des oiseaux mangent des criquets, des décomposeurs transforment les tiges mortes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Des relations variées"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Relation",
+      "Qui gagne, qui perd",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Prédation",
+       "Le prédateur gagne, la proie meurt",
+       "Héron et poisson"
+      ],
+      [
+       "Compétition",
+       "Les deux sont gênés",
+       "Herbes et mil pour l’eau"
+      ],
+      [
+       "Mutualisme",
+       "Les deux gagnent",
+       "Abeille et fleur"
+      ],
+      [
+       "Parasitisme",
+       "Le parasite gagne, l’hôte souffre",
+       "Tique et bœuf"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Le striga est une plante qui se fixe sur les racines du mil et du sorgho et leur prend de la nourriture. De quelle relation s’agit-il ?",
+     "corrige": [
+      "Le striga tire un profit du mil.",
+      "Le mil est affaibli.",
+      "C’est du parasitisme. Le striga est une plante parasite redoutée des cultivateurs."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas la population et la biocénose. La population concerne une seule espèce. La biocénose rassemble toutes les espèces du milieu."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un écosystème réunit un biotope et une biocénose. Les êtres vivants y sont liés entre eux et avec le milieu."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment on étudie un écosystème"
+    },
+    {
+     "t": "p",
+     "texte": "On ne peut pas compter tous les êtres vivants d’un grand champ. On étudie des échantillons. Pour les plantes, on pose au hasard des carrés de même taille, puis on compte les pieds de chaque espèce dans chaque carré. On calcule une moyenne et on l’étend à la surface totale. Pour les petits animaux, on retourne les feuilles mortes, on fauche les herbes avec un filet ou on enterre un récipient qui les retient quelques heures, puis on les relâche."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans un champ de 500 m², on pose 5 carrés de 1 m². On y compte 4, 6, 3, 7 et 5 pieds d’une herbe. Estime le nombre de pieds dans le champ.",
+     "corrige": [
+      "Total dans les carrés : $4 + 6 + 3 + 7 + 5 = 25$ pieds pour 5 m².",
+      "Moyenne : $25 \\div 5 = 5$ pieds par m².",
+      "Estimation : $5 \\times 500 = 2\\,500$ pieds. C’est une estimation, plus sûre si les carrés sont nombreux et placés au hasard."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Vivre malgré la saison sèche"
+    },
+    {
+     "t": "p",
+     "texte": "Dans les milieux à longue saison sèche, les êtres vivants ont des caractères qui les aident. Des arbres perdent leurs feuilles et transpirent moins. D’autres ont des racines très profondes. Des herbes meurent mais leurs graines attendent la pluie. Des animaux s’enfouissent, sortent la nuit ou se déplacent vers des zones plus humides. Une espèce ne choisit pas ces caractères : ils sont transmis d’une génération à l’autre."
+    },
+    {
+     "t": "titre",
+     "texte": "Les associations du sol"
+    },
+    {
+     "t": "p",
+     "texte": "Sous nos pieds vit aussi un écosystème. Une poignée de terre contient des êtres très petits, des filaments de champignons, des bactéries, des vers et des insectes. Ils trouvent leur nourriture dans les racines mortes et les débris. L’obscurité et l’humidité font partie de leur biotope. Quand le sol sèche, beaucoup ralentissent leur activité et reprennent avec les premières pluies."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux échantillons de litière, des feuilles mortes, sont placés dans deux bocaux humides. Le bocal A n’est pas chauffé ; il est humidifié et fermé comme l’autre. Le bocal B a été chauffé pour tuer les êtres vivants, puis humidifié avec de l’eau bouillie et fermé. Après deux mois, les feuilles de A sont très abîmées et celles de B presque intactes. Que conclure ?",
+     "corrige": [
+      "Les deux bocaux diffèrent par la présence d’êtres vivants.",
+      "La dégradation a lieu dans A, pas dans B.",
+      "Ce sont les êtres vivants, les décomposeurs, qui dégradent les feuilles. B sert de comparaison."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe en facteurs abiotiques et biotiques : la pluie, un criquet, le vent, la température, un champignon.",
+     "corrige": [
+      "Abiotiques : la pluie, le vent, la température.",
+      "Biotiques : le criquet, le champignon."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi deux espèces d’oiseaux peuvent-elles vivre dans le même arbre sans trop se gêner ?",
+     "corrige": [
+      "Elles peuvent avoir des niches différentes.",
+      "Par exemple, l’une mange des graines et l’autre des insectes : la compétition est faible."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-ecosystemes-chaines-2",
+   "groupe": "Les écosystèmes et les chaînes alimentaires",
+   "titre": "Leçon 2 : chaînes et réseaux alimentaires",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans la mare, l’algue nourrit un petit poisson, qui nourrit un héron. On peut écrire cette suite avec des flèches. Elle s’appelle une chaîne alimentaire. Cette leçon apprend à l’écrire, à la lire et à la relier à d’autres."
+    },
+    {
+     "t": "definition",
+     "texte": "Une chaîne alimentaire est une suite d’êtres vivants où chacun est mangé par le suivant. La flèche signifie « est mangé par ». Elle indique le sens de passage de la matière."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{algue} \\rightarrow \\text{petit poisson} \\rightarrow \\text{héron}"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Niveau",
+      "Rôle",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Producteur",
+       "Fabrique sa matière organique",
+       "Algue, mil"
+      ],
+      [
+       "Consommateur 1er ordre",
+       "Mange un producteur",
+       "Criquet, chèvre"
+      ],
+      [
+       "Consommateur 2e ordre",
+       "Mange un consommateur 1er ordre",
+       "Lézard"
+      ],
+      [
+       "Consommateur 3e ordre",
+       "Mange un consommateur 2e ordre",
+       "Serpent"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un producteur est un être vivant, en général une plante verte, qui fabrique sa matière organique à partir de matière minérale grâce à la lumière."
+    },
+    {
+     "t": "p",
+     "texte": "Un herbivore mange des végétaux. Un carnivore mange des animaux. Un omnivore mange les deux, comme l’être humain ou la poule. Un même animal peut donc occuper plusieurs niveaux selon le repas."
+    },
+    {
+     "t": "titre",
+     "texte": "Les décomposeurs"
+    },
+    {
+     "t": "definition",
+     "texte": "Les décomposeurs sont surtout des champignons et des bactéries. Ils transforment les cadavres, les feuilles mortes et les excréments en matière minérale que les plantes peuvent réutiliser."
+    },
+    {
+     "t": "p",
+     "texte": "Les vers de terre, les termites et les cloportes broient les débris et les mélangent au sol. Ils préparent le travail des bactéries et des champignons. Sans décomposeurs, les déchets s’entasseraient et le sol s’appauvrirait. Leur travail est plus rapide quand le milieu est chaud et humide, et il ralentit quand tout est sec."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{feuilles mortes} \\rightarrow \\text{décomposeurs} \\rightarrow \\text{sels minéraux}"
+    },
+    {
+     "t": "titre",
+     "texte": "Du simple au réseau"
+    },
+    {
+     "t": "definition",
+     "texte": "Un réseau alimentaire est l’ensemble des chaînes alimentaires d’un écosystème, reliées entre elles par des espèces communes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mangé",
+      "Mangeur"
+     ],
+     "lignes": [
+      [
+       "Herbe",
+       "Criquet, chèvre"
+      ],
+      [
+       "Graines de mil",
+       "Rat, oiseau granivore"
+      ],
+      [
+       "Criquet",
+       "Lézard, poule"
+      ],
+      [
+       "Rat",
+       "Serpent, chouette"
+      ],
+      [
+       "Lézard",
+       "Serpent"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "À partir du tableau précédent, écris deux chaînes à trois niveaux au moins.",
+     "corrige": [
+      "Herbe, puis criquet, puis lézard, puis serpent : quatre niveaux.",
+      "Graines de mil, puis rat, puis chouette : trois niveaux."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Construire un réseau alimentaire",
+     "etapes": [
+      "Place les producteurs en bas de la feuille.",
+      "Place au-dessus les consommateurs du 1er ordre, puis les suivants.",
+      "Trace une flèche du mangé vers le mangeur.",
+      "Vérifie qu’aucune flèche ne part d’un animal vers une plante."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La flèche va de la proie vers le mangeur. Écrire « héron, puis poisson » en lisant « mange » est l’erreur classique."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qui arrive quand une espèce disparaît"
+    },
+    {
+     "t": "p",
+     "texte": "Dans un réseau, chaque espèce a des liens. Si une espèce diminue, ses proies risquent d’augmenter et ses prédateurs de manquer de nourriture. Les effets exacts dépendent des autres sources de nourriture disponibles."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans un village, on tue beaucoup de serpents. Que peut-il arriver aux rats et aux récoltes ?",
+     "corrige": [
+      "Les serpents mangent des rats.",
+      "Avec moins de serpents, les rats peuvent se multiplier.",
+      "Les rats mangent des graines : les pertes dans les champs et les greniers peuvent augmenter."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Dans une chaîne, la flèche indique le passage de la matière, du mangé vers le mangeur. Les chaînes reliées forment un réseau."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment savoir qui mange qui"
+    },
+    {
+     "t": "p",
+     "texte": "Pour construire une chaîne, il faut des preuves. On observe directement les animaux en train de se nourrir. On examine le contenu de l’estomac d’un poisson pêché pour la cuisine. On étudie les crottes, où restent des poils, des os ou des carapaces d’insectes. Les chouettes rejettent par le bec des pelotes qui contiennent les os de leurs proies."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Des pelotes d’une chouette contiennent 18 crânes de rongeurs, 4 de petits oiseaux et 3 de lézards. Calcule le total de proies et la part des rongeurs.",
+     "corrige": [
+      "Total : $18 + 4 + 3 = 25$ proies.",
+      "Part des rongeurs : $18 \\div 25 = 0{,}72$, soit 72 %.",
+      "La chouette se nourrit surtout de rongeurs : elle limite leur nombre près des greniers."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un équilibre qui bouge"
+    },
+    {
+     "t": "p",
+     "texte": "Les effectifs des proies et des prédateurs changent au cours du temps. Quand les proies sont abondantes, les prédateurs se nourrissent bien et ont davantage de petits. Plus nombreux, ils mangent plus de proies, qui diminuent. Les prédateurs manquent alors de nourriture et diminuent à leur tour. Les proies peuvent remonter. Ces variations sont aussi influencées par la pluie, les maladies et l’être humain."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un réseau pour prévoir"
+    },
+    {
+     "t": "methode",
+     "titre": "Prévoir l’effet d’un changement",
+     "etapes": [
+      "Repère l’espèce qui diminue ou augmente.",
+      "Cherche ce qu’elle mange : ses proies risquent de varier en sens contraire.",
+      "Cherche qui la mange : ses prédateurs risquent de varier dans le même sens.",
+      "Vérifie si ces prédateurs ont une autre nourriture avant de conclure, et écris « peut » plutôt que « va »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans la chaîne herbe, chèvre, hyène, donne le niveau de chacun.",
+     "corrige": [
+      "Herbe : producteur.",
+      "Chèvre : consommateur du 1er ordre.",
+      "Hyène : consommateur du 2e ordre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un poulet mange des graines et des criquets qui mangent de l’herbe. À quels niveaux le poulet se situe-t-il ?",
+     "corrige": [
+      "En mangeant des graines, il est consommateur du 1er ordre.",
+      "En mangeant des criquets, il est consommateur du 2e ordre.",
+      "C’est un omnivore."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-ecosystemes-chaines-3",
+   "groupe": "Les écosystèmes et les chaînes alimentaires",
+   "titre": "Leçon 3 : matière et énergie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un bœuf mange beaucoup d’herbe chaque jour, mais il ne grossit pas d’autant. Où va le reste ? Il respire, se déplace et rejette des déchets. La matière et l’énergie se perdent en partie à chaque niveau. Cette leçon le montre avec des pyramides."
+    },
+    {
+     "t": "definition",
+     "texte": "La biomasse est la masse de matière vivante à un niveau donné, sur une surface ou un volume donné."
+    },
+    {
+     "t": "p",
+     "texte": "La matière passe d’un niveau à l’autre quand on mange. L’énergie vient d’abord du Soleil : les producteurs en captent une petite partie par la photosynthèse. À chaque niveau, une grande partie de l’énergie est utilisée pour vivre et perdue sous forme de chaleur."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Niveau",
+      "Biomasse fictive"
+     ],
+     "lignes": [
+      [
+       "Herbes",
+       "1 000 kg"
+      ],
+      [
+       "Criquets",
+       "100 kg"
+      ],
+      [
+       "Lézards",
+       "10 kg"
+      ],
+      [
+       "Serpents",
+       "1 kg"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives. Ici, chaque niveau a une masse dix fois plus faible que le précédent. Cette proportion d’environ un dixième est un ordre de grandeur souvent utilisé pour comprendre, pas une règle exacte : les valeurs réelles varient beaucoup."
+    },
+    {
+     "t": "definition",
+     "texte": "Une pyramide des biomasses représente chaque niveau par un étage dont la largeur est proportionnelle à sa biomasse, les producteurs en bas."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Si 5 000 kg de végétaux nourrissent des herbivores avec une transmission d’un dixième, quelle biomasse d’herbivores obtient-on ? Et de carnivores ensuite ?",
+     "corrige": [
+      "Herbivores : $5\\,000 \\div 10 = 500$ kg.",
+      "Carnivores : $500 \\div 10 = 50$ kg."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette perte explique pourquoi les chaînes sont courtes, en général de trois à cinq niveaux, et pourquoi les grands prédateurs sont rares."
+    },
+    {
+     "t": "titre",
+     "texte": "Le cycle de la matière"
+    },
+    {
+     "t": "p",
+     "texte": "La matière ne disparaît pas. Les producteurs prennent du dioxyde de carbone, de l’eau et des sels minéraux. Les consommateurs mangent. Les décomposeurs rendent au milieu la matière minérale, que les producteurs reprennent. La matière tourne en cycle. L’énergie, elle, ne revient pas : le Soleil doit en fournir sans cesse."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Matière",
+      "Énergie"
+     ],
+     "lignes": [
+      [
+       "Vient de",
+       "Air, eau, sol",
+       "Soleil"
+      ],
+      [
+       "Devient",
+       "Recyclée",
+       "Perdue en chaleur"
+      ],
+      [
+       "Trajet",
+       "En cycle",
+       "Dans un seul sens"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’être humain et les écosystèmes"
+    },
+    {
+     "t": "p",
+     "texte": "L’être humain modifie les écosystèmes : défrichement, feux de brousse, coupe de bois, pâturage trop intense, pêche excessive, pesticides. Il peut aussi les protéger : mises en défens, c’est-à-dire zones laissées au repos, reboisement, filets de mailles assez larges pour épargner les jeunes poissons."
+    },
+    {
+     "t": "p",
+     "texte": "Certains produits toxiques qui ne se dégradent pas s’accumulent de proie en prédateur. On parle de bioaccumulation : la concentration augmente en montant la chaîne."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un produit a une concentration de 2 unités dans les algues, 20 dans les poissons, 200 chez les oiseaux pêcheurs. Par combien est-il multiplié à chaque niveau, et au total ?",
+     "corrige": [
+      "Algues vers poissons : $20 \\div 2 = 10$.",
+      "Poissons vers oiseaux : $200 \\div 20 = 10$.",
+      "Au total : $200 \\div 2 = 100$ fois plus concentré."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "La matière est recyclée par les décomposeurs. L’énergie se perd à chaque niveau et doit être renouvelée par le Soleil."
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer la perte à un niveau"
+    },
+    {
+     "t": "p",
+     "texte": "Ce qu’un animal mange se répartit en trois parts. Une part n’est pas digérée et sort dans les excréments. Une part sert à la respiration, pour bouger et vivre. La dernière part construit son corps : seule celle-ci sera disponible pour celui qui le mangera."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une chèvre consomme une nourriture contenant 100 unités d’énergie. Elle en perd 40 dans les excréments et 50 par la respiration. Combien reste-t-il pour sa croissance, et quelle part cela représente-t-il ?",
+     "corrige": [
+      "Reste : $100 - 40 - 50 = 10$ unités.",
+      "Part : $10 \\div 100 = 0{,}10$, soit 10 %.",
+      "Seules ces 10 unités se retrouvent dans son corps."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Action humaine",
+      "Effet possible",
+      "Geste protecteur"
+     ],
+     "lignes": [
+      [
+       "Coupe de bois excessive",
+       "Sol nu, abris perdus",
+       "Reboiser, foyers économes"
+      ],
+      [
+       "Surpâturage",
+       "Herbes épuisées",
+       "Faire tourner les troupeaux"
+      ],
+      [
+       "Pesticides mal dosés",
+       "Abeilles tuées",
+       "Respecter les doses"
+      ],
+      [
+       "Déchets plastiques",
+       "Animaux qui les avalent",
+       "Ramasser, réutiliser"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Protéger un écosystème n’oblige pas à ne plus l’utiliser. Il s’agit de prélever moins que ce qu’il peut renouveler. Si l’on coupe plus de bois qu’il n’en repousse, la forêt recule d’année en année."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un bois produit 30 arbres nouveaux par an et le village en coupe 50. Il contient 400 arbres. Combien en restera-t-il après 5 ans si rien ne change ?",
+     "corrige": [
+      "Perte nette par an : $50 - 30 = 20$ arbres.",
+      "En 5 ans : $5 \\times 20 = 100$ arbres perdus.",
+      "Il restera $400 - 100 = 300$ arbres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi les grands carnivores sont-ils moins nombreux que les herbivores ?",
+     "corrige": [
+      "À chaque niveau, une grande part de l’énergie est perdue.",
+      "Il reste peu d’énergie en haut de la chaîne pour nourrir beaucoup d’animaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique le rôle des décomposeurs dans le cycle de la matière.",
+     "corrige": [
+      "Ils transforment la matière organique morte en matière minérale.",
+      "Les producteurs réutilisent cette matière minérale : le cycle est bouclé."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-ecosystemes-chaines-4",
+   "groupe": "Les écosystèmes et les chaînes alimentaires",
+   "titre": "Exercices corrigés : les écosystèmes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Traite chaque exercice sur ton cahier avant de lire la correction. Les valeurs chiffrées sont des données fictives."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis biotope et biocénose, puis donne un exemple de chaque pour une forêt.",
+     "corrige": [
+      "Biotope : le milieu non vivant, par exemple le sol ou la température.",
+      "Biocénose : les êtres vivants, par exemple les arbres et les oiseaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris une chaîne alimentaire à quatre êtres vivants d’un champ et nomme le producteur.",
+     "corrige": [
+      "Exemple : mil, criquet, lézard, serpent.",
+      "Le mil est le producteur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Indique la nature de la relation : deux chèvres broutent la même touffe ; un ver vit dans l’intestin d’un enfant ; une abeille butine une fleur.",
+     "corrige": [
+      "Compétition ; parasitisme ; mutualisme."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans un réseau, les grenouilles mangent des insectes et sont mangées par des hérons. Que se passe-t-il, probablement, si les grenouilles disparaissent ?",
+     "corrige": [
+      "Les insectes ont moins de prédateurs : ils peuvent augmenter.",
+      "Les hérons perdent une nourriture : ils doivent en trouver une autre ou diminuer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève écrit : lion, puis antilope, puis herbe. Corrige et explique.",
+     "corrige": [
+      "La flèche doit aller du mangé vers le mangeur.",
+      "La chaîne correcte est herbe, antilope, lion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dit-on que les vers de terre et les termites aident les cultures, et pourquoi les termites peuvent aussi nuire ?",
+     "corrige": [
+      "Ils fragmentent les débris et creusent des galeries : l’air et l’eau pénètrent mieux et la matière est recyclée.",
+      "Certaines espèces de termites attaquent aussi des plants, des récoltes ou du bois."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document. Dans une mare, on relève chaque année le nombre de poissons après l’arrivée d’un nouveau pêcheur utilisant des filets à petites mailles : 800, 600, 420, 250. a) Décris. b) Propose une explication. c) Propose une mesure.",
+     "corrige": [
+      "a) Le nombre baisse à chaque relevé, de 800 à 250.",
+      "b) Les petites mailles retiennent aussi les jeunes, qui n’ont pas encore pu se reproduire : la population se renouvelle mal.",
+      "c) Imposer des mailles plus larges ou une période sans pêche, puis continuer les relevés. D’autres causes, comme une faible crue, sont à vérifier."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Calcul et raisonnement. Sur une zone, les plantes pèsent 20 000 kg, les herbivores 2 000 kg et les carnivores 200 kg. a) Calcule le rapport entre deux niveaux successifs. b) Quelle masse de carnivores si les plantes sont réduites de moitié et les rapports conservés ?",
+     "corrige": [
+      "a) $20\\,000 \\div 2\\,000 = 10$ et $2\\,000 \\div 200 = 10$.",
+      "b) Plantes : $10\\,000$ kg. Herbivores : $1\\,000$ kg. Carnivores : $100$ kg.",
+      "Détruire la végétation touche donc tous les niveaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Synthèse. Explique en un paragraphe organisé pourquoi les feux de brousse répétés peuvent appauvrir un écosystème.",
+     "corrige": [
+      "Les feux détruisent la végétation, donc les producteurs, et la nourriture des herbivores.",
+      "Ils tuent de petits animaux et brûlent la litière, ce qui prive les décomposeurs et le sol de matière organique.",
+      "Le sol nu est emporté par le vent et la pluie. Les plantes repoussent moins bien et le réseau alimentaire se simplifie.",
+      "Limiter les feux et protéger les jeunes arbres aide l’écosystème à se reconstituer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Dans 4 carrés de 1 m², on compte 2, 5, 4 et 5 pieds d’une plante. Estime le nombre de pieds dans un terrain de 300 m².",
+     "corrige": [
+      "Total : $2 + 5 + 4 + 5 = 16$ pieds sur 4 m².",
+      "Moyenne : $16 \\div 4 = 4$ pieds par m².",
+      "Estimation : $4 \\times 300 = 1\\,200$ pieds."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On traite un champ avec un insecticide qui tue presque tous les insectes. Cite deux effets non voulus possibles et dis pourquoi.",
+     "corrige": [
+      "Les insectes pollinisateurs meurent aussi : certaines cultures peuvent donner moins de fruits.",
+      "Les oiseaux et les lézards qui mangent des insectes manquent de nourriture.",
+      "Il faut utiliser ces produits seulement si nécessaire, avec les conseils d’un agent agricole."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Raisonnement. Sur une île d’une rivière, les chèvres introduites par des habitants mangent les jeunes arbres. Les vieux arbres sont encore là. Explique ce qui menace la forêt et propose une solution.",
+     "corrige": [
+      "Les jeunes arbres sont les remplaçants des vieux.",
+      "S’ils sont mangés, aucun nouvel arbre ne grandit : quand les vieux mourront, la forêt disparaîtra, et avec elle l’habitat de nombreuses espèces.",
+      "Protéger les jeunes pousses par des clôtures ou limiter le pâturage pendant quelques années, puis vérifier la repousse avec des relevés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer biotope, biocénose et population.",
+      "Je sais nommer les relations entre êtres vivants.",
+      "Je sais écrire une chaîne avec les flèches dans le bon sens.",
+      "Je sais construire un réseau et prévoir les effets d’une disparition.",
+      "Je sais expliquer le rôle des décomposeurs.",
+      "Je sais lire une pyramide de biomasse."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-nutrition-plantes-1",
+   "groupe": "La nutrition des plantes et la photosynthèse",
+   "titre": "Leçon 1 : l’eau et les sels minéraux",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au début de l’hivernage, tu sèmes quelques graines de mil. Quelques semaines plus tard, les tiges te dépassent presque. Pourtant, le sol du champ n’a pas disparu. D’où vient toute cette matière ? La plante ne mange pas comme un animal. Elle fabrique sa matière à partir de substances simples. Cette leçon étudie ce qu’elle prélève dans le sol et comment elle le transporte."
+    },
+    {
+     "t": "definition",
+     "texte": "La matière minérale est la matière simple qu’on trouve aussi en dehors des êtres vivants : l’eau, les sels minéraux, le dioxyde de carbone. La matière organique est la matière fabriquée par les êtres vivants : amidon, sucres, protéines, huiles, bois."
+    },
+    {
+     "t": "definition",
+     "texte": "Un végétal chlorophyllien, ou plante verte, est autotrophe : il fabrique sa matière organique à partir de matière minérale, grâce à la lumière. Un animal est hétérotrophe : il doit manger de la matière organique."
+    },
+    {
+     "t": "titre",
+     "texte": "Les trois besoins pris dans le sol et dans l’air"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Besoin",
+      "Où la plante le prend"
+     ],
+     "lignes": [
+      [
+       "Eau",
+       "Dans le sol, par les racines"
+      ],
+      [
+       "Sels minéraux",
+       "Dans le sol, dissous dans l’eau"
+      ],
+      [
+       "Dioxyde de carbone",
+       "Dans l’air, par les feuilles"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Les sels minéraux sont des substances minérales dissoutes dans l’eau du sol. Ils contiennent par exemple de l’azote, du phosphore et du potassium."
+    },
+    {
+     "t": "titre",
+     "texte": "Les racines et les poils absorbants"
+    },
+    {
+     "t": "p",
+     "texte": "Arrache délicatement une jeune plante qui a germé sur un coton humide. Près de la pointe de la racine, tu vois un fin duvet. Ce sont les poils absorbants. Chaque poil est une cellule de la surface de la racine, très allongée."
+    },
+    {
+     "t": "definition",
+     "texte": "Un poil absorbant est une cellule très allongée de la racine qui fait entrer l’eau et les sels minéraux dans la plante."
+    },
+    {
+     "t": "p",
+     "texte": "Les poils sont très nombreux. Ensemble, ils offrent à la racine une très grande surface de contact avec le sol. Plus la surface est grande, plus la plante peut absorber."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux jeunes plants sont placés dans des tubes. Dans le tube A, seuls les poils absorbants trempent dans l’eau et le reste de la racine est dans l’huile. Dans le tube B, les poils sont dans l’huile et seule la pointe trempe dans l’eau. A reste droit, B se fane. Que prouve cette expérience ?",
+     "corrige": [
+      "Les deux plants diffèrent par la partie de la racine qui touche l’eau.",
+      "Le plant A, dont les poils sont dans l’eau, reste vivant et droit : l’eau est entrée.",
+      "Le plant B se fane : l’eau n’entre pas en quantité suffisante par la pointe.",
+      "L’eau est absorbée par la zone des poils absorbants."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Quand tu repiques une plante, tu peux arracher les poils absorbants. Elle se fane alors quelque temps, même si le sol est arrosé, jusqu’à ce que de nouveaux poils se forment. Garde une motte de terre autour des racines."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux sèves, deux circuits"
+    },
+    {
+     "t": "p",
+     "texte": "L’eau et les sels entrés par les racines forment la sève brute. Elle monte jusqu’aux feuilles dans des tuyaux très fins. Dans les feuilles, la plante fabrique des sucres. Ils partent ensuite vers toute la plante dans la sève élaborée."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Sève brute",
+      "Sève élaborée"
+     ],
+     "lignes": [
+      [
+       "Contenu",
+       "Eau et sels minéraux",
+       "Eau et sucres"
+      ],
+      [
+       "Départ",
+       "Racines",
+       "Feuilles"
+      ],
+      [
+       "Arrivée",
+       "Feuilles",
+       "Tous les organes"
+      ],
+      [
+       "Tuyaux",
+       "Vaisseaux du xylème",
+       "Tubes du phloème"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La transpiration"
+    },
+    {
+     "t": "definition",
+     "texte": "La transpiration est la sortie de l’eau de la plante sous forme de vapeur, surtout par les feuilles. Elle passe par de minuscules ouvertures appelées stomates."
+    },
+    {
+     "t": "p",
+     "texte": "Enferme une branche feuillée vivante dans un sachet transparent bien attaché, au soleil. Au bout de quelque temps, des gouttes apparaissent à l’intérieur. L’eau vient des feuilles. Cette sortie d’eau aide à tirer la sève brute vers le haut, un peu comme lorsque tu aspires avec une paille."
+    },
+    {
+     "t": "p",
+     "texte": "Par temps chaud, sec et venteux, comme pendant l’harmattan, la transpiration est forte. Si les racines ne trouvent plus assez d’eau, la plante se fane. Elle peut aussi fermer ses stomates pour économiser l’eau."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un plant en pot pèse 2 450 g le matin et 2 330 g le soir, sans arrosage. La surface de la terre est couverte pour empêcher l’évaporation. Quelle masse d’eau a-t-il transpirée ?",
+     "corrige": [
+      "La perte de masse vaut $2\\,450 - 2\\,330 = 120$ g.",
+      "La terre étant couverte, cette perte vient surtout de la plante : environ 120 g d’eau transpirée."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Les racines absorbent l’eau et les sels minéraux par les poils absorbants. La sève brute monte vers les feuilles. La sève élaborée distribue les sucres."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que contient le sol pour la racine"
+    },
+    {
+     "t": "p",
+     "texte": "Le sol n’est pas un bloc compact. Entre les grains se trouvent de petits espaces, les pores, remplis d’air ou d’eau. L’eau s’accroche autour des grains : c’est là que les poils absorbants la prennent. Les racines ont aussi besoin de dioxygène pour respirer. Si le sol reste longtemps noyé, l’air est chassé, les racines manquent de dioxygène et la plante peut mourir. Le riz fait partie des plantes capables de vivre les pieds dans l’eau, car des canaux d’air conduisent le dioxygène jusqu’à ses racines."
+    },
+    {
+     "t": "p",
+     "texte": "La racine grandit par sa pointe, protégée par une coiffe. En avançant, elle explore de nouvelles portions de sol. Les anciens poils absorbants meurent et de nouveaux apparaissent près de la pointe. Une plante qui cesse de faire pousser ses racines épuise vite l’eau qui l’entoure."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une plante en pot dont le fond n’est pas percé est arrosée chaque jour. Elle jaunit et dépérit malgré l’eau. Propose une explication.",
+     "corrige": [
+      "L’eau ne s’écoule pas et remplit tous les pores du sol.",
+      "L’air est chassé : les racines ne peuvent plus respirer et absorbent mal.",
+      "Il faut percer le pot et arroser moins."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite ce qu’une plante verte prélève dans le sol et ce qu’elle prélève dans l’air pour se nourrir.",
+     "corrige": [
+      "Dans le sol : l’eau et les sels minéraux.",
+      "Dans l’air : le dioxyde de carbone."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On coupe la tige d’une plante à fleur blanche et on la place dans de l’eau colorée en rouge. Au bout de quelques heures, des traits rouges apparaissent dans les pétales. Que montre ce résultat ?",
+     "corrige": [
+      "L’eau colorée est montée de la tige jusqu’aux fleurs.",
+      "Elle a suivi des vaisseaux, visibles sous forme de traits rouges : il existe un circuit de transport de la sève brute."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-nutrition-plantes-2",
+   "groupe": "La nutrition des plantes et la photosynthèse",
+   "titre": "Leçon 2 : la photosynthèse",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le mil, le riz et l’arachide nous nourrissent parce qu’ils contiennent de l’amidon, des protéines ou de l’huile. Ces matières ont été fabriquées dans les feuilles. Cette fabrication porte le nom de photosynthèse. Ici, tu vas apprendre ce qu’il faut pour la réaliser et comment on l’a montré."
+    },
+    {
+     "t": "definition",
+     "texte": "La photosynthèse est la fabrication de matière organique par les plantes vertes, à la lumière, à partir d’eau et de dioxyde de carbone. Elle rejette du dioxygène."
+    },
+    {
+     "t": "titre",
+     "texte": "L’équation à retenir"
+    },
+    {
+     "t": "p",
+     "texte": "Voici le bilan en mots : dioxyde de carbone et eau, avec de la lumière et de la chlorophylle, donnent du glucose et du dioxygène. En écriture chimique :"
+    },
+    {
+     "t": "formule",
+     "texte": "6\\,CO_2 + 6\\,H_2O \\rightarrow C_6H_{12}O_6 + 6\\,O_2"
+    },
+    {
+     "t": "p",
+     "texte": "$C_6H_{12}O_6$ est le glucose, un sucre. Dans l’équation, on compte autant d’atomes de chaque sorte à gauche et à droite : 6 de carbone, 12 d’hydrogène et 18 d’oxygène."
+    },
+    {
+     "t": "definition",
+     "texte": "La chlorophylle est le pigment vert des feuilles. Elle capte l’énergie de la lumière. Elle se trouve dans les chloroplastes, de petits éléments verts à l’intérieur des cellules."
+    },
+    {
+     "t": "titre",
+     "texte": "Mettre en évidence l’amidon"
+    },
+    {
+     "t": "p",
+     "texte": "La plante transforme vite une partie du glucose en amidon, sa réserve. L’eau iodée est un réactif jaune-brun. Au contact de l’amidon, elle devient bleu-noir. C’est notre détecteur."
+    },
+    {
+     "t": "methode",
+     "titre": "Tester une feuille",
+     "etapes": [
+      "Fais bouillir la feuille dans l’eau pour tuer les cellules.",
+      "Décolore-la dans de l’alcool chauffé au bain-marie, jamais sur la flamme : l’alcool prend feu facilement. Ce travail se fait avec un adulte.",
+      "Rince la feuille.",
+      "Verse de l’eau iodée. Bleu-noir : il y a de l’amidon. Jaune-brun : il n’y en a pas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois expériences, trois preuves"
+    },
+    {
+     "t": "p",
+     "texte": "Pour savoir si un facteur est nécessaire, on compare deux situations qui ne diffèrent que par ce facteur. La situation normale s’appelle le témoin."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expérience",
+      "Résultat à l’eau iodée",
+      "Conclusion"
+     ],
+     "lignes": [
+      [
+       "Cache noir sur une partie de la feuille",
+       "Pas de bleu sous le cache",
+       "La lumière est nécessaire"
+      ],
+      [
+       "Feuille panachée, verte et blanche",
+       "Bleu seulement sur le vert",
+       "La chlorophylle est nécessaire"
+      ],
+      [
+       "Plante sous cloche sans $CO_2$",
+       "Pas de bleu",
+       "Le $CO_2$ est nécessaire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avant ces expériences, on laisse la plante deux jours à l’obscurité. Elle consomme ses réserves d’amidon. Si on trouve de l’amidon après, on sait qu’il vient d’être fabriqué. Pour retirer le dioxyde de carbone d’une cloche, on utilise une substance qui l’absorbe."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un élève expose une feuille panachée à la lumière, puis la teste. Seules les zones vertes deviennent bleu-noir. Quel facteur étudie-t-il et que conclut-il ?",
+     "corrige": [
+      "Les zones reçoivent la même lumière, le même air et la même eau. Elles diffèrent seulement par la présence de chlorophylle.",
+      "Les zones vertes contiennent de l’amidon, les blanches n’en contiennent pas.",
+      "La chlorophylle est nécessaire à la photosynthèse."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le dioxygène rejeté"
+    },
+    {
+     "t": "p",
+     "texte": "Place une plante aquatique sous un entonnoir renversé, dans un bocal d’eau, à la lumière. Des bulles montent et s’accumulent dans un tube. Ce gaz ravive une bûchette presque éteinte : c’est du gaz riche en dioxygène. À l’obscurité, les bulles cessent."
+    },
+    {
+     "t": "attention",
+     "texte": "On ne peut pas dire qu’une plante « se nourrit de lumière ». La lumière apporte l’énergie. La matière vient de l’eau et du dioxyde de carbone."
+    },
+    {
+     "t": "titre",
+     "texte": "La plante respire aussi"
+    },
+    {
+     "t": "definition",
+     "texte": "La respiration est l’utilisation de matière organique avec du dioxygène pour libérer l’énergie nécessaire à la vie. Elle rejette du dioxyde de carbone et de l’eau."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Photosynthèse",
+      "Respiration"
+     ],
+     "lignes": [
+      [
+       "Quand",
+       "À la lumière",
+       "Jour et nuit"
+      ],
+      [
+       "Gaz absorbé",
+       "$CO_2$",
+       "$O_2$"
+      ],
+      [
+       "Gaz rejeté",
+       "$O_2$",
+       "$CO_2$"
+      ],
+      [
+       "Où",
+       "Cellules vertes",
+       "Toutes les cellules vivantes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le jour, à forte lumière, la photosynthèse est plus intense que la respiration : la plante absorbe globalement du dioxyde de carbone et rejette du dioxygène. La nuit, seule la respiration continue."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une plante à la lumière absorbe au total 10 unités de dioxyde de carbone par heure. La nuit, elle en rejette 2 unités par heure. En supposant la respiration constante, combien d’unités la photosynthèse utilise-t-elle par heure à la lumière ?",
+     "corrige": [
+      "La respiration rejette 2 unités par heure, de jour comme de nuit.",
+      "La photosynthèse doit absorber les 10 unités prises à l’extérieur et les 2 produites par la respiration : $10 + 2 = 12$ unités par heure."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Où va le sucre fabriqué ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Devenir",
+      "Exemple",
+      "Où le trouver"
+     ],
+     "lignes": [
+      [
+       "Énergie, par la respiration",
+       "Croissance des bourgeons",
+       "Toute la plante"
+      ],
+      [
+       "Cellulose",
+       "Parois des cellules, fibres",
+       "Tiges, fibres de coton"
+      ],
+      [
+       "Amidon",
+       "Réserve",
+       "Grains de mil, de riz, tubercules d’igname"
+      ],
+      [
+       "Huile",
+       "Réserve",
+       "Graines d’arachide"
+      ],
+      [
+       "Protéines, avec l’azote",
+       "Construction des cellules",
+       "Graines de niébé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour fabriquer des protéines, le sucre ne suffit pas : il faut aussi de l’azote, apporté par les sels minéraux. C’est pourquoi la nutrition minérale et la photosynthèse travaillent ensemble. La plante met ses réserves dans les graines ou les tubercules. Au moment de la germination, ces réserves nourrissent la jeune pousse tant qu’elle n’a pas de feuilles vertes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une graine de maïs germe à l’obscurité et donne une tige longue et jaune qui finit par mourir. Explique les deux observations.",
+     "corrige": [
+      "Au début, la jeune pousse utilise les réserves de la graine : elle peut grandir sans lumière.",
+      "Sans lumière, elle ne verdit pas et ne fait pas de photosynthèse.",
+      "Quand les réserves sont épuisées, elle meurt."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris en mots le bilan de la photosynthèse et indique les deux conditions indispensables.",
+     "corrige": [
+      "Dioxyde de carbone et eau donnent glucose et dioxygène.",
+      "Il faut de la lumière et de la chlorophylle."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi laisse-t-on la plante à l’obscurité avant de tester une feuille ?",
+     "corrige": [
+      "Pour vider ses réserves d’amidon.",
+      "Ainsi, l’amidon trouvé à la fin a bien été fabriqué pendant l’expérience."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-nutrition-plantes-3",
+   "groupe": "La nutrition des plantes et la photosynthèse",
+   "titre": "Leçon 3 : mieux nourrir les cultures",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un champ, deux parcelles semées le même jour peuvent donner des récoltes très différentes. L’eau, la lumière, les sels minéraux et la place entre les pieds comptent. Cette leçon montre comment agir sur les conditions de la photosynthèse et de la nutrition."
+    },
+    {
+     "t": "definition",
+     "texte": "Un facteur limitant est la condition qui manque le plus et qui freine la croissance, même si les autres sont bonnes."
+    },
+    {
+     "t": "p",
+     "texte": "Imagine que tu prépares du tô avec beaucoup d’eau et un bon feu, mais très peu de farine. La quantité de tô dépend de la farine. Pour une plante, c’est pareil : si l’azote manque, ajouter encore de l’eau ne sert presque à rien."
+    },
+    {
+     "t": "titre",
+     "texte": "La lumière"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Intensité de la lumière",
+      "Dioxygène produit par heure"
+     ],
+     "lignes": [
+      [
+       "0",
+       "0 mL"
+      ],
+      [
+       "1",
+       "4 mL"
+      ],
+      [
+       "2",
+       "8 mL"
+      ],
+      [
+       "3",
+       "11 mL"
+      ],
+      [
+       "4",
+       "12 mL"
+      ],
+      [
+       "5",
+       "12 mL"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives, mesurées sur une plante aquatique. La production augmente avec la lumière, puis atteint un palier. Au palier, ce n’est plus la lumière qui limite, mais un autre facteur, par exemple le dioxyde de carbone."
+    },
+    {
+     "t": "methode",
+     "titre": "Lire un tableau ou une courbe",
+     "etapes": [
+      "Dis ce qu’on a fait varier et ce qu’on a mesuré, avec les unités.",
+      "Décris l’évolution par parties : augmente, reste constant, diminue, avec des valeurs.",
+      "Explique ensuite à l’aide de tes connaissances."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les sels minéraux"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Rôle principal",
+      "Signe fréquent de manque"
+     ],
+     "lignes": [
+      [
+       "Azote",
+       "Protéines, chlorophylle",
+       "Feuilles âgées jaunes"
+      ],
+      [
+       "Phosphore",
+       "Racines, fleurs, graines",
+       "Croissance faible, feuilles parfois violacées"
+      ],
+      [
+       "Potassium",
+       "Équilibre de l’eau, résistance",
+       "Bords des feuilles brûlés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces signes sont des indices, pas des preuves : une maladie ou le manque d’eau peuvent aussi jaunir les feuilles. Les plantes ont besoin d’autres éléments en petites quantités, comme le fer ou le magnésium. Le magnésium fait partie de la molécule de chlorophylle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On cultive trois lots de plants de maïs dans du sable lavé, arrosé avec des solutions différentes. Lot 1 : solution complète, plants verts et hauts. Lot 2 : solution sans azote, plants petits et jaunes. Lot 3 : eau pure, plants très chétifs. Que conclure ?",
+     "corrige": [
+      "Le lot 1 sert de témoin.",
+      "Le lot 2 diffère du témoin par l’azote seul : l’azote est nécessaire à la croissance et à la couleur verte.",
+      "Le lot 3 montre que l’eau seule ne suffit pas : la plante a besoin de sels minéraux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Engrais et fumier"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque récolte emporte des sels minéraux hors du champ. Il faut les rendre au sol. Le fumier et le compost apportent de la matière organique, qui libère peu à peu des sels minéraux et améliore le sol. Les engrais chimiques apportent des sels minéraux rapidement disponibles. Trop d’engrais gaspille de l’argent, abîme les plantes et pollue l’eau."
+    },
+    {
+     "t": "titre",
+     "texte": "La place entre les plants"
+    },
+    {
+     "t": "p",
+     "texte": "Des pieds trop serrés se font de l’ombre et se disputent l’eau et les sels. Des pieds trop éloignés laissent de la terre inutilisée. Les cultivateurs démarient, c’est-à-dire qu’ils retirent des plants en trop dans chaque poquet."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un champ de sorgho de 2 hectares produit 900 kg de grain par hectare. Après apport de fumier, il produit 1 200 kg par hectare. Quelle est la récolte totale dans chaque cas et le gain ?",
+     "corrige": [
+      "Avant : $2 \\times 900 = 1\\,800$ kg.",
+      "Après : $2 \\times 1\\,200 = 2\\,400$ kg.",
+      "Gain : $2\\,400 - 1\\,800 = 600$ kg. Une seule comparaison ne suffit pas à prouver que le fumier est la seule cause : la pluie a pu changer d’une année à l’autre."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "La croissance dépend du facteur qui manque le plus. Pour prouver l’effet d’un facteur, on compare avec un témoin en ne changeant qu’une chose."
+    },
+    {
+     "t": "titre",
+     "texte": "Le cas des légumineuses"
+    },
+    {
+     "t": "p",
+     "texte": "L’arachide, le niébé et l’acacia sont des légumineuses. Leurs racines portent souvent de petites boules, les nodosités. Des bactéries y vivent : elles captent l’azote de l’air et le transforment en une forme utilisable par la plante. En échange, la plante leur fournit des sucres. C’est un mutualisme. Après la récolte, les racines et les débris laissent une partie de cet azote dans le sol. C’est pourquoi on fait alterner céréales et légumineuses."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Déterre un plant d’arachide et observe ses racines. Que vois-tu et à quoi cela sert-il ?",
+     "corrige": [
+      "De petites boules sur les racines : les nodosités.",
+      "Elles abritent des bactéries qui fixent l’azote de l’air. La plante dispose ainsi d’azote même dans un sol pauvre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’un facteur limitant ? Donne un exemple.",
+     "corrige": [
+      "C’est la condition qui manque le plus et freine la croissance.",
+      "Exemple : le manque d’eau pendant une pause des pluies, même dans un sol riche."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève veut savoir si la lumière influence la croissance du niébé. Décris une expérience correcte.",
+     "corrige": [
+      "Préparer deux lots de graines identiques, même pot, même terre, même eau, même température.",
+      "Placer un lot à la lumière et l’autre dans un endroit peu éclairé.",
+      "Mesurer après la même durée. Un écart pourra être attribué à la lumière, surtout si on répète avec plusieurs plants."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-nutrition-plantes-4",
+   "groupe": "La nutrition des plantes et la photosynthèse",
+   "titre": "Exercices corrigés : nutrition des plantes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Fais chaque exercice sur ton cahier, puis compare avec le corrigé. Les valeurs chiffrées des exercices sont des données fictives."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Vrai ou faux, corrige si c’est faux : a) les racines absorbent la lumière ; b) les plantes respirent seulement la nuit ; c) la sève brute contient de l’eau et des sels minéraux.",
+     "corrige": [
+      "a) Faux : les racines absorbent l’eau et les sels minéraux ; la lumière est captée par la chlorophylle.",
+      "b) Faux : les plantes respirent jour et nuit.",
+      "c) Vrai."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Nomme : le pigment vert ; les ouvertures des feuilles ; les cellules qui absorbent l’eau ; le sucre fabriqué à la lumière.",
+     "corrige": [
+      "La chlorophylle, les stomates, les poils absorbants, le glucose."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi une plante autotrophe est-elle à la base de l’alimentation des animaux ?",
+     "corrige": [
+      "Elle fabrique sa matière organique à partir de matière minérale.",
+      "Les animaux, eux, doivent consommer cette matière organique, directement ou en mangeant d’autres animaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Vérifie que l’équation $6\\,CO_2 + 6\\,H_2O \\rightarrow C_6H_{12}O_6 + 6\\,O_2$ conserve les atomes d’oxygène.",
+     "corrige": [
+      "À gauche : $6 \\times 2 + 6 \\times 1 = 18$.",
+      "À droite : $6 + 6 \\times 2 = 18$.",
+      "Il y a bien 18 atomes d’oxygène des deux côtés."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Deux pots identiques contiennent chacun une plante. On arrose A avec de l’eau contenant des sels minéraux, B avec de l’eau distillée. Après un mois, A mesure 30 cm et B 12 cm. Calcule l’écart et conclus.",
+     "corrige": [
+      "Écart : $30 - 12 = 18$ cm.",
+      "Seuls les sels minéraux diffèrent : ils favorisent la croissance."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi arrose-t-on de préférence le soir ou tôt le matin en saison chaude ?",
+     "corrige": [
+      "Il fait moins chaud, l’eau s’évapore moins.",
+      "Une plus grande part de l’eau pénètre dans le sol et peut être absorbée par les racines."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Exploitation de données. Dioxygène produit par une plante aquatique selon le dioxyde de carbone disponible : quantité 1, 5 mL ; quantité 2, 9 mL ; quantité 3, 12 mL ; quantité 4, 12 mL. a) Décris. b) Explique le palier. c) Propose comment dépasser ce palier.",
+     "corrige": [
+      "a) La production augmente de 5 à 12 mL quand la quantité passe de 1 à 3, puis reste à 12 mL.",
+      "b) Au-delà de 3, le dioxyde de carbone ne limite plus : un autre facteur freine, par exemple la lumière.",
+      "c) Augmenter la lumière, en gardant tout le reste constant, puis mesurer de nouveau. Si la production monte, la lumière était limitante."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Raisonnement. Une bougie allumée sous une cloche fermée finit par s’éteindre. Sans faire entrer d’air, on place une plante verte sous la cloche, à la lumière. Après plusieurs jours, on rallume la mèche à travers le verre avec une loupe et la bougie brûle de nouveau. Que s’est-il passé ? Quelle expérience témoin faut-il ?",
+     "corrige": [
+      "La combustion consomme du dioxygène et produit du dioxyde de carbone, d’où l’extinction.",
+      "À la lumière, la plante a fait la photosynthèse : elle a absorbé du dioxyde de carbone et rejeté du dioxygène.",
+      "Témoin : une cloche identique où la bougie s’est éteinte, sans plante, placée à la même lumière pendant la même durée. La bougie ne doit pas pouvoir y brûler de nouveau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Question de synthèse. Explique, en quelques phrases ordonnées, comment un atome de carbone de l’air peut se retrouver dans un grain de mil.",
+     "corrige": [
+      "Le dioxyde de carbone de l’air entre dans la feuille par les stomates.",
+      "Dans les chloroplastes, à la lumière, avec l’eau apportée par la sève brute, il sert à fabriquer du glucose.",
+      "Le glucose est transformé en saccharose, un autre sucre, qui circule dans la sève élaborée jusqu’à l’épi.",
+      "Dans le grain, il est stocké sous forme d’amidon : l’atome de carbone de l’air est devenu matière du grain."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une feuille de 50 cm² fabrique 2 mg d’amidon par heure de forte lumière. Au même rythme, quelle masse fabrique-t-elle en 5 heures ? Pourquoi le résultat réel sur une journée peut-il être différent ?",
+     "corrige": [
+      "Masse : $5 \\times 2 = 10$ mg.",
+      "La lumière change au cours de la journée, l’eau peut manquer et les stomates peuvent se fermer. De plus, une partie du sucre quitte la feuille ou est respirée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un élève arrose une plante avec de l’eau très salée. Elle se fane alors que le sol est humide. Il pensait que plus il y a de sels, mieux la plante pousse. Corrige son idée et donne une conséquence pour l’irrigation.",
+     "corrige": [
+      "Les sels minéraux sont utiles en petite quantité seulement.",
+      "Quand le sol est très salé, la racine n’arrive plus à y prendre l’eau et peut même en perdre.",
+      "Dans les champs irrigués, il faut évacuer l’eau en trop pour éviter que le sel s’accumule."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer matière minérale et matière organique.",
+      "Je sais expliquer le rôle des poils absorbants et des deux sèves.",
+      "Je connais le bilan de la photosynthèse.",
+      "Je sais interpréter les expériences à l’eau iodée.",
+      "Je sais comparer photosynthèse et respiration.",
+      "Je sais reconnaître un facteur limitant et concevoir une expérience avec témoin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-sol-agriculture-1",
+   "groupe": "Le sol et l’agriculture",
+   "titre": "Leçon 1 : de quoi est fait un sol",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux champs voisins reçoivent la même pluie. Dans l’un, l’eau disparaît aussitôt. Dans l’autre, elle reste en flaques pendant des jours. La différence vient du sol. Pour bien cultiver, il faut savoir de quoi il est fait et comment il se comporte."
+    },
+    {
+     "t": "definition",
+     "texte": "Le sol est la couche superficielle de la Terre, meuble, dans laquelle les plantes s’enracinent. Il provient de la transformation des roches et de l’action des êtres vivants."
+    },
+    {
+     "t": "titre",
+     "texte": "Les constituants du sol"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Constituant",
+      "Exemples",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Matière minérale",
+       "Graviers, sables, limons, argiles",
+       "Charpente et réserve de sels"
+      ],
+      [
+       "Matière organique",
+       "Débris, humus, êtres vivants",
+       "Réserve et cohésion"
+      ],
+      [
+       "Eau",
+       "Autour des grains",
+       "Alimente les racines"
+      ],
+      [
+       "Air",
+       "Dans les pores",
+       "Respiration des racines"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les grains minéraux se classent selon leur taille. Les graviers sont les plus gros, puis viennent les sables, les limons, et enfin les argiles, si fines qu’on ne les voit pas à l’œil nu."
+    },
+    {
+     "t": "definition",
+     "texte": "L’humus est la matière organique du sol déjà bien transformée par les décomposeurs. Elle est sombre et retient l’eau et les sels minéraux."
+    },
+    {
+     "t": "titre",
+     "texte": "Séparer les constituants"
+    },
+    {
+     "t": "methode",
+     "titre": "L’expérience de la décantation",
+     "etapes": [
+      "Mets une poignée de terre dans un bocal transparent et ajoute de l’eau.",
+      "Ferme et agite fortement.",
+      "Laisse reposer plusieurs heures sans bouger.",
+      "Observe de bas en haut les couches : graviers et sables, puis limons, puis argiles. Des débris organiques flottent."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les grains les plus gros tombent les premiers parce qu’ils sont les plus lourds. L’eau reste trouble tant que des argiles sont en suspension."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Dans un bocal, les hauteurs des dépôts sont 6 cm de sable, 3 cm de limon et 1 cm d’argile. Quelle est la part de chaque constituant ?",
+     "corrige": [
+      "Hauteur totale : $6 + 3 + 1 = 10$ cm.",
+      "Sable : $6 \\div 10 = 60$ %. Limon : 30 %. Argile : 10 %.",
+      "Ce sol est surtout sableux. Cette méthode donne une estimation, pas une mesure précise."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Mettre en évidence l’air et l’eau"
+    },
+    {
+     "t": "p",
+     "texte": "Verse de l’eau sur une motte sèche dans un verre : des bulles s’échappent. L’eau chasse l’air contenu dans les pores. Pour mesurer l’eau, on pèse un échantillon de terre fraîche, on le sèche longuement au soleil ou à l’étuve, puis on le pèse de nouveau. La différence est la masse d’eau évaporée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un échantillon pèse 250 g frais et 215 g après séchage. Calcule la masse d’eau et son pourcentage par rapport à la masse fraîche.",
+     "corrige": [
+      "Eau : $250 - 215 = 35$ g.",
+      "Pourcentage : $35 \\div 250 \\times 100 = 14$ %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois grands types de sols"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sol",
+      "Ce qu’on observe",
+      "Comportement"
+     ],
+     "lignes": [
+      [
+       "Sableux",
+       "Grains qui crissent, ne colle pas",
+       "L’eau passe vite, se travaille facilement"
+      ],
+      [
+       "Argileux",
+       "Colle, forme un boudin",
+       "Retient l’eau, lourd, se fissure en séchant"
+      ],
+      [
+       "Limoneux",
+       "Doux comme de la farine",
+       "Assez fertile, forme une croûte sous la pluie"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un sol qui mélange en proportions équilibrées sable, limon et argile, avec de l’humus, est souvent le plus favorable. L’argile et l’humus forment ensemble de petites mottes stables. Entre elles circulent l’eau et l’air."
+    },
+    {
+     "t": "definition",
+     "texte": "La perméabilité est la capacité du sol à laisser passer l’eau. La capacité de rétention est la quantité d’eau qu’il garde après écoulement."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On verse 100 mL d’eau sur 200 g de trois terres dans des entonnoirs avec filtre. Après 10 minutes, on recueille 70 mL pour A, 45 mL pour B et 20 mL pour C. Quelle quantité chaque terre retient-elle et laquelle est probablement sableuse ?",
+     "corrige": [
+      "Eau retenue : A, $100 - 70 = 30$ mL ; B, $100 - 45 = 55$ mL ; C, $100 - 20 = 80$ mL.",
+      "A laisse passer le plus d’eau et en retient le moins : c’est probablement la terre sableuse."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un sol qui retient beaucoup d’eau n’est pas forcément le meilleur. S’il reste noyé, les racines manquent d’air."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment un sol se forme"
+    },
+    {
+     "t": "p",
+     "texte": "Un sol se forme très lentement. La roche est d’abord fendue par les changements de température et par les racines. L’eau attaque ses minéraux et les transforme peu à peu. Les débris obtenus sont colonisés par des êtres vivants. En mourant, ils apportent de la matière organique. Au fil du temps, des couches se distinguent. Il faut des siècles ou des millénaires pour faire un sol épais, mais quelques saisons de fortes pluies sur un sol nu peuvent en emporter une partie importante."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Couche",
+      "Aspect",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Surface",
+       "Sombre",
+       "Humus, racines, êtres vivants"
+      ],
+      [
+       "Dessous",
+       "Plus claire",
+       "Surtout des minéraux"
+      ],
+      [
+       "Profondeur",
+       "Cailloux, roche",
+       "Roche peu transformée"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "En regardant la paroi d’un puits ou d’un fossé, on voit souvent ces différences de couleur. C’est le profil du sol. La couche de surface est la plus précieuse pour les cultures."
+    },
+    {
+     "t": "titre",
+     "texte": "Reconnaître un sol avec les mains"
+    },
+    {
+     "t": "methode",
+     "titre": "Le test du boudin",
+     "etapes": [
+      "Prends une petite poignée de terre et humidifie-la sans la noyer.",
+      "Pétris-la entre tes doigts.",
+      "Essaie de la rouler en un boudin, puis de le courber en anneau.",
+      "Si le boudin ne tient pas, le sol est sableux. S’il tient mais casse quand on le courbe, il est intermédiaire. S’il se courbe en anneau sans casser, il est argileux."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une terre crisse sous les doigts et s’effrite dès qu’on veut la rouler. Une autre colle et forme un anneau sans se casser. Identifie-les.",
+     "corrige": [
+      "La première est à dominante sableuse.",
+      "La seconde est à dominante argileuse.",
+      "La première demandera des apports organiques pour retenir l’eau, la seconde un travail soigné et un bon écoulement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les quatre grands constituants d’un sol.",
+     "corrige": [
+      "La matière minérale, la matière organique, l’eau et l’air."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi des bulles s’échappent-elles d’une motte plongée dans l’eau ?",
+     "corrige": [
+      "La motte contient des pores remplis d’air.",
+      "L’eau y entre et chasse l’air, qui monte sous forme de bulles."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-sol-agriculture-2",
+   "groupe": "Le sol et l’agriculture",
+   "titre": "Leçon 2 : la fertilité et sa dégradation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand un cultivateur dit qu’une terre est fatiguée, il veut dire qu’elle ne donne plus autant qu’avant. Cette leçon explique ce qui fait la fertilité d’un sol et ce qui la détruit."
+    },
+    {
+     "t": "definition",
+     "texte": "La fertilité d’un sol est sa capacité à fournir aux plantes l’eau, l’air, les sels minéraux et un support pour les racines, afin de produire une récolte."
+    },
+    {
+     "t": "titre",
+     "texte": "La vie dans le sol"
+    },
+    {
+     "t": "p",
+     "texte": "Un sol fertile est vivant. Des vers de terre et des termites creusent des galeries et mélangent les couches. Des champignons et des bactéries décomposent les débris. Ils forment l’humus puis libèrent des sels minéraux. Les nodosités des légumineuses, comme l’arachide et le niébé, abritent des bactéries qui captent l’azote de l’air."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{débris} \\rightarrow \\text{humus} \\rightarrow \\text{sels minéraux}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "On enterre deux sachets de feuilles identiques : un à mailles fines, qui empêche les petits animaux d’entrer, et un à mailles larges. Après quelques mois, les feuilles du sachet à mailles larges sont plus abîmées. Que conclure ?",
+     "corrige": [
+      "Seule la taille des mailles change : elle détermine quels animaux accèdent aux feuilles.",
+      "La dégradation est plus rapide quand les petits animaux entrent.",
+      "Ils accélèrent la décomposition. Dans le sachet fin, bactéries et champignons agissent quand même."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les besoins des cultures"
+    },
+    {
+     "t": "p",
+     "texte": "Les plantes prélèvent surtout de l’azote, du phosphore et du potassium, en plus d’autres éléments. Chaque récolte les emporte. Si on ne les rend pas au sol, les rendements baissent année après année."
+    },
+    {
+     "t": "definition",
+     "texte": "Le rendement est la quantité récoltée par unité de surface, par exemple en kilogrammes par hectare. Un hectare vaut 10 000 m², soit un carré de 100 m de côté."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{rendement} = \\dfrac{\\text{masse récoltée}}{\\text{surface}}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un champ de maïs de 3 hectares donne 4 500 kg de grain. Quel est le rendement ? Quel serait-il pour 5 400 kg ?",
+     "corrige": [
+      "Rendement : $4\\,500 \\div 3 = 1\\,500$ kg par hectare.",
+      "Avec 5 400 kg : $5\\,400 \\div 3 = 1\\,800$ kg par hectare."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La dégradation des sols"
+    },
+    {
+     "t": "definition",
+     "texte": "L’érosion est l’arrachement et le transport de la terre par l’eau ou par le vent. Elle emporte d’abord la couche de surface, la plus riche."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cause",
+      "Ce qui se passe",
+      "Résultat"
+     ],
+     "lignes": [
+      [
+       "Sol laissé nu",
+       "La pluie frappe, le vent souffle",
+       "Terre emportée"
+      ],
+      [
+       "Culture sans apport",
+       "Les sels sont exportés",
+       "Sol appauvri"
+      ],
+      [
+       "Pâturage trop intense",
+       "Herbes détruites, sol tassé",
+       "Ruissellement"
+      ],
+      [
+       "Irrigation sans drainage",
+       "L’eau stagne et s’évapore",
+       "Sel accumulé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans certaines zones, des sols deviennent nus, durs et encroûtés. L’eau ruisselle au lieu d’entrer. Les graines germent mal. La végétation recule, et le sol se dégrade encore : c’est un cercle vicieux."
+    },
+    {
+     "t": "p",
+     "texte": "Sur une pente, l’eau coule d’autant plus vite que la pente est forte et que rien ne la freine. Elle creuse des rigoles, puis des ravines."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux bacs inclinés contiennent la même terre. L’un est couvert d’herbe, l’autre nu. On les arrose de la même façon. L’eau qui sort du bac nu est très brune et abondante, celle du bac herbeux est presque claire. Explique.",
+     "corrige": [
+      "Seule la couverture végétale diffère.",
+      "L’herbe freine les gouttes et le ruissellement, ses racines retiennent la terre.",
+      "La végétation protège le sol contre l’érosion."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Un sol fertile est vivant, bien structuré et pourvu en humus et en sels. L’érosion et l’exportation sans retour le dégradent."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer pour savoir"
+    },
+    {
+     "t": "p",
+     "texte": "Pour juger de l’effet d’un apport, on ne se fie pas à une impression. On partage un champ en parcelles de même taille, sur le même sol. On sème le même jour avec la même variété. On ne change qu’une chose, par exemple la quantité de compost. On garde une parcelle sans apport, le témoin. On pèse ensuite chaque récolte."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Parcelle",
+      "Compost ajouté",
+      "Récolte de mil"
+     ],
+     "lignes": [
+      [
+       "Témoin",
+       "0 kg",
+       "40 kg"
+      ],
+      [
+       "A",
+       "100 kg",
+       "55 kg"
+      ],
+      [
+       "B",
+       "200 kg",
+       "68 kg"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. À partir du tableau, calcule le gain de chaque parcelle par rapport au témoin. Le second apport de 100 kg rapporte-t-il autant que le premier ?",
+     "corrige": [
+      "Gain de A : $55 - 40 = 15$ kg. Gain de B : $68 - 40 = 28$ kg.",
+      "Les premiers 100 kg apportent 15 kg de grain, les 100 kg suivants $68 - 55 = 13$ kg.",
+      "Le second apport rapporte un peu moins. D’autres essais seraient nécessaires pour le confirmer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le sel et l’acidité"
+    },
+    {
+     "t": "p",
+     "texte": "Certains sols contiennent trop de sel : une croûte blanche peut apparaître en surface et les plantes poussent mal. D’autres sont trop acides, ce qui gêne la croissance de nombreuses cultures. Un service agricole peut analyser un échantillon et conseiller. Il vaut mieux cela que d’ajouter des produits au hasard."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que l’érosion ? Cite ses deux agents principaux.",
+     "corrige": [
+      "C’est l’arrachement et le transport de la terre.",
+      "Par l’eau et par le vent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi la disparition des vers de terre peut réduire la fertilité.",
+     "corrige": [
+      "Moins de galeries : l’air et l’eau pénètrent mal.",
+      "Les débris sont moins mélangés au sol et se décomposent plus lentement : moins de sels minéraux disponibles."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-sol-agriculture-3",
+   "groupe": "Le sol et l’agriculture",
+   "titre": "Leçon 3 : protéger et cultiver le sol",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "On ne peut pas changer la pluie, mais on peut aider le sol à la garder et à rester fertile. Des paysans du Sahel le font depuis longtemps avec des outils simples."
+    },
+    {
+     "t": "titre",
+     "texte": "Rendre au sol ce qu’on prend"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Apport",
+      "Origine",
+      "Effet principal"
+     ],
+     "lignes": [
+      [
+       "Fumier",
+       "Excréments et litière des animaux",
+       "Matière organique et sels"
+      ],
+      [
+       "Compost",
+       "Déchets végétaux décomposés",
+       "Humus, structure"
+      ],
+      [
+       "Engrais chimiques",
+       "Industrie",
+       "Sels rapidement disponibles"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Fabriquer du compost",
+     "etapes": [
+      "Creuse une fosse ou fais un tas à l’ombre.",
+      "Mets des couches de tiges, de feuilles et de fumier, avec un peu de terre ou de cendre.",
+      "Arrose pour garder le tas humide, sans le noyer.",
+      "Retourne régulièrement pour apporter de l’air.",
+      "Utilise le compost quand on ne reconnaît plus les débris."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les décomposeurs ont besoin d’eau et de dioxygène, d’où l’arrosage et le retournement. N’y mets ni plastique, ni piles, ni métal."
+    },
+    {
+     "t": "titre",
+     "texte": "Alterner et associer les cultures"
+    },
+    {
+     "t": "definition",
+     "texte": "La rotation des cultures consiste à changer de culture d’une année à l’autre sur la même parcelle. L’association consiste à cultiver ensemble deux espèces sur la même parcelle."
+    },
+    {
+     "t": "p",
+     "texte": "Un exemple courant : une année du mil ou du sorgho, l’année suivante de l’arachide ou du niébé. Les légumineuses enrichissent le sol en azote. Changer de culture gêne aussi des parasites et des maladies propres à une plante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un paysan a un champ de 2 hectares. Il le partage en deux et alterne mil et arachide. Pourquoi est-ce mieux que du mil partout chaque année ?",
+     "corrige": [
+      "Chaque moitié reçoit une légumineuse un an sur deux, ce qui apporte de l’azote au sol.",
+      "Les parasites du mil trouvent moins facilement leur plante d’une année à l’autre.",
+      "Il récolte aussi deux produits au lieu d’un."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lutter contre l’érosion et garder l’eau"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Cordons pierreux : des lignes de pierres suivant les courbes de niveau, qui freinent l’eau et retiennent la terre.",
+      "Zaï : de petites cuvettes creusées en saison sèche, garnies de fumier ou de compost, qui recueillent l’eau autour des semences.",
+      "Demi-lunes : des cuvettes en forme de croissant qui arrêtent l’eau sur les terres dures.",
+      "Haies et arbres : ils coupent le vent et fixent le sol.",
+      "Paillage : des résidus laissés au sol, qui limitent l’évaporation et le choc des gouttes."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Une courbe de niveau est une ligne qui relie des points de même altitude. Placer les obstacles le long de ces lignes freine l’eau qui descend la pente."
+    },
+    {
+     "t": "p",
+     "texte": "Le balanzan, nom donné à l’arbre Faidherbia albida, a un comportement particulier : il perd ses feuilles pendant l’hivernage et les porte en saison sèche. Il gêne donc peu les cultures en lumière au moment où elles poussent, et ses feuilles tombées enrichissent le sol. C’est un arbre utile dans les champs."
+    },
+    {
+     "t": "titre",
+     "texte": "L’agriculture, l’eau et les produits"
+    },
+    {
+     "t": "p",
+     "texte": "L’irrigation apporte de l’eau quand les pluies manquent. Elle permet des cultures en saison sèche, notamment le riz et les légumes près des fleuves. Il faut drainer, c’est-à-dire évacuer l’excès d’eau, pour éviter que le sel s’accumule."
+    },
+    {
+     "t": "p",
+     "texte": "Les pesticides tuent des ennemis des cultures, mais aussi parfois des êtres utiles. Ils peuvent être dangereux pour la personne qui les utilise. Il faut suivre les consignes, porter des protections et ne jamais réutiliser les emballages pour l’eau ou les aliments."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Sur une parcelle sans zaï, on récolte 300 kg par hectare. Sur une parcelle avec zaï et fumier, 900 kg par hectare. Par combien le rendement est-il multiplié, et peut-on attribuer tout l’effet au zaï ?",
+     "corrige": [
+      "$900 \\div 300 = 3$ : le rendement est multiplié par 3.",
+      "Non : la parcelle avec zaï a aussi reçu du fumier. Pour séparer les deux effets, il faudrait une parcelle avec zaï sans fumier et une parcelle avec fumier sans zaï."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Garder le sol couvert, rendre la matière organique, alterner les cultures et freiner l’eau : voilà les bases d’une agriculture qui dure."
+    },
+    {
+     "t": "titre",
+     "texte": "Travailler le sol avec mesure"
+    },
+    {
+     "t": "p",
+     "texte": "Le labour ou le sarclage ameublissent la surface, enlèvent les herbes et aident l’eau à entrer. Mais un sol retourné trop souvent, ou travaillé quand il est détrempé, se tasse, perd son humus et s’érode plus vite. On adapte le travail au sol et à la pente. Sur une pente, les sillons tracés en travers retiennent l’eau comme de petites marches."
+    },
+    {
+     "t": "titre",
+     "texte": "Élevage et agriculture ensemble"
+    },
+    {
+     "t": "p",
+     "texte": "Les animaux et les champs peuvent s’aider. Après la récolte, les bêtes mangent les tiges restantes. Leur fumier, ramassé dans les enclos, retourne au champ. Il faut toutefois laisser une partie des résidus sur le sol pour le protéger. Un accord entre éleveurs et cultivateurs sur les lieux et les dates de passage évite aussi des dégâts et des conflits."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un troupeau fournit 2 000 kg de fumier utilisable par an. Un paysan veut en mettre 2 500 kg par hectare. Quelle surface peut-il fumer chaque année, et que faire pour 2 hectares ?",
+     "corrige": [
+      "Surface : $2\\,000 \\div 2\\,500 = 0{,}8$ hectare.",
+      "Pour 2 hectares, il peut fumer une partie différente chaque année et compléter avec du compost."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la rotation des cultures ? Donne un exemple.",
+     "corrige": [
+      "C’est changer de culture d’une année à l’autre sur la même parcelle.",
+      "Exemple : sorgho puis niébé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi retourne-t-on le tas de compost ?",
+     "corrige": [
+      "Pour apporter du dioxygène aux décomposeurs.",
+      "Cela mélange aussi les débris et donne une décomposition plus régulière."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--f-sol-agriculture-4",
+   "groupe": "Le sol et l’agriculture",
+   "titre": "Exercices corrigés : le sol et l’agriculture",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche d’abord seul, puis compare. Les valeurs chiffrées des exercices sont des données fictives."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range par taille croissante : sable, argile, gravier, limon.",
+     "corrige": [
+      "Argile, limon, sable, gravier."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que l’humus et à quoi sert-il ?",
+     "corrige": [
+      "La matière organique du sol bien transformée.",
+      "Elle retient l’eau et les sels et lie les grains en mottes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un champ de 4 hectares produit 3 200 kg de mil. Calcule le rendement.",
+     "corrige": [
+      "$3\\,200 \\div 4 = 800$ kg par hectare."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un jardinier a un sol très sableux qui sèche vite. Propose deux améliorations et justifie.",
+     "corrige": [
+      "Apporter du compost ou du fumier : la matière organique retient l’eau.",
+      "Pailler : la couverture limite l’évaporation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi brûler tous les résidus de récolte appauvrit-il le sol à la longue ?",
+     "corrige": [
+      "La matière organique qui aurait formé l’humus part en fumée.",
+      "L’azote est en grande partie perdu et le sol reste nu, exposé à l’érosion. La cendre ne rend qu’une partie des éléments."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un échantillon frais de 180 g pèse 153 g après séchage. Calcule la masse d’eau et le pourcentage.",
+     "corrige": [
+      "$180 - 153 = 27$ g d’eau.",
+      "$27 \\div 180 \\times 100 = 15$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Document. Rendements de sorgho, en kg par hectare, sur une même parcelle sans aucun apport : année 1, 1 100 ; année 2, 950 ; année 3, 800 ; année 4, 650. a) Décris. b) Explique. c) Propose des mesures. d) Peut-on exclure une autre cause ?",
+     "corrige": [
+      "a) Le rendement baisse de 150 kg par hectare chaque année.",
+      "b) Les récoltes emportent les sels minéraux et la matière organique n’est pas renouvelée.",
+      "c) Apporter fumier ou compost, faire une rotation avec une légumineuse, laisser les résidus.",
+      "d) Non : la baisse peut aussi venir de pluies plus faibles ou de parasites. Il faut noter la pluie et comparer avec une parcelle témoin."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Calcul et conseil. Un champ rectangulaire mesure 200 m sur 150 m et produit 2 700 kg d’arachide. a) Calcule la surface en hectares. b) Calcule le rendement. c) Avec un rendement augmenté de 20 %, quelle serait la récolte ?",
+     "corrige": [
+      "a) $200 \\times 150 = 30\\,000$ m², soit 3 hectares.",
+      "b) $2\\,700 \\div 3 = 900$ kg par hectare.",
+      "c) Rendement : $900 \\times 1{,}2 = 1\\,080$ kg par hectare. Récolte : $1\\,080 \\times 3 = 3\\,240$ kg."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une pente cultivée présente des ravines après chaque grosse pluie. Rédige un plan d’action en trois points justifiés.",
+     "corrige": [
+      "Placer des cordons pierreux suivant les courbes de niveau : ils ralentissent l’eau.",
+      "Garder le sol couvert avec des résidus ou des bandes d’herbe : la terre est moins arrachée.",
+      "Planter des arbres ou des haies et labourer en travers de la pente, jamais de haut en bas : les racines fixent le sol et les sillons retiennent l’eau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Question de synthèse. Montre en un paragraphe que la fertilité d’un sol dépend à la fois de sa composition et du travail des êtres vivants.",
+     "corrige": [
+      "La composition minérale règle la circulation de l’eau et de l’air : le sable draine, l’argile retient.",
+      "Les vers, termites, champignons et bactéries creusent, mélangent et décomposent. Ils forment l’humus et libèrent les sels minéraux.",
+      "L’humus, avec l’argile, forme des mottes qui retiennent l’eau tout en laissant passer l’air.",
+      "Un bon sol résulte donc d’une texture favorable et d’une vie active, que le cultivateur entretient par des apports organiques."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Trois terres reçoivent 100 mL d’eau. On recueille 60 mL pour la première, 35 mL pour la deuxième et 75 mL pour la troisième. Classe-les de la plus perméable à la moins perméable et calcule l’eau retenue par la deuxième.",
+     "corrige": [
+      "La plus perméable laisse passer le plus d’eau : la troisième (75 mL), puis la première (60 mL), puis la deuxième (35 mL).",
+      "La deuxième retient $100 - 35 = 65$ mL.",
+      "La comparaison n’est valable que si les trois terres ont la même masse et la même durée d’écoulement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un paysan constate que le mil pousse bien autour d’un grand arbre et mal plus loin. Son voisin affirme que l’arbre en est la seule cause. Propose deux explications possibles et une manière de les départager.",
+     "corrige": [
+      "Première explication : les feuilles tombées et les excréments des animaux qui se reposent à l’ombre enrichissent le sol.",
+      "Seconde explication : le sol était déjà meilleur à cet endroit, et l’arbre comme le mil en profitent.",
+      "Pour départager : analyser le sol à plusieurs distances, comparer autour de plusieurs arbres, ou apporter la même quantité de compost loin des arbres et observer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais nommer les constituants d’un sol et les séparer par décantation.",
+      "Je sais comparer sols sableux, argileux et limoneux.",
+      "Je sais calculer un rendement et un pourcentage d’eau.",
+      "Je sais expliquer l’érosion et les moyens de la freiner.",
+      "Je sais comment maintenir la fertilité : apports organiques, rotation, couverture."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "10E-COM-svt--q-ecosystemes-chaines",
+   "groupe": "Les écosystèmes et les chaînes alimentaires",
+   "titre": "Quiz : écosystèmes et chaînes alimentaires",
+   "questions": [
+    {
+     "q": "Qu’appelle-t-on biocénose ?",
+     "choix": [
+      "Le sol et le climat",
+      "L’ensemble des êtres vivants d’un milieu",
+      "Une seule espèce",
+      "La chaleur du Soleil"
+     ],
+     "bonne": 1,
+     "explication": "Le milieu non vivant s’appelle le biotope."
+    },
+    {
+     "q": "Dans une chaîne alimentaire, la flèche signifie :",
+     "choix": [
+      "est mangé par",
+      "mange",
+      "vit avec",
+      "fuit"
+     ],
+     "bonne": 0,
+     "explication": "Elle va de la nourriture vers celui qui la consomme."
+    },
+    {
+     "q": "Lequel est un producteur ?",
+     "choix": [
+      "Le criquet",
+      "Le champignon",
+      "L’herbe",
+      "Le héron"
+     ],
+     "bonne": 2,
+     "explication": "L’herbe fabrique sa matière organique par la photosynthèse."
+    },
+    {
+     "q": "Qui transforme surtout la matière organique morte en matière minérale ?",
+     "choix": [
+      "Les grands carnivores",
+      "Les herbivores",
+      "Les plantes vertes",
+      "Les bactéries et les champignons"
+     ],
+     "bonne": 3,
+     "explication": "Ce sont les principaux décomposeurs."
+    },
+    {
+     "q": "Comment appelle-t-on la relation où les deux espèces gagnent ?",
+     "choix": [
+      "Parasitisme",
+      "Mutualisme",
+      "Prédation",
+      "Compétition"
+     ],
+     "bonne": 1,
+     "explication": "L’abeille et la fleur en sont un exemple."
+    },
+    {
+     "q": "Un animal qui mange des plantes et des animaux est :",
+     "choix": [
+      "omnivore",
+      "herbivore",
+      "producteur"
+     ],
+     "bonne": 0,
+     "explication": "Il peut occuper plusieurs niveaux."
+    },
+    {
+     "q": "Pourquoi les chaînes alimentaires sont-elles courtes ?",
+     "choix": [
+      "Les animaux sont trop gros",
+      "La flèche s’arrête au Soleil",
+      "L’énergie se perd à chaque niveau",
+      "Les décomposeurs mangent les prédateurs"
+     ],
+     "bonne": 2,
+     "explication": "Il reste de moins en moins d’énergie disponible en montant."
+    },
+    {
+     "q": "Avec une transmission d’un dixième, 3 000 kg de plantes permettent quelle biomasse d’herbivores ?",
+     "choix": [
+      "30 kg",
+      "3 000 kg",
+      "1 500 kg",
+      "300 kg"
+     ],
+     "bonne": 3,
+     "explication": "$3\\,000 \\div 10 = 300$ kg. Données fictives."
+    },
+    {
+     "q": "Le striga sur les racines du mil est un exemple de :",
+     "choix": [
+      "mutualisme",
+      "parasitisme",
+      "décomposition"
+     ],
+     "bonne": 1,
+     "explication": "Le striga prélève sa nourriture sur la plante et l’affaiblit."
+    },
+    {
+     "q": "Que devient la matière dans un écosystème ?",
+     "choix": [
+      "Elle est recyclée",
+      "Elle disparaît au sommet",
+      "Elle retourne au Soleil"
+     ],
+     "bonne": 0,
+     "explication": "Les décomposeurs la rendent aux producteurs sous forme minérale."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--q-nutrition-plantes",
+   "groupe": "La nutrition des plantes et la photosynthèse",
+   "titre": "Quiz : nutrition des plantes et photosynthèse",
+   "questions": [
+    {
+     "q": "Par où la plante absorbe-t-elle surtout l’eau ?",
+     "choix": [
+      "Les fleurs",
+      "La tige",
+      "Les poils absorbants",
+      "Les stomates"
+     ],
+     "bonne": 2,
+     "explication": "Les poils absorbants des racines offrent une grande surface de contact avec le sol."
+    },
+    {
+     "q": "Que contient la sève brute ?",
+     "choix": [
+      "De l’eau et des sels minéraux",
+      "De l’amidon solide",
+      "Du dioxygène seulement",
+      "Des protéines et des huiles"
+     ],
+     "bonne": 0,
+     "explication": "Elle monte des racines vers les feuilles."
+    },
+    {
+     "q": "Quel gaz la photosynthèse absorbe-t-elle ?",
+     "choix": [
+      "Le dioxygène",
+      "Le dioxyde de carbone",
+      "La vapeur d’eau"
+     ],
+     "bonne": 1,
+     "explication": "Le carbone de la matière organique vient du dioxyde de carbone de l’air."
+    },
+    {
+     "q": "Quelle couleur prend l’eau iodée en présence d’amidon ?",
+     "choix": [
+      "Rouge",
+      "Verte",
+      "Jaune",
+      "Bleu-noir"
+     ],
+     "bonne": 3,
+     "explication": "L’eau iodée, jaune-brun, vire au bleu-noir avec l’amidon."
+    },
+    {
+     "q": "Quel est le rôle de la chlorophylle ?",
+     "choix": [
+      "Absorber l’eau",
+      "Capter l’énergie de la lumière",
+      "Transporter les sucres",
+      "Fermer les stomates"
+     ],
+     "bonne": 1,
+     "explication": "La chlorophylle est le pigment vert des chloroplastes."
+    },
+    {
+     "q": "Quand la plante respire-t-elle ?",
+     "choix": [
+      "Jour et nuit",
+      "Seulement la nuit",
+      "Seulement le jour",
+      "Jamais"
+     ],
+     "bonne": 0,
+     "explication": "La respiration fournit de l’énergie en permanence."
+    },
+    {
+     "q": "Dans une expérience, à quoi sert le témoin ?",
+     "choix": [
+      "À aller plus vite",
+      "À supprimer la plante",
+      "À servir de comparaison",
+      "À ajouter un deuxième facteur"
+     ],
+     "bonne": 2,
+     "explication": "Seul le facteur étudié doit différer entre le test et le témoin."
+    },
+    {
+     "q": "Des feuilles âgées qui jaunissent peuvent indiquer un manque :",
+     "choix": [
+      "de lumière solaire sur le sol",
+      "de dioxygène dans l’air",
+      "de sable",
+      "d’azote"
+     ],
+     "bonne": 3,
+     "explication": "C’est un signe fréquent du manque d’azote, mais d’autres causes sont possibles."
+    },
+    {
+     "q": "Que désigne la transpiration des plantes ?",
+     "choix": [
+      "La fabrication des sucres",
+      "La sortie de vapeur d’eau, surtout par les feuilles",
+      "L’absorption des sels"
+     ],
+     "bonne": 1,
+     "explication": "Elle a lieu surtout par les stomates et aide à faire monter la sève brute."
+    },
+    {
+     "q": "Dans $6\\,CO_2 + 6\\,H_2O \\rightarrow C_6H_{12}O_6 + 6\\,O_2$, combien de molécules de $O_2$ pour une de glucose ?",
+     "choix": [
+      "6",
+      "1",
+      "12"
+     ],
+     "bonne": 0,
+     "explication": "Le coefficient devant le dioxygène est 6."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-svt--q-sol-agriculture",
+   "groupe": "Le sol et l’agriculture",
+   "titre": "Quiz : le sol et l’agriculture",
+   "questions": [
+    {
+     "q": "Quels grains sont les plus fins ?",
+     "choix": [
+      "Les sables",
+      "Les graviers",
+      "Les argiles",
+      "Les limons"
+     ],
+     "bonne": 2,
+     "explication": "Les argiles sont si fines qu’on ne les voit pas à l’œil nu."
+    },
+    {
+     "q": "Dans un bocal après décantation, que trouve-t-on au fond ?",
+     "choix": [
+      "Les éléments les plus gros",
+      "Les argiles",
+      "Les débris flottants"
+     ],
+     "bonne": 0,
+     "explication": "Les grains lourds tombent les premiers."
+    },
+    {
+     "q": "Quel sol laisse passer l’eau le plus vite ?",
+     "choix": [
+      "L’argileux",
+      "Le sableux",
+      "Le limoneux"
+     ],
+     "bonne": 1,
+     "explication": "Les grands pores du sable laissent l’eau s’écouler."
+    },
+    {
+     "q": "Qu’est-ce que l’humus ?",
+     "choix": [
+      "Un sel minéral",
+      "Un type de roche",
+      "Un engrais chimique",
+      "De la matière organique transformée"
+     ],
+     "bonne": 3,
+     "explication": "Il provient du travail des décomposeurs."
+    },
+    {
+     "q": "Quelles plantes enrichissent le sol en azote grâce à leurs nodosités ?",
+     "choix": [
+      "Les céréales",
+      "Les légumineuses",
+      "Les champignons",
+      "Les fougères"
+     ],
+     "bonne": 1,
+     "explication": "L’arachide et le niébé en sont des exemples."
+    },
+    {
+     "q": "Un champ de 2 hectares donne 1 800 kg. Quel est le rendement ?",
+     "choix": [
+      "900 kg par hectare",
+      "3 600 kg par hectare",
+      "1 800 kg par hectare"
+     ],
+     "bonne": 0,
+     "explication": "$1\\,800 \\div 2 = 900$."
+    },
+    {
+     "q": "Où place-t-on des cordons pierreux ?",
+     "choix": [
+      "De haut en bas de la pente",
+      "Seulement au fond des puits",
+      "Le long des courbes de niveau",
+      "Au hasard"
+     ],
+     "bonne": 2,
+     "explication": "Ils freinent l’eau qui descend la pente."
+    },
+    {
+     "q": "Qu’est-ce que le zaï ?",
+     "choix": [
+      "Un pesticide",
+      "Une céréale",
+      "Un type d’argile",
+      "Une petite cuvette qui recueille eau et fumier"
+     ],
+     "bonne": 3,
+     "explication": "Le zaï concentre l’eau et la matière organique près des semences."
+    },
+    {
+     "q": "Pourquoi le balanzan gêne-t-il peu les cultures d’hivernage ?",
+     "choix": [
+      "Il n’a pas de racines",
+      "Il perd ses feuilles à ce moment-là",
+      "Il ne pousse que la nuit"
+     ],
+     "bonne": 1,
+     "explication": "Ses feuilles tombées enrichissent aussi le sol."
+    },
+    {
+     "q": "Quel risque apporte une irrigation sans drainage ?",
+     "choix": [
+      "L’accumulation de sel",
+      "Un manque total d’eau",
+      "La disparition de l’argile"
+     ],
+     "bonne": 0,
+     "explication": "L’eau s’évapore et laisse le sel dans le sol."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

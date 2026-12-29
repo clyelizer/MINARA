@@ -5,18 +5,33 @@ const lots = process.argv[2], lire = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const ref = lire('src/data/referentiel.json')
 // Mêmes chapitres dans deux séries : le cours est repris, seuls les identifiants changent.
 const JUMELLES = { 'TERM-TLL-philosophie': 'TERM-TAL-philosophie', 'TERM-TLL-francais': 'TERM-TAL-francais' }
+// Mêmes notions, mais aucun chapitre recensé pour la série d'arrivée : le cours est repris comme cours général.
+const REPRISES = [
+  [/^TERM-TLL-philosophie-m(2-technique|1-technique|2-lhomme|2-epistem)/, 'TERM-TLL-philosophie', ['TERM-TSE-philosophie', 'TERM-TSEXP-philosophie', 'TERM-TSECO-philosophie', 'TERM-TSS-philosophie']],
+  [/^TERM-TSEXP-svt-m(1|2-(support|transmission|expression|brassage|diversite|genetique))/, 'TERM-TSEXP-svt', ['TERM-TSE-geologie-et-biologie']],
+  [/^TERM-TSE-physique-/, 'TERM-TSE-physique', ['TERM-TSEXP-physique-chimie']],
+  [/^TERM-TLL-mathematiques-/, 'TERM-TLL-mathematiques', ['TERM-TSS-mathematiques', 'TERM-TAL-mathematiques']],
+  [/^TERM-TSE-chimie/, 'TERM-TSE-chimie', ['TERM-TSEXP-physique-chimie']],
+  [/^TERM-TSECO-anglais-/, 'TERM-TSECO-anglais', ['TERM-TSE-langue-vivante-1', 'TERM-TSEXP-langue-vivante-1', 'TERM-TSS-langue-vivante-1', 'TERM-TLL-anglais', 'TERM-TAL-langue-vivante-1']],
+]
+const titres = new Map(ref.matieres.flatMap((m) => m.modules.flatMap((x) => x.chapitres.map((c) => [c.id, c.titre]))))
 const recus = new Map()
 for (const d of readdirSync(lots, { withFileTypes: true }).filter((x) => x.isDirectory() && ref.matieres.some((m) => m.id === x.name))) {
   const l = readdirSync(`${lots}/${d.name}`).filter((f) => f.endsWith('.json')).sort().map((f) => lire(`${lots}/${d.name}/${f}`))
   recus.set(d.name, l); const j = JUMELLES[d.name]
   if (j) recus.set(j, JSON.parse(JSON.stringify(l).replaceAll(d.name, j)))
 }
+for (const [filtre, de, vers] of REPRISES) for (const v of vers) {
+  const l = (recus.get(de) ?? []).filter((x) => filtre.test(x.fiches[0].chapitre ?? de)); if (!l.length) continue
+  const general = (x) => { const { chapitre, ...r } = x; return { ...r, groupe: titres.get(chapitre) ?? r.groupe } }
+  recus.set(v, [...(recus.get(v) ?? []), ...l.map((x) => ({ ...x, fiches: x.fiches.map(general), quiz: x.quiz.map(general) })).map((x) => JSON.parse(JSON.stringify(x).replaceAll(`${de}--`, `${v}--`)))])
+}
 mkdirSync('recherche/sources-des-cours', { recursive: true })
 for (const [id, l] of recus) {
   const m = ref.matieres.find((x) => x.id === id), rang = new Map(m.modules.flatMap((x) => x.chapitres).map((c, i) => [c.id, i]))
   const p = `contenu/${id}.json`, avant = existsSync(p) ? lire(p) : { matiere: id, fiches: [], quiz: [], sujets: [] }
   const neufs = new Set(l.flatMap((x) => [...x.fiches, ...x.quiz]).map((x) => x.chapitre ?? x.id))
-  const garder = (x) => !neufs.has(x.chapitre ?? x.id), ordre = (a, b) => (rang.get(a.chapitre) ?? 99) - (rang.get(b.chapitre) ?? 99)
+  const garder = (x) => !neufs.has(x.chapitre ?? x.id) && !(x.groupe && l.some((y) => y.fiches[0].groupe === x.groupe)), ordre = (a, b) => (rang.get(a.chapitre) ?? 99) - (rang.get(b.chapitre) ?? 99)
   const o = { matiere: id, fiches: [...avant.fiches.filter(garder), ...l.flatMap((x) => x.fiches)].sort(ordre), quiz: [...avant.quiz.filter(garder), ...l.flatMap((x) => x.quiz)].sort(ordre), sujets: avant.sujets ?? [] }
   writeFileSync(p, JSON.stringify(o, null, 1) + '\n')
   const s = [...new Map(l.flatMap((x) => (x.sources ?? []).map(([fait, url]) => [fait + url, { fait, url }]))).values()]

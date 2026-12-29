@@ -8076,6 +8076,2046 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-barycentres-1",
+   "chapitre": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+   "titre": "Leçon 1 : barycentre de deux points",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux enfants jouent sur une planche posée sur une pierre. Le plus lourd pèse 40 kg, le plus léger 20 kg. Pour que la planche reste en équilibre, le plus lourd doit s’asseoir deux fois plus près de la pierre. Le point d’appui n’est pas au milieu : il est attiré par la masse la plus grande. Ce point d’équilibre s’appelle un barycentre."
+    },
+    {
+     "t": "titre",
+     "texte": "Point pondéré et barycentre de deux points"
+    },
+    {
+     "t": "definition",
+     "texte": "Un point pondéré est un couple $(A ; a)$ formé d’un point $A$ et d’un réel $a$ appelé coefficient. Le coefficient peut être positif, négatif ou nul."
+    },
+    {
+     "t": "p",
+     "texte": "On cherche un point $G$ qui équilibre $(A ; a)$ et $(B ; b)$, c’est-à-dire tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$."
+    },
+    {
+     "t": "p",
+     "texte": "Existe-t-il ? Écrivons $\\overrightarrow{GB} = \\overrightarrow{GA} + \\overrightarrow{AB}$. L’égalité devient :"
+    },
+    {
+     "t": "formule",
+     "texte": "(a+b)\\overrightarrow{GA} + b\\,\\overrightarrow{AB} = \\vec{0}"
+    },
+    {
+     "t": "p",
+     "texte": "Si $a + b \\ne 0$, on peut diviser par $a+b$ et il vient $\\overrightarrow{AG} = \\dfrac{b}{a+b}\\overrightarrow{AB}$. Cette égalité définit un seul point $G$. Si $a+b = 0$ avec $b \\ne 0$ et $A \\ne B$, l’égalité demande $b\\overrightarrow{AB} = \\vec{0}$, ce qui est impossible."
+    },
+    {
+     "t": "definition",
+     "texte": "Si $a + b \\ne 0$, le barycentre de $(A ; a)$ et $(B ; b)$ est l’unique point $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$."
+    },
+    {
+     "t": "formule",
+     "texte": "\\overrightarrow{AG} = \\dfrac{b}{a+b}\\,\\overrightarrow{AB}"
+    },
+    {
+     "t": "p",
+     "texte": "Trois conséquences se lisent sur cette formule. Le barycentre est sur la droite $(AB)$. Si $a$ et $b$ sont de même signe, le nombre $\\dfrac{b}{a+b}$ est entre 0 et 1, donc $G$ est sur le segment $[AB]$. Si $a = b$, ce nombre vaut $\\dfrac{1}{2}$ : $G$ est le milieu, appelé aussi isobarycentre de $A$ et $B$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Homogénéité : si l’on multiplie tous les coefficients par un même réel non nul $k$, le barycentre ne change pas. En effet, $ka\\overrightarrow{GA} + kb\\overrightarrow{GB} = k(a\\overrightarrow{GA} + b\\overrightarrow{GB}) = \\vec{0}$."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer le barycentre de deux points",
+     "etapes": [
+      "Trace le segment $[AB]$ sur ton cahier, avec une longueur facile à partager, par exemple 8 cm.",
+      "Calcule le nombre $t = \\dfrac{b}{a+b}$, où $b$ est le coefficient du second point.",
+      "Place $G$ sur la droite $(AB)$ à la distance $|t| \\times AB$ de $A$ : du côté de $B$ si $t > 0$, de l’autre côté de $A$ si $t < 0$.",
+      "Contrôle : $G$ doit être plus près du point dont le coefficient a la plus grande valeur absolue."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $AB = 8$ cm. Place $G_1$, barycentre de $(A ; 1)$ et $(B ; 3)$, puis $G_2$, barycentre de $(A ; 3)$ et $(B ; -1)$.",
+     "corrige": [
+      "Pour $G_1$ : $\\overrightarrow{AG_1} = \\dfrac{3}{4}\\overrightarrow{AB}$. On place $G_1$ sur $[AB]$ à 6 cm de $A$.",
+      "Pour $G_2$ : $\\overrightarrow{AG_2} = \\dfrac{-1}{2}\\overrightarrow{AB}$. Le nombre est négatif : $G_2$ est à 4 cm de $A$, du côté opposé à $B$.",
+      "Contrôle : $G_1$ est près de $B$, qui a le plus gros coefficient. $G_2$ est près de $A$, pour la même raison."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La propriété fondamentale"
+    },
+    {
+     "t": "p",
+     "texte": "Soit $M$ un point quelconque. On écrit $\\overrightarrow{MA} = \\overrightarrow{MG} + \\overrightarrow{GA}$ et de même pour $B$. Alors $a\\overrightarrow{MA} + b\\overrightarrow{MB} = (a+b)\\overrightarrow{MG} + a\\overrightarrow{GA} + b\\overrightarrow{GB}$. Les deux derniers termes s’annulent."
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour tout point $M$ : $a\\overrightarrow{MA} + b\\overrightarrow{MB} = (a+b)\\overrightarrow{MG}$."
+    },
+    {
+     "t": "p",
+     "texte": "Cette égalité remplace deux vecteurs par un seul. Si l’on prend $M = O$, origine d’un repère, elle donne les coordonnées de $G$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "x_G = \\dfrac{a x_A + b x_B}{a+b} \\qquad y_G = \\dfrac{a y_A + b y_B}{a+b}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans un repère, $A(1 ; 2)$ et $B(7 ; -1)$. Calcule les coordonnées du barycentre $G$ de $(A ; 2)$ et $(B ; 1)$.",
+     "corrige": [
+      "La somme des coefficients vaut 3, elle est non nulle.",
+      "$x_G = \\dfrac{2 \\times 1 + 1 \\times 7}{3} = 3$ et $y_G = \\dfrac{2 \\times 2 + 1 \\times (-1)}{3} = 1$.",
+      "Donc $G(3 ; 1)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans la formule $\\overrightarrow{AG} = \\dfrac{b}{a+b}\\overrightarrow{AB}$, le numérateur est le coefficient de l’autre point, $B$, et non celui de $A$. Vérifie toujours que $G$ penche vers le point le plus lourd."
+    },
+    {
+     "t": "methode",
+     "titre": "Écrire un point comme barycentre",
+     "etapes": [
+      "Pars d’une égalité vectorielle, par exemple $\\overrightarrow{AM} = k\\,\\overrightarrow{AB}$.",
+      "Fais partir tous les vecteurs de $M$ avec la relation de Chasles.",
+      "Range l’égalité sous la forme $a\\overrightarrow{MA} + b\\overrightarrow{MB} = \\vec{0}$ et lis les coefficients."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$C$ est le point tel que $\\overrightarrow{AC} = \\dfrac{2}{5}\\overrightarrow{AB}$. Écris $C$ comme barycentre de $A$ et $B$.",
+     "corrige": [
+      "On a $5\\overrightarrow{AC} = 2\\overrightarrow{AB} = 2(\\overrightarrow{AC} + \\overrightarrow{CB})$.",
+      "Donc $3\\overrightarrow{AC} = 2\\overrightarrow{CB}$, soit $3\\overrightarrow{CA} + 2\\overrightarrow{CB} = \\vec{0}$.",
+      "$C$ est le barycentre de $(A ; 3)$ et $(B ; 2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$AB = 6$ cm. Détermine l’ensemble des points $M$ tels que $\\|2\\overrightarrow{MA} + \\overrightarrow{MB}\\| = 9$.",
+     "corrige": [
+      "Soit $G$ le barycentre de $(A ; 2)$ et $(B ; 1)$. Alors $2\\overrightarrow{MA} + \\overrightarrow{MB} = 3\\overrightarrow{MG}$.",
+      "L’égalité devient $3MG = 9$, donc $MG = 3$.",
+      "L’ensemble est le cercle de centre $G$ et de rayon 3 cm, avec $AG = \\dfrac{1}{3}AB = 2$ cm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-barycentres-2",
+   "chapitre": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+   "titre": "Leçon 2 : plusieurs points, associativité et espace",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une plaque triangulaire en tôle tient en équilibre sur la pointe d’un clou si le clou est placé sous un point bien précis. Ce point dépend des trois sommets à la fois. On étend donc le barycentre à trois points, puis à autant de points que l’on veut, dans le plan et dans l’espace."
+    },
+    {
+     "t": "titre",
+     "texte": "Barycentre de plusieurs points"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit des points pondérés $(A_1 ; a_1)$, $\\dots$, $(A_n ; a_n)$ de somme $s = a_1 + \\dots + a_n \\ne 0$. Leur barycentre est l’unique point $G$ tel que $a_1\\overrightarrow{GA_1} + \\dots + a_n\\overrightarrow{GA_n} = \\vec{0}$."
+    },
+    {
+     "t": "p",
+     "texte": "La démonstration de la propriété fondamentale reste la même : on introduit $G$ dans chaque vecteur avec Chasles. Pour tout point $M$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "a_1\\overrightarrow{MA_1} + \\dots + a_n\\overrightarrow{MA_n} = s\\,\\overrightarrow{MG}"
+    },
+    {
+     "t": "p",
+     "texte": "En prenant $M = A_1$, on obtient un moyen de construire $G$. Dans un repère de l’espace, chaque coordonnée de $G$ est la moyenne pondérée des coordonnées : $z_G = \\dfrac{a_1 z_1 + \\dots + a_n z_n}{s}$, et de même pour $x_G$ et $y_G$."
+    },
+    {
+     "t": "titre",
+     "texte": "L’associativité, l’outil le plus puissant"
+    },
+    {
+     "t": "retenir",
+     "texte": "On ne change pas le barycentre en remplaçant plusieurs points par leur barycentre partiel, affecté de la somme de leurs coefficients, à condition que cette somme partielle soit non nulle."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi ? Prenons trois points avec $a + b \\ne 0$ et soit $H$ le barycentre de $(A ; a)$ et $(B ; b)$. La propriété fondamentale appliquée en $G$ donne $a\\overrightarrow{GA} + b\\overrightarrow{GB} = (a+b)\\overrightarrow{GH}$. L’égalité qui définit $G$ devient $(a+b)\\overrightarrow{GH} + c\\overrightarrow{GC} = \\vec{0}$. Donc $G$ est le barycentre de $(H ; a+b)$ et $(C ; c)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$ABC$ est un triangle. Construis le barycentre $G$ de $(A ; 1)$, $(B ; 2)$ et $(C ; 3)$.",
+     "corrige": [
+      "Soit $H$ le barycentre de $(A ; 1)$ et $(B ; 2)$ : $\\overrightarrow{AH} = \\dfrac{2}{3}\\overrightarrow{AB}$. Place $H$ aux deux tiers de $[AB]$ en partant de $A$.",
+      "Par associativité, $G$ est le barycentre de $(H ; 3)$ et $(C ; 3)$.",
+      "Les deux coefficients sont égaux : $G$ est le milieu de $[HC]$. Trace $[HC]$ et place son milieu."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le centre de gravité d’un triangle"
+    },
+    {
+     "t": "p",
+     "texte": "Le centre de gravité $G$ du triangle $ABC$ est l’isobarycentre des trois sommets, par exemple avec les coefficients 1, 1, 1. Soit $I$ le milieu de $[BC]$, c’est-à-dire le barycentre de $(B ; 1)$ et $(C ; 1)$. Par associativité, $G$ est le barycentre de $(A ; 1)$ et $(I ; 2)$."
+    },
+    {
+     "t": "formule",
+     "texte": "\\overrightarrow{AG} = \\dfrac{2}{3}\\,\\overrightarrow{AI}"
+    },
+    {
+     "t": "p",
+     "texte": "On retrouve un résultat connu : $G$ est sur la médiane $(AI)$, aux deux tiers à partir du sommet. Le même raisonnement vaut pour les deux autres médianes, donc les trois médianes passent par $G$. L’associativité est ainsi un moyen de prouver que des droites sont concourantes, c’est-à-dire passent par un même point."
+    },
+    {
+     "t": "methode",
+     "titre": "Prouver un alignement ou un concours",
+     "etapes": [
+      "Choisis des coefficients qui font apparaître les points donnés comme des barycentres partiels.",
+      "Définis $G$, barycentre de tous les points pondérés.",
+      "Regroupe d’une première façon : $G$ est sur une première droite.",
+      "Regroupe d’une autre façon : $G$ est sur une autre droite. Les droites se coupent donc en $G$, ou les points sont alignés avec $G$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$, $J$ vérifie $\\overrightarrow{AJ} = \\dfrac{2}{3}\\overrightarrow{AC}$, et $K$ est le barycentre de $(B ; 1)$ et $(C ; 2)$. Montre que $(BJ)$, $(CI)$ et $(AK)$ sont concourantes.",
+     "corrige": [
+      "$I$ est le barycentre de $(A ; 1)$ et $(B ; 1)$. $J$ est le barycentre de $(A ; 1)$ et $(C ; 2)$.",
+      "Soit $G$ le barycentre de $(A ; 1)$, $(B ; 1)$, $(C ; 2)$.",
+      "Avec $I$ : $G$ est le barycentre de $(I ; 2)$ et $(C ; 2)$, donc $G \\in (CI)$.",
+      "Avec $J$ : $G$ est le barycentre de $(J ; 3)$ et $(B ; 1)$, donc $G \\in (BJ)$.",
+      "Avec $K$, barycentre de $(B ; 1)$ et $(C ; 2)$ : $G$ est le barycentre de $(A ; 1)$ et $(K ; 3)$, donc $G \\in (AK)$.",
+      "Les trois droites passent par $G$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Avant de regrouper, vérifie que la somme partielle n’est pas nulle. Avec $(A ; 1)$, $(B ; -1)$, $(C ; 2)$, on ne peut pas regrouper $A$ et $B$ : ils n’ont pas de barycentre. Regroupe $A$ et $C$ à la place."
+    },
+    {
+     "t": "titre",
+     "texte": "Dans l’espace : le tétraèdre"
+    },
+    {
+     "t": "p",
+     "texte": "Un tétraèdre est un solide à quatre sommets $A$, $B$, $C$, $D$ non dans un même plan, et quatre faces triangulaires. Pour le dessiner, trace un triangle $BCD$ avec le côté $[BD]$ en pointillés, place $A$ au-dessus, puis relie $A$ aux trois autres sommets. Soit $G$ l’isobarycentre des quatre sommets et $G_A$ le centre de gravité de la face $BCD$."
+    },
+    {
+     "t": "p",
+     "texte": "Par associativité, $G$ est le barycentre de $(A ; 1)$ et $(G_A ; 3)$, donc $\\overrightarrow{AG} = \\dfrac{3}{4}\\overrightarrow{AG_A}$. Les quatre droites qui joignent un sommet au centre de gravité de la face opposée sont donc concourantes en $G$."
+    },
+    {
+     "t": "p",
+     "texte": "On peut aussi regrouper par paires. Si $I$ est le milieu de $[AB]$ et $J$ le milieu de $[CD]$, alors $G$ est le barycentre de $(I ; 2)$ et $(J ; 2)$ : c’est le milieu de $[IJ]$."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$A(0 ; 0 ; 4)$, $B(3 ; 0 ; 0)$ et $C(0 ; 6 ; 0)$. Calcule les coordonnées du barycentre $G$ de $(A ; 1)$, $(B ; 2)$, $(C ; 1)$.",
+     "corrige": [
+      "La somme des coefficients vaut 4.",
+      "$x_G = \\dfrac{2 \\times 3}{4} = 1{,}5$, $y_G = \\dfrac{6}{4} = 1{,}5$, $z_G = \\dfrac{4}{4} = 1$.",
+      "Donc $G(1{,}5 ; 1{,}5 ; 1)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABCD$ est un quadrilatère. On note $I$, $J$, $K$, $L$ les milieux de $[AB]$, $[BC]$, $[CD]$, $[DA]$. Montre que $(IK)$ et $(JL)$ se coupent en leur milieu.",
+     "corrige": [
+      "Soit $G$ l’isobarycentre de $A$, $B$, $C$, $D$.",
+      "En regroupant $A$, $B$ puis $C$, $D$ : $G$ est le barycentre de $(I ; 2)$ et $(K ; 2)$, donc le milieu de $[IK]$.",
+      "En regroupant $B$, $C$ puis $D$, $A$ : $G$ est le milieu de $[JL]$.",
+      "Les deux segments ont le même milieu : $IJKL$ est un parallélogramme."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-barycentres-3",
+   "chapitre": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+   "titre": "Leçon 3 : réduction de sommes et lignes de niveau",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une antenne doit être placée de façon que la somme des carrés de ses distances à trois villages reste sous une valeur donnée. Ou bien on cherche tous les points deux fois plus loin d’un puits que d’un autre. Ces questions portent sur des sommes du type $a MA^2 + b MB^2$. Le barycentre permet de les résoudre sans calculs lourds."
+    },
+    {
+     "t": "titre",
+     "texte": "La fonction vectorielle"
+    },
+    {
+     "t": "definition",
+     "texte": "À des points pondérés on associe la fonction vectorielle de Leibniz : $M \\mapsto a\\overrightarrow{MA} + b\\overrightarrow{MB} + c\\overrightarrow{MC}$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Somme des coefficients",
+      "La fonction vectorielle"
+     ],
+     "lignes": [
+      [
+       "$s \\ne 0$",
+       "vaut $s\\,\\overrightarrow{MG}$ et dépend de $M$"
+      ],
+      [
+       "$s = 0$",
+       "est un vecteur constant, le même pour tout $M$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour le second cas, prenons $2\\overrightarrow{MA} - \\overrightarrow{MB} - \\overrightarrow{MC}$. Fais partir tout de $A$ : le résultat vaut $-\\overrightarrow{AB} - \\overrightarrow{AC}$. Le point $M$ a disparu."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$ABC$ est un triangle de centre de gravité $G$, et $I$ est le milieu de $[BC]$. Détermine les points $M$ tels que $\\|\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}\\| = \\|2\\overrightarrow{MA} - \\overrightarrow{MB} - \\overrightarrow{MC}\\|$.",
+     "corrige": [
+      "Le membre de gauche vaut $3MG$.",
+      "Dans le membre de droite, la somme des coefficients est nulle : il vaut $\\|\\overrightarrow{AB} + \\overrightarrow{AC}\\| = 2AI$.",
+      "On obtient $MG = \\dfrac{2}{3}AI = AG$.",
+      "L’ensemble est le cercle de centre $G$ passant par $A$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La fonction scalaire"
+    },
+    {
+     "t": "p",
+     "texte": "On pose $f(M) = a MA^2 + b MB^2 + c MC^2$. Rappelle-toi que $MA^2 = \\overrightarrow{MA} \\cdot \\overrightarrow{MA}$. Si $s \\ne 0$, introduisons $G$ : $MA^2 = MG^2 + 2\\overrightarrow{MG} \\cdot \\overrightarrow{GA} + GA^2$."
+    },
+    {
+     "t": "p",
+     "texte": "On multiplie par $a$, on fait de même avec $b$ et $c$, puis on additionne. Les doubles produits donnent $2\\overrightarrow{MG} \\cdot (a\\overrightarrow{GA} + b\\overrightarrow{GB} + c\\overrightarrow{GC})$, qui est nul."
+    },
+    {
+     "t": "formule",
+     "texte": "f(M) = s\\,MG^2 + f(G)"
+    },
+    {
+     "t": "retenir",
+     "texte": "Théorème de Leibniz : si $s \\ne 0$, résoudre $f(M) = k$ revient à résoudre $MG^2 = \\dfrac{k - f(G)}{s}$. Si le second membre est positif, c’est un cercle dans le plan et une sphère dans l’espace. S’il est nul, c’est le point $G$. S’il est négatif, l’ensemble est vide."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver l’ensemble des points tels que $f(M) = k$",
+     "etapes": [
+      "Calcule la somme $s$ des coefficients.",
+      "Si $s \\ne 0$, place $G$ puis calcule $GA^2$, $GB^2$, $GC^2$ pour obtenir $f(G)$.",
+      "Écris $s\\,MG^2 + f(G) = k$, isole $MG^2$ et conclus.",
+      "Si $s = 0$, choisis un point et développe : il reste un produit scalaire du premier degré en $M$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "$AB = 6$ cm. Détermine l’ensemble des points $M$ du plan tels que $MA^2 + 2MB^2 = 36$.",
+     "corrige": [
+      "$s = 3$. Le barycentre $G$ de $(A ; 1)$ et $(B ; 2)$ vérifie $\\overrightarrow{AG} = \\dfrac{2}{3}\\overrightarrow{AB}$, donc $GA = 4$ et $GB = 2$.",
+      "$f(G) = 16 + 2 \\times 4 = 24$.",
+      "$3MG^2 + 24 = 36$ donne $MG^2 = 4$.",
+      "L’ensemble est le cercle de centre $G$ et de rayon 2 cm."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand la somme est nulle"
+    },
+    {
+     "t": "p",
+     "texte": "Étudions $MA^2 - MB^2 = k$. Soit $I$ le milieu de $[AB]$. On factorise comme une différence de carrés : $MA^2 - MB^2 = (\\overrightarrow{MA} - \\overrightarrow{MB}) \\cdot (\\overrightarrow{MA} + \\overrightarrow{MB})$. Le premier facteur vaut $\\overrightarrow{BA}$ et le second $2\\overrightarrow{MI}$."
+    },
+    {
+     "t": "formule",
+     "texte": "MA^2 - MB^2 = 2\\,\\overrightarrow{AB} \\cdot \\overrightarrow{IM}"
+    },
+    {
+     "t": "p",
+     "texte": "Soit $H$ le projeté orthogonal de $M$ sur $(AB)$. Alors $\\overrightarrow{AB} \\cdot \\overrightarrow{IM} = AB \\times \\overline{IH}$, où $\\overline{IH}$ est la mesure algébrique, positive vers $B$. Donc $H$ est fixe et l’ensemble cherché est la droite perpendiculaire à $(AB)$ en $H$."
+    },
+    {
+     "t": "titre",
+     "texte": "Le rapport des distances"
+    },
+    {
+     "t": "p",
+     "texte": "Chercher les points tels que $\\dfrac{MA}{MB} = r$, avec $r > 0$ et $r \\ne 1$, revient à résoudre $MA^2 - r^2 MB^2 = 0$. La somme $1 - r^2$ n’est pas nulle : le théorème de Leibniz donne un cercle. Si $r = 1$, on obtient la médiatrice de $[AB]$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$AB = 6$ cm. Détermine les points $M$ tels que $MA = 2MB$.",
+     "corrige": [
+      "On résout $MA^2 - 4MB^2 = 0$. Le barycentre $G$ de $(A ; 1)$ et $(B ; -4)$ vérifie $\\overrightarrow{AG} = \\dfrac{4}{3}\\overrightarrow{AB}$, donc $GA = 8$ et $GB = 2$.",
+      "$f(G) = 64 - 4 \\times 4 = 48$ et $s = -3$.",
+      "$-3MG^2 + 48 = 0$ donne $MG = 4$.",
+      "L’ensemble est le cercle de centre $G$ et de rayon 4 cm. Il coupe $(AB)$ à 4 cm et à 12 cm de $A$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$f(G)$ n’est pas nul en général. Ne remplace jamais $aMA^2 + bMB^2$ par $s\\,MG^2$ seul : il manque la constante."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est équilatéral de côté 3 cm. Détermine les points $M$ du plan tels que $MA^2 + MB^2 + MC^2 = 21$.",
+     "corrige": [
+      "$G$ est le centre de gravité et $s = 3$. La hauteur vaut $\\dfrac{3\\sqrt{3}}{2}$, donc $GA = \\dfrac{2}{3} \\times \\dfrac{3\\sqrt{3}}{2} = \\sqrt{3}$.",
+      "$f(G) = 3 \\times 3 = 9$.",
+      "$3MG^2 + 9 = 21$ donne $MG^2 = 4$. C’est le cercle de centre $G$ et de rayon 2 cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$AB = 4$ cm et $I$ est le milieu de $[AB]$. Détermine les points $M$ tels que $MA^2 - MB^2 = 8$.",
+     "corrige": [
+      "On a $MA^2 - MB^2 = 2 \\times AB \\times \\overline{IH} = 8\\,\\overline{IH}$.",
+      "Donc $\\overline{IH} = 1$ : $H$ est à 1 cm de $I$, vers $B$.",
+      "L’ensemble est la perpendiculaire à $(AB)$ passant par $H$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-barycentres-4",
+   "chapitre": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+   "titre": "Exercices corrigés : calculs barycentriques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Cherche chaque exercice avant de lire le corrigé. Fais toujours une figure : elle montre vite une erreur de signe."
+    },
+    {
+     "t": "p",
+     "texte": "Comment reconnaître qu’il faut un barycentre ? Trois indices : un énoncé avec des vecteurs affectés de nombres, une demande d’alignement ou de concours, ou une somme de carrés de distances à des points fixes. Dans les trois cas, commence par calculer la somme des coefficients. Elle décide de toute la suite."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question posée",
+      "Outil à utiliser"
+     ],
+     "lignes": [
+      [
+       "Placer un point défini par des vecteurs",
+       "La formule du barycentre ou l’associativité"
+      ],
+      [
+       "Prouver un alignement",
+       "Un point barycentre de deux autres"
+      ],
+      [
+       "Prouver un concours",
+       "Deux ou trois regroupements différents"
+      ],
+      [
+       "Norme d’une somme de vecteurs",
+       "La réduction avec la somme des coefficients"
+      ],
+      [
+       "Somme de carrés de distances",
+       "Le théorème de Leibniz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un dernier réflexe : vérifie ton résultat sur un point facile. Si tu trouves un cercle, choisis un point de ce cercle situé sur la droite $(AB)$, calcule ses distances et remplace dans l’égalité de départ."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$A(-2 ; 3)$ et $B(4 ; 0)$. Calcule les coordonnées du barycentre de $(A ; -1)$ et $(B ; 4)$.",
+     "corrige": [
+      "La somme vaut 3.",
+      "$x_G = \\dfrac{2 + 16}{3} = 6$ et $y_G = \\dfrac{-3 + 0}{3} = -1$. Donc $G(6 ; -1)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$G$ est le barycentre de $(A ; 2)$ et $(B ; 5)$. Exprime $\\overrightarrow{AG}$ puis $\\overrightarrow{BG}$ en fonction de $\\overrightarrow{AB}$.",
+     "corrige": [
+      "$\\overrightarrow{AG} = \\dfrac{5}{7}\\overrightarrow{AB}$.",
+      "$\\overrightarrow{BG} = \\dfrac{2}{7}\\overrightarrow{BA} = -\\dfrac{2}{7}\\overrightarrow{AB}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$ABCD$ est un parallélogramme de centre $O$. Quel est le barycentre de $(A ; 1)$, $(B ; 2)$, $(C ; 1)$, $(D ; 2)$ ?",
+     "corrige": [
+      "$O$ est le milieu de $[AC]$ : on remplace $A$ et $C$ par $(O ; 2)$.",
+      "$O$ est aussi le milieu de $[BD]$ : on remplace $B$ et $D$ par $(O ; 4)$.",
+      "Le barycentre est $O$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est un triangle. $G$ est le barycentre de $(A ; 2)$, $(B ; 1)$, $(C ; 1)$. La droite $(BG)$ coupe $(AC)$ en $E$. Détermine la position de $E$.",
+     "corrige": [
+      "Soit $E'$ le barycentre de $(A ; 2)$ et $(C ; 1)$. Ce point est sur $(AC)$.",
+      "Par associativité, $G$ est le barycentre de $(E' ; 3)$ et $(B ; 1)$, donc $E'$ est sur $(BG)$.",
+      "Ainsi $E = E'$ et $\\overrightarrow{AE} = \\dfrac{1}{3}\\overrightarrow{AC}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Trois boutiques sont en $A(0 ; 0)$, $B(8 ; 0)$ et $C(2 ; 6)$, en kilomètres. Elles reçoivent chaque jour 3, 2 et 1 livraisons. Un dépôt est placé au barycentre des trois points avec ces coefficients. Donne ses coordonnées et sa distance à $A$.",
+     "corrige": [
+      "La somme vaut 6.",
+      "$x_G = \\dfrac{0 + 16 + 2}{6} = 3$ et $y_G = \\dfrac{6}{6} = 1$.",
+      "$AG = \\sqrt{3^2 + 1^2} = \\sqrt{10} \\approx 3{,}16$ km."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est un triangle. Détermine les points $M$ tels que $\\|\\overrightarrow{MA} + \\overrightarrow{MB} + 2\\overrightarrow{MC}\\| = \\|\\overrightarrow{MA} + \\overrightarrow{MB} - 2\\overrightarrow{MC}\\|$.",
+     "corrige": [
+      "Soit $I$ le milieu de $[AB]$ et $G$ le barycentre de $(A ; 1)$, $(B ; 1)$, $(C ; 2)$, c’est-à-dire le milieu de $[IC]$.",
+      "À gauche : $4MG$. À droite, la somme est nulle. En partant de $C$, on trouve $\\overrightarrow{CA} + \\overrightarrow{CB} = 2\\overrightarrow{CI}$, de norme $2CI$.",
+      "Donc $MG = \\dfrac{CI}{2}$. C’est le cercle de centre $G$ passant par $I$ et par $C$, de diamètre $[IC]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est un triangle. $E$ vérifie $\\overrightarrow{AE} = \\dfrac{1}{3}\\overrightarrow{AB}$, $F$ est le milieu de $[AC]$ et $D$ vérifie $\\overrightarrow{BD} = 2\\overrightarrow{BC}$. Montre que les points $D$, $E$, $F$ sont alignés.",
+     "corrige": [
+      "On écrit chaque point comme un barycentre. $E$ est le barycentre de $(A ; 2)$ et $(B ; 1)$. $F$ est le barycentre de $(A ; 1)$ et $(C ; 1)$. $D$ est le barycentre de $(B ; -1)$ et $(C ; 2)$.",
+      "On choisit des coefficients qui font disparaître $A$ : $E$ donne $3\\overrightarrow{ME} = 2\\overrightarrow{MA} + \\overrightarrow{MB}$, et $F$ donne $2\\overrightarrow{MF} = \\overrightarrow{MA} + \\overrightarrow{MC}$.",
+      "Donc $3\\overrightarrow{ME} - 4\\overrightarrow{MF} = \\overrightarrow{MB} - 2\\overrightarrow{MC}$. Or $\\overrightarrow{MD} = -\\overrightarrow{MB} + 2\\overrightarrow{MC}$.",
+      "Ainsi $\\overrightarrow{MD} = 4\\overrightarrow{MF} - 3\\overrightarrow{ME}$ : $D$ est le barycentre de $(F ; 4)$ et $(E ; -3)$.",
+      "Il est donc sur la droite $(EF)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABC$ est un triangle rectangle en $A$ avec $AB = 3$ et $AC = 4$. 1. Construis $G$, barycentre de $(A ; 2)$, $(B ; -1)$, $(C ; 1)$. 2. Calcule $GA^2$, $GB^2$, $GC^2$. 3. Détermine les points $M$ tels que $2MA^2 - MB^2 + MC^2 = 15$.",
+     "corrige": [
+      "On place le repère d’origine $A$ avec $B(3 ; 0)$ et $C(0 ; 4)$. La somme vaut 2.",
+      "$x_G = \\dfrac{-3}{2}$ et $y_G = \\dfrac{4}{2} = 2$.",
+      "$GA^2 = 2{,}25 + 4 = 6{,}25$, $GB^2 = 20{,}25 + 4 = 24{,}25$, $GC^2 = 2{,}25 + 4 = 6{,}25$.",
+      "$f(G) = 12{,}5 - 24{,}25 + 6{,}25 = -5{,}5$.",
+      "$2MG^2 - 5{,}5 = 15$ donne $MG^2 = 10{,}25 = \\dfrac{41}{4}$.",
+      "L’ensemble est le cercle de centre $G$ et de rayon $\\dfrac{\\sqrt{41}}{2} \\approx 3{,}20$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABCD$ est un tétraèdre. $G$ est le barycentre de $(A ; 1)$, $(B ; 1)$, $(C ; 1)$, $(D ; 3)$. Soit $K$ le centre de gravité de $ABC$. 1. Situe $G$ sur $[DK]$. 2. Détermine les points $M$ de l’espace tels que $\\|\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + 3\\overrightarrow{MD}\\| = 12$.",
+     "corrige": [
+      "On remplace $A$, $B$, $C$ par $(K ; 3)$. $G$ est le barycentre de $(K ; 3)$ et $(D ; 3)$ : c’est le milieu de $[DK]$.",
+      "La somme des coefficients vaut 6, donc la somme vectorielle vaut $6\\overrightarrow{MG}$.",
+      "$6MG = 12$ donne $MG = 2$. C’est la sphère de centre $G$ et de rayon 2."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Pour tout réel $t$ différent de $-1$, on note $G_t$ le barycentre de $(A ; 1)$ et $(B ; t)$. 1. Exprime $\\overrightarrow{AG_t}$. 2. Pour quelle valeur de $t$ a-t-on $\\overrightarrow{AG_t} = 3\\overrightarrow{AB}$ ? 3. Quel point de la droite $(AB)$ n’est jamais obtenu ?",
+     "corrige": [
+      "$\\overrightarrow{AG_t} = \\dfrac{t}{1+t}\\overrightarrow{AB}$.",
+      "$\\dfrac{t}{1+t} = 3$ donne $t = 3 + 3t$, soit $t = -\\dfrac{3}{2}$.",
+      "On cherche à résoudre $\\dfrac{t}{1+t} = k$. Cela donne $t(1-k) = k$. Il n’y a pas de solution quand $k = 1$ : le point $B$ n’est jamais obtenu."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais placer un barycentre et calculer ses coordonnées, dans le plan et dans l’espace.",
+      "Je sais utiliser l’associativité pour prouver un alignement ou un concours.",
+      "Je sais réduire une somme de vecteurs, que la somme des coefficients soit nulle ou non.",
+      "Je sais trouver les ensembles de points définis par des sommes de carrés de distances.",
+      "Je sais contrôler une somme partielle avant de regrouper."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-transformations-1",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Leçon 1 : applications affines, translations, homothéties",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sur ton téléphone, tu fais glisser une photo, tu l’agrandis avec deux doigts, tu la retournes comme dans un miroir. Chaque geste déplace tous les points de l’image selon une règle précise. En mathématiques, ces règles sont des transformations."
+    },
+    {
+     "t": "titre",
+     "texte": "Transformations et applications affines"
+    },
+    {
+     "t": "definition",
+     "texte": "Une application du plan associe à chaque point $M$ un point unique $M'$, appelé image de $M$. C’est une transformation si chaque point du plan a exactement un antécédent, c’est-à-dire un point dont il est l’image."
+    },
+    {
+     "t": "definition",
+     "texte": "Une application $f$ du plan dans le plan est affine s’il existe une application linéaire $\\varphi$ sur les vecteurs telle que, pour tous points $M$ et $N$ : $\\overrightarrow{M'N'} = \\varphi(\\overrightarrow{MN})$."
+    },
+    {
+     "t": "p",
+     "texte": "Linéaire veut dire que $\\varphi(\\vec{u} + \\vec{v}) = \\varphi(\\vec{u}) + \\varphi(\\vec{v})$ et $\\varphi(k\\vec{u}) = k\\,\\varphi(\\vec{u})$."
+    },
+    {
+     "t": "p",
+     "texte": "Dans un repère, une application affine s’écrit toujours avec deux formules du premier degré :"
+    },
+    {
+     "t": "formule",
+     "texte": "x' = ax + by + e \\qquad y' = cx + dy + f"
+    },
+    {
+     "t": "p",
+     "texte": "Les nombres $a$, $b$, $c$, $d$ décrivent $\\varphi$. Les nombres $e$ et $f$ sont les coordonnées de l’image de l’origine. L’application est une transformation exactement quand $ad - bc \\ne 0$, car on peut alors retrouver $x$ et $y$ à partir de $x'$ et $y'$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Une application affine transforme des points alignés en points alignés, conserve les barycentres, donc les milieux. Une transformation affine conserve aussi le parallélisme."
+    },
+    {
+     "t": "p",
+     "texte": "Démontrons la conservation du barycentre. Si $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$ avec $a+b \\ne 0$, on applique $\\varphi$, qui est linéaire : $a\\overrightarrow{G'A'} + b\\overrightarrow{G'B'} = \\vec{0}$. Donc $G'$ est le barycentre de $(A' ; a)$ et $(B' ; b)$."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver les points invariants",
+     "etapes": [
+      "Un point invariant est un point égal à son image. Écris $x' = x$ et $y' = y$.",
+      "Résous le système obtenu.",
+      "Conclus : aucun point, un seul point, une droite entière, ou tout le plan."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $f$ définie par $x' = 2x + y - 1$ et $y' = x + 2y - 1$. Est-ce une transformation ? Quels sont ses points invariants ?",
+     "corrige": [
+      "$ad - bc = 4 - 1 = 3 \\ne 0$ : c’est une transformation.",
+      "$x = 2x + y - 1$ donne $x + y = 1$. La seconde équation donne aussi $x + y = 1$.",
+      "L’ensemble des points invariants est la droite d’équation $x + y = 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Déterminer une application affine"
+    },
+    {
+     "t": "p",
+     "texte": "Trois points non alignés et leurs trois images suffisent pour connaître une application affine du plan. En effet, les vecteurs $\\overrightarrow{OI}$ et $\\overrightarrow{OJ}$ forment une base, et les images de $O$, $I$, $J$ fixent les six nombres $a$, $b$, $c$, $d$, $e$, $f$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve l’application affine qui envoie $O(0 ; 0)$ sur $(1 ; 2)$, $I(1 ; 0)$ sur $(3 ; 2)$ et $J(0 ; 1)$ sur $(1 ; 5)$.",
+     "corrige": [
+      "L’image de $O$ donne $e = 1$ et $f = 2$.",
+      "L’image de $I$ donne $a + 1 = 3$ et $c + 2 = 2$, donc $a = 2$ et $c = 0$.",
+      "L’image de $J$ donne $b + 1 = 1$ et $d + 2 = 5$, donc $b = 0$ et $d = 3$.",
+      "Ainsi $x' = 2x + 1$ et $y' = 3y + 2$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Translations et homothéties"
+    },
+    {
+     "t": "definition",
+     "texte": "La translation de vecteur $\\vec{u}$ associe à $M$ le point $M'$ tel que $\\overrightarrow{MM'} = \\vec{u}$. Si $\\vec{u}(p ; q)$, alors $x' = x + p$ et $y' = y + q$."
+    },
+    {
+     "t": "definition",
+     "texte": "L’homothétie de centre $\\Omega$ et de rapport $k \\ne 0$ associe à $M$ le point $M'$ tel que $\\overrightarrow{\\Omega M'} = k\\,\\overrightarrow{\\Omega M}$. Avec $\\Omega(p ; q)$ : $x' - p = k(x - p)$ et $y' - q = k(y - q)$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour une homothétie, $\\overrightarrow{M'N'} = k\\,\\overrightarrow{MN}$. Elle multiplie donc les longueurs par $|k|$, les aires par $k^2$, et envoie une droite sur une droite parallèle. Si $k > 0$, $M'$ est du même côté de $\\Omega$ que $M$. Si $k < 0$, il est de l’autre côté."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer l’image d’un triangle par une homothétie",
+     "etapes": [
+      "Place le centre $\\Omega$ et les sommets $A$, $B$, $C$.",
+      "Trace les droites $(\\Omega A)$, $(\\Omega B)$, $(\\Omega C)$ en les prolongeant des deux côtés.",
+      "Reporte $\\Omega A' = |k| \\times \\Omega A$, du côté de $A$ si $k > 0$, de l’autre si $k < 0$. Fais de même pour $B$ et $C$.",
+      "Relie les trois images. Les côtés doivent être parallèles à ceux du triangle de départ."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reconnais la transformation $x' = -2x + 6$, $y' = -2y - 3$.",
+     "corrige": [
+      "Les coefficients de $x$ et de $y$ sont égaux à $-2$, sans terme croisé : c’est une homothétie de rapport $-2$.",
+      "Le centre est le point invariant : $x = -2x + 6$ donne $x = 2$, et $y = -2y - 3$ donne $y = -1$.",
+      "C’est l’homothétie de centre $(2 ; -1)$ et de rapport $-2$."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "La composée de deux homothéties de rapports $k$ et $k'$ est une homothétie de rapport $kk'$ si $kk' \\ne 1$, et une translation si $kk' = 1$."
+    },
+    {
+     "t": "attention",
+     "texte": "Composer veut dire appliquer l’une après l’autre. $g \\circ f$ signifie : d’abord $f$, puis $g$. En général, l’ordre change le résultat."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$h$ est l’homothétie de centre $\\Omega(1 ; 1)$ et de rapport 3. Calcule l’image de $A(2 ; 4)$.",
+     "corrige": [
+      "$x' - 1 = 3(2 - 1) = 3$, donc $x' = 4$.",
+      "$y' - 1 = 3(4 - 1) = 9$, donc $y' = 10$. L’image est $(4 ; 10)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$h_1$ a pour centre $O$ et pour rapport 2. $h_2$ a pour centre $B(4 ; 0)$ et pour rapport $\\dfrac{1}{2}$. Détermine $h_2 \\circ h_1$.",
+     "corrige": [
+      "On applique d’abord $h_1$ : $(x ; y)$ devient $(2x ; 2y)$.",
+      "Puis $h_2$ : $x' = 4 + \\dfrac{1}{2}(2x - 4) = x + 2$ et $y' = \\dfrac{1}{2}(2y) = y$.",
+      "Le produit des rapports vaut 1 : on trouve la translation de vecteur $(2 ; 0)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-transformations-2",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Leçon 2 : réflexions et rotations du plan",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand tu déplaces une table sans la tordre, toutes ses dimensions restent les mêmes. Les transformations qui conservent les distances s’appellent des isométries. Les deux plus importantes, après la translation, sont la réflexion et la rotation."
+    },
+    {
+     "t": "definition",
+     "texte": "Une isométrie est une transformation telle que $M'N' = MN$ pour tous points $M$ et $N$. Elle conserve les distances, les angles géométriques et les aires."
+    },
+    {
+     "t": "titre",
+     "texte": "La réflexion"
+    },
+    {
+     "t": "definition",
+     "texte": "La réflexion d’axe $\\Delta$ envoie tout point de $\\Delta$ sur lui-même, et tout autre point $M$ sur le point $M'$ tel que $\\Delta$ soit la médiatrice de $[MM']$."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire l’image d’un point par une réflexion",
+     "etapes": [
+      "Avec l’équerre, trace la perpendiculaire à $\\Delta$ passant par $M$. Elle coupe $\\Delta$ en $H$.",
+      "Prolonge au-delà de $H$.",
+      "Au compas, reporte $HM' = HM$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Axe de la réflexion",
+      "Image de $(x ; y)$"
+     ],
+     "lignes": [
+      [
+       "axe des abscisses",
+       "$(x ; -y)$"
+      ],
+      [
+       "axe des ordonnées",
+       "$(-x ; y)$"
+      ],
+      [
+       "droite $y = x$",
+       "$(y ; x)$"
+      ],
+      [
+       "droite $y = -x$",
+       "$(-y ; -x)$"
+      ],
+      [
+       "droite $x = a$",
+       "$(2a - x ; y)$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La rotation"
+    },
+    {
+     "t": "definition",
+     "texte": "La rotation de centre $\\Omega$ et d’angle $\\theta$ laisse $\\Omega$ fixe. Elle envoie $M \\ne \\Omega$ sur le point $M'$ tel que $\\Omega M' = \\Omega M$ et $(\\overrightarrow{\\Omega M}, \\overrightarrow{\\Omega M'}) = \\theta$."
+    },
+    {
+     "t": "p",
+     "texte": "L’angle est orienté : positif dans le sens contraire des aiguilles d’une montre. Avec les nombres complexes, si $\\omega$, $z$, $z'$ sont les affixes de $\\Omega$, $M$, $M'$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "z' - \\omega = e^{i\\theta}(z - \\omega)"
+    },
+    {
+     "t": "p",
+     "texte": "En effet, multiplier par $e^{i\\theta}$ garde le module et ajoute $\\theta$ à l’argument. Quand $\\theta = \\pi$, on obtient la symétrie centrale : $z' = 2\\omega - z$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule l’image de $A(3 ; 1)$ par la rotation de centre $\\Omega(1 ; 1)$ et d’angle $\\dfrac{\\pi}{2}$.",
+     "corrige": [
+      "$\\omega = 1 + i$ et $z_A = 3 + i$, donc $z_A - \\omega = 2$.",
+      "$e^{i\\pi/2} = i$, donc $z' = 1 + i + 2i = 1 + 3i$.",
+      "L’image est $(1 ; 3)$. On vérifie que $\\Omega A = \\Omega A' = 2$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour tracer l’image de $M$ par une rotation, trace le segment $[\\Omega M]$, mesure l’angle demandé avec le rapporteur à partir de ce segment, dans le bon sens, trace la demi-droite obtenue, puis reporte au compas la longueur $\\Omega M$. Pour l’image d’un triangle, fais ce travail pour chacun des trois sommets."
+    },
+    {
+     "t": "titre",
+     "texte": "Une rotation quelconque avec les coordonnées"
+    },
+    {
+     "t": "p",
+     "texte": "Pour la rotation de centre $O$ et d’angle $\\theta$, on développe $(\\cos\\theta + i\\sin\\theta)(x + iy)$. On obtient :"
+    },
+    {
+     "t": "formule",
+     "texte": "x' = x\\cos\\theta - y\\sin\\theta"
+    },
+    {
+     "t": "formule",
+     "texte": "y' = x\\sin\\theta + y\\cos\\theta"
+    },
+    {
+     "t": "titre",
+     "texte": "Composer des réflexions"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Axes",
+      "Composée de deux réflexions"
+     ],
+     "lignes": [
+      [
+       "parallèles",
+       "une translation"
+      ],
+      [
+       "sécants",
+       "une rotation"
+      ],
+      [
+       "confondus",
+       "l’identité"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’identité est la transformation qui laisse chaque point en place. Précisons. Si les axes $\\Delta$ et $\\Delta'$ sont parallèles, $s_{\\Delta'} \\circ s_{\\Delta}$ est la translation de vecteur $2\\overrightarrow{HH'}$, où $H \\in \\Delta$ et $H' \\in \\Delta'$ sont sur une même perpendiculaire. S’ils se coupent en $\\Omega$, c’est la rotation de centre $\\Omega$ et d’angle $2(\\Delta, \\Delta')$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$s_1$ est la réflexion par rapport à l’axe des abscisses et $s_2$ par rapport à la droite $y = x$. Détermine $s_2 \\circ s_1$.",
+     "corrige": [
+      "$s_1$ envoie $(x ; y)$ sur $(x ; -y)$. Puis $s_2$ échange les coordonnées : on obtient $(-y ; x)$.",
+      "C’est la rotation de centre $O$ et d’angle $\\dfrac{\\pi}{2}$.",
+      "Contrôle : l’angle entre les deux axes est $\\dfrac{\\pi}{4}$, et son double est $\\dfrac{\\pi}{2}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$s_2 \\circ s_1$ et $s_1 \\circ s_2$ ne sont pas égales en général : les angles de ces deux rotations sont opposés."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne séparément deux images du point $B(5 ; -2)$ : son image par la réflexion d’axe $x = 1$, et son image par la symétrie de centre $O$.",
+     "corrige": [
+      "Par la réflexion : $(2 - 5 ; -2) = (-3 ; -2)$.",
+      "Par la symétrie de centre $O$ : $(-5 ; 2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$ABC$ est équilatéral direct et $r$ est la rotation de centre $A$ et d’angle $\\dfrac{\\pi}{3}$. $M$ est un point et $M' = r(M)$. Montre que $CM' = BM$.",
+     "corrige": [
+      "Le triangle est direct : $(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\dfrac{\\pi}{3}$ et $AB = AC$. Donc $r(B) = C$.",
+      "On a aussi $r(M) = M'$. Une rotation conserve les distances.",
+      "Donc $CM' = BM$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-transformations-3",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Leçon 3 : les similitudes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une carte et le terrain ont la même forme, mais pas la même taille. Sur un plan à l’échelle, tous les angles sont conservés et toutes les longueurs sont divisées par le même nombre. Une transformation de ce type est une similitude."
+    },
+    {
+     "t": "definition",
+     "texte": "Une similitude de rapport $k > 0$ est une transformation telle que $M'N' = k \\times MN$ pour tous points $M$ et $N$. Les isométries sont les similitudes de rapport 1."
+    },
+    {
+     "t": "titre",
+     "texte": "Écriture complexe"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Type",
+      "Écriture, avec $a \\ne 0$"
+     ],
+     "lignes": [
+      [
+       "Similitude directe",
+       "$z' = az + b$"
+      ],
+      [
+       "Similitude indirecte",
+       "$z' = a\\overline{z} + b$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Directe veut dire qu’elle conserve les angles orientés. Indirecte veut dire qu’elle change leur signe, comme un miroir. Dans les deux cas, le rapport est $k = |a|$, car $|z'_N - z'_M| = |a| \\times |z_N - z_M|$."
+    },
+    {
+     "t": "titre",
+     "texte": "Reconnaître une similitude directe"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cas",
+      "Nature"
+     ],
+     "lignes": [
+      [
+       "$a = 1$",
+       "translation de vecteur d’affixe $b$"
+      ],
+      [
+       "$a$ réel, $a \\ne 1$",
+       "homothétie de rapport $a$"
+      ],
+      [
+       "$|a| = 1$, $a \\ne 1$",
+       "rotation d’angle $\\arg a$"
+      ],
+      [
+       "cas général, $a \\ne 1$",
+       "rotation puis homothétie de même centre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quand $a \\ne 1$, il y a un seul point invariant $\\Omega$, d’affixe $\\omega = \\dfrac{b}{1-a}$. On l’obtient en résolvant $\\omega = a\\omega + b$. En soustrayant cette égalité à $z' = az + b$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "z' - \\omega = a(z - \\omega)"
+    },
+    {
+     "t": "retenir",
+     "texte": "Une similitude directe qui n’est pas une translation a un centre $\\Omega$, un rapport $k = |a|$ et un angle $\\theta = \\arg a$. Alors $\\Omega M' = k\\,\\Omega M$ et $(\\overrightarrow{\\Omega M}, \\overrightarrow{\\Omega M'}) = \\theta$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Détermine les éléments de la similitude $z' = (1+i)z - 2i$.",
+     "corrige": [
+      "$a = 1 + i$, de module $\\sqrt{2}$ et d’argument $\\dfrac{\\pi}{4}$.",
+      "$\\omega = \\dfrac{-2i}{1 - (1+i)} = \\dfrac{-2i}{-i} = 2$.",
+      "C’est la similitude directe de centre $\\Omega(2 ; 0)$, de rapport $\\sqrt{2}$ et d’angle $\\dfrac{\\pi}{4}$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver une similitude directe connaissant deux images",
+     "etapes": [
+      "Écris $z' = az + b$ pour les deux points et leurs images.",
+      "Soustrais les deux égalités : $b$ disparaît et tu trouves $a$.",
+      "Remplace pour trouver $b$, puis cherche le centre."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve la similitude directe qui envoie $A(z_A = 1)$ sur $A'(3)$ et $B(z_B = i)$ sur $B'(1 + 2i)$.",
+     "corrige": [
+      "$a + b = 3$ et $ai + b = 1 + 2i$.",
+      "Par différence : $a(1 - i) = 2 - 2i = 2(1-i)$, donc $a = 2$.",
+      "$b = 1$. C’est $z' = 2z + 1$, une homothétie de centre $\\omega = -1$ et de rapport 2."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Pour $z' = a\\overline{z} + b$, on ne peut pas appliquer la formule $\\dfrac{b}{1-a}$. Il faut poser $z = x + iy$ et résoudre le système donné par les parties réelle et imaginaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Composer deux similitudes directes"
+    },
+    {
+     "t": "p",
+     "texte": "Si $f : z' = az + b$ et $g : z' = cz + d$, alors $g \\circ f$ a pour écriture $z' = c(az+b) + d = ca\\,z + cb + d$. C’est encore une similitude directe. Les rapports se multiplient et les angles s’ajoutent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$f : z' = 2z$ et $g : z' = iz + 1$. Détermine $g \\circ f$.",
+     "corrige": [
+      "On applique $f$ puis $g$ : $z' = i(2z) + 1 = 2iz + 1$.",
+      "Le rapport est $2 \\times 1 = 2$ et l’angle $0 + \\dfrac{\\pi}{2}$.",
+      "Le centre vérifie $\\omega = 2i\\omega + 1$, soit $\\omega = \\dfrac{1}{1-2i} = \\dfrac{1+2i}{5}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Décris la transformation $z' = 2i\\,z + 5$.",
+     "corrige": [
+      "$|2i| = 2$ et $\\arg(2i) = \\dfrac{\\pi}{2}$.",
+      "$\\omega = \\dfrac{5}{1 - 2i} = \\dfrac{5(1+2i)}{5} = 1 + 2i$.",
+      "Similitude directe de centre $(1 ; 2)$, de rapport 2 et d’angle $\\dfrac{\\pi}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $f : z' = i\\,\\overline{z}$. Montre que $f$ est une réflexion et donne son axe.",
+     "corrige": [
+      "Avec $z = x + iy$ : $z' = i(x - iy) = y + ix$.",
+      "Donc $(x ; y)$ devient $(y ; x)$.",
+      "C’est la réflexion d’axe la droite $y = x$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-transformations-4",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Leçon 4 : les transformations de l’espace",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un bâtiment, une boîte, une pièce vivent dans l’espace. Les mêmes transformations s’y définissent, avec quelques différences importantes. Pour voir la situation, dessine un cube : un carré de face, un second carré décalé vers le haut et la droite, puis les quatre arêtes qui les relient, les arêtes cachées en pointillés."
+    },
+    {
+     "t": "titre",
+     "texte": "Translations, homothéties, réflexions"
+    },
+    {
+     "t": "p",
+     "texte": "La translation de vecteur $\\vec{u}$ et l’homothétie de centre $\\Omega$ et de rapport $k$ se définissent comme dans le plan. L’homothétie multiplie les longueurs par $|k|$, les aires par $k^2$ et les volumes par $|k|^3$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un cube d’arête 2 cm est agrandi par une homothétie de rapport $-3$. Quel est le volume de son image ?",
+     "corrige": [
+      "Le volume de départ est $2^3 = 8$ cm³.",
+      "Il est multiplié par $|-3|^3 = 27$. L’image a un volume de 216 cm³."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "La réflexion par rapport à un plan $P$ laisse les points de $P$ fixes et envoie tout autre point $M$ sur $M'$ tel que $P$ soit le plan médiateur de $[MM']$, c’est-à-dire le plan perpendiculaire au segment en son milieu."
+    },
+    {
+     "t": "p",
+     "texte": "Dans un repère orthonormé, la réflexion par rapport au plan $z = 0$ envoie $(x ; y ; z)$ sur $(x ; y ; -z)$."
+    },
+    {
+     "t": "titre",
+     "texte": "La rotation autour d’un axe et le demi-tour"
+    },
+    {
+     "t": "definition",
+     "texte": "La rotation d’axe $D$ et d’angle $\\theta$ laisse fixe chaque point de $D$. Un autre point $M$ tourne de l’angle $\\theta$ dans le plan perpendiculaire à $D$ passant par $M$, autour du point où ce plan coupe $D$. Le sens dépend d’une orientation choisie de l’axe."
+    },
+    {
+     "t": "p",
+     "texte": "Le demi-tour d’axe $D$ est la rotation d’angle $\\pi$. On l’appelle aussi symétrie orthogonale par rapport à la droite $D$. Pour l’axe $(Oz)$ : $(x ; y ; z)$ devient $(-x ; -y ; z)$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour la rotation d’axe $(Oz)$ et d’angle $\\theta$, la hauteur $z$ ne change pas, et $x + iy$ est multiplié par $e^{i\\theta}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule l’image de $A(2 ; 0 ; 5)$ par la rotation d’axe $(Oz)$ orienté par $\\vec{k}$ et d’angle $\\dfrac{\\pi}{3}$.",
+     "corrige": [
+      "$x' + iy' = e^{i\\pi/3} \\times 2 = 1 + i\\sqrt{3}$.",
+      "$z' = 5$. L’image est $(1 ; \\sqrt{3} ; 5)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La réflexion par rapport à un plan quelconque"
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver l’image d’un point par une réflexion de plan",
+     "etapes": [
+      "Dans un repère orthonormé, lis un vecteur normal $\\vec{n}(a ; b ; c)$ du plan $ax + by + cz + d = 0$.",
+      "Écris la droite passant par $M$ de vecteur directeur $\\vec{n}$ : $x = x_M + at$, et de même pour $y$ et $z$.",
+      "Remplace dans l’équation du plan pour trouver le paramètre $t_H$ du projeté $H$.",
+      "L’image $M'$ correspond au paramètre $2t_H$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Détermine l’image de $M(3 ; 2 ; 4)$ par la réflexion de plan $x + y + z - 3 = 0$.",
+     "corrige": [
+      "Droite : $(3+t ; 2+t ; 4+t)$.",
+      "Dans le plan : $9 + 3t - 3 = 0$, donc $t_H = -2$.",
+      "Avec $t = -4$ : $M'(-1 ; -2 ; 0)$. Le milieu $(1 ; 0 ; 2)$ de $[MM']$ est bien dans le plan."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans le plan, un demi-tour autour d’un point est une rotation. Dans l’espace, la symétrie par rapport à un point n’est pas une rotation : elle renverse l’orientation, comme un miroir."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne séparément deux images du point $N(1 ; -4 ; 2)$ : son image par la réflexion de plan $y = 0$, et son image par le demi-tour d’axe $(Oz)$.",
+     "corrige": [
+      "Réflexion : on change le signe de $y$. On obtient $(1 ; 4 ; 2)$.",
+      "Demi-tour : on change les signes de $x$ et $y$. On obtient $(-1 ; 4 ; 2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une homothétie de centre $O$ envoie $A(1 ; 2 ; -1)$ sur $A'(-2 ; -4 ; 2)$. Trouve son rapport, puis l’image d’une boule de rayon 5 cm.",
+     "corrige": [
+      "$A'$ a pour coordonnées celles de $A$ multipliées par $-2$ : $k = -2$.",
+      "L’image d’une boule de rayon 5 cm est une boule de rayon 10 cm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-transformations-5",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Exercices corrigés : les transformations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour reconnaître une transformation, regarde d’abord ses points invariants, puis ce qu’elle fait aux longueurs et à l’orientation."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Indice observé",
+      "Transformation probable"
+     ],
+     "lignes": [
+      [
+       "Aucun point invariant, distances conservées, directions gardées",
+       "translation"
+      ],
+      [
+       "Un seul point invariant, distances conservées",
+       "rotation"
+      ],
+      [
+       "Une droite de points invariants, distances conservées, non identité",
+       "réflexion"
+      ],
+      [
+       "Toutes les distances multipliées par le même nombre",
+       "similitude"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ensuite, confirme avec un calcul : l’image d’un point choisi doit être la même avec ta description et avec la formule donnée."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$t$ est la translation de vecteur $(2 ; -5)$. Donne l’image de la droite d’équation $y = 3x + 1$.",
+     "corrige": [
+      "$x' = x + 2$ et $y' = y - 5$, donc $x = x' - 2$ et $y = y' + 5$.",
+      "$y' + 5 = 3(x' - 2) + 1$, soit $y' = 3x' - 10$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$h$ a pour centre $O$ et pour rapport $-2$. Donne l’image du cercle de centre $C(1 ; 3)$ et de rayon 2.",
+     "corrige": [
+      "Le centre devient $(-2 ; -6)$.",
+      "Le rayon est multiplié par $|-2|$ : il vaut 4."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris la rotation de centre $O$ et d’angle $\\dfrac{\\pi}{2}$ avec les coordonnées, puis donne l’image de $(4 ; 7)$.",
+     "corrige": [
+      "$z' = iz = i(x + iy) = -y + ix$, donc $x' = -y$ et $y' = x$.",
+      "L’image de $(4 ; 7)$ est $(-7 ; 4)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $f$ définie par $x' = x + 2y$ et $y' = y$. Est-ce une transformation ? une isométrie ? Quels sont les points invariants ?",
+     "corrige": [
+      "$ad - bc = 1 \\ne 0$ : c’est une transformation.",
+      "Les points $(0 ; 0)$ et $(0 ; 1)$ deviennent $(0 ; 0)$ et $(2 ; 1)$. La distance passe de 1 à $\\sqrt{5}$ : ce n’est pas une isométrie.",
+      "$x = x + 2y$ donne $y = 0$ : tous les points de l’axe des abscisses sont invariants."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "$s_1$ et $s_2$ sont les réflexions d’axes $x = 1$ et $x = 4$. Détermine $s_2 \\circ s_1$.",
+     "corrige": [
+      "$s_1$ donne $(2 - x ; y)$.",
+      "$s_2$ donne $(8 - (2 - x) ; y) = (x + 6 ; y)$.",
+      "C’est la translation de vecteur $(6 ; 0)$, soit deux fois l’écart entre les axes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve la rotation qui envoie $O$ sur $A(2)$ et $A(2)$ sur $B(2 + 2i)$.",
+     "corrige": [
+      "On pose $z' = az + b$. $b = 2$ et $2a + 2 = 2 + 2i$, donc $a = i$.",
+      "$|a| = 1$ : c’est une rotation d’angle $\\dfrac{\\pi}{2}$.",
+      "Centre : $\\omega = \\dfrac{2}{1 - i} = 1 + i$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$f$ a pour écriture $z' = (1 - i\\sqrt{3})z + i\\sqrt{3}$. 1. Donne sa nature et ses éléments. 2. Calcule l’image de $O$. 3. Un triangle d’aire 5 cm² a pour image un triangle : quelle est son aire ?",
+     "corrige": [
+      "$a = 1 - i\\sqrt{3}$, de module 2 et d’argument $-\\dfrac{\\pi}{3}$.",
+      "$1 - a = i\\sqrt{3}$, donc $\\omega = \\dfrac{i\\sqrt{3}}{i\\sqrt{3}} = 1$. Similitude directe de centre $(1 ; 0)$, de rapport 2 et d’angle $-\\dfrac{\\pi}{3}$.",
+      "L’image de $O$ a pour affixe $i\\sqrt{3}$.",
+      "Les aires sont multipliées par $k^2 = 4$ : l’aire vaut 20 cm²."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$ABCD$ est un carré direct de centre $O$, avec $(\\overrightarrow{AB}, \\overrightarrow{AD}) = \\dfrac{\\pi}{2}$. $r$ est la rotation de centre $O$ et d’angle $\\dfrac{\\pi}{2}$. $M$ est sur $[AB]$ et $N$ sur $[BC]$ avec $AM = BN$. Montre que $OMN$ est rectangle isocèle en $O$.",
+     "corrige": [
+      "Dans un carré direct, $r$ envoie $A$ sur $B$ et $B$ sur $C$.",
+      "Elle envoie donc le segment $[AB]$ sur $[BC]$ et conserve les distances.",
+      "$r(M)$ est le point de $[BC]$ à la distance $AM$ de $B$. C’est $N$.",
+      "Ainsi $ON = OM$ et l’angle $(\\overrightarrow{OM}, \\overrightarrow{ON})$ vaut $\\dfrac{\\pi}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dans l’espace, $f$ est la réflexion de plan $z = 0$ suivie de la translation de vecteur $(0 ; 0 ; 4)$. Montre que $f$ est une réflexion et précise son plan.",
+     "corrige": [
+      "$(x ; y ; z)$ devient d’abord $(x ; y ; -z)$, puis $(x ; y ; 4 - z)$.",
+      "Le point est invariant si $z = 4 - z$, soit $z = 2$.",
+      "Le milieu de $[MM']$ a pour cote 2 et $(MM')$ est perpendiculaire au plan $z = 2$. C’est la réflexion de plan $z = 2$."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais écrire et reconnaître une application affine avec ses formules.",
+      "Je sais chercher les points invariants.",
+      "Je sais construire et calculer des images par translation, homothétie, réflexion et rotation.",
+      "Je sais donner le centre, le rapport et l’angle d’une similitude directe.",
+      "Je sais reconnaître les transformations usuelles de l’espace."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-coniques-1",
+   "chapitre": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+   "titre": "Leçon 1 : foyer, directrice et parabole",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Éclaire un mur avec une lampe torche. Si tu tiens la lampe bien en face, la tache de lumière est un disque. Incline la lampe : la tache s’allonge en ovale. Incline encore : la tache ne se referme plus. Le faisceau est un cône et le mur est un plan qui le coupe. Les courbes obtenues s’appellent des coniques."
+    },
+    {
+     "t": "titre",
+     "texte": "La définition par foyer et directrice"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit une droite $D$, un point $F$ hors de $D$ et un réel $e > 0$. La conique de foyer $F$, de directrice $D$ et d’excentricité $e$ est l’ensemble des points $M$ tels que $MF = e \\times MH$, où $H$ est le projeté orthogonal de $M$ sur $D$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Excentricité",
+      "Conique"
+     ],
+     "lignes": [
+      [
+       "$0 < e < 1$",
+       "ellipse"
+      ],
+      [
+       "$e = 1$",
+       "parabole"
+      ],
+      [
+       "$e > 1$",
+       "hyperbole"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’excentricité mesure à quel point la courbe s’éloigne d’un cercle. Le cercle est à part : ses deux demi-axes sont égaux, et on le considère comme une ellipse d’excentricité nulle, sans directrice."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment utiliser la définition"
+    },
+    {
+     "t": "p",
+     "texte": "Pour trouver l’équation d’une conique à partir de son foyer et de sa directrice, on élève la condition au carré : $MF^2 = e^2 MH^2$. Les deux membres sont positifs, on ne perd donc aucun point et on n’en ajoute aucun. La distance de $M$ à une droite verticale $x = k$ est $|x - k|$, et à une droite horizontale $y = k$ elle vaut $|y - k|$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris l’équation de la conique de foyer $F(1 ; 0)$, de directrice $x = 4$ et d’excentricité $\\dfrac{1}{2}$.",
+     "corrige": [
+      "On a $MF^2 = (x-1)^2 + y^2$ et $MH^2 = (x-4)^2$.",
+      "La condition est $(x-1)^2 + y^2 = \\dfrac{1}{4}(x-4)^2$.",
+      "En multipliant par 4 : $4x^2 - 8x + 4 + 4y^2 = x^2 - 8x + 16$.",
+      "Soit $3x^2 + 4y^2 = 12$, ou $\\dfrac{x^2}{4} + \\dfrac{y^2}{3} = 1$. C’est une ellipse, ce qui est bien attendu puisque $e < 1$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’excentricité fixe la forme de la courbe et la distance du foyer à la directrice fixe sa taille. Deux paraboles sont toujours semblables : l’une est un agrandissement de l’autre."
+    },
+    {
+     "t": "titre",
+     "texte": "La parabole"
+    },
+    {
+     "t": "p",
+     "texte": "Prenons $e = 1$ : les points de la parabole sont à égale distance du foyer et de la directrice. On note $p$ la distance de $F$ à $D$, appelée paramètre. On choisit un repère où $F\\left(\\dfrac{p}{2} ; 0\\right)$ et où $D$ a pour équation $x = -\\dfrac{p}{2}$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour $M(x ; y)$, la condition $MF^2 = MH^2$ s’écrit :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\left(x - \\dfrac{p}{2}\\right)^2 + y^2 = \\left(x + \\dfrac{p}{2}\\right)^2"
+    },
+    {
+     "t": "p",
+     "texte": "On développe. Les termes $x^2$ et $\\dfrac{p^2}{4}$ se simplifient des deux côtés. Il reste $-px + y^2 = px$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Équation réduite de la parabole : $y^2 = 2px$, avec $p > 0$. Sommet $O$, axe de symétrie l’axe des abscisses, foyer $F\\left(\\dfrac{p}{2} ; 0\\right)$, directrice $x = -\\dfrac{p}{2}$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Équation",
+      "La parabole s’ouvre vers"
+     ],
+     "lignes": [
+      [
+       "$y^2 = 2px$",
+       "la droite"
+      ],
+      [
+       "$y^2 = -2px$",
+       "la gauche"
+      ],
+      [
+       "$x^2 = 2py$",
+       "le haut"
+      ],
+      [
+       "$x^2 = -2py$",
+       "le bas"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne le foyer et la directrice de la parabole $y^2 = 12x$.",
+     "corrige": [
+      "On identifie $2p = 12$, donc $p = 6$.",
+      "Le foyer est $F(3 ; 0)$ et la directrice a pour équation $x = -3$.",
+      "Contrôle avec le point $M(3 ; 6)$ : $MF = 6$ et la distance à la directrice vaut $3 + 3 = 6$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer une parabole",
+     "etapes": [
+      "Trace le repère, place le foyer $F$ et la directrice $D$.",
+      "Place le sommet $O$, à mi-chemin entre $F$ et $D$.",
+      "Choisis des valeurs de $x$ positives et calcule $y = \\sqrt{2px}$, puis place aussi $-y$.",
+      "Relie les points par une courbe lisse, sans angle au sommet."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une propriété rend la parabole utile : un rayon qui arrive parallèlement à l’axe se réfléchit vers le foyer. Les antennes paraboliques et certains cuiseurs solaires utilisent cette idée pour concentrer en un point un signal ou la chaleur."
+    },
+    {
+     "t": "titre",
+     "texte": "Construire la parabole au compas"
+    },
+    {
+     "t": "methode",
+     "titre": "Placer des points à égale distance du foyer et de la directrice",
+     "etapes": [
+      "Trace la directrice $D$ et place le foyer $F$, par exemple à 4 cm de $D$.",
+      "Trace une parallèle à $D$, à la distance $d$, du côté de $F$, avec $d$ supérieur à 2 cm.",
+      "Ouvre ton compas de $d$, pique en $F$ et coupe cette parallèle en deux points.",
+      "Recommence avec $d = 3$, puis 4, 5 et 6 cm, et relie les points obtenus."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Chaque point ainsi placé est à la distance $d$ de la directrice, à cause de la parallèle, et à la distance $d$ du foyer, à cause du compas. Il vérifie donc $MF = MH$. Si $d$ est inférieur à la moitié de la distance entre $F$ et $D$, le compas ne touche pas la droite : aucun point de la courbe n’est là."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve le point de la parabole $y^2 = 4x$ dont la distance au foyer vaut 5.",
+     "corrige": [
+      "La directrice est $x = -1$. La distance au foyer est égale à la distance à la directrice, soit $x + 1$.",
+      "$x + 1 = 5$ donne $x = 4$, puis $y^2 = 16$.",
+      "Deux points conviennent : $(4 ; 4)$ et $(4 ; -4)$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Tangente à une parabole"
+    },
+    {
+     "t": "retenir",
+     "texte": "La tangente à $y^2 = 2px$ au point $M_0(x_0 ; y_0)$ a pour équation $y\\,y_0 = p(x + x_0)$."
+    },
+    {
+     "t": "p",
+     "texte": "Preuve pour $y_0 \\ne 0$ : la relation $y^2 = 2px$ se dérive en $2y\\,y' = 2p$. La pente en $M_0$ vaut $\\dfrac{p}{y_0}$. La tangente est $y - y_0 = \\dfrac{p}{y_0}(x - x_0)$, soit $y\\,y_0 - y_0^2 = px - px_0$. Comme $y_0^2 = 2px_0$, on obtient la formule. Au sommet, elle donne $x = 0$, qui est bien la tangente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à $y^2 = 12x$ au point $(3 ; 6)$.",
+     "corrige": [
+      "$p = 6$, donc $6y = 6(x + 3)$.",
+      "La tangente a pour équation $y = x + 3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans $y^2 = 2px$, le nombre qui multiplie $x$ est $2p$ et non $p$. Divise toujours par 2 avant de placer le foyer, puis encore par 2 pour son abscisse."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Détermine le foyer et la directrice de $x^2 = 8y$.",
+     "corrige": [
+      "$2p = 8$, donc $p = 4$. La parabole s’ouvre vers le haut.",
+      "Foyer $(0 ; 2)$, directrice $y = -2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une parabole de sommet $O$ et d’axe des abscisses passe par $A(2 ; 4)$. Trouve son équation et son foyer.",
+     "corrige": [
+      "On écrit $y^2 = 2px$. Avec $A$ : $16 = 4p$, donc $p = 4$.",
+      "L’équation est $y^2 = 8x$ et le foyer est $(2 ; 0)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-coniques-2",
+   "chapitre": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+   "titre": "Leçon 2 : l’ellipse",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Plante deux piquets dans le sol, attache à chacun le bout d’une corde plus longue que l’écart entre eux, puis tends la corde avec un bâton et trace en tournant. Les jardiniers obtiennent ainsi un bel ovale. Cette courbe est une ellipse, et les deux piquets en sont les foyers."
+    },
+    {
+     "t": "definition",
+     "texte": "Soit deux points $F$ et $F'$ distants de $2c$, et $a > c$. L’ensemble des points $M$ tels que $MF + MF' = 2a$ est une ellipse de foyers $F$ et $F'$."
+    },
+    {
+     "t": "p",
+     "texte": "On prend $F(c ; 0)$ et $F'(-c ; 0)$. En isolant une racine, en élevant deux fois au carré et en posant $b^2 = a^2 - c^2$, on obtient l’équation réduite."
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1"
+    },
+    {
+     "t": "p",
+     "texte": "Voici les étapes. On part de $MF = 2a - MF'$. En élevant au carré, les termes $x^2$, $y^2$ et $c^2$ se simplifient et il reste $a \\times MF' = a^2 + cx$. On élève encore au carré : $a^2\\left((x+c)^2 + y^2\\right) = (a^2 + cx)^2$. Après simplification : $b^2x^2 + a^2y^2 = a^2b^2$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément (avec $a > b > 0$)",
+      "Valeur"
+     ],
+     "lignes": [
+      [
+       "Sommets",
+       "$(\\pm a ; 0)$ et $(0 ; \\pm b)$"
+      ],
+      [
+       "Grand axe et petit axe",
+       "$2a$ et $2b$"
+      ],
+      [
+       "Demi-distance focale",
+       "$c = \\sqrt{a^2 - b^2}$"
+      ],
+      [
+       "Foyers",
+       "$(\\pm c ; 0)$"
+      ],
+      [
+       "Excentricité",
+       "$e = \\dfrac{c}{a}$"
+      ],
+      [
+       "Directrices",
+       "$x = \\pm\\dfrac{a^2}{c}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si c’est $y^2$ qui a le plus grand dénominateur, le grand axe est vertical et les foyers sont sur l’axe des ordonnées."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la conique $9x^2 + 25y^2 = 225$.",
+     "corrige": [
+      "On divise par 225 : $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$.",
+      "$a = 5$, $b = 3$, donc $c = \\sqrt{25 - 9} = 4$.",
+      "C’est une ellipse de foyers $(\\pm 4 ; 0)$, d’excentricité $\\dfrac{4}{5}$ et de directrices $x = \\pm\\dfrac{25}{4}$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer une ellipse",
+     "etapes": [
+      "Place les quatre sommets $(\\pm a ; 0)$ et $(0 ; \\pm b)$.",
+      "Calcule quelques points : $y = \\pm\\dfrac{b}{a}\\sqrt{a^2 - x^2}$ pour $x$ entre 0 et $a$.",
+      "Utilise les deux symétries pour compléter les quatre quarts.",
+      "Relie à main levée : la courbe est ronde aux sommets, sans pointe."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On retrouve la définition par foyer et directrice. Pour $M(x ; y)$ sur l’ellipse, le calcul précédent donne $a \\times MF' = a^2 + cx$, donc $MF' = a + ex$. De même, $MF = a - ex$. La distance de $M$ à la droite $x = \\dfrac{a^2}{c}$ vaut $\\dfrac{a^2}{c} - x$, c’est-à-dire $\\dfrac{a - ex}{e}$. On a bien $MF = e \\times MH$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur l’ellipse $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$, calcule les distances du point $M\\left(3 ; \\dfrac{12}{5}\\right)$ aux deux foyers.",
+     "corrige": [
+      "Ici $a = 5$, $c = 4$ et $e = \\dfrac{4}{5}$.",
+      "$MF = 5 - \\dfrac{4}{5} \\times 3 = \\dfrac{13}{5}$ et $MF' = 5 + \\dfrac{12}{5} = \\dfrac{37}{5}$.",
+      "La somme vaut $\\dfrac{50}{5} = 10 = 2a$, comme prévu."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ellipse et cercle"
+    },
+    {
+     "t": "p",
+     "texte": "L’ellipse s’obtient à partir du cercle de centre $O$ et de rayon $a$ en multipliant toutes les ordonnées par $\\dfrac{b}{a}$. On en déduit une écriture avec un paramètre $t$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "x = a\\cos t \\qquad y = b\\sin t"
+    },
+    {
+     "t": "p",
+     "texte": "La même idée donne l’aire de l’intérieur : $\\pi ab$. Pour $a = 5$ et $b = 3$, elle vaut $15\\pi$, soit environ 47,1 unités d’aire."
+    },
+    {
+     "t": "retenir",
+     "texte": "La tangente à l’ellipse au point $M_0(x_0 ; y_0)$ a pour équation $\\dfrac{x x_0}{a^2} + \\dfrac{y y_0}{b^2} = 1$."
+    },
+    {
+     "t": "p",
+     "texte": "Cette formule de tangente se comprend ainsi. En dérivant $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$, on obtient $\\dfrac{2x}{a^2} + \\dfrac{2y\\,y'}{b^2} = 0$. Pour $y_0 \\ne 0$, la pente vaut $-\\dfrac{b^2 x_0}{a^2 y_0}$. On écrit l’équation de la droite, puis on utilise le fait que $M_0$ est sur la courbe."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la tangente à $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ au point $\\left(3 ; \\dfrac{12}{5}\\right)$.",
+     "corrige": [
+      "On applique la formule : $\\dfrac{3x}{25} + \\dfrac{12y}{5 \\times 9} = 1$.",
+      "Soit $\\dfrac{3x}{25} + \\dfrac{4y}{15} = 1$. En multipliant par 75 : $9x + 20y = 75$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Pour l’ellipse, $c^2 = a^2 - b^2$. Pour l’hyperbole, $c^2 = a^2 + b^2$. Une ellipse a ses foyers à l’intérieur : on a toujours $c < a$."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne les sommets et les foyers de $\\dfrac{x^2}{100} + \\dfrac{y^2}{64} = 1$.",
+     "corrige": [
+      "$a = 10$, $b = 8$ et $c = \\sqrt{36} = 6$.",
+      "Sommets $(\\pm 10 ; 0)$ et $(0 ; \\pm 8)$, foyers $(\\pm 6 ; 0)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une ellipse de centre $O$ a pour foyers $(\\pm 3 ; 0)$ et, pour chaque point $M$, $MF + MF' = 10$. Trouve son équation.",
+     "corrige": [
+      "$2a = 10$, donc $a = 5$ et $c = 3$.",
+      "$b^2 = 25 - 9 = 16$. L’équation est $\\dfrac{x^2}{25} + \\dfrac{y^2}{16} = 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-coniques-3",
+   "chapitre": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+   "titre": "Leçon 3 : l’hyperbole",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux observateurs entendent le même coup de tonnerre, l’un un peu avant l’autre. La différence des temps indique la différence des distances à l’éclair. Les points qui donnent la même différence forment une branche d’hyperbole."
+    },
+    {
+     "t": "definition",
+     "texte": "Soit deux points $F$ et $F'$ distants de $2c$, et $0 < a < c$. L’ensemble des points $M$ tels que $|MF - MF'| = 2a$ est une hyperbole de foyers $F$ et $F'$."
+    },
+    {
+     "t": "p",
+     "texte": "Le même calcul que pour l’ellipse, avec cette fois $b^2 = c^2 - a^2$, donne l’équation réduite."
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 1"
+    },
+    {
+     "t": "p",
+     "texte": "L’hyperbole a deux branches. Elle coupe l’axe des abscisses aux sommets $(\\pm a ; 0)$ et ne coupe pas l’axe des ordonnées, car $x^2 \\ge a^2$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour un point de la branche droite, c’est-à-dire avec $x \\ge a$, les distances aux foyers sont $MF = ex - a$ et $MF' = ex + a$. Leur différence vaut bien $2a$. Sur la branche gauche, les signes changent, d’où la valeur absolue dans la définition."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur $\\dfrac{x^2}{9} - \\dfrac{y^2}{16} = 1$, un point $M$ de la branche droite a pour abscisse 6. Calcule $MF$ et $MF'$.",
+     "corrige": [
+      "$a = 3$, $c = 5$ et $e = \\dfrac{5}{3}$.",
+      "$MF = \\dfrac{5}{3} \\times 6 - 3 = 7$ et $MF' = 10 + 3 = 13$.",
+      "La différence vaut $6 = 2a$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les asymptotes"
+    },
+    {
+     "t": "p",
+     "texte": "Pour $x > a$ et $y > 0$, on a $y = \\dfrac{b}{a}\\sqrt{x^2 - a^2}$. La différence avec la droite vaut :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\dfrac{b}{a}x - y = \\dfrac{ab}{x + \\sqrt{x^2 - a^2}}"
+    },
+    {
+     "t": "p",
+     "texte": "On l’obtient avec l’expression conjuguée. Cette différence tend vers 0 quand $x$ devient très grand. La courbe se rapproche de la droite sans la toucher."
+    },
+    {
+     "t": "retenir",
+     "texte": "Les asymptotes de l’hyperbole sont les droites $y = \\dfrac{b}{a}x$ et $y = -\\dfrac{b}{a}x$. Ses foyers sont $(\\pm c ; 0)$ avec $c^2 = a^2 + b^2$ et son excentricité est $e = \\dfrac{c}{a} > 1$."
+    },
+    {
+     "t": "methode",
+     "titre": "Tracer une hyperbole",
+     "etapes": [
+      "Trace le rectangle de sommets $(\\pm a ; \\pm b)$.",
+      "Trace ses deux diagonales et prolonge-les : ce sont les asymptotes.",
+      "Place les sommets $(\\pm a ; 0)$ et calcule un ou deux autres points.",
+      "Dessine chaque branche à partir du sommet, en te rapprochant des asymptotes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la conique $16x^2 - 9y^2 = 144$.",
+     "corrige": [
+      "On divise par 144 : $\\dfrac{x^2}{9} - \\dfrac{y^2}{16} = 1$.",
+      "$a = 3$, $b = 4$ et $c = \\sqrt{9 + 16} = 5$.",
+      "Sommets $(\\pm 3 ; 0)$, foyers $(\\pm 5 ; 0)$, asymptotes $y = \\pm\\dfrac{4}{3}x$, excentricité $\\dfrac{5}{3}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Comme pour l’ellipse, une hyperbole a deux directrices $x = \\pm\\dfrac{a^2}{c}$. Elles sont entre les deux sommets, alors que celles de l’ellipse sont en dehors de la courbe. Chaque directrice va avec le foyer situé du même côté."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Vérifie la définition par foyer et directrice sur $\\dfrac{x^2}{9} - \\dfrac{y^2}{16} = 1$ avec le point $M\\left(5 ; \\dfrac{16}{3}\\right)$.",
+     "corrige": [
+      "Le point est sur la courbe : $\\dfrac{25}{9} - \\dfrac{256}{9 \\times 16} = \\dfrac{25 - 16}{9} = 1$.",
+      "Avec $F(5 ; 0)$ : $MF = \\dfrac{16}{3}$.",
+      "La directrice est $x = \\dfrac{9}{5}$, donc $MH = 5 - \\dfrac{9}{5} = \\dfrac{16}{5}$.",
+      "$\\dfrac{MF}{MH} = \\dfrac{5}{3}$, qui est bien l’excentricité."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Hyperbole équilatère"
+    },
+    {
+     "t": "p",
+     "texte": "Si $a = b$, les asymptotes sont perpendiculaires : l’hyperbole est dite équilatère et son excentricité vaut $\\sqrt{2}$. La courbe $y = \\dfrac{k}{x}$, avec $k \\ne 0$, que tu connais déjà, en est une. Ses asymptotes sont les deux axes."
+    },
+    {
+     "t": "attention",
+     "texte": "Dans l’hyperbole, le signe moins indique quel axe la courbe coupe. $\\dfrac{y^2}{b^2} - \\dfrac{x^2}{a^2} = 1$ coupe l’axe des ordonnées, avec des foyers sur cet axe."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne les asymptotes et les foyers de $\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$.",
+     "corrige": [
+      "$a = 4$, $b = 3$, $c = 5$.",
+      "Asymptotes $y = \\pm\\dfrac{3}{4}x$ et foyers $(\\pm 5 ; 0)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une hyperbole de centre $O$ a pour sommets $(\\pm 2 ; 0)$ et pour excentricité 2. Trouve son équation.",
+     "corrige": [
+      "$a = 2$ et $c = ea = 4$.",
+      "$b^2 = 16 - 4 = 12$. L’équation est $\\dfrac{x^2}{4} - \\dfrac{y^2}{12} = 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--f-coniques-4",
+   "chapitre": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+   "titre": "Exercices corrigés : les coniques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une équation du second degré sans terme en $xy$ cache souvent une conique dont le centre ou le sommet n’est pas à l’origine. La méthode : faire apparaître des carrés."
+    },
+    {
+     "t": "titre",
+     "texte": "Reconnaître et réduire"
+    },
+    {
+     "t": "methode",
+     "titre": "Réduire une équation",
+     "etapes": [
+      "Regroupe les termes en $x$ et les termes en $y$.",
+      "Mets le coefficient du carré en facteur, puis complète le carré.",
+      "Pose $X = x - \\alpha$ et $Y = y - \\beta$ pour changer d’origine.",
+      "Lis la conique dans le nouveau repère, puis reviens aux anciennes coordonnées."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reconnais la courbe $x^2 + 4y^2 - 2x + 16y + 13 = 0$.",
+     "corrige": [
+      "$x^2 - 2x = (x-1)^2 - 1$ et $4y^2 + 16y = 4(y+2)^2 - 16$.",
+      "L’équation devient $(x-1)^2 + 4(y+2)^2 = 4$.",
+      "Soit $\\dfrac{(x-1)^2}{4} + (y+2)^2 = 1$.",
+      "C’est une ellipse de centre $(1 ; -2)$, avec $a = 2$, $b = 1$ et $c = \\sqrt{3}$. Ses foyers sont $(1 \\pm \\sqrt{3} ; -2)$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signes de $x^2$ et $y^2$",
+      "Courbe attendue"
+     ],
+     "lignes": [
+      [
+       "un seul carré présent",
+       "parabole"
+      ],
+      [
+       "deux carrés de même signe",
+       "ellipse ou cercle"
+      ],
+      [
+       "deux carrés de signes contraires",
+       "hyperbole"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce tableau donne le cas général. Il existe des cas particuliers : $x^2 + y^2 = -1$ ne contient aucun point, et $x^2 - y^2 = 0$ est la réunion de deux droites."
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir la bonne méthode"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "On te donne",
+      "Commence par"
+     ],
+     "lignes": [
+      [
+       "une équation développée",
+       "compléter les carrés"
+      ],
+      [
+       "les foyers et une somme de distances",
+       "lire $2a$ et $c$, puis $b$"
+      ],
+      [
+       "les foyers et une différence de distances",
+       "lire $2a$ et $c$, puis $b$"
+      ],
+      [
+       "un foyer, une directrice, $e$",
+       "écrire $MF^2 = e^2 MH^2$"
+      ],
+      [
+       "une condition géométrique",
+       "poser $M(x ; y)$ et traduire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Après le calcul, contrôle toujours avec un point. Choisis par exemple un sommet de la courbe trouvée et vérifie qu’il respecte la condition de départ. Cette vérification prend une minute et détecte la plupart des erreurs de signe."
+    },
+    {
+     "t": "titre",
+     "texte": "Droite et conique"
+    },
+    {
+     "t": "p",
+     "texte": "Pour savoir comment une droite coupe une conique, remplace $y$ dans l’équation de la conique. On obtient en général une équation du second degré en $x$. Son discriminant décide : positif, deux points d’intersection ; nul, la droite est tangente ; négatif, aucun point. Attention, pour une parabole ou une hyperbole, l’équation peut être du premier degré : c’est le cas d’une droite parallèle à l’axe de la parabole ou à une asymptote."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour quelles valeurs de $k$ la droite $y = x + k$ est-elle tangente à $x^2 + 3y^2 = 12$ ?",
+     "corrige": [
+      "On remplace : $x^2 + 3(x+k)^2 = 12$, soit $4x^2 + 6kx + 3k^2 - 12 = 0$.",
+      "Le discriminant vaut $36k^2 - 16(3k^2 - 12) = 192 - 12k^2$.",
+      "Il est nul si $k^2 = 16$, donc $k = 4$ ou $k = -4$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle est la nature de $4x^2 + 4y^2 = 36$ ?",
+     "corrige": [
+      "On divise par 4 : $x^2 + y^2 = 9$.",
+      "C’est le cercle de centre $O$ et de rayon 3."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le sommet et le foyer de $(y - 1)^2 = 4(x + 2)$.",
+     "corrige": [
+      "Avec $X = x + 2$ et $Y = y - 1$ : $Y^2 = 4X$, donc $p = 2$.",
+      "Le sommet est $(-2 ; 1)$. Le foyer a pour $X = 1$ : c’est $(-1 ; 1)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule l’excentricité de $\\dfrac{x^2}{25} + \\dfrac{y^2}{16} = 1$.",
+     "corrige": [
+      "$c = \\sqrt{25 - 16} = 3$, donc $e = \\dfrac{3}{5}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Réduis $y^2 - 6y - 8x + 1 = 0$ et donne la directrice.",
+     "corrige": [
+      "$(y-3)^2 - 9 - 8x + 1 = 0$, soit $(y-3)^2 = 8(x+1)$.",
+      "Parabole de sommet $(-1 ; 3)$ avec $p = 4$.",
+      "La directrice est $X = -2$, soit $x = -3$. Le foyer est $(1 ; 3)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Détermine l’ensemble des points $M(x ; y)$ dont la distance au point $F(4 ; 0)$ est la moitié de la distance à la droite $x = 16$.",
+     "corrige": [
+      "$(x-4)^2 + y^2 = \\dfrac{1}{4}(16 - x)^2$.",
+      "En multipliant par 4 : $4x^2 - 32x + 64 + 4y^2 = 256 - 32x + x^2$.",
+      "Soit $3x^2 + 4y^2 = 192$, ou $\\dfrac{x^2}{64} + \\dfrac{y^2}{48} = 1$.",
+      "C’est une ellipse avec $c = 4$ et $e = \\dfrac{1}{2}$, comme prévu."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve les points communs à la droite $y = x + 1$ et à la parabole $y^2 = 4x$.",
+     "corrige": [
+      "$(x+1)^2 = 4x$ donne $(x-1)^2 = 0$.",
+      "Une seule solution : $(1 ; 2)$. La droite est tangente à la parabole."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve les points communs à la droite $y = 2$ et à l’hyperbole $x^2 - y^2 = 5$.",
+     "corrige": [
+      "$x^2 = 5 + 4 = 9$, donc $x = 3$ ou $x = -3$.",
+      "Les points sont $(3 ; 2)$ et $(-3 ; 2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une ellipse de centre $O$ a son grand axe sur les abscisses, une excentricité $\\dfrac{1}{2}$ et passe par le sommet $(6 ; 0)$. Donne son équation, ses foyers et ses directrices.",
+     "corrige": [
+      "$a = 6$ et $c = ea = 3$, donc $b^2 = 36 - 9 = 27$.",
+      "L’équation est $\\dfrac{x^2}{36} + \\dfrac{y^2}{27} = 1$.",
+      "Foyers $(\\pm 3 ; 0)$ et directrices $x = \\pm\\dfrac{36}{3}$, c’est-à-dire $x = \\pm 12$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $(E)$ d’équation $\\dfrac{x^2}{8} + \\dfrac{y^2}{2} = 1$. 1. Vérifie que $A(2 ; 1)$ est sur $(E)$. 2. Écris la tangente en $A$. 3. Calcule l’aire du triangle formé par $O$ et les points où cette tangente coupe les axes.",
+     "corrige": [
+      "$\\dfrac{4}{8} + \\dfrac{1}{2} = 1$ : $A$ est sur $(E)$.",
+      "La tangente est $\\dfrac{2x}{8} + \\dfrac{y}{2} = 1$, soit $x + 2y = 4$.",
+      "Elle coupe les axes en $(4 ; 0)$ et $(0 ; 2)$.",
+      "L’aire vaut $\\dfrac{4 \\times 2}{2} = 4$ unités d’aire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "$M(x_0 ; y_0)$ est un point de l’hyperbole $x^2 - y^2 = 4$. Montre que le produit de ses distances aux deux asymptotes est constant.",
+     "corrige": [
+      "Les asymptotes sont $x - y = 0$ et $x + y = 0$.",
+      "Les distances valent $\\dfrac{|x_0 - y_0|}{\\sqrt{2}}$ et $\\dfrac{|x_0 + y_0|}{\\sqrt{2}}$.",
+      "Le produit vaut $\\dfrac{|x_0^2 - y_0^2|}{2} = 2$. Il ne dépend pas du point."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. L’arche d’un pont a la forme d’une demi-ellipse de 20 m de large et 6 m de haut au milieu. Un camion de 4 m de large roule bien au milieu. Quelle hauteur maximale peut-il avoir pour passer sans toucher ?",
+     "corrige": [
+      "Dans un repère centré au milieu de la base : $\\dfrac{x^2}{100} + \\dfrac{y^2}{36} = 1$ avec $y \\ge 0$.",
+      "Les bords du camion sont en $x = \\pm 2$.",
+      "$y = 6\\sqrt{1 - \\dfrac{4}{100}} = 6\\sqrt{0{,}96} \\approx 5{,}88$ m.",
+      "La hauteur limite est donc d’environ 5,88 m. En pratique, le camion doit rester nettement en dessous."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais utiliser la définition par foyer et directrice.",
+      "Je sais lire les éléments d’une parabole, d’une ellipse et d’une hyperbole.",
+      "Je sais tracer ces courbes avec leurs points remarquables.",
+      "Je sais réduire une équation en complétant les carrés.",
+      "Je sais écrire une tangente à une parabole ou à une ellipse."
+     ]
+    }
+   ]
   }
  ],
  "quiz": [
@@ -9233,6 +11273,357 @@
      ],
      "bonne": 2,
      "explication": "$4^3 = 64$."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--q-barycentres",
+   "chapitre": "TERM-TSE-mathematiques-m3-calculs-barycentriques",
+   "titre": "Quiz : calculs barycentriques",
+   "questions": [
+    {
+     "q": "Le barycentre de $(A ; 1)$ et $(B ; 4)$ vérifie :",
+     "choix": [
+      "$\\overrightarrow{AG} = \\dfrac{4}{5}\\overrightarrow{AB}$",
+      "$\\overrightarrow{AG} = \\dfrac{1}{5}\\overrightarrow{AB}$",
+      "$\\overrightarrow{AG} = \\dfrac{1}{4}\\overrightarrow{AB}$",
+      "$\\overrightarrow{AG} = 4\\overrightarrow{AB}$"
+     ],
+     "bonne": 0,
+     "explication": "On prend le coefficient de $B$ divisé par la somme : $\\dfrac{4}{5}$."
+    },
+    {
+     "q": "Pour quels coefficients le barycentre n’existe-t-il pas ?",
+     "choix": [
+      "2 et 3",
+      "5 et 5",
+      "3 et $-3$",
+      "$-1$ et $-2$"
+     ],
+     "bonne": 2,
+     "explication": "La somme des coefficients doit être non nulle. Ici elle vaut 0."
+    },
+    {
+     "q": "Si $G$ est le barycentre de $(A ; 2)$ et $(B ; 3)$, alors $2\\overrightarrow{MA} + 3\\overrightarrow{MB}$ vaut :",
+     "choix": [
+      "$\\overrightarrow{MG}$",
+      "$5\\overrightarrow{MG}$",
+      "$6\\overrightarrow{MG}$",
+      "$\\vec{0}$"
+     ],
+     "bonne": 1,
+     "explication": "La propriété fondamentale multiplie par la somme des coefficients, ici 5."
+    },
+    {
+     "q": "Le barycentre ne change pas si l’on :",
+     "choix": [
+      "ajoute 1 à tous les coefficients",
+      "échange les coefficients de deux points",
+      "élève les coefficients au carré",
+      "multiplie tous les coefficients par $-2$"
+     ],
+     "bonne": 3,
+     "explication": "C’est l’homogénéité : un facteur non nul commun ne change rien."
+    },
+    {
+     "q": "$G$ est le centre de gravité de $ABC$ et $I$ le milieu de $[BC]$. Alors :",
+     "choix": [
+      "$\\overrightarrow{AG} = \\dfrac{1}{2}\\overrightarrow{AI}$",
+      "$\\overrightarrow{AG} = \\dfrac{1}{3}\\overrightarrow{AI}$",
+      "$\\overrightarrow{AG} = \\dfrac{2}{3}\\overrightarrow{AI}$",
+      "$\\overrightarrow{AG} = \\dfrac{3}{4}\\overrightarrow{AI}$"
+     ],
+     "bonne": 2,
+     "explication": "$G$ est le barycentre de $(A ; 1)$ et $(I ; 2)$."
+    },
+    {
+     "q": "$A(0 ; 2)$ et $B(6 ; 8)$. Le barycentre de $(A ; 2)$ et $(B ; 1)$ est :",
+     "choix": [
+      "$(2 ; 4)$",
+      "$(4 ; 6)$",
+      "$(3 ; 5)$",
+      "$(6 ; 12)$"
+     ],
+     "bonne": 0,
+     "explication": "$x = \\dfrac{6}{3} = 2$ et $y = \\dfrac{4 + 8}{3} = 4$."
+    },
+    {
+     "q": "Dans un triangle $ABC$, l’expression $\\overrightarrow{MA} + \\overrightarrow{MB} - 2\\overrightarrow{MC}$ :",
+     "choix": [
+      "vaut $\\vec{0}$ pour tout $M$",
+      "vaut $2\\overrightarrow{MG}$",
+      "ne dépend pas de $M$",
+      "vaut $4\\overrightarrow{MC}$"
+     ],
+     "bonne": 2,
+     "explication": "La somme des coefficients est nulle. Le vecteur vaut $\\overrightarrow{CA} + \\overrightarrow{CB}$."
+    },
+    {
+     "q": "Avec $s \\ne 0$, la somme $aMA^2 + bMB^2$ est égale à :",
+     "choix": [
+      "$s\\,MG^2$",
+      "$s\\,MG^2 + f(G)$",
+      "$MG^2 + f(G)$",
+      "$s\\,MG + f(G)$"
+     ],
+     "bonne": 1,
+     "explication": "C’est le théorème de Leibniz : il ne faut pas oublier la constante."
+    },
+    {
+     "q": "Si $A \\ne B$, l’ensemble des points $M$ tels que $MA^2 - MB^2 = 5$ est :",
+     "choix": [
+      "un cercle",
+      "la médiatrice de $[AB]$",
+      "un point",
+      "une droite perpendiculaire à $(AB)$"
+     ],
+     "bonne": 3,
+     "explication": "La somme des coefficients est nulle : on obtient une équation du premier degré, donc une droite. La constante n’est pas nulle, ce n’est pas la médiatrice."
+    },
+    {
+     "q": "Dans l’espace, l’ensemble des points $M$ tels que $MG = 3$ est :",
+     "choix": [
+      "un cercle",
+      "une sphère",
+      "un plan",
+      "un cylindre"
+     ],
+     "bonne": 1,
+     "explication": "Tous les points à la distance 3 de $G$ forment la sphère de centre $G$ et de rayon 3."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--q-transformations",
+   "chapitre": "TERM-TSE-mathematiques-m3-applications-affines-et-transformations-du-plan",
+   "titre": "Quiz : transformations du plan et de l’espace",
+   "questions": [
+    {
+     "q": "La transformation $x' = x + 3$, $y' = y - 1$ est :",
+     "choix": [
+      "une homothétie",
+      "une translation",
+      "une rotation",
+      "une réflexion"
+     ],
+     "bonne": 1,
+     "explication": "On ajoute un vecteur constant $(3 ; -1)$."
+    },
+    {
+     "q": "Une homothétie de rapport $-3$ multiplie les aires du plan par :",
+     "choix": [
+      "$-3$",
+      "3",
+      "6",
+      "9"
+     ],
+     "bonne": 3,
+     "explication": "Les aires sont multipliées par $k^2 = 9$."
+    },
+    {
+     "q": "La composée de deux réflexions d’axes sécants est :",
+     "choix": [
+      "une rotation",
+      "une translation",
+      "une réflexion",
+      "une homothétie de rapport 2"
+     ],
+     "bonne": 0,
+     "explication": "Le centre est le point commun aux axes et l’angle est le double de celui des axes."
+    },
+    {
+     "q": "L’image de $(2 ; 5)$ par la réflexion d’axe $y = x$ est :",
+     "choix": [
+      "$(-2 ; -5)$",
+      "$(2 ; -5)$",
+      "$(5 ; 2)$",
+      "$(-5 ; -2)$"
+     ],
+     "bonne": 2,
+     "explication": "Cette réflexion échange les deux coordonnées."
+    },
+    {
+     "q": "La similitude $z' = 3iz + 1$ a pour rapport :",
+     "choix": [
+      "1",
+      "3",
+      "$\\sqrt{10}$",
+      "$\\dfrac{\\pi}{2}$"
+     ],
+     "bonne": 1,
+     "explication": "Le rapport est $|3i| = 3$."
+    },
+    {
+     "q": "Le centre de $z' = 2z - 3$ a pour affixe :",
+     "choix": [
+      "$-3$",
+      "$\\dfrac{3}{2}$",
+      "$-\\dfrac{3}{2}$",
+      "3"
+     ],
+     "bonne": 3,
+     "explication": "$\\omega = 2\\omega - 3$ donne $\\omega = 3$."
+    },
+    {
+     "q": "Une application affine conserve toujours :",
+     "choix": [
+      "les barycentres",
+      "les distances",
+      "les angles",
+      "les aires"
+     ],
+     "bonne": 0,
+     "explication": "Une application affine quelconque peut déformer les longueurs, les angles et les aires."
+    },
+    {
+     "q": "Laquelle de ces écritures définit une similitude indirecte ?",
+     "choix": [
+      "$z' = iz + 2$",
+      "$z' = -z$",
+      "$z' = 2\\overline{z} + i$",
+      "$z' = z + 4$"
+     ],
+     "bonne": 2,
+     "explication": "La présence du conjugué indique que l’orientation est renversée."
+    },
+    {
+     "q": "Dans l’espace, le demi-tour d’axe $(Oz)$ envoie $(1 ; 2 ; 3)$ sur :",
+     "choix": [
+      "$(-1 ; -2 ; 3)$",
+      "$(-1 ; -2 ; -3)$",
+      "$(1 ; 2 ; -3)$",
+      "$(2 ; 1 ; 3)$"
+     ],
+     "bonne": 0,
+     "explication": "La cote ne change pas, les deux autres coordonnées changent de signe."
+    },
+    {
+     "q": "Une homothétie de l’espace de rapport 2 multiplie les volumes par :",
+     "choix": [
+      "2",
+      "4",
+      "8",
+      "6"
+     ],
+     "bonne": 2,
+     "explication": "Les volumes sont multipliés par $|k|^3 = 8$."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--q-coniques",
+   "chapitre": "TERM-TSE-mathematiques-m3-notions-sur-les-coniques",
+   "titre": "Quiz : notions sur les coniques",
+   "questions": [
+    {
+     "q": "Une conique d’excentricité $e = 1$ est :",
+     "choix": [
+      "une ellipse",
+      "une parabole",
+      "une hyperbole",
+      "un cercle"
+     ],
+     "bonne": 1,
+     "explication": "La condition est $MF = MH$ : c’est la parabole."
+    },
+    {
+     "q": "Le foyer de $y^2 = 16x$ est :",
+     "choix": [
+      "$(8 ; 0)$",
+      "$(16 ; 0)$",
+      "$(0 ; 4)$",
+      "$(4 ; 0)$"
+     ],
+     "bonne": 3,
+     "explication": "$2p = 16$, donc $p = 8$ et l’abscisse du foyer est $\\dfrac{p}{2} = 4$."
+    },
+    {
+     "q": "Pour $\\dfrac{x^2}{169} + \\dfrac{y^2}{25} = 1$, la valeur de $c$ est :",
+     "choix": [
+      "12",
+      "144",
+      "$\\sqrt{194}$",
+      "8"
+     ],
+     "bonne": 0,
+     "explication": "$c^2 = 169 - 25 = 144$, donc $c = 12$."
+    },
+    {
+     "q": "Les asymptotes de $\\dfrac{x^2}{4} - \\dfrac{y^2}{25} = 1$ sont :",
+     "choix": [
+      "$y = \\pm\\dfrac{2}{5}x$",
+      "$y = \\pm\\dfrac{4}{25}x$",
+      "$y = \\pm\\dfrac{5}{2}x$",
+      "$y = \\pm 5x$"
+     ],
+     "bonne": 2,
+     "explication": "Elles s’écrivent $y = \\pm\\dfrac{b}{a}x$ avec $a = 2$ et $b = 5$."
+    },
+    {
+     "q": "La somme des distances aux deux foyers est constante pour :",
+     "choix": [
+      "une parabole",
+      "une ellipse",
+      "une hyperbole",
+      "une droite"
+     ],
+     "bonne": 1,
+     "explication": "C’est la définition bifocale de l’ellipse."
+    },
+    {
+     "q": "La courbe $2x^2 - 3y^2 = 6$ est :",
+     "choix": [
+      "une hyperbole",
+      "une ellipse",
+      "une parabole",
+      "un cercle"
+     ],
+     "bonne": 0,
+     "explication": "Les deux carrés ont des signes contraires et le second membre est non nul."
+    },
+    {
+     "q": "Le centre de $(x+3)^2 + 2(y-5)^2 = 8$ est :",
+     "choix": [
+      "$(3 ; -5)$",
+      "$(-3 ; -5)$",
+      "$(3 ; 5)$",
+      "$(-3 ; 5)$"
+     ],
+     "bonne": 3,
+     "explication": "On annule chaque carré : $x = -3$ et $y = 5$."
+    },
+    {
+     "q": "La directrice de $y^2 = 4x$ est :",
+     "choix": [
+      "$x = 1$",
+      "$y = -1$",
+      "$x = -1$",
+      "$x = -2$"
+     ],
+     "bonne": 2,
+     "explication": "$p = 2$, donc la directrice est $x = -\\dfrac{p}{2} = -1$."
+    },
+    {
+     "q": "L’excentricité d’une hyperbole équilatère est :",
+     "choix": [
+      "1",
+      "$\\sqrt{2}$",
+      "2",
+      "$\\dfrac{\\sqrt{2}}{2}$"
+     ],
+     "bonne": 1,
+     "explication": "$a = b$ donne $c = a\\sqrt{2}$."
+    },
+    {
+     "q": "La tangente à $\\dfrac{x^2}{2} + \\dfrac{y^2}{2} = 1$ au point $(1 ; 1)$ est :",
+     "choix": [
+      "$x + y = 2$",
+      "$x + y = 1$",
+      "$x - y = 0$",
+      "$x + 2y = 3$"
+     ],
+     "bonne": 0,
+     "explication": "On applique la formule : $\\dfrac{x}{2} + \\dfrac{y}{2} = 1$."
     }
    ]
   }
