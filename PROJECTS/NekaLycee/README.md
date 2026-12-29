@@ -8,7 +8,7 @@
 
 10e · 11e · Terminale. Une initiative [Minara](../../README.md).
 
-![État](https://img.shields.io/badge/version-0.8.0-2554e8) ![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-d9822b) ![PWA](https://img.shields.io/badge/PWA-hors%20connexion-1f7a4d) ![Stack](https://img.shields.io/badge/React%20%2B%20TypeScript-Vite-444)
+![État](https://img.shields.io/badge/version-0.9.0-2554e8) ![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-d9822b) ![PWA](https://img.shields.io/badge/PWA-hors%20connexion-1f7a4d) ![Stack](https://img.shields.io/badge/React%20%2B%20TypeScript-Vite-444)
 
 <img src="docs/captures/accueil.png" width="240" alt="Accueil d'un élève de Terminale Sciences expérimentales">&nbsp;
 <img src="docs/captures/lecon_formules.png" width="240" alt="Une leçon de mathématiques avec ses formules">&nbsp;
@@ -21,7 +21,7 @@
 
 ## Sommaire
 
-[Pourquoi](#pourquoi) · [Ce que fait l'application](#ce-que-fait-lapplication) · [Le contenu en chiffres](#le-contenu-en-chiffres) · [Ce qui manque encore](#ce-qui-manque-encore) · [Lancer le projet](#lancer-le-projet) · [Architecture](#architecture) · [Ajouter du contenu](#ajouter-du-contenu) · [Règles](#règles)
+[Pourquoi](#pourquoi) · [Ce que fait l'application](#ce-que-fait-lapplication) · [Équipe et rôles](#équipe-et-rôles) · [Le contenu en chiffres](#le-contenu-en-chiffres) · [Ce qui manque encore](#ce-qui-manque-encore) · [Lancer le projet](#lancer-le-projet) · [Architecture](#architecture) · [Ajouter du contenu](#ajouter-du-contenu) · [Règles](#règles)
 
 ## Pourquoi
 
@@ -55,6 +55,24 @@ L'élève cherche d'abord, puis ouvre le corrigé. Les quiz donnent la réponse 
 <img src="docs/captures/quiz_reponse.png" width="260" alt="Une réponse de quiz expliquée">
 </p>
 
+### Les sujets du bac
+
+Les énoncés recopiés depuis [BKalan](https://www.bkalan.ml) se lisent directement dans l'application, avec un corrigé question par question. On peut aussi composer en temps limité, puis comparer sa copie au corrigé. Les corrigés sont écrits par NekaLycee et **ne sont pas encore relus par un enseignant**.
+
+<p align="center">
+<img src="docs/captures/examens.png" width="260" alt="L'écran Examens">&nbsp;
+<img src="docs/captures/sujet_bac.png" width="260" alt="Un sujet du bac 2026 de mathématiques">
+</p>
+
+### Bibliothèque et palmarès
+
+La bibliothèque classe les cours et les sujets, avec une recherche et des filtres. Le palmarès permet de consulter et de comparer des lycées : **les lycées et les chiffres affichés sont fictifs**, en attendant des données officielles.
+
+<p align="center">
+<img src="docs/captures/bibliotheque.png" width="260" alt="La bibliothèque">&nbsp;
+<img src="docs/captures/palmares.png" width="260" alt="Le palmarès, avec des données de démonstration">
+</p>
+
 ### Numériser son cahier
 
 Une photo devient une page nette, puis un PDF. Les coins de la feuille sont détectés et peuvent être corrigés au doigt. Tout se passe sur le téléphone : les photos ne sont envoyées à personne.
@@ -69,16 +87,23 @@ Une photo devient une page nette, puis un PDF. Les coins de la feuille sont dét
 
 | Écran | Ce qu'on y fait |
 |---|---|
-| **Bibliothèque** | Chercher et filtrer les documents : cours, sujets, corrigés, vidéos. |
-| **Examens** | Composer en temps limité ou librement, puis comparer sa copie au corrigé. Consulter les règles du bac. |
-| **Palmarès** | Consulter et comparer des lycées. **Les lycées affichés sont fictifs**, en attendant des données officielles. |
 | **Téléchargements** | Garder une matière ou un document pour le lire sans connexion. |
 | **Mon espace** | Retrouver sa progression, ses notes et ses documents enregistrés. |
-| **Équipe** | Prototype du circuit de relecture et de publication, avec des rôles. Il fonctionne en local seulement. |
+
+## Équipe et rôles
+
+| Rôle | Ce qu'il peut faire |
+|---|---|
+| Étudiant (compte facultatif) | Lire, s'entraîner et télécharger. Aucun compte n'est nécessaire pour cela. |
+| Contributeur | Uniquement ce que l'administrateur lui accorde, permission par permission : cours, exercices, examens, relecture, publication, palmarès. |
+| Administrateur | Donne et retire les permissions. |
+
+> [!NOTE]
+> L'espace équipe est une **démonstration locale** : il n'y a pas encore de vraie connexion.
 
 ## Le contenu en chiffres
 
-Relevé le 29 décembre 2026 sur la version 0.8.0.
+Relevé le 29 décembre 2026 sur la version 0.9.0.
 
 | | |
 |---|---:|
@@ -87,7 +112,8 @@ Relevé le 29 décembre 2026 sur la version 0.8.0.
 | Fiches de cours et d'exercices | 1 735 |
 | Exercices corrigés | 7 798 |
 | Questions de quiz | 4 040 |
-| Sujets corrigés (entraînement, devoirs, compositions) | 135 |
+| Sujets à composer, avec corrigé | 268 |
+| dont sujets du bac (un sujet commun à plusieurs séries compte dans chacune) | 133 |
 | Liens vers des ressources externes (annales, corrigés, vidéos…) | 352 |
 
 Les liens externes ouvrent le site d'origine et indiquent leur source. Leurs corrigés ne sont pas vérifiés par NekaLycee.
