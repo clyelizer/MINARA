@@ -1,7 +1,7 @@
 # NekaLycee
 
 Application web installable pour le lycée malien (10e, 11e, Terminale). Une initiative Minara.
-État : version 0.6.0, en développement. Les cours rédigés sont des brouillons à relire par un enseignant.
+État : version 0.7.0, en développement. Les cours rédigés sont des brouillons à relire par un enseignant.
 
 ```
 npm ci

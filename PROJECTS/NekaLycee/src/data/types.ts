@@ -50,4 +50,4 @@ export interface QuestionQuiz { q: string; choix: string[]; bonne: number; expli
 export interface Quiz { id: string; titre: string; chapitre?: string; questions: QuestionQuiz[] }
 /** Un fichier de contenu/ : tout ce que l'équipe a rédigé pour une matière. */
 export interface Lot { matiere: string; fiches: Fiche[]; quiz: Quiz[] }
-export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[] }
+export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[]; a_verifier?: string[] }

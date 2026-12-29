@@ -1,0 +1,3442 @@
+{
+ "matiere": "11E-L-philosophie",
+ "fiches": [
+  {
+   "id": "11E-L-philosophie--f-methode-1",
+   "groupe": "Penser avec méthode : question, argument, plan",
+   "titre": "Leçon 1 : de la question au problème",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le professeur écrit au tableau : « Faut-il toujours obéir ? » Un élève répond aussitôt « oui », un autre « non », et la classe s’agite. Avant de répondre, il faut comprendre la question. C’est le premier geste de la méthode."
+    },
+    {
+     "t": "titre",
+     "texte": "Question, problème, sujet"
+    },
+    {
+     "t": "definition",
+     "texte": "Une question de philosophie est une question qu’on ne peut pas régler par une simple information, car plusieurs réponses peuvent s’appuyer sur des raisons."
+    },
+    {
+     "t": "definition",
+     "texte": "Le problème est la difficulté cachée dans la question : ce qui fait qu’on hésite entre deux réponses qui semblent chacune justes."
+    },
+    {
+     "t": "p",
+     "texte": "« Quelle heure est-il ? » se règle en regardant. « Faut-il toujours obéir ? » pose un problème : sans obéissance, la vie commune devient impossible ; mais obéir à un ordre injuste fait de nous des complices."
+    },
+    {
+     "t": "titre",
+     "texte": "Analyser les mots"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque mot compte. Définis les notions, puis observe les petits mots."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot du sujet",
+      "Ce qu’il demande"
+     ],
+     "lignes": [
+      [
+       "Peut-on",
+       "Est-ce possible ? Est-ce permis ?"
+      ],
+      [
+       "Faut-il",
+       "Est-ce un devoir ou un besoin ?"
+      ],
+      [
+       "Toujours",
+       "Y a-t-il des exceptions ?"
+      ],
+      [
+       "Suffit-il",
+       "Est-ce nécessaire mais trop peu ?"
+      ],
+      [
+       "Seulement",
+       "Y a-t-il autre chose ?"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un sujet",
+     "etapes": [
+      "Recopie le sujet et souligne chaque mot important.",
+      "Définis chaque notion avec tes mots, en cherchant plusieurs sens.",
+      "Cherche le mot contraire et le mot voisin.",
+      "Écris la réponse spontanée.",
+      "Trouve une bonne raison de répondre le contraire.",
+      "Formule le problème en une ou deux phrases."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse : « Suffit-il d’être sincère pour dire la vérité ? »",
+     "corrige": [
+      "Sincère : dire ce qu’on pense. Vérité : accord entre ce qu’on dit et la réalité.",
+      "Suffit-il : la sincérité est peut-être nécessaire sans être assez.",
+      "Réponse spontanée : oui, qui ne ment pas dit vrai.",
+      "Raison contraire : on peut se tromper de bonne foi.",
+      "Problème : celui qui ne veut pas tromper peut pourtant affirmer le faux ; que faut-il ajouter à la sincérité ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Du sujet au problème : un travail complet"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « La technique nous rend-elle libres ? » Suivons le brouillon pas à pas."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Sens retenu"
+     ],
+     "lignes": [
+      [
+       "Technique",
+       "Outils et savoir-faire"
+      ],
+      [
+       "Rendre",
+       "Produire un changement"
+      ],
+      [
+       "Libre",
+       "Pouvoir agir et choisir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Première réponse : oui, une pompe évite de tirer l’eau à la main et laisse du temps pour autre chose. Raison contraire : quand la pompe tombe en panne et que personne ne sait la réparer, tout le quartier est bloqué. Les deux réponses ont du poids."
+    },
+    {
+     "t": "p",
+     "texte": "Problème formulé : la technique augmente ce que nous pouvons faire, mais elle crée aussi des besoins et des dépendances ; augmenter nos moyens, est-ce augmenter notre liberté ?"
+    },
+    {
+     "t": "attention",
+     "texte": "Un problème n’est pas la simple répétition du sujet avec « ou non ». Il doit dire pourquoi chaque réponse tente."
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver des idées"
+    },
+    {
+     "t": "methode",
+     "titre": "Quand la page reste vide",
+     "etapes": [
+      "Cherche des exemples dans ta vie, à l’école, au marché, au champ.",
+      "Demande qui répondrait oui et qui répondrait non, et pourquoi.",
+      "Reprends une distinction : fait et droit, nécessaire et suffisant.",
+      "Rappelle-toi un auteur et la raison qu’il donne.",
+      "Trie : garde ce qui répond au sujet, écarte le reste."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les distinctions utiles"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Fait et droit : ce qui est, et ce qui doit être.",
+      "Cause et raison : ce qui produit, et ce qui justifie.",
+      "Nécessaire et suffisant : ce sans quoi la chose n’a pas lieu, et ce avec quoi elle a lieu à coup sûr.",
+      "Croire et savoir : tenir pour vrai, et pouvoir justifier.",
+      "Légal et légitime : permis par la loi, et juste."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne remplace pas le sujet par un autre. « Faut-il toujours obéir ? » n’est pas « qu’est-ce que le pouvoir ? ». Relis le sujet à la fin de chaque partie."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Nécessaire ou suffisant : « Avoir de l’eau, pour faire pousser du riz. »",
+     "corrige": [
+      "Nécessaire, car sans eau pas de riz. Non suffisant : il faut aussi des semences, un sol et de la chaleur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Formule le problème de « Le bonheur dépend-il de nous ? ».",
+     "corrige": [
+      "Nous agissons et réglons nos désirs, ce qui semble rendre le bonheur dépendant de nous. Mais la maladie ou la misère peuvent le briser. Quelle part nous revient ?"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Antigone de Sophocle ; Kant sur devoir et intérêt."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-methode-2",
+   "groupe": "Penser avec méthode : question, argument, plan",
+   "titre": "Leçon 2 : argumenter et objecter",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "« Il a raison parce que c’est mon ami. » La phrase contient « parce que », mais la raison donnée n’en est pas une. Argumenter, c’est donner des raisons qui portent sur la chose discutée."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qu’est un argument"
+    },
+    {
+     "t": "definition",
+     "texte": "Un argument est un ensemble de phrases dans lequel des prémisses, les points de départ, servent à justifier une conclusion."
+    },
+    {
+     "t": "p",
+     "texte": "Exemple classique : tous les hommes sont mortels ; or Socrate est un homme ; donc Socrate est mortel. Si les prémisses sont vraies, la conclusion l’est forcément."
+    },
+    {
+     "t": "definition",
+     "texte": "Un raisonnement est valide si la conclusion découle des prémisses. Il est concluant s’il est valide et si les prémisses sont vraies."
+    },
+    {
+     "t": "p",
+     "texte": "« Tous les poissons volent ; la carpe est un poisson ; donc la carpe vole » est valide, mais il part d’une prémisse fausse. La logique ne garantit pas les prémisses."
+    },
+    {
+     "t": "titre",
+     "texte": "Les formes d’argument"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme",
+      "Principe"
+     ],
+     "lignes": [
+      [
+       "Déduction",
+       "Du général au cas"
+      ],
+      [
+       "Induction",
+       "De cas à une règle probable"
+      ],
+      [
+       "Analogie",
+       "D’une ressemblance à une autre"
+      ],
+      [
+       "Réfutation",
+       "Montrer qu’une idée échoue"
+      ],
+      [
+       "Absurde",
+       "La supposer et tirer l’impossible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’induction n’offre pas de certitude : avoir vu beaucoup de corbeaux noirs ne prouve pas que tous le sont. L’analogie éclaire, mais deux choses semblables sur un point peuvent différer sur un autre."
+    },
+    {
+     "t": "titre",
+     "texte": "La condition et ses pièges"
+    },
+    {
+     "t": "p",
+     "texte": "De « si A, alors B » et de « A », on conclut « B ». De « si A, alors B » et de « non B », on conclut « non A ». Ces deux formes sont valides."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Règle : s’il pleut, le sol est mouillé",
+      "Valide ?"
+     ],
+     "lignes": [
+      [
+       "Il pleut, donc le sol est mouillé",
+       "Oui"
+      ],
+      [
+       "Le sol est sec, donc il ne pleut pas",
+       "Oui"
+      ],
+      [
+       "Le sol est mouillé, donc il pleut",
+       "Non"
+      ],
+      [
+       "Il ne pleut pas, donc le sol est sec",
+       "Non"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le sol peut être mouillé parce qu’on a renversé un seau. Les deux dernières formes sont des erreurs très courantes."
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver les prémisses cachées"
+    },
+    {
+     "t": "p",
+     "texte": "Dans la vie courante, on ne dit pas tout. « Il est ancien, donc il a raison » cache une prémisse : « tous les anciens ont raison ». Une fois écrite, elle paraît contestable. Faire apparaître ce qui est sous-entendu est un moyen puissant de juger un argument."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Argument",
+      "Prémisse cachée"
+     ],
+     "lignes": [
+      [
+       "C’est cher, donc bon",
+       "Tout ce qui est cher est bon"
+      ],
+      [
+       "C’est permis, donc juste",
+       "Tout ce qui est permis est juste"
+      ],
+      [
+       "C’est nouveau, donc meilleur",
+       "Toute nouveauté est un progrès"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris la prémisse cachée de « Les animaux ne parlent pas, donc on peut les faire souffrir ».",
+     "corrige": [
+      "Prémisse : on peut faire souffrir tout être qui ne parle pas.",
+      "Elle s’appliquerait à un nourrisson, ce que personne n’accepte.",
+      "L’argument échoue : la capacité de souffrir semble plus importante ici que la parole."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Objecter et répondre"
+    },
+    {
+     "t": "methode",
+     "titre": "Construire une objection",
+     "etapes": [
+      "Reformule honnêtement la thèse.",
+      "Demande si une prémisse est fausse.",
+      "Ou cherche un cas où les prémisses sont vraies et la conclusion fausse.",
+      "Ou montre une conséquence inacceptable.",
+      "Vois comment la thèse peut se corriger."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Thèse : « Tout ce qui est utile est bon. » Construis une objection.",
+     "corrige": [
+      "Reformulation : ce qui sert un but a par là même de la valeur.",
+      "Cas contraire : une fausse balance est utile au tricheur.",
+      "Elle n’est pas bonne pour autant.",
+      "Correction possible : ce qui est utile à un but bon, sans nuire injustement."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Évite l’argument d’autorité seul, l’attaque contre la personne et le faux choix, qui présente deux possibilités alors qu’il en existe d’autres."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "« S’il est malade, il est absent. Il est absent, donc il est malade. » Valide ?",
+     "corrige": [
+      "Non. Il peut être absent pour une autre raison, un voyage par exemple."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Que vaut « Mon grand-père a fumé toute sa vie et a vécu vieux, donc le tabac ne nuit pas » ?",
+     "corrige": [
+      "C’est une généralisation à partir d’un seul cas. Un risque n’atteint pas chaque personne ; il se mesure sur de grands groupes. Le tabac nuit à la santé, et un centre de santé peut en informer."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Antigone de Sophocle ; Kant sur devoir et intérêt."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-methode-3",
+   "groupe": "Penser avec méthode : question, argument, plan",
+   "titre": "Leçon 3 : construire un plan et rédiger",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu as analysé, tu as des arguments. Il reste à les mettre en ordre. Le plan est la route que suit ta réponse : le lecteur doit savoir d’où tu pars, par où tu passes et où tu arrives."
+    },
+    {
+     "t": "titre",
+     "texte": "Du désordre au plan"
+    },
+    {
+     "t": "p",
+     "texte": "Au brouillon, tu as noté sur l’obéissance : loi, parents, injustice, sécurité, ordre absurde, apprendre, responsabilité, juger. Regroupe les idées qui vont dans le même sens."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Groupe",
+      "Idées"
+     ],
+     "lignes": [
+      [
+       "Pour obéir",
+       "Sécurité, apprendre, loi"
+      ],
+      [
+       "Contre",
+       "Injustice, ordre absurde"
+      ],
+      [
+       "Pour départager",
+       "Juger, responsabilité"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Chaque groupe devient une partie. Dans chaque partie, place l’argument le plus simple d’abord et le plus fort à la fin. Écarte une idée qui ne répond pas à la question, même si elle te plaît."
+    },
+    {
+     "t": "titre",
+     "texte": "Les types de plans"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Plan",
+      "Parties"
+     ],
+     "lignes": [
+      [
+       "Discussion",
+       "Thèse, objections, réponse dépassée"
+      ],
+      [
+       "Analyse de notion",
+       "Sens, difficulté, solution"
+      ],
+      [
+       "Par conditions",
+       "Oui si, non si, à condition que"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le plan de discussion ne doit pas dire oui puis non sans lien. La troisième partie montre ce qui permet de départager : une distinction entre deux sens d’un mot, ou une condition."
+    },
+    {
+     "t": "titre",
+     "texte": "Utiliser un auteur et un exemple"
+    },
+    {
+     "t": "p",
+     "texte": "Un auteur ne se cite pas pour décorer. Présente sa thèse avec tes mots, explique la raison qu’il donne, puis dis ce qu’elle apporte à ta réponse. Ne mets des guillemets que si tu connais les mots exacts."
+    },
+    {
+     "t": "p",
+     "texte": "Un exemple doit être précis : un lieu, une action, une conséquence. Il peut venir de la vie quotidienne, de l’histoire, d’un roman ou d’un conte. Après l’exemple, écris toujours ce qu’il montre."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Faible",
+      "Meilleur"
+     ],
+     "lignes": [
+      [
+       "Kant parle du devoir.",
+       "Pour Kant, agir par devoir diffère d’agir par intérêt."
+      ],
+      [
+       "Par exemple, la vie.",
+       "Un élève rend la monnaie trouvée."
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Insère Socrate dans un paragraphe sur la liberté de questionner.",
+     "corrige": [
+      "Idée : questionner peut déranger et reste utile.",
+      "Auteur : à Athènes, Socrate interrogeait ceux qui croyaient savoir ; il fut condamné à mort.",
+      "Analyse : son cas montre que l’examen des opinions peut être mal reçu.",
+      "Lien : une société qui interdit toute question se prive d’un moyen de corriger ses erreurs."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’introduction"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « Faut-il toujours obéir ? » Introduction rédigée : « Enfants, on nous demande d’obéir à nos parents ; plus tard, à des règles et à des lois. L’obéissance paraît la condition de la vie ensemble. Pourtant, celui qui exécute un ordre injuste ne peut pas toujours se dire innocent. Faut-il alors obéir en toutes circonstances, ou y a-t-il des cas où le devoir commande de refuser ? Nous verrons pourquoi l’obéissance est nécessaire, ce qu’elle ne peut pas exiger, puis quelle obéissance convient à un être capable de juger. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Le plan détaillé"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Arguments"
+     ],
+     "lignes": [
+      [
+       "1. Nécessité",
+       "Ordre, sécurité, apprentissage"
+      ],
+      [
+       "2. Limites",
+       "Injustice, erreur, abus"
+      ],
+      [
+       "3. Solution",
+       "Obéir en jugeant"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Sophocle, dans sa tragédie Antigone, met en scène une jeune femme qui enterre son frère malgré l’interdiction du roi, au nom de lois qu’elle juge plus hautes. Cet exemple sert la deuxième partie. Il ne prouve pas que tout refus soit juste : il montre le conflit."
+    },
+    {
+     "t": "titre",
+     "texte": "Un paragraphe modèle"
+    },
+    {
+     "t": "p",
+     "texte": "« Cependant, obéir ne décharge pas de toute responsabilité. Imaginons un employé à qui l’on demande de fausser une balance. S’il dit seulement qu’il exécute un ordre, le client est quand même trompé, et c’est sa main qui l’a fait. L’ordre explique son geste sans le rendre juste. On doit donc distinguer l’obéissance à une règle qui permet la vie commune et la soumission à une demande qui détruit cette confiance. La première est raisonnable ; la seconde ne l’est pas. »"
+    },
+    {
+     "t": "p",
+     "texte": "Ce paragraphe annonce une idée, la développe par un cas, l’analyse et en tire une distinction qui prépare la suite."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux autres paragraphes du même devoir"
+    },
+    {
+     "t": "p",
+     "texte": "Première partie : « L’obéissance est d’abord nécessaire. Dans une classe où chacun parlerait quand il veut, personne n’apprendrait. En acceptant une règle commune, l’élève limite une envie immédiate et gagne la possibilité d’écouter et d’être écouté. L’obéissance protège ici un bien partagé. »"
+    },
+    {
+     "t": "p",
+     "texte": "Troisième partie : « Obéir de façon libre suppose donc de comprendre à quoi sert la règle. Celui qui respecte un tour d’arrosage parce qu’il en voit la justice ne se soumet pas comme un prisonnier. Il peut demander qu’on change la règle si elle lèse quelqu’un, tout en la respectant pendant la discussion lorsque cela ne cause pas un tort grave. »"
+    },
+    {
+     "t": "p",
+     "texte": "Compare les deux : le premier défend la règle, le troisième précise à quelle condition on lui obéit. La réponse a avancé."
+    },
+    {
+     "t": "titre",
+     "texte": "Transitions et conclusion"
+    },
+    {
+     "t": "p",
+     "texte": "Une transition fait le bilan d’une partie et dit pourquoi on continue : « L’obéissance rend donc la vie commune possible. Mais tout ordre mérite-t-il ce qu’on accorde à une règle juste ? »"
+    },
+    {
+     "t": "p",
+     "texte": "Conclusion rédigée : « Il ne faut pas toujours obéir, si cela signifie renoncer à juger. L’obéissance est d’ordinaire nécessaire et raisonnable. Elle cesse de l’être devant une injustice grave, et le refus demande alors d’être expliqué et assumé. Obéir en être libre, c’est obéir en sachant pourquoi. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Gérer un devoir",
+     "etapes": [
+      "Lis le sujet deux fois et choisis.",
+      "Passe un bon quart du temps au brouillon.",
+      "Rédige l’introduction entière au brouillon.",
+      "Écris une idée par paragraphe, avec un exemple.",
+      "Garde du temps pour la conclusion et la relecture."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que manque-t-il à cette introduction : « Je vais parler de la liberté, qui est importante » ?",
+     "corrige": [
+      "Il manque une amorce précise, le problème et l’annonce du plan. « Qui est importante » ne dit rien."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Écris une transition entre « la technique libère » et « la technique rend dépendant ».",
+     "corrige": [
+      "Exemple : « La technique épargne donc des efforts et du temps. Mais celui qui ne sait plus rien faire sans elle est-il vraiment plus libre ? »"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Antigone de Sophocle ; Kant sur devoir et intérêt."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-methode-4",
+   "groupe": "Penser avec méthode : question, argument, plan",
+   "titre": "Exercices corrigés : question, argument, plan",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Elle reprend les trois gestes : questionner, argumenter, organiser."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Laquelle de ces questions est philosophique : « Combien font 7 fois 8 ? » ou « Les nombres existent-ils hors de notre esprit ? »",
+     "corrige": [
+      "La seconde. La première se règle par un calcul, qui donne 56."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue légal et légitime avec un exemple.",
+     "corrige": [
+      "Légal : permis par la loi. Légitime : conforme à la justice. Une chose peut être permise et paraître injuste, et l’on discute alors la loi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Complète : « Si ce nombre est divisible par 4, il est pair. Il n’est pas pair, donc... »",
+     "corrige": [
+      "Il n’est pas divisible par 4. C’est la forme valide qui nie la conséquence."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« S’il a étudié, il réussit. Il a réussi, donc il a étudié. » Que vaut ce raisonnement ?",
+     "corrige": [
+      "Il n’est pas valide : la règle n’exclut pas d’autres voies de réussite, comme la chance."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Analyse le mot liberté en donnant deux sens.",
+     "corrige": [
+      "Absence de contrainte extérieure : personne ne m’empêche.",
+      "Maîtrise de soi : je décide selon mes raisons et non sous l’effet de la seule envie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Fais une objection à : « La majorité a toujours raison. »",
+     "corrige": [
+      "Une majorité peut se tromper sur un fait ou opprimer une minorité. Le vote décide qui l’emporte, il ne démontre pas le vrai."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve la prémisse cachée : « Cette règle existe depuis toujours, donc il ne faut pas la changer. »",
+     "corrige": [
+      "Prémisse : tout ce qui existe depuis longtemps doit rester tel quel.",
+      "Elle est contestable, car une pratique ancienne peut causer un tort ou ne plus répondre à son but."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme en problème : « L’argent fait-il le bonheur ? »",
+     "corrige": [
+      "L’argent permet de se nourrir et de se soigner, ce qui compte pour être heureux. Pourtant, on peut en avoir beaucoup et vivre dans l’inquiétude. Est-il une condition, une garantie ou un faux but ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Peut-on être heureux sans être juste ? » Analyse et problème.",
+     "corrige": [
+      "Peut-on : est-ce possible, et non est-ce permis.",
+      "Heureux : satisfaction durable. Juste : qui respecte ce qui est dû à chacun.",
+      "Réponse spontanée : oui, on voit des tricheurs satisfaits.",
+      "Raison contraire : la peur, la défiance et le remords peuvent ruiner cette satisfaction.",
+      "Problème : le bonheur est-il une jouissance indépendante de la conduite, ou suppose-t-il un accord avec soi et avec les autres ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Propose un plan pour ce sujet.",
+     "corrige": [
+      "Partie 1 : l’injuste semble pouvoir obtenir ce qui rend heureux.",
+      "Partie 2 : cette réussite est fragile et ne donne pas la paix.",
+      "Partie 3 : tout dépend du sens donné au bonheur ; s’il est une vie que l’on peut approuver, la justice en fait partie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le paragraphe de la première partie.",
+     "corrige": [
+      "Paragraphe modèle : « Il semble d’abord que l’injustice n’empêche pas le bonheur. Un homme qui détourne une part de la récolte commune peut mieux manger, agrandir sa maison et recevoir des éloges de ceux qui ignorent sa faute. Si le bonheur consiste à posséder ce qu’on désire, rien ne manque. L’expérience oblige donc à ne pas affirmer trop vite que le méchant est toujours malheureux. Mais cette idée suppose que le bonheur se réduise à la possession. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Grille de relecture du devoir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Question à te poser"
+     ],
+     "lignes": [
+      [
+       "Introduction",
+       "Le problème est-il visible ?"
+      ],
+      [
+       "Paragraphes",
+       "Une idée et un exemple chacun ?"
+      ],
+      [
+       "Transitions",
+       "Sait-on pourquoi on continue ?"
+      ],
+      [
+       "Conclusion",
+       "Ai-je répondu au sujet ?"
+      ]
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Suffit-il d’avoir des droits pour être libre ? » Introduction et plan.",
+     "corrige": [
+      "Introduction : « On réclame des droits pour être libre : aller à l’école, donner son avis, circuler. Mais un droit écrit peut rester hors d’atteinte pour celui qui n’a ni moyens ni connaissances. Avoir des droits suffit-il donc à la liberté ? Nous verrons ce qu’ils protègent, pourquoi ils peuvent rester lettre morte, puis ce qui permet de les exercer. »",
+      "Partie 1 : les droits protègent contre des contraintes arbitraires.",
+      "Partie 2 : la pauvreté, l’ignorance ou la peur empêchent parfois de s’en servir.",
+      "Partie 3 : la liberté demande des droits, des moyens et la capacité de juger."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire et expliquer un court texte"
+    },
+    {
+     "t": "p",
+     "texte": "La méthode sert aussi pour un texte. Voici un texte écrit pour l’exercice : « On croit être libre quand on fait ce qui plaît. Mais celui qui ne peut rien refuser à ses envies obéit encore, seulement son maître est en lui. La liberté commence quand on peut choisir entre ses désirs. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Réponse"
+     ],
+     "lignes": [
+      [
+       "Thème",
+       "La liberté"
+      ],
+      [
+       "Opinion combattue",
+       "Faire ce qui plaît"
+      ],
+      [
+       "Thèse",
+       "Choisir parmi ses désirs"
+      ]
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la deuxième phrase du texte.",
+     "corrige": [
+      "L’auteur compare l’envie irrésistible à un maître.",
+      "Celui qui ne peut pas refuser ne choisit pas vraiment, même si personne d’autre ne le force.",
+      "La contrainte peut donc être intérieure."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Donne une limite à la thèse de ce texte.",
+     "corrige": [
+      "Se maîtriser ne suffit pas : une personne très maîtresse d’elle-même peut être emprisonnée.",
+      "La liberté intérieure ne remplace pas l’absence de contrainte extérieure. Les deux sens doivent être distingués."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Remarque l’ordre suivi : on dit d’abord ce que soutient le texte, on explique ses raisons, puis seulement on le discute. Critiquer avant d’avoir compris fait répondre à une thèse que l’auteur n’a pas défendue."
+    },
+    {
+     "t": "titre",
+     "texte": "Un entraînement court"
+    },
+    {
+     "t": "p",
+     "texte": "Tu n’as pas besoin d’écrire un devoir entier à chaque fois. En peu de temps, choisis un sujet et fais seulement le brouillon : les mots, les deux réponses qui s’opposent, le problème et trois titres de parties. Recommence avec un autre sujet quelques jours plus tard."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La liberté consiste-t-elle à n’avoir aucune règle ?",
+      "Peut-on avoir raison contre tout le monde ?",
+      "Faut-il tout démontrer pour savoir ?"
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Fais le brouillon du sujet : « Peut-on avoir raison contre tout le monde ? »",
+     "corrige": [
+      "Mots : avoir raison, c’est affirmer le vrai ou être justifié ; contre tout le monde, c’est sans aucun accord des autres.",
+      "Réponse oui : le nombre ne fabrique pas la vérité, et une découverte commence parfois chez une seule personne.",
+      "Réponse non : celui qui est seul risque de se tromper et a besoin des objections des autres.",
+      "Problème : la vérité ne dépend pas du vote, mais comment savoir qu’on la tient sans l’épreuve des autres ?",
+      "Parties : la vérité et le nombre ; les risques de la solitude ; donner des preuves que les autres peuvent contrôler."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Relis ensuite ton problème à une autre personne. Si elle peut expliquer pourquoi on hésite, il est clair. Si elle répond aussitôt sans voir de difficulté, montre-lui l’autre réponse ou précise les mots."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de continuer"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais analyser les mots d’un sujet et formuler un problème.",
+      "Je sais distinguer validité et vérité.",
+      "Je sais repérer les erreurs sur « si..., alors ».",
+      "Je sais faire une objection honnête.",
+      "Je sais rédiger introduction, paragraphe, transition et conclusion."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Antigone de Sophocle ; Kant sur devoir et intérêt."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-mythe-science-1",
+   "groupe": "Mythe, religion, science et philosophie",
+   "titre": "Leçon 1 : le mythe et la naissance du discours raisonné",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pourquoi le soleil disparaît-il chaque soir ? Une grand-mère répond par une histoire d’ancêtres et de puissances du ciel. Un croyant parle de la volonté de Dieu. Un livre de sciences parle de la rotation de la Terre. Un philosophe demande ce qu’on appelle expliquer. Quatre réponses, quatre manières de chercher le sens ou la cause."
+    },
+    {
+     "t": "titre",
+     "texte": "Le mythe"
+    },
+    {
+     "t": "definition",
+     "texte": "Un mythe est un récit transmis par une communauté qui raconte, par des actions de dieux, d’ancêtres ou d’êtres extraordinaires, l’origine du monde, des humains ou d’une coutume."
+    },
+    {
+     "t": "p",
+     "texte": "Dans le langage courant, mythe veut souvent dire mensonge. Ce n’est pas le sens retenu ici. Pour ceux qui le transmettent, le mythe dit quelque chose de vrai sur l’ordre du monde et la place de chacun."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Il explique une origine : pourquoi meurt-on, pourquoi cultive-t-on.",
+      "Il fonde des règles : ce qu’on doit faire ou éviter.",
+      "Il rassemble un groupe autour d’une mémoire et de rites."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le mythe procède par récit et par images. Il ne demande pas de démonstration : sa force vient de la tradition et de ceux qui sont autorisés à le dire."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois lectures d’un même récit"
+    },
+    {
+     "t": "p",
+     "texte": "Voici un récit écrit pour le cours : « Au début, le ciel était si bas qu’on le touchait. Une femme, en pilant, le frappait sans cesse. Fâché, il s’éloigna. Depuis, les humains doivent peiner pour obtenir la pluie. » On peut le lire de trois façons. Une lecture littérale y voit un événement qui a eu lieu comme il est dit. Une lecture symbolique y voit une image de la condition humaine. Une lecture sociale demande à quoi il sert dans le groupe : quelles conduites il encourage et qui a autorité pour le raconter."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lecture",
+      "Question posée"
+     ],
+     "lignes": [
+      [
+       "Littérale",
+       "Cela s’est-il passé ?"
+      ],
+      [
+       "Symbolique",
+       "Que représente l’image ?"
+      ],
+      [
+       "Sociale",
+       "Quel rôle joue le récit ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le philosophe peut pratiquer les deux dernières sans se moquer de la première. Il précise de quelle lecture il parle, car beaucoup de disputes viennent de ce que chacun répond à une question différente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un récit dit qu’un ancêtre a fait alliance avec un animal, que ses descendants ne chassent pas. Propose deux lectures.",
+     "corrige": [
+      "Lecture symbolique : l’alliance exprime une dette envers la nature.",
+      "Lecture sociale : l’interdit donne au groupe un signe d’appartenance et protège l’animal.",
+      "On ne conclut pas sur les faits anciens sans autre source."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La naissance d’une autre explication"
+    },
+    {
+     "t": "p",
+     "texte": "Dans des cités grecques d’Asie Mineure, des penseurs comme Thalès de Milet ont cherché à expliquer la nature à partir d’elle-même. Thalès aurait fait de l’eau le principe de toutes choses, d’après Aristote. La réponse nous paraît fausse aujourd’hui, mais la démarche importe : un principe naturel, que d’autres peuvent contester."
+    },
+    {
+     "t": "definition",
+     "texte": "Le mot grec logos désigne à la fois la parole, le discours raisonné et la raison. On l’oppose souvent au muthos, le récit."
+    },
+    {
+     "t": "attention",
+     "texte": "L’opposition entre mythe et raison n’est pas une coupure nette. Les premiers penseurs reprennent des images anciennes, et Platon lui-même invente des mythes pour faire comprendre ses idées. De plus, la réflexion raisonnée n’appartient pas à un seul peuple."
+    },
+    {
+     "t": "titre",
+     "texte": "Mythe, conte et légende"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Récit",
+      "Comment on le reçoit"
+     ],
+     "lignes": [
+      [
+       "Mythe",
+       "Fondateur, souvent sacré"
+      ],
+      [
+       "Conte",
+       "Imaginaire, pour instruire"
+      ],
+      [
+       "Légende",
+       "Liée à un lieu ou un héros"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La frontière n’est pas toujours nette. Un même récit peut être sacré pour les uns et raconté comme un conte par d’autres. Ce qui compte pour l’analyse est la place qu’il occupe dans la vie de ceux qui le transmettent : qui a le droit de le dire, à quel moment, et ce qu’on attend de l’auditeur."
+    },
+    {
+     "t": "titre",
+     "texte": "Les mythes de Platon"
+    },
+    {
+     "t": "p",
+     "texte": "Platon critique les poètes qui prêtent aux dieux des crimes, et pourtant il raconte lui-même des mythes. Dans Le Banquet, un personnage, Aristophane, explique que les humains étaient autrefois doubles et qu’ils furent coupés en deux ; depuis, chacun chercherait sa moitié."
+    },
+    {
+     "t": "p",
+     "texte": "Personne n’est invité à y voir une description du corps. Le récit fait comprendre le désir et le sentiment d’un manque. L’image ouvre la discussion, que d’autres personnages continuent avec des arguments."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Que gagne-t-on à dire une idée par un récit ?",
+     "corrige": [
+      "Le récit se retient et touche l’imagination.",
+      "Il rend sensible une idée abstraite.",
+      "Son risque : on peut retenir l’image et oublier de l’examiner."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un mythe en philosophe"
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un récit d’origine",
+     "etapes": [
+      "Résume ce qu’il raconte.",
+      "Demande à quelle question il répond.",
+      "Relève les valeurs qu’il enseigne.",
+      "Dis comment il est transmis et qui peut le discuter.",
+      "Évite de juger trop vite une croyance avec une méthode qui n’est pas la sienne."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse le récit du ciel qui s’éloigne.",
+     "corrige": [
+      "Question : pourquoi le ciel est-il loin et la vie difficile ?",
+      "Valeur : la mesure et le respect de ce qui dépasse l’être humain.",
+      "Ce récit donne un sens à la peine. Il n’est pas une mesure de la distance du ciel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux fonctions du mythe.",
+     "corrige": [
+      "Expliquer une origine et fonder des règles. Il peut aussi unir un groupe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi ne pas définir le mythe comme un simple mensonge ?",
+     "corrige": [
+      "Mentir, c’est dire le faux en le sachant pour tromper. Ceux qui transmettent un mythe n’ont pas cette intention : ils y voient un sens et des règles de vie."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Thalès : l'eau comme principe, d'après Aristote.",
+    "Le Banquet : mythe des humains doubles raconté par Aristophane.",
+    "Popper (critère de réfutabilité) ; Comte (loi des trois états).",
+    "Averroès : la vérité ne contredit pas la vérité, interprétation figurée ; positions résumées de Thomas d'Aquin et de Pascal."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-mythe-science-2",
+   "groupe": "Mythe, religion, science et philosophie",
+   "titre": "Leçon 2 : religion, science et philosophie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une même famille, on peut prier, consulter un centre de santé et discuter le soir d’une question de justice. Religion, science et philosophie ne répondent pas toujours à la même demande. Les distinguer permet d’éviter des querelles inutiles."
+    },
+    {
+     "t": "titre",
+     "texte": "La religion"
+    },
+    {
+     "t": "definition",
+     "texte": "Une religion est un ensemble de croyances et de pratiques qui relient des personnes à une réalité qu’elles tiennent pour sacrée."
+    },
+    {
+     "t": "p",
+     "texte": "Elle repose sur la foi, c’est-à-dire une adhésion confiante. Elle propose un sens à l’existence, des règles morales, des rites et une communauté. Les religions sont diverses et chacune a ses textes ou ses traditions, ses autorités et ses débats internes."
+    },
+    {
+     "t": "titre",
+     "texte": "La science"
+    },
+    {
+     "t": "definition",
+     "texte": "La science est un ensemble de connaissances obtenues par des méthodes contrôlables : observation, mesure, expérience, démonstration."
+    },
+    {
+     "t": "p",
+     "texte": "Une explication scientifique énonce des lois qui permettent de prévoir. Elle reste révisable : un fait nouveau et bien établi peut obliger à la corriger. Elle dit comment les phénomènes se produisent et ne décide pas à elle seule de ce qui est bien."
+    },
+    {
+     "t": "p",
+     "texte": "Le philosophe Popper a proposé un critère : une théorie est scientifique si l’on peut imaginer une observation qui la contredirait. « Il pleuvra ou il ne pleuvra pas » ne risque rien et n’apprend rien. Ce critère est lui-même discuté."
+    },
+    {
+     "t": "titre",
+     "texte": "La philosophie"
+    },
+    {
+     "t": "p",
+     "texte": "La philosophie procède par la raison et la discussion. Elle ne s’appuie pas sur l’autorité d’un texte ou d’un maître comme preuve suffisante. Contrairement aux sciences, elle ne peut pas trancher ses questions par une expérience."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme",
+      "Appui principal"
+     ],
+     "lignes": [
+      [
+       "Mythe",
+       "Récit et tradition"
+      ],
+      [
+       "Religion",
+       "Foi et révélation ou tradition"
+      ],
+      [
+       "Science",
+       "Preuve et contrôle"
+      ],
+      [
+       "Philosophie",
+       "Raison et discussion"
+      ]
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme",
+      "Question typique"
+     ],
+     "lignes": [
+      [
+       "Mythe",
+       "D’où vient cet ordre ?"
+      ],
+      [
+       "Religion",
+       "Comment vivre devant le sacré ?"
+      ],
+      [
+       "Science",
+       "Comment cela se produit-il ?"
+      ],
+      [
+       "Philosophie",
+       "Que valent nos raisons ?"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un tableau simplifie. Des croyants raisonnent avec rigueur, des savants croient ou ne croient pas, des philosophes défendent la foi et d’autres la critiquent."
+    },
+    {
+     "t": "titre",
+     "texte": "Une démarche scientifique pas à pas"
+    },
+    {
+     "t": "p",
+     "texte": "Données fictives. Une élève remarque que les plants près de la maison poussent mieux. Voici comment passer de la remarque à une connaissance."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Observer : les plants proches sont plus hauts.",
+      "Supposer : ils reçoivent peut-être plus d’eau de vaisselle.",
+      "Tester : arroser deux rangées semblables avec des quantités différentes.",
+      "Mesurer : noter les hauteurs chaque semaine.",
+      "Conclure, puis faire recommencer l’essai."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si les deux rangées poussent de la même façon, l’hypothèse est abandonnée ou corrigée. Peut-être la cause est-elle l’ombre ou les déchets qui enrichissent le sol. Une bonne démarche accepte d’avoir tort."
+    },
+    {
+     "t": "attention",
+     "texte": "Deux faits qui vont ensemble ne prouvent pas que l’un cause l’autre. Les coqs chantent avant le lever du soleil sans le faire lever."
+    },
+    {
+     "t": "titre",
+     "texte": "Les limites et la force de la science"
+    },
+    {
+     "t": "p",
+     "texte": "La science est forte parce qu’elle accepte la correction. Qu’une théorie soit remplacée ne veut pas dire que tout se vaut : la nouvelle doit expliquer ce que l’ancienne expliquait déjà, et davantage."
+    },
+    {
+     "t": "p",
+     "texte": "Elle a aussi des limites. Elle travaille sur ce qui peut être observé, mesuré ou démontré. Sur certaines questions, elle n’a pas encore de réponse. Sur d’autres, comme la valeur d’une vie, la mesure ne suffit pas."
+    },
+    {
+     "t": "titre",
+     "texte": "La religion, objet de réflexion"
+    },
+    {
+     "t": "p",
+     "texte": "La philosophie peut étudier la religion sans prendre la place du croyant. Elle demande ce que signifient des mots comme sacré, foi ou salut, si l’existence de Dieu peut être démontrée, ou quel rapport la morale entretient avec la religion. Les réponses divergent : certains philosophes croient, d’autres doutent, d’autres ne croient pas."
+    },
+    {
+     "t": "p",
+     "texte": "La coexistence demande de distinguer deux choses : discuter un argument et respecter les personnes. On peut juger une preuve insuffisante sans mépriser celui qui croit, et un croyant peut reconnaître la sincérité de celui qui ne croit pas."
+    },
+    {
+     "t": "titre",
+     "texte": "La loi des trois états et sa critique"
+    },
+    {
+     "t": "p",
+     "texte": "Auguste Comte a soutenu que l’esprit humain passe par trois états : théologique, où l’on explique par des volontés surnaturelles ; métaphysique, où l’on explique par des forces abstraites ; positif, où l’on cherche des lois à partir des faits."
+    },
+    {
+     "t": "p",
+     "texte": "Objections : les trois manières de penser coexistent dans une même société et dans une même personne. De plus, la science ne répond pas à toutes les questions de sens. Présenter certaines sociétés comme restées en enfance est un jugement qu’il faut refuser."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une épidémie touche des bêtes. Montre que les questions diffèrent.",
+     "corrige": [
+      "Un vétérinaire cherche le microbe et la façon dont il se transmet.",
+      "Un éleveur croyant peut chercher du réconfort et un sens à l’épreuve.",
+      "Un philosophe peut demander comment partager justement les pertes.",
+      "Ces demandes ne se remplacent pas ; pour les bêtes malades, il faut un service vétérinaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle est la différence entre foi et démonstration ?",
+     "corrige": [
+      "La foi est une adhésion confiante. La démonstration contraint l’accord par une suite de raisons à partir de points admis."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La science peut-elle dire s’il faut pardonner ?",
+     "corrige": [
+      "Elle peut décrire les effets de la colère ou du pardon. Le devoir de pardonner engage des valeurs : il relève de la réflexion morale, et pour certains aussi de leur religion."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Thalès : l'eau comme principe, d'après Aristote.",
+    "Le Banquet : mythe des humains doubles raconté par Aristophane.",
+    "Popper (critère de réfutabilité) ; Comte (loi des trois états).",
+    "Averroès : la vérité ne contredit pas la vérité, interprétation figurée ; positions résumées de Thomas d'Aquin et de Pascal."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-mythe-science-3",
+   "groupe": "Mythe, religion, science et philosophie",
+   "titre": "Leçon 3 : conflit ou dialogue ?",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un élève affirme : « La science a tout prouvé, le reste est inutile. » Un autre répond : « La science change sans cesse, on ne peut pas la croire. » Les deux vont trop vite. Cette leçon étudie les rapports entre ces formes de pensée."
+    },
+    {
+     "t": "titre",
+     "texte": "Conflit, séparation ou dialogue ?"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Position",
+      "Idée"
+     ],
+     "lignes": [
+      [
+       "Conflit",
+       "L’une doit chasser l’autre"
+      ],
+      [
+       "Séparation",
+       "Chacune a son domaine"
+      ],
+      [
+       "Dialogue",
+       "Elles s’interrogent sans se confondre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le conflit apparaît quand deux discours affirment des choses opposées sur le même fait. La séparation évite ce choc, mais certaines questions touchent plusieurs domaines, comme l’usage d’une technique sur le vivant. Le dialogue demande que chacun dise clairement sur quoi il s’appuie."
+    },
+    {
+     "t": "titre",
+     "texte": "Foi et raison"
+    },
+    {
+     "t": "p",
+     "texte": "Plusieurs penseurs ont défendu leur accord. Averroès, philosophe de Cordoue, soutient que la Loi religieuse invite à réfléchir et que la vérité ne peut contredire la vérité. Thomas d’Aquin distingue ce que la raison peut établir et ce que la foi reçoit, sans les opposer. Pascal juge que la raison doit reconnaître ses limites. D’autres philosophes refusent d’admettre ce qui n’est pas prouvé."
+    },
+    {
+     "t": "p",
+     "texte": "La philosophie ne tranche pas à la place de la conscience de chacun. Elle demande que l’on puisse discuter sans contraindre ni humilier."
+    },
+    {
+     "t": "titre",
+     "texte": "L’allégorie et l’interprétation"
+    },
+    {
+     "t": "p",
+     "texte": "Un texte ou un récit peut se lire à plusieurs niveaux. Interpréter, c’est chercher ce qu’il veut dire et pas seulement ce qu’il raconte. Averroès pense que, lorsqu’une démonstration certaine semble contredire le sens apparent d’un texte sacré, ceux qui en ont la compétence doivent chercher un sens figuré. D’autres courants religieux sont plus prudents sur ce point."
+    },
+    {
+     "t": "p",
+     "texte": "Le débat montre que la question n’oppose pas seulement croyants et non-croyants. Elle se pose aussi à l’intérieur d’une même religion : qui peut interpréter, avec quelles règles et jusqu’où ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La responsabilité face à la technique"
+    },
+    {
+     "t": "p",
+     "texte": "La science donne des pouvoirs : soigner, produire, détruire aussi. Savoir faire ne dit pas s’il faut faire. Une réflexion morale, à laquelle des traditions religieuses et des philosophies participent, pose des limites et demande qui subira les conséquences."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un produit double la récolte mais salit l’eau d’un puits voisin. Qui doit décider ?",
+     "corrige": [
+      "La science mesure le gain et la pollution.",
+      "La morale demande si l’on peut nuire à des voisins pour gagner davantage.",
+      "La décision doit entendre ceux qui boivent l’eau : ils sont les premiers concernés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les dangers de chaque côté"
+    },
+    {
+     "t": "definition",
+     "texte": "Le dogmatisme affirme sans accepter l’examen. Le scientisme prétend que la science peut résoudre toutes les questions. Le relativisme soutient que tout se vaut."
+    },
+    {
+     "t": "p",
+     "texte": "Le scientisme oublie que l’affirmation « seule la science donne du vrai » ne se prouve pas par une expérience. Le relativisme oublie que certaines affirmations sont mieux établies que d’autres. Le dogmatisme peut se trouver chez un croyant, chez un incroyant ou chez un savant."
+    },
+    {
+     "t": "titre",
+     "texte": "Une dissertation guidée"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « La science peut-elle remplacer le mythe ? »"
+    },
+    {
+     "t": "p",
+     "texte": "Introduction rédigée : « Là où un récit ancien expliquait la pluie par la colère du ciel, la météorologie décrit des masses d’air et la condensation. On pourrait croire que le mythe n’a plus rien à dire. Mais avait-il seulement pour rôle d’expliquer des phénomènes ? Nous verrons en quoi la science le remplace, ce qu’elle ne remplace pas, puis comment lire aujourd’hui ces récits. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Idée directrice"
+     ],
+     "lignes": [
+      [
+       "1. Oui pour les causes",
+       "Lois, prévisions, contrôle"
+      ],
+      [
+       "2. Non pour le sens",
+       "Valeurs, mémoire, lien"
+      ],
+      [
+       "3. Lecture critique",
+       "Comprendre sans confondre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle : « Cependant, le mythe ne se réduit pas à une mauvaise physique. Celui qui raconte l’éloignement du ciel ne cherche pas seulement à calculer une distance : il invite à la mesure et explique aux jeunes que la peine fait partie de la vie commune. Une équation sur la pluie, même exacte, ne dit pas comment partager l’eau ni pourquoi respecter ses voisins. La science peut donc remplacer une explication des causes sans remplacer tout le rôle du récit. »"
+    },
+    {
+     "t": "p",
+     "texte": "Conclusion rédigée : « La science remplace le mythe quand il s’agit d’établir des causes observables. Elle ne remplit pas à elle seule ses fonctions de sens et de mémoire. Il revient à la réflexion d’examiner les valeurs que ces récits transmettent. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter un sujet qui compare deux notions",
+     "etapes": [
+      "Définis chacune séparément.",
+      "Cherche ce qu’elles ont en commun.",
+      "Cherche ce qui les distingue.",
+      "Construis le problème à partir du verbe du sujet, ici remplacer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que le scientisme ?",
+     "corrige": [
+      "La prétention que la science peut répondre à toutes les questions, y compris de sens et de valeur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Les deux affirment quelque chose, donc ils se contredisent. » Est-ce juste ?",
+     "corrige": [
+      "Non. Deux affirmations se contredisent seulement si elles ne peuvent pas être vraies ensemble, sur le même objet et au même sens."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Thalès : l'eau comme principe, d'après Aristote.",
+    "Le Banquet : mythe des humains doubles raconté par Aristophane.",
+    "Popper (critère de réfutabilité) ; Comte (loi des trois états).",
+    "Averroès : la vérité ne contredit pas la vérité, interprétation figurée ; positions résumées de Thomas d'Aquin et de Pascal."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-mythe-science-4",
+   "groupe": "Mythe, religion, science et philosophie",
+   "titre": "Exercices corrigés : mythe, religion, science et philosophie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Reste précis et respectueux : on peut examiner une croyance sans se moquer de ceux qui la tiennent."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Relie chaque forme à son appui : mythe, religion, science, philosophie.",
+     "corrige": [
+      "Mythe : récit et tradition. Religion : foi. Science : preuve contrôlable. Philosophie : raison et discussion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le sens du mot logos.",
+     "corrige": [
+      "Parole, discours raisonné et raison."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cette phrase est-elle contrôlable : « Ce champ donnera plus avec du compost qu’un champ voisin identique sans compost » ?",
+     "corrige": [
+      "Oui. On peut comparer les deux récoltes, et un résultat contraire la mettrait en défaut."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la démarche attribuée à Thalès.",
+     "corrige": [
+      "Il cherche un principe naturel, l’eau, pour comprendre la diversité des choses.",
+      "La réponse peut être contestée par des raisons, ce qui permet à d’autres d’en proposer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Présente une objection à la loi des trois états.",
+     "corrige": [
+      "Les états ne se succèdent pas simplement : une même personne peut croire, chercher des lois et discuter des notions abstraites."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un guérisseur annonce qu’une poudre protège toujours ; si quelqu’un tombe malade, il dit que cette personne n’y a pas cru assez. Que remarques-tu ?",
+     "corrige": [
+      "Aucun cas ne peut contredire l’annonce : on ne peut pas la contrôler.",
+      "Au sens de Popper, elle n’est pas scientifique. En santé, il faut s’adresser à un centre de santé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans un mythe, un héros apporte le feu aux humains. Quelle question le récit pose-t-il, et quelle valeur peut-il transmettre ?",
+     "corrige": [
+      "Question : comment les humains ont-ils acquis ce qui les distingue des bêtes ?",
+      "Valeur possible : la reconnaissance envers ceux qui ont transmis un savoir, et la prudence devant un pouvoir dangereux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Distingue dogmatisme et conviction.",
+     "corrige": [
+      "Une conviction est une idée à laquelle on tient fermement ; on peut l’exposer et écouter les objections.",
+      "Le dogmatisme refuse tout examen et veut imposer. La fermeté n’est donc pas en elle-même du dogmatisme."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « La raison s’oppose-t-elle à la croyance ? » Propose le problème et le plan.",
+     "corrige": [
+      "Problème : croire semble se passer de preuves, mais la raison elle-même s’appuie sur des points qu’elle admet.",
+      "Partie 1 : opposition quand la croyance refuse tout examen.",
+      "Partie 2 : liens, car on raisonne aussi à partir de la confiance, et des croyants réfléchissent leur foi.",
+      "Partie 3 : il faut distinguer les types de croyance et ce qu’on peut exiger de chacune."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction.",
+     "corrige": [
+      "« On dit volontiers que l’un croit et que l’autre réfléchit, comme s’il fallait choisir. Pourtant, nous croyons chaque jour un témoin ou un maître, souvent avec de bonnes raisons. La raison exclut-elle donc toute croyance ? Nous verrons ce qui les oppose, ce qui les lie, puis ce qu’une croyance réfléchie doit accepter. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Texte écrit pour l’exercice : « Le conteur n’a pas menti. Il n’a pas non plus fait de science. Il a dit à des enfants qu’ils venaient de quelque part et devaient quelque chose à ceux d’avant. » Quelle est la thèse ? Discute-la.",
+     "corrige": [
+      "Thèse : la valeur d’un récit d’origine tient au sens et aux devoirs qu’il transmet.",
+      "Intérêt : elle évite de le juger comme un rapport d’expérience.",
+      "Limite : un récit peut aussi justifier une injustice. Ce qu’il transmet doit donc être examiné."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour aller plus loin"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Peut-on vivre sans mythes ? » Rédige l’introduction et donne le plan.",
+     "corrige": [
+      "Introduction : « Les mythes semblent appartenir à un passé où l’on ignorait les causes des phénomènes. Pourtant, des récits sur les origines, les héros ou le progrès continuent de rassembler les gens. Une société peut-elle se passer de tels récits ? Nous verrons ce que la connaissance permet d’abandonner, ce que les récits apportent encore, puis comment les garder sans leur obéir aveuglément. »",
+      "Partie 1 : on peut se passer d’un mythe comme explication d’un phénomène.",
+      "Partie 2 : les groupes ont besoin de sens et de mémoire.",
+      "Partie 3 : un récit reste acceptable s’il peut être examiné et ne justifie pas l’injustice."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour la conclusion, réponds à la question posée : on peut vivre sans prendre un mythe pour une loi de la nature, mais il est plus difficile de vivre sans aucun récit partagé. Ne présente pas cette réponse comme la seule possible."
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un camarade écrit : « La religion et la science disent forcément le contraire. » Réponds en un paragraphe.",
+     "corrige": [
+      "Paragraphe modèle : « Cette affirmation est trop générale. Un conflit peut exister lorsque deux discours affirment des choses incompatibles sur le même fait. Mais une prière pour un malade et une analyse de son sang ne répondent pas à la même demande. Il faut donc examiner chaque affirmation : porte-t-elle sur une cause observable, sur un sens ou sur un devoir ? Des croyants et des non-croyants peuvent mener cet examen ensemble. »"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce modèle évite deux raccourcis : affirmer que le conflit est impossible, ou affirmer qu’il est permanent. Il donne une condition précise du conflit et un exemple."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais définir mythe, religion, science et philosophie.",
+      "Je sais dire sur quoi chacune s’appuie.",
+      "Je sais présenter la loi des trois états et une objection.",
+      "Je sais éviter le dogmatisme, le scientisme et le relativisme.",
+      "Je sais construire un plan qui compare deux notions."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Thalès : l'eau comme principe, d'après Aristote.",
+    "Le Banquet : mythe des humains doubles raconté par Aristophane.",
+    "Popper (critère de réfutabilité) ; Comte (loi des trois états).",
+    "Averroès : la vérité ne contredit pas la vérité, interprétation figurée ; positions résumées de Thomas d'Aquin et de Pascal."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-philosopher-1",
+   "groupe": "Qu’est-ce que philosopher ?",
+   "titre": "Leçon 1 : de l’étonnement à la réflexion",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "La nuit, dehors, un enfant demande à son père : « D’où vient tout cela ? » Le père répond, puis l’enfant demande : « Et comment le sais-tu ? » La seconde question est différente. Elle ne porte plus sur le ciel, mais sur la valeur de la réponse. C’est là que commence l’attitude philosophique."
+    },
+    {
+     "t": "titre",
+     "texte": "Le mot et la chose"
+    },
+    {
+     "t": "definition",
+     "texte": "Le mot philosophie vient du grec : philo exprime l’amour ou l’amitié, et sophia la sagesse ou le savoir. Le philosophe est donc celui qui aime la sagesse et la cherche."
+    },
+    {
+     "t": "p",
+     "texte": "Une tradition attribue à Pythagore l’emploi de ce mot : il aurait refusé de se dire sage et préféré se dire ami de la sagesse. Retiens l’idée plus que l’anecdote : on ne cherche que ce que l’on ne possède pas entièrement."
+    },
+    {
+     "t": "definition",
+     "texte": "Philosopher, c’est examiner par la raison les idées que l’on tient pour évidentes, en posant des questions, en définissant les mots et en donnant des arguments que chacun peut discuter."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qui met la pensée en mouvement"
+    },
+    {
+     "t": "p",
+     "texte": "L’étonnement. Platon, dans le dialogue intitulé Théétète, et Aristote, au début de sa Métaphysique, voient dans l’étonnement le point de départ de la philosophie. S’étonner, ce n’est pas seulement être surpris par une chose rare. C’est trouver étrange ce que tout le monde trouve normal : pourquoi obéit-on ? Pourquoi le temps passe-t-il ?"
+    },
+    {
+     "t": "p",
+     "texte": "Le doute. Devant deux avis opposés, ou après avoir découvert qu’on s’est trompé, on se demande à quoi se fier. Descartes a fait du doute une méthode : écarter provisoirement ce qui peut être mis en doute pour chercher ce qui résiste."
+    },
+    {
+     "t": "p",
+     "texte": "Les grandes épreuves. La maladie, la mort d’un proche, une injustice font naître des questions que la vie ordinaire laissait dormir."
+    },
+    {
+     "t": "attention",
+     "texte": "Le doute philosophique n’est pas le refus de tout croire. Le sceptique radical doute pour rester dans le doute. Descartes doute pour atteindre une certitude. Dans la vie courante, il continue d’agir."
+    },
+    {
+     "t": "titre",
+     "texte": "Une image célèbre : la caverne"
+    },
+    {
+     "t": "p",
+     "texte": "Dans La République, Platon imagine des prisonniers enchaînés depuis l’enfance au fond d’une caverne. Ils ne voient que des ombres projetées sur la paroi et les prennent pour les choses mêmes. L’un d’eux est détaché. La lumière lui fait d’abord mal. Peu à peu, il voit les objets réels, puis le soleil. Revenu auprès des autres, il est mal reçu."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Image",
+      "Ce qu’elle peut signifier"
+     ],
+     "lignes": [
+      [
+       "Les ombres",
+       "Les apparences et les opinions"
+      ],
+      [
+       "La sortie",
+       "L’effort pour comprendre"
+      ],
+      [
+       "La douleur des yeux",
+       "La difficulté de changer d’idées"
+      ],
+      [
+       "Le retour",
+       "Le devoir de partager"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’image dit que l’ignorance la plus tenace est celle qu’on ne voit pas : les prisonniers ne savent pas qu’ils sont prisonniers. On peut aussi la discuter. Qui garantit que celui qui revient a raison ? Il doit encore donner des preuves que les autres puissent examiner."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique l’image à une rumeur qui court dans un quartier.",
+     "corrige": [
+      "La rumeur est comme une ombre : on voit un reflet, non le fait.",
+      "Sortir de la caverne serait remonter à la source, interroger des témoins et comparer.",
+      "Il faut aussi accepter d’apprendre que l’on a répété une chose fausse."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Opinion et réflexion"
+    },
+    {
+     "t": "definition",
+     "texte": "Une opinion est un avis qu’on tient sans l’avoir examiné, souvent reçu de la famille, des amis ou des médias."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Opinion",
+      "Réflexion philosophique"
+     ],
+     "lignes": [
+      [
+       "Affirme",
+       "Interroge"
+      ],
+      [
+       "Se répète",
+       "S’explique"
+      ],
+      [
+       "Dépend de l’habitude",
+       "Cherche des raisons"
+      ],
+      [
+       "Se vexe de l’objection",
+       "Examine l’objection"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une opinion peut être vraie. Son défaut est qu’on ne sait pas pourquoi elle le serait. La réflexion ne demande pas de tout rejeter, mais de justifier ce qu’on garde."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Transforme l’opinion « les riches sont heureux » en questions philosophiques.",
+     "corrige": [
+      "Définir : qu’appelle-t-on être riche, et être heureux ?",
+      "Chercher un contre-exemple : peut-on posséder beaucoup et rester inquiet ?",
+      "Poser le problème : la richesse est-elle une condition, une aide ou un obstacle pour le bonheur ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi l’étonnement du philosophe n’est-il pas la simple surprise ?",
+     "corrige": [
+      "La surprise passe et porte sur l’inhabituel. L’étonnement philosophique porte aussi sur l’habituel et demande une explication."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Chacun sa vérité. » Cette phrase clôt-elle la discussion ?",
+     "corrige": [
+      "Non. Sur des goûts, elle peut convenir. Sur un fait, comme la profondeur d’un puits, une mesure départage.",
+      "De plus, si chacun a sa vérité, celui qui nie cette phrase a la sienne : elle demande elle-même à être examinée."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Tradition qui attribue à Pythagore l'emploi du mot philosophe.",
+    "Étonnement comme point de départ : Platon, Théétète ; Aristote, début de la Métaphysique.",
+    "Allégorie de la caverne (Platon, La République).",
+    "Socrate n'a rien écrit, fut condamné à mort à Athènes, maïeutique.",
+    "Kant : les trois questions, rattachées ailleurs à la question sur l'être humain ; on apprend à philosopher plutôt que la philosophie."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-philosopher-2",
+   "groupe": "Qu’est-ce que philosopher ?",
+   "titre": "Leçon 2 : la démarche du philosophe",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "On dit d’un homme qui supporte un malheur sans se plaindre : « Il est philosophe. » On dit aussi d’un bavard qui complique tout qu’il « fait de la philosophie ». Ces deux usages sont loin du travail des philosophes. Pour le comprendre, regardons des figures et des domaines."
+    },
+    {
+     "t": "titre",
+     "texte": "Socrate, ou l’art de questionner"
+    },
+    {
+     "t": "p",
+     "texte": "Socrate vivait à Athènes, dans la Grèce ancienne. Il n’a rien écrit. Nous le connaissons par d’autres, surtout par son élève Platon. Il abordait des citoyens réputés savants et leur demandait ce qu’est le courage ou la justice. À force de questions, leurs réponses se contredisaient."
+    },
+    {
+     "t": "definition",
+     "texte": "La maïeutique, c’est-à-dire l’art d’accoucher, désigne la manière dont Socrate aide l’interlocuteur à faire naître lui-même une idée par des questions."
+    },
+    {
+     "t": "p",
+     "texte": "Socrate reconnaissait son ignorance, et cette reconnaissance lui donnait un avantage sur ceux qui croyaient savoir. Jugé à Athènes et condamné à mort, il accepta la sentence plutôt que de fuir ou de renoncer à questionner."
+    },
+    {
+     "t": "p",
+     "texte": "Voici un court dialogue écrit pour l’exercice, dans son esprit."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Le maître : Qu’est-ce qu’être courageux ?",
+      "L’élève : C’est ne jamais reculer.",
+      "Le maître : Celui qui ne recule pas devant une crue et se noie est-il courageux ?",
+      "L’élève : Non, il est imprudent.",
+      "Le maître : Le courage demande donc aussi de juger le danger ?",
+      "L’élève : Oui, il faut que je corrige ma définition."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les gestes du philosophe"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Geste",
+      "Question qui le déclenche"
+     ],
+     "lignes": [
+      [
+       "Problématiser",
+       "Où est la difficulté ?"
+      ],
+      [
+       "Conceptualiser",
+       "Que veut dire ce mot ?"
+      ],
+      [
+       "Argumenter",
+       "Pourquoi le dire ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Problématiser, c’est montrer qu’une question admet plusieurs réponses qui ont chacune des raisons. Conceptualiser, c’est préciser une idée et la distinguer des idées voisines. Argumenter, c’est donner des raisons et répondre aux objections."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Fais les trois gestes sur le mot liberté.",
+     "corrige": [
+      "Problème : être libre, est-ce faire ce qu’on veut, alors qu’une envie peut nous dominer ?",
+      "Concept : on distingue l’absence d’obstacle et la capacité de décider par soi-même.",
+      "Argument : celui qui ne peut pas s’arrêter de jouer fait ce qu’il désire, mais ne décide plus vraiment. Faire ce qu’on désire ne suffit donc pas toujours."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Définir avant de discuter"
+    },
+    {
+     "t": "p",
+     "texte": "Socrate cherchait des définitions parce qu’on ne peut pas juger un cas sans savoir de quoi l’on parle. Une bonne définition vaut pour tous les cas visés et pour eux seuls."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Définition",
+      "Défaut"
+     ],
+     "lignes": [
+      [
+       "Le courage, c’est combattre",
+       "Trop étroite"
+      ],
+      [
+       "Le courage, c’est agir",
+       "Trop large"
+      ],
+      [
+       "Le courageux est courageux",
+       "Circulaire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La première oublie celui qui dit la vérité malgré la peur d’être rejeté. La deuxième inclut balayer ou dormir, qui ne demandent aucun courage. La troisième répète le mot à expliquer."
+    },
+    {
+     "t": "methode",
+     "titre": "Mettre une définition à l’épreuve",
+     "etapes": [
+      "Cherche un cas que tout le monde accepte et qu’elle exclut.",
+      "Cherche un cas qu’elle accepte et que personne ne voudrait y mettre.",
+      "Corrige la définition.",
+      "Recommence avec la nouvelle formule."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Teste : « Un ami est quelqu’un qui nous fait plaisir. »",
+     "corrige": [
+      "Un marchand qui nous flatte fait plaisir sans être un ami : la définition est trop large.",
+      "Un ami qui nous reproche une faute nous déplaît : elle est trop étroite.",
+      "Proposition : « Un ami est quelqu’un qui veut notre bien et avec qui la confiance est réciproque. » On peut encore la discuter : qui juge de notre bien ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les grandes questions"
+    },
+    {
+     "t": "p",
+     "texte": "Kant a résumé l’intérêt de la raison en trois questions : ce que je peux savoir, ce que je dois faire et ce qu’il m’est permis d’espérer. Il les rattache ailleurs à une quatrième : ce qu’est l’être humain."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Domaine",
+      "Question type"
+     ],
+     "lignes": [
+      [
+       "Métaphysique",
+       "Qu’est-ce qui existe ?"
+      ],
+      [
+       "Théorie de la connaissance",
+       "Comment savons-nous ?"
+      ],
+      [
+       "Morale",
+       "Que dois-je faire ?"
+      ],
+      [
+       "Politique",
+       "Qui doit commander, et comment ?"
+      ],
+      [
+       "Esthétique",
+       "Qu’est-ce que le beau ?"
+      ],
+      [
+       "Logique",
+       "Qu’est-ce qu’un raisonnement correct ?"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Philosophie et sciences"
+    },
+    {
+     "t": "p",
+     "texte": "Autrefois, le mot philosophie couvrait presque tout le savoir. Peu à peu, les sciences se sont donné des objets précis et des méthodes propres. La science cherche comment les phénomènes se produisent et contrôle ses réponses par l’observation, l’expérience ou la démonstration. La philosophie interroge aussi le sens, la valeur et les fondements, y compris ceux de la science."
+    },
+    {
+     "t": "exemple",
+     "enonce": "À propos d’un barrage, distingue une question de science et une question de philosophie.",
+     "corrige": [
+      "Question de science ou de technique : quelle quantité d’eau retiendra-t-il ?",
+      "Question philosophique : est-il juste de déplacer des familles pour le bien d’un plus grand nombre ?",
+      "La première se règle par des mesures. La seconde demande de discuter la justice, même quand les mesures sont connues."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un texte d’idées"
+    },
+    {
+     "t": "p",
+     "texte": "Voici un texte écrit pour l’exercice : « Nous disons savoir beaucoup de choses. Pourtant, la plupart nous ont été dites. Faut-il donc ne rien croire ? Ce serait impossible : je ne peux pas tout vérifier moi-même. Il me reste à demander qui parle, ce qu’il peut savoir et ce qui le contredirait. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question",
+      "Réponse"
+     ],
+     "lignes": [
+      [
+       "Thème",
+       "La confiance dans ce qu’on nous dit"
+      ],
+      [
+       "Problème",
+       "Croire sans pouvoir tout vérifier"
+      ],
+      [
+       "Thèse",
+       "Croire, mais sous conditions"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le texte avance en trois temps. Il constate que notre savoir dépend des autres. Il écarte une solution excessive, ne rien croire, en donnant une raison. Il propose trois questions pour choisir à qui se fier. Résumer le mouvement d’un texte, c’est dire ce que fait chaque partie, et non répéter ses phrases."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique les trois questions à un passant qui affirme qu’un pont est coupé.",
+     "corrige": [
+      "Qui parle ? Un inconnu ou quelqu’un que tu connais.",
+      "Que peut-il savoir ? S’il vient du pont, il a vu ; sinon, il répète.",
+      "Qu’est-ce qui le contredirait ? Une personne arrivant à l’instant de l’autre rive."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’attitude demandée"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Écouter jusqu’au bout avant de répondre.",
+      "Définir les mots avant de discuter.",
+      "Accepter de changer d’avis devant une bonne raison.",
+      "Critiquer des idées, pas des personnes."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Être critique ne veut pas dire tout contredire. Critiquer, c’est trier : dire ce qu’une idée a de juste, ce qu’elle oublie et pourquoi."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la maïeutique ?",
+     "corrige": [
+      "C’est la manière de Socrate : poser des questions pour que l’autre découvre et corrige lui-même ses idées."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans le dialogue du courage, que montre l’exemple de la crue ?",
+     "corrige": [
+      "C’est un contre-exemple. Il correspond à la définition, ne pas reculer, mais personne ne l’appellerait courage.",
+      "La définition est donc trop large : il faut y ajouter le jugement et le but."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Tradition qui attribue à Pythagore l'emploi du mot philosophe.",
+    "Étonnement comme point de départ : Platon, Théétète ; Aristote, début de la Métaphysique.",
+    "Allégorie de la caverne (Platon, La République).",
+    "Socrate n'a rien écrit, fut condamné à mort à Athènes, maïeutique.",
+    "Kant : les trois questions, rattachées ailleurs à la question sur l'être humain ; on apprend à philosopher plutôt que la philosophie."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-philosopher-3",
+   "groupe": "Qu’est-ce que philosopher ?",
+   "titre": "Leçon 3 : à quoi sert la philosophie ?",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un oncle te dit : « La philosophie ne sert à rien, elle ne fait pousser aucun épi. » Que répondre sans te moquer de lui ? La question est sérieuse et les philosophes eux-mêmes la posent."
+    },
+    {
+     "t": "titre",
+     "texte": "L’objection de l’inutilité"
+    },
+    {
+     "t": "p",
+     "texte": "L’objection a trois formes. La philosophie ne produit rien de matériel. Les philosophes ne sont pas d’accord entre eux, alors que les sciences avancent. Enfin, à force de douter, on ne pourrait plus agir."
+    },
+    {
+     "t": "titre",
+     "texte": "Les réponses possibles"
+    },
+    {
+     "t": "p",
+     "texte": "Sur l’utilité : tout ce qui compte n’est pas un outil. On utilise une houe pour avoir une récolte, et on veut la récolte pour vivre. Mais pourquoi et comment vivre ? Cette question ne sert pas à autre chose : elle concerne la fin, et non le moyen."
+    },
+    {
+     "t": "p",
+     "texte": "Sur le désaccord : il montre que les questions sont difficiles, non qu’elles sont vaines. Le débat élimine des réponses faibles et précise les autres."
+    },
+    {
+     "t": "p",
+     "texte": "Sur l’action : réfléchir avant d’agir n’est pas rester immobile. Celui qui examine ses raisons résiste mieux à la rumeur et à la manipulation."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne prétends pas que la philosophie donne des recettes. Elle ne garantit ni le bonheur ni la sagesse. Elle donne des moyens de juger."
+    },
+    {
+     "t": "titre",
+     "texte": "La philosophie dans la vie d’un élève"
+    },
+    {
+     "t": "p",
+     "texte": "Tu rencontres chaque jour des questions qui demandent ces gestes. Un ami te demande de mentir pour lui : que dois-tu à l’amitié et à la vérité ? Une règle du lycée te paraît injuste : une règle est-elle juste parce qu’elle existe ? Un message annonce une nouvelle étonnante : qu’est-ce qui permet de la croire ?"
+    },
+    {
+     "t": "methode",
+     "titre": "Examiner une situation",
+     "etapes": [
+      "Raconte les faits sans les juger.",
+      "Nomme les valeurs en conflit.",
+      "Imagine au moins deux réponses et leurs raisons.",
+      "Choisis, puis dis ce que ton choix sacrifie."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Ton ami te demande de dire qu’il était avec toi, ce qui est faux.",
+     "corrige": [
+      "Faits : on te demande un témoignage faux.",
+      "Valeurs : la fidélité à l’ami et la vérité due aux autres.",
+      "Réponses : mentir pour le protéger ; refuser le mensonge mais proposer de l’accompagner pour s’expliquer.",
+      "La seconde respecte la vérité sans abandonner l’ami. Elle peut lui déplaire sur le moment."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La sagesse"
+    },
+    {
+     "t": "definition",
+     "texte": "La sagesse désigne à la fois un savoir et une manière de vivre juste et mesurée."
+    },
+    {
+     "t": "p",
+     "texte": "Chez les anciens, beaucoup d’écoles voyaient dans la philosophie un exercice de vie : apprendre à maîtriser ses désirs, à ne pas craindre ce qu’on ne peut empêcher. Dans les sociétés africaines comme ailleurs, la sagesse des anciens se transmet par des conseils, des contes et des proverbes. La philosophie peut dialoguer avec elle, à condition d’examiner ce qu’elle reçoit."
+    },
+    {
+     "t": "titre",
+     "texte": "Penser par soi-même, mais pas seul"
+    },
+    {
+     "t": "p",
+     "texte": "Penser par soi-même ne veut pas dire inventer toutes ses idées. Cela veut dire ne les adopter qu’après avoir compris leurs raisons. Les livres, les maîtres et les anciens fournissent la matière. La discussion montre les erreurs que l’on ne voit pas seul."
+    },
+    {
+     "t": "p",
+     "texte": "Deux excès sont à éviter. Le premier consiste à répéter un auteur parce qu’il est célèbre : c’est l’argument d’autorité. Le second consiste à rejeter tout ce qui vient d’autrui, ce qui prive de ce que d’autres ont déjà découvert. Entre les deux, on écoute, on vérifie et on juge."
+    },
+    {
+     "t": "exemple",
+     "enonce": "« Mon professeur l’a dit, donc c’est vrai. » Améliore ce raisonnement.",
+     "corrige": [
+      "On peut faire confiance à un professeur dans sa matière : c’est une raison de commencer par le croire.",
+      "Mais la vérité ne vient pas de son titre. On demande l’explication ou la preuve.",
+      "Formule améliorée : « Mon professeur l’a dit et m’a montré pourquoi ; je peux maintenant le refaire moi-même. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une dissertation guidée"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « La philosophie est-elle inutile ? »"
+    },
+    {
+     "t": "p",
+     "texte": "Introduction rédigée : « On juge souvent un savoir à ce qu’il produit. La médecine soigne, la mécanique répare, mais la philosophie semble ne laisser que des questions. Faut-il la dire inutile parce qu’elle ne fabrique rien ? Nous verrons d’abord ce qui justifie ce reproche, puis en quoi il repose sur une idée trop étroite de l’utile, avant de préciser à quelle condition la philosophie nous sert. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Idée directrice"
+     ],
+     "lignes": [
+      [
+       "1. Le reproche",
+       "Ni produit ni accord"
+      ],
+      [
+       "2. Sa limite",
+       "Les fins comptent autant que les moyens"
+      ],
+      [
+       "3. La condition",
+       "Réfléchir pour mieux vivre et juger"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle : « Pourtant, réduire l’utile à ce qui rapporte, c’est oublier une question préalable : utile à quoi ? Un commerçant qui gagne beaucoup en trompant sur le poids a trouvé un moyen efficace de s’enrichir. On peut encore se demander si ce gain est juste et si une vie fondée sur la tromperie est souhaitable. Aucune balance ne répond à cela. Il faut définir la justice, donner des raisons et les confronter. La philosophie est donc utile en un autre sens : elle examine les buts que nos techniques servent. »"
+    },
+    {
+     "t": "p",
+     "texte": "Conclusion rédigée : « La philosophie est inutile si l’on attend d’elle un objet ou une recette. Elle ne l’est pas si juger de ce qui mérite d’être recherché fait partie d’une vie humaine. Encore faut-il qu’elle sorte des mots compliqués et revienne aux situations réelles. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Introduire un sujet de philosophie",
+     "etapes": [
+      "Pars d’une observation ou d’une opinion courante.",
+      "Montre qu’elle pose une difficulté.",
+      "Formule la question centrale.",
+      "Annonce les étapes de la réponse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne une réponse à « les philosophes ne sont jamais d’accord, donc ils ne savent rien ».",
+     "corrige": [
+      "Le désaccord sur la réponse n’empêche pas des acquis : des arguments réfutés, des distinctions précisées. Le « donc » est trop rapide."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve un exemple de situation où il faut réfléchir aux fins et pas seulement aux moyens.",
+     "corrige": [
+      "Exemple : un village reçoit de l’argent. La technique dit comment construire. Il reste à choisir entre une maison de réunion et un point d’eau, selon les besoins jugés prioritaires et les personnes servies."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Tradition qui attribue à Pythagore l'emploi du mot philosophe.",
+    "Étonnement comme point de départ : Platon, Théétète ; Aristote, début de la Métaphysique.",
+    "Allégorie de la caverne (Platon, La République).",
+    "Socrate n'a rien écrit, fut condamné à mort à Athènes, maïeutique.",
+    "Kant : les trois questions, rattachées ailleurs à la question sur l'être humain ; on apprend à philosopher plutôt que la philosophie."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-philosopher-4",
+   "groupe": "Qu’est-ce que philosopher ?",
+   "titre": "Exercices corrigés : qu’est-ce que philosopher ?",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Rédige tes réponses en phrases complètes. En philosophie, la justification compte autant que la réponse."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le sens des deux parties du mot philosophie.",
+     "corrige": [
+      "Philo exprime l’amour ou l’amitié ; sophia la sagesse ou le savoir. Le mot désigne la recherche de la sagesse."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range ces phrases en opinion ou question : « Les jeunes ne respectent plus rien. » ; « Qu’est-ce que respecter quelqu’un ? »",
+     "corrige": [
+      "La première est une opinion, générale et non justifiée.",
+      "La seconde est une question qui cherche une définition et permet d’examiner la première."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux points de départ de la réflexion philosophique.",
+     "corrige": [
+      "L’étonnement et le doute. On peut ajouter les épreuves comme la souffrance ou l’injustice."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la différence entre douter par méthode et douter de tout sans fin.",
+     "corrige": [
+      "Le doute de méthode est provisoire : il sert à trier et à trouver ce qui est solide.",
+      "Le doute sans fin refuse toute conclusion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Texte écrit pour l’exercice : « Karim répète que la justice, c’est donner la même chose à tous. Sa cousine demande : même ration pour un nourrisson et un moissonneur ? » Que fait la cousine ?",
+     "corrige": [
+      "Elle propose un contre-exemple qui met la définition en difficulté.",
+      "Elle oblige à distinguer l’égalité, la même part, de l’équité, une part adaptée au besoin ou au mérite."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La science suffit-elle à répondre à la question « faut-il dire la vérité à un malade ? » ?",
+     "corrige": [
+      "La science informe sur la maladie, mais la question porte sur le devoir : respect de la personne, douleur, confiance.",
+      "Il faut ces informations et une réflexion morale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Tout le monde est-il philosophe ? » Dégage le problème et propose un plan.",
+     "corrige": [
+      "Problème : chacun se pose des questions sur la vie, mais se poser une question ne suffit peut-être pas à philosopher.",
+      "Partie 1 : oui, chacun s’étonne et a des idées sur le bien et la mort.",
+      "Partie 2 : non, l’opinion non examinée n’est pas encore de la philosophie.",
+      "Partie 3 : chacun peut le devenir, par un effort de définition, d’argumentation et d’écoute."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le paragraphe de la deuxième partie.",
+     "corrige": [
+      "Paragraphe modèle : « Avoir un avis n’est pourtant pas philosopher. Celui qui affirme que l’argent fait le bonheur répète souvent ce qu’il entend autour de lui. Il ne définit pas le bonheur et ne cherche aucun cas contraire. Or une personne fortunée mais seule et inquiète suffit à rendre la formule douteuse. Philosopher commence quand on accepte cette difficulté et qu’on cherche une réponse plus précise. La capacité est commune, l’exercice demande un effort. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Commente en quelques lignes l’idée de Kant selon laquelle on apprend à philosopher plutôt qu’une philosophie toute faite.",
+     "corrige": [
+      "Explication : connaître les thèses d’un auteur ne remplace pas l’usage de sa propre raison.",
+      "Limite : on ne réfléchit pas à partir de rien ; lire les auteurs fournit des questions, des distinctions et des objections.",
+      "Conclusion : on apprend à penser avec les auteurs, sans les réciter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un dernier sujet à travailler seul"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Douter, est-ce renoncer à la vérité ? » Rédige l’introduction et donne le plan.",
+     "corrige": [
+      "Introduction : « Celui qui doute semble n’être sûr de rien, et l’on peut croire qu’il a cessé de chercher. Pourtant, on vérifie un compte justement parce qu’on veut qu’il soit exact. Douter éloigne-t-il de la vérité ou y conduit-il ? Nous examinerons le doute qui paralyse, puis le doute qui cherche, avant de dire à quelles conditions il est fécond. »",
+      "Partie 1 : un doute sur tout et sans examen empêche de conclure.",
+      "Partie 2 : un doute précis oblige à vérifier et écarte des erreurs.",
+      "Partie 3 : il est fécond s’il dit ce qui le lèverait et accepte une réponse bien fondée."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer l’origine du mot philosophie.",
+      "Je sais distinguer opinion et réflexion.",
+      "Je sais présenter la méthode de Socrate.",
+      "Je sais répondre à l’objection de l’inutilité.",
+      "Je sais rédiger une introduction."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Tradition qui attribue à Pythagore l'emploi du mot philosophe.",
+    "Étonnement comme point de départ : Platon, Théétète ; Aristote, début de la Métaphysique.",
+    "Allégorie de la caverne (Platon, La République).",
+    "Socrate n'a rien écrit, fut condamné à mort à Athènes, maïeutique.",
+    "Kant : les trois questions, rattachées ailleurs à la question sur l'être humain ; on apprend à philosopher plutôt que la philosophie."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-sagesse-afrique-1",
+   "groupe": "La sagesse et la parole en Afrique",
+   "titre": "Leçon 1 : la force de la parole",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une cour, deux frères se disputent un bout de champ. On fait venir une personne âgée. Elle écoute longtemps, raconte un souvenir, puis parle peu. Les frères se calment. Qu’a fait sa parole ? Elle n’a pas seulement donné une information : elle a réparé un lien. Cette leçon étudie la force de la parole dans des cultures africaines."
+    },
+    {
+     "t": "titre",
+     "texte": "Une précaution d’abord"
+    },
+    {
+     "t": "p",
+     "texte": "L’Afrique compte un très grand nombre de peuples, de langues et de religions. Il n’existe pas une seule pensée africaine. Ce cours s’appuie surtout sur des exemples du monde mandingue et bambara, et sur des débats entre auteurs. Ne généralise pas à tout le continent."
+    },
+    {
+     "t": "titre",
+     "texte": "La sagesse"
+    },
+    {
+     "t": "definition",
+     "texte": "La sagesse est un savoir qui guide la conduite : savoir juger, se maîtriser, parler à propos et préserver la vie commune."
+    },
+    {
+     "t": "p",
+     "texte": "On la reconnaît moins au nombre de choses apprises qu’à la manière d’agir. Les anciens en sont souvent les dépositaires parce qu’ils ont vu beaucoup de situations. L’âge aide, mais ne garantit rien."
+    },
+    {
+     "t": "titre",
+     "texte": "Les marques d’une parole sage"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Qualité",
+      "Ce qu’elle évite"
+     ],
+     "lignes": [
+      [
+       "Écouter d’abord",
+       "Juger sans savoir"
+      ],
+      [
+       "Choisir le moment",
+       "Humilier en public"
+      ],
+      [
+       "Mesurer ses mots",
+       "Envenimer la querelle"
+      ],
+      [
+       "Tenir sa promesse",
+       "Perdre la confiance"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un savant peut manquer de sagesse : il connaît beaucoup et blesse sans raison. Une personne qui n’est jamais allée à l’école peut être sage : elle comprend les situations et les gens. La sagesse ne s’oppose pas à l’instruction, mais elle ne s’y réduit pas."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux voisins se disputent à propos d’une chèvre qui a mangé des plants. Que ferait une parole sage ?",
+     "corrige": [
+      "Elle laisse chacun raconter les faits sans être interrompu.",
+      "Elle distingue le dégât, qui est réel, et l’intention, qui n’est pas prouvée.",
+      "Elle propose une réparation que les deux peuvent accepter, puis une précaution : attacher la bête ou clôturer les plants."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La parole vivante"
+    },
+    {
+     "t": "p",
+     "texte": "L’écrivain malien Amadou Hampâté Bâ a étudié les traditions orales dans un chapitre intitulé « La tradition vivante », publié dans une histoire générale de l’Afrique. Il explique que, dans la tradition bambara, la Parole, Kuma, est une force fondamentale qui vient de l’Être suprême."
+    },
+    {
+     "t": "p",
+     "texte": "Il cite aussi un adage qu’il présente comme malien. Cet adage demande ce qui met une chose en bon état, ce qui l’arrange, et il répond que c’est la parole. La parole peut arranger, mais elle peut aussi détruire. Pour le même auteur, un seul mot malheureux peut suffire à provoquer une guerre, à la manière d’une brindille qui allume un grand feu."
+    },
+    {
+     "t": "titre",
+     "texte": "Parole et vérité"
+    },
+    {
+     "t": "p",
+     "texte": "Si la parole a une force, il faut la maîtriser. Dans les traditions que Hampâté Bâ décrit, le mensonge est une faute grave pour l’initié, c’est-à-dire celui qui a reçu une formation réservée. On lit dans ce chapitre : « La langue qui fausse la parole vicie le sang de celui qui ment. » Le mensonge n’abîme donc pas seulement l’auditeur : il abîme celui qui parle."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Parler au bon moment.",
+      "Ne dire que ce qu’on peut soutenir.",
+      "Distinguer ce qu’on a vu de ce qu’on a entendu.",
+      "Savoir se taire quand la parole blesserait sans rien arranger."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ces quatre règles sont une reformulation pour ce cours, et non une citation de la tradition."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse l’adage sur la parole : quelle thèse, quelle limite ?",
+     "corrige": [
+      "Thèse : la parole agit sur les choses et les relations ; elle peut les arranger.",
+      "Exemple : une excuse sincère apaise une querelle.",
+      "Limite : certaines situations demandent aussi des actes. Dire qu’on partagera le champ ne suffit pas, il faut le faire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La sagesse dans d’autres traditions"
+    },
+    {
+     "t": "p",
+     "texte": "La recherche de la sagesse n’est propre à aucun continent. En Égypte ancienne, des textes d’instruction comme celui attribué à Ptahhotep conseillent la mesure et l’écoute. En Grèce, Socrate transmet en parlant et n’écrit rien. En Éthiopie, un traité attribué au penseur Zera Yacob défend l’usage de la raison devant les croyances de son temps ; des spécialistes discutent toutefois l’auteur et la date de ce texte."
+    },
+    {
+     "t": "p",
+     "texte": "Ces exemples empêchent deux préjugés. Le premier dit que l’Afrique n’aurait connu que l’oral : elle a aussi des traditions écrites anciennes, comme les instructions égyptiennes. Le second dit que l’oral ne penserait pas : la discussion à voix haute tient au contraire une grande place dans la philosophie grecque."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi ne faut-il pas parler de la pensée africaine comme d’un bloc ?",
+     "corrige": [
+      "Le continent réunit de nombreux peuples, langues et religions, avec des idées différentes et des débats."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique l’image de la brindille et de l’incendie.",
+     "corrige": [
+      "Une petite cause peut avoir un grand effet. Un seul mot mal choisi peut enflammer des rancunes. D’où le devoir de mesurer sa parole."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Instruction attribuée à Ptahhotep ; traité attribué à Zera Yacob (authenticité discutée).",
+    "Tempels (La Philosophie bantoue), Kagame, Hountondji (Sur la philosophie africaine), Odera Oruka (sagesse populaire et sages critiques).",
+    "Charte du Manden, UNESCO 2009 : source notée par l'auteur, non relue par le relecteur."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-sagesse-afrique-2",
+   "groupe": "La sagesse et la parole en Afrique",
+   "titre": "Leçon 2 : la tradition orale et ses gardiens",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Avant que tu saches lire, quelqu’un t’a peut-être appris des noms d’ancêtres, des chansons, des interdits. Ce savoir ne dort pas sur une étagère : il vit dans des personnes. Qui le garde, et comment savoir s’il est fidèle ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La tradition orale"
+    },
+    {
+     "t": "definition",
+     "texte": "La tradition orale est l’ensemble des savoirs et des récits transmis de bouche à oreille d’une génération à l’autre."
+    },
+    {
+     "t": "p",
+     "texte": "Elle comprend des généalogies, des récits historiques, des contes, des proverbes, des savoirs de métier et des enseignements religieux ou moraux. Hampâté Bâ la présente comme liée à l’initiation et à l’expérience, et engageant la personne entière."
+    },
+    {
+     "t": "p",
+     "texte": "Il rapporte une idée de Tierno Bokar : écrire et savoir sont deux choses différentes. L’écriture ressemble à une photographie du savoir : elle en garde une image, mais elle ne le remplace pas. Un livre sur la forge ne fait pas un forgeron."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment un savoir se transmet"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Moyen",
+      "Ce qu’il permet"
+     ],
+     "lignes": [
+      [
+       "Répétition",
+       "Retenir avec exactitude"
+      ],
+      [
+       "Pratique",
+       "Apprendre le geste"
+      ],
+      [
+       "Récit",
+       "Retenir une leçon"
+      ],
+      [
+       "Question",
+       "Vérifier qu’on a compris"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un apprenti regarde, aide, recommence, et reçoit peu à peu des explications. La transmission demande du temps et une relation de confiance. Elle a aussi ses fragilités : si personne ne vient apprendre, un savoir peut disparaître avec celui qui le porte."
+    },
+    {
+     "t": "p",
+     "texte": "Recueillir ces savoirs par l’écrit ou l’enregistrement les aide à durer. Il faut alors demander l’accord des personnes, noter qui parle, où et à quelle occasion, et respecter ce qu’elles ne souhaitent pas rendre public."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Tu veux recueillir un récit auprès d’une personne âgée de ta famille. Comment procéder ?",
+     "corrige": [
+      "Tu expliques pourquoi tu veux le garder et tu demandes son accord.",
+      "Tu écoutes sans couper, puis tu poses des questions.",
+      "Tu notes le nom du récit, de qui la personne le tient et l’occasion.",
+      "Tu relis avec elle et tu corriges ce que tu as mal compris."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les gardiens de la parole"
+    },
+    {
+     "t": "p",
+     "texte": "Le griot, appelé jeli ou diéli dans le monde mandingue, est un spécialiste de la parole. Hampâté Bâ distingue des griots musiciens, des griots ambassadeurs et courtisans, et des griots généalogistes, historiens ou poètes."
+    },
+    {
+     "t": "p",
+     "texte": "Selon lui, la tradition permet aux griots d’orner les faits, et même de les déformer, devant leur public. Les maîtres initiés, eux, doivent dire exactement la vérité. La même société connaît donc plusieurs régimes de parole, et l’auditeur doit savoir lequel il écoute."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas que tout griot ment, ni que tout ce qui est oral est exact. Il existe des spécialistes différents, avec des devoirs différents."
+    },
+    {
+     "t": "titre",
+     "texte": "Un exemple : la charte du Manden"
+    },
+    {
+     "t": "p",
+     "texte": "L’UNESCO a inscrit en 2009 la charte du Manden, proclamée à Kurukan Fuga, sur la liste du patrimoine culturel immatériel de l’humanité. Sa présentation la fait remonter au début du treizième siècle, au fondateur de l’empire mandingue et à son assemblée."
+    },
+    {
+     "t": "p",
+     "texte": "D’après cette présentation, elle comporte un préambule et sept chapitres qui touchent notamment à la paix sociale, à l’inviolabilité de la personne, à l’éducation, à la sécurité alimentaire et à la liberté d’expression. Elle se transmet oralement, et des cérémonies annuelles la commémorent à Kangaba."
+    },
+    {
+     "t": "p",
+     "texte": "Cet exemple pose une question philosophique : un texte transmis par la parole peut-il porter des principes politiques ? Il demande aussi de la prudence : un texte transmis par la parole a pu changer au fil des générations, et il faut des raisons avant d’attribuer chaque formule à une époque ancienne."
+    },
+    {
+     "t": "titre",
+     "texte": "Critiquer un témoignage"
+    },
+    {
+     "t": "methode",
+     "titre": "Examiner un récit transmis",
+     "etapes": [
+      "Qui le raconte, et de qui le tient-il ?",
+      "Dans quelle occasion et pour quel public ?",
+      "Le conteur a-t-il intérêt à grandir quelqu’un ?",
+      "D’autres versions ou d’autres traces concordent-elles ?",
+      "Sépare le fait affirmé de la leçon transmise."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Texte écrit pour l’exercice : « Lors d’un mariage, un griot chante que l’ancêtre de la famille a vaincu à lui seul mille guerriers. » Que faire de ce récit ?",
+     "corrige": [
+      "L’occasion est une fête et le but est d’honorer.",
+      "Le chiffre ressemble à un embellissement ; rien ne permet de le prendre tel quel.",
+      "Le chant renseigne sur le prestige de la famille et sur la valeur donnée au courage. Pour le fait lui-même, il faut d’autres sources."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux sortes de savoirs transmis oralement.",
+     "corrige": [
+      "Les généalogies et les savoirs de métier. On peut citer les proverbes ou les récits historiques."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dire que l’écriture n’est pas le savoir lui-même ?",
+     "corrige": [
+      "Un écrit garde des mots, mais comprendre et savoir faire demandent une personne qui assimile et pratique. L’écrit reste utile pour conserver et comparer."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Instruction attribuée à Ptahhotep ; traité attribué à Zera Yacob (authenticité discutée).",
+    "Tempels (La Philosophie bantoue), Kagame, Hountondji (Sur la philosophie africaine), Odera Oruka (sagesse populaire et sages critiques).",
+    "Charte du Manden, UNESCO 2009 : source notée par l'auteur, non relue par le relecteur."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-sagesse-afrique-3",
+   "groupe": "La sagesse et la parole en Afrique",
+   "titre": "Leçon 3 : sagesse et philosophie, le débat",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Les proverbes et les conseils des anciens sont-ils de la philosophie ? Des penseurs ont répondu oui, d’autres non, et ce débat est lui-même un bel exercice de philosophie."
+    },
+    {
+     "t": "titre",
+     "texte": "La thèse d’une philosophie implicite"
+    },
+    {
+     "t": "p",
+     "texte": "Placide Tempels, missionnaire belge, a soutenu dans La Philosophie bantoue que les peuples bantous possèdent une philosophie, centrée sur l’idée de force vitale. Il rompait avec ceux qui leur refusaient toute pensée. Alexis Kagame, penseur rwandais, a cherché de son côté des catégories de pensée dans la langue."
+    },
+    {
+     "t": "definition",
+     "texte": "On appelle ethnophilosophie la démarche qui tire des langues, des mythes et des coutumes une philosophie attribuée à tout un peuple."
+    },
+    {
+     "t": "titre",
+     "texte": "La critique"
+    },
+    {
+     "t": "p",
+     "texte": "Le philosophe béninois Paulin Hountondji a critiqué cette démarche dans son livre Sur la philosophie africaine. Ses reproches, reformulés : elle suppose que tout un peuple pense la même chose ; elle fait dire aux gens ce que l’auteur reconstruit ; la philosophie demande des auteurs, des arguments explicites et une discussion critique."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question",
+      "Réponses opposées"
+     ],
+     "lignes": [
+      [
+       "Qui pense ?",
+       "Le peuple ou des individus"
+      ],
+      [
+       "Sous quelle forme ?",
+       "Sagesse ou argumentation"
+      ],
+      [
+       "Quel support ?",
+       "Oral ou écrit"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une position intermédiaire"
+    },
+    {
+     "t": "p",
+     "texte": "On peut reconnaître que des sages, sans écrire, raisonnent, critiquent les coutumes et justifient leurs avis. Le philosophe kényan Henry Odera Oruka a ainsi distingué la sagesse populaire, qui répète les croyances du groupe, et celle de sages capables de les examiner. Ce qui compte alors n’est pas le support, mais l’examen."
+    },
+    {
+     "t": "titre",
+     "texte": "Tradition et critique"
+    },
+    {
+     "t": "p",
+     "texte": "Respecter une tradition ne demande pas de tout approuver. Une coutume peut protéger les faibles, une autre peut les écarter de la parole. Qui a le droit de parler dans l’assemblée ? Les jeunes, les femmes, l’étranger sont-ils écoutés ? Ces questions se posent dans toute société."
+    },
+    {
+     "t": "p",
+     "texte": "Deux attitudes extrêmes empêchent de penser. L’une dit que tout ce qui vient des anciens est bon. L’autre dit que tout ce qui est ancien est dépassé. L’examen critique prend chaque idée, cherche ses raisons et juge ses effets sur les personnes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Règle écrite pour l’exercice : « Au conseil, seuls les plus âgés parlent. » Examine-la.",
+     "corrige": [
+      "Raison possible : l’expérience et le besoin d’éviter le désordre.",
+      "Objection : ceux qui ne parlent pas peuvent subir la décision et connaître le problème.",
+      "Proposition : garder un ordre de parole, mais entendre toutes les personnes concernées."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le proverbe comme point de départ"
+    },
+    {
+     "t": "p",
+     "texte": "Un proverbe résume une expérience dans une image. Il convainc vite, mais n’argumente pas. Deux proverbes peuvent conseiller le contraire. En français, on dit « Qui ne tente rien n’a rien » et aussi « Prudence est mère de sûreté ». La réflexion cherche quand chacun convient."
+    },
+    {
+     "t": "methode",
+     "titre": "Philosopher à partir d’un proverbe",
+     "etapes": [
+      "Explique l’image.",
+      "Formule l’idée générale en mots simples.",
+      "Donne un cas où elle est juste.",
+      "Cherche un cas où elle ne l’est pas.",
+      "Précise sous quelle condition tu l’acceptes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Proverbe écrit pour l’exercice : « La pirogue pressée oublie sa pagaie. »",
+     "corrige": [
+      "Image : partir vite fait oublier l’essentiel.",
+      "Idée : la précipitation nuit à l’action.",
+      "Cas juste : réviser dans la hâte la veille d’un devoir.",
+      "Limite : devant un feu, il faut agir vite.",
+      "Condition : la hâte est mauvaise quand elle empêche de vérifier ce qui est nécessaire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Une dissertation guidée"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « La sagesse africaine est-elle une philosophie ? »"
+    },
+    {
+     "t": "p",
+     "texte": "Introduction rédigée : « Des proverbes, des récits et des conseils d’anciens enseignent comment vivre en Afrique comme ailleurs. Faut-il pour autant les appeler philosophie ? La réponse dépend de ce que l’on entend par ce mot et d’une précaution : ne pas parler de l’Afrique comme d’un seul bloc. Nous verrons ce qui rapproche ces sagesses de la philosophie, ce qui les en distingue, puis à quelle condition le passage se fait. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Idée directrice"
+     ],
+     "lignes": [
+      [
+       "1. Proximité",
+       "Questions sur le bien et la vie"
+      ],
+      [
+       "2. Différence",
+       "Autorité sans argument"
+      ],
+      [
+       "3. Condition",
+       "Examen critique par des personnes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe modèle : « Toutefois, recevoir une sagesse n’est pas encore philosopher. Celui qui cite un proverbe pour clore une dispute s’appuie sur l’autorité des anciens : on l’admet parce qu’on l’a toujours dit. La philosophie demande davantage. Elle veut savoir pourquoi la maxime serait juste et dans quels cas elle cesse de l’être. Si un jeune demande respectueusement à un sage de justifier son conseil, et si celui-ci répond par des raisons, examine une objection et nuance son avis, la sagesse devient une réflexion philosophique, qu’elle soit écrite ou non. »"
+    },
+    {
+     "t": "p",
+     "texte": "Conclusion rédigée : « Toute sagesse n’est pas philosophie, mais elle peut en être la matière et parfois la forme. La différence tient moins à l’écrit ou à l’oral qu’à la place donnée à l’examen. »"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que reproche Hountondji à l’ethnophilosophie ?",
+     "corrige": [
+      "Elle attribue à tout un peuple une pensée unique et implicite, au lieu d’étudier des auteurs qui argumentent et se discutent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Que défendait Tempels, et quel était l’intérêt de sa thèse ?",
+     "corrige": [
+      "Une philosophie bantoue fondée sur la force vitale. Elle contestait l’idée que ces peuples n’avaient pas de pensée organisée, même si sa méthode est critiquée."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Instruction attribuée à Ptahhotep ; traité attribué à Zera Yacob (authenticité discutée).",
+    "Tempels (La Philosophie bantoue), Kagame, Hountondji (Sur la philosophie africaine), Odera Oruka (sagesse populaire et sages critiques).",
+    "Charte du Manden, UNESCO 2009 : source notée par l'auteur, non relue par le relecteur."
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--f-sagesse-afrique-4",
+   "groupe": "La sagesse et la parole en Afrique",
+   "titre": "Exercices corrigés : la sagesse et la parole en Afrique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Quand tu cites une tradition, dis qui la rapporte. Quand tu donnes ton avis, donne ta raison."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la tradition orale ?",
+     "corrige": [
+      "L’ensemble des savoirs et des récits transmis de bouche à oreille entre les générations."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qui est Amadou Hampâté Bâ dans ce cours, et quel mot bambara désigne la parole ?",
+     "corrige": [
+      "Un écrivain malien qui a étudié les traditions orales. La parole se dit Kuma."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite une différence, selon Hampâté Bâ, entre le maître initié et le griot qui divertit.",
+     "corrige": [
+      "Le maître initié est tenu à la vérité ; le griot qui divertit a le droit d’embellir."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique avec un exemple : la parole peut arranger ou détruire.",
+     "corrige": [
+      "Une médiation honnête réconcilie deux voisins : elle arrange.",
+      "Une rumeur sur l’un d’eux rompt la confiance : elle détruit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un récit oral est-il forcément moins sûr qu’un écrit ?",
+     "corrige": [
+      "Non. Un écrit peut être faux, une chaîne orale peut être surveillée avec soin. Dans les deux cas, on examine l’auteur, l’occasion et la concordance avec d’autres sources."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve un cas où le silence est plus sage que la parole, et un cas où se taire est une faute.",
+     "corrige": [
+      "Se taire devant une provocation peut éviter une bagarre.",
+      "Se taire quand on sait qu’une personne est accusée à tort la laisse subir une injustice."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un élève dit : « Ce proverbe est ancien, donc il est vrai. » Réponds.",
+     "corrige": [
+      "L’ancienneté montre qu’on l’a gardé longtemps, ce qui invite à le prendre au sérieux.",
+      "Elle ne suffit pas à le prouver : des erreurs peuvent durer. Il faut chercher ses raisons et les cas contraires."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dis en quoi la question « de qui le tiens-tu ? » est utile.",
+     "corrige": [
+      "Elle remonte la chaîne de transmission. On sait mieux si la personne a vu, entendu ou supposé, et ce qui a pu changer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « La parole suffit-elle à faire la paix ? » Donne le problème et le plan.",
+     "corrige": [
+      "Problème : la parole réconcilie, mais des paroles peuvent rester sans effet ou tromper.",
+      "Partie 1 : la parole permet d’écouter, de reconnaître un tort et de s’accorder.",
+      "Partie 2 : sans vérité ni actes, elle reste vaine ou devient une ruse.",
+      "Partie 3 : elle fait la paix quand elle est juste, écoutée et suivie d’engagements tenus."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le paragraphe de la troisième partie.",
+     "corrige": [
+      "Paragraphe modèle : « La parole construit la paix lorsqu’elle engage. Dans la dispute des deux frères, la personne âgée peut obtenir des excuses et un accord sur la limite du champ. Ces mots comptent, car chacun les a prononcés devant témoins. Mais la paix ne durera que si la limite est respectée à la prochaine culture. La parole ouvre donc le chemin, et la conduite le confirme. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Texte écrit pour l’exercice : « On m’a appris à ne jamais contredire un ancien. J’ai appris plus tard qu’on peut demander : explique-moi, je n’ai pas compris. » Commente.",
+     "corrige": [
+      "Le texte oppose l’obéissance muette et la demande d’explication.",
+      "La question respectueuse maintient le lien entre les générations tout en permettant l’examen.",
+      "Elle est une porte d’entrée vers la philosophie, à condition que l’ancien accepte de répondre et que le jeune écoute."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour aller plus loin par toi-même"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Sujet : « Peut-on philosopher sans écrire ? » Rédige l’introduction et la conclusion.",
+     "corrige": [
+      "Introduction : « Nous rencontrons les philosophes dans des livres, et nous en venons à croire que penser sérieusement exige l’écriture. Pourtant, Socrate n’a rien écrit. L’écrit est-il une condition de la philosophie ? Nous verrons ce que la parole permet, ce que l’écrit apporte, puis ce qui est vraiment nécessaire. »",
+      "Conclusion : « On peut philosopher en parlant, dès que les idées sont justifiées et discutées. L’écriture aide à conserver les arguments et à les reprendre avec précision. Elle est un appui précieux, non la source de la réflexion. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique en un paragraphe la différence entre répéter une sagesse et la penser.",
+     "corrige": [
+      "Paragraphe modèle : « Répéter une sagesse, c’est redire une formule reçue. La penser, c’est pouvoir expliquer ce qu’elle veut dire, donner la raison qui la soutient et reconnaître les cas où elle ne convient pas. Un jeune qui dit qu’il faut respecter la parole donnée la répète. S’il se demande ce qu’il doit faire quand il a promis une chose nuisible, il commence à la penser. La tradition reste son point de départ, mais son jugement entre en jeu. »"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Retiens pour finir que ce cours présente des auteurs qui ne sont pas d’accord. Tu n’as pas à choisir sans comprendre : expose d’abord chaque position avec loyauté, puis dis laquelle te paraît la mieux justifiée, et pourquoi."
+    },
+    {
+     "t": "titre",
+     "texte": "Préparer un exposé"
+    },
+    {
+     "t": "p",
+     "texte": "Tu peux présenter à la classe un proverbe ou un conseil entendu chez toi. Dis de qui tu le tiens et dans quelle situation on l’emploie. Si tu ne connais pas son origine, dis-le : ne l’attribue pas à un peuple par supposition."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La formule, avec sa langue si tu la connais.",
+      "Le sens de l’image.",
+      "Une situation où le conseil aide.",
+      "Une situation où il convient mal.",
+      "Ton avis, avec une raison."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Écoute aussi les autres versions : un camarade connaît peut-être la même idée avec une autre image. La comparaison montre ce qui change et ce qui reste, et elle évite de croire que sa propre version est la seule."
+    },
+    {
+     "t": "p",
+     "texte": "Après l’exposé, note les objections reçues. Demande-toi si elles t’obligent à changer ton avis, à le préciser ou à chercher de meilleures raisons. Cette reprise est déjà un travail philosophique, fait à partir d’une parole de la vie courante."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer la force de la parole dans la tradition décrite par Hampâté Bâ.",
+      "Je sais présenter le rôle des gardiens de la tradition.",
+      "Je sais critiquer un témoignage sans le mépriser.",
+      "Je sais exposer le débat sur l’ethnophilosophie.",
+      "Je sais examiner un proverbe."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Instruction attribuée à Ptahhotep ; traité attribué à Zera Yacob (authenticité discutée).",
+    "Tempels (La Philosophie bantoue), Kagame, Hountondji (Sur la philosophie africaine), Odera Oruka (sagesse populaire et sages critiques).",
+    "Charte du Manden, UNESCO 2009 : source notée par l'auteur, non relue par le relecteur."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "11E-L-philosophie--q-methode",
+   "groupe": "Penser avec méthode : question, argument, plan",
+   "titre": "Quiz : question, argument, plan",
+   "questions": [
+    {
+     "q": "Le problème d’un sujet est :",
+     "choix": [
+      "son nombre de mots",
+      "la difficulté qui fait hésiter",
+      "la liste des auteurs"
+     ],
+     "bonne": 1,
+     "explication": "Deux réponses semblent chacune avoir des raisons."
+    },
+    {
+     "q": "« Nécessaire » signifie :",
+     "choix": [
+      "qui suffit à tout",
+      "sans quoi la chose ne peut pas être",
+      "qui plaît"
+     ],
+     "bonne": 1,
+     "explication": "Cela peut ne pas suffire."
+    },
+    {
+     "q": "Un raisonnement valide avec une prémisse fausse :",
+     "choix": [
+      "est concluant",
+      "n’est pas concluant",
+      "devient vrai"
+     ],
+     "bonne": 1,
+     "explication": "Concluant exige validité et prémisses vraies."
+    },
+    {
+     "q": "Passer de plusieurs cas à une règle probable est une :",
+     "choix": [
+      "déduction",
+      "définition",
+      "induction"
+     ],
+     "bonne": 2,
+     "explication": "L’induction ne donne pas la certitude."
+    },
+    {
+     "q": "Si A alors B. Non B. On conclut :",
+     "choix": [
+      "A",
+      "B",
+      "rien",
+      "non A"
+     ],
+     "bonne": 3,
+     "explication": "Si A était vrai, B le serait."
+    },
+    {
+     "q": "Si A alors B. B est vrai. On conclut avec certitude :",
+     "choix": [
+      "A",
+      "non A",
+      "rien sur A"
+     ],
+     "bonne": 2,
+     "explication": "B peut avoir une autre cause."
+    },
+    {
+     "q": "« Tu es avec moi ou contre moi » est souvent :",
+     "choix": [
+      "une déduction",
+      "un faux choix",
+      "une analogie"
+     ],
+     "bonne": 1,
+     "explication": "Il oublie les autres positions."
+    },
+    {
+     "q": "La troisième partie d’une discussion sert à :",
+     "choix": [
+      "répéter la première",
+      "départager par une distinction ou une condition",
+      "changer de sujet"
+     ],
+     "bonne": 1,
+     "explication": "Elle fait avancer au lieu d’additionner oui et non."
+    },
+    {
+     "q": "Que contient l’introduction ?",
+     "choix": [
+      "La réponse détaillée",
+      "Une liste de citations",
+      "Amorce, problème et plan"
+     ],
+     "bonne": 2,
+     "explication": "Elle prépare le lecteur."
+    },
+    {
+     "q": "Antigone illustre surtout :",
+     "choix": [
+      "un conflit entre un ordre et un devoir",
+      "une expérience de physique",
+      "une règle de calcul"
+     ],
+     "bonne": 0,
+     "explication": "Elle désobéit au roi pour enterrer son frère."
+    }
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--q-mythe-science",
+   "groupe": "Mythe, religion, science et philosophie",
+   "titre": "Quiz : mythe, religion, science et philosophie",
+   "questions": [
+    {
+     "q": "Un mythe est d’abord :",
+     "choix": [
+      "un mensonge volontaire",
+      "un récit d’origine transmis",
+      "une loi physique"
+     ],
+     "bonne": 1,
+     "explication": "Il donne un sens et des règles à une communauté."
+    },
+    {
+     "q": "Le mot logos renvoie à :",
+     "choix": [
+      "la raison et le discours",
+      "le rite",
+      "la prière"
+     ],
+     "bonne": 0,
+     "explication": "C’est la parole raisonnée."
+    },
+    {
+     "q": "D’après Aristote, pour Thalès le principe des choses est :",
+     "choix": [
+      "le feu",
+      "l’air",
+      "l’eau"
+     ],
+     "bonne": 2,
+     "explication": "Thalès est présenté comme cherchant un principe naturel."
+    },
+    {
+     "q": "La religion s’appuie principalement sur :",
+     "choix": [
+      "l’expérience de laboratoire",
+      "la foi",
+      "le calcul"
+     ],
+     "bonne": 1,
+     "explication": "La foi est une adhésion confiante."
+    },
+    {
+     "q": "Une connaissance scientifique est :",
+     "choix": [
+      "définitive par principe",
+      "fondée sur la seule autorité",
+      "contrôlable et révisable"
+     ],
+     "bonne": 2,
+     "explication": "Des faits bien établis peuvent la faire corriger."
+    },
+    {
+     "q": "Selon Popper, une théorie scientifique doit pouvoir être :",
+     "choix": [
+      "contredite par une observation possible",
+      "acceptée par tous",
+      "racontée en images"
+     ],
+     "bonne": 0,
+     "explication": "Elle prend un risque face aux faits."
+    },
+    {
+     "q": "Dans la loi de Comte, le dernier état est :",
+     "choix": [
+      "théologique",
+      "métaphysique",
+      "mythique",
+      "positif"
+     ],
+     "bonne": 3,
+     "explication": "On y cherche des lois à partir des faits."
+    },
+    {
+     "q": "Averroès soutient que :",
+     "choix": [
+      "la religion interdit de réfléchir",
+      "la vérité ne peut contredire la vérité",
+      "la science est inutile"
+     ],
+     "bonne": 1,
+     "explication": "Il défend l’accord de la réflexion et de la Loi religieuse."
+    },
+    {
+     "q": "Le scientisme consiste à :",
+     "choix": [
+      "douter de tout",
+      "croire aux mythes",
+      "attendre de la science toutes les réponses"
+     ],
+     "bonne": 2,
+     "explication": "Il étend la science au-delà de ce qu’elle peut établir."
+    },
+    {
+     "q": "Quelle question est philosophique ?",
+     "choix": [
+      "Les preuves suffisent-elles à décider de ce qui est juste ?",
+      "Combien de litres contient ce seau ?",
+      "Quel est le jour du marché ?"
+     ],
+     "bonne": 0,
+     "explication": "Elle interroge la valeur des raisons."
+    }
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--q-philosopher",
+   "groupe": "Qu’est-ce que philosopher ?",
+   "titre": "Quiz : qu’est-ce que philosopher ?",
+   "questions": [
+    {
+     "q": "Le mot philosophie signifie à l’origine :",
+     "choix": [
+      "science des astres",
+      "amour de la sagesse",
+      "art de convaincre"
+     ],
+     "bonne": 1,
+     "explication": "Il réunit l’idée d’amitié et celle de sagesse."
+    },
+    {
+     "q": "Selon Platon et Aristote, la philosophie commence par :",
+     "choix": [
+      "la richesse",
+      "l’obéissance",
+      "l’étonnement"
+     ],
+     "bonne": 2,
+     "explication": "On trouve étrange ce qui semblait aller de soi."
+    },
+    {
+     "q": "La maïeutique est associée à :",
+     "choix": [
+      "Socrate",
+      "Pythagore",
+      "Descartes",
+      "Kant"
+     ],
+     "bonne": 0,
+     "explication": "Socrate aide son interlocuteur à accoucher de ses idées."
+    },
+    {
+     "q": "Une opinion est :",
+     "choix": [
+      "toujours fausse",
+      "un avis non examiné",
+      "une démonstration"
+     ],
+     "bonne": 1,
+     "explication": "Elle peut être vraie, mais on n’en donne pas les raisons."
+    },
+    {
+     "q": "Chez Descartes, le doute sert à :",
+     "choix": [
+      "ne plus agir",
+      "se moquer des autres",
+      "chercher une certitude"
+     ],
+     "bonne": 2,
+     "explication": "C’est un doute provisoire et méthodique."
+    },
+    {
+     "q": "Quelle question est d’abord morale ?",
+     "choix": [
+      "Comment le mil pousse-t-il ?",
+      "Ai-je le devoir de tenir ma promesse ?",
+      "Quelle est la masse de ce sac ?"
+     ],
+     "bonne": 1,
+     "explication": "Elle porte sur ce que je dois faire."
+    },
+    {
+     "q": "Qu’est-ce qu’un contre-exemple ?",
+     "choix": [
+      "Un cas qui met une affirmation en défaut",
+      "Un proverbe ancien",
+      "Une conclusion"
+     ],
+     "bonne": 0,
+     "explication": "Il montre qu’une définition est trop large ou trop étroite."
+    },
+    {
+     "q": "Socrate a laissé :",
+     "choix": [
+      "de nombreux traités",
+      "un journal",
+      "une encyclopédie",
+      "aucun écrit"
+     ],
+     "bonne": 3,
+     "explication": "Nous le connaissons surtout par Platon."
+    },
+    {
+     "q": "Critiquer une idée, c’est :",
+     "choix": [
+      "insulter son auteur",
+      "examiner ce qu’elle vaut",
+      "la refuser toujours"
+     ],
+     "bonne": 1,
+     "explication": "On trie ce qui est juste et ce qui ne l’est pas."
+    },
+    {
+     "q": "Face au désaccord des philosophes, la réponse la plus juste est :",
+     "choix": [
+      "Toutes les réponses se valent",
+      "Il faut arrêter de penser",
+      "Le débat permet d’écarter des réponses faibles"
+     ],
+     "bonne": 2,
+     "explication": "Le désaccord n’empêche pas de progresser dans l’examen."
+    }
+   ]
+  },
+  {
+   "id": "11E-L-philosophie--q-sagesse-afrique",
+   "groupe": "La sagesse et la parole en Afrique",
+   "titre": "Quiz : la sagesse et la parole en Afrique",
+   "questions": [
+    {
+     "q": "Dans la tradition bambara décrite par Hampâté Bâ, Kuma désigne :",
+     "choix": [
+      "le champ",
+      "la parole",
+      "le métier"
+     ],
+     "bonne": 1,
+     "explication": "La parole y est une force fondamentale."
+    },
+    {
+     "q": "L’adage malien cité demande ce qui met une chose en état. La réponse est :",
+     "choix": [
+      "la force",
+      "l’argent",
+      "la parole"
+     ],
+     "bonne": 2,
+     "explication": "La parole arrange et dispose favorablement."
+    },
+    {
+     "q": "Selon Hampâté Bâ, qui distinguait l’écriture du savoir ?",
+     "choix": [
+      "Tierno Bokar",
+      "Tempels",
+      "Comte"
+     ],
+     "bonne": 0,
+     "explication": "Hampâté Bâ rapporte cette idée de Tierno Bokar."
+    },
+    {
+     "q": "Quel organisme a inscrit la charte du Manden sur sa liste en 2009 ?",
+     "choix": [
+      "La Banque mondiale",
+      "L’UNESCO",
+      "L’Union postale"
+     ],
+     "bonne": 1,
+     "explication": "Elle figure au patrimoine culturel immatériel."
+    },
+    {
+     "q": "La charte du Manden se transmet d’abord :",
+     "choix": [
+      "par des journaux",
+      "par des affiches",
+      "par des films",
+      "oralement"
+     ],
+     "bonne": 3,
+     "explication": "La présentation de l’UNESCO insiste sur la transmission orale."
+    },
+    {
+     "q": "Placide Tempels a mis au centre de la pensée bantoue :",
+     "choix": [
+      "le doute",
+      "la force vitale",
+      "le calcul"
+     ],
+     "bonne": 1,
+     "explication": "C’est la thèse de La Philosophie bantoue."
+    },
+    {
+     "q": "Paulin Hountondji demande à la philosophie :",
+     "choix": [
+      "des arguments et une discussion critique",
+      "un accord de tout un peuple",
+      "des mythes seulement"
+     ],
+     "bonne": 0,
+     "explication": "Il refuse la pensée collective implicite."
+    },
+    {
+     "q": "Un proverbe, à lui seul :",
+     "choix": [
+      "démontre toujours",
+      "est toujours faux",
+      "résume une expérience sans argumenter"
+     ],
+     "bonne": 2,
+     "explication": "Il faut encore chercher quand il est juste."
+    },
+    {
+     "q": "Devant un récit transmis, la bonne attitude est :",
+     "choix": [
+      "le croire sans question",
+      "le rejeter",
+      "chercher qui le dit et comparer"
+     ],
+     "bonne": 2,
+     "explication": "On l’examine comme tout témoignage."
+    },
+    {
+     "q": "Odera Oruka distingue la sagesse populaire et :",
+     "choix": [
+      "la science des astres",
+      "celle de sages capables de l’examiner",
+      "le silence"
+     ],
+     "bonne": 1,
+     "explication": "L’examen critique fait la différence."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

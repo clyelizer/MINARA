@@ -47,6 +47,7 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
       if (b.t === 'formule') formule(o, b.texte ?? ''); else if (b.t === 'liste') plusieurs(o, b.items); else if (b.t === 'methode') { texte(o, b.titre, 4); plusieurs(o, b.etapes) } else if (b.t === 'tableau') { if (!(b.entetes?.length >= 2 && b.lignes?.length && b.lignes.every((r) => r.length === b.entetes.length))) return non(o, 'tableau : même nombre de cases partout'); [...b.entetes.slice(1), ...b.lignes.flat()].forEach((t) => texte(o, t)) } else if (b.t === 'exemple' || b.t === 'exercice') { texte(o, b.enonce, 10); plusieurs(o, typeof b.corrige === 'string' ? [b.corrige] : b.corrige); if (b.niveau !== undefined && ![1, 2, 3].includes(b.niveau)) non(o, 'niveau 1, 2 ou 3') } else texte(o, b.texte)
     })
     if (!lots && !x.blocs.some((b) => b.t === 'exercice')) non(ou, 'au moins un exercice corrigé')
+    if (x.a_verifier) plusieurs(`${ou} à vérifier`, x.a_verifier, 5)
     x.ressource = `r-${x.id}`
     fiches.push({ id: x.ressource, titre: x.titre, groupe: chapitres.get(x.chapitre)?.titre ?? x.groupe, type: 'course', classes: [m.classe], matieres: [m.id], chapitres: x.chapitre ? [x.chapitre] : [], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: x.redige_le ?? ref.verifie_le, interne: x.id, demo: true, octets: Buffer.byteLength(JSON.stringify(x)) })
   }

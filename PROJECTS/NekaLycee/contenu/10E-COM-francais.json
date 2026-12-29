@@ -1,0 +1,4472 @@
+{
+ "matiere": "10E-COM-francais",
+ "fiches": [
+  {
+   "id": "10E-COM-francais--f-accords-1",
+   "groupe": "Accorder sans se tromper",
+   "titre": "Leçon 1 : les accords dans le groupe nominal",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ibrahim écrit sur une affiche : « Les nouveau tarif de la boutique est affiché. » Un client sourit : plusieurs fautes d’accord en une ligne. La phrase correcte est « Les nouveaux tarifs de la boutique sont affichés. » Accorder, c’est donner aux mots liés la même marque de genre et de nombre. Dans cette leçon, tu commences par le nom et ceux qui l’entourent."
+    },
+    {
+     "t": "titre",
+     "texte": "Genre et nombre"
+    },
+    {
+     "t": "definition",
+     "texte": "Le genre est masculin ou féminin. Le nombre est singulier ou pluriel. Accorder un mot, c’est lui faire prendre le genre et le nombre du mot qui le commande."
+    },
+    {
+     "t": "p",
+     "texte": "Dans le groupe nominal, le nom commande. Les déterminants et les adjectifs s’accordent avec lui : « une petite case ronde », « de petites cases rondes »."
+    },
+    {
+     "t": "titre",
+     "texte": "Le pluriel des noms"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Règle",
+      "Exemple",
+      "Exceptions utiles"
+     ],
+     "lignes": [
+      [
+       "On ajoute s",
+       "un puits, des puits ; un sac, des sacs",
+       "Noms en s, x, z : invariables"
+      ],
+      [
+       "Noms en au, eau, eu : x",
+       "des tuyaux, des seaux, des feux",
+       "des pneus, des bleus, des landaus"
+      ],
+      [
+       "Noms en al : aux",
+       "un cheval, des chevaux",
+       "des bals, des carnavals, des festivals"
+      ],
+      [
+       "Noms en ou : s",
+       "des clous, des trous",
+       "bijoux, cailloux, choux, genoux, hiboux, joujoux, poux"
+      ],
+      [
+       "Noms en ail : s",
+       "des détails",
+       "des travaux, des vitraux, des coraux"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le féminin des adjectifs"
+    },
+    {
+     "t": "p",
+     "texte": "En règle générale, on ajoute un e : grand, grande. Un adjectif déjà terminé par e ne change pas : jeune. Certaines fins se transforment."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Masculin",
+      "Féminin",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "-er",
+       "-ère",
+       "premier, première"
+      ],
+      [
+       "-eux",
+       "-euse",
+       "heureux, heureuse"
+      ],
+      [
+       "-f",
+       "-ve",
+       "neuf, neuve"
+      ],
+      [
+       "-el, -en, -on",
+       "consonne doublée",
+       "bon, bonne"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quelques formes s’apprennent par cœur : beau, belle ; vieux, vieille ; blanc, blanche ; sec, sèche ; doux, douce ; long, longue. Devant un nom masculin qui commence par une voyelle ou un h muet, on dit un bel arbre, un vieil homme, un nouvel an."
+    },
+    {
+     "t": "titre",
+     "texte": "Accorder l’adjectif avec plusieurs noms"
+    },
+    {
+     "t": "p",
+     "texte": "Un adjectif qui qualifie plusieurs noms se met au pluriel. S’ils sont tous féminins, il est au féminin : « une robe et une chemise neuves ». S’il y a au moins un nom masculin, il est au masculin : « une robe et un pantalon neufs »."
+    },
+    {
+     "t": "attention",
+     "texte": "Vérifie ce que qualifie l’adjectif. Dans « un sac de mangues mûres », ce sont les mangues qui sont mûres. Dans « un sac de mangues troué », c’est le sac qui est troué."
+    },
+    {
+     "t": "titre",
+     "texte": "Les adjectifs de couleur"
+    },
+    {
+     "t": "p",
+     "texte": "Un adjectif de couleur simple s’accorde : « des pagnes verts », « des nattes blanches ». Deux cas restent invariables. D’abord la couleur composée : « des robes bleu clair », « des yeux vert foncé ». Ensuite le nom employé comme couleur : « des chemises orange », « des sacs marron »."
+    },
+    {
+     "t": "p",
+     "texte": "Quelques anciens noms sont devenus de vrais adjectifs et s’accordent : rose, mauve, pourpre, écarlate, fauve, incarnat. On écrit « des foulards roses »."
+    },
+    {
+     "t": "titre",
+     "texte": "Demi, nu et tout"
+    },
+    {
+     "t": "p",
+     "texte": "Placés avant le nom et reliés par un trait d’union, demi et nu sont invariables : une demi-heure, nu-tête. Placé après, demi prend le genre du nom mais reste au singulier : « deux heures et demie ». Nu placé après s’accorde : « la tête nue », « les pieds nus »."
+    },
+    {
+     "t": "p",
+     "texte": "Tout déterminant s’accorde : tout le jour, toute la nuit, tous les jours, toutes les nuits. Tout adverbe, au sens de tout à fait, est en général invariable : « ils sont tout contents », « elle est tout étonnée ». Exception : devant un adjectif féminin qui commence par une consonne ou un h aspiré, il s’accorde pour l’oreille : « elle est toute contente », « elles sont toutes honteuses »."
+    },
+    {
+     "t": "titre",
+     "texte": "Les nombres, leur et même"
+    },
+    {
+     "t": "p",
+     "texte": "Les nombres sont en général invariables : quatre, sept, mille. « Trois mille habitants » s’écrit sans s à mille. Vingt et cent prennent un s quand ils sont multipliés et qu’aucun autre nombre ne les suit : quatre-vingts, deux cents. Mais on écrit quatre-vingt-trois et deux cent cinq. Million et milliard sont des noms : ils prennent s au pluriel."
+    },
+    {
+     "t": "p",
+     "texte": "Leur placé devant un verbe est un pronom : il reste sans s. « Je leur donne de l’eau. » Leur placé devant un nom est un déterminant : il s’accorde. « Ils rangent leurs outils. »"
+    },
+    {
+     "t": "p",
+     "texte": "Même s’accorde quand il accompagne un nom ou un pronom : « les mêmes fautes », « eux-mêmes ». Il reste invariable quand il signifie aussi ou jusqu’à : « Même les anciens ont ri. »"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Complète : « Ils ont vendu deux ... (cent) sacs et quatre-... (vingt) paniers à ... (leur) voisins. »",
+     "corrige": [
+      "Cent est multiplié et suivi d’un nom : deux cents sacs.",
+      "Vingt est multiplié et aucun nombre ne le suit : quatre-vingts paniers.",
+      "Leur précède un nom au pluriel : leurs voisins."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Accorder un groupe nominal",
+     "etapes": [
+      "Trouve le nom principal du groupe.",
+      "Détermine son genre et son nombre.",
+      "Cherche tous les mots qui le qualifient, même éloignés.",
+      "Applique la marque à chacun, puis relis à voix basse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Écris au pluriel : « un vieux bateau bleu foncé ».",
+     "corrige": [
+      "Déterminant : un devient des. Devant un adjectif placé avant le nom, on dit souvent de : de vieux bateaux.",
+      "Vieux se termine par x : il ne change pas. Bateau prend x : bateaux.",
+      "Bleu foncé est une couleur composée : invariable. Résultat : « de vieux bateaux bleu foncé »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Mets au pluriel : un hibou, un pneu, un journal.",
+     "corrige": [
+      "Des hiboux, car hibou fait partie des sept exceptions en ou.",
+      "Des pneus, exception en eu. Des journaux, règle des noms en al."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Accorde : une case et un grenier (neuf) ; des boubous (bleu ciel).",
+     "corrige": [
+      "Un nom masculin suffit : « une case et un grenier neufs ».",
+      "Couleur composée : « des boubous bleu ciel »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-accords-2",
+   "groupe": "Accorder sans se tromper",
+   "titre": "Leçon 2 : accorder le verbe avec son sujet",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "« Les élèves de la classe de Mariam travaille. » La faute vient d’un piège : le mot placé juste avant le verbe est Mariam, au singulier. Pourtant ce sont les élèves qui travaillent. Le verbe s’accorde avec son sujet, où qu’il soit."
+    },
+    {
+     "t": "titre",
+     "texte": "La règle générale"
+    },
+    {
+     "t": "retenir",
+     "texte": "Le verbe s’accorde en personne et en nombre avec son sujet."
+    },
+    {
+     "t": "p",
+     "texte": "Pour trouver le sujet, dis « c’est ... qui » ou « ce sont ... qui ». « Les bruits du marché réveillent l’enfant » : ce sont les bruits qui réveillent. Le mot « marché » est un complément du nom, il ne commande rien."
+    },
+    {
+     "t": "titre",
+     "texte": "Plusieurs sujets"
+    },
+    {
+     "t": "p",
+     "texte": "Deux sujets ou plus donnent un pluriel. Quand les personnes diffèrent, la première l’emporte sur les deux autres, et la deuxième sur la troisième : « Toi et moi partons » (nous), « Toi et Seydou partez » (vous)."
+    },
+    {
+     "t": "titre",
+     "texte": "Le sujet qui"
+    },
+    {
+     "t": "p",
+     "texte": "Qui transmet à son verbe la personne et le nombre de l’antécédent : « C’est moi qui ai raison », « C’est toi qui as ouvert », « C’est nous qui sommes là ». La faute « c’est moi qui a » est très fréquente."
+    },
+    {
+     "t": "titre",
+     "texte": "Les sujets qui font hésiter"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sujet",
+      "Accord",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Chacun, personne, aucun",
+       "Singulier",
+       "Chacun apporte son banc."
+      ],
+      [
+       "Tout le monde",
+       "Singulier",
+       "Tout le monde attend."
+      ],
+      [
+       "Beaucoup de + nom pluriel, la plupart des",
+       "Pluriel",
+       "La plupart des puits sont secs."
+      ],
+      [
+       "Plus d’un",
+       "Singulier en général",
+       "Plus d’un candidat hésite."
+      ],
+      [
+       "Moins de deux",
+       "Pluriel",
+       "Moins de deux jours restent."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec un nom collectif suivi d’un complément, comme « une foule de gens », deux accords sont possibles. On met le singulier si l’on pense au groupe entier : « La foule des spectateurs applaudit. » On met le pluriel si l’on pense aux individus : « Une foule de gens pensent ainsi. »"
+    },
+    {
+     "t": "p",
+     "texte": "Avec ou et ni ... ni, le verbe est au pluriel quand les deux sujets peuvent agir : « Ni la pluie ni le vent ne l’arrêtent. » Il est au singulier quand un seul peut agir : « Lamine ou Sékou sera chef de classe. »"
+    },
+    {
+     "t": "p",
+     "texte": "Quand des sujets sont repris par tout, rien ou personne, le verbe s’accorde avec ce dernier mot : « Les cris, les rires, les chants, tout s’arrête. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Le sujet placé après le verbe"
+    },
+    {
+     "t": "p",
+     "texte": "L’inversion ne change rien à l’accord : « Où vivent ces oiseaux ? », « Près du fleuve s’étendent des jardins. »"
+    },
+    {
+     "t": "attention",
+     "texte": "Les pronoms le, la, les, nous, vous placés entre le sujet et le verbe ne commandent pas l’accord. « Je les vois » : le sujet est je, le verbe reste à la première personne du singulier. « Il vous appelle » : le sujet est il."
+    },
+    {
+     "t": "methode",
+     "titre": "Accorder un verbe sans se tromper",
+     "etapes": [
+      "Trouve le verbe et son temps.",
+      "Trouve le sujet avec « c’est ... qui ».",
+      "Réduis le sujet à un pronom : il, elle, nous, vous, ils, elles.",
+      "Conjugue le verbe avec ce pronom."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Accorde au présent : « Le gardien des troupeaux (surveiller) la route. C’est vous qui me (suivre). »",
+     "corrige": [
+      "« C’est le gardien qui » : pronom il. On écrit surveille.",
+      "Le sujet de suivre est qui, dont l’antécédent est vous. On écrit suivez.",
+      "« Le gardien des troupeaux surveille la route. C’est vous qui me suivez. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les homophones qui cachent un accord"
+    },
+    {
+     "t": "p",
+     "texte": "Des mots se prononcent pareil et s’écrivent différemment. Un test simple les sépare : remplace par un autre mot et regarde si la phrase tient."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Couple",
+      "Test",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "a / à",
+       "a devient avait",
+       "Il a faim. Il va à Kita."
+      ],
+      [
+       "et / est",
+       "est devient était",
+       "Elle est là et attend."
+      ],
+      [
+       "son / sont",
+       "sont devient étaient",
+       "Ils sont avec son frère."
+      ],
+      [
+       "on / ont",
+       "ont devient avaient",
+       "On voit qu’ils ont fini."
+      ],
+      [
+       "-é / -er",
+       "mordre ou mordu",
+       "Il va parler. Il a parlé."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour le dernier test, remplace le verbe par mordre. Si tu entends mordre, écris l’infinitif en er. Si tu entends mordu, écris le participe en é. Ensuite seulement, demande-toi s’il faut l’accorder."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Complète : « Les femmes vont aller cherch... l’eau qu’elles ont demand... . »",
+     "corrige": [
+      "On dirait « vont aller mordre » : infinitif, chercher.",
+      "On dirait « elles ont mordu » : participe, demandé.",
+      "Que, mis pour l’eau, est un COD placé avant : demandée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Accorde au présent : Mon frère et moi (cultiver) ce champ.",
+     "corrige": [
+      "Mon frère et moi équivaut à nous.",
+      "« Mon frère et moi cultivons ce champ. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Accorde au présent : « Dans chaque cour (jouer) des enfants. Personne ne les (entendre). »",
+     "corrige": [
+      "Le sujet de jouer est des enfants, placé après : jouent.",
+      "Le sujet de entendre est personne, singulier. Les est un COD : « Personne ne les entend. »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-accords-3",
+   "groupe": "Accorder sans se tromper",
+   "titre": "Leçon 3 : accorder le participe passé",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "« La lettre que tu as écrit » ou « écrite » ? À l’oreille, on n’entend pas toujours la différence. Le participe passé a des règles précises. Apprends-les dans l’ordre, de la plus simple à la plus fine."
+    },
+    {
+     "t": "definition",
+     "texte": "Le participe passé est la forme du verbe qui suit l’auxiliaire dans les temps composés : chanté, fini, pris, ouvert. Pour trouver sa dernière lettre, mets-le au féminin : prise donne pris, ouverte donne ouvert."
+    },
+    {
+     "t": "titre",
+     "texte": "Avec l’auxiliaire être"
+    },
+    {
+     "t": "retenir",
+     "texte": "Avec être, le participe passé s’accorde avec le sujet."
+    },
+    {
+     "t": "p",
+     "texte": "« Les femmes sont parties. » « La porte a été fermée. » La règle vaut aussi après les verbes d’état : « Elles semblent fatiguées. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Avec l’auxiliaire avoir"
+    },
+    {
+     "t": "retenir",
+     "texte": "Avec avoir, le participe passé ne s’accorde jamais avec le sujet. Il s’accorde avec le COD si ce COD est placé avant lui."
+    },
+    {
+     "t": "p",
+     "texte": "« Elle a mangé des mangues » : le COD est après, pas d’accord. « Les mangues qu’elle a mangées » : que reprend les mangues, COD placé avant, accord au féminin pluriel. Le COD placé avant est souvent que, l’, la, les, me, te, nous, vous, ou un nom après quel et combien de."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Phrase",
+      "COD avant",
+      "Participe"
+     ],
+     "lignes": [
+      [
+       "Ils ont vu la mare.",
+       "aucun",
+       "vu"
+      ],
+      [
+       "La mare qu’ils ont vue.",
+       "que (la mare)",
+       "vue"
+      ],
+      [
+       "Quelles routes as-tu prises ?",
+       "quelles routes",
+       "prises"
+      ],
+      [
+       "Je leur ai parlé.",
+       "aucun (leur est indirect)",
+       "parlé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec en, le participe reste en général invariable : « Des dattes, j’en ai mangé. » Les participes des verbes impersonnels sont aussi invariables : « les pluies qu’il a fait », « les efforts qu’il a fallu »."
+    },
+    {
+     "t": "p",
+     "texte": "Attention aux compléments de mesure, de prix ou de durée : ils ne sont pas des COD. On écrit « les dix kilomètres que j’ai couru » et « les trois heures qu’il a dormi »."
+    },
+    {
+     "t": "titre",
+     "texte": "Le participe suivi d’un infinitif"
+    },
+    {
+     "t": "p",
+     "texte": "Le participe s’accorde si le COD placé avant fait l’action de l’infinitif : « les oiseaux que j’ai entendus chanter », car les oiseaux chantent. Il reste invariable sinon : « les airs que j’ai entendu chanter », car les airs ne chantent pas, on les chante. Fait suivi d’un infinitif est toujours invariable : « la maison qu’il a fait construire »."
+    },
+    {
+     "t": "p",
+     "texte": "Pour laissé suivi d’un infinitif, les rectifications orthographiques admettent qu’il reste invariable : « la fille que j’ai laissé partir ». L’accord traditionnel existe aussi."
+    },
+    {
+     "t": "titre",
+     "texte": "Les verbes pronominaux"
+    },
+    {
+     "t": "p",
+     "texte": "Ils se construisent avec être, mais il faut distinguer deux cas. Si le verbe n’existe qu’à la forme pronominale, comme s’enfuir, se souvenir, s’évanouir, le participe s’accorde avec le sujet : « elles se sont enfuies ». Il s’accorde aussi avec le sujet quand se ne peut pas s’analyser, comme dans s’apercevoir de ou se douter de, et quand le sens est passif : « les mangues se sont bien vendues »."
+    },
+    {
+     "t": "p",
+     "texte": "Si le pronom se est un vrai complément, on applique la règle d’avoir. « Elle s’est lavée » : se est COD, placé avant, accord. « Elle s’est lavé les mains » : le COD est les mains, placé après, pas d’accord. « Ils se sont parlé » : on parle à quelqu’un, se est indirect, pas d’accord."
+    },
+    {
+     "t": "methode",
+     "titre": "Accorder un participe passé",
+     "etapes": [
+      "Repère l’auxiliaire : être, avoir ou verbe pronominal.",
+      "Avec être, regarde le sujet.",
+      "Avec avoir, cherche le COD avec « quoi ? » ou « qui ? » après le verbe, puis regarde s’il est avant.",
+      "Avec un pronominal, demande si se est direct, indirect ou inséparable du verbe."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Accorde : « Les histoires que grand-père nous a (raconté) nous ont (plu). »",
+     "corrige": [
+      "Auxiliaire avoir. A raconté quoi ? que, mis pour les histoires, placé avant : racontées.",
+      "Plaire à quelqu’un : nous est un complément indirect. Pas de COD : plu reste invariable.",
+      "« Les histoires que grand-père nous a racontées nous ont plu. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le participe employé seul"
+    },
+    {
+     "t": "p",
+     "texte": "Sans auxiliaire, le participe passé s’accorde comme un adjectif avec le nom qu’il qualifie : « Fatiguées, les vendeuses rentrent. » Fatiguées qualifie les vendeuses. Quelques mots comme vu, compris, excepté ou y compris restent invariables quand ils sont placés avant le nom : « excepté les enfants », « les enfants exceptés »."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Accorde : « (Assis) sous l’arbre, les anciennes discutent. (Excepté) la pluie, rien ne les fera partir. »",
+     "corrige": [
+      "Assis qualifie les anciennes, féminin pluriel : assises.",
+      "Excepté est placé avant le nom : il reste invariable.",
+      "« Assises sous l’arbre, les anciennes discutent. Excepté la pluie, rien ne les fera partir. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Accorde : « Aminata est (rentré). Elle a (salué) ses voisines. »",
+     "corrige": [
+      "Avec être, accord avec le sujet : rentrée.",
+      "Avec avoir, le COD ses voisines est après : salué."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Accorde : « Ils se sont (écrit). Les lettres qu’ils se sont (écrit) sont longues. »",
+     "corrige": [
+      "On écrit à quelqu’un : se est indirect. Première phrase : écrit.",
+      "Deuxième phrase : le COD est que, mis pour les lettres, placé avant : écrites."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-accords-4",
+   "groupe": "Accorder sans se tromper",
+   "titre": "Exercices corrigés : accorder sans se tromper",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Pour chaque réponse, écris la règle en quelques mots : c’est elle qui te protégera de la faute suivante. Les phrases sont écrites pour l’exercice."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Mets au pluriel : « Le canal principal arrose le champ voisin. »",
+     "corrige": [
+      "Canal donne canaux, principal donne principaux.",
+      "« Les canaux principaux arrosent les champs voisins. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris au féminin : « un vendeur heureux et actif ».",
+     "corrige": [
+      "Vendeur donne vendeuse, heureux donne heureuse, actif donne active.",
+      "« une vendeuse heureuse et active »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Complète avec le présent : « La liste des absents (être) affichée. Les clés de la salle (manquer). »",
+     "corrige": [
+      "Le sujet est la liste : est.",
+      "Le sujet est les clés : manquent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Accorde les participes : « La pirogue que le pêcheur a (réparé) est (parti). »",
+     "corrige": [
+      "Que reprend la pirogue, COD placé avant : réparée.",
+      "Avec être, accord avec le sujet la pirogue : partie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Choisis : a) « elle est tout/toute surprise » ; b) « des robes marron/marrons » ; c) « une demi/demie journée ».",
+     "corrige": [
+      "a) toute, car surprise est féminin et commence par une consonne.",
+      "b) marron, nom employé comme couleur.",
+      "c) demi, placé avant le nom et invariable : une demi-journée."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Corrige : « C’est nous qui ont trouvé les bêtes. Les enfants, je les ai entendu pleurer. »",
+     "corrige": [
+      "Qui reprend nous : « C’est nous qui avons trouvé les bêtes. »",
+      "Les, mis pour les enfants, fait l’action de pleurer : « je les ai entendus pleurer »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Accorde : « Combien de calebasses as-tu (vendu) ? Des noix, j’en ai (acheté). »",
+     "corrige": [
+      "Le COD combien de calebasses est placé avant : vendues.",
+      "Avec en, le participe reste en général invariable : acheté."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dictée préparée. Texte écrit pour l’exercice, à corriger : « Les femmes du village se sont réuni sous les grand arbre. Elles ont discuté des question que le chef leur avait posé. Tout les réponses ont été noté. »",
+     "corrige": [
+      "« réunies » : se réunir, le pronom se désigne les femmes elles-mêmes, COD placé avant.",
+      "« les grands arbres » : accord dans le groupe nominal.",
+      "« discuté » reste invariable ; « des questions » prend s ; « posées » s’accorde avec que, mis pour les questions.",
+      "« Toutes les réponses ont été notées » : toutes et notées sont au féminin pluriel.",
+      "Texte corrigé : « Les femmes du village se sont réunies sous les grands arbres. Elles ont discuté des questions que le chef leur avait posées. Toutes les réponses ont été notées. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Justifie l’accord ou l’absence d’accord : « Les deux heures qu’elle a attendu lui ont paru longues. Les amies qu’elle a attendues sont arrivées. »",
+     "corrige": [
+      "Première phrase : « deux heures » donne la durée de l’attente, ce n’est pas un COD. Attendu reste invariable.",
+      "Paru est suivi de l’attribut longues et n’a pas de COD : invariable. Longues qualifie les heures.",
+      "Deuxième phrase : on attend des amies, que est COD placé avant : attendues. Arrivées s’accorde avec les amies, avec être."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Réécris au pluriel en faisant tous les accords : « L’élève attentif qui est venu a compris la leçon que le maître a expliquée. »",
+     "corrige": [
+      "Sujet : les élèves attentifs. Le verbe de la relative : sont venus.",
+      "Verbe principal : ont compris. Le participe compris reste invariable car le COD les leçons est après. Expliquées s’accorde avec que, mis pour les leçons.",
+      "« Les élèves attentifs qui sont venus ont compris les leçons que les maîtres ont expliquées. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Relire un texte en trois passages"
+    },
+    {
+     "t": "p",
+     "texte": "À l’examen ou en devoir, garde quelques minutes pour relire. Ne cherche pas toutes les fautes à la fois. Au premier passage, regarde les groupes nominaux : chaque nom pluriel et ses adjectifs. Au deuxième, entoure chaque verbe conjugué et retrouve son sujet. Au troisième, vérifie chaque participe passé avec son auxiliaire."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique les trois passages à : « Les vent violent casse les branche que nous avions taillé. »",
+     "corrige": [
+      "Premier passage : les vents violents, les branches.",
+      "Deuxième passage : ce sont les vents qui cassent : cassent.",
+      "Troisième passage : avions taillé, avec avoir ; que, mis pour les branches, est avant : taillées.",
+      "« Les vents violents cassent les branches que nous avions taillées. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ton carnet de fautes"
+    },
+    {
+     "t": "p",
+     "texte": "Note dans un carnet chaque faute d’accord relevée sur tes copies, avec la phrase corrigée et la règle. Relis ce carnet avant chaque devoir. Tu verras que les mêmes fautes reviennent : quand tu connais les tiennes, tu sais où regarder en premier."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Faute",
+      "Correction",
+      "Règle"
+     ],
+     "lignes": [
+      [
+       "ils mange",
+       "ils mangent",
+       "accord avec le sujet"
+      ],
+      [
+       "je les donnent",
+       "je les donne",
+       "le sujet est je"
+      ],
+      [
+       "la robe est bleu",
+       "la robe est bleue",
+       "attribut du sujet"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Entraîne-toi aussi avec un camarade : chacun dicte cinq phrases à l’autre, puis vous les corrigez ensemble en disant la règle à voix haute."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais former les pluriels et les féminins, avec les exceptions courantes.",
+      "Je sais reconnaître les couleurs invariables.",
+      "Je sais trouver le sujet, même éloigné ou placé après le verbe.",
+      "Je sais accorder le participe passé avec être, avoir et les verbes pronominaux."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-expliquer-convaincre-1",
+   "groupe": "Expliquer et convaincre : premiers pas",
+   "titre": "Leçon 1 : expliquer pour faire comprendre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ton petit frère demande : « Pourquoi faut-il couvrir les jarres ? » Tu expliques : la poussière et les insectes tombent dans l’eau. Puis il refuse de le faire. Cette fois, tu dois le convaincre. Expliquer et convaincre sont deux actions différentes. Cette leçon commence par la première."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois visées à ne pas confondre"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Visée",
+      "Le but",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Raconter",
+       "Dire ce qui s’est passé",
+       "Hier, la jarre est tombée."
+      ],
+      [
+       "Expliquer",
+       "Faire comprendre",
+       "La jarre garde l’eau fraîche car..."
+      ],
+      [
+       "Convaincre",
+       "Faire accepter un avis",
+       "Il faut couvrir la jarre."
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un texte explicatif répond à une question en pourquoi ou en comment. Il vise à faire comprendre un fait, sans prendre parti."
+    },
+    {
+     "t": "p",
+     "texte": "Il emploie surtout le présent de vérité générale, des mots précis, des définitions et des exemples. Celui qui explique s’efface : il évite « je trouve » ou « c’est honteux »."
+    },
+    {
+     "t": "titre",
+     "texte": "Définir un mot correctement"
+    },
+    {
+     "t": "p",
+     "texte": "Une bonne définition range la chose dans une famille, puis dit ce qui la distingue. « Une jarre est un grand récipient » donne la famille. « en terre cuite, qui sert à conserver l’eau ou des grains » ajoute la différence."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Famille",
+      "Différence"
+     ],
+     "lignes": [
+      [
+       "puits",
+       "un trou profond",
+       "pour atteindre l’eau"
+      ],
+      [
+       "grenier",
+       "un local",
+       "pour garder les grains"
+      ],
+      [
+       "apprenti",
+       "une personne",
+       "qui apprend un métier"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Évite de définir un mot par lui-même : « un coiffeur est quelqu’un qui fait de la coiffure » n’apprend rien. Évite aussi « c’est quand » : écris plutôt « c’est le fait de » ou nomme la famille."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Définis le mot marché.",
+     "corrige": [
+      "Famille : un lieu.",
+      "Différence : où des vendeurs et des acheteurs se rencontrent pour échanger des biens.",
+      "Définition : « Un marché est un lieu où des vendeurs et des acheteurs se rencontrent pour échanger des biens. » On peut ajouter un exemple : le marché du village."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La forme d’une explication"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La question : de quoi veut-on rendre compte ?",
+      "L’explication : les causes ou les étapes, dans l’ordre.",
+      "La conclusion : une réponse courte à la question."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les outils pour expliquer"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Outil",
+      "Il sert à",
+      "Expression"
+     ],
+     "lignes": [
+      [
+       "Définition",
+       "Dire ce qu’est une chose",
+       "on appelle..."
+      ],
+      [
+       "Exemple",
+       "Montrer un cas",
+       "par exemple"
+      ],
+      [
+       "Comparaison",
+       "Rapprocher du connu",
+       "comme"
+      ],
+      [
+       "Cause",
+       "Dire d’où cela vient",
+       "car, parce que"
+      ],
+      [
+       "Conséquence",
+       "Dire ce qui suit",
+       "donc, c’est pourquoi"
+      ],
+      [
+       "Reformulation",
+       "Redire plus simplement",
+       "autrement dit"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Parce que introduit la cause, donc introduit la conséquence. « La terre est mouillée parce qu’il a plu » ; « Il a plu, donc la terre est mouillée ». Inverser les deux rend la phrase absurde."
+    },
+    {
+     "t": "titre",
+     "texte": "Un exemple développé"
+    },
+    {
+     "t": "p",
+     "texte": "Question : pourquoi l’eau d’une jarre en terre est-elle plus fraîche que l’air ? Texte écrit pour l’exercice : « La terre cuite laisse passer un peu d’eau vers l’extérieur. Sur la paroi, cette eau s’évapore, c’est-à-dire qu’elle passe à l’état de vapeur. Or l’évaporation prend de la chaleur à la jarre et à l’eau qu’elle contient. C’est pourquoi l’eau se rafraîchit. Le même effet se sent quand tu sors mouillé d’un bain et que le vent souffle. »"
+    },
+    {
+     "t": "p",
+     "texte": "Le texte suit un chemin : un fait, sa conséquence, le principe, la conclusion, puis une comparaison avec une expérience connue. Aucun avis personnel n’apparaît."
+    },
+    {
+     "t": "methode",
+     "titre": "Rédiger une explication",
+     "etapes": [
+      "Écris la question en tête de brouillon.",
+      "Liste les causes ou les étapes que tu connais avec certitude.",
+      "Range-les dans l’ordre où elles agissent.",
+      "Définis chaque mot difficile.",
+      "Relie les phrases par des connecteurs et termine par une réponse nette."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Remets dans l’ordre : a) donc le sol nu s’use vite ; b) la pluie forte frappe la terre ; c) elle détache des grains et l’eau les emporte.",
+     "corrige": [
+      "La cause première est la pluie : b.",
+      "Vient ce qu’elle fait : c.",
+      "La conséquence annoncée par donc vient à la fin : a. Ordre : b, c, a."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Expliquer un processus : les étapes"
+    },
+    {
+     "t": "p",
+     "texte": "Pour la question comment, on suit l’ordre du temps. Voici une explication écrite pour l’exercice : comment obtient-on de la farine de mil ? « On bat d’abord les épis pour détacher les grains. On vanne ensuite, c’est-à-dire qu’on sépare les grains des débris grâce au vent. Puis on enlève l’enveloppe en pilant les grains légèrement humides. Enfin, on écrase les grains nettoyés au mortier ou au moulin et on tamise. »"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque étape a son connecteur : d’abord, ensuite, puis, enfin. Le mot technique, vanner, est expliqué au passage. Le pronom on efface la personne : l’explication vaut pour quiconque fait ce travail."
+    },
+    {
+     "t": "attention",
+     "texte": "N’explique pas ce que tu ne sais pas. Une explication inventée qui sonne bien trompe le lecteur. Dis plutôt ce qui est connu et ce qu’il faudrait vérifier."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cause ou conséquence : « Les routes sont coupées, car la rivière a débordé. »",
+     "corrige": [
+      "« la rivière a débordé » est la cause, introduite par car. Les routes coupées en sont la conséquence."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique en trois phrases pourquoi on ombrage une pépinière.",
+     "corrige": [
+      "Exemple : « Les jeunes plants ont des racines courtes. Sous un fort soleil, ils perdent de l’eau plus vite qu’ils n’en puisent. L’ombre ralentit cette perte, ce qui les aide à survivre. »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-expliquer-convaincre-2",
+   "groupe": "Expliquer et convaincre : premiers pas",
+   "titre": "Leçon 2 : convaincre avec des arguments",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au conseil de classe, on discute : faut-il planter des arbres dans la cour ? Dire « moi, j’aime les arbres » ne suffit pas. Pour convaincre, il faut un avis clair et des raisons que les autres peuvent examiner."
+    },
+    {
+     "t": "titre",
+     "texte": "Thèse, argument, exemple"
+    },
+    {
+     "t": "definition",
+     "texte": "La thèse est l’avis que l’on défend. L’argument est une raison qui la soutient. L’exemple est un cas concret qui illustre l’argument."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Question",
+      "Cas des arbres"
+     ],
+     "lignes": [
+      [
+       "Thème",
+       "De quoi parle-t-on ?",
+       "La cour"
+      ],
+      [
+       "Thèse",
+       "Qu’est-ce que je soutiens ?",
+       "Il faut planter"
+      ],
+      [
+       "Argument",
+       "Pourquoi ?",
+       "L’ombre protège"
+      ],
+      [
+       "Exemple",
+       "Comment le voir ?",
+       "Réviser dehors"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un exemple n’est pas une preuve à lui seul. Qu’un arbre soit tombé un jour ne prouve pas que tous les arbres sont dangereux. Commence par l’argument, illustre ensuite."
+    },
+    {
+     "t": "titre",
+     "texte": "Convaincre et persuader"
+    },
+    {
+     "t": "p",
+     "texte": "Convaincre, c’est s’adresser à la raison avec des arguments. Persuader, c’est toucher les sentiments : la peur, la pitié, la fierté. Un bon texte peut faire les deux, mais l’émotion ne doit pas remplacer les raisons."
+    },
+    {
+     "t": "titre",
+     "texte": "Reconnaître un mauvais argument"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Erreur",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Attaquer la personne",
+       "Tu es petit, donc tu as tort."
+      ],
+      [
+       "Suivre la foule",
+       "Tout le monde le fait."
+      ],
+      [
+       "Généraliser trop vite",
+       "Un cas, donc tous les cas."
+      ],
+      [
+       "Tourner en rond",
+       "C’est bon parce que c’est bien."
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Répondre à l’objection"
+    },
+    {
+     "t": "definition",
+     "texte": "Une objection est une raison avancée contre ta thèse. La concession consiste à reconnaître ce qu’elle a de juste avant de répondre."
+    },
+    {
+     "t": "p",
+     "texte": "La formule la plus utile est « certes..., mais... ». « Certes, les jeunes arbres demandent de l’eau, mais chaque classe peut arroser à son tour avec l’eau du lavage des mains, si elle ne contient pas de savon en excès. » Celui qui écoute voit que tu as réfléchi à son point de vue."
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir ses arguments selon le public"
+    },
+    {
+     "t": "p",
+     "texte": "On ne parle pas de la même façon à un camarade, à un directeur ou à un chef de quartier. La thèse reste la même, mais on choisit l’argument qui compte pour celui qui écoute, et le ton qui lui convient."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Public",
+      "Argument utile",
+      "Ton"
+     ],
+     "lignes": [
+      [
+       "Camarades",
+       "L’ombre pour jouer",
+       "Familier mais poli"
+      ],
+      [
+       "Direction",
+       "Un meilleur cadre d’étude",
+       "Respectueux"
+      ],
+      [
+       "Parents",
+       "La santé des enfants",
+       "Rassurant"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Adapte la demande d’une boîte à livres pour la direction.",
+     "corrige": [
+      "On salue et on présente la demande : « Monsieur le directeur, nous souhaitons installer une boîte à livres. »",
+      "On donne un argument qui compte pour l’école : « Les élèves pourraient lire pendant les heures libres et enrichir leur français. »",
+      "On prévoit l’objection : « Certes, des livres peuvent se perdre, mais deux élèves tiendront un cahier des prêts. »",
+      "On termine poliment : « Nous vous remercions de bien vouloir étudier notre demande. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les connecteurs logiques"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rôle",
+      "Connecteurs"
+     ],
+     "lignes": [
+      [
+       "Ordonner",
+       "d’abord, ensuite, enfin"
+      ],
+      [
+       "Ajouter",
+       "de plus, en outre"
+      ],
+      [
+       "Donner une raison",
+       "car, en effet, puisque"
+      ],
+      [
+       "Opposer",
+       "mais, cependant, pourtant"
+      ],
+      [
+       "Conclure",
+       "donc, ainsi, en somme"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "En effet annonce une explication de ce qui vient d’être dit. Ne l’emploie pas au sens de « en plus »."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire une argumentation",
+     "etapes": [
+      "Formule la thèse en une phrase.",
+      "Cherche deux ou trois arguments différents.",
+      "Ajoute un exemple à chacun.",
+      "Trouve l’objection la plus forte.",
+      "Réponds-lui honnêtement, puis conclus."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Thèse : « Il faut apprendre à réparer un objet avant de le jeter. » Trouve deux arguments, une objection et une réponse.",
+     "corrige": [
+      "Argument 1 : réparer coûte souvent moins cher que racheter. Exemple : recoudre un sac déchiré.",
+      "Argument 2 : on jette moins de déchets. Exemple : un seau rafistolé sert encore.",
+      "Objection : certaines réparations sont dangereuses ou impossibles.",
+      "Réponse : certes, pour l’électricité il faut un spécialiste, mais beaucoup d’objets simples se réparent sans risque."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve la thèse : « Les élèves devraient lire chaque soir, car la lecture enrichit le vocabulaire. »",
+     "corrige": [
+      "La thèse est « les élèves devraient lire chaque soir ». L’argument, introduit par car, est l’enrichissement du vocabulaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi « Ce savon est le meilleur puisque tout le monde l’achète » est-il faible ?",
+     "corrige": [
+      "Le nombre d’acheteurs ne prouve pas la qualité. Le prix ou la publicité peuvent l’expliquer.",
+      "Il faudrait un argument sur le savon lui-même : il lave bien, il dure longtemps."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-expliquer-convaincre-3",
+   "groupe": "Expliquer et convaincre : premiers pas",
+   "titre": "Leçon 3 : rédiger un paragraphe et un devoir",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu as des idées, mais sur la copie elles se suivent en désordre. Le paragraphe est l’outil qui les range. Un paragraphe porte une seule idée principale."
+    },
+    {
+     "t": "titre",
+     "texte": "Le paragraphe argumentatif"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Idée",
+       "L’argument annoncé"
+      ],
+      [
+       "Explication",
+       "Pourquoi il est juste"
+      ],
+      [
+       "Exemple",
+       "Un cas précis"
+      ],
+      [
+       "Bilan",
+       "Retour à la thèse"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un paragraphe modèle"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : faut-il apprendre plusieurs langues ? Texte écrit pour l’exercice : « D’abord, connaître plusieurs langues permet de parler avec plus de personnes. En effet, au marché, à l’école ou en voyage, on ne rencontre pas seulement des gens qui parlent comme chez soi. Celui qui ne connaît qu’une langue dépend alors d’un intermédiaire. Ainsi, une vendeuse qui sait saluer et compter en bambara, en peul et en français sert elle-même ses clients et évite des malentendus. Apprendre plusieurs langues donne donc une réelle liberté. »"
+    },
+    {
+     "t": "p",
+     "texte": "La première phrase annonce l’idée. La deuxième et la troisième l’expliquent. La quatrième donne un exemple. La dernière revient à la question."
+    },
+    {
+     "t": "titre",
+     "texte": "Du brouillon au paragraphe"
+    },
+    {
+     "t": "p",
+     "texte": "Brouillon écrit pour l’exercice : « jardin scolaire : bien ; légumes ; on apprend ; cantine ? » Ce sont des idées en vrac. Il faut choisir la thèse, garder un argument par paragraphe et faire des phrases."
+    },
+    {
+     "t": "p",
+     "texte": "Paragraphe obtenu : « Un jardin scolaire est d’abord un lieu d’apprentissage. En effet, les élèves y voient de leurs yeux ce qu’ils étudient en classe. En semant des oignons, ils observent la germination, mesurent la croissance et comprennent le rôle de l’eau. Le jardin rend donc les leçons plus concrètes. »"
+    },
+    {
+     "t": "p",
+     "texte": "L’idée des légumes pour la cantine est un autre argument. Elle mérite son propre paragraphe, avec une condition : une récolte suffisante. La mélanger au premier aurait brouillé les deux."
+    },
+    {
+     "t": "titre",
+     "texte": "L’introduction et la conclusion"
+    },
+    {
+     "t": "p",
+     "texte": "L’introduction comporte trois temps : amener le sujet, poser la question, annoncer le plan. La conclusion répond clairement à la question, puis peut ouvrir sur une autre."
+    },
+    {
+     "t": "p",
+     "texte": "Introduction modèle : « Dans une même famille, on passe parfois d’une langue à une autre au cours d’un repas. Faut-il alors encourager chacun à en apprendre plusieurs ? Nous verrons d’abord ce que cet apprentissage apporte, puis les efforts qu’il demande. »"
+    },
+    {
+     "t": "p",
+     "texte": "Conclusion modèle : « Apprendre plusieurs langues demande du temps, mais facilite les échanges et ouvre à d’autres cultures. C’est donc un effort utile. Reste à savoir comment l’école peut aider les élèves à garder aussi leur première langue. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Les plans possibles"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question",
+      "Plan"
+     ],
+     "lignes": [
+      [
+       "Pourquoi ?",
+       "Une partie par cause"
+      ],
+      [
+       "Faut-il ?",
+       "Pour, limites, avis"
+      ],
+      [
+       "Quelles solutions ?",
+       "Problème, causes, remèdes"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Présenter son avis à l’oral"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Annonce ta thèse dès le début.",
+      "Compte tes arguments : premièrement, deuxièmement.",
+      "Regarde la salle et parle sans lire.",
+      "Écoute la réponse sans couper la parole.",
+      "Réponds à l’idée, jamais à la personne."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Relire son texte argumentatif",
+     "etapes": [
+      "Souligne la thèse : est-elle claire ?",
+      "Numérote les arguments : sont-ils différents ?",
+      "Vérifie que chaque exemple illustre son argument.",
+      "Entoure les connecteurs : disent-ils le bon lien ?",
+      "Corrige l’orthographe en dernier."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Améliore : « Le sport c’est bien. Moi je joue. C’est bien pour la santé et voilà. »",
+     "corrige": [
+      "On précise la thèse : « Pratiquer un sport est bénéfique. »",
+      "On développe l’argument : « En effet, bouger régulièrement entretient les muscles et le souffle. »",
+      "On donne un exemple et un bilan : « Celui qui joue au ballon plusieurs fois par semaine court plus longtemps sans s’essouffler. Le sport mérite donc une place dans la vie des jeunes. »"
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Évite les affirmations absolues comme toujours, jamais ou personne. Un seul cas contraire suffit à les renverser. Préfère souvent, en général, la plupart du temps."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Choisis le connecteur : « Le mil résiste assez bien à la sécheresse ; ... les cultivateurs du nord le sèment beaucoup. » (car, c’est pourquoi, pourtant)",
+     "corrige": [
+      "La seconde partie est la conséquence : c’est pourquoi."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Écris l’introduction du sujet : « Faut-il interdire le téléphone en classe ? »",
+     "corrige": [
+      "Exemple : « Le téléphone accompagne désormais beaucoup d’élèves jusque dans la classe. Doit-on pour autant l’y interdire ? Nous examinerons d’abord les raisons de le faire, puis les usages utiles qu’il peut avoir. »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-expliquer-convaincre-4",
+   "groupe": "Expliquer et convaincre : premiers pas",
+   "titre": "Exercices corrigés : expliquer et convaincre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Le texte support est écrit pour l’exercice. Lis-le deux fois avant de répondre."
+    },
+    {
+     "t": "p",
+     "texte": "Texte support : « Certains pensent que la sieste est une perte de temps. Je crois au contraire qu’une courte sieste est utile pendant la saison chaude. D’abord, la chaleur du début d’après-midi fatigue et rend l’attention difficile. Ensuite, un élève reposé comprend mieux ce qu’il révise : ma voisine relit ses leçons après une demi-heure de repos et les retient sans peine. Certes, une sieste trop longue peut gêner le sommeil de la nuit, mais il suffit de la limiter. La sieste courte n’est donc pas de la paresse. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel est le thème ? Quelle est la thèse ?",
+     "corrige": [
+      "Thème : la sieste.",
+      "Thèse : une courte sieste est utile pendant la saison chaude."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle opinion l’auteur combat-il ?",
+     "corrige": [
+      "L’idée que la sieste est une perte de temps, annoncée par « Certains pensent »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Relève les connecteurs et donne leur rôle.",
+     "corrige": [
+      "D’abord et ensuite ordonnent les arguments.",
+      "Certes annonce une concession, mais une opposition, donc une conclusion."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne les deux arguments et l’exemple.",
+     "corrige": [
+      "Argument 1 : la chaleur fatigue et gêne l’attention.",
+      "Argument 2 : un élève reposé comprend mieux.",
+      "Exemple : la voisine qui relit ses leçons après le repos."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "L’exemple de la voisine prouve-t-il que la sieste aide tout le monde ?",
+     "corrige": [
+      "Non. C’est un seul cas. Il illustre l’argument sans le démontrer.",
+      "Il faudrait observer beaucoup d’élèves et comparer."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme en texte explicatif la première raison.",
+     "corrige": [
+      "« Aux heures les plus chaudes, le corps fait des efforts pour ne pas trop s’échauffer et il perd de l’eau. La fatigue apparaît et l’attention baisse. »",
+      "On a retiré « je crois » et le jugement : on fait comprendre sans défendre un avis."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve l’erreur et corrige : « Il faut se laver les mains. En effet, de plus, les microbes. »",
+     "corrige": [
+      "« En effet » et « de plus » se suivent sans rien relier, et la dernière partie n’est pas une phrase.",
+      "Correction : « Il faut se laver les mains avant de manger. En effet, les mains portent des microbes qui peuvent passer dans les aliments. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne une objection à la thèse « il faut un jardin à l’école », puis réponds.",
+     "corrige": [
+      "Objection : l’arrosage demande de l’eau et du temps.",
+      "Réponse : « Certes, il faut arroser, mais un petit jardin et un tour de rôle limitent cet effort. Si l’eau manque trop, il vaut mieux attendre la saison des pluies. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe qui défend la thèse contraire.",
+     "corrige": [
+      "Paragraphe modèle : « La sieste n’est pas toujours une bonne habitude. En effet, lorsqu’elle se prolonge, on se réveille lourd et l’on a ensuite du mal à s’endormir le soir. Ainsi, un élève qui dort deux heures après le repas risque de veiller tard et d’arriver fatigué en classe. Il vaut donc mieux chercher d’abord un bon sommeil la nuit. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « Faut-il que les élèves participent à l’entretien de leur école ? »",
+     "corrige": [
+      "Introduction : la cour, les classes et les toilettes servent à tous ; qui doit en prendre soin ?",
+      "Partie 1 : oui, car on apprend la responsabilité, par exemple en balayant à tour de rôle.",
+      "Partie 2 : oui, car un lieu propre aide à étudier.",
+      "Partie 3 : mais certaines tâches, dangereuses ou lourdes, reviennent aux adultes.",
+      "Conclusion : une participation utile, partagée et adaptée à l’âge."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction et la conclusion de ce plan.",
+     "corrige": [
+      "Introduction : « Une école accueille chaque jour des centaines de pas, de papiers et de poussière. Les élèves doivent-ils participer à son entretien ? Nous verrons ce qu’ils y gagnent avant de fixer les limites de cette participation. »",
+      "Conclusion : « Participer à l’entretien de l’école apprend à respecter un bien commun. Cette tâche doit toutefois rester sans danger et bien répartie. On peut alors se demander comment les élèves pourraient aussi aider à organiser ce travail. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Étude d’un second texte"
+    },
+    {
+     "t": "p",
+     "texte": "Texte écrit pour l’exercice : « Faut-il remercier les erreurs ? On les cache souvent, par honte. Pourtant une erreur montre exactement ce que l’on n’a pas encore compris. L’élève qui trouve son calcul faux et cherche la ligne fautive apprend davantage que celui qui recopie la réponse. Bien sûr, se tromper sans jamais corriger ne sert à rien. C’est l’erreur examinée qui instruit. »"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Quelle est la thèse ? Est-elle annoncée dès la première phrase ?",
+     "corrige": [
+      "Thèse : une erreur que l’on examine aide à apprendre.",
+      "La première phrase pose une question. La thèse apparaît ensuite et se précise à la fin."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Relève la concession et la réponse.",
+     "corrige": [
+      "Concession : « Bien sûr, se tromper sans jamais corriger ne sert à rien. »",
+      "Réponse : « C’est l’erreur examinée qui instruit. » L’auteur limite sa thèse, ce qui la rend plus solide."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un court paragraphe pour ajouter un second argument à ce texte.",
+     "corrige": [
+      "Exemple : « De plus, reconnaître ses erreurs rend plus facile de demander de l’aide. Un apprenti qui dit à son maître qu’il a mal mesuré le bois reçoit un conseil avant de couper une deuxième planche. Cacher la faute l’aurait fait recommencer. »",
+      "Le paragraphe contient une idée nouvelle, un exemple et un bilan."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Se préparer à un débat en classe"
+    },
+    {
+     "t": "p",
+     "texte": "Avant un débat, prépare une fiche courte : ta thèse, tes deux arguments, un exemple pour chacun et la meilleure objection adverse. Essaie aussi de défendre quelques minutes l’avis contraire : tu découvriras les points faibles du tien."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Demande la parole et attends ton tour.",
+      "Reprends l’idée de l’autre avant de la discuter : « Si j’ai bien compris, tu dis que... ».",
+      "Donne une seule idée à la fois.",
+      "Reconnais un bon argument quand tu en entends un."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Reformule avant de répondre à : « Les devoirs à la maison ne servent à rien. »",
+     "corrige": [
+      "« Si j’ai bien compris, tu penses qu’ils ne font rien apprendre de plus. »",
+      "« Certes, recopier sans comprendre apporte peu. »",
+      "« Mais un exercice court permet de vérifier seul qu’on a compris la leçon. »",
+      "La réponse discute l’idée exacte sans la déformer."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Changer d’avis après un débat n’est pas une défaite. Cela montre que les arguments ont été écoutés. Tu peux aussi garder ta thèse en la précisant : souvent, la position la plus solide est celle qui dit dans quels cas elle est vraie."
+    },
+    {
+     "t": "p",
+     "texte": "Après le débat, note dans ton cahier l’argument adverse qui t’a le plus gêné, puis cherche une réponse à tête reposée. C’est le meilleur entraînement pour l’écrit."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer expliquer et convaincre.",
+      "Je sais trouver la thèse, les arguments et les exemples.",
+      "Je sais répondre à une objection avec une concession.",
+      "Je sais choisir un connecteur logique.",
+      "Je sais écrire un paragraphe, une introduction et une conclusion."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-phrase-1",
+   "groupe": "La phrase et ses fonctions",
+   "titre": "Leçon 1 : phrase, propositions, types et formes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au marché, Awa envoie ce message à son frère : « Maman sac riz boutique demain. » Le frère ne sait pas qui fait quoi. Faut-il que maman achète un sac ? Qu’elle l’apporte ? Une phrase bien construite évite ce flou. Dans cette leçon, tu apprends à reconnaître une phrase, à compter ses propositions et à nommer son type et sa forme."
+    },
+    {
+     "t": "titre",
+     "texte": "La phrase et le verbe"
+    },
+    {
+     "t": "definition",
+     "texte": "Une phrase est une suite de mots qui a un sens. À l’écrit, elle commence par une majuscule et finit par un point, un point d’interrogation, un point d’exclamation ou des points de suspension."
+    },
+    {
+     "t": "p",
+     "texte": "Une phrase verbale est construite autour d’un verbe conjugué : « Le pêcheur répare son filet. » Une phrase non verbale, ou nominale, n’a pas de verbe conjugué : « Attention aux motos ! » ou « Quelle chaleur ! ». Elle est courte et fréquente dans les titres, les panneaux et les exclamations."
+    },
+    {
+     "t": "definition",
+     "texte": "Une proposition est un ensemble de mots organisé autour d’un verbe conjugué. Il y a autant de propositions que de verbes conjugués."
+    },
+    {
+     "t": "p",
+     "texte": "Un verbe à l’infinitif ou au participe n’est pas conjugué. Dans « Je veux partir », il n’y a qu’un verbe conjugué, « veux », donc une seule proposition. Un temps composé compte pour un seul verbe : « Il a mangé » contient un verbe, pas deux."
+    },
+    {
+     "t": "titre",
+     "texte": "Phrase simple et phrase complexe"
+    },
+    {
+     "t": "p",
+     "texte": "La phrase simple contient une seule proposition. La phrase complexe en contient au moins deux. Elles peuvent être reliées de trois façons."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lien",
+      "Comment le reconnaître",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Juxtaposition",
+       "Virgule, point-virgule, deux-points",
+       "Il pleut, je rentre."
+      ],
+      [
+       "Coordination",
+       "Mais, ou, et, donc, or, ni, car",
+       "Il pleut, donc je rentre."
+      ],
+      [
+       "Subordination",
+       "Qui, que, quand, parce que, si...",
+       "Je rentre parce qu’il pleut."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans la subordination, une proposition dépend de l’autre. La principale est celle dont la subordonnée dépend. La subordonnée ne peut pas rester seule : « parce qu’il pleut » n’est pas une phrase complète."
+    },
+    {
+     "t": "p",
+     "texte": "Les adverbes de liaison comme puis, alors, ensuite, cependant ou pourtant relient aussi des propositions. La grammaire les rattache à la coordination ou à la juxtaposition, mais pas à la subordination."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Combien de propositions dans la phrase « Quand le muezzin appelle, le marchand ferme sa boutique et il rentre » ? Comment sont-elles reliées ?",
+     "corrige": [
+      "On repère les verbes conjugués : appelle, ferme, rentre. Il y a trois propositions.",
+      "« Quand le muezzin appelle » est une subordonnée introduite par quand.",
+      "« le marchand ferme sa boutique » est la principale.",
+      "« et il rentre » est coordonnée à la principale par et. La phrase est complexe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les types de phrases"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Type",
+      "Il sert à",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Déclaratif",
+       "Donner une information",
+       "La pirogue est prête."
+      ],
+      [
+       "Interrogatif",
+       "Poser une question",
+       "La pirogue est-elle prête ?"
+      ],
+      [
+       "Impératif",
+       "Donner un ordre ou un conseil",
+       "Prépare la pirogue."
+      ],
+      [
+       "Exclamatif",
+       "Exprimer une émotion",
+       "Quelle belle pirogue !"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Certaines grammaires ne retiennent que trois types et traitent l’exclamation comme une forme qui s’ajoute aux autres. Suis la présentation de ta classe."
+    },
+    {
+     "t": "titre",
+     "texte": "Les formes de phrases"
+    },
+    {
+     "t": "p",
+     "texte": "La forme s’ajoute au type. Une phrase interrogative peut aussi être négative et passive."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Forme affirmative ou négative : « Il vient » devient « Il ne vient pas ».",
+      "Forme active ou passive : « Le vent casse la branche » devient « La branche est cassée par le vent ».",
+      "Forme neutre ou emphatique, qui met un élément en relief : « C’est Fanta qui a gagné. »",
+      "Forme personnelle ou impersonnelle, avec un il qui ne désigne personne : « Il manque deux chaises. »"
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Passer de l’actif au passif",
+     "etapes": [
+      "Repère le complément d’objet direct de la phrase active. S’il n’y en a pas, le passif est en général impossible.",
+      "Ce complément devient le sujet.",
+      "Mets l’auxiliaire être au temps du verbe actif, puis ajoute le participe passé, accordé avec le nouveau sujet.",
+      "L’ancien sujet devient le complément d’agent, introduit par par ou par de. Si le sujet est on, il disparaît."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Mets à la voix passive : « Les élèves avaient nettoyé la cour. »",
+     "corrige": [
+      "Le complément d’objet direct est « la cour ». Il devient le sujet.",
+      "Le verbe actif est au plus-que-parfait. On met être au plus-que-parfait : avait été.",
+      "Le participe s’accorde avec « la cour », féminin singulier : « La cour avait été nettoyée par les élèves. »"
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas le passif et le passé composé avec être. « Il est parti » est un passé composé actif : personne ne le « part ». « Il est puni » est un présent passif : quelqu’un le punit."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le nombre de propositions et le lien : « Moussa lit, sa sœur dessine. »",
+     "corrige": [
+      "Deux verbes conjugués, lit et dessine, donc deux propositions.",
+      "Elles sont séparées par une virgule : elles sont juxtaposées."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme en phrase négative et passive : « Le jury a retenu ce projet. »",
+     "corrige": [
+      "Passive d’abord : « Ce projet a été retenu par le jury. »",
+      "Négative ensuite : « Ce projet n’a pas été retenu par le jury. » Les deux mots de la négation, ne et pas, entourent l’auxiliaire conjugué."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-phrase-2",
+   "groupe": "La phrase et ses fonctions",
+   "titre": "Leçon 2 : les fonctions dans la phrase",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans la phrase « Le maître donne un cahier à Bakary », chaque groupe de mots a un rôle. L’un indique qui agit, l’autre ce qui est donné, le dernier à qui. Ce rôle s’appelle la fonction. La trouver t’aide à accorder les mots et à comprendre les textes difficiles."
+    },
+    {
+     "t": "definition",
+     "texte": "La nature d’un mot dit ce qu’il est : nom, verbe, adjectif, pronom, adverbe, déterminant, préposition, conjonction ou interjection. La fonction dit le rôle qu’il joue dans une phrase donnée."
+    },
+    {
+     "t": "p",
+     "texte": "La nature ne change pas, la fonction change. Le nom « lion » est sujet dans « Le lion dort » et complément d’objet dans « Le chasseur voit le lion »."
+    },
+    {
+     "t": "titre",
+     "texte": "Le sujet"
+    },
+    {
+     "t": "p",
+     "texte": "Le sujet commande l’accord du verbe. Pour le trouver, encadre-le avec « c’est ... qui » ou pose la question « qui est-ce qui » avant le verbe. Le sujet peut être un nom, un pronom, un infinitif ou une proposition : « Lire repose », « Qui dort dîne »."
+    },
+    {
+     "t": "attention",
+     "texte": "Le sujet n’est pas toujours devant le verbe. Dans « Au loin chantent les femmes », le sujet est « les femmes » et le verbe est au pluriel. Devant un verbe, les pronoms le, la, les ne sont jamais sujets. Dans « Je lui parle », lui n’est pas sujet non plus : le sujet est je."
+    },
+    {
+     "t": "titre",
+     "texte": "Les compléments d’objet"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Complément",
+      "Construction",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "D’objet direct (COD)",
+       "Sans préposition",
+       "Elle vend des mangues."
+      ],
+      [
+       "D’objet indirect (COI)",
+       "Avec à ou de",
+       "Il parle de son village."
+      ],
+      [
+       "D’objet second (COS)",
+       "Second complément, souvent avec à",
+       "Il donne un livre à Ami."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le COD répond souvent à la question « qui ? » ou « quoi ? » posée après le verbe. Le COI répond à « à qui ? », « à quoi ? », « de qui ? », « de quoi ? ». Les pronoms aident : le, la, les remplacent un COD ; lui et leur remplacent un complément indirect."
+    },
+    {
+     "t": "titre",
+     "texte": "L’attribut"
+    },
+    {
+     "t": "definition",
+     "texte": "L’attribut du sujet donne une qualité ou une identité au sujet, à travers un verbe d’état : être, paraître, sembler, devenir, demeurer, rester, avoir l’air, passer pour."
+    },
+    {
+     "t": "p",
+     "texte": "Compare : « Sali est médecin » et « Sali appelle le médecin ». Dans la première phrase, Sali et le médecin sont la même personne : c’est un attribut. Dans la seconde, ce sont deux personnes : c’est un COD."
+    },
+    {
+     "t": "p",
+     "texte": "Il existe aussi un attribut du complément d’objet : dans « Le village a élu Oumar chef », le mot « chef » qualifie le COD « Oumar ». De même dans « Je trouve cette route dangereuse »."
+    },
+    {
+     "t": "titre",
+     "texte": "Le complément circonstanciel"
+    },
+    {
+     "t": "p",
+     "texte": "Le complément circonstanciel précise les circonstances de l’action : le lieu (où ?), le temps (quand ?), la manière (comment ?), la cause (pourquoi ?), le but (pour quoi faire ?), le moyen (avec quoi ?). En général, on peut le déplacer ou le supprimer."
+    },
+    {
+     "t": "p",
+     "texte": "« Ce matin, les enfants jouent sous le manguier. » Tu peux dire « Les enfants jouent » : la phrase reste correcte. « Ce matin » indique le temps et « sous le manguier » le lieu."
+    },
+    {
+     "t": "attention",
+     "texte": "La suppression ne marche pas toujours. Dans « Je vais à Sikasso », tu ne peux pas enlever « à Sikasso » : on parle alors de complément essentiel de lieu. De même, dans « Ce sac pèse dix kilos », « dix kilos » est un complément de mesure, pas un COD : on ne peut pas dire « dix kilos sont pesés par ce sac »."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver la fonction d’un groupe",
+     "etapes": [
+      "Souligne le verbe conjugué.",
+      "Cherche le sujet avec « c’est ... qui ».",
+      "Si le verbe est un verbe d’état, le groupe qui qualifie le sujet est un attribut.",
+      "Sinon, essaie de le remplacer par un pronom : le, la, les signalent un COD ; lui, leur signalent un complément qui commence par à (COI ou COS) ; en et y remplacent souvent un complément indirect ou de lieu.",
+      "Sinon, essaie de le déplacer et de le supprimer : si les deux sont possibles, c’est en général un complément circonstanciel. Attention : en remplace aussi un COD précédé de du, de la ou des (Elle boit du thé : elle en boit)."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne la fonction des groupes : « Chaque soir, grand-mère raconte une histoire aux enfants. »",
+     "corrige": [
+      "Verbe : raconte. « C’est grand-mère qui raconte » : grand-mère est sujet.",
+      "« Chaque soir » se déplace et indique le temps : complément circonstanciel de temps. Attention, il n’a pas de préposition mais ce n’est pas un COD.",
+      "« une histoire » répond à « quoi ? » : COD.",
+      "« aux enfants » répond à « à qui ? » et s’ajoute au COD : complément d’objet second."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la fonction de « fatigués » dans « Les voyageurs semblent fatigués ».",
+     "corrige": [
+      "Sembler est un verbe d’état. « fatigués » qualifie « les voyageurs ».",
+      "C’est un attribut du sujet, accordé au masculin pluriel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Remplace les compléments par des pronoms : « Il envoie la lettre à ses parents. »",
+     "corrige": [
+      "« la lettre » est COD : on le remplace par la.",
+      "« à ses parents » est complément d’objet second : on le remplace par leur.",
+      "On obtient « Il la leur envoie. » Le pronom leur, devant un verbe, ne prend jamais de s."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-phrase-3",
+   "groupe": "La phrase et ses fonctions",
+   "titre": "Leçon 3 : expansions du nom et subordonnées",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Comparer « un enfant » et « le petit enfant du voisin qui vend des arachides » montre que le nom peut s’entourer de précisions. Et une proposition entière peut jouer le rôle d’un simple complément. Cette leçon te montre ces deux façons d’enrichir une phrase."
+    },
+    {
+     "t": "titre",
+     "texte": "Les expansions du nom"
+    },
+    {
+     "t": "definition",
+     "texte": "Une expansion du nom est un mot ou un groupe qui complète un nom. On peut souvent la supprimer sans rendre la phrase incorrecte."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expansion",
+      "Nature",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Épithète",
+       "Adjectif collé au nom",
+       "un puits profond"
+      ],
+      [
+       "Complément du nom",
+       "Groupe avec préposition",
+       "un puits du village"
+      ],
+      [
+       "Relative",
+       "Proposition avec pronom relatif",
+       "un puits qui tarit"
+      ],
+      [
+       "Apposition",
+       "Groupe séparé par une virgule",
+       "Ce puits, vieil ouvrage, tient."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’épithète touche le nom sans verbe entre eux. L’attribut passe par un verbe : « la route longue » contient une épithète, « la route est longue » contient un attribut. L’apposition désigne la même réalité que le nom : « Ségou, ville au bord du fleuve, m’a plu. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Les pronoms relatifs"
+    },
+    {
+     "t": "p",
+     "texte": "Le pronom relatif reprend un nom, appelé antécédent, et ouvre la proposition relative. Il a lui-même une fonction dans cette relative."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Pronom",
+      "Fonction habituelle",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "qui",
+       "Sujet",
+       "l’homme qui chante"
+      ],
+      [
+       "que",
+       "COD",
+       "le chant que j’écoute"
+      ],
+      [
+       "dont",
+       "Complément avec de",
+       "le livre dont je parle"
+      ],
+      [
+       "où",
+       "Lieu ou temps",
+       "le jour où il vint"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Parler de quelque chose demande dont, pas que. On écrit « la chose dont j’ai besoin », et non « la chose que j’ai besoin ». N’ajoute pas non plus en après dont : « le travail dont je suis fier », sans en."
+    },
+    {
+     "t": "titre",
+     "texte": "La subordonnée complétive"
+    },
+    {
+     "t": "p",
+     "texte": "La complétive est souvent introduite par que. Elle complète un verbe : « Je crois que tu as raison. » Après un verbe comme croire, tu peux la remplacer par « cela » : « Je crois cela. » Elle est alors COD. Ne la confonds pas avec la relative : dans la complétive, que ne remplace aucun nom."
+    },
+    {
+     "t": "p",
+     "texte": "L’interrogation indirecte est aussi une complétive : « Dis-moi où tu vas », « Je demande s’il viendra ». Elle ne prend ni point d’interrogation ni inversion du sujet quand la principale est déclarative ou impérative."
+    },
+    {
+     "t": "titre",
+     "texte": "Les subordonnées circonstancielles"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sens",
+      "Mots qui introduisent",
+      "Mode"
+     ],
+     "lignes": [
+      [
+       "Temps",
+       "quand, lorsque, pendant que",
+       "Indicatif"
+      ],
+      [
+       "Temps",
+       "avant que, jusqu’à ce que",
+       "Subjonctif"
+      ],
+      [
+       "Cause",
+       "parce que, puisque, comme",
+       "Indicatif"
+      ],
+      [
+       "But",
+       "pour que, afin que",
+       "Subjonctif"
+      ],
+      [
+       "Condition",
+       "si",
+       "Indicatif"
+      ],
+      [
+       "Concession",
+       "bien que, quoique",
+       "Subjonctif"
+      ],
+      [
+       "Conséquence",
+       "si bien que, de sorte que",
+       "Indicatif"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Après si de condition, on ne met ni futur ni conditionnel. On écrit « Si j’avais de l’argent, j’achèterais un vélo », jamais « Si j’aurais ». En revanche, après que on met l’indicatif : « après qu’il est parti »."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser une phrase complexe",
+     "etapes": [
+      "Souligne tous les verbes conjugués et compte les propositions.",
+      "Entoure les mots qui relient : conjonctions, pronoms relatifs, virgules.",
+      "Délimite chaque proposition entre crochets.",
+      "Pour chaque subordonnée, donne sa nature, puis sa fonction."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse : « Le paysan qui laboure espère que la pluie viendra. »",
+     "corrige": [
+      "Verbes : laboure, espère, viendra. Trois propositions.",
+      "Principale : « Le paysan espère ».",
+      "« qui laboure » : subordonnée relative, expansion du nom paysan.",
+      "« que la pluie viendra » : subordonnée complétive, COD du verbe espère."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un texte entièrement analysé"
+    },
+    {
+     "t": "p",
+     "texte": "Lis ce texte écrit pour l’exercice : « Le matin, le forgeron allume son feu. Son apprenti, un garçon curieux, regarde les outils qui brillent. Quand le fer devient rouge, le maître frappe et l’enfant recule. Quelle chaleur ! »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Phrase",
+      "Analyse"
+     ],
+     "lignes": [
+      [
+       "Première",
+       "Simple, déclarative"
+      ],
+      [
+       "Deuxième",
+       "Complexe : principale et relative"
+      ],
+      [
+       "Troisième",
+       "Complexe : temps, puis deux propositions coordonnées"
+      ],
+      [
+       "Quatrième",
+       "Nominale, exclamative"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans la première phrase, « Le matin » est complément circonstanciel de temps, « le forgeron » est sujet et « son feu » est COD. Dans la deuxième, « un garçon curieux » est une apposition à « Son apprenti » : les deux groupes désignent la même personne. « curieux » est épithète de garçon, et « qui brillent » complète le nom outils. Le pronom qui est sujet de brillent, donc le verbe est au pluriel comme son antécédent."
+    },
+    {
+     "t": "p",
+     "texte": "Dans la troisième phrase, « rouge » est attribut du sujet « le fer », car devenir est un verbe d’état. La subordonnée « Quand le fer devient rouge » donne le moment des deux actions, frapper et reculer. La conjonction et relie « le maître frappe » et « l’enfant recule »."
+    },
+    {
+     "t": "titre",
+     "texte": "Bien ponctuer pour être compris"
+    },
+    {
+     "t": "p",
+     "texte": "La ponctuation montre où les propositions commencent et finissent. Le point sépare deux idées complètes. La virgule sépare des éléments proches. Le point-virgule sépare deux propositions liées par le sens. Les deux-points annoncent une explication, une liste ou des paroles."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Ne mets pas de virgule entre un sujet et son verbe quand rien ne s’intercale entre eux.",
+      "Encadre par deux virgules un groupe placé au milieu de la phrase, comme une apposition.",
+      "Mets une virgule après un complément circonstanciel long placé en tête de phrase.",
+      "Coupe une phrase trop longue en deux : le lecteur la comprendra mieux."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Ponctue : « quand la nuit tombe les bergers rentrent leurs bêtes puis ils allument le feu »",
+     "corrige": [
+      "La subordonnée de temps est en tête : on la fait suivre d’une virgule.",
+      "Il reste deux actions qui se suivent, reliées par puis : une virgule suffit avant puis.",
+      "« Quand la nuit tombe, les bergers rentrent leurs bêtes, puis ils allument le feu. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Relie avec un pronom relatif : « J’ai lu un roman. L’auteur de ce roman est malien. »",
+     "corrige": [
+      "Le complément « de ce roman » se remplace par dont.",
+      "« J’ai lu un roman dont l’auteur est malien. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dans « Bien qu’il soit tard, elle travaille », donne la nature, le sens et le mode de la subordonnée.",
+     "corrige": [
+      "C’est une subordonnée circonstancielle de concession, introduite par bien que.",
+      "Son verbe « soit » est au subjonctif. La concession annonce un fait qui n’empêche pas l’action."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-phrase-4",
+   "groupe": "La phrase et ses fonctions",
+   "titre": "Exercices corrigés : la phrase et ses fonctions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Réponds sur ton cahier avant de lire le corrigé. Les textes sont écrits pour l’exercice et les prénoms sont inventés."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Phrase verbale ou nominale ? a) « Silence dans la classe ! » b) « Le silence règne. »",
+     "corrige": [
+      "a) Aucun verbe conjugué : phrase nominale.",
+      "b) Le verbe règne est conjugué : phrase verbale."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le type et la forme de « N’oublie pas ton cahier. »",
+     "corrige": [
+      "C’est un type impératif, car elle donne un conseil.",
+      "La forme est négative, avec ne et pas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Trouve le sujet : « Dans la cour poussent deux grands arbres. »",
+     "corrige": [
+      "On dit « Ce sont deux grands arbres qui poussent ».",
+      "Le sujet est « deux grands arbres », placé après le verbe, qui est donc au pluriel."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Texte écrit pour l’exercice : « Le soir, Kadi rend visite à sa tante. La vieille femme paraît heureuse. Elle prépare du thé. » Donne la fonction de « à sa tante », « heureuse » et « du thé ».",
+     "corrige": [
+      "« rend visite » forme une expression verbale ; « à sa tante » la complète avec à : complément d’objet indirect.",
+      "« heureuse » suit le verbe d’état paraît : attribut du sujet « la vieille femme ».",
+      "« du thé » répond à « quoi ? » sans préposition ajoutée, du étant ici un article partitif : COD."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Mets à la voix active : « Le repas a été préparé par mon père. »",
+     "corrige": [
+      "Le complément d’agent « mon père » devient le sujet.",
+      "L’auxiliaire été est au passé composé, on garde ce temps : « Mon père a préparé le repas. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Réunis en une seule phrase de trois façons : « Il fait nuit. Nous rentrons. »",
+     "corrige": [
+      "Juxtaposition : « Il fait nuit, nous rentrons. »",
+      "Coordination : « Il fait nuit, donc nous rentrons. »",
+      "Subordination : « Nous rentrons parce qu’il fait nuit. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Nature de que : a) « Le mil que tu piles est sec. » b) « Je sais que tu piles le mil. »",
+     "corrige": [
+      "a) que reprend le nom mil : pronom relatif, COD de piles.",
+      "b) que ne reprend aucun nom : conjonction de subordination qui ouvre une complétive."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Texte écrit pour l’exercice : « Quand la saison des pluies commence, les habitants du hameau réparent les toits que le vent a abîmés, car ils craignent les fuites. » Analyse la phrase : propositions, liens, natures et fonctions des subordonnées.",
+     "corrige": [
+      "Verbes conjugués : commence, réparent, a abîmés, craignent. Il y a quatre propositions.",
+      "« Quand la saison des pluies commence » : subordonnée circonstancielle de temps.",
+      "« les habitants du hameau réparent les toits » : principale.",
+      "« que le vent a abîmés » : subordonnée relative, expansion du nom toits ; que est COD, ce qui explique l’accord de abîmés.",
+      "« car ils craignent les fuites » : proposition coordonnée à la principale par car."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dans la même phrase, donne la fonction de « des pluies », « du hameau », « les toits » et « les fuites ».",
+     "corrige": [
+      "« des pluies » : complément du nom saison.",
+      "« du hameau » : complément du nom habitants.",
+      "« les toits » : COD de réparent.",
+      "« les fuites » : COD de craignent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige trois phrases sur ton quartier : une avec un attribut, une avec une relative en dont, une avec une subordonnée de but. Souligne chaque élément demandé.",
+     "corrige": [
+      "Exemple de réponse : « Mon quartier est calme. » Ici calme est attribut du sujet.",
+      "« J’habite une rue dont les arbres donnent de l’ombre. » La relative commence par dont.",
+      "« Les voisins balaient pour que les enfants puissent jouer sans danger. » La subordonnée de but est introduite par pour que, avec le subjonctif puissent."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La méthode pour réviser ta propre phrase"
+    },
+    {
+     "t": "p",
+     "texte": "Avant de rendre un devoir, relis chaque phrase longue en te posant trois questions : où est le verbe conjugué, qui fait l’action, et chaque subordonnée est-elle bien rattachée à une principale ? Si une réponse manque, réécris la phrase."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais compter les propositions à partir des verbes conjugués.",
+      "Je sais distinguer juxtaposition, coordination et subordination.",
+      "Je sais nommer le type et la forme d’une phrase.",
+      "Je sais trouver le sujet, le COD, le COI, le COS, l’attribut et le complément circonstanciel.",
+      "Je sais reconnaître une relative, une complétive et une circonstancielle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-recit-conte-1",
+   "groupe": "Lire et raconter : le récit et le conte",
+   "titre": "Leçon 1 : comprendre un récit",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le soir, les enfants se serrent autour de grand-mère. Elle dit : « Il était une fois un lièvre qui avait très soif. » Tout le monde se tait. Personne ne croit qu’un lièvre parle, et pourtant chacun veut savoir la suite. C’est la force du récit. Cette leçon t’apprend à voir comment un récit est construit."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’un récit ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Un récit est un texte, dit ou écrit, qui raconte une suite d’événements vécus par des personnages, dans un lieu et un temps."
+    },
+    {
+     "t": "p",
+     "texte": "Le récit peut rapporter des faits réels, comme un témoignage ou une biographie, ou des faits inventés, comme un roman, une nouvelle, une légende ou un conte. Dans les deux cas, quelqu’un choisit ce qu’il dit et dans quel ordre."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Genre",
+      "Ce qui le caractérise"
+     ],
+     "lignes": [
+      [
+       "Conte",
+       "Histoire imaginaire, venue souvent de l’oral"
+      ],
+      [
+       "Fable",
+       "Récit court qui porte une morale"
+      ],
+      [
+       "Légende",
+       "Récit merveilleux lié à un lieu ou un héros"
+      ],
+      [
+       "Nouvelle",
+       "Récit court, peu de personnages"
+      ],
+      [
+       "Roman",
+       "Récit long, plusieurs intrigues possibles"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Auteur et narrateur"
+    },
+    {
+     "t": "definition",
+     "texte": "L’auteur est la personne réelle qui écrit. Le narrateur est la voix qui raconte dans le texte."
+    },
+    {
+     "t": "p",
+     "texte": "Dans un roman, un adulte peut faire parler un enfant narrateur. Le je du texte n’est donc pas forcément l’auteur. Dans une autobiographie seulement, l’auteur, le narrateur et le personnage principal sont la même personne."
+    },
+    {
+     "t": "p",
+     "texte": "Le narrateur peut être un personnage de l’histoire : il dit je. Il peut aussi rester hors de l’histoire : il dit il ou elle."
+    },
+    {
+     "t": "titre",
+     "texte": "Le temps et l’ordre du récit"
+    },
+    {
+     "t": "p",
+     "texte": "Le temps de l’histoire est celui des événements. Le temps du récit est la place que le narrateur leur donne. Un voyage d’un mois peut tenir en une ligne, et une minute de peur peut remplir une page."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Procédé",
+      "Ce que fait le narrateur",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Scène",
+       "Raconte en détail",
+       "un dialogue"
+      ],
+      [
+       "Sommaire",
+       "Résume vite",
+       "Trois ans passèrent."
+      ],
+      [
+       "Ellipse",
+       "Saute un moment",
+       "Le lendemain..."
+      ],
+      [
+       "Retour en arrière",
+       "Revient au passé",
+       "Il se rappela son départ."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Repérer ces choix t’aide à comprendre ce qui compte. Quand le narrateur ralentit, c’est souvent que le moment est décisif."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quels procédés dans : « Dix saisons passèrent. Un matin, devant la porte, il reconnut le pas de son fils et se revit, jeune, lui apprenant à marcher. » ?",
+     "corrige": [
+      "« Dix saisons passèrent » est un sommaire : une longue durée en trois mots.",
+      "« se revit, jeune » introduit un retour en arrière.",
+      "Le narrateur passe vite sur l’absence et s’arrête sur les retrouvailles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le point de vue"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Point de vue",
+      "Ce que le narrateur sait",
+      "Indice"
+     ],
+     "lignes": [
+      [
+       "Omniscient",
+       "Tout, y compris les pensées",
+       "Plusieurs pensées révélées"
+      ],
+      [
+       "Interne",
+       "Ce que sait un personnage",
+       "Il voit, il pense, il sent"
+      ],
+      [
+       "Externe",
+       "Ce qu’on voit du dehors",
+       "Gestes et paroles seuls"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quel est le point de vue ? Texte écrit pour l’exercice : « Sékou entendit un craquement. Il pensa au voleur dont on parlait et retint son souffle. »",
+     "corrige": [
+      "On entend ce que Sékou entend et on connaît sa pensée.",
+      "Rien n’est dit que Sékou ignore.",
+      "Le point de vue est interne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le schéma narratif"
+    },
+    {
+     "t": "definition",
+     "texte": "Le schéma narratif découpe une histoire en cinq étapes : la situation initiale, l’élément perturbateur, les péripéties, l’élément de résolution et la situation finale."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Étape",
+      "Question à poser"
+     ],
+     "lignes": [
+      [
+       "Situation initiale",
+       "Qui, où, quelle vie ordinaire ?"
+      ],
+      [
+       "Élément perturbateur",
+       "Qu’est-ce qui change tout ?"
+      ],
+      [
+       "Péripéties",
+       "Que fait-on pour s’en sortir ?"
+      ],
+      [
+       "Résolution",
+       "Qu’est-ce qui règle le problème ?"
+      ],
+      [
+       "Situation finale",
+       "Quelle est la nouvelle vie ?"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ce schéma est un outil, pas une loi. Certains récits commencent au milieu de l’action, racontent la fin d’abord ou laissent la fin ouverte."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Découpe ce conte écrit pour l’exercice : « Une tortue vivait près d’une mare. Une année, la mare sécha. Elle demanda de l’aide à un héron, qui refusa, puis à deux canards. Les canards la portèrent avec un bâton qu’elle tenait dans sa bouche. En route, elle se retint de répondre aux moqueurs et arriva au grand lac, où elle vit depuis. »",
+     "corrige": [
+      "Situation initiale : la tortue vit près de sa mare.",
+      "Élément perturbateur : la mare sèche.",
+      "Péripéties : le refus du héron, l’accord des canards, les moqueries en route.",
+      "Résolution : la tortue garde le silence et ne lâche pas le bâton.",
+      "Situation finale : elle vit au grand lac."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver le schéma narratif",
+     "etapes": [
+      "Lis tout le texte avant de découper.",
+      "Repère le premier mot qui annonce un changement, comme un jour ou soudain.",
+      "Note les actions des personnages après ce changement.",
+      "Cherche l’action qui met fin au problème.",
+      "Compare le début et la fin : qu’est-ce qui a changé ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans la fable d’une fourmi qui garde ses grains et d’une cigale imprévoyante, quel est l’élément perturbateur ?",
+     "corrige": [
+      "C’est l’arrivée de la saison difficile, qui prive la cigale de nourriture et l’oblige à demander de l’aide."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Récris en point de vue externe : « Fatou avait peur et regrettait d’être venue. »",
+     "corrige": [
+      "On supprime les pensées et on montre des signes visibles.",
+      "« Fatou serrait son sac contre elle et regardait sans cesse vers la porte. »"
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Birago Diop, Les Contes d'Amadou Koumba, du nom du griot."
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-recit-conte-2",
+   "groupe": "Lire et raconter : le récit et le conte",
+   "titre": "Leçon 2 : le conte et ses personnages",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand ton grand-père raconte, il change de voix, pose une question à l’auditoire, chante parfois un refrain. Le conte n’est pas seulement une histoire : c’est aussi un moment partagé."
+    },
+    {
+     "t": "titre",
+     "texte": "Le conte, un genre de l’oral"
+    },
+    {
+     "t": "definition",
+     "texte": "Le conte est un récit d’imagination, souvent transmis de bouche à oreille, qui sert à divertir et à faire réfléchir."
+    },
+    {
+     "t": "p",
+     "texte": "Comme il se transmet oralement, un conte existe en plusieurs versions. Chaque conteur ajoute ou enlève des détails. Aucune version n’est la seule vraie."
+    },
+    {
+     "t": "p",
+     "texte": "En Afrique de l’Ouest, des écrivains ont mis des contes par écrit en français. Le Sénégalais Birago Diop a par exemple publié Les Contes d’Amadou Koumba, du nom du griot dont il dit tenir ces récits. Le passage à l’écrit fixe une version et fait perdre la voix, les gestes et les réponses du public."
+    },
+    {
+     "t": "titre",
+     "texte": "Les marques du conte"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Des formules d’ouverture et de fermeture : « Il était une fois », « Voilà pourquoi, depuis ce jour... ».",
+      "Un temps et un lieu vagues : autrefois, dans un village, au bord d’un fleuve.",
+      "Des personnages types : l’orphelin, la marâtre, le roi, le rusé, le gourmand.",
+      "Du merveilleux, accepté sans étonnement : des animaux qui parlent, un arbre qui chante.",
+      "Des répétitions, souvent par trois, et parfois des chants.",
+      "Une leçon, dite à la fin ou laissée à deviner."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les grandes familles de contes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Famille",
+      "Personnages",
+      "Effet"
+     ],
+     "lignes": [
+      [
+       "Conte d’animaux",
+       "Lièvre, hyène...",
+       "Rire et leçon"
+      ],
+      [
+       "Conte merveilleux",
+       "Héros, génies, objets magiques",
+       "Épreuves"
+      ],
+      [
+       "Conte étiologique",
+       "Variés",
+       "Explique une origine"
+      ],
+      [
+       "Conte facétieux",
+       "Rusés et sots",
+       "Rire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans beaucoup de contes d’Afrique de l’Ouest, le lièvre représente la ruse et l’hyène la gloutonnerie et la bêtise. L’animal permet de critiquer des défauts humains sans désigner personne."
+    },
+    {
+     "t": "titre",
+     "texte": "Écouter et analyser un conteur"
+    },
+    {
+     "t": "p",
+     "texte": "Si une personne de ton entourage connaît des contes, demande-lui d’en dire un. Observe sans interrompre, puis note ce que l’écrit ne montre pas."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Comment le conteur commence-t-il, et comment le public répond-il ?",
+      "Quand la voix monte-t-elle ou descend-elle ?",
+      "Quels mots ou quels chants reviennent ?",
+      "Comment la fin est-elle annoncée ?"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Demande aussi à qui le conteur tient ce récit. Tu verras la chaîne de la transmission : chaque personne reçoit une histoire, la garde en mémoire et la redonne à sa manière."
+    },
+    {
+     "t": "titre",
+     "texte": "Les rôles des personnages"
+    },
+    {
+     "t": "definition",
+     "texte": "Le schéma actantiel classe les personnages et les choses selon leur rôle dans la quête."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rôle",
+      "Question"
+     ],
+     "lignes": [
+      [
+       "Sujet",
+       "Qui cherche quelque chose ?"
+      ],
+      [
+       "Objet",
+       "Que cherche-t-il ?"
+      ],
+      [
+       "Destinateur",
+       "Qui ou quoi le pousse ?"
+      ],
+      [
+       "Destinataire",
+       "Au profit de qui ?"
+      ],
+      [
+       "Adjuvant",
+       "Qui l’aide ?"
+      ],
+      [
+       "Opposant",
+       "Qui le gêne ?"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Texte écrit pour l’exercice : « La reine malade demande à la petite Coumba une eau de la montagne. Un oiseau montre le chemin à l’enfant, mais un génie garde la source. » Donne les rôles.",
+     "corrige": [
+      "Sujet : Coumba. Objet : l’eau de la montagne.",
+      "Destinateur : la reine, qui envoie l’enfant. Destinataire : la reine, qui recevra l’eau.",
+      "Adjuvant : l’oiseau. Opposant : le génie."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un même personnage peut tenir deux rôles, comme la reine ici. Un rôle peut aussi être tenu par une chose ou un sentiment : la faim, la jalousie, le courage."
+    },
+    {
+     "t": "titre",
+     "texte": "Tirer la leçon d’un conte"
+    },
+    {
+     "t": "methode",
+     "titre": "Interpréter un conte",
+     "etapes": [
+      "Résume l’histoire en trois phrases.",
+      "Note qui est récompensé et qui est puni.",
+      "Demande quelle qualité ou quel défaut explique ce résultat.",
+      "Formule la leçon en une phrase générale.",
+      "Dis si tu es d’accord, avec un argument."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle leçon pour la tortue de la première leçon ?",
+     "corrige": [
+      "La tortue réussit parce qu’elle se tait malgré les moqueries.",
+      "Leçon possible : qui veut arriver au but doit parfois retenir sa langue.",
+      "On peut discuter : se taire est utile ici, mais il faut parfois répondre à une injustice."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux indices montrant que « Autrefois, quand les bêtes parlaient, un lièvre alla trouver le roi » est un début de conte.",
+     "corrige": [
+      "« Autrefois » donne un temps vague, et les bêtes qui parlent relèvent du merveilleux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique ce qu’un conte perd et gagne en passant à l’écrit.",
+     "corrige": [
+      "Il perd la voix, les gestes, les chants partagés et les réactions du public.",
+      "Il gagne une conservation durable et des lecteurs éloignés. La version écrite n’est qu’une version parmi d’autres."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Birago Diop, Les Contes d'Amadou Koumba, du nom du griot."
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-recit-conte-3",
+   "groupe": "Lire et raconter : le récit et le conte",
+   "titre": "Leçon 3 : raconter à son tour",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À ton tour. On te demande : « Raconte un conte qui explique pourquoi le coq chante le matin. » La page reste blanche si tu cherches les phrases avant l’histoire. Construis d’abord le plan, écris ensuite."
+    },
+    {
+     "t": "titre",
+     "texte": "Préparer"
+    },
+    {
+     "t": "methode",
+     "titre": "Construire son récit avant de rédiger",
+     "etapes": [
+      "Lis le sujet et souligne ce qui est imposé : genre, personnages, fin.",
+      "Choisis le narrateur et le point de vue.",
+      "Écris une ligne pour chacune des cinq étapes.",
+      "Décide la leçon et vérifie que la fin la montre.",
+      "Rédige, puis relis les temps et la ponctuation."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Décrire et faire parler"
+    },
+    {
+     "t": "p",
+     "texte": "Une description courte aide à voir. Elle se place surtout au début et avant un moment important. Choisis deux ou trois détails qui touchent les sens : la poussière chaude, l’odeur du riz, le grincement d’une poulie."
+    },
+    {
+     "t": "p",
+     "texte": "Un dialogue rend les personnages vivants. Ouvre les guillemets après deux-points, va à la ligne avec un tiret pour chaque nouvelle réplique, et indique qui parle : dit-il, répondit-elle. Varie les verbes : demander, murmurer, crier, protester."
+    },
+    {
+     "t": "titre",
+     "texte": "Un récit modèle"
+    },
+    {
+     "t": "p",
+     "texte": "Texte écrit pour l’exercice. « Autrefois, le coq dormait jusqu’au milieu du jour. Il habitait chez un vieux cultivateur qu’il aimait beaucoup."
+    },
+    {
+     "t": "p",
+     "texte": "Une nuit de saison sèche, le feu prit dans la paille du grenier. Le vieux ronflait. Le coq ouvrit un œil, voulut se rendormir, puis vit la flamme."
+    },
+    {
+     "t": "p",
+     "texte": "Il battit des ailes, tira la couverture avec son bec, mais le dormeur se retourna. Alors il monta sur le toit et poussa le plus grand cri de sa vie."
+    },
+    {
+     "t": "p",
+     "texte": "Le vieux bondit, courut à la jarre et éteignit le feu. Depuis ce jour, de peur de laisser dormir son maître en danger, le coq crie avant le soleil. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Analyse du modèle"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Étape",
+      "Dans le texte"
+     ],
+     "lignes": [
+      [
+       "Situation initiale",
+       "Le coq dort tard"
+      ],
+      [
+       "Perturbateur",
+       "Le feu prend"
+      ],
+      [
+       "Péripéties",
+       "Ailes, couverture"
+      ],
+      [
+       "Résolution",
+       "Le grand cri"
+      ],
+      [
+       "Situation finale",
+       "Le coq chante tôt"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les imparfaits dormait, habitait, ronflait posent le cadre. Les passés simples prit, ouvrit, battit font avancer l’action. Le présent crie, à la fin, montre que la conséquence dure encore : c’est la marque d’un conte qui explique une origine."
+    },
+    {
+     "t": "attention",
+     "texte": "Évite trois défauts fréquents : une situation initiale plus longue que tout le reste, des actions enchaînées seulement par « et puis », et une fin où tout s’arrange sans cause, par exemple parce que le héros se réveille."
+    },
+    {
+     "t": "titre",
+     "texte": "Améliorer un brouillon"
+    },
+    {
+     "t": "p",
+     "texte": "Premier jet écrit pour l’exercice : « Un garçon va au marché. Il perd l’argent. Il est triste. Il retrouve l’argent. » Les étapes existent, mais on ne voit ni personne ni lieu, et rien n’explique la fin."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Défaut",
+      "Réparation"
+     ],
+     "lignes": [
+      [
+       "Personnage sans nom",
+       "Lamine, dix ans"
+      ],
+      [
+       "Temps plats",
+       "Imparfait puis passé simple"
+      ],
+      [
+       "Fin sans cause",
+       "Une action du héros"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Version améliorée : « Ce matin-là, Lamine serrait dans sa poche les pièces que sa mère lui avait confiées. Devant le vendeur de sel, sa main ne trouva qu’un trou. Il refit tout le chemin, les yeux au sol. Près de la fontaine, une marchande l’appela : elle avait ramassé les pièces et attendait leur propriétaire. »"
+    },
+    {
+     "t": "p",
+     "texte": "La nouvelle version garde l’histoire. Elle ajoute un détail concret, un retour en arrière au plus-que-parfait et une résolution qui a une cause : le garçon cherche, et une personne honnête a gardé les pièces."
+    },
+    {
+     "t": "titre",
+     "texte": "Raconter à voix haute"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Sache ton histoire par ses étapes, pas mot à mot.",
+      "Parle lentement et regarde ceux qui écoutent.",
+      "Change de voix pour chaque personnage.",
+      "Marque un silence avant le moment décisif.",
+      "Invite l’auditoire à répéter un refrain."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris une situation initiale de deux phrases pour un conte sur un pêcheur avare.",
+     "corrige": [
+      "Exemple : « Il y avait, dans un village au bord de l’eau, un pêcheur qui prenait beaucoup de poissons. Jamais il n’en donnait un seul, même à ses voisins affamés. »",
+      "On présente le personnage, le lieu et l’habitude, à l’imparfait."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Ajoute à ce conte un élément perturbateur et une réplique.",
+     "corrige": [
+      "Exemple : « Un soir, une vieille inconnue frappa à sa porte. “Un petit poisson, mon fils”, demanda-t-elle. »",
+      "Un soir et le passé simple annoncent le changement ; la réplique prépare l’épreuve."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Birago Diop, Les Contes d'Amadou Koumba, du nom du griot."
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-recit-conte-4",
+   "groupe": "Lire et raconter : le récit et le conte",
+   "titre": "Exercices corrigés : le récit et le conte",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Tous les textes sont écrits pour l’exercice. Appuie chaque réponse sur un mot ou un fait du texte."
+    },
+    {
+     "t": "p",
+     "texte": "Texte support : « Il était une fois deux frères qui partageaient un champ. L’aîné, Fanga, était fort et pressé. Le cadet, Hakili, était petit et patient. Une année, les oiseaux s’abattirent sur les épis. Fanga lança des pierres tout le jour et s’épuisa. Hakili tendit des cordes chargées de vieilles calebasses qui claquaient au vent. Les oiseaux s’enfuirent. Depuis, dans ce village, on dit qu’une idée garde mieux un champ que mille pierres. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qui sont les personnages et qu’est-ce qui les oppose ?",
+     "corrige": [
+      "Fanga, l’aîné, et Hakili, le cadet.",
+      "Le premier est fort et pressé, le second petit et patient."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Relève deux marques du conte.",
+     "corrige": [
+      "La formule « Il était une fois » et la leçon finale.",
+      "On peut ajouter le lieu vague : « ce village »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Le narrateur dit-il je ? Que sais-tu de sa place ?",
+     "corrige": [
+      "Non. Il raconte à la troisième personne et ne participe pas à l’histoire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne les cinq étapes du schéma narratif.",
+     "corrige": [
+      "Situation initiale : deux frères partagent un champ.",
+      "Perturbation : les oiseaux s’abattent sur les épis.",
+      "Péripéties : les pierres de Fanga, les cordes de Hakili.",
+      "Résolution : les calebasses claquent et effraient les oiseaux.",
+      "Situation finale : le village garde la leçon."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Complète le schéma actantiel pour Hakili.",
+     "corrige": [
+      "Sujet : Hakili. Objet : protéger la récolte.",
+      "Destinateur : le besoin de nourriture, menacé par les oiseaux. Destinataires : les deux frères.",
+      "Adjuvants : les cordes, les calebasses, le vent. Opposants : les oiseaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Justifie les temps de « partageaient » et « s’abattirent ».",
+     "corrige": [
+      "Partageaient, imparfait : situation qui dure au début.",
+      "S’abattirent, passé simple : événement qui perturbe."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe qui explique la leçon du conte et dit ce que tu en penses.",
+     "corrige": [
+      "Paragraphe modèle : « Ce conte montre que la réflexion peut valoir plus que la force. Fanga s’épuise à lancer des pierres, tandis que Hakili installe un système qui travaille à sa place. La dernière phrase le résume en opposant une idée à mille pierres. Cette leçon me paraît juste pour les tâches qui durent. Cependant, certaines situations demandent aussi de la force et de la rapidité. La sagesse consiste alors à choisir le bon moyen. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Invente la suite : l’année suivante, les oiseaux ne craignent plus les calebasses. Écris huit phrases environ.",
+     "corrige": [
+      "Exemple de réponse : « L’année suivante, les oiseaux revinrent. Ils avaient compris que les calebasses ne mordaient pas. Fanga rit de son frère. Hakili ne répondit rien. Il observa les voleurs pendant deux matins. Puis il proposa à Fanga de garder le champ à tour de rôle avec lui. L’un chassait tandis que l’autre se reposait. Cette fois, la force et l’idée sauvèrent ensemble la récolte. »",
+      "La suite garde les personnages et le passé simple, ajoute un problème et une solution logique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan d’une réponse à la question : « Le conte sert-il seulement à amuser les enfants ? »",
+     "corrige": [
+      "Introduction : le conte se dit souvent le soir et fait rire ; on peut se demander s’il n’est qu’un jeu.",
+      "Partie 1 : il amuse, par le merveilleux, les chants et la ruse.",
+      "Partie 2 : il instruit, par ses leçons sur le partage, la patience ou la parole.",
+      "Partie 3 : il rassemble les générations et fait travailler la mémoire et la langue.",
+      "Conclusion : il divertit pour mieux faire réfléchir, et les adultes en sont aussi les destinataires."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Étude d’un second texte"
+    },
+    {
+     "t": "p",
+     "texte": "Texte écrit pour l’exercice : « Je n’ai jamais oublié la nuit où la lampe s’est éteinte. J’avais huit ans. Ma tante contait l’histoire d’un génie du fleuve et, dans le noir, je croyais entendre l’eau monter. Elle a continué sans changer de voix. Ce soir-là, j’ai compris qu’une bonne conteuse n’a pas besoin de lumière. »"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Qui est le narrateur et quel est le point de vue ?",
+     "corrige": [
+      "Le narrateur dit je et a vécu la scène : il est personnage.",
+      "On ne connaît que ses souvenirs et ses impressions : point de vue interne.",
+      "On ne peut pas affirmer que ce je est l’auteur réel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Ce texte est-il un conte ? Justifie.",
+     "corrige": [
+      "Non. C’est le récit d’un souvenir, placé dans un âge précis du narrateur, sans merveilleux vécu comme vrai.",
+      "Il parle d’un conte, celui du génie du fleuve, qui est enfermé dans le souvenir."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique la dernière phrase en un paragraphe.",
+     "corrige": [
+      "Exemple de réponse : « La dernière phrase donne la leçon du souvenir. La lampe éteinte aurait pu arrêter la séance, mais la tante continue sans changer de voix. Dans le noir, l’enfant croit même entendre l’eau monter. La narratrice ou le narrateur découvre ainsi que la force du conte vient de la parole. La nuit, loin de gêner, aide l’imagination. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Rédiger une réponse sur un texte"
+    },
+    {
+     "t": "p",
+     "texte": "Une bonne réponse reprend les mots de la question, donne l’idée, puis la preuve tirée du texte. Un simple oui ou un mot isolé ne suffit pas."
+    },
+    {
+     "t": "methode",
+     "titre": "Répondre à une question de lecture",
+     "etapes": [
+      "Lis la question et repère le verbe : relève, explique, justifie.",
+      "Retrouve le passage utile dans le texte.",
+      "Réponds par une phrase complète.",
+      "Cite le mot qui prouve, entre guillemets.",
+      "Explique en quoi ce mot prouve ta réponse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Question sur le texte de la lampe : « La tante est-elle une bonne conteuse ? Justifie. »",
+     "corrige": [
+      "« Oui, la tante est une bonne conteuse. »",
+      "« Le texte dit qu’elle « a continué sans changer de voix » après l’extinction de la lampe. »",
+      "« Elle garde donc l’attention de l’enfant, qui croit entendre l’eau monter. »"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Relever veut dire recopier les mots du texte. Expliquer veut dire les redire avec tes propres mots et montrer leur sens. Justifier veut dire donner la preuve de ce que tu affirmes. Confondre ces trois consignes fait perdre des points même quand on a compris."
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Toujours sur le texte de la lampe, réponds : « Comment la narratrice ou le narrateur montre-t-il sa peur ? » Attention, vérifie d’abord que le texte parle de peur.",
+     "corrige": [
+      "Le texte dit que l’enfant croyait entendre l’eau monter. Il ne dit pas qu’il avait peur.",
+      "Réponse juste : « Le texte montre surtout la force de l’imagination. La peur est possible, mais aucun mot ne l’affirme. »",
+      "Une bonne réponse ne prête pas au texte ce qu’il ne dit pas."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cette dernière remarque vaut pour toute étude de texte : distingue ce qui est écrit, ce qu’on peut en déduire à partir d’indices et ce que tu imagines toi-même. Seuls les deux premiers ont leur place dans ta réponse."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer auteur, narrateur et personnage.",
+      "Je sais reconnaître les trois points de vue.",
+      "Je sais établir un schéma narratif et un schéma actantiel.",
+      "Je sais citer les marques du conte.",
+      "Je sais construire et écrire un court récit."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Birago Diop, Les Contes d'Amadou Koumba, du nom du griot."
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-temps-recit-1",
+   "groupe": "Les temps du récit",
+   "titre": "Leçon 1 : imparfait et passé simple",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un soir, ton oncle raconte : « Je marchais vers le fleuve. Soudain, un bruit a éclaté derrière moi. » Il emploie deux temps différents. Le premier installe le décor, le second lance l’action. Si on les mélange au hasard, l’auditeur se perd. Dans cette leçon, tu apprends à quoi servent les deux grands temps du récit au passé."
+    },
+    {
+     "t": "titre",
+     "texte": "Raconter, c’est situer dans le temps"
+    },
+    {
+     "t": "definition",
+     "texte": "Un récit rapporte des événements qui se suivent. Les temps des verbes indiquent quand ils se passent par rapport au narrateur et les uns par rapport aux autres."
+    },
+    {
+     "t": "p",
+     "texte": "Deux systèmes dominent le récit au passé. À l’écrit littéraire, on emploie surtout l’imparfait et le passé simple. À l’oral et dans les messages, on emploie surtout l’imparfait et le passé composé."
+    },
+    {
+     "t": "titre",
+     "texte": "L’imparfait"
+    },
+    {
+     "t": "definition",
+     "texte": "L’imparfait présente une action passée en cours, sans montrer son début ni sa fin."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Personne",
+      "Chanter",
+      "Finir"
+     ],
+     "lignes": [
+      [
+       "je",
+       "chantais",
+       "finissais"
+      ],
+      [
+       "tu",
+       "chantais",
+       "finissais"
+      ],
+      [
+       "il, elle",
+       "chantait",
+       "finissait"
+      ],
+      [
+       "nous",
+       "chantions",
+       "finissions"
+      ],
+      [
+       "vous",
+       "chantiez",
+       "finissiez"
+      ],
+      [
+       "ils, elles",
+       "chantaient",
+       "finissaient"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour le former, prends le présent avec nous, enlève ons et ajoute les terminaisons : nous prenons donne je prenais. Seul être fait exception : j’étais. Les verbes en ier gardent leur i : nous criions, vous priiez. Les verbes en yer gardent y puis i : nous payions."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La description : « La case était petite et le toit fumait. »",
+      "L’habitude : « Chaque matin, elle balayait la cour. »",
+      "L’action en cours : « Il dormait quand l’orage éclata. »",
+      "L’explication ou le commentaire : « Il courait, car la nuit tombait. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le passé simple"
+    },
+    {
+     "t": "definition",
+     "texte": "Le passé simple présente une action passée comme un fait entier, achevé, qui fait avancer l’histoire. On le rencontre surtout à l’écrit."
+    },
+    {
+     "t": "p",
+     "texte": "Il se forme selon quatre séries de voyelles : a, i, u et in."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Série",
+      "il, elle",
+      "ils, elles"
+     ],
+     "lignes": [
+      [
+       "-er (chanter)",
+       "il chanta",
+       "ils chantèrent"
+      ],
+      [
+       "-i (finir, prendre)",
+       "il finit, il prit",
+       "ils finirent, ils prirent"
+      ],
+      [
+       "-u (vouloir, courir)",
+       "il voulut, il courut",
+       "ils voulurent, ils coururent"
+      ],
+      [
+       "-in (venir, tenir)",
+       "il vint, il tint",
+       "ils vinrent, ils tinrent"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "À la première personne, les verbes en er prennent ai : je chantai. Les autres prennent s : je finis, je voulus, je vins. Avec nous et vous, on met un accent circonflexe : nous chantâmes, vous finîtes. Quelques formes à connaître : être donne il fut, avoir il eut, faire il fit, voir il vit, mettre il mit, devoir il dut, pouvoir il put."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas « je chantai », passé simple, et « je chantais », imparfait. Pour vérifier, change de personne : si tu peux dire « il chanta », écris chantai ; si tu dis « il chantait », écris chantais. N’écris pas non plus « il a chanta » : le passé simple n’a pas d’auxiliaire."
+    },
+    {
+     "t": "titre",
+     "texte": "Être, avoir, aller et faire"
+    },
+    {
+     "t": "p",
+     "texte": "Ces quatre verbes reviennent dans presque tous les récits. Apprends leurs formes avec il et avec ils."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Verbe",
+      "Imparfait",
+      "Passé simple"
+     ],
+     "lignes": [
+      [
+       "être",
+       "il était, ils étaient",
+       "il fut, ils furent"
+      ],
+      [
+       "avoir",
+       "il avait, ils avaient",
+       "il eut, ils eurent"
+      ],
+      [
+       "aller",
+       "il allait, ils allaient",
+       "il alla, ils allèrent"
+      ],
+      [
+       "faire",
+       "il faisait, ils faisaient",
+       "il fit, ils firent"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Remarque les verbes qui changent de radical au passé simple : naître donne il naquit, vivre il vécut, lire il lut, boire il but, connaître il connut, écrire il écrivit. Naître et vivre sont fréquents au début des récits."
+    },
+    {
+     "t": "titre",
+     "texte": "Les pièges d’orthographe"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Devant a et o, les verbes en cer prennent une cédille : il commença, je commençais.",
+      "Devant a et o, les verbes en ger gardent un e : il mangea, nous partageâmes.",
+      "Avec il au passé simple, les verbes en er finissent par a, sans t : il chanta. Entre ce verbe et il, on ajoute un t dans l’inversion : chanta-t-il.",
+      "Avec il, les autres séries finissent par t : il finit, il courut, il vint."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir entre les deux"
+    },
+    {
+     "t": "methode",
+     "titre": "Imparfait ou passé simple ?",
+     "etapes": [
+      "Demande si le verbe décrit le décor, une habitude ou une action en cours : imparfait.",
+      "Demande si le verbe répond à « que s’est-il passé ensuite ? » : passé simple.",
+      "Repère les mots indices : chaque jour, souvent appellent l’imparfait ; soudain, alors, un jour appellent le passé simple.",
+      "Relis : les passés simples mis bout à bout doivent résumer l’histoire."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Mets les verbes au temps qui convient, texte écrit pour l’exercice : « La lune (éclairer) le village. Tout le monde (dormir). Soudain, un chien (aboyer). Modibo (se lever). »",
+     "corrige": [
+      "Les deux premiers verbes posent le décor : éclairait, dormait.",
+      "Soudain annonce un événement : aboya.",
+      "La réaction fait avancer l’histoire : se leva."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Les mots indices aident mais ne décident pas tout. « Pendant dix ans, il enseigna à Gao » présente une longue durée comme un bloc terminé : le passé simple convient."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique chaque temps : « Le chasseur marchait depuis l’aube. Il portait un vieux fusil. Tout à coup, il aperçut des traces et s’arrêta. »",
+     "corrige": [
+      "Marchait et portait : imparfait, ils installent la situation.",
+      "Depuis l’aube montre que la marche dure encore au moment raconté.",
+      "Aperçut et s’arrêta : passé simple, deux faits qui se suivent.",
+      "Si on écrivait « il apercevait des traces chaque soir », l’imparfait exprimerait une habitude."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Conjugue au passé simple, avec il puis ils : partir, parler, venir.",
+     "corrige": [
+      "Il partit, ils partirent. Il parla, ils parlèrent. Il vint, ils vinrent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique les temps : « Les femmes pilaient le mil quand le crieur arriva. »",
+     "corrige": [
+      "Pilaient est à l’imparfait : action en cours, qui sert de cadre.",
+      "Arriva est au passé simple : événement bref qui survient."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-temps-recit-2",
+   "groupe": "Les temps du récit",
+   "titre": "Leçon 2 : avant, après et au présent",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans un récit, on a souvent besoin de revenir en arrière : « Il chercha la chèvre qu’il avait attachée la veille. » Ou d’annoncer la suite : « Il savait qu’il ne la reverrait pas. » D’autres temps permettent ces allers et retours."
+    },
+    {
+     "t": "titre",
+     "texte": "Le passé composé"
+    },
+    {
+     "t": "definition",
+     "texte": "Le passé composé se forme avec avoir ou être au présent, suivi du participe passé : j’ai marché, je suis parti."
+    },
+    {
+     "t": "p",
+     "texte": "Il présente un fait achevé, souvent lié au moment où l’on parle. Dans un récit oral, un témoignage, une lettre ou un journal intime, il remplace le passé simple : « Hier, nous avons réparé la toiture. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Passé simple",
+      "Passé composé"
+     ],
+     "lignes": [
+      [
+       "Emploi",
+       "Récit écrit, conte lu",
+       "Oral, lettre, témoignage"
+      ],
+      [
+       "Lien avec le présent",
+       "Coupé",
+       "Proche"
+      ],
+      [
+       "Exemple",
+       "Il partit.",
+       "Il est parti."
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans un même récit, ne passe pas du passé simple au passé composé sans raison. Choisis un système au début et garde-le. Dans les dialogues, en revanche, les personnages parlent au présent et au passé composé."
+    },
+    {
+     "t": "titre",
+     "texte": "Le plus-que-parfait et le passé antérieur"
+    },
+    {
+     "t": "definition",
+     "texte": "Le plus-que-parfait se forme avec l’auxiliaire à l’imparfait : il avait chanté, il était parti. Il exprime une action antérieure à une autre action passée."
+    },
+    {
+     "t": "p",
+     "texte": "« Quand nous arrivâmes, le marché avait fermé. » D’abord le marché ferme, ensuite nous arrivons."
+    },
+    {
+     "t": "p",
+     "texte": "Le passé antérieur se forme avec l’auxiliaire au passé simple : il eut chanté, il fut parti. Il marque une action achevée juste avant une autre au passé simple, surtout après quand, lorsque, dès que, après que : « Dès qu’il eut mangé, il sortit. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Le futur dans le passé"
+    },
+    {
+     "t": "p",
+     "texte": "Pour annoncer, depuis le passé, un fait qui vient après, on emploie le conditionnel présent : « Elle promit qu’elle reviendrait. » Au présent, on dirait : « Elle promet qu’elle reviendra. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Moment",
+      "Temps",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Avant",
+       "Plus-que-parfait",
+       "il avait plu"
+      ],
+      [
+       "Pendant",
+       "Imparfait",
+       "le sol brillait"
+      ],
+      [
+       "Après",
+       "Conditionnel présent",
+       "l’herbe pousserait"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le présent de narration"
+    },
+    {
+     "t": "p",
+     "texte": "On peut raconter des faits passés au présent pour les rendre plus vivants : « Nous roulions tranquillement. Et là, un âne traverse la route ! » Ce présent remplace le passé simple ou le passé composé. Il doit être bref ou tenir tout un passage, sinon le lecteur hésite."
+    },
+    {
+     "t": "p",
+     "texte": "Le présent a aussi d’autres valeurs qu’on trouve dans un récit : le présent d’énonciation, au moment où l’on parle, et le présent de vérité générale, valable à tout moment : « L’eau bout quand on la chauffe assez. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Placer les événements les uns par rapport aux autres",
+     "etapes": [
+      "Trace une ligne du temps et place les faits dans leur ordre réel.",
+      "Repère le moment principal du récit, celui des passés simples ou composés.",
+      "Mets au plus-que-parfait ce qui est avant ce moment.",
+      "Mets au conditionnel ce qui est annoncé pour après."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Accorde les temps : « Sira (retrouver) la bague qu’elle (perdre) un mois plus tôt. Elle se jura qu’elle ne la (quitter) plus. »",
+     "corrige": [
+      "L’action principale : Sira retrouva.",
+      "La perte est antérieure : avait perdue, avec accord au féminin car que reprend la bague.",
+      "La promesse porte sur la suite : quitterait."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La concordance en pratique"
+    },
+    {
+     "t": "p",
+     "texte": "Quand le verbe principal est au passé, la subordonnée se place par rapport à lui. Observe la même principale avec trois moments différents."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Avant : « Je savais qu’il avait vendu son âne. »",
+      "En même temps : « Je savais qu’il vendait son âne. »",
+      "Après : « Je savais qu’il vendrait son âne. »"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Après si, la condition dans le passé se dit au plus-que-parfait, et le résultat au conditionnel passé : « S’il avait plu, le mil aurait poussé. » Le conditionnel passé se forme avec l’auxiliaire au conditionnel : il aurait poussé, il serait venu."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Place dans l’ordre les faits : « Aïcha rapporta au voisin le seau qu’il lui avait prêté, et elle annonça qu’elle reviendrait le soir. »",
+     "corrige": [
+      "Le plus ancien : le voisin prête le seau, au plus-que-parfait.",
+      "Ensuite : Aïcha le rapporte et annonce, au passé simple.",
+      "Enfin : le retour du soir, au conditionnel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Mets au plus-que-parfait : je finis, nous partons, elle prend.",
+     "corrige": [
+      "J’avais fini, nous étions partis, elle avait pris."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Mets au système du passé : « Il dit qu’il a fini et qu’il viendra. » Commence par « Il dit » au passé simple.",
+     "corrige": [
+      "Le verbe principal : Il dit, forme identique au présent et au passé simple pour ce verbe.",
+      "L’action antérieure passe au plus-que-parfait : qu’il avait fini.",
+      "Le futur devient conditionnel : et qu’il viendrait."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-temps-recit-3",
+   "groupe": "Les temps du récit",
+   "titre": "Leçon 3 : écrire un récit au passé",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Les élèves connaissent souvent les temps un par un et se trompent quand il faut écrire un paragraphe entier. Cette leçon montre un récit complet, l’explique verbe par verbe, puis te donne une méthode pour écrire le tien."
+    },
+    {
+     "t": "titre",
+     "texte": "Un récit modèle"
+    },
+    {
+     "t": "p",
+     "texte": "Texte écrit pour l’exercice : « Le puits du hameau était presque à sec depuis des semaines. Chaque matin, les femmes attendaient leur tour. Un jour, Niélé eut une idée. Elle avait remarqué, près du vieux baobab, une herbe qui restait verte. Elle appela les hommes et leur montra l’endroit. Ils creusèrent pendant trois jours. Au soir du troisième, l’eau jaillit. Plus tard, on raconterait que Niélé savait lire la terre. »"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Verbe",
+      "Temps",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "était, attendaient",
+       "Imparfait",
+       "Décor, habitude"
+      ],
+      [
+       "eut, appela, montra",
+       "Passé simple",
+       "Actions"
+      ],
+      [
+       "avait remarqué",
+       "Plus-que-parfait",
+       "Retour en arrière"
+      ],
+      [
+       "restait",
+       "Imparfait",
+       "Description"
+      ],
+      [
+       "creusèrent, jaillit",
+       "Passé simple",
+       "Actions"
+      ],
+      [
+       "raconterait",
+       "Conditionnel",
+       "Annonce de la suite"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Lis seulement les passés simples : Niélé eut une idée, appela, montra, ils creusèrent, l’eau jaillit. L’histoire tient debout. Les imparfaits donnent le cadre qui la rend compréhensible."
+    },
+    {
+     "t": "titre",
+     "texte": "Le même récit à l’oral"
+    },
+    {
+     "t": "p",
+     "texte": "« Un jour, Niélé a eu une idée. Elle avait remarqué une herbe verte. Elle a appelé les hommes et ils ont creusé. » Le passé composé remplace le passé simple. L’imparfait et le plus-que-parfait ne changent pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Les connecteurs de temps"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Rôle",
+      "Connecteurs"
+     ],
+     "lignes": [
+      [
+       "Commencer",
+       "un jour, autrefois, ce matin-là"
+      ],
+      [
+       "Enchaîner",
+       "puis, ensuite, alors"
+      ],
+      [
+       "Surprendre",
+       "soudain, tout à coup"
+      ],
+      [
+       "Finir",
+       "enfin, depuis ce jour"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans un récit au passé, hier devient la veille, demain devient le lendemain, aujourd’hui devient ce jour-là. Garde hier et demain pour les paroles des personnages."
+    },
+    {
+     "t": "titre",
+     "texte": "Discours direct et discours indirect"
+    },
+    {
+     "t": "p",
+     "texte": "Au discours direct, on recopie les paroles entre guillemets : Il dit : « Je partirai demain. » Au discours indirect, on les intègre à la phrase : Il dit qu’il partirait le lendemain. Après un verbe au passé, le présent devient imparfait, le passé composé devient plus-que-parfait et le futur devient conditionnel."
+    },
+    {
+     "t": "methode",
+     "titre": "Écrire un récit au passé",
+     "etapes": [
+      "Note en quelques mots les événements dans l’ordre.",
+      "Choisis ton système : passé simple à l’écrit soigné, ou passé composé pour un témoignage.",
+      "Rédige la situation de départ à l’imparfait.",
+      "Lance l’action avec un connecteur et le temps des actions.",
+      "Ajoute les retours en arrière au plus-que-parfait.",
+      "Relis en soulignant les verbes et vérifie chaque temps."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige quatre phrases sur une panne de moto, avec trois temps au moins.",
+     "corrige": [
+      "« La nuit tombait sur la route de Bla. »",
+      "« Soudain, la moto s’arrêta. »",
+      "« Issa avait oublié de mettre de l’essence. »",
+      "« Il comprit qu’il marcherait longtemps. »",
+      "On trouve l’imparfait, le passé simple, le plus-que-parfait et le conditionnel."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le passé simple avec nous et vous existe mais sonne très littéraire. Dans une rédaction à la première personne du pluriel, le passé composé est plus naturel."
+    },
+    {
+     "t": "titre",
+     "texte": "Corriger un brouillon"
+    },
+    {
+     "t": "p",
+     "texte": "Voici un brouillon écrit pour l’exercice : « Hier soir, Drissa rentrait du champ. Soudain il voyait un serpent. Il a reculé et il appela son père. » Trois défauts apparaissent."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Voyait présente comme durable un fait soudain : on écrit il vit.",
+      "A reculé mélange les deux systèmes : on écrit il recula.",
+      "Hier soir renvoie au moment où l’on parle : dans un récit littéraire, on écrit ce soir-là."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Version corrigée : « Ce soir-là, Drissa rentrait du champ. Soudain, il vit un serpent. Il recula et appela son père. » Si Drissa racontait lui-même l’aventure à un ami, on écrirait : « Hier soir, je rentrais du champ. Soudain, j’ai vu un serpent. J’ai reculé et j’ai appelé mon père. »"
+    },
+    {
+     "t": "p",
+     "texte": "Les deux versions sont correctes parce que chacune garde un seul système. Le choix dépend de la situation : qui parle, à qui, à l’oral ou à l’écrit."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Passe au discours indirect : Elle dit : « J’ai faim. » Commence par « Elle déclara que ».",
+     "corrige": [
+      "Le présent devient imparfait : « Elle déclara qu’elle avait faim. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Transforme à l’oral : « Il prit son sac, sortit et ferma la porte. »",
+     "corrige": [
+      "« Il a pris son sac, il est sorti et il a fermé la porte. » Sortir, employé sans COD, se conjugue avec être."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--f-temps-recit-4",
+   "groupe": "Les temps du récit",
+   "titre": "Exercices corrigés : les temps du récit",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici la feuille d’exercices. Les textes sont écrits pour l’exercice. Cherche toujours le rôle du verbe avant de choisir son temps."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne le temps de chaque verbe : a) il marchait ; b) il marcha ; c) il avait marché ; d) il marcherait.",
+     "corrige": [
+      "a) imparfait ; b) passé simple ; c) plus-que-parfait ; d) conditionnel présent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Conjugue à l’imparfait avec nous : manger, commencer, étudier.",
+     "corrige": [
+      "Nous mangions : le e de mangeais disparaît devant i.",
+      "Nous commencions : la cédille disparaît devant i.",
+      "Nous étudiions, avec deux i."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Écris la forme correcte : « Ce jour-là, je (décider, passé simple) de rester. Je (rester, imparfait) souvent seul. »",
+     "corrige": [
+      "Je décidai, passé simple en ai.",
+      "Je restais, imparfait en ais."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Mets au passé : « Le vent souffle. Les enfants jouent dans la cour. Tout à coup, une branche tombe. Ils courent à l’abri. »",
+     "corrige": [
+      "Décor : « Le vent soufflait. Les enfants jouaient dans la cour. »",
+      "Événement et réaction : « Tout à coup, une branche tomba. Ils coururent à l’abri. »"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Corrige : « Il pris son bâton et partis. Quand il arriva, tout le monde partait déjà depuis une heure. »",
+     "corrige": [
+      "Avec il, le passé simple s’écrit prit et partit.",
+      "Le départ est achevé avant l’arrivée : « tout le monde était parti depuis une heure »."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Complète : « Quand elle (finir) son repas, elle se coucha. Elle savait que la journée (être) rude. »",
+     "corrige": [
+      "Action achevée juste avant un passé simple, après quand : eut fini.",
+      "Fait à venir vu depuis le passé : serait."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Passe au discours indirect après « Le vieil homme expliqua que » : « J’ai planté cet arbre et il donnera de l’ombre. »",
+     "corrige": [
+      "Le passé composé devient plus-que-parfait, le futur devient conditionnel, je devient il.",
+      "« Le vieil homme expliqua qu’il avait planté cet arbre et qu’il donnerait de l’ombre. » Le second il désigne l’arbre : si le lecteur risque de confondre, écris « que l’arbre donnerait de l’ombre »."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Lis puis réponds. Texte écrit pour l’exercice : « Le vieux Baba gardait le même chapeau depuis vingt saisons. Ce matin-là, un coup de vent l’emporta vers la mare. Baba, qui n’avait jamais couru si vite, plongea sans hésiter. » Justifie les temps de gardait, emporta, avait couru et plongea.",
+     "corrige": [
+      "Gardait, imparfait : état qui dure, il présente la situation de départ.",
+      "Emporta, passé simple : événement qui déclenche l’histoire.",
+      "Avait couru, plus-que-parfait : on compare avec tout ce qui précède ce moment.",
+      "Plongea, passé simple : réaction du personnage, qui fait avancer le récit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Réécris le texte précédent comme un témoignage de Baba, à la première personne et au passé composé.",
+     "corrige": [
+      "« Je gardais le même chapeau depuis vingt saisons. Ce matin-là, un coup de vent l’a emporté vers la mare. Moi qui n’avais jamais couru si vite, j’ai plongé sans hésiter. »",
+      "L’imparfait et le plus-que-parfait restent ; les passés simples deviennent des passés composés."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédaction : en six à huit phrases, raconte un jour de pluie inattendue. Emploie l’imparfait, le passé simple et le plus-que-parfait.",
+     "corrige": [
+      "Exemple de réponse, texte écrit pour l’exercice : « La chaleur écrasait le quartier depuis des mois. Les jarres étaient presque vides. Cet après-midi-là, le ciel noircit d’un coup. Ma mère avait étendu le linge une heure plus tôt. Elle se précipita dans la cour. Les gouttes tombèrent, lourdes et tièdes. Les petits dansaient sous la gouttière. Enfin, nous remplîmes toutes les jarres. »",
+      "Imparfaits : écrasait, étaient, dansaient. Passés simples : noircit, se précipita, tombèrent, remplîmes. Plus-que-parfait : avait étendu."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Grille de relecture d’un récit"
+    },
+    {
+     "t": "p",
+     "texte": "Quand ta rédaction est finie, relis-la avec cette grille. Elle reprend les fautes les plus courantes et te montre comment les réparer."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question",
+      "Si la réponse est non"
+     ],
+     "lignes": [
+      [
+       "Le décor est-il à l’imparfait ?",
+       "Change le verbe de description"
+      ],
+      [
+       "Les actions se suivent-elles ?",
+       "Vérifie les passés simples"
+      ],
+      [
+       "Un seul système de temps ?",
+       "Choisis-en un et corrige"
+      ],
+      [
+       "Les retours en arrière se voient-ils ?",
+       "Emploie le plus-que-parfait"
+      ],
+      [
+       "Les terminaisons sont-elles justes ?",
+       "Fais le test avec il"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Lis ensuite ton texte à voix basse. Une phrase qui te fait hésiter à l’oral contient souvent un temps mal choisi ou un sujet oublié. Corrige une chose à la fois, puis relis le paragraphe entier pour voir s’il reste cohérent."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la grille à : « La classe était calme. Soudain, la porte claquait et le directeur entra. »",
+     "corrige": [
+      "Le décor, était calme, est bien à l’imparfait.",
+      "Claquait suit soudain et raconte un fait bref : on écrit claqua.",
+      "Version corrigée : « La classe était calme. Soudain, la porte claqua et le directeur entra. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "S’entraîner seul avec un texte"
+    },
+    {
+     "t": "p",
+     "texte": "Choisis un court récit dans un livre ou écris-en un. Recopie-le en remplaçant chaque verbe par son infinitif. Le lendemain, remets les verbes au bon temps, puis compare avec ta première version. Quand ta réponse diffère, demande-toi si le sens change. Parfois les deux temps sont possibles : « il chantait » montre la chanson en cours, « il chanta » la présente comme un fait entier."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Compare : a) « Quand j’entrai, elle chantait. » b) « Quand j’entrai, elle chanta. »",
+     "corrige": [
+      "Dans a), la chanson a commencé avant mon entrée et continue.",
+      "Dans b), la chanson commence à mon entrée, en réaction.",
+      "Un seul changement de temps modifie donc l’ordre des faits."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au cours suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais former l’imparfait et le passé simple.",
+      "Je sais dire pourquoi un verbe est à l’un ou à l’autre.",
+      "Je sais employer le plus-que-parfait et le conditionnel pour situer un fait avant ou après.",
+      "Je garde le même système de temps du début à la fin."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "10E-COM-francais--q-accords",
+   "groupe": "Accorder sans se tromper",
+   "titre": "Quiz : accorder sans se tromper",
+   "questions": [
+    {
+     "q": "Quel pluriel est correct ?",
+     "choix": [
+      "des chevals",
+      "des festivaux",
+      "des cailloux",
+      "des pneux"
+     ],
+     "bonne": 2,
+     "explication": "Caillou fait partie des sept noms en ou qui prennent x."
+    },
+    {
+     "q": "Complète : « des nappes ... »",
+     "choix": [
+      "vert clair",
+      "vertes claires",
+      "vertes clair"
+     ],
+     "bonne": 0,
+     "explication": "Une couleur composée reste invariable."
+    },
+    {
+     "q": "Complète : « C’est moi qui ... la porte. »",
+     "choix": [
+      "a fermé",
+      "as fermé",
+      "ai fermé",
+      "ont fermé"
+     ],
+     "bonne": 2,
+     "explication": "Qui reprend moi : première personne du singulier."
+    },
+    {
+     "q": "Complète : « La plupart des élèves ... présents. »",
+     "choix": [
+      "est",
+      "sont",
+      "es"
+     ],
+     "bonne": 1,
+     "explication": "Après la plupart des, le verbe est au pluriel."
+    },
+    {
+     "q": "Complète : « La soupe que j’ai ... »",
+     "choix": [
+      "préparé",
+      "préparer",
+      "préparez",
+      "préparée"
+     ],
+     "bonne": 3,
+     "explication": "Que, mis pour la soupe, est un COD placé avant : accord au féminin singulier."
+    },
+    {
+     "q": "Complète : « Nous avons ... des voisins. »",
+     "choix": [
+      "invité",
+      "invités",
+      "invitées"
+     ],
+     "bonne": 0,
+     "explication": "Le COD des voisins est placé après : pas d’accord."
+    },
+    {
+     "q": "Quelle phrase est correcte ?",
+     "choix": [
+      "Elles se sont lavées les mains.",
+      "Elles se sont lavé les mains.",
+      "Elles se sont lavés les mains."
+     ],
+     "bonne": 1,
+     "explication": "Le COD les mains est après le verbe : le participe reste invariable."
+    },
+    {
+     "q": "Complète : « Elle attend depuis une heure et ... »",
+     "choix": [
+      "demi",
+      "demis",
+      "demie"
+     ],
+     "bonne": 2,
+     "explication": "Après le nom, demi prend le genre du nom et reste au singulier."
+    },
+    {
+     "q": "Quelle phrase est correcte ?",
+     "choix": [
+      "Les maisons qu’il a fait bâtir.",
+      "Les maisons qu’il a faites bâtir.",
+      "Les maisons qu’il a faites bâties."
+     ],
+     "bonne": 0,
+     "explication": "Fait suivi d’un infinitif est invariable."
+    },
+    {
+     "q": "Complète : « Ni le froid ni la fatigue ne les ... »",
+     "choix": [
+      "arrêtons",
+      "arrêtes",
+      "arrêtez",
+      "arrêtent"
+     ],
+     "bonne": 3,
+     "explication": "Les deux sujets peuvent agir : le verbe est au pluriel."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--q-expliquer-convaincre",
+   "groupe": "Expliquer et convaincre : premiers pas",
+   "titre": "Quiz : expliquer et convaincre",
+   "questions": [
+    {
+     "q": "Un texte qui répond à « comment la pluie se forme-t-elle ? » est surtout :",
+     "choix": [
+      "narratif",
+      "explicatif",
+      "argumentatif"
+     ],
+     "bonne": 1,
+     "explication": "Il veut faire comprendre un phénomène sans défendre un avis."
+    },
+    {
+     "q": "La thèse est :",
+     "choix": [
+      "un cas concret",
+      "un mot de liaison",
+      "l’avis que l’on défend"
+     ],
+     "bonne": 2,
+     "explication": "Les arguments la soutiennent et les exemples l’illustrent."
+    },
+    {
+     "q": "Quel connecteur annonce une conséquence ?",
+     "choix": [
+      "c’est pourquoi",
+      "car",
+      "certes"
+     ],
+     "bonne": 0,
+     "explication": "Car annonce une cause et certes une concession."
+    },
+    {
+     "q": "Persuader, c’est surtout agir sur :",
+     "choix": [
+      "les chiffres",
+      "les sentiments",
+      "l’orthographe"
+     ],
+     "bonne": 1,
+     "explication": "Convaincre s’adresse à la raison, persuader aux sentiments."
+    },
+    {
+     "q": "« Tu es nouveau, donc ton idée est mauvaise. » L’erreur est :",
+     "choix": [
+      "tourner en rond",
+      "généraliser",
+      "suivre la foule",
+      "attaquer la personne"
+     ],
+     "bonne": 3,
+     "explication": "On juge la personne au lieu d’examiner son idée."
+    },
+    {
+     "q": "Dans « Certes il fait chaud, mais il faut sortir », certes introduit :",
+     "choix": [
+      "une cause",
+      "une concession",
+      "un exemple"
+     ],
+     "bonne": 1,
+     "explication": "On reconnaît un fait avant de répondre."
+    },
+    {
+     "q": "Combien d’idées principales dans un bon paragraphe ?",
+     "choix": [
+      "Une seule",
+      "Au moins quatre",
+      "Aucune"
+     ],
+     "bonne": 0,
+     "explication": "Une idée par paragraphe aide le lecteur à suivre."
+    },
+    {
+     "q": "Quel est le premier temps d’une introduction ?",
+     "choix": [
+      "Donner la réponse",
+      "Annoncer le plan",
+      "Amener le sujet"
+     ],
+     "bonne": 2,
+     "explication": "On amène le sujet, puis on pose la question et on annonce le plan."
+    },
+    {
+     "q": "À quoi sert l’exemple ?",
+     "choix": [
+      "À remplacer la thèse",
+      "À illustrer un argument",
+      "À fermer le texte"
+     ],
+     "bonne": 1,
+     "explication": "Il rend l’argument concret mais ne suffit pas à le prouver."
+    },
+    {
+     "q": "Quelle phrase convient à un texte explicatif ?",
+     "choix": [
+      "Je trouve cela scandaleux.",
+      "Il faut tous refuser !",
+      "L’eau de la jarre se rafraîchit parce qu’une partie s’évapore."
+     ],
+     "bonne": 2,
+     "explication": "Elle explique un fait par sa cause, sans avis personnel."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--q-phrase",
+   "groupe": "La phrase et ses fonctions",
+   "titre": "Quiz : la phrase et ses fonctions",
+   "questions": [
+    {
+     "q": "Combien de propositions dans « Je veux apprendre à coudre » ?",
+     "choix": [
+      "Une",
+      "Deux",
+      "Trois"
+     ],
+     "bonne": 0,
+     "explication": "Seul le verbe veux est conjugué. Apprendre et coudre sont à l’infinitif."
+    },
+    {
+     "q": "Dans « Il chante et elle danse », les propositions sont :",
+     "choix": [
+      "juxtaposées",
+      "subordonnées",
+      "coordonnées",
+      "relatives"
+     ],
+     "bonne": 2,
+     "explication": "La conjonction et coordonne les deux propositions."
+    },
+    {
+     "q": "Quel est le type de « Ferme la porte. » ?",
+     "choix": [
+      "Déclaratif",
+      "Impératif",
+      "Interrogatif"
+     ],
+     "bonne": 1,
+     "explication": "La phrase donne un ordre, avec un verbe à l’impératif."
+    },
+    {
+     "q": "Dans « Amadou devient mécanicien », mécanicien est :",
+     "choix": [
+      "COD",
+      "complément circonstanciel",
+      "sujet",
+      "attribut du sujet"
+     ],
+     "bonne": 3,
+     "explication": "Devenir est un verbe d’état. Amadou et le mécanicien sont la même personne."
+    },
+    {
+     "q": "Dans « Il téléphone à sa mère », « à sa mère » est :",
+     "choix": [
+      "COD",
+      "COI",
+      "attribut",
+      "épithète"
+     ],
+     "bonne": 1,
+     "explication": "Le groupe complète le verbe avec la préposition à."
+    },
+    {
+     "q": "Quelle phrase est correcte ?",
+     "choix": [
+      "Voici l’outil que j’ai besoin.",
+      "Voici l’outil dont j’en ai besoin.",
+      "Voici l’outil dont j’ai besoin."
+     ],
+     "bonne": 2,
+     "explication": "On a besoin de quelque chose : le relatif est dont, sans en."
+    },
+    {
+     "q": "Quelle est la voix passive de « La pluie inonde la rue » ?",
+     "choix": [
+      "La rue est inondée par la pluie.",
+      "La rue a inondé la pluie.",
+      "La rue inonde sous la pluie.",
+      "La pluie est inondée par la rue."
+     ],
+     "bonne": 0,
+     "explication": "Le COD devient sujet, avec être au présent et le participe accordé."
+    },
+    {
+     "q": "Dans « un sac de riz », « de riz » est :",
+     "choix": [
+      "une épithète",
+      "un complément du nom",
+      "un COI",
+      "un attribut"
+     ],
+     "bonne": 1,
+     "explication": "Le groupe introduit par de complète le nom sac."
+    },
+    {
+     "q": "Dans « Je pense qu’il viendra », la subordonnée est :",
+     "choix": [
+      "relative",
+      "circonstancielle de cause",
+      "complétive",
+      "juxtaposée"
+     ],
+     "bonne": 2,
+     "explication": "Elle complète le verbe pense et peut être remplacée par cela."
+    },
+    {
+     "q": "Complète : « Si tu venais, nous ... ensemble. »",
+     "choix": [
+      "travaillerons",
+      "travaillerions",
+      "travaillons"
+     ],
+     "bonne": 1,
+     "explication": "Si suivi de l’imparfait demande le conditionnel présent dans la principale."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--q-recit-conte",
+   "groupe": "Lire et raconter : le récit et le conte",
+   "titre": "Quiz : le récit et le conte",
+   "questions": [
+    {
+     "q": "Qui est le narrateur ?",
+     "choix": [
+      "La personne réelle qui écrit",
+      "La voix qui raconte",
+      "Toujours le héros"
+     ],
+     "bonne": 1,
+     "explication": "L’auteur écrit, le narrateur raconte dans le texte."
+    },
+    {
+     "q": "Un narrateur qui connaît les pensées de tous adopte un point de vue :",
+     "choix": [
+      "externe",
+      "interne",
+      "omniscient"
+     ],
+     "bonne": 2,
+     "explication": "Omniscient signifie qu’il sait tout."
+    },
+    {
+     "q": "Quelle étape vient juste après la situation initiale ?",
+     "choix": [
+      "L’élément perturbateur",
+      "La résolution",
+      "La situation finale",
+      "La morale"
+     ],
+     "bonne": 0,
+     "explication": "C’est lui qui rompt la vie ordinaire."
+    },
+    {
+     "q": "Lequel est une marque fréquente du conte ?",
+     "choix": [
+      "Une date précise",
+      "Un tableau de chiffres",
+      "Un temps vague comme autrefois"
+     ],
+     "bonne": 2,
+     "explication": "Le conte se place hors du calendrier."
+    },
+    {
+     "q": "Dans le schéma actantiel, celui qui aide le héros est :",
+     "choix": [
+      "l’opposant",
+      "l’adjuvant",
+      "le destinataire",
+      "l’objet"
+     ],
+     "bonne": 1,
+     "explication": "L’adjuvant apporte son aide à la quête."
+    },
+    {
+     "q": "Un conte qui explique pourquoi le coq chante est :",
+     "choix": [
+      "étiologique",
+      "biographique",
+      "une nouvelle policière"
+     ],
+     "bonne": 0,
+     "explication": "Étiologique veut dire qui explique une origine."
+    },
+    {
+     "q": "Dans beaucoup de contes d’Afrique de l’Ouest, le lièvre représente :",
+     "choix": [
+      "la gloutonnerie",
+      "la force brutale",
+      "la tristesse",
+      "la ruse"
+     ],
+     "bonne": 3,
+     "explication": "Le lièvre l’emporte souvent par son intelligence."
+    },
+    {
+     "q": "Pourquoi un conte a-t-il plusieurs versions ?",
+     "choix": [
+      "Parce qu’il est mal écrit",
+      "Parce que chaque conteur le transforme un peu",
+      "Parce que la loi l’exige"
+     ],
+     "bonne": 1,
+     "explication": "La transmission orale fait varier les détails."
+    },
+    {
+     "q": "Quel point de vue ne montre que les gestes et les paroles ?",
+     "choix": [
+      "L’interne",
+      "L’omniscient",
+      "L’externe"
+     ],
+     "bonne": 2,
+     "explication": "Le narrateur reste dehors, sans entrer dans les pensées."
+    },
+    {
+     "q": "Que faut-il faire avant de rédiger un récit ?",
+     "choix": [
+      "Construire les grandes étapes",
+      "Écrire la leçon dix fois",
+      "Choisir les mots rares"
+     ],
+     "bonne": 0,
+     "explication": "Le plan évite de s’arrêter au milieu ou de finir sans logique."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-francais--q-temps-recit",
+   "groupe": "Les temps du récit",
+   "titre": "Quiz : les temps du récit",
+   "questions": [
+    {
+     "q": "Quel temps décrit le décor d’un récit au passé ?",
+     "choix": [
+      "Le passé simple",
+      "L’imparfait",
+      "Le futur"
+     ],
+     "bonne": 1,
+     "explication": "L’imparfait présente une action ou un état en cours."
+    },
+    {
+     "q": "Quelle forme est un passé simple ?",
+     "choix": [
+      "ils venaient",
+      "ils sont venus",
+      "ils vinrent",
+      "ils viendraient"
+     ],
+     "bonne": 2,
+     "explication": "Venir suit la série en in : ils vinrent."
+    },
+    {
+     "q": "Complète au passé simple : « Ce soir-là, je ... une lettre. »",
+     "choix": [
+      "reçus",
+      "recevais",
+      "reçois"
+     ],
+     "bonne": 0,
+     "explication": "Recevoir suit la série en u : je reçus."
+    },
+    {
+     "q": "Quelle action est la plus ancienne ? « Il mangea le fruit qu’il avait cueilli. »",
+     "choix": [
+      "Manger",
+      "Les deux en même temps",
+      "Cueillir"
+     ],
+     "bonne": 2,
+     "explication": "Le plus-que-parfait marque l’antériorité."
+    },
+    {
+     "q": "Complète : « Elle annonça qu’elle ... le lendemain. »",
+     "choix": [
+      "viendra",
+      "viendrait",
+      "vient",
+      "est venue"
+     ],
+     "bonne": 1,
+     "explication": "Après un verbe au passé, le futur devient conditionnel."
+    },
+    {
+     "q": "Quel temps remplace le passé simple dans un récit oral ?",
+     "choix": [
+      "Le passé composé",
+      "Le plus-que-parfait",
+      "Le futur simple"
+     ],
+     "bonne": 0,
+     "explication": "On dit plutôt : il est parti."
+    },
+    {
+     "q": "Quel est l’imparfait de crier avec nous ?",
+     "choix": [
+      "nous crions",
+      "nous criions",
+      "nous criâmes"
+     ],
+     "bonne": 1,
+     "explication": "Le radical cri est suivi de la terminaison ions."
+    },
+    {
+     "q": "Complète : « Il dormait quand le téléphone ... »",
+     "choix": [
+      "sonnait toujours",
+      "avait dormi",
+      "sonnerait",
+      "sonna"
+     ],
+     "bonne": 3,
+     "explication": "Un événement bref survient pendant l’action en cours."
+    },
+    {
+     "q": "« Nous marchions, et voilà qu’un singe surgit et me vole mon pain ! » Quel présent est-ce ?",
+     "choix": [
+      "De vérité générale",
+      "De narration",
+      "D’ordre"
+     ],
+     "bonne": 1,
+     "explication": "Il raconte un fait passé de façon vivante."
+    },
+    {
+     "q": "Comment dit-on « demain » dans un récit au passé, hors des dialogues ?",
+     "choix": [
+      "la veille",
+      "aujourd’hui",
+      "le lendemain",
+      "ce jour-là"
+     ],
+     "bonne": 2,
+     "explication": "Le lendemain désigne le jour qui suit le moment raconté."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

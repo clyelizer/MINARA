@@ -1,0 +1,4229 @@
+{
+ "matiere": "10E-COM-histoire-geographie",
+ "fiches": [
+  {
+   "id": "10E-COM-histoire-geographie--f-afrique-ouest-1",
+   "groupe": "L’Afrique de l’Ouest et ses organisations régionales",
+   "titre": "Leçon 1 : un espace de pays voisins et complémentaires",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un camion chargé de marchandises quitte le port d’Abidjan et roule vers Bamako. Il traverse une frontière, passe des contrôles, paie ou non des droits de douane. La facilité de son voyage dépend des accords entre les États. Pour les comprendre, il faut d’abord connaître l’espace ouest africain."
+    },
+    {
+     "t": "titre",
+     "texte": "Situer l’Afrique de l’Ouest"
+    },
+    {
+     "t": "p",
+     "texte": "L’Afrique de l’Ouest s’étend de l’océan Atlantique, à l’ouest et au sud, jusqu’au Sahara, au nord. À l’est, elle s’arrête vers le Tchad et le Cameroun. On compte d’habitude seize États, dont la Mauritanie."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ensemble",
+      "Pays"
+     ],
+     "lignes": [
+      [
+       "Littoral ouest",
+       "Mauritanie, Sénégal, Gambie, Guinée-Bissau, Guinée"
+      ],
+      [
+       "Côte sud",
+       "Sierra Leone, Liberia, Côte d’Ivoire, Ghana, Togo, Bénin, Nigeria"
+      ],
+      [
+       "Sahel intérieur",
+       "Mali, Burkina Faso, Niger"
+      ],
+      [
+       "Archipel",
+       "Cap-Vert"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un pays enclavé est un pays sans accès direct à la mer. Un pays côtier possède un littoral, c’est à dire un bord de mer."
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali, le Burkina Faso et le Niger sont enclavés. Pour exporter par bateau, ils doivent passer par les ports de leurs voisins : Dakar, Abidjan, Lomé, Cotonou, Tema au Ghana ou Conakry. Un ensemble formé par un port, les routes et l’intérieur qu’il dessert s’appelle un corridor."
+    },
+    {
+     "t": "titre",
+     "texte": "Du nord au sud : des milieux différents"
+    },
+    {
+     "t": "p",
+     "texte": "Les pluies augmentent du nord vers le sud. On passe du désert au Sahel, une bande sèche à herbes et arbustes, puis à la savane, herbes hautes et arbres, puis à la forêt près du golfe de Guinée. Cette différence crée des échanges : les pays du nord vendent du bétail, ceux du sud vendent par exemple de la noix de cola et des produits de leurs ports."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique pourquoi un éleveur malien et un commerçant ivoirien ont intérêt à échanger.",
+     "corrige": [
+      "Le Sahel convient à l’élevage, car les grandes étendues d’herbe nourrissent les troupeaux et certaines maladies du bétail y sont moins fréquentes qu’en zone très humide.",
+      "La Côte d’Ivoire, plus au sud, a de grandes villes qui consomment de la viande et un port par où entrent beaucoup de marchandises.",
+      "Chacun apporte ce qui manque à l’autre : on parle de complémentarité."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les grands fleuves"
+    },
+    {
+     "t": "p",
+     "texte": "Le Niger est le grand fleuve de la région. Il naît dans les hauteurs de Guinée, traverse le Mali, puis le Niger, longe le Bénin et finit au Nigeria, dans le golfe de Guinée. Le Sénégal naît aussi au sud et rejoint l’Atlantique à Saint-Louis. La Gambie, la Volta et la Comoé sont d’autres cours d’eau importants."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fleuve",
+      "Ce qu’il permet"
+     ],
+     "lignes": [
+      [
+       "Niger",
+       "Riz, pêche, électricité, navigation"
+      ],
+      [
+       "Sénégal",
+       "Irrigation et électricité"
+      ],
+      [
+       "Volta",
+       "Grand barrage au Ghana"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Beaucoup de ces fleuves prennent leur source dans les hauteurs du sud de la Guinée et des environs, très arrosées. On appelle souvent cette région le château d’eau de l’Afrique de l’Ouest. Ce qui s’y passe compte pour des pays situés très loin en aval."
+    },
+    {
+     "t": "titre",
+     "texte": "Des richesses variées"
+    },
+    {
+     "t": "p",
+     "texte": "La région produit de l’or, au Ghana, au Mali, au Burkina Faso ou en Guinée ; du pétrole, surtout au Nigeria ; de l’uranium au Niger ; de la bauxite, le minerai de l’aluminium, en Guinée ; du cacao en Côte d’Ivoire et au Ghana ; du coton au Bénin, au Mali et au Burkina Faso. Beaucoup de ces produits partent bruts, c’est à dire sans transformation. La transformation sur place créerait plus d’emplois et de revenus."
+    },
+    {
+     "t": "titre",
+     "texte": "Une population jeune et mobile"
+    },
+    {
+     "t": "p",
+     "texte": "La région compte plus de 400 millions d’habitants, dont plus de 200 millions au Nigeria. Sa population est jeune et augmente vite. Les villes du littoral, comme Lagos, Abidjan, Accra ou Dakar, attirent beaucoup de monde. Les migrations entre pays voisins sont anciennes et nombreuses : commerce, travail dans les plantations, études, transhumance."
+    },
+    {
+     "t": "definition",
+     "texte": "La transhumance est le déplacement saisonnier des troupeaux et de leurs bergers à la recherche d’eau et de pâturages."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas le Sahel et le Sahara. Le Sahara est un désert. Le Sahel est sa bordure sud, sèche mais cultivable et pâturable par endroits."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois États enclavés d’Afrique de l’Ouest et un port utilisable par chacun.",
+     "corrige": [
+      "Le Mali : Dakar, Abidjan ou Conakry.",
+      "Le Burkina Faso : Abidjan, Lomé ou Tema.",
+      "Le Niger : Cotonou ou Lomé. Les itinéraires réels changent selon la situation des frontières et la sécurité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre en quelques lignes que la carte politique ne suit pas les milieux naturels.",
+     "corrige": [
+      "Les milieux forment des bandes qui vont d’ouest en est : désert, Sahel, savane, forêt.",
+      "Les frontières, souvent héritées de la période coloniale, coupent ces bandes.",
+      "Des pâturages, des fleuves et des peuples se trouvent donc partagés entre plusieurs États, ce qui rend la coopération utile."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Seize États d’Afrique de l’Ouest ; plus de 400 millions d’habitants dont plus de 200 au Nigeria",
+    "CEDEAO 1975, retraits effectifs le 29 janvier 2025, douze membres",
+    "Mesures de transition annoncées en janvier 2025 et discussions CEDEAO AES en 2026",
+    "UEMOA : traité de janvier 1994, huit membres, Commission à Ouagadougou ; 1 euro = 655,957 F",
+    "AES : charte du 16 septembre 2023, confédération du 6 juillet 2024, sommet de Bamako en décembre 2025 (banque, force, passeport)",
+    "Sommet de Ouagadougou de décembre 2026 retiré faute de compte rendu lu : à ajouter si confirmé",
+    "OMVS 1972 (Guinée ensuite), ABN 1980 avec neuf pays, CILSS 1973, sièges Dakar, Niamey, Ouagadougou"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-afrique-ouest-2",
+   "groupe": "L’Afrique de l’Ouest et ses organisations régionales",
+   "titre": "Leçon 2 : CEDEAO, UEMOA et AES",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Imagine trois voisins qui partagent un puits, un chemin et un marché. S’ils se mettent d’accord sur des règles, chacun y gagne. Les États font de même avec des organisations régionales."
+    },
+    {
+     "t": "definition",
+     "texte": "Une organisation régionale est une association d’États voisins qui décident de coopérer dans des domaines précis : commerce, monnaie, eau, sécurité."
+    },
+    {
+     "t": "definition",
+     "texte": "L’intégration régionale est le rapprochement progressif des économies et des sociétés de plusieurs pays, par des règles communes."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois questions pour comparer des organisations"
+    },
+    {
+     "t": "p",
+     "texte": "Devant une organisation, pose toujours les mêmes questions. Qui en est membre ? Que met on en commun : des règles de commerce, une monnaie, un fleuve, la défense ? Qui décide ? Dans la plupart des cas, les grandes décisions sont prises par les chefs d’État réunis en sommet, et des institutions permanentes les appliquent. Un même pays peut appartenir à plusieurs organisations à la fois, car chacune a son domaine. Le Sénégal est ainsi membre de la CEDEAO, de l’UEMOA, de l’OMVS et du CILSS."
+    },
+    {
+     "t": "titre",
+     "texte": "La CEDEAO"
+    },
+    {
+     "t": "p",
+     "texte": "La Communauté économique des États de l’Afrique de l’Ouest, la CEDEAO, est créée le 28 mai 1975 à Lagos. Son siège est à Abuja, au Nigeria. Ses buts : la libre circulation des personnes et des biens, un marché commun, et avec le temps la paix et la sécurité."
+    },
+    {
+     "t": "p",
+     "texte": "La Mauritanie l’a quittée en 2000. Le Mali, le Burkina Faso et le Niger ont annoncé leur retrait le 28 janvier 2024. Ce retrait est effectif depuis le 29 janvier 2025. La CEDEAO compte depuis douze États."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Les douze États de la CEDEAO",
+      "Langue officielle principale"
+     ],
+     "lignes": [
+      [
+       "Bénin, Côte d’Ivoire, Guinée, Sénégal, Togo",
+       "Français"
+      ],
+      [
+       "Gambie, Ghana, Liberia, Nigeria, Sierra Leone",
+       "Anglais"
+      ],
+      [
+       "Cap-Vert, Guinée-Bissau",
+       "Portugais"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "En janvier 2025, la CEDEAO a annoncé garder pour un temps des mesures de transition, comme la circulation sans visa avec les trois pays. En 2026, les deux côtés discutaient encore d’un cadre de relations."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que la libre circulation change"
+    },
+    {
+     "t": "p",
+     "texte": "Dans la CEDEAO, un citoyen d’un État membre peut entrer dans un autre sans visa, avec une pièce d’identité ou un passeport valide. Des règles prévoient aussi le droit de s’installer pour travailler. Un marché commun suppose que les produits de la région circulent avec peu de droits de douane, et que les membres appliquent les mêmes taxes aux produits venus d’ailleurs. Cette règle partagée s’appelle le tarif extérieur commun."
+    },
+    {
+     "t": "definition",
+     "texte": "Les droits de douane sont des taxes payées sur une marchandise quand elle passe une frontière."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un produit venu d’un autre continent vaut 200 000 F à son arrivée au port. Le droit de douane est de 20 %. Combien coûte-t-il après la taxe ? Qui est avantagé ?",
+     "corrige": [
+      "Taxe : $200\\,000 \\times 0{,}20 = 40\\,000$ F.",
+      "Prix après taxe : $240\\,000$ F.",
+      "Un produit semblable fabriqué dans la région, qui ne paie pas cette taxe, devient plus facile à vendre."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Sur le terrain, les règles ne sont pas toujours appliquées. Des contrôles nombreux, des paiements irréguliers ou des fermetures de frontières ralentissent les marchandises. Une grande partie des échanges passe aussi par le commerce informel, qui n’est pas enregistré par les services de l’État."
+    },
+    {
+     "t": "titre",
+     "texte": "L’UEMOA"
+    },
+    {
+     "t": "p",
+     "texte": "L’Union économique et monétaire ouest africaine, l’UEMOA, est créée par un traité signé à Dakar en janvier 1994. Sa Commission siège à Ouagadougou. Ses huit membres sont le Bénin, le Burkina Faso, la Côte d’Ivoire, la Guinée-Bissau, le Mali, le Niger, le Sénégal et le Togo."
+    },
+    {
+     "t": "p",
+     "texte": "Ils partagent le franc CFA, émis par la BCEAO, la Banque centrale des États de l’Afrique de l’Ouest, dont le siège est à Dakar. La parité est fixe : 1 euro vaut 655,957 F."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le Mali a quitté la CEDEAO en 2025, mais en 2026 il restait membre de l’UEMOA et utilisait le franc CFA."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un commerçant de Bamako achète à un fournisseur européen une machine de 500 euros. Quelle somme en francs CFA cela représente-t-il, sans les frais ?",
+     "corrige": [
+      "$500 \\times 655{,}957 = 327\\,978{,}5$ F.",
+      "Cela fait environ 327 979 F. La banque peut ajouter des frais."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’Alliance des États du Sahel"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali, le Burkina Faso et le Niger signent à Bamako, le 16 septembre 2023, la charte du Liptako-Gourma, qui crée l’Alliance des États du Sahel, l’AES. Le Liptako-Gourma est la région où se rencontrent les frontières des trois pays. Le 6 juillet 2024, à Niamey, l’alliance devient la Confédération des États du Sahel."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Étape"
+     ],
+     "lignes": [
+      [
+       "16 septembre 2023",
+       "Charte du Liptako-Gourma"
+      ],
+      [
+       "6 juillet 2024",
+       "Confédération, à Niamey"
+      ],
+      [
+       "29 janvier 2025",
+       "Sortie effective de la CEDEAO"
+      ],
+      [
+       "Décembre 2025",
+       "Sommet de Bamako, banque et force unifiée"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une confédération est une union d’États qui restent souverains, c’est à dire maîtres de leurs décisions, mais qui agissent ensemble dans des domaines choisis. L’AES met en avant la défense, la diplomatie et le développement. Elle a lancé un passeport commun, une force unifiée et une banque confédérale d’investissement et de développement. La présidence tourne entre les trois chefs d’État."
+    },
+    {
+     "t": "attention",
+     "texte": "AES, CEDEAO et UEMOA n’ont pas la même liste de membres. L’AES n’est pas une monnaie : en 2026, ses trois membres utilisent encore le franc CFA."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pour chacun de ces pays, dis s’il est membre de la CEDEAO et de l’UEMOA fin 2026 : Ghana, Mali, Sénégal.",
+     "corrige": [
+      "Ghana : CEDEAO oui, UEMOA non.",
+      "Mali : CEDEAO non, UEMOA oui.",
+      "Sénégal : CEDEAO oui, UEMOA oui."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la différence entre la CEDEAO et l’UEMOA.",
+     "corrige": [
+      "La CEDEAO est plus large : douze États aux langues et aux monnaies différentes. Elle vise la libre circulation, le marché commun et la sécurité.",
+      "L’UEMOA est plus étroite : huit États qui partagent le franc CFA et une banque centrale. Elle pousse plus loin les règles économiques et monétaires communes."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Seize États d’Afrique de l’Ouest ; plus de 400 millions d’habitants dont plus de 200 au Nigeria",
+    "CEDEAO 1975, retraits effectifs le 29 janvier 2025, douze membres",
+    "Mesures de transition annoncées en janvier 2025 et discussions CEDEAO AES en 2026",
+    "UEMOA : traité de janvier 1994, huit membres, Commission à Ouagadougou ; 1 euro = 655,957 F",
+    "AES : charte du 16 septembre 2023, confédération du 6 juillet 2024, sommet de Bamako en décembre 2025 (banque, force, passeport)",
+    "Sommet de Ouagadougou de décembre 2026 retiré faute de compte rendu lu : à ajouter si confirmé",
+    "OMVS 1972 (Guinée ensuite), ABN 1980 avec neuf pays, CILSS 1973, sièges Dakar, Niamey, Ouagadougou"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-afrique-ouest-3",
+   "groupe": "L’Afrique de l’Ouest et ses organisations régionales",
+   "titre": "Leçon 3 : fleuves, sécheresse et intégration",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un fleuve ne connaît pas les frontières. Si un pays retient trop d’eau en amont, c’est à dire du côté de la source, ses voisins en aval, du côté de l’embouchure, en reçoivent moins. Des organisations spécialisées règlent ces questions."
+    },
+    {
+     "t": "titre",
+     "texte": "Des organisations spécialisées"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Organisation",
+      "Domaine",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "OMVS",
+       "Fleuve Sénégal",
+       "Créée en 1972"
+      ],
+      [
+       "ABN",
+       "Bassin du Niger",
+       "Créée en 1980"
+      ],
+      [
+       "CILSS",
+       "Sécheresse au Sahel",
+       "Créé en 1973"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’OMVS, Organisation pour la mise en valeur du fleuve Sénégal, réunit la Guinée, le Mali, la Mauritanie et le Sénégal. Le barrage de Manantali, au Mali, en est un ouvrage important : il produit de l’électricité et régule le fleuve."
+    },
+    {
+     "t": "p",
+     "texte": "L’ABN, Autorité du bassin du Niger, réunit neuf pays du bassin, c’est à dire de tous les territoires dont les eaux rejoignent le Niger. Son siège est à Niamey."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un barrage en amont retient de l’eau pour produire de l’électricité. Des riziculteurs situés en aval ont besoin d’eau à un autre moment de l’année. Comment une organisation de bassin peut-elle aider ?",
+     "corrige": [
+      "Elle réunit les représentants des pays et des usagers concernés.",
+      "Elle mesure les débits, c’est à dire la quantité d’eau qui passe chaque seconde.",
+      "Elle fixe un calendrier de lâchers d’eau, pour concilier l’électricité et les cultures."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le CILSS, Comité permanent inter-États de lutte contre la sécheresse dans le Sahel, est né après les grandes sécheresses du début des années 1970. Son siège est à Ouagadougou. Il travaille sur la sécurité alimentaire, c’est à dire l’accès de tous à une nourriture suffisante."
+    },
+    {
+     "t": "p",
+     "texte": "Au niveau du continent, l’Union africaine, créée en 2002, succède à l’Organisation de l’unité africaine de 1963. Elle soutient la Zone de libre-échange continentale africaine, qui veut réduire les obstacles au commerce entre pays africains."
+    },
+    {
+     "t": "titre",
+     "texte": "La sécurité, une question partagée"
+    },
+    {
+     "t": "p",
+     "texte": "Depuis le début des années 2010, des groupes armés mènent des attaques au Sahel, et certaines touchent aussi les pays côtiers. Des populations ont dû quitter leurs villages. Comme ces groupes passent les frontières, aucun État ne peut ignorer ce qui se passe chez ses voisins. C’est pourquoi la CEDEAO et l’AES ont chacune annoncé des projets de force commune, et pourquoi le dialogue entre elles reste un enjeu."
+    },
+    {
+     "t": "titre",
+     "texte": "Avantages et limites de l’intégration"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Avantages attendus",
+      "Obstacles"
+     ],
+     "lignes": [
+      [
+       "Marché plus grand",
+       "Contrôles et taxes sur les routes"
+      ],
+      [
+       "Circulation des personnes",
+       "Crises politiques"
+      ],
+      [
+       "Projets communs d’eau et d’énergie",
+       "Routes et rails insuffisants"
+      ],
+      [
+       "Voix plus forte",
+       "Économies qui vendent les mêmes produits bruts"
+      ],
+      [
+       "Sécurité partagée",
+       "Insécurité aux frontières"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter une organisation régionale",
+     "etapes": [
+      "Donne son nom complet et son sigle.",
+      "Date et lieu de création, puis siège.",
+      "Membres, avec les changements et leur date.",
+      "Objectifs.",
+      "Une réalisation et une difficulté."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Présente l’OMVS en suivant la méthode.",
+     "corrige": [
+      "Nom : Organisation pour la mise en valeur du fleuve Sénégal, créée en 1972 pour aménager ce fleuve. Siège : Dakar.",
+      "Membres : Mali, Mauritanie, Sénégal, rejoints plus tard par la Guinée.",
+      "Objectifs : partager l’eau, irriguer, produire de l’électricité, faciliter la navigation.",
+      "Réalisation : le barrage de Manantali. Difficulté : concilier les besoins de l’agriculture, de l’électricité et de la nature."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris pas qu’une organisation a réussi ou échoué en tout. Donne toujours un acquis précis et une limite précise."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi la gestion d’un fleuve partagé demande-t-elle un accord entre États ?",
+     "corrige": [
+      "L’eau prise ou retenue dans un pays modifie la quantité disponible chez les voisins.",
+      "Un accord permet de partager l’eau, de financer ensemble les barrages et d’éviter les conflits."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne deux avantages de l’intégration pour un pays enclavé comme le Mali, puis une limite.",
+     "corrige": [
+      "Il accède plus facilement aux ports voisins. Ses producteurs disposent d’un marché plus grand, par exemple pour le bétail.",
+      "Limite : si les frontières ferment ou si les routes sont peu sûres, ces avantages disparaissent en partie."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Seize États d’Afrique de l’Ouest ; plus de 400 millions d’habitants dont plus de 200 au Nigeria",
+    "CEDEAO 1975, retraits effectifs le 29 janvier 2025, douze membres",
+    "Mesures de transition annoncées en janvier 2025 et discussions CEDEAO AES en 2026",
+    "UEMOA : traité de janvier 1994, huit membres, Commission à Ouagadougou ; 1 euro = 655,957 F",
+    "AES : charte du 16 septembre 2023, confédération du 6 juillet 2024, sommet de Bamako en décembre 2025 (banque, force, passeport)",
+    "Sommet de Ouagadougou de décembre 2026 retiré faute de compte rendu lu : à ajouter si confirmé",
+    "OMVS 1972 (Guinée ensuite), ABN 1980 avec neuf pays, CILSS 1973, sièges Dakar, Niamey, Ouagadougou"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-afrique-ouest-4",
+   "groupe": "L’Afrique de l’Ouest et ses organisations régionales",
+   "titre": "Exercices corrigés : l’Afrique de l’Ouest",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Travaille d’abord seul, avec un brouillon."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que signifient CEDEAO, UEMOA et AES ?",
+     "corrige": [
+      "CEDEAO : Communauté économique des États de l’Afrique de l’Ouest. UEMOA : Union économique et monétaire ouest africaine. AES : Alliance des États du Sahel."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range ces événements dans l’ordre : sortie effective des trois pays de la CEDEAO, création de la CEDEAO, charte du Liptako-Gourma, création de l’OMVS.",
+     "corrige": [
+      "OMVS en 1972, CEDEAO en 1975, charte du Liptako-Gourma en 2023, sortie effective en 2025."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Combien d’États comptait la CEDEAO juste avant le 29 janvier 2025, et combien juste après ?",
+     "corrige": [
+      "Quinze avant. Après le départ de trois États, $15 - 3 = 12$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un camion met 3 jours de route et 1 jour d’attente aux contrôles entre un port et Bamako. Quelle part du temps total l’attente représente-t-elle ? Que gagne-t-on si l’attente est divisée par deux ?",
+     "corrige": [
+      "Temps total : 4 jours. Part de l’attente : $1 \\div 4 = 25$ %.",
+      "Avec une demi journée d’attente, le voyage dure 3 jours et demi : on gagne 12 heures."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dit-on que les économies d’Afrique de l’Ouest sont à la fois complémentaires et concurrentes ?",
+     "corrige": [
+      "Complémentaires : le bétail du Sahel nourrit les villes du littoral, qui fournissent des ports et des produits manufacturés.",
+      "Concurrentes : plusieurs pays exportent les mêmes produits bruts, comme le coton, et les vendent peu entre eux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étude de document. Données fictives. Une commerçante écrit : « Je vends des oignons dans trois pays. Avec la même monnaie, je calcule vite mes prix. Mais les barrages sur la route me coûtent cher. »\n1. Quel avantage cite-t-elle ?\n2. Quel obstacle ?\n3. Quelle limite a ce témoignage ?",
+     "corrige": [
+      "1. La monnaie commune évite le change et simplifie les calculs.",
+      "2. Les contrôles et les paiements sur la route.",
+      "3. C’est l’avis d’une seule personne : il faudrait des chiffres sur les coûts et d’autres témoignages."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Temps et frais d’un camion entre un port et une ville de l’intérieur :\nRoute : 3 jours et 450 000 F.\nContrôles : 1 jour et 90 000 F.\nDouane à la frontière : 1 jour et 60 000 F.\n1. Calcule la durée et le coût total.\n2. Calcule la part des contrôles et de la douane dans la durée et dans le coût.\n3. Propose une action que des États pourraient mener ensemble.",
+     "corrige": [
+      "1. Durée : $3 + 1 + 1 = 5$ jours. Coût : $450\\,000 + 90\\,000 + 60\\,000 = 600\\,000$ F.",
+      "2. Durée : $2 \\div 5 = 40$ %. Coût : $150\\,000 \\div 600\\,000 = 25$ %.",
+      "3. Regrouper les contrôles en un seul poste et reconnaître les mêmes documents des deux côtés. Cela réduirait l’attente et les frais sans construire de nouvelle route."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan d’une composition : « L’Afrique de l’Ouest, un espace en recomposition ».",
+     "corrige": [
+      "Introduction : une recomposition est une nouvelle organisation. Problème : comment les regroupements régionaux évoluent-ils et avec quels effets ?",
+      "Partie 1 : des raisons de s’unir, avec des pays complémentaires, des fleuves partagés et des enclavés.",
+      "Partie 2 : plusieurs organisations, CEDEAO, UEMOA, organisations de bassin, puis la création de l’AES et le retrait de trois États.",
+      "Partie 3 : des enjeux pour les populations, circulation, commerce, sécurité, monnaie.",
+      "Conclusion : les cadres politiques changent, mais la géographie continue de lier les voisins."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction de cette composition.",
+     "corrige": [
+      "De Dakar à Niamey, des marchandises, des troupeaux et des personnes franchissent chaque jour des frontières. Pour organiser ces liens, les États d’Afrique de l’Ouest ont créé des organisations, dont la CEDEAO en 1975. Depuis 2023, l’Alliance des États du Sahel a changé ce paysage. Comment cet espace se réorganise-t-il, et avec quels enjeux ? Nous verrons d’abord ce qui rapproche ces pays, puis les organisations, enfin les effets pour les populations."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Construis la légende d’un croquis : « Les regroupements en Afrique de l’Ouest fin 2026 ».",
+     "corrige": [
+      "Titre : « L’Afrique de l’Ouest : deux cadres politiques et une monnaie partagée ».",
+      "Partie 1, les appartenances : une couleur pour les douze États de la CEDEAO, une autre pour les trois États de l’AES, un gris pour la Mauritanie.",
+      "Partie 2, la monnaie : des hachures sur les huit États de l’UEMOA, qui se superposent aux couleurs.",
+      "Partie 3, les lieux et liens : points pour Abuja, Dakar, Niamey ; flèches du Sahel vers les ports."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique en un paragraphe pourquoi le départ de trois États de la CEDEAO ne supprime pas tous les liens entre eux et leurs voisins.",
+     "corrige": [
+      "Les trois États ont quitté une organisation, pas la région. Leurs échanges avec les ports du littoral continuent, et des familles, des commerçants et des bergers passent toujours les frontières.",
+      "En 2026, le Mali, le Burkina Faso et le Niger étaient toujours dans l’UEMOA, avec le franc CFA partagé avec cinq autres États. Des organisations comme le CILSS ou les autorités de bassin réunissent aussi des voisins.",
+      "Des mesures de transition et des discussions entre la CEDEAO et l’AES complètent ces liens. L’ampleur de la coopération future reste ouverte."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Repères à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "1972",
+       "Création de l’OMVS"
+      ],
+      [
+       "1973",
+       "Création du CILSS"
+      ],
+      [
+       "1975",
+       "Création de la CEDEAO"
+      ],
+      [
+       "1994",
+       "Traité de l’UEMOA"
+      ],
+      [
+       "2023",
+       "Charte de l’AES"
+      ],
+      [
+       "2025",
+       "Trois retraits de la CEDEAO"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un paragraphe modèle"
+    },
+    {
+     "t": "p",
+     "texte": "Voici comment rédiger un paragraphe de composition : une idée, des preuves, une conclusion partielle. « L’intégration répond d’abord à la situation des pays enclavés. Le Mali, le Burkina Faso et le Niger n’ont aucun littoral. Leurs importations et une partie de leurs exportations passent par des ports voisins comme Dakar, Abidjan ou Lomé. Toute fermeture de frontière renchérit donc les produits et retarde les camions. Même après un changement d’alliance, ces pays ont besoin d’accords avec leurs voisins côtiers. »"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais situer les pays d’Afrique de l’Ouest et dire lesquels sont enclavés.",
+      "Je connais la création, le siège et les objectifs de la CEDEAO et de l’UEMOA.",
+      "Je sais dire qui a quitté la CEDEAO et depuis quand.",
+      "Je sais présenter l’AES et ses grandes dates.",
+      "Je sais citer une organisation de bassin et son rôle.",
+      "Je sais donner des avantages et des limites de l’intégration."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Seize États d’Afrique de l’Ouest ; plus de 400 millions d’habitants dont plus de 200 au Nigeria",
+    "CEDEAO 1975, retraits effectifs le 29 janvier 2025, douze membres",
+    "Mesures de transition annoncées en janvier 2025 et discussions CEDEAO AES en 2026",
+    "UEMOA : traité de janvier 1994, huit membres, Commission à Ouagadougou ; 1 euro = 655,957 F",
+    "AES : charte du 16 septembre 2023, confédération du 6 juillet 2024, sommet de Bamako en décembre 2025 (banque, force, passeport)",
+    "Sommet de Ouagadougou de décembre 2026 retiré faute de compte rendu lu : à ajouter si confirmé",
+    "OMVS 1972 (Guinée ensuite), ABN 1980 avec neuf pays, CILSS 1973, sièges Dakar, Niamey, Ouagadougou"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-economie-1",
+   "groupe": "Le Mali : agriculture, élevage, mines et échanges",
+   "titre": "Leçon 1 : les cultures",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À l’approche de l’hivernage, une famille de la région de Sikasso prépare ses champs : du maïs pour manger, du coton pour vendre. Près de Mopti, une autre attend la crue pour son riz. Au nord, un berger cherche des pâturages. L’agriculture et l’élevage occupent la plus grande partie des familles rurales du Mali."
+    },
+    {
+     "t": "titre",
+     "texte": "La place du secteur primaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Le secteur primaire regroupe les activités qui tirent leurs produits de la nature : agriculture, élevage, pêche, forêt. On y ajoute parfois les mines, que d’autres classements placent dans l’industrie."
+    },
+    {
+     "t": "p",
+     "texte": "Le secteur primaire emploie une grande partie des actifs et pèse lourd dans le PIB. Le PIB, produit intérieur brut, est la valeur totale des richesses produites dans un pays en un an."
+    },
+    {
+     "t": "titre",
+     "texte": "Les cultures"
+    },
+    {
+     "t": "definition",
+     "texte": "Une culture vivrière sert d’abord à nourrir la famille et le marché local. Une culture de rente est surtout destinée à la vente, souvent à l’étranger."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Produit",
+      "Type",
+      "Zone principale"
+     ],
+     "lignes": [
+      [
+       "Mil et sorgho",
+       "Vivrier",
+       "Sahel et centre"
+      ],
+      [
+       "Maïs",
+       "Vivrier",
+       "Sud"
+      ],
+      [
+       "Riz",
+       "Vivrier",
+       "Delta, Office du Niger"
+      ],
+      [
+       "Coton",
+       "Rente",
+       "Sud"
+      ],
+      [
+       "Arachide, sésame",
+       "Vente",
+       "Ouest, centre et sud"
+      ],
+      [
+       "Mangue, légumes",
+       "Vente et consommation",
+       "Sud, près des villes"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois manières d’apporter l’eau aux cultures"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Système",
+      "Eau utilisée",
+      "Risque"
+     ],
+     "lignes": [
+      [
+       "Pluvial",
+       "La pluie seule",
+       "Sécheresse"
+      ],
+      [
+       "De crue ou décrue",
+       "La montée du fleuve",
+       "Crue faible"
+      ],
+      [
+       "Irrigué",
+       "Canaux ou pompes",
+       "Coût et entretien"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’Office du Niger, créé en 1932 pendant la période coloniale, est la grande zone irriguée du Mali, autour de Niono. Le barrage de Markala y amène l’eau du Niger. On y produit surtout du riz, mais aussi des légumes et de la canne à sucre."
+    },
+    {
+     "t": "titre",
+     "texte": "Le coton"
+    },
+    {
+     "t": "p",
+     "texte": "La filière cotonnière est encadrée par la CMDT, la Compagnie malienne pour le développement des textiles. Elle fournit des intrants, c’est à dire les engrais, semences et produits nécessaires, achète le coton graine aux producteurs et l’égrène, c’est à dire sépare la fibre des graines. Une grande partie de la fibre est exportée sans être filée au Mali."
+    },
+    {
+     "t": "p",
+     "texte": "La récolte change beaucoup d’une année à l’autre, à cause des pluies, des parasites, des prix et du coût des engrais. Pour la campagne 2025/2026, la production de coton graine est estimée à 433 700 tonnes, selon des données publiées en mars 2026. Ce chiffre est une estimation faite avant le bilan final. Cherche le résultat définitif avant de le présenter comme une récolte."
+    },
+    {
+     "t": "definition",
+     "texte": "Une campagne agricole est la période qui va de la préparation des champs à la vente de la récolte ; elle s’écrit souvent sur deux années."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un objectif de production est de 600 000 tonnes de coton graine, après une récolte de 400 000 tonnes. Calcule la hausse nécessaire.",
+     "corrige": [
+      "Écart : $600\\,000 - 400\\,000 = 200\\,000$ tonnes.",
+      "Taux : $200\\,000 \\div 400\\,000 = 50$ %.",
+      "Il faudrait une hausse de moitié en une seule campagne. Un objectif n’est pas un résultat."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le calendrier des champs"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Période",
+      "Travaux principaux"
+     ],
+     "lignes": [
+      [
+       "Avril à juin",
+       "Préparer les champs, chercher les intrants"
+      ],
+      [
+       "Juin à août",
+       "Semer, désherber"
+      ],
+      [
+       "Septembre à décembre",
+       "Récolter"
+      ],
+      [
+       "Janvier à mai",
+       "Vendre, maraîchage, réparer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce calendrier est approximatif : il change selon la région, la culture et la date des pluies. Le maraîchage est la culture des légumes, souvent près d’un puits ou d’un cours d’eau pendant la saison sèche. La période qui précède la nouvelle récolte, quand les greniers se vident et que les prix montent, s’appelle la soudure."
+    },
+    {
+     "t": "titre",
+     "texte": "La sécurité alimentaire"
+    },
+    {
+     "t": "definition",
+     "texte": "La sécurité alimentaire existe quand chacun peut, à tout moment, avoir assez d’une nourriture saine."
+    },
+    {
+     "t": "p",
+     "texte": "Elle dépend de quatre choses : la quantité disponible, la capacité de l’acheter ou de la produire, la qualité de la nourriture et la stabilité dans le temps. Une région peut produire beaucoup et connaître pourtant des manques si les routes sont coupées ou si les prix sont trop élevés."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Le sac de céréales coûte 20 000 F après la récolte et 29 000 F pendant la soudure. Calcule la hausse.",
+     "corrige": [
+      "Écart : $29\\,000 - 20\\,000 = 9\\,000$ F.",
+      "Taux : $9\\,000 \\div 20\\,000 = 45$ %.",
+      "Une famille qui a vendu tôt puis doit racheter perd de l’argent. Le stockage collectif peut l’éviter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les difficultés"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Des pluies irrégulières et des sécheresses.",
+      "Des sols qui s’appauvrissent et des ravageurs, comme les criquets ou les oiseaux.",
+      "Des engrais et des machines chers.",
+      "Des pistes difficiles et des pertes après la récolte.",
+      "L’insécurité, qui empêche parfois de cultiver certains champs."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les réponses passent par l’irrigation, de meilleures semences, la fumure organique, c’est à dire l’apport de fumier et de compost, le stockage et l’appui aux producteurs."
+    },
+    {
+     "t": "attention",
+     "texte": "Une bonne récolte nationale ne veut pas dire que toutes les familles mangent à leur faim : il faut aussi que la nourriture soit accessible et abordable."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui travaille et avec quoi ?"
+    },
+    {
+     "t": "p",
+     "texte": "La plupart des exploitations sont familiales : les membres de la famille fournissent le travail. La daba, houe à manche court, reste utilisée, à côté de la charrue tirée par des bœufs et, plus rarement, du tracteur. Les femmes jouent un grand rôle dans les champs, les jardins, la transformation du karité et le petit commerce, mais elles ont souvent moins accès à la terre et au crédit. Des coopératives, groupes de producteurs qui mettent des moyens en commun, aident à acheter les intrants et à vendre ensemble."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue culture vivrière et culture de rente, avec un exemple malien pour chacune.",
+     "corrige": [
+      "La culture vivrière nourrit d’abord la population : le mil. La culture de rente est destinée à la vente : le coton."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un champ irrigué de 3 hectares donne 15 tonnes de riz paddy, c’est à dire non décortiqué. Calcule le rendement et le riz blanc obtenu si l’on garde 65 % du poids.",
+     "corrige": [
+      "Rendement : $15 \\div 3 = 5$ tonnes par hectare.",
+      "Riz blanc : $15 \\times 0{,}65 = 9{,}75$ tonnes."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cheptel : plus de dix millions de bovins et plusieurs dizaines de millions d’ovins et caprins",
+    "Office du Niger créé en 1932 ; Markala 1947",
+    "Coton graine 2025/2026 : 433 700 t, estimation publiée en mars 2026, à remplacer par le résultat final",
+    "Code minier de 2023 : part accrue de l’État et des investisseurs maliens",
+    "Goulamina entrée en production à la fin de 2024, région de Bougouni",
+    "Crise du carburant à partir de septembre 2025",
+    "Liste des mines d’or industrielles (leur exploitation peut changer)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-economie-2",
+   "groupe": "Le Mali : agriculture, élevage, mines et échanges",
+   "titre": "Leçon 2 : l’élevage et la pêche",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le jour du marché, des camions chargés de bœufs partent vers les pays voisins. Sur le fleuve, des pirogues rentrent avec du poisson qui sera fumé ou séché. Ces activités nourrissent le pays et rapportent de l’argent."
+    },
+    {
+     "t": "titre",
+     "texte": "L’élevage"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali est un des grands pays d’élevage d’Afrique de l’Ouest. Il compte plus de dix millions de bovins et plusieurs dizaines de millions d’ovins et de caprins, c’est à dire de moutons et de chèvres, avec des chameaux au nord, des ânes et des volailles."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Système",
+      "Fonctionnement"
+     ],
+     "lignes": [
+      [
+       "Nomade",
+       "La famille se déplace avec le troupeau"
+      ],
+      [
+       "Transhumant",
+       "Le troupeau se déplace selon la saison"
+      ],
+      [
+       "Sédentaire",
+       "Les animaux restent près du village"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le bétail est une nourriture, une force de travail, avec les bœufs de labour, et une épargne que l’on vend en cas de besoin. On exporte beaucoup d’animaux vivants vers les pays côtiers. Transformer sur place la viande, le lait et les peaux garderait plus de valeur au Mali."
+    },
+    {
+     "t": "titre",
+     "texte": "Les contraintes de l’élevage"
+    },
+    {
+     "t": "p",
+     "texte": "Le manque d’eau et d’herbe en saison sèche, les maladies, le vol de bétail et l’insécurité sont des difficultés majeures. Les passages des troupeaux près des champs peuvent provoquer des conflits entre éleveurs et agriculteurs. Des couloirs de passage balisés, des points d’eau et des campagnes de vaccination du cheptel, c’est à dire de l’ensemble des animaux élevés, aident à les réduire."
+    },
+    {
+     "t": "titre",
+     "texte": "La pêche"
+    },
+    {
+     "t": "p",
+     "texte": "La pêche se pratique surtout dans le delta intérieur du Niger et dans les lacs de barrage comme Sélingué et Manantali. La pisciculture, c’est à dire l’élevage de poissons, se développe. La production dépend de la force de la crue ; la surpêche, avec des filets à mailles trop fines, menace les jeunes poissons."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un éleveur possède 40 moutons. Dans l’année, 18 naissent, 6 meurent et 10 sont vendus. Combien en a-t-il à la fin, et de combien le troupeau a-t-il varié ?",
+     "corrige": [
+      "Effectif final : $40 + 18 - 6 - 10 = 42$ moutons.",
+      "Variation : $2 \\div 40 = 5$ %."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Le nomadisme et la transhumance ne sont pas synonymes : dans la transhumance, les déplacements sont saisonniers, avec un point de retour, et une partie de la famille reste souvent au village."
+    },
+    {
+     "t": "titre",
+     "texte": "Associer l’élevage et l’agriculture"
+    },
+    {
+     "t": "p",
+     "texte": "Les deux activités peuvent s’aider. Après la récolte, les animaux mangent les tiges restées dans les champs et laissent leur fumier, qui enrichit le sol. Les bœufs tirent la charrue. En retour, l’agriculture fournit de la paille et des sous produits, comme le tourteau, résidu des graines de coton pressées pour l’huile, qui nourrit le bétail."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique pourquoi un accord sur les dates de passage des troupeaux profite aux deux groupes.",
+     "corrige": [
+      "Si les troupeaux arrivent avant la fin des récoltes, ils peuvent détruire les cultures.",
+      "S’ils arrivent après, ils mangent les tiges et fument la terre.",
+      "Une date annoncée à tous évite les dégâts et les disputes, et chaque groupe y gagne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois rôles du bétail pour une famille rurale.",
+     "corrige": [
+      "Il fournit du lait et de la viande, sert au travail des champs et constitue une épargne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi exporter de la viande préparée plutôt que des animaux vivants pourrait-il être utile ?",
+     "corrige": [
+      "L’abattage, la découpe et le travail des peaux créeraient des emplois et de la valeur au Mali.",
+      "Cela demande des abattoirs, du froid, de l’électricité régulière et le respect de règles d’hygiène."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cheptel : plus de dix millions de bovins et plusieurs dizaines de millions d’ovins et caprins",
+    "Office du Niger créé en 1932 ; Markala 1947",
+    "Coton graine 2025/2026 : 433 700 t, estimation publiée en mars 2026, à remplacer par le résultat final",
+    "Code minier de 2023 : part accrue de l’État et des investisseurs maliens",
+    "Goulamina entrée en production à la fin de 2024, région de Bougouni",
+    "Crise du carburant à partir de septembre 2025",
+    "Liste des mines d’or industrielles (leur exploitation peut changer)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-economie-3",
+   "groupe": "Le Mali : agriculture, élevage, mines et échanges",
+   "titre": "Leçon 3 : mines, industrie et échanges",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un camion citerne arrive de la côte, un camion de coton repart. Dans le sud et l’ouest, de grandes mines extraient de l’or. Ces flux montrent comment l’économie malienne est liée au monde."
+    },
+    {
+     "t": "titre",
+     "texte": "L’or"
+    },
+    {
+     "t": "p",
+     "texte": "L’or est le premier produit d’exportation du Mali, qui compte parmi les grands producteurs d’Afrique. Les grandes mines industrielles, comme Loulo et Gounkoto, Fekola, Sadiola ou Syama, se trouvent surtout à l’ouest et au sud."
+    },
+    {
+     "t": "definition",
+     "texte": "Une mine industrielle est exploitée par une entreprise avec de grandes machines. L’orpaillage est l’extraction artisanale de l’or, avec des moyens simples ou de petites machines."
+    },
+    {
+     "t": "p",
+     "texte": "La valeur des exportations d’or change d’une année à l’autre, parce qu’elle dépend à la fois des quantités vendues et du prix mondial de l’or."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La première année, un pays vend 60 tonnes d’or à 30 milliards de F la tonne. L’année suivante, il en vend 50 tonnes à 45 milliards de F la tonne. Compare la quantité et la valeur.",
+     "corrige": [
+      "Première valeur : $60 \\times 30 = 1\\,800$ milliards de F.",
+      "Seconde valeur : $50 \\times 45 = 2\\,250$ milliards de F.",
+      "Quantité : $10 \\div 60 \\approx 16{,}7$ % de baisse.",
+      "Valeur : $450 \\div 1\\,800 = 25$ % de hausse.",
+      "La valeur monte alors que la quantité baisse, grâce au prix."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un code minier adopté en 2023 a augmenté la part que l’État et les investisseurs maliens peuvent détenir dans les mines. L’or apporte des recettes et des emplois. L’orpaillage fait vivre beaucoup de personnes, mais il peut abîmer les terres et les cours d’eau, exposer à des éboulements et à des produits dangereux comme le mercure, et attirer des enfants hors de l’école."
+    },
+    {
+     "t": "titre",
+     "texte": "Les autres ressources minières et l’industrie"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali a aussi commencé à produire du lithium, un métal utilisé dans les batteries : la mine de Goulamina, dans la région de Bougouni, est entrée en production à la fin de 2024. Il dispose de calcaire, de sel à Taoudéni, et de gisements encore peu exploités. L’industrie reste limitée : égrenage du coton, huileries, sucreries, cimenteries, boissons."
+    },
+    {
+     "t": "titre",
+     "texte": "L’énergie, condition du développement"
+    },
+    {
+     "t": "p",
+     "texte": "Une usine, un atelier ou une pompe ont besoin d’énergie. Le Mali produit de l’électricité avec des barrages, des centrales qui brûlent du carburant importé et, de plus en plus, des panneaux solaires. Les coupures gênent les entreprises, les centres de santé et les familles. Dans les villages, le bois et le charbon de bois restent les principaux combustibles pour la cuisine, ce qui pèse sur les arbres."
+    },
+    {
+     "t": "titre",
+     "texte": "Les échanges et les transports"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Le Mali exporte surtout",
+      "Le Mali importe surtout"
+     ],
+     "lignes": [
+      [
+       "Or",
+       "Carburants"
+      ],
+      [
+       "Coton",
+       "Machines et véhicules"
+      ],
+      [
+       "Bétail",
+       "Produits alimentaires"
+      ],
+      [
+       "Fruits, sésame",
+       "Médicaments, biens manufacturés"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pays enclavé, le Mali dépend des ports voisins, notamment Dakar et Abidjan, mais aussi Conakry, Lomé, Tema ou Nouakchott, reliés par la route. Le chemin de fer de Dakar au Niger, construit à l’époque coloniale, a vu son trafic fortement décliner. Quand les routes sont coupées, le carburant et les marchandises manquent vite : ce fut le cas lors de la crise du carburant, à partir de septembre 2025."
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter un produit de l’économie malienne",
+     "etapes": [
+      "Nomme le produit et son secteur.",
+      "Localise la production.",
+      "Indique les acteurs : familles, entreprises, État.",
+      "Donne un chiffre avec son année et sa source, si tu le connais.",
+      "Présente un apport et une difficulté."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode au coton.",
+     "corrige": [
+      "Le coton est un produit agricole de rente, cultivé dans le sud, autour de Sikasso, Koutiala ou Bougouni.",
+      "Des familles le cultivent ; la CMDT encadre et achète. Production de coton graine estimée à 433 700 tonnes en 2025/2026 (chiffre publié en mars 2026).",
+      "Il apporte des revenus et des devises, c’est à dire des monnaies étrangères. Il dépend des pluies, des engrais et du prix mondial."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Transformer pour gagner plus"
+    },
+    {
+     "t": "p",
+     "texte": "Vendre un produit brut rapporte moins que vendre un produit transformé. Filer le coton, presser les graines, sécher les mangues ou préparer le beurre de karité ajoute de la valeur et crée des emplois. Il faut pour cela de l’électricité, des machines, des ouvriers formés, du crédit et des acheteurs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une coopérative vend des mangues fraîches pour 600 000 F. En les séchant, elle obtient des sachets vendus 1 100 000 F, avec 300 000 F de coûts. La transformation est elle avantageuse ?",
+     "corrige": [
+      "Résultat après coûts : $1\\,100\\,000 - 300\\,000 = 800\\,000$ F.",
+      "Comparaison : $800\\,000 - 600\\,000 = 200\\,000$ F de plus.",
+      "Oui dans ce cas, à condition de trouver des acheteurs pour tous les sachets."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux mines d’or industrielles et un problème de l’orpaillage.",
+     "corrige": [
+      "Fekola et Sadiola, par exemple. L’orpaillage peut polluer les cours d’eau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi dépendre fortement de l’or est-il risqué ?",
+     "corrige": [
+      "Le prix mondial peut baisser et les recettes de l’État diminuer.",
+      "Les gisements s’épuisent. Il faut donc développer aussi d’autres activités."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cheptel : plus de dix millions de bovins et plusieurs dizaines de millions d’ovins et caprins",
+    "Office du Niger créé en 1932 ; Markala 1947",
+    "Coton graine 2025/2026 : 433 700 t, estimation publiée en mars 2026, à remplacer par le résultat final",
+    "Code minier de 2023 : part accrue de l’État et des investisseurs maliens",
+    "Goulamina entrée en production à la fin de 2024, région de Bougouni",
+    "Crise du carburant à partir de septembre 2025",
+    "Liste des mines d’or industrielles (leur exploitation peut changer)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-economie-4",
+   "groupe": "Le Mali : agriculture, élevage, mines et échanges",
+   "titre": "Exercices corrigés : l’économie du Mali",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Entraîne toi avant de lire les corrigés."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que signifient PIB et CMDT ?",
+     "corrige": [
+      "PIB : produit intérieur brut. CMDT : Compagnie malienne pour le développement des textiles."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe chaque produit à une zone : riz irrigué, coton, élevage de chameaux.",
+     "corrige": [
+      "Riz irrigué : Office du Niger. Coton : sud. Chameaux : nord."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois produits importés par le Mali.",
+     "corrige": [
+      "Des carburants, des machines et des médicaments."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un producteur récolte 2,4 tonnes de coton graine et les vend 300 000 F la tonne. Ses intrants coûtent 410 000 F. Que reste-t-il ?",
+     "corrige": [
+      "Recette : $2{,}4 \\times 300\\,000 = 720\\,000$ F.",
+      "Reste : $720\\,000 - 410\\,000 = 310\\,000$ F, sans compter son travail."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Les exportations d’un pays valent 1 000 milliards de F, dont 750 pour l’or. Calcule la part de l’or et l’angle correspondant d’un diagramme circulaire.",
+     "corrige": [
+      "$750 \\div 1\\,000 = 75$ %.",
+      "$0{,}75 \\times 360 = 270^\\circ$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique deux effets de l’enclavement sur les prix au Mali.",
+     "corrige": [
+      "Les marchandises parcourent de longues distances par la route, ce qui ajoute des frais de transport.",
+      "Un blocage à un port ou sur un axe crée des pénuries et fait monter les prix."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Un village produit 400 tonnes de céréales et compte 2 000 habitants. On estime qu’une personne a besoin de 0,21 tonne par an.\n1. Calcule le besoin du village.\n2. Y a-t-il un excédent ou un déficit ?\n3. L’année suivante, la récolte baisse de 20 %. Que se passe-t-il ?\n4. Propose deux réponses.",
+     "corrige": [
+      "1. $2\\,000 \\times 0{,}21 = 420$ tonnes.",
+      "2. $400 - 420 = -20$ tonnes : un déficit.",
+      "3. Récolte : $400 \\times 0{,}8 = 320$ tonnes. Déficit : $420 - 320 = 100$ tonnes.",
+      "4. Une banque de céréales, c’est à dire un stock géré en commun, et un périmètre irrigué. Les familles peuvent aussi vendre des animaux pour acheter des grains."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan d’une composition : « L’économie du Mali : des richesses et des fragilités ».",
+     "corrige": [
+      "Introduction : un pays agricole, pastoral et minier, mais enclavé. Sur quoi repose son économie et qu’est-ce qui la fragilise ?",
+      "Partie 1 : l’agriculture, l’élevage et la pêche.",
+      "Partie 2 : l’or, le lithium et une industrie limitée.",
+      "Partie 3 : les échanges, la dépendance aux ports, aux prix mondiaux, au climat et à la sécurité.",
+      "Conclusion : transformer sur place et diversifier renforceraient l’économie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Décris la légende d’un croquis : « Les activités économiques du Mali ».",
+     "corrige": [
+      "Titre : « Un sud agricole et minier, relié aux ports voisins ».",
+      "Partie 1, les espaces : vert pour les cultures du sud, hachures pour l’Office du Niger, orange pour l’élevage au Sahel.",
+      "Partie 2, les ressources : carrés jaunes pour les mines d’or, un triangle pour le lithium de Goulamina.",
+      "Partie 3, les échanges : flèches vers Dakar, Abidjan, Conakry, Lomé, Tema et Nouakchott."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Un périmètre irrigué de 50 hectares produit 4 tonnes de riz par hectare. La pompe coûte 6 000 000 F de carburant et d’entretien par an. Une tonne de riz se vend 250 000 F.\n1. Calcule la production.\n2. Calcule la recette.\n3. Quelle part de la recette va à la pompe ?\n4. Quelle menace ce document fait-il apparaître ?",
+     "corrige": [
+      "1. $50 \\times 4 = 200$ tonnes.",
+      "2. $200 \\times 250\\,000 = 50\\,000\\,000$ F.",
+      "3. $6 \\div 50 = 12$ %.",
+      "4. La culture dépend du carburant : une pénurie ou une forte hausse du prix réduirait le revenu, voire empêcherait l’arrosage. Des panneaux solaires ou un entretien collectif sont des pistes à étudier."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe qui explique comment la transformation sur place pourrait renforcer l’économie malienne.",
+     "corrige": [
+      "Le Mali vend surtout des produits peu transformés, comme la fibre de coton ou les animaux vivants. Filer et tisser le coton, préparer la viande, le lait et les peaux ajouterait de la valeur et des emplois sur place. Ces activités demandent de l’énergie, des capitaux, des ouvriers formés et des débouchés. Elles renforceraient l’économie à condition de réunir ces moyens."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un paragraphe modèle"
+    },
+    {
+     "t": "p",
+     "texte": "« L’agriculture reste la base de la vie économique, mais elle est fragile. Elle nourrit les familles avec le mil, le sorgho, le maïs et le riz, et rapporte de l’argent avec le coton. Or la plupart des champs ne reçoivent que l’eau de pluie. Une mauvaise saison réduit la récolte et le revenu. L’irrigation, les semences adaptées et le stockage peuvent limiter ce risque. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Repères à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "1932",
+       "Création de l’Office du Niger"
+      ],
+      [
+       "1947",
+       "Barrage de Markala"
+      ],
+      [
+       "2023",
+       "Nouveau code minier"
+      ],
+      [
+       "2024",
+       "Mine de lithium de Goulamina"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Erreurs fréquentes dans une composition"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Citer un chiffre sans année ni source.",
+      "Confondre une valeur, en francs, et une quantité, en tonnes.",
+      "Présenter un objectif de production comme un résultat.",
+      "Faire la liste des produits sans les localiser ni expliquer les difficultés."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer cultures vivrières et de rente.",
+      "Je sais décrire les systèmes de culture et d’élevage.",
+      "Je sais citer des mines d’or et les problèmes de l’orpaillage.",
+      "Je sais présenter les échanges d’un pays enclavé.",
+      "Je sais donner un chiffre avec son année et sa source."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Cheptel : plus de dix millions de bovins et plusieurs dizaines de millions d’ovins et caprins",
+    "Office du Niger créé en 1932 ; Markala 1947",
+    "Coton graine 2025/2026 : 433 700 t, estimation publiée en mars 2026, à remplacer par le résultat final",
+    "Code minier de 2023 : part accrue de l’État et des investisseurs maliens",
+    "Goulamina entrée en production à la fin de 2024, région de Bougouni",
+    "Crise du carburant à partir de septembre 2025",
+    "Liste des mines d’or industrielles (leur exploitation peut changer)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-milieux-1",
+   "groupe": "Le Mali : relief, climats et eaux",
+   "titre": "Leçon 1 : un vaste pays enclavé et peu élevé",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un voyageur quitte Sikasso, vert et boisé en saison des pluies, et roule vers Tombouctou. Peu à peu les arbres se raréfient, l’herbe se fait courte, puis le sable domine. Il n’a pas quitté le Mali. Pour comprendre ces paysages, il faut situer le pays et regarder son relief."
+    },
+    {
+     "t": "titre",
+     "texte": "Situer le Mali"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali est un vaste pays d’Afrique de l’Ouest, d’environ 1 240 000 km². Il n’a aucun accès à la mer : il est enclavé. Il s’étend du sud du Sahara, au nord, jusqu’aux savanes du sud."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Direction",
+      "Pays voisins"
+     ],
+     "lignes": [
+      [
+       "Nord",
+       "Algérie"
+      ],
+      [
+       "Est et sud est",
+       "Niger, Burkina Faso"
+      ],
+      [
+       "Sud",
+       "Côte d’Ivoire, Guinée"
+      ],
+      [
+       "Ouest",
+       "Sénégal, Mauritanie"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Le Mali a sept voisins : Algérie, Niger, Burkina Faso, Côte d’Ivoire, Guinée, Sénégal et Mauritanie."
+    },
+    {
+     "t": "titre",
+     "texte": "Un pays de plaines et de plateaux"
+    },
+    {
+     "t": "definition",
+     "texte": "Le relief est l’ensemble des formes de la surface de la terre : plaines, plateaux, collines, montagnes."
+    },
+    {
+     "t": "definition",
+     "texte": "Une plaine est une étendue plate et basse où les cours d’eau coulent au niveau du sol. Un plateau est une étendue assez plate mais élevée, où les cours d’eau creusent des vallées. Une falaise est une pente très raide."
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali est dans l’ensemble peu élevé et assez plat. Les plaines et les bas plateaux dominent, autour de la cuvette du Niger moyen. Une cuvette est une zone basse entourée de terres plus hautes. Les reliefs les plus marqués se trouvent sur les bords."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Relief",
+      "Où ?",
+      "À retenir"
+     ],
+     "lignes": [
+      [
+       "Plateaux mandingues",
+       "Ouest et sud ouest",
+       "Roches gréseuses"
+      ],
+      [
+       "Plateau et falaise de Bandiagara",
+       "Centre est",
+       "Pays dogon"
+      ],
+      [
+       "Monts Hombori",
+       "Est de Bandiagara",
+       "Point le plus haut"
+      ],
+      [
+       "Adrar des Ifoghas",
+       "Nord est",
+       "Massif saharien"
+      ],
+      [
+       "Plateau de Sikasso",
+       "Sud",
+       "Zone arrosée"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le point le plus élevé du pays est le Hombori Tondo, à 1 155 m. Le grès est une roche formée de grains de sable soudés ; on le voit dans les falaises de Bandiagara et autour de Bamako. La falaise de Bandiagara, avec ses villages dogons, est inscrite au patrimoine mondial de l’UNESCO."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique pourquoi on trouve des chutes et des rapides sur certains cours d’eau près des plateaux de l’ouest.",
+     "corrige": [
+      "Un plateau est plus haut que la plaine voisine.",
+      "Quand un cours d’eau passe du plateau vers une zone plus basse, la pente augmente brusquement.",
+      "L’eau accélère et forme des rapides ou des chutes, comme les chutes de Gouina sur le Sénégal. Ces sites peuvent servir à produire de l’électricité."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le relief et les activités"
+    },
+    {
+     "t": "p",
+     "texte": "Les plaines et les vallées portent les cultures, les villes et les routes. Les falaises ont servi d’abri à des populations. Les plateaux aux sols minces et caillouteux sont plus difficiles à cultiver. Au nord, les massifs gardent des points d’eau utiles aux nomades, c’est à dire aux personnes qui se déplacent avec leurs troupeaux."
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris pas que le Mali est un pays montagneux. Les reliefs élevés y sont localisés ; l’ensemble est peu élevé."
+    },
+    {
+     "t": "titre",
+     "texte": "Les sols"
+    },
+    {
+     "t": "definition",
+     "texte": "Le sol est la couche meuble, c’est à dire peu dure, à la surface de la terre, dans laquelle poussent les plantes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Milieu",
+      "Sol fréquent",
+      "Usage"
+     ],
+     "lignes": [
+      [
+       "Vallées et delta",
+       "Argileux, humide",
+       "Riz, pâturages"
+      ],
+      [
+       "Plaines du sud",
+       "Profond, assez fertile",
+       "Maïs, coton"
+      ],
+      [
+       "Plaines sahéliennes",
+       "Sableux",
+       "Mil"
+      ],
+      [
+       "Plateaux",
+       "Mince, caillouteux",
+       "Parcours, bois"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Un sol argileux, fait de grains très fins, retient l’eau. Un sol sableux la laisse vite s’écouler. Le mil supporte bien les sols sableux et le manque d’eau ; le riz a besoin de sols qui gardent l’eau. La fertilité, c’est à dire la capacité d’un sol à nourrir les plantes, baisse si l’on cultive sans rien lui rendre."
+    },
+    {
+     "t": "methode",
+     "titre": "Décrire le relief d’un lieu",
+     "etapes": [
+      "Dis la forme : plaine, plateau, falaise ou massif.",
+      "Situe la avec les points cardinaux et un lieu connu.",
+      "Précise la roche ou le sol si tu les connais.",
+      "Dis une conséquence pour les habitants."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique la méthode à la falaise de Bandiagara.",
+     "corrige": [
+      "Forme : une falaise en grès qui borde un plateau.",
+      "Situation : au centre est du Mali, à l’est de Mopti.",
+      "Conséquence : des villages se sont installés au pied ou sur le rebord ; l’eau et les terres cultivables y sont comptées. Le paysage attire aussi des visiteurs quand les conditions de sécurité le permettent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les sept pays voisins du Mali.",
+     "corrige": [
+      "Algérie, Niger, Burkina Faso, Côte d’Ivoire, Guinée, Sénégal, Mauritanie."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Localise et caractérise deux reliefs du Mali.",
+     "corrige": [
+      "La falaise de Bandiagara, au centre est : un escarpement de grès, habité notamment par les Dogons.",
+      "L’Adrar des Ifoghas, au nord est : un massif en milieu saharien."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Superficie d’environ 1 240 000 km² et liste des sept voisins",
+    "Hombori Tondo, point le plus élevé, 1 155 m",
+    "Longueur du Niger : environ 4 200 km dont environ 1 700 km au Mali",
+    "Seuils de pluie des trois zones climatiques (150 et 600 mm), variables selon les auteurs",
+    "Barrage de Markala mis en service en 1947 ; falaise de Bandiagara à l’UNESCO en 1989",
+    "Boucle du Baoulé et éléphants du Gourma (situation actuelle des aires protégées)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-milieux-2",
+   "groupe": "Le Mali : relief, climats et eaux",
+   "titre": "Leçon 2 : les climats et la désertification",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "En août, à Bamako, les orages éclatent et les caniveaux débordent. En février, le même sol est sec et poudreux, et un vent chargé de poussière voile le soleil. Le climat du Mali repose sur l’alternance de deux saisons et sur une différence forte entre le sud et le nord."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux saisons, deux vents"
+    },
+    {
+     "t": "definition",
+     "texte": "Le climat est l’état moyen de l’atmosphère d’un lieu sur une longue période, en général trente ans. La météo est le temps d’un jour."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Saison sèche",
+      "Saison des pluies"
+     ],
+     "lignes": [
+      [
+       "Vent",
+       "Harmattan",
+       "Mousson"
+      ],
+      [
+       "Origine",
+       "Sahara, nord est",
+       "Océan, sud ouest"
+      ],
+      [
+       "Air",
+       "Sec, poussiéreux",
+       "Humide"
+      ],
+      [
+       "Période",
+       "Novembre à mai environ",
+       "Juin à octobre environ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La saison des pluies s’appelle aussi l’hivernage. Elle est longue au sud et très courte au nord. Les températures sont élevées toute l’année ; les plus fortes arrivent souvent en avril et mai, avant les pluies. Les nuits de décembre et janvier sont plus fraîches."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois grandes zones du nord au sud"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Zone",
+      "Pluies par an (ordre de grandeur)",
+      "Végétation"
+     ],
+     "lignes": [
+      [
+       "Saharienne, au nord",
+       "Moins de 150 mm",
+       "Très rare"
+      ],
+      [
+       "Sahélienne, au centre",
+       "De 150 à 600 mm",
+       "Herbes et épineux"
+      ],
+      [
+       "Soudanienne, au sud",
+       "De 600 à plus de 1 200 mm",
+       "Savane, forêts claires"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Les limites entre ces zones sont progressives, et les chiffres varient selon les auteurs. Une ligne qui joint les points recevant la même quantité de pluie s’appelle une isohyète. Au Mali, les isohyètes vont à peu près d’ouest en est, avec des pluies de plus en plus fortes vers le sud."
+    },
+    {
+     "t": "methode",
+     "titre": "Lire un climat à partir de chiffres mensuels",
+     "etapes": [
+      "Additionne les pluies des douze mois pour avoir le total annuel.",
+      "Compte les mois secs : pluie en millimètres inférieure au double de la température.",
+      "Repère le mois le plus pluvieux et le mois le plus chaud.",
+      "Compare le total aux trois zones et conclus."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une station reçoit : mai 30 mm, juin 90, juillet 180, août 230, septembre 130, octobre 40, et rien les autres mois. Dans quelle zone peut-on la placer ?",
+     "corrige": [
+      "Total : $30 + 90 + 180 + 230 + 130 + 40 = 700$ mm.",
+      "Août est le mois le plus arrosé. La station a une saison des pluies d’environ six mois, surtout concentrée sur quatre mois.",
+      "Avec 700 mm, elle se place au nord de la zone soudanienne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Végétation et faune"
+    },
+    {
+     "t": "p",
+     "texte": "La végétation suit les pluies. Au sud, la savane arborée porte de grands arbres comme le karité, dont les noix donnent un beurre, et le néré. Au Sahel, on trouve des acacias et d’autres arbustes épineux, avec des herbes qui ne verdissent que quelques mois. Au Sahara, les plantes se concentrent dans les creux et près des points d’eau."
+    },
+    {
+     "t": "p",
+     "texte": "Des aires protégées cherchent à conserver la faune et la flore, comme la Boucle du Baoulé, à l’ouest de Bamako. Le Gourma, au sud du fleuve dans la partie centrale, abrite des éléphants qui se déplacent sur de grandes distances à la recherche d’eau."
+    },
+    {
+     "t": "definition",
+     "texte": "Une aire protégée est un espace où des règles limitent la chasse, les coupes et les constructions pour conserver la nature."
+    },
+    {
+     "t": "titre",
+     "texte": "Sécheresse et désertification"
+    },
+    {
+     "t": "p",
+     "texte": "Les pluies changent beaucoup d’une année à l’autre, surtout au Sahel. Les grandes sécheresses du début des années 1970 et du milieu des années 1980 ont fait mourir une partie des troupeaux et poussé des familles vers le sud et les villes."
+    },
+    {
+     "t": "definition",
+     "texte": "La désertification est la dégradation des terres dans les régions sèches : le sol perd sa fertilité et sa végétation, à cause du climat et des activités humaines."
+    },
+    {
+     "t": "p",
+     "texte": "La coupe du bois, les feux de brousse, les champs sans repos et le pâturage trop intense l’aggravent. On lutte contre elle en plantant et en protégeant les arbres, en freinant le ruissellement, c’est à dire l’eau qui coule sur le sol, avec des cordons de pierres, et en aménageant des poches d’eau au pied des plants."
+    },
+    {
+     "t": "attention",
+     "texte": "La désertification n’est pas seulement le sable du désert qui avance. Des terres éloignées du Sahara peuvent aussi se dégrader."
+    },
+    {
+     "t": "titre",
+     "texte": "S’adapter au climat"
+    },
+    {
+     "t": "p",
+     "texte": "Les habitants s’organisent face à des pluies incertaines. Ils sèment après les premières bonnes pluies, choisissent des variétés à cycle court, c’est à dire mûres en peu de temps, associent plusieurs cultures dans un champ et gardent des réserves de grains. Les services de la météorologie diffusent des prévisions qui aident à choisir la date des semis."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une variété de mil mûrit en 120 jours, une autre en 90 jours. La saison utile dure 100 jours. Laquelle choisir ?",
+     "corrige": [
+      "La première a besoin de 120 jours : elle manquerait d’eau pendant les 20 derniers jours.",
+      "La seconde mûrit en 90 jours et laisse une marge de 10 jours. Elle est mieux adaptée, même si d’autres critères comptent, comme le rendement et le goût."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Oppose l’harmattan et la mousson.",
+     "corrige": [
+      "L’harmattan est un vent sec venu du Sahara, en saison sèche.",
+      "La mousson est un vent humide venu de l’océan au sud ouest, qui apporte les pluies."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique pourquoi les pluies diminuent du sud vers le nord du Mali.",
+     "corrige": [
+      "La mousson apporte l’humidité depuis le sud ouest.",
+      "En avançant vers le nord, elle reste moins longtemps et apporte moins d’eau. La saison des pluies est donc plus courte et le total plus faible."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Superficie d’environ 1 240 000 km² et liste des sept voisins",
+    "Hombori Tondo, point le plus élevé, 1 155 m",
+    "Longueur du Niger : environ 4 200 km dont environ 1 700 km au Mali",
+    "Seuils de pluie des trois zones climatiques (150 et 600 mm), variables selon les auteurs",
+    "Barrage de Markala mis en service en 1947 ; falaise de Bandiagara à l’UNESCO en 1989",
+    "Boucle du Baoulé et éléphants du Gourma (situation actuelle des aires protégées)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-milieux-3",
+   "groupe": "Le Mali : relief, climats et eaux",
+   "titre": "Leçon 3 : le Niger, le Sénégal et le delta intérieur",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sans le Niger, Mopti, Ségou et Tombouctou ne seraient pas les mêmes villes. Dans un pays où il ne pleut que quelques mois, les fleuves apportent de l’eau, du poisson, des terres cultivables et une voie de transport."
+    },
+    {
+     "t": "titre",
+     "texte": "Le fleuve Niger"
+    },
+    {
+     "t": "p",
+     "texte": "Le Niger naît en Guinée et se jette dans le golfe de Guinée, au Nigeria. Long d’environ 4 200 km, il parcourt environ 1 700 km au Mali. Il entre par le sud ouest, arrose Bamako, Koulikoro, Ségou, puis forme le delta intérieur, passe près de Tombouctou, fait une grande courbe appelée la Boucle, arrose Gao et sort vers le Niger."
+    },
+    {
+     "t": "definition",
+     "texte": "Un affluent est un cours d’eau qui se jette dans un autre. La crue est la montée des eaux ; l’étiage est la période des plus basses eaux."
+    },
+    {
+     "t": "p",
+     "texte": "Son principal affluent au Mali est le Bani, qui le rejoint à Mopti. Le Sankarani le rejoint en amont de Bamako. La crue vient des pluies tombées au sud, surtout en Guinée : elle avance lentement vers l’aval et atteint le nord après la fin des pluies."
+    },
+    {
+     "t": "titre",
+     "texte": "Le delta intérieur"
+    },
+    {
+     "t": "definition",
+     "texte": "Le delta intérieur du Niger est une vaste plaine inondable, située au centre du Mali, où le fleuve se divise en nombreux bras et lacs."
+    },
+    {
+     "t": "p",
+     "texte": "Pendant la crue, l’eau recouvre la plaine. Puis elle se retire et laisse des sols humides et des herbes, comme le bourgou, excellent fourrage, c’est à dire nourriture pour le bétail. Le lac Débo en fait partie. Riziculteurs, pêcheurs et éleveurs utilisent le même espace à des moments différents. Le delta accueille aussi de très nombreux oiseaux migrateurs."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Moment",
+      "Pêcheurs",
+      "Éleveurs"
+     ],
+     "lignes": [
+      [
+       "Crue",
+       "Poissons dispersés",
+       "Troupeaux hors du delta"
+      ],
+      [
+       "Décrue",
+       "Pêches abondantes",
+       "Retour sur les bourgoutières"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pourquoi une crue faible pose-t-elle problème à tout le delta ?",
+     "corrige": [
+      "La surface inondée est plus petite.",
+      "Il y a moins de terres humides pour le riz, moins de place pour la reproduction des poissons et moins de bourgou.",
+      "Riziculteurs, pêcheurs et éleveurs sont touchés en même temps, et les disputes pour l’espace peuvent augmenter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le fleuve Sénégal et les barrages"
+    },
+    {
+     "t": "p",
+     "texte": "Le Sénégal se forme à Bafoulabé, dans l’ouest du Mali, par la rencontre du Bafing et du Bakoye. Il arrose Kayes puis suit la frontière entre le Sénégal et la Mauritanie jusqu’à l’Atlantique."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ouvrage",
+      "Cours d’eau",
+      "Usage principal"
+     ],
+     "lignes": [
+      [
+       "Manantali",
+       "Bafing",
+       "Électricité, régulation"
+      ],
+      [
+       "Sélingué",
+       "Sankarani",
+       "Électricité, irrigation"
+      ],
+      [
+       "Markala",
+       "Niger",
+       "Irrigation"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "L’irrigation est l’apport d’eau aux cultures par des canaux ou des pompes."
+    },
+    {
+     "t": "p",
+     "texte": "Le barrage de Markala relève le niveau du Niger pour conduire l’eau vers les terres de l’Office du Niger. Les barrages apportent de l’électricité et de l’eau, mais modifient la crue en aval."
+    },
+    {
+     "t": "titre",
+     "texte": "Lacs et eaux souterraines"
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali compte aussi des lacs liés aux crues du Niger, comme le Faguibine, à l’ouest de Tombouctou, qui a connu de longues périodes d’assèchement. Sous terre, des nappes, c’est à dire des réserves d’eau contenues dans les roches, alimentent des puits et des forages. Un forage est un trou étroit et profond équipé d’une pompe. Au nord, où les cours d’eau manquent, ces nappes sont vitales."
+    },
+    {
+     "t": "titre",
+     "texte": "Les atouts de l’eau"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Boire et assurer l’hygiène des villes et des villages.",
+      "Cultiver en dehors de la saison des pluies grâce à l’irrigation.",
+      "Pêcher et abreuver les troupeaux.",
+      "Produire de l’électricité avec les barrages.",
+      "Transporter des personnes et des marchandises en pirogue ou en bateau pendant les hautes eaux."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Menaces sur les eaux"
+    },
+    {
+     "t": "p",
+     "texte": "L’ensablement comble le lit du fleuve. La pollution vient des eaux usées des villes, des déchets, des produits agricoles et de l’orpaillage, c’est à dire l’extraction artisanale de l’or, quand elle se fait dans le lit des cours d’eau. Des plantes envahissantes peuvent gêner la pêche et les canaux. La protection des berges et la maîtrise des rejets sont des réponses."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux fleuves du Mali et un barrage sur chacun.",
+     "corrige": [
+      "Le Niger, avec Markala. Le Sénégal, avec Manantali sur son affluent le Bafing."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre que le delta intérieur est un espace partagé.",
+     "corrige": [
+      "Les riziculteurs cultivent avec la crue, les pêcheurs prennent le poisson, les éleveurs profitent du bourgou à la décrue.",
+      "Ils se succèdent ou se côtoient sur les mêmes terres, ce qui demande des règles acceptées par tous."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Superficie d’environ 1 240 000 km² et liste des sept voisins",
+    "Hombori Tondo, point le plus élevé, 1 155 m",
+    "Longueur du Niger : environ 4 200 km dont environ 1 700 km au Mali",
+    "Seuils de pluie des trois zones climatiques (150 et 600 mm), variables selon les auteurs",
+    "Barrage de Markala mis en service en 1947 ; falaise de Bandiagara à l’UNESCO en 1989",
+    "Boucle du Baoulé et éléphants du Gourma (situation actuelle des aires protégées)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-milieux-4",
+   "groupe": "Le Mali : relief, climats et eaux",
+   "titre": "Exercices corrigés : relief, climats et eaux",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Vérifie tes connaissances avec ces exercices."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis plateau, crue et étiage.",
+     "corrige": [
+      "Un plateau est une étendue assez plate et élevée. La crue est la montée des eaux. L’étiage est le moment des plus basses eaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Range du nord au sud : zone soudanienne, zone saharienne, zone sahélienne.",
+     "corrige": [
+      "Saharienne, sahélienne, soudanienne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite trois villes arrosées par le Niger au Mali.",
+     "corrige": [
+      "Bamako, Ségou et Gao. On peut aussi citer Koulikoro ou Mopti, au confluent avec le Bani."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Station A : 1 100 mm par an. Station B : 220 mm. Situe chacune et dis une activité adaptée.",
+     "corrige": [
+      "A est en zone soudanienne : cultures pluviales, c’est à dire arrosées par la pluie, comme le maïs ou le coton.",
+      "B est en zone sahélienne sèche : l’élevage mobile y est plus adapté que les cultures pluviales."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Il est tombé 800 mm une année et 560 mm la suivante. Calcule le taux de variation.",
+     "corrige": [
+      "$560 - 800 = -240$ mm.",
+      "$-240 \\div 800 = -30$ %."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la crue atteint-elle Gao bien après les pluies du sud ?",
+     "corrige": [
+      "L’eau vient surtout de Guinée et du sud du Mali.",
+      "Elle met des mois à descendre la faible pente et à traverser le delta, qui la retient et l’étale."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Un cultivateur du centre raconte : « Il y a trente ans, la brousse était près du village. Aujourd’hui nous marchons loin pour le bois, et la pluie emporte la terre. »\n1. Quel phénomène est décrit ?\n2. Quelles causes possibles ?\n3. Deux solutions.\n4. Une limite du document.",
+     "corrige": [
+      "1. La dégradation des terres, liée à la désertification.",
+      "2. Coupe du bois, défrichement, pâturage trop intense, pluies irrégulières.",
+      "3. Planter et protéger des arbres ; poser des cordons de pierres.",
+      "4. Un seul témoignage, sans mesure : il faudrait des données de pluie et des images anciennes du terroir, c’est à dire du territoire exploité par le village."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Surface inondée d’une plaine et récolte de riz de décrue :\nAnnée A : 500 hectares inondés, 900 tonnes.\nAnnée B : 300 hectares inondés, 480 tonnes.\n1. Calcule la baisse de la surface et celle de la récolte.\n2. Calcule le rendement, c’est à dire la récolte par hectare.\n3. Quel lien fais-tu avec la crue ?",
+     "corrige": [
+      "1. Surface : $200 \\div 500 = 40$ %. Récolte : $420 \\div 900 \\approx 46{,}7$ %.",
+      "2. A : $900 \\div 500 = 1{,}8$ tonne par hectare. B : $480 \\div 300 = 1{,}6$ tonne par hectare.",
+      "3. Une crue plus faible inonde moins de terres. Le rendement baisse aussi un peu, peut-être parce que l’eau est restée moins longtemps. Le document ne suffit pas à le prouver."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan d’une composition : « Les milieux naturels du Mali : atouts et contraintes ».",
+     "corrige": [
+      "Introduction : un pays enclavé et étiré entre Sahara et savanes. Quels avantages et quelles difficultés offrent ses milieux ?",
+      "Partie 1 : un relief surtout plat, favorable aux cultures et aux routes, avec des plateaux moins fertiles.",
+      "Partie 2 : un climat à deux saisons, qui permet l’agriculture au sud mais devient sec et irrégulier vers le nord.",
+      "Partie 3 : des fleuves et un delta, ressources majeures mais fragiles.",
+      "Conclusion : les contraintes peuvent être réduites par l’irrigation et la protection des milieux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Décris la légende d’un croquis : « Les milieux naturels du Mali ».",
+     "corrige": [
+      "Titre : « Le Mali, du désert aux savanes ».",
+      "Partie 1, les zones : jaune au nord, orange clair au centre, vert au sud.",
+      "Partie 2, les eaux : traits bleus pour le Niger, le Bani et le Sénégal, hachures bleues pour le delta intérieur.",
+      "Partie 3, les reliefs : petits triangles pour l’Adrar des Ifoghas et les monts Hombori, trait denté pour la falaise de Bandiagara."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique pourquoi l’eau du Niger peut être une source de désaccords, puis propose une réponse.",
+     "corrige": [
+      "Les riziculteurs, les pêcheurs, les éleveurs, les villes et les producteurs d’électricité ont besoin de la même eau, parfois au même moment. Ce qui est retenu ou prélevé en amont manque en aval.",
+      "Une réponse est de fixer ensemble les règles de partage, à partir de mesures des débits, en réunissant les usagers et les pays du bassin."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un paragraphe modèle"
+    },
+    {
+     "t": "p",
+     "texte": "« Le climat impose sa marque aux activités. Au sud, des pluies assez abondantes permettent de cultiver le maïs et le coton sans arrosage. Au centre, des pluies plus faibles et irrégulières conviennent au mil, au sorgho et à l’élevage. Au nord, la vie se concentre autour des points d’eau et du fleuve. L’irrigation, comme à l’Office du Niger, permet de réduire cette dépendance à la pluie, sans la supprimer partout. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Repères à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Repère",
+      "Fait"
+     ],
+     "lignes": [
+      [
+       "1947",
+       "Mise en service de Markala"
+      ],
+      [
+       "Années 1970 et 1980",
+       "Grandes sécheresses"
+      ],
+      [
+       "1989",
+       "Bandiagara à l’UNESCO"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Erreurs fréquentes"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Confondre le fleuve Niger et le pays appelé Niger.",
+      "Confondre la météo d’un jour et le climat.",
+      "Dire que le delta intérieur est au bord de la mer : il est au centre du Mali.",
+      "Croire qu’il ne pleut jamais au nord : les pluies y sont rares et irrégulières."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais situer le Mali et nommer ses voisins.",
+      "Je sais localiser les principaux reliefs.",
+      "Je sais opposer les deux saisons et les trois zones climatiques.",
+      "Je sais décrire le trajet du Niger et le rôle du delta intérieur.",
+      "Je sais expliquer la désertification et proposer des réponses."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Superficie d’environ 1 240 000 km² et liste des sept voisins",
+    "Hombori Tondo, point le plus élevé, 1 155 m",
+    "Longueur du Niger : environ 4 200 km dont environ 1 700 km au Mali",
+    "Seuils de pluie des trois zones climatiques (150 et 600 mm), variables selon les auteurs",
+    "Barrage de Markala mis en service en 1947 ; falaise de Bandiagara à l’UNESCO en 1989",
+    "Boucle du Baoulé et éléphants du Gourma (situation actuelle des aires protégées)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-population-1",
+   "groupe": "Le Mali : population et villes",
+   "titre": "Leçon 1 : une population jeune qui augmente vite",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans ton quartier, compte les enfants et les personnes âgées : les premiers sont sans doute bien plus nombreux. Cette impression se retrouve à l’échelle du pays. Cette leçon décrit combien de Maliens vivent au Mali, comment leur nombre évolue et quel âge ils ont."
+    },
+    {
+     "t": "titre",
+     "texte": "Le recensement"
+    },
+    {
+     "t": "definition",
+     "texte": "Un recensement est le comptage de toute la population d’un pays à un moment donné, avec des informations sur l’âge, le sexe, le logement ou le travail."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, il est conduit par l’INSTAT, l’Institut national de la statistique. Le dernier recensement général de la population et de l’habitat a eu lieu en 2022. Selon l’INSTAT, le Mali comptait alors 22 395 489 habitants. Pour retenir, dis environ 22,4 millions."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Année du recensement",
+      "Habitants (INSTAT)"
+     ],
+     "lignes": [
+      [
+       "2009",
+       "14 528 662"
+      ],
+      [
+       "2022",
+       "22 395 489"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Depuis 2022, la population a continué d’augmenter. Un chiffre pour une année plus récente est une estimation ou une projection, pas un comptage."
+    },
+    {
+     "t": "titre",
+     "texte": "Une croissance rapide"
+    },
+    {
+     "t": "p",
+     "texte": "Selon l’INSTAT, la population a augmenté en moyenne de 3,3 % par an entre 2009 et 2022. À ce rythme, elle double en une vingtaine d’années environ."
+    },
+    {
+     "t": "definition",
+     "texte": "Le taux d’accroissement annuel moyen indique de combien la population augmente en moyenne chaque année, en pourcentage, sur une période."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule le nombre d’habitants gagnés entre 2009 et 2022, puis le coefficient multiplicateur.",
+     "corrige": [
+      "Gain : $22\\,395\\,489 - 14\\,528\\,662 = 7\\,866\\,827$ habitants.",
+      "Coefficient : $22\\,395\\,489 \\div 14\\,528\\,662 \\approx 1{,}54$.",
+      "La population a été multipliée par environ 1,5 en treize ans."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La hausse totale de 2009 à 2022 est d’environ 54 %. Ne la divise pas simplement par 13 pour trouver le taux annuel : les hausses se cumulent d’année en année."
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi cette croissance ?"
+    },
+    {
+     "t": "p",
+     "texte": "La croissance vient surtout de l’accroissement naturel : les naissances sont beaucoup plus nombreuses que les décès. La fécondité, c’est à dire le nombre moyen d’enfants par femme, reste élevée. La mortalité, en particulier celle des enfants, a reculé grâce aux vaccins et aux soins, même si elle reste forte."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ce qui soutient les naissances",
+      "Ce qui tend à les réduire"
+     ],
+     "lignes": [
+      [
+       "Mariage précoce",
+       "École prolongée des filles"
+      ],
+      [
+       "Enfants utiles aux travaux",
+       "Vie en ville"
+      ],
+      [
+       "Valeur sociale d’une grande famille",
+       "Coût de l’éducation"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire les indicateurs"
+    },
+    {
+     "t": "p",
+     "texte": "La natalité compte les naissances d’une année pour 1 000 habitants, la mortalité les décès. Leur différence est l’accroissement naturel. La mortalité infantile compte les décès d’enfants de moins d’un an pour 1 000 naissances : elle renseigne sur la santé, l’alimentation et l’accès aux soins."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un district de 100 000 habitants enregistre 4 200 naissances et 900 décès en un an. Calcule l’accroissement naturel.",
+     "corrige": [
+      "Natalité : $4\\,200 \\div 100\\,000 \\times 1\\,000 = 42$ ‰.",
+      "Mortalité : $900 \\div 100\\,000 \\times 1\\,000 = 9$ ‰.",
+      "Accroissement naturel : $42 - 9 = 33$ ‰, soit $3{,}3$ %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Des besoins qui augmentent vite"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Domaine",
+      "Besoin"
+     ],
+     "lignes": [
+      [
+       "Santé",
+       "Maternités, vaccins, soignants"
+      ],
+      [
+       "École",
+       "Classes, maîtres, manuels"
+      ],
+      [
+       "Alimentation",
+       "Plus de céréales, de viande, de poisson"
+      ],
+      [
+       "Travail",
+       "Emplois pour les nouveaux adultes"
+      ],
+      [
+       "Logement et eau",
+       "Parcelles, forages, réseaux"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On parle de charge de dépendance quand beaucoup de personnes trop jeunes ou trop âgées pour travailler dépendent d’un petit nombre d’actifs. Elle est lourde au Mali à cause du grand nombre d’enfants. Si la fécondité baisse progressivement, la part des adultes augmentera : c’est la possibilité d’un dividende démographique, à condition que ces adultes soient formés et employés."
+    },
+    {
+     "t": "titre",
+     "texte": "Une population très jeune"
+    },
+    {
+     "t": "p",
+     "texte": "Selon le recensement de 2022 publié par l’INSTAT, 47,2 % des habitants avaient moins de 15 ans et l’âge médian était de 16,1 ans."
+    },
+    {
+     "t": "definition",
+     "texte": "L’âge médian est l’âge qui coupe la population en deux moitiés égales : une moitié est plus jeune, l’autre plus âgée."
+    },
+    {
+     "t": "p",
+     "texte": "La pyramide des âges du Mali a donc une base très large et un sommet étroit. Cette jeunesse est une force de travail à venir, à condition de pouvoir la soigner, la former et lui offrir des emplois."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur 1 000 habitants, combien avaient moins de 15 ans en 2022 ?",
+     "corrige": [
+      "$47{,}2$ % de $1\\,000$, soit $472$ personnes.",
+      "Près d’un habitant sur deux est un enfant : les besoins en écoles et en santé sont très grands."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’un recensement ? Cite l’année et le résultat du dernier recensement du Mali, avec l’organisme.",
+     "corrige": [
+      "C’est le comptage de toute la population à un moment donné.",
+      "En 2022, l’INSTAT a compté 22 395 489 habitants."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique ce que signifie un âge médian de 16,1 ans.",
+     "corrige": [
+      "La moitié des habitants a moins de 16,1 ans et l’autre moitié plus.",
+      "La population est donc très jeune."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Chiffres du RGPH 2022 : contrôlés dans le rapport INSTAT pour la population, la densité, l’urbanisation, Bamako, Ségou, Kidal, les moins de 15 ans et l’âge médian ; vérifier que les régions citées suivent le découpage voulu",
+    "Mali : départs vers la Côte d’Ivoire et la France",
+    "Langues et genres de vie cités",
+    "Fonctions des villes du tableau (Koutiala, Kayes, Mopti)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-population-2",
+   "groupe": "Le Mali : population et villes",
+   "titre": "Leçon 2 : une répartition très inégale",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À Bamako, on se serre dans les transports. Dans la région de Kidal, on peut parcourir de longues distances sans croiser personne. La population malienne est très mal répartie."
+    },
+    {
+     "t": "titre",
+     "texte": "Une densité moyenne faible"
+    },
+    {
+     "t": "definition",
+     "texte": "La densité de population est le nombre moyen d’habitants par kilomètre carré."
+    },
+    {
+     "t": "p",
+     "texte": "Selon l’INSTAT, la densité du Mali était de 18 habitants par km² en 2022, contre 11,7 en 2009. Cette moyenne cache de forts contrastes."
+    },
+    {
+     "t": "formule",
+     "texte": "22\\,395\\,489 \\div 1\\,240\\,000 \\approx 18"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Lieu (2022, INSTAT)",
+      "Habitants"
+     ],
+     "lignes": [
+      [
+       "District de Bamako",
+       "4 227 569"
+      ],
+      [
+       "Région de Ségou",
+       "2 455 263"
+      ],
+      [
+       "Région de Kidal",
+       "83 192"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quelle part des Maliens vivait à Bamako en 2022 ?",
+     "corrige": [
+      "$4\\,227\\,569 \\div 22\\,395\\,489 \\approx 0{,}189$.",
+      "Environ 18,9 % : presque un habitant sur cinq."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le sud peuplé, le nord presque vide"
+    },
+    {
+     "t": "p",
+     "texte": "La grande majorité des habitants vit dans le sud et le centre, là où il pleut assez pour cultiver et le long des fleuves. Le vaste nord saharien et sahélien, qui couvre plus de la moitié du territoire, en compte une petite part."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Facteurs favorables",
+      "Facteurs défavorables"
+     ],
+     "lignes": [
+      [
+       "Pluies suffisantes",
+       "Désert"
+      ],
+      [
+       "Fleuves et delta",
+       "Manque d’eau"
+      ],
+      [
+       "Villes et routes",
+       "Isolement"
+      ],
+      [
+       "Terres cultivables",
+       "Insécurité"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Expliquer une répartition de population",
+     "etapes": [
+      "Décris : où la population est nombreuse, où elle est rare.",
+      "Explique par le milieu naturel.",
+      "Explique par l’histoire et l’économie.",
+      "Nuance avec une exception, comme une ville au milieu d’une zone peu peuplée."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pourquoi Gao et Tombouctou sont elles des villes importantes dans un nord peu peuplé ?",
+     "corrige": [
+      "Elles sont au bord du Niger, qui fournit l’eau et un moyen de transport.",
+      "Ce sont d’anciennes villes du commerce transsaharien, c’est à dire à travers le Sahara.",
+      "Elles sont aussi des centres d’administration et de marché."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Des genres de vie liés au milieu"
+    },
+    {
+     "t": "definition",
+     "texte": "Un genre de vie est la manière dont un groupe organise son travail et ses déplacements pour vivre dans un milieu."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Genre de vie",
+      "Milieu principal"
+     ],
+     "lignes": [
+      [
+       "Cultivateurs sédentaires",
+       "Sud et centre"
+      ],
+      [
+       "Éleveurs nomades ou transhumants",
+       "Sahel et nord"
+      ],
+      [
+       "Pêcheurs",
+       "Fleuves et delta"
+      ],
+      [
+       "Citadins",
+       "Villes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Sédentaire veut dire installé de façon fixe. Ces genres de vie ne sont pas des cases fermées : une même famille peut cultiver, garder quelques animaux et envoyer un de ses membres en ville. La diversité des activités protège contre une mauvaise saison."
+    },
+    {
+     "t": "p",
+     "texte": "Le Mali réunit de nombreux peuples et plusieurs langues, comme le bambara, le peul, le songhay, le tamasheq, le soninké ou le dogon. Le bambara sert souvent de langue d’échange dans le sud et à Bamako. Des liens anciens, comme la parenté à plaisanterie, facilitent le dialogue entre des familles et des groupes."
+    },
+    {
+     "t": "titre",
+     "texte": "Une population mobile"
+    },
+    {
+     "t": "p",
+     "texte": "Des éleveurs se déplacent avec leurs troupeaux, des pêcheurs suivent le poisson et de jeunes cultivateurs partent en ville après les récoltes. L’exode rural est le départ durable des campagnes vers les villes. Depuis 2012, l’insécurité a aussi forcé de nombreuses personnes à quitter leur village : on les appelle des déplacés internes."
+    },
+    {
+     "t": "p",
+     "texte": "Des Maliens vivent également à l’étranger, surtout dans des pays africains comme la Côte d’Ivoire, mais aussi en Europe, notamment en France. L’argent qu’ils envoient soutient des familles et finance parfois des écoles, des puits ou des centres de santé."
+    },
+    {
+     "t": "attention",
+     "texte": "Densité faible ne veut pas dire que partout il y a de la place : autour des points d’eau, des vallées et des villes, les terres peuvent être très disputées."
+    },
+    {
+     "t": "titre",
+     "texte": "Les effets d’une répartition inégale"
+    },
+    {
+     "t": "p",
+     "texte": "Là où les habitants sont nombreux, la terre, le bois et l’eau sont très sollicités. Des familles cultivent des parcelles de plus en plus petites ou partent. Là où ils sont très dispersés, construire une école ou un centre de santé pour peu de personnes coûte cher, et il faut parcourir de longues distances. Les deux situations demandent des réponses différentes : protéger les sols dans les zones pleines, rapprocher les services dans les zones peu peuplées."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un centre de santé dessert 12 villages de 500 habitants. Un autre dessert 12 campements de 100 habitants, très éloignés. Compare.",
+     "corrige": [
+      "Premier : $12 \\times 500 = 6\\,000$ habitants.",
+      "Second : $12 \\times 100 = 1\\,200$ habitants.",
+      "Le second sert cinq fois moins de personnes, sur des distances plus longues : des équipes mobiles peuvent être utiles."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Un cercle de 12 000 km² compte 300 000 habitants. Calcule sa densité et compare à celle du Mali en 2022.",
+     "corrige": [
+      "$300\\,000 \\div 12\\,000 = 25$ habitants par km².",
+      "C’est plus que la moyenne nationale de 18."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique deux causes de la faible densité du nord.",
+     "corrige": [
+      "Le climat désertique limite l’eau et les cultures.",
+      "L’isolement et l’insécurité freinent les activités et poussent des habitants à partir."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Chiffres du RGPH 2022 : contrôlés dans le rapport INSTAT pour la population, la densité, l’urbanisation, Bamako, Ségou, Kidal, les moins de 15 ans et l’âge médian ; vérifier que les régions citées suivent le découpage voulu",
+    "Mali : départs vers la Côte d’Ivoire et la France",
+    "Langues et genres de vie cités",
+    "Fonctions des villes du tableau (Koutiala, Kayes, Mopti)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-population-3",
+   "groupe": "Le Mali : population et villes",
+   "titre": "Leçon 3 : l’urbanisation et Bamako",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un bachelier quitte son village pour étudier à Bamako. Il cherche une chambre, prend les transports, achète son eau. Des milliers de personnes font de même : les villes grandissent vite."
+    },
+    {
+     "t": "titre",
+     "texte": "Un pays encore rural, qui s’urbanise"
+    },
+    {
+     "t": "definition",
+     "texte": "L’urbanisation est la croissance de la part de la population vivant en ville. La population rurale vit à la campagne."
+    },
+    {
+     "t": "p",
+     "texte": "Selon le recensement de 2022 de l’INSTAT, environ 30,3 % des Maliens vivaient en ville et 69,6 % en milieu rural. La somme diffère de 100 % à cause des arrondis. Le Mali reste majoritairement rural, mais la part urbaine progresse."
+    },
+    {
+     "t": "titre",
+     "texte": "Les principales villes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ville",
+      "Atouts"
+     ],
+     "lignes": [
+      [
+       "Bamako",
+       "Capitale, fleuve, industries"
+      ],
+      [
+       "Sikasso",
+       "Région agricole, frontières"
+      ],
+      [
+       "Ségou",
+       "Fleuve, Office du Niger proche"
+      ],
+      [
+       "Mopti",
+       "Port fluvial, delta"
+      ],
+      [
+       "Kayes",
+       "Fleuve, chemin de fer, émigration"
+      ],
+      [
+       "Gao, Tombouctou",
+       "Carrefours du nord"
+      ],
+      [
+       "Koutiala",
+       "Coton et industrie"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Une capitale est la ville où siègent les principaux pouvoirs d’un État. Une ville primatiale est une ville beaucoup plus grande que toutes les autres du pays."
+    },
+    {
+     "t": "p",
+     "texte": "Bamako concentre l’administration, l’université, de grands hôpitaux, des entreprises et l’aéroport international. Elle s’est étendue sur les deux rives du Niger, reliées par des ponts, et déborde sur les communes voisines. C’est une ville primatiale."
+    },
+    {
+     "t": "titre",
+     "texte": "Les causes et les problèmes de la croissance urbaine"
+    },
+    {
+     "t": "p",
+     "texte": "Les villes grandissent par les naissances et par l’arrivée de ruraux et de déplacés. Les nouveaux venus cherchent des emplois, des études, des soins ou la sécurité."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Problème",
+      "Réponse possible"
+     ],
+     "lignes": [
+      [
+       "Quartiers sans titre ni services",
+       "Lotir et équiper"
+      ],
+      [
+       "Manque d’eau et d’électricité",
+       "Étendre les réseaux"
+      ],
+      [
+       "Déchets et inondations",
+       "Collecte et curage des caniveaux"
+      ],
+      [
+       "Embouteillages",
+       "Transports collectifs, ponts"
+      ],
+      [
+       "Chômage des jeunes",
+       "Formation et emplois"
+      ]
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "L’habitat spontané désigne des quartiers construits sans autorisation ni plan, souvent mal équipés."
+    },
+    {
+     "t": "definition",
+     "texte": "Le secteur informel rassemble les petites activités qui ne sont pas enregistrées, comme beaucoup de commerces de rue ou d’ateliers."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pourquoi les inondations sont elles plus graves dans certains quartiers ?",
+     "corrige": [
+      "Des maisons sont bâties dans des zones basses ou au bord des marigots, c’est à dire des petits cours d’eau temporaires.",
+      "Le sol couvert de constructions absorbe moins l’eau.",
+      "Les caniveaux bouchés par les déchets ne l’évacuent plus."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Aménager le territoire"
+    },
+    {
+     "t": "p",
+     "texte": "Développer les villes moyennes et les campagnes, avec des routes, des écoles, des centres de santé et des emplois, peut réduire la pression sur Bamako. La décentralisation, c’est à dire le transfert de certaines compétences aux communes, aux cercles et aux régions, vise à rapprocher les décisions des habitants."
+    },
+    {
+     "t": "titre",
+     "texte": "Les liens entre ville et campagne"
+    },
+    {
+     "t": "p",
+     "texte": "La ville et la campagne dépendent l’une de l’autre. La campagne fournit les céréales, les légumes, la viande, le lait, le poisson et le bois. La ville offre des marchés, des produits fabriqués, des soins, des formations et des emplois. Les migrants envoient de l’argent au village et les familles envoient des vivres en ville. Une route praticable toute l’année renforce ces échanges : les produits fragiles arrivent plus vite et se vendent mieux."
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter une ville",
+     "etapes": [
+      "Situe la : région, fleuve, grands axes.",
+      "Donne sa population avec l’année et la source, si tu la connais.",
+      "Cite ses fonctions, c’est à dire ses activités principales : administration, commerce, industrie, études.",
+      "Montre ses liens avec les campagnes voisines.",
+      "Signale un problème et une réponse possible."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Présente Sikasso en suivant la méthode, sans chiffre incertain.",
+     "corrige": [
+      "Sikasso est située au sud du Mali, près de la Côte d’Ivoire et du Burkina Faso.",
+      "Elle est le centre d’une région bien arrosée qui produit du coton, des céréales, des fruits et des légumes. Ses fonctions sont commerciales et administratives.",
+      "Les routes vers les pays voisins favorisent les échanges. La croissance de la ville demande de l’eau, des caniveaux et des logements équipés."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Définis urbanisation et habitat spontané.",
+     "corrige": [
+      "L’urbanisation est la croissance de la part des citadins. L’habitat spontané est construit sans autorisation ni plan."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Donne deux causes de la croissance de Bamako et deux problèmes qui en résultent.",
+     "corrige": [
+      "Causes : les naissances et l’arrivée de ruraux ou de déplacés.",
+      "Problèmes : manque de logements équipés et embouteillages."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Chiffres du RGPH 2022 : contrôlés dans le rapport INSTAT pour la population, la densité, l’urbanisation, Bamako, Ségou, Kidal, les moins de 15 ans et l’âge médian ; vérifier que les régions citées suivent le découpage voulu",
+    "Mali : départs vers la Côte d’Ivoire et la France",
+    "Langues et genres de vie cités",
+    "Fonctions des villes du tableau (Koutiala, Kayes, Mopti)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-mali-population-4",
+   "groupe": "Le Mali : population et villes",
+   "titre": "Exercices corrigés : population et villes du Mali",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices utilisent les résultats du recensement de 2022 de l’INSTAT, et des données fictives signalées."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la population, la densité et la part urbaine du Mali en 2022.",
+     "corrige": [
+      "Selon l’INSTAT : 22 395 489 habitants, 18 habitants par km², environ 30,3 % de citadins."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quelle est la région la moins peuplée en 2022, et avec combien d’habitants ?",
+     "corrige": [
+      "Selon l’INSTAT, la région de Kidal, avec 83 192 habitants."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Un village a 800 habitants, dont 376 de moins de 15 ans. Quelle est leur part ?",
+     "corrige": [
+      "$376 \\div 800 = 47$ %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Compare Bamako et la région de Ségou en 2022, avec les chiffres de l’INSTAT : 4 227 569 et 2 455 263 habitants.",
+     "corrige": [
+      "Écart : $4\\,227\\,569 - 2\\,455\\,263 = 1\\,772\\,306$.",
+      "Rapport : environ $1{,}7$. Bamako compte à peu près 1,7 fois plus d’habitants."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une ville passe de 100 000 à 150 000 habitants en dix ans. Calcule la variation et le taux. Quels équipements faut-il prévoir ?",
+     "corrige": [
+      "Variation : 50 000 habitants, soit $50$ %.",
+      "Il faut prévoir des logements, de l’eau, des classes, des centres de santé et la collecte des déchets."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Avec une croissance de 3 % par an, une commune de 20 000 habitants en compte combien après deux ans ?",
+     "corrige": [
+      "Première année : $20\\,000 \\times 1{,}03 = 20\\,600$.",
+      "Deuxième année : $20\\,600 \\times 1{,}03 = 21\\,218$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Commune de Faladougou.\n2012 : 30 000 habitants, 150 salles de classe.\n2024 : 45 000 habitants, 180 salles de classe.\n1. Calcule les deux taux de variation.\n2. Calcule le nombre d’habitants par salle aux deux dates.\n3. Conclus.",
+     "corrige": [
+      "1. Habitants : $15\\,000 \\div 30\\,000 = 50$ %. Salles : $30 \\div 150 = 20$ %.",
+      "2. $30\\,000 \\div 150 = 200$. $45\\,000 \\div 180 = 250$.",
+      "3. Les salles augmentent moins vite que la population : la pression sur l’école s’accroît. Il faudrait aussi connaître le nombre d’enfants d’âge scolaire."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan d’une composition : « La répartition de la population au Mali ».",
+     "corrige": [
+      "Introduction : 22,4 millions d’habitants en 2022 selon l’INSTAT, soit 18 par km². Pourquoi sont ils si inégalement répartis ?",
+      "Partie 1 : le contraste entre un sud peuplé et un nord peu peuplé, et la concentration à Bamako.",
+      "Partie 2 : les causes naturelles, pluies, fleuves, désert.",
+      "Partie 3 : les causes humaines, histoire, villes, emplois, insécurité, migrations.",
+      "Conclusion : aménager les régions peut réduire les déséquilibres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Décris la légende d’un croquis : « Population et villes du Mali ».",
+     "corrige": [
+      "Titre : « Un peuplement concentré au sud et le long des fleuves ».",
+      "Partie 1, les densités : aplat foncé au sud, moyen au centre, très clair au nord.",
+      "Partie 2, les villes : un grand cercle pour Bamako, des petits cercles pour Sikasso, Ségou, Mopti, Kayes, Gao et Tombouctou.",
+      "Partie 3, les mouvements : flèches des campagnes vers Bamako, flèches vers les pays voisins."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique en quelques lignes pourquoi la croissance de la population peut être à la fois un atout et un défi.",
+     "corrige": [
+      "Un atout : une population nombreuse et jeune fournit des travailleurs, des idées et un marché pour les producteurs.",
+      "Un défi : il faut nourrir, soigner, instruire et employer chaque année davantage de personnes, avec des terres et un budget limités.",
+      "L’effet dépend des choix : école, santé, formation aux métiers, emplois et organisation des villes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige un paragraphe modèle sur la jeunesse de la population.",
+     "corrige": [
+      "Le Mali a une population très jeune. Selon le recensement de 2022 de l’INSTAT, 47,2 % des habitants avaient moins de 15 ans. Cette situation oblige à construire des écoles, à former des enseignants et des soignants, puis à créer des emplois. Si ces besoins sont couverts, la jeunesse sera un atout pour l’économie ; sinon, le chômage et les départs risquent d’augmenter."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Un jeune raconte : « J’ai quitté mon village après une mauvaise récolte. À Bamako, je vends des recharges de téléphone et j’envoie un peu d’argent à mes parents. »\n1. Nomme le déplacement.\n2. Relève la cause et le secteur d’activité.\n3. Donne un effet pour le village et un pour la ville.\n4. Que ne peut-on pas conclure ?",
+     "corrige": [
+      "1. C’est un exode rural, s’il s’installe durablement.",
+      "2. La cause est une mauvaise récolte. Son activité relève du secteur informel.",
+      "3. Le village reçoit de l’argent mais perd un travailleur. La ville gagne un habitant, avec un besoin de logement et de services.",
+      "4. Un seul témoignage ne dit pas combien de jeunes font de même."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Un schéma à refaire"
+    },
+    {
+     "t": "p",
+     "texte": "Dessine Bamako au centre, les villes régionales en cercle plus petit et les villages autour. Trace des flèches des villages vers les villes pour les personnes et les vivres, puis des villes vers les villages pour l’argent, les services et les produits fabriqués. Ajoute une flèche vers l’extérieur pour l’émigration. Le schéma montre des relations, pas des distances."
+    },
+    {
+     "t": "titre",
+     "texte": "Repères à retenir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Date",
+      "Repère (INSTAT)"
+     ],
+     "lignes": [
+      [
+       "2009",
+       "Recensement : 14,5 millions"
+      ],
+      [
+       "2022",
+       "Recensement : 22,4 millions"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Erreurs fréquentes"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Présenter le chiffre de 2022 comme la population d’aujourd’hui.",
+      "Confondre densité et nombre d’habitants : Bamako a beaucoup d’habitants sur une petite surface.",
+      "Dire que l’exode rural explique seul la croissance des villes : les naissances comptent aussi.",
+      "Expliquer le nord peu peuplé par le désert seulement, en oubliant les activités, les routes et la sécurité."
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais citer les grands résultats du recensement de 2022 avec leur source.",
+      "Je sais expliquer la croissance et la jeunesse de la population.",
+      "Je sais décrire et expliquer la répartition.",
+      "Je connais les principales villes et les problèmes urbains.",
+      "Je sais calculer une densité, une part et un taux de variation."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Chiffres du RGPH 2022 : contrôlés dans le rapport INSTAT pour la population, la densité, l’urbanisation, Bamako, Ségou, Kidal, les moins de 15 ans et l’âge médian ; vérifier que les régions citées suivent le découpage voulu",
+    "Mali : départs vers la Côte d’Ivoire et la France",
+    "Langues et genres de vie cités",
+    "Fonctions des villes du tableau (Koutiala, Kayes, Mopti)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-methodes-geographie-1",
+   "groupe": "Lire et construire : cartes, croquis, graphiques et tableaux",
+   "titre": "Leçon 1 : lire une carte et construire un croquis",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ton professeur distribue une feuille avec le contour du Mali et te demande de montrer comment les habitants sont répartis. Si tu colories au hasard, personne ne comprendra. Si tu choisis bien tes couleurs, tes signes et ta légende, un lecteur comprend en quelques secondes. Cette leçon t’apprend à lire une carte et à construire un croquis."
+    },
+    {
+     "t": "titre",
+     "texte": "Carte, croquis, schéma"
+    },
+    {
+     "t": "definition",
+     "texte": "Une carte est une représentation réduite et simplifiée d’un espace vu de dessus. Elle cherche à respecter les distances et les formes, selon des règles précises, mais toute carte les déforme un peu."
+    },
+    {
+     "t": "definition",
+     "texte": "Un croquis est une carte simplifiée que tu construis à la main sur un fond de carte, pour répondre à une question précise."
+    },
+    {
+     "t": "definition",
+     "texte": "Un schéma est un dessin très simplifié, sans contours exacts, qui montre comment un espace est organisé. Un carré ou un cercle peut y remplacer un pays."
+    },
+    {
+     "t": "p",
+     "texte": "La différence tient à la précision. La carte cherche à être exacte. Le croquis choisit les informations utiles. Le schéma ne garde que la logique."
+    },
+    {
+     "t": "titre",
+     "texte": "Les éléments à vérifier sur toute carte"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Élément",
+      "Question à te poser"
+     ],
+     "lignes": [
+      [
+       "Titre",
+       "De quoi et d’où parle la carte ?"
+      ],
+      [
+       "Date",
+       "De quand sont les informations ?"
+      ],
+      [
+       "Source",
+       "Qui a fourni les données ?"
+      ],
+      [
+       "Légende",
+       "Que veut dire chaque signe ?"
+      ],
+      [
+       "Échelle",
+       "Que représente 1 cm ?"
+      ],
+      [
+       "Orientation",
+       "Où est le nord ?"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Situer un lieu : latitude et longitude"
+    },
+    {
+     "t": "definition",
+     "texte": "La latitude est l’écart d’un lieu par rapport à l’équateur, mesuré par un angle en degrés vers le nord ou vers le sud. La longitude est son écart par rapport au méridien de Greenwich, une ligne de référence qui passe à Londres, mesuré en degrés vers l’est ou vers l’ouest."
+    },
+    {
+     "t": "p",
+     "texte": "Les lignes de même latitude sont les parallèles. Elles vont d’ouest en est. L’équateur est le parallèle 0. Les lignes de même longitude sont les méridiens. Elles joignent les deux pôles. On écrit toujours la latitude en premier."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un puits est noté 15° nord et 2° ouest. Que veut dire cette écriture, et dans quelle direction dois-tu aller pour rejoindre un village situé à 17° nord et 2° ouest ?",
+     "corrige": [
+      "Le puits se trouve à 15 degrés au nord de l’équateur et à 2 degrés à l’ouest du méridien de Greenwich.",
+      "Le village a la même longitude et une latitude plus grande. Il faut donc aller vers le nord."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Sur une carte sans quadrillage, tu situes un lieu par rapport à des repères connus : au nord d’un fleuve, à l’est d’une ville, près d’une frontière. Une bonne localisation va du grand vers le petit : le continent, la région, le pays, puis le lieu."
+    },
+    {
+     "t": "titre",
+     "texte": "Calculer avec une échelle"
+    },
+    {
+     "t": "definition",
+     "texte": "L’échelle est le rapport entre une distance sur la carte et la distance réelle. Une échelle de 1/1 000 000 signifie que 1 cm sur la carte représente 1 000 000 cm sur le terrain, donc 10 km."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{distance réelle} = \\text{distance sur la carte} \\times D"
+    },
+    {
+     "t": "p",
+     "texte": "Dans cette formule, $D$ est le dénominateur de l’échelle. Le résultat est d’abord dans la même unité que la mesure. Tu convertis ensuite : $1\\,\\text{km} = 100\\,000\\,\\text{cm}$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Sur une carte à l’échelle 1/2 000 000, deux villes sont séparées par 7 cm en ligne droite. Quelle est la distance réelle ?",
+     "corrige": [
+      "Distance en centimètres : $7 \\times 2\\,000\\,000 = 14\\,000\\,000$ cm.",
+      "On convertit : $14\\,000\\,000 \\div 100\\,000 = 140$ km.",
+      "La distance à vol d’oiseau est de 140 km. La route réelle est en général plus longue."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une grande échelle, comme 1/10 000, montre un petit espace avec beaucoup de détails. Une petite échelle, comme 1/10 000 000, montre un grand espace avec peu de détails. Compare les fractions, pas les nombres du bas."
+    },
+    {
+     "t": "titre",
+     "texte": "Les figurés"
+    },
+    {
+     "t": "definition",
+     "texte": "Un figuré est un signe dessiné qui représente une information. On distingue les figurés de surface, les figurés ponctuels et les figurés linéaires."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Figuré",
+      "Exemples",
+      "Pour montrer"
+     ],
+     "lignes": [
+      [
+       "De surface",
+       "Couleurs, hachures",
+       "Une zone : climat, culture"
+      ],
+      [
+       "Ponctuel",
+       "Point, carré, triangle",
+       "Un lieu : ville, mine"
+      ],
+      [
+       "Linéaire",
+       "Trait, flèche",
+       "Un axe ou un flux"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La taille d’un signe peut montrer une quantité : un gros cercle pour une grande ville, un petit cercle pour une petite ville. L’épaisseur d’une flèche peut montrer l’importance d’un flux, c’est à dire d’un déplacement de personnes, de marchandises ou d’argent."
+    },
+    {
+     "t": "p",
+     "texte": "Une couleur foncée indique une valeur forte, une couleur claire une valeur faible. Les couleurs chaudes, comme le rouge, attirent l’œil : réserve-les à ce qui est le plus important. Le bleu sert d’habitude à l’eau."
+    },
+    {
+     "t": "titre",
+     "texte": "La légende organisée"
+    },
+    {
+     "t": "p",
+     "texte": "Une légende n’est pas une liste en désordre. Elle se range en deux ou trois parties qui forment un plan. Par exemple, pour un croquis sur l’organisation d’un pays : les espaces les plus peuplés, les pôles d’activité, les axes d’échange. Chaque partie porte un titre."
+    },
+    {
+     "t": "methode",
+     "titre": "Réaliser un croquis en six étapes",
+     "etapes": [
+      "Lis le sujet deux fois et souligne l’espace et le thème.",
+      "Note au brouillon toutes les informations utiles, puis supprime celles qui ne répondent pas au sujet.",
+      "Range les informations restantes en deux ou trois parties avec des titres.",
+      "Choisis un figuré pour chaque information : surface, point ou ligne.",
+      "Dessine au crayon dans l’ordre : surfaces, puis lignes, puis points.",
+      "Écris les noms à l’horizontale, puis ajoute le titre, la légende, l’orientation et l’échelle."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Décris la légende d’un croquis qui montre « Les activités d’un pays imaginaire traversé par un fleuve ». Données fictives.",
+     "corrige": [
+      "Partie 1, les espaces agricoles : vert pour la zone des cultures, jaune pour la zone d’élevage.",
+      "Partie 2, les pôles : gros carré noir pour la capitale, petit triangle rouge pour la mine.",
+      "Partie 3, les échanges : trait bleu pour le fleuve, trait noir pour la route, flèche rouge épaisse vers le port du pays voisin.",
+      "Titre : « Des activités concentrées près du fleuve et tournées vers un port voisin »."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’utilise pas deux figurés presque pareils, et ne mets sur la carte aucun signe absent de la légende. Écrire un long texte sur le fond de carte le rend illisible."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Une carte est à l’échelle 1/500 000. Un canal mesure 12 cm sur la carte. Quelle est sa longueur réelle ?",
+     "corrige": [
+      "$12 \\times 500\\,000 = 6\\,000\\,000$ cm.",
+      "$6\\,000\\,000 \\div 100\\,000 = 60$ km. Le canal mesure 60 km."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Choisis un figuré pour chacune de ces informations : une ville de 1 000 000 d’habitants, une ville de 50 000 habitants, un chemin de fer, une zone désertique, un flux de migrants.",
+     "corrige": [
+      "La grande ville : un grand cercle plein. La petite ville : un petit cercle plein, de même couleur, car seule la taille change.",
+      "Le chemin de fer : un trait noir avec de petits tirets en travers. La zone désertique : un aplat jaune clair.",
+      "Le flux de migrants : une flèche, qui indique le sens du déplacement."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Règle du mois sec : pluies en mm inférieures au double de la température en degrés (convention)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-methodes-geographie-2",
+   "groupe": "Lire et construire : cartes, croquis, graphiques et tableaux",
+   "titre": "Leçon 2 : choisir et lire un graphique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un élu de ta commune présente trois images : une courbe des pluies, des bâtons pour les récoltes et un cercle coupé en parts pour le budget. Chaque image répond à une question différente. Si on se trompe d’image, on brouille le message."
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir le bon graphique"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Graphique",
+      "Il sert à montrer"
+     ],
+     "lignes": [
+      [
+       "Courbe",
+       "Une évolution dans le temps"
+      ],
+      [
+       "Diagramme en bâtons",
+       "Une comparaison de quantités"
+      ],
+      [
+       "Diagramme circulaire",
+       "La répartition d’un total"
+      ],
+      [
+       "Pyramide des âges",
+       "Une population par âge et sexe"
+      ],
+      [
+       "Diagramme climatique",
+       "Températures et pluies par mois"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La courbe"
+    },
+    {
+     "t": "p",
+     "texte": "L’axe horizontal porte le temps. L’axe vertical porte la quantité, avec son unité. Les graduations doivent être régulières : le même écart sur le papier représente toujours la même durée ou la même quantité."
+    },
+    {
+     "t": "methode",
+     "titre": "Commenter une courbe",
+     "etapes": [
+      "Présente : ce qui est mesuré, où, quand, en quelle unité, et la source.",
+      "Décris la tendance générale : hausse, baisse ou stabilité.",
+      "Découpe en périodes et cite des valeurs avec leurs dates.",
+      "Explique avec tes connaissances, puis dis ce que le document ne permet pas de savoir."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La production de riz d’une coopérative est de 40 tonnes en 2019, 46 en 2020, 38 en 2021, 52 en 2022 et 60 en 2023. Décris l’évolution.",
+     "corrige": [
+      "Tendance générale : la production passe de 40 à 60 tonnes entre 2019 et 2023, soit 20 tonnes de plus.",
+      "Il y a une rupture en 2021 : elle tombe de 46 à 38 tonnes.",
+      "Ensuite elle remonte fortement jusqu’à 60 tonnes.",
+      "Le document ne donne pas la cause de la baisse de 2021. On peut proposer une hypothèse, comme de mauvaises pluies, sans l’affirmer."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le diagramme en bâtons"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque bâton représente une catégorie : un village, un produit, une année. La hauteur du bâton est proportionnelle à la quantité. Tous les bâtons ont la même largeur et l’axe des quantités commence à zéro. Sinon, une petite différence paraît énorme."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire un diagramme en bâtons",
+     "etapes": [
+      "Repère la plus grande valeur, puis choisis une unité : par exemple 1 cm pour 10 tonnes.",
+      "Trace les deux axes et écris l’unité sur l’axe vertical.",
+      "Calcule la hauteur de chaque bâton avec ton unité.",
+      "Dessine les bâtons avec le même écart, écris les noms, le titre et la source."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Trois villages récoltent 30, 45 et 60 tonnes de maïs. Tu choisis 1 cm pour 10 tonnes. Quelles hauteurs dessines-tu ?",
+     "corrige": [
+      "$30 \\div 10 = 3$ cm, $45 \\div 10 = 4{,}5$ cm et $60 \\div 10 = 6$ cm.",
+      "Le troisième village récolte le double du premier : son bâton doit être deux fois plus haut."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le diagramme circulaire"
+    },
+    {
+     "t": "p",
+     "texte": "Le cercle entier représente 100 % du total, soit un angle de 360 degrés. Un pour cent correspond donc à 3,6 degrés."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{angle} = \\dfrac{\\text{valeur}}{\\text{total}} \\times 360^\\circ"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un village cultive 200 hectares : 90 de mil, 60 de sorgho et 50 de maïs. Calcule les parts et les angles.",
+     "corrige": [
+      "Mil : $90 \\div 200 = 45$ %, angle $0{,}45 \\times 360 = 162^\\circ$.",
+      "Sorgho : $60 \\div 200 = 30$ %, angle $108^\\circ$.",
+      "Maïs : $50 \\div 200 = 25$ %, angle $90^\\circ$.",
+      "Vérification : $162 + 108 + 90 = 360^\\circ$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le diagramme climatique"
+    },
+    {
+     "t": "p",
+     "texte": "Il montre les douze mois sur l’axe horizontal. Les pluies, en millimètres, sont des bâtons. Les températures, en degrés, forment une courbe. On considère souvent qu’un mois est sec quand les pluies en millimètres sont inférieures au double de la température en degrés."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. En mars, une station relève 32 degrés et 5 mm de pluie. En août, 27 degrés et 210 mm. Quels mois sont secs ?",
+     "corrige": [
+      "Mars : le double de la température est $2 \\times 32 = 64$. Comme $5 < 64$, mars est sec.",
+      "Août : $2 \\times 27 = 54$. Comme $210 > 54$, août est humide."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La pyramide des âges"
+    },
+    {
+     "t": "definition",
+     "texte": "La pyramide des âges est un double diagramme en bâtons horizontaux. Les hommes sont d’habitude à gauche, les femmes à droite. Les jeunes sont en bas, les personnes âgées en haut."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme",
+      "Signification"
+     ],
+     "lignes": [
+      [
+       "Base large, sommet étroit",
+       "Population jeune, forte natalité"
+      ],
+      [
+       "Base rétrécie",
+       "Baisse récente des naissances"
+      ],
+      [
+       "Haut large",
+       "Population vieillissante"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un creux dans la pyramide peut venir d’un événement ancien, comme une baisse des naissances ou un départ de migrants. Ne devine pas la cause sans un autre document."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel graphique choisis-tu pour montrer : la population d’une ville de 1960 à 2020 ; la part de chaque produit dans les exportations d’une année ; la comparaison des récoltes de cinq villages ?",
+     "corrige": [
+      "La population de 1960 à 2020 : une courbe, car c’est une évolution dans le temps.",
+      "La part de chaque produit : un diagramme circulaire, car on répartit un total.",
+      "Les cinq villages : un diagramme en bâtons, car on compare des quantités."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un pays exporte pour 800 milliards de F : 440 d’un minerai, 200 de coton et 160 d’autres produits. Calcule les parts et les angles d’un diagramme circulaire.",
+     "corrige": [
+      "Minerai : $440 \\div 800 = 55$ %, soit $198^\\circ$.",
+      "Coton : $200 \\div 800 = 25$ %, soit $90^\\circ$.",
+      "Autres : $160 \\div 800 = 20$ %, soit $72^\\circ$.",
+      "Vérification : $198 + 90 + 72 = 360^\\circ$."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Règle du mois sec : pluies en mm inférieures au double de la température en degrés (convention)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-methodes-geographie-3",
+   "groupe": "Lire et construire : cartes, croquis, graphiques et tableaux",
+   "titre": "Leçon 3 : calculer à partir d’un tableau",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux villes gagnent chacune 20 000 habitants en dix ans. La première en avait 40 000, la seconde 400 000. Le changement n’a pas du tout le même poids. Pour le voir, il faut calculer, pas seulement lire."
+    },
+    {
+     "t": "titre",
+     "texte": "La part en pourcentage"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{part} = \\dfrac{\\text{partie}}{\\text{total}} \\times 100"
+    },
+    {
+     "t": "p",
+     "texte": "La part répond à la question : quelle place occupe cet élément dans l’ensemble ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La variation et le taux de variation"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{variation} = V_{\\text{fin}} - V_{\\text{début}}"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{taux} = \\dfrac{V_{\\text{fin}} - V_{\\text{début}}}{V_{\\text{début}}} \\times 100"
+    },
+    {
+     "t": "p",
+     "texte": "La variation est en unités : habitants, tonnes, francs. Le taux de variation est en pourcentage. On divise toujours par la valeur du début."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. La ville A passe de 40 000 à 60 000 habitants. La ville B passe de 400 000 à 420 000. Compare.",
+     "corrige": [
+      "Les deux variations valent 20 000 habitants.",
+      "Taux de A : $20\\,000 \\div 40\\,000 = 50$ %.",
+      "Taux de B : $20\\,000 \\div 400\\,000 = 5$ %.",
+      "La ville A grandit beaucoup plus vite que la ville B."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Quand la variation est grande, on utilise le coefficient multiplicateur : la valeur de fin divisée par la valeur de début. Une valeur qui passe de 50 à 150 a été multipliée par 3, ce qui correspond à une hausse de 200 %."
+    },
+    {
+     "t": "attention",
+     "texte": "Une hausse de 20 % suivie d’une baisse de 20 % ne ramène pas au point de départ. Partant de 100, on obtient 120, puis 96."
+    },
+    {
+     "t": "titre",
+     "texte": "Point de pourcentage"
+    },
+    {
+     "t": "p",
+     "texte": "Quand une part passe de 30 % à 36 %, elle augmente de 6 points de pourcentage. Elle n’augmente pas de 6 % : le taux de variation de cette part est de 20 %."
+    },
+    {
+     "t": "titre",
+     "texte": "La densité"
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{densité} = \\dfrac{\\text{population}}{\\text{surface en km}^2}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une commune de 800 km² compte 36 000 habitants. Calcule sa densité.",
+     "corrige": [
+      "$36\\,000 \\div 800 = 45$ habitants par km².",
+      "C’est une moyenne. Les habitants peuvent être serrés près du fleuve et rares ailleurs."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les taux de la population"
+    },
+    {
+     "t": "p",
+     "texte": "Le taux de natalité est le nombre de naissances d’une année pour 1 000 habitants. Le taux de mortalité est le nombre de décès pour 1 000 habitants. Le signe qui veut dire pour mille s’écrit ‰."
+    },
+    {
+     "t": "formule",
+     "texte": "\\text{accroissement naturel} = \\text{natalité} - \\text{mortalité}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un district de 250 000 habitants enregistre 9 500 naissances et 2 000 décès en un an. Calcule les trois taux.",
+     "corrige": [
+      "Natalité : $9\\,500 \\div 250\\,000 \\times 1\\,000 = 38$ ‰.",
+      "Mortalité : $2\\,000 \\div 250\\,000 \\times 1\\,000 = 8$ ‰.",
+      "Accroissement naturel : $38 - 8 = 30$ ‰, soit 3 %."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un tableau"
+    },
+    {
+     "t": "methode",
+     "titre": "Exploiter un tableau",
+     "etapes": [
+      "Lis le titre, la date, la source et les unités.",
+      "Repère ce que disent les lignes et les colonnes.",
+      "Cherche la plus grande et la plus petite valeur.",
+      "Fais un ou deux calculs utiles : part ou taux de variation.",
+      "Rédige une réponse avec une idée, un chiffre et une explication."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. La production de mangues d’une région passe de 24 000 à 30 000 tonnes. Calcule la variation, le taux de variation et le coefficient multiplicateur.",
+     "corrige": [
+      "Variation : $30\\,000 - 24\\,000 = 6\\,000$ tonnes.",
+      "Taux : $6\\,000 \\div 24\\,000 = 25$ %.",
+      "Coefficient : $30\\,000 \\div 24\\,000 = 1{,}25$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Dans un pays, la part des citadins passe de 25 % à 40 %. Exprime la hausse de deux façons.",
+     "corrige": [
+      "En points : $40 - 25 = 15$ points de pourcentage.",
+      "En taux de variation de la part : $15 \\div 25 = 60$ %."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Règle du mois sec : pluies en mm inférieures au double de la température en degrés (convention)"
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--f-methodes-geographie-4",
+   "groupe": "Lire et construire : cartes, croquis, graphiques et tableaux",
+   "titre": "Exercices corrigés : cartes, graphiques et calculs",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices mêlent cartes, graphiques et calculs. Fais chacun au brouillon avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. À l’échelle 1/250 000, quelle distance réelle représentent 8 cm ?",
+     "corrige": [
+      "$8 \\times 250\\,000 = 2\\,000\\,000$ cm, soit 20 km."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Une région de 15 000 km² compte 600 000 habitants. Calcule sa densité.",
+     "corrige": [
+      "$600\\,000 \\div 15\\,000 = 40$ habitants par km²."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Sur 500 ménages, 125 ont l’eau courante. Quelle est la part de ces ménages et quel angle occupe-t-elle dans un diagramme circulaire ?",
+     "corrige": [
+      "$125 \\div 500 = 25$ %.",
+      "Angle : $0{,}25 \\times 360 = 90^\\circ$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Consolidation"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Deux villages sont distants de 45 km. Sur ta carte, l’échelle est 1/1 500 000. Quelle longueur mesures-tu sur la carte ?",
+     "corrige": [
+      "45 km valent $4\\,500\\,000$ cm.",
+      "Longueur sur la carte : $4\\,500\\,000 \\div 1\\,500\\,000 = 3$ cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Voici les exportations d’un pays en milliards de F.\n2015 : or 600, coton 250.\n2025 : or 1 500, coton 300.\nCompare les deux produits.",
+     "corrige": [
+      "Or : $(1\\,500 - 600) \\div 600 = 150$ %.",
+      "Coton : $(300 - 250) \\div 250 = 20$ %.",
+      "Part de l’or parmi ces deux produits : $600 \\div 850 \\approx 70{,}6$ % en 2015 et $1\\,500 \\div 1\\,800 \\approx 83{,}3$ % en 2025.",
+      "Les deux produits progressent, mais l’or beaucoup plus vite. La dépendance à l’or augmente."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Une ville a une température de 33 degrés et 20 mm de pluie en mai, 29 degrés et 130 mm en juillet. Les mois sont-ils secs ?",
+     "corrige": [
+      "Mai : $2 \\times 33 = 66$, et $20 < 66$ : mois sec.",
+      "Juillet : $2 \\times 29 = 58$, et $130 > 58$ : mois humide."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Type examen"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude de document. Données fictives. Commune de Sirakoro : population 12 000 en 2010 et 21 000 en 2025. Surface cultivée : 4 000 hectares en 2010 et 4 600 en 2025.\n1. Calcule les deux taux de variation.\n2. Calcule la surface cultivée par habitant aux deux dates.\n3. Quel problème apparaît ? Propose deux réponses possibles.",
+     "corrige": [
+      "1. Population : $9\\,000 \\div 12\\,000 = 75$ %. Surface : $600 \\div 4\\,000 = 15$ %.",
+      "2. En 2010 : $4\\,000 \\div 12\\,000 \\approx 0{,}33$ hectare par habitant. En 2025 : $4\\,600 \\div 21\\,000 \\approx 0{,}22$.",
+      "3. La population grandit bien plus vite que la surface cultivée : chaque habitant dispose de moins de terre. On peut chercher à produire plus sur chaque hectare, par l’irrigation ou de meilleures semences, et développer d’autres activités comme la transformation des produits."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Construis la légende d’un croquis sur le sujet « Une région fictive entre fleuve et désert ». Données fictives : un fleuve au sud, des rizières sur ses bords, des troupeaux au nord, deux villes, une route, un marché qui attire les éleveurs. Ajoute un titre et l’ordre du dessin.",
+     "corrige": [
+      "Titre : « Une région organisée autour de son fleuve ».",
+      "Partie 1, le milieu et ses usages : bleu pour le fleuve, vert pour les rizières, jaune pour la zone pastorale, c’est à dire consacrée à l’élevage.",
+      "Partie 2, les lieux importants : deux cercles noirs de tailles différentes pour les villes, un carré rouge pour le marché.",
+      "Partie 3, les circulations : trait noir pour la route, flèches orange du nord vers le marché.",
+      "Ordre : les surfaces d’abord, puis le fleuve, la route et les flèches, enfin les villes, le marché et les noms."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le commentaire de cette courbe décrite. Données fictives. Fréquentation d’un marché hebdomadaire : 800 personnes en 2018, 1 200 en 2020, 900 en 2022, 1 800 en 2024.",
+     "corrige": [
+      "Présentation : la courbe montre le nombre de personnes présentes sur un marché hebdomadaire de 2018 à 2024.",
+      "Tendance : la fréquentation passe de 800 à 1 800 personnes, soit $1\\,000 \\div 800 = 125$ % de hausse.",
+      "Périodes : hausse de 2018 à 2020, baisse de $300 \\div 1\\,200 = 25$ % entre 2020 et 2022, puis doublement de 900 à 1 800.",
+      "Limite : le document ne dit pas la cause des changements. Pour l’expliquer, il faudrait des informations sur les routes, la sécurité, les récoltes ou le calendrier des relevés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Plan de composition modèle"
+    },
+    {
+     "t": "p",
+     "texte": "Sujet : « Pourquoi la carte est-elle un outil utile au géographe ? » Introduction : définir la carte, puis poser la question de ses apports et de ses limites. Partie 1 : la carte localise et mesure grâce à l’échelle et à l’orientation. Partie 2 : elle montre des répartitions et des relations grâce aux figurés. Partie 3 : elle simplifie et choisit, donc il faut lire son titre, sa date et sa source. Conclusion : la carte aide à raisonner à condition d’être lue avec esprit critique."
+    },
+    {
+     "t": "titre",
+     "texte": "Grille de relecture avant de rendre"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Point",
+      "Je vérifie que"
+     ],
+     "lignes": [
+      [
+       "Titre",
+       "Il dit le sujet et le lieu"
+      ],
+      [
+       "Légende",
+       "Tous les signes y figurent"
+      ],
+      [
+       "Couleurs",
+       "Elles suivent un ordre logique"
+      ],
+      [
+       "Noms",
+       "Ils sont lisibles et à l’horizontale"
+      ],
+      [
+       "Chiffres",
+       "Unité et date sont écrites"
+      ],
+      [
+       "Commentaire",
+       "Chaque idée a une preuve"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Garde quelques minutes pour cette relecture. Beaucoup de points se perdent sur un titre oublié, une unité absente ou un signe qui ne figure pas dans la légende, alors que le travail de fond était juste."
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais vérifier le titre, la date, la source, la légende, l’échelle et l’orientation.",
+      "Je sais passer d’une distance sur la carte à une distance réelle, et l’inverse.",
+      "Je sais choisir un figuré et organiser une légende.",
+      "Je sais choisir un graphique et le commenter.",
+      "Je sais calculer une part, un taux de variation, un angle, une densité et un accroissement naturel.",
+      "Je sais dire ce qu’un document ne permet pas de savoir."
+     ]
+    }
+   ],
+   "a_verifier": [
+    "Règle du mois sec : pluies en mm inférieures au double de la température en degrés (convention)"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "10E-COM-histoire-geographie--q-afrique-ouest",
+   "groupe": "L’Afrique de l’Ouest et ses organisations régionales",
+   "titre": "Quiz : l’Afrique de l’Ouest",
+   "questions": [
+    {
+     "q": "Quand la CEDEAO a-t-elle été créée ?",
+     "choix": [
+      "1963",
+      "1975",
+      "1994",
+      "2002"
+     ],
+     "bonne": 1,
+     "explication": "Elle est créée à Lagos le 28 mai 1975."
+    },
+    {
+     "q": "Combien d’États compte la CEDEAO depuis le 29 janvier 2025 ?",
+     "choix": [
+      "8",
+      "10",
+      "12",
+      "15"
+     ],
+     "bonne": 2,
+     "explication": "Elle en comptait quinze ; le Mali, le Burkina Faso et le Niger l’ont quittée."
+    },
+    {
+     "q": "Lequel de ces pays est membre de l’UEMOA mais pas de la CEDEAO ?",
+     "choix": [
+      "Mali",
+      "Ghana",
+      "Nigeria",
+      "Sénégal"
+     ],
+     "bonne": 0,
+     "explication": "Le Mali est resté dans l’UEMOA après avoir quitté la CEDEAO."
+    },
+    {
+     "q": "Où la charte qui crée l’AES a-t-elle été signée ?",
+     "choix": [
+      "Niamey",
+      "Ouagadougou",
+      "Abuja",
+      "Bamako"
+     ],
+     "bonne": 3,
+     "explication": "La charte du Liptako-Gourma est signée à Bamako le 16 septembre 2023."
+    },
+    {
+     "q": "Quelle organisation s’occupe du fleuve Sénégal ?",
+     "choix": [
+      "ABN",
+      "OMVS",
+      "CILSS"
+     ],
+     "bonne": 1,
+     "explication": "L’OMVS est l’organisation de mise en valeur du fleuve Sénégal."
+    },
+    {
+     "q": "Lequel de ces pays est enclavé ?",
+     "choix": [
+      "Togo",
+      "Guinée",
+      "Niger",
+      "Gambie"
+     ],
+     "bonne": 2,
+     "explication": "Le Niger n’a aucun accès à la mer."
+    },
+    {
+     "q": "Quelle banque centrale émet le franc CFA de l’UEMOA ?",
+     "choix": [
+      "La BCEAO",
+      "La banque confédérale de l’AES",
+      "La Banque mondiale"
+     ],
+     "bonne": 0,
+     "explication": "La BCEAO, dont le siège est à Dakar."
+    },
+    {
+     "q": "Que désigne la transhumance ?",
+     "choix": [
+      "L’exode vers la ville",
+      "Le déplacement saisonnier des troupeaux",
+      "Le commerce entre deux ports"
+     ],
+     "bonne": 1,
+     "explication": "Les bergers déplacent les troupeaux selon l’eau et les pâturages."
+    },
+    {
+     "q": "Quel pays de la région est le plus peuplé ?",
+     "choix": [
+      "Ghana",
+      "Côte d’Ivoire",
+      "Niger",
+      "Nigeria"
+     ],
+     "bonne": 3,
+     "explication": "Le Nigeria compte plus de 200 millions d’habitants."
+    },
+    {
+     "q": "Quel organisme est consacré à la sécheresse au Sahel ?",
+     "choix": [
+      "OMVS",
+      "UEMOA",
+      "CILSS"
+     ],
+     "bonne": 2,
+     "explication": "Le CILSS, dont le siège est à Ouagadougou."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--q-mali-economie",
+   "groupe": "Le Mali : agriculture, élevage, mines et échanges",
+   "titre": "Quiz : l’économie du Mali",
+   "questions": [
+    {
+     "q": "Laquelle est une culture de rente importante au Mali ?",
+     "choix": [
+      "Le mil",
+      "Le coton",
+      "Le sorgho",
+      "Le fonio"
+     ],
+     "bonne": 1,
+     "explication": "Le coton est surtout destiné à la vente à l’étranger."
+    },
+    {
+     "q": "Où se trouve l’Office du Niger ?",
+     "choix": [
+      "Autour de Niono",
+      "Autour de Kayes",
+      "Autour de Kidal"
+     ],
+     "bonne": 0,
+     "explication": "C’est la grande zone irriguée près de Niono."
+    },
+    {
+     "q": "Que fait la CMDT ?",
+     "choix": [
+      "Elle exploite l’or",
+      "Elle gère le chemin de fer",
+      "Elle encadre la filière du coton"
+     ],
+     "bonne": 2,
+     "explication": "Elle fournit des intrants, achète et égrène le coton."
+    },
+    {
+     "q": "Quel est le premier produit d’exportation du Mali ?",
+     "choix": [
+      "Le riz",
+      "Le poisson",
+      "Le ciment",
+      "L’or"
+     ],
+     "bonne": 3,
+     "explication": "L’or domine largement les exportations."
+    },
+    {
+     "q": "Que désigne l’orpaillage ?",
+     "choix": [
+      "L’élevage mobile",
+      "L’extraction artisanale de l’or",
+      "Le filage du coton"
+     ],
+     "bonne": 1,
+     "explication": "Il utilise des moyens simples ou de petites machines."
+    },
+    {
+     "q": "Dans la transhumance, le troupeau :",
+     "choix": [
+      "reste à l’enclos",
+      "est vendu chaque mois",
+      "se déplace selon la saison"
+     ],
+     "bonne": 2,
+     "explication": "Les déplacements suivent l’eau et les pâturages."
+    },
+    {
+     "q": "Quel métal utilisé dans les batteries est extrait à Goulamina ?",
+     "choix": [
+      "Le lithium",
+      "Le fer",
+      "Le cuivre"
+     ],
+     "bonne": 0,
+     "explication": "La mine produit du minerai de lithium."
+    },
+    {
+     "q": "Pourquoi le Mali utilise-t-il les ports voisins ?",
+     "choix": [
+      "Il est insulaire",
+      "Il est enclavé",
+      "Le Niger n’existe pas"
+     ],
+     "bonne": 1,
+     "explication": "Il n’a aucun accès à la mer."
+    },
+    {
+     "q": "Données fictives. Des exportations passent de 1 600 à 2 000 milliards de F. La hausse est de :",
+     "choix": [
+      "20 %",
+      "40 %",
+      "25 %",
+      "400 %"
+     ],
+     "bonne": 2,
+     "explication": "$400 \\div 1\\,600 = 25$ %."
+    },
+    {
+     "q": "Lequel de ces systèmes dépend seulement de la pluie ?",
+     "choix": [
+      "La culture pluviale",
+      "La culture irriguée par pompe",
+      "La pisciculture en bassin"
+     ],
+     "bonne": 0,
+     "explication": "La culture pluviale n’utilise que l’eau de pluie."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--q-mali-milieux",
+   "groupe": "Le Mali : relief, climats et eaux",
+   "titre": "Quiz : relief, climats et eaux du Mali",
+   "questions": [
+    {
+     "q": "Combien de pays sont voisins du Mali ?",
+     "choix": [
+      "5",
+      "6",
+      "7",
+      "9"
+     ],
+     "bonne": 2,
+     "explication": "Sept : Algérie, Niger, Burkina Faso, Côte d’Ivoire, Guinée, Sénégal, Mauritanie."
+    },
+    {
+     "q": "Quel est le point le plus élevé du Mali ?",
+     "choix": [
+      "Le Hombori Tondo",
+      "L’Adrar des Ifoghas",
+      "Le plateau mandingue"
+     ],
+     "bonne": 0,
+     "explication": "Il atteint 1 155 m."
+    },
+    {
+     "q": "Quel vent apporte les pluies ?",
+     "choix": [
+      "L’harmattan",
+      "La mousson",
+      "Le vent du Sahara"
+     ],
+     "bonne": 1,
+     "explication": "La mousson vient de l’océan, par le sud ouest."
+    },
+    {
+     "q": "Quelle zone occupe le sud du pays ?",
+     "choix": [
+      "Saharienne",
+      "Sahélienne",
+      "Équatoriale",
+      "Soudanienne"
+     ],
+     "bonne": 3,
+     "explication": "C’est la zone la plus arrosée du Mali."
+    },
+    {
+     "q": "Où le Niger prend-il sa source ?",
+     "choix": [
+      "Au Mali",
+      "Au Nigeria",
+      "En Guinée"
+     ],
+     "bonne": 2,
+     "explication": "Il naît en Guinée et finit au Nigeria."
+    },
+    {
+     "q": "Dans quelle ville le Bani rejoint-il le Niger ?",
+     "choix": [
+      "Mopti",
+      "Kayes",
+      "Gao",
+      "Sikasso"
+     ],
+     "bonne": 0,
+     "explication": "Le confluent est à Mopti."
+    },
+    {
+     "q": "Le fleuve Sénégal se forme à :",
+     "choix": [
+      "Ségou",
+      "Bafoulabé",
+      "Koulikoro"
+     ],
+     "bonne": 1,
+     "explication": "Le Bafing et le Bakoye s’y rejoignent."
+    },
+    {
+     "q": "Quel barrage sert à irriguer les terres de l’Office du Niger ?",
+     "choix": [
+      "Manantali",
+      "Sélingué",
+      "Markala"
+     ],
+     "bonne": 2,
+     "explication": "Il relève le niveau du Niger vers les canaux."
+    },
+    {
+     "q": "Que désigne l’étiage ?",
+     "choix": [
+      "La plus forte crue",
+      "Les plus basses eaux",
+      "La saison des pluies"
+     ],
+     "bonne": 1,
+     "explication": "C’est le moment où le niveau du fleuve est le plus bas."
+    },
+    {
+     "q": "Une isohyète joint les points :",
+     "choix": [
+      "de même altitude",
+      "de même température",
+      "de même densité",
+      "de même quantité de pluie"
+     ],
+     "bonne": 3,
+     "explication": "Elle sert à tracer les zones pluviométriques."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--q-mali-population",
+   "groupe": "Le Mali : population et villes",
+   "titre": "Quiz : population et villes du Mali",
+   "questions": [
+    {
+     "q": "Combien d’habitants l’INSTAT a-t-il comptés en 2022 ?",
+     "choix": [
+      "Environ 14,5 millions",
+      "Environ 18 millions",
+      "Environ 22,4 millions",
+      "Environ 30 millions"
+     ],
+     "bonne": 2,
+     "explication": "Le résultat est de 22 395 489 habitants."
+    },
+    {
+     "q": "Quelle était la densité moyenne en 2022 ?",
+     "choix": [
+      "18 habitants par km²",
+      "80 habitants par km²",
+      "150 habitants par km²"
+     ],
+     "bonne": 0,
+     "explication": "Selon l’INSTAT, 18 habitants par km²."
+    },
+    {
+     "q": "Quelle part de la population avait moins de 15 ans en 2022 ?",
+     "choix": [
+      "Environ 15 %",
+      "Environ 47 %",
+      "Environ 70 %"
+     ],
+     "bonne": 1,
+     "explication": "Selon l’INSTAT, 47,2 %."
+    },
+    {
+     "q": "En 2022, les Maliens vivaient surtout :",
+     "choix": [
+      "à Bamako",
+      "en ville",
+      "au nord",
+      "à la campagne"
+     ],
+     "bonne": 3,
+     "explication": "Environ 69,6 % vivaient en milieu rural."
+    },
+    {
+     "q": "Quelle ville est la capitale ?",
+     "choix": [
+      "Sikasso",
+      "Ségou",
+      "Bamako"
+     ],
+     "bonne": 2,
+     "explication": "Bamako est la capitale et la plus grande ville."
+    },
+    {
+     "q": "La croissance de la population vient surtout :",
+     "choix": [
+      "de l’accroissement naturel",
+      "de l’arrivée d’étrangers",
+      "de la baisse des naissances"
+     ],
+     "bonne": 0,
+     "explication": "Les naissances sont beaucoup plus nombreuses que les décès."
+    },
+    {
+     "q": "Que désigne l’exode rural ?",
+     "choix": [
+      "Le départ vers la campagne",
+      "Le départ des campagnes vers les villes",
+      "Le déplacement des troupeaux"
+     ],
+     "bonne": 1,
+     "explication": "C’est le départ durable des ruraux vers les villes."
+    },
+    {
+     "q": "Quelle région avait le moins d’habitants en 2022 ?",
+     "choix": [
+      "Ségou",
+      "Sikasso",
+      "Mopti",
+      "Kidal"
+     ],
+     "bonne": 3,
+     "explication": "Kidal comptait 83 192 habitants."
+    },
+    {
+     "q": "Comment appelle-t-on une personne qui a fui son village sans quitter le pays ?",
+     "choix": [
+      "Un réfugié",
+      "Un expatrié",
+      "Un déplacé interne"
+     ],
+     "bonne": 2,
+     "explication": "Elle n’a franchi aucune frontière."
+    },
+    {
+     "q": "Que veut dire un taux d’accroissement de 3,3 % par an ?",
+     "choix": [
+      "3,3 naissances par femme",
+      "En moyenne 3,3 habitants de plus pour 100 chaque année",
+      "3,3 habitants par km²"
+     ],
+     "bonne": 1,
+     "explication": "C’est la hausse annuelle moyenne pour cent habitants."
+    }
+   ]
+  },
+  {
+   "id": "10E-COM-histoire-geographie--q-methodes-geographie",
+   "groupe": "Lire et construire : cartes, croquis, graphiques et tableaux",
+   "titre": "Quiz : cartes, graphiques et tableaux",
+   "questions": [
+    {
+     "q": "À l’échelle 1/1 000 000, que représente 1 cm ?",
+     "choix": [
+      "1 km",
+      "10 km",
+      "100 km",
+      "1 000 km"
+     ],
+     "bonne": 1,
+     "explication": "1 cm représente 1 000 000 cm, soit 10 km."
+    },
+    {
+     "q": "Quelle échelle montre le plus de détails ?",
+     "choix": [
+      "1/10 000",
+      "1/200 000",
+      "1/5 000 000"
+     ],
+     "bonne": 0,
+     "explication": "1/10 000 est la plus grande fraction : c’est la plus grande échelle."
+    },
+    {
+     "q": "Quel figuré convient pour une mine ?",
+     "choix": [
+      "Une flèche",
+      "Un aplat de couleur",
+      "Un figuré ponctuel"
+     ],
+     "bonne": 2,
+     "explication": "Une mine est un lieu précis : on la montre avec un signe ponctuel."
+    },
+    {
+     "q": "Quel graphique montre le mieux la répartition d’un budget ?",
+     "choix": [
+      "Une courbe",
+      "Une pyramide des âges",
+      "Un croquis",
+      "Un diagramme circulaire"
+     ],
+     "bonne": 3,
+     "explication": "Le cercle représente le total, et chaque secteur une part."
+    },
+    {
+     "q": "Quel angle représente 15 % dans un diagramme circulaire ?",
+     "choix": [
+      "15 degrés",
+      "54 degrés",
+      "150 degrés",
+      "36 degrés"
+     ],
+     "bonne": 1,
+     "explication": "$0{,}15 \\times 360 = 54$ degrés."
+    },
+    {
+     "q": "Une valeur passe de 80 à 100. Quel est son taux de variation ?",
+     "choix": [
+      "25 %",
+      "20 %",
+      "80 %"
+     ],
+     "bonne": 0,
+     "explication": "$(100 - 80) \\div 80 = 25$ %. On divise par la valeur du début."
+    },
+    {
+     "q": "Une part passe de 10 % à 15 %. Elle augmente de :",
+     "choix": [
+      "5 %",
+      "15 points",
+      "50 points",
+      "5 points"
+     ],
+     "bonne": 3,
+     "explication": "La différence de deux pourcentages s’exprime en points."
+    },
+    {
+     "q": "Une zone de 2 000 km² compte 90 000 habitants. Sa densité est :",
+     "choix": [
+      "22 habitants par km²",
+      "180 habitants par km²",
+      "45 habitants par km²"
+     ],
+     "bonne": 2,
+     "explication": "$90\\,000 \\div 2\\,000 = 45$."
+    },
+    {
+     "q": "Natalité 40 ‰, mortalité 10 ‰. L’accroissement naturel est :",
+     "choix": [
+      "50 ‰",
+      "30 ‰",
+      "4 ‰"
+     ],
+     "bonne": 1,
+     "explication": "On soustrait la mortalité de la natalité : 30 ‰, soit 3 %."
+    },
+    {
+     "q": "Dans quel ordre dessine-t-on un croquis ?",
+     "choix": [
+      "Points, lignes, surfaces",
+      "Noms, points, surfaces",
+      "Surfaces, lignes, points"
+     ],
+     "bonne": 2,
+     "explication": "Les surfaces d’abord, pour ne pas cacher les lignes et les points."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

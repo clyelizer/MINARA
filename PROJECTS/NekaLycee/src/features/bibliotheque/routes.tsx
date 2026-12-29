@@ -83,6 +83,7 @@ function Lecteur() {
   return <><EnTete titre={f.titre} retour={ch && r.chapitres.length === 1 ? { vers: `/cours/chapitre/${ch}`, texte: 'Chapitre' } : r.groupe ? { vers: `/cours/${r.matieres[0]}`, texte: 'Matière' } : { vers: `/bibliotheque/${r.id}`, texte: 'Fiche du document' }} />
     <div className="lecteur"><div className="pile" style={{ marginBlockEnd: 20 }}><ProvenanceRessource r={r} /><div className="rangee"><Telecharger ressources={[r]} /><BoutonFavori r={r} /></div></div>
       <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}
+        {f.a_verifier && <details className="doutes"><summary>Faits de ce chapitre encore à vérifier ({f.a_verifier.length})</summary><p>Ils sont écrits de mémoire, sans source lue. Un enseignant doit les confirmer.</p><ul className="puces">{f.a_verifier.map((t) => <li key={t}>{t}</li>)}</ul></details>}
         {suivante && <p><Link className="btn principal" to={`/bibliotheque/lire/${suivante.interne}`}>{/^Exercices/.test(suivante.titre) ? 'Passer aux exercices' : 'Leçon suivante'}<Icone nom="caret-right" /></Link></p>}</article>
       <aside className="notes-marge"><ChampNote lien={{ ressource: r.id }} aide="Visibles par toi seul, sur cet appareil." /></aside></div></>
 }
