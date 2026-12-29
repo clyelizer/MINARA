@@ -83,14 +83,21 @@ function Lecteur() {
       <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}</article>
       <aside className="notes-marge"><ChampNote lien={{ ressource: r.id }} aide="Visibles par toi seul, sur cet appareil." /></aside></div></>
 }
+const NIVEAUX = { 1: 'Application directe', 2: 'Pour consolider', 3: 'Pour approfondir' }
+const Etapes = ({ l }: { l: string | string[] }) => <div className="pile">{(typeof l === 'string' ? [l] : l).map((t) => <p key={t}><Texte>{t}</Texte></p>)}</div>
 function UnBloc({ b, n }: { b: Bloc; n: number }) {
   switch (b.t) {
     case 'titre': return <h2><Texte>{b.texte}</Texte></h2>
     case 'p': return <p><Texte>{b.texte}</Texte></p>
     case 'formule': return <FormuleBloc tex={b.texte} />
     case 'retenir': return <div className="retenir"><strong>À retenir</strong><p><Texte>{b.texte}</Texte></p></div>
+    case 'definition': return <div className="retenir def"><strong>Définition</strong><p><Texte>{b.texte}</Texte></p></div>
+    case 'attention': return <div className="retenir piege"><strong>Attention</strong><p><Texte>{b.texte}</Texte></p></div>
+    case 'methode': return <div className="retenir"><strong><Texte>{`Méthode : ${b.titre}`}</Texte></strong><ol className="etapes">{b.etapes.map((t) => <li key={t}><Texte>{t}</Texte></li>)}</ol></div>
+    case 'exemple': return <section className="exemple"><h3>Exemple</h3><p><Texte>{b.enonce}</Texte></p><Etapes l={b.corrige} /></section>
+    case 'tableau': return <div className="tableau" tabIndex={0} role="group" aria-label="Tableau"><table><thead><tr>{b.entetes.map((t, i) => <th key={i} scope="col">{t && <Texte>{t}</Texte>}</th>)}</tr></thead><tbody>{b.lignes.map((l, i) => <tr key={i}>{l.map((t, j) => (j ? <td key={j}><Texte>{t}</Texte></td> : <th key={j} scope="row"><Texte>{t}</Texte></th>))}</tr>)}</tbody></table></div>
     case 'liste': return <ul className="puces">{b.items.map((t) => <li key={t}><Texte>{t}</Texte></li>)}</ul>
-    case 'exercice': return <section className="exo"><span className="num" aria-hidden="true">Ex. {n}</span><h3 className="sr">Exercice {n}</h3><p><Texte>{b.enonce}</Texte></p><details><summary>Voir le corrigé</summary><p><Texte>{b.corrige}</Texte></p></details></section>
+    case 'exercice': return <section className="exo"><span className="num" aria-hidden="true">Ex. {n}</span><h3 className="sr">Exercice {n}</h3>{b.niveau && <p className="petit second">{NIVEAUX[b.niveau]}</p>}<p><Texte>{b.enonce}</Texte></p><details><summary>Voir le corrigé</summary><Etapes l={b.corrige} /></details></section>
   }
 }
 const Introuvable = () => <><EnTete titre="Document introuvable" retour={{ vers: '/bibliotheque', texte: 'Bibliothèque' }} /><Vide action={<Link className="btn" to="/bibliotheque">Ouvrir la bibliothèque</Link>}>Ce document n’existe pas ou a été retiré.</Vide></>

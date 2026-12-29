@@ -7,22 +7,36 @@ const ref = lire('src/data/referentiel.json')
 const matieres = new Map(ref.matieres.map((m) => [m.id, m]))
 const erreurs = [], ids = new Set(), fiches = [], quiz = [], sujets = []
 const non = (ou, quoi) => erreurs.push(`${ou} : ${quoi}`)
-const formule = (ou, tex) => { try { katex.renderToString(tex, { throwOnError: true, strict: 'ignore' }) } catch (e) { non(ou, `formule illisible « ${tex} » (${e.message})`) } }
+const formule = (ou, tex) => { if (/[\u0000-\u0009\u000b-\u001f]/.test(tex)) non(ou, `caractère invisible dans « ${tex} »`); try { katex.renderToString(tex, { throwOnError: true, strict: 'ignore' }) } catch (e) { non(ou, `formule illisible « ${tex} » (${e.message})`) } }
 function texte(ou, t, mini = 1) {
   if (typeof t !== 'string' || t.trim().length < mini) return non(ou, 'texte absent ou trop court')
   if ((t.match(/\$/g) ?? []).length % 2) return non(ou, 'nombre impair de $')
   t.split(/\$([^$]+)\$/).forEach((s, i) => (i % 2 ? formule(ou, s) : /\\[a-z]+|\*\*|<\/?[a-z]/i.test(s) && non(ou, `code hors formule : « ${s.slice(0, 60)} »`)))
+  if (/[\u0000-\u0008\u0009\u000b-\u001f]/.test(t)) non(ou, `caractère invisible, formule abîmée : « ${t.slice(0, 60)} »`)
   if (/https?:\/\//.test(t)) non(ou, 'pas de lien dans un texte')
 }
 const id = (ou, v, prefixe) => { if (typeof v !== 'string' || !v.startsWith(prefixe) || !/^[A-Za-z0-9-]+$/.test(v)) non(ou, `identifiant attendu : ${prefixe}…`); if (ids.has(v)) non(ou, `identifiant en double ${v}`); ids.add(v) }
-const BLOCS = ['titre', 'p', 'formule', 'retenir', 'liste', 'exercice']
+const BLOCS = ['titre', 'p', 'formule', 'retenir', 'definition', 'attention', 'liste', 'methode', 'tableau', 'exemple', 'exercice']
+const plusieurs = (o, l, mini = 1) => (Array.isArray(l) && l.length ? l : [undefined]).forEach((t) => texte(o, t, mini))
+// « --lot fichier… » contrôle des brouillons d'un chapitre avant assemblage : rien n'est écrit, et un volume minimal est exigé.
+const lots = process.argv.includes('--lot') ? process.argv.slice(process.argv.indexOf('--lot') + 1) : null
+const mots = (x) => (typeof x === 'string' ? x.split(/\s+/).length : Array.isArray(x) ? x.reduce((s, y) => s + mots(y), 0) : x && typeof x === 'object' ? Object.values(x).reduce((s, y) => s + mots(y), 0) : 0)
 
-for (const f of readdirSync('contenu').filter((x) => x.endsWith('.json')).sort()) {
-  let l; try { l = lire(`contenu/${f}`) } catch (e) { non(f, `JSON illisible (${e.message})`); continue }
+for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')).sort()) {
+  let l; try { l = lire(lots ? f : `contenu/${f}`) } catch (e) { non(f, `JSON illisible (${e.message})`); continue }
   const m = matieres.get(l.matiere)
-  if (!m || f !== `${l.matiere}.json`) { non(f, 'matière inconnue, ou nom de fichier différent'); continue }
+  if (!m || (!lots && f !== `${l.matiere}.json`)) { non(f, 'matière inconnue, ou nom de fichier différent'); continue }
   const chapitres = new Map(m.modules.flatMap((x) => x.chapitres).map((c) => [c.id, c]))
   const place = (ou, c) => { if (c !== undefined && !chapitres.has(c)) non(ou, `chapitre inconnu ${c}`) }
+  if (lots) {
+    const n = mots(l.fiches?.map((x) => x.blocs)), ex = l.fiches?.flatMap((x) => x.blocs).filter((b) => b.t === 'exercice').length ?? 0, q = l.quiz?.reduce((s, x) => s + (x.questions?.length ?? 0), 0) ?? 0
+    if (n < 2500) non(f, `trop court : ${n} mots, il en faut au moins 2 500`)
+    if ((l.fiches?.length ?? 0) < 3) non(f, 'au moins 2 leçons et 1 feuille d’exercices')
+    if (ex < 8) non(f, `${ex} exercices, il en faut au moins 8`)
+    if (q < 10) non(f, `${q} questions de quiz, il en faut au moins 10`)
+    if (/—|–/.test(JSON.stringify(l.fiches))) non(f, 'tiret long interdit')
+    console.log(`${f} : ${l.fiches?.length} fiches, ${n} mots, ${ex} exercices, ${q} questions`)
+  }
   for (const x of l.fiches ?? []) {
     const ou = `${f} > ${x.id}`
     id(ou, x.id, `${m.id}--f-`); place(ou, x.chapitre); texte(ou, x.titre, 4)
@@ -30,9 +44,9 @@ for (const f of readdirSync('contenu').filter((x) => x.endsWith('.json')).sort()
     x.blocs.forEach((b, i) => {
       const o = `${ou} bloc ${i + 1}`
       if (!BLOCS.includes(b.t)) return non(o, `type inconnu ${b.t}`)
-      if (b.t === 'formule') formule(o, b.texte ?? ''); else if (b.t === 'liste') (b.items?.length ? b.items : [undefined]).forEach((t) => texte(o, t)); else if (b.t === 'exercice') { texte(o, b.enonce, 10); texte(o, b.corrige, 5) } else texte(o, b.texte)
+      if (b.t === 'formule') formule(o, b.texte ?? ''); else if (b.t === 'liste') plusieurs(o, b.items); else if (b.t === 'methode') { texte(o, b.titre, 4); plusieurs(o, b.etapes) } else if (b.t === 'tableau') { if (!(b.entetes?.length >= 2 && b.lignes?.length && b.lignes.every((r) => r.length === b.entetes.length))) return non(o, 'tableau : même nombre de cases partout'); [...b.entetes.slice(1), ...b.lignes.flat()].forEach((t) => texte(o, t)) } else if (b.t === 'exemple' || b.t === 'exercice') { texte(o, b.enonce, 10); plusieurs(o, typeof b.corrige === 'string' ? [b.corrige] : b.corrige); if (b.niveau !== undefined && ![1, 2, 3].includes(b.niveau)) non(o, 'niveau 1, 2 ou 3') } else texte(o, b.texte)
     })
-    if (!x.blocs.some((b) => b.t === 'exercice')) non(ou, 'au moins un exercice corrigé')
+    if (!lots && !x.blocs.some((b) => b.t === 'exercice')) non(ou, 'au moins un exercice corrigé')
     x.ressource = `r-${x.id}`
     fiches.push({ id: x.ressource, titre: x.titre, type: 'course', classes: [m.classe], matieres: [m.id], chapitres: x.chapitre ? [x.chapitre] : [], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: x.redige_le ?? ref.verifie_le, interne: x.id, demo: true, octets: Buffer.byteLength(JSON.stringify(x)) })
   }
@@ -67,6 +81,7 @@ for (const f of readdirSync('contenu').filter((x) => x.endsWith('.json')).sort()
   }
 }
 if (erreurs.length) { console.error(`${erreurs.length} erreur(s) :\n${erreurs.map((e) => `  ${e}`).join('\n')}`); process.exit(1) }
+if (lots) { console.log('Aucune erreur de forme.'); process.exit(0) }
 writeFileSync('src/data/contenu.index.json', JSON.stringify({ fiches, quiz }) + '\n')
 writeFileSync('src/data/contenu.sujets.json', JSON.stringify(sujets) + '\n')
 const vides = ref.matieres.filter((m) => !fiches.some((x) => x.matieres.includes(m.id)))

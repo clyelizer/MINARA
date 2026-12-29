@@ -111,3 +111,7 @@ dialog.tiroir[open]{display:flex;flex-direction:column}dialog::backdrop{backgrou
 .quiz-choix[data-etat=juste]{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.quiz-choix[data-etat=juste] strong{color:var(--ok)}
 .quiz-choix[data-etat=faux]{border-color:var(--erreur);box-shadow:inset 0 0 0 1px var(--erreur)}.quiz-choix[data-etat=faux] strong{color:var(--erreur)}
 .serree>.btn.discret{min-inline-size:44px;flex:none}
+.retenir.def{background:none;border:1px solid var(--bord)}.retenir.piege{background:var(--at-f);color:var(--at)}
+.etapes{padding-inline-start:22px;display:grid;gap:6px;margin-block-start:4px;list-style:decimal}.exemple{display:grid;gap:8px}.exemple>.pile{padding-inline-start:14px;border-inline-start:3px solid var(--reglure)}
+.tableau{overflow-x:auto}.cahier>.tableau{max-inline-size:100%}.tableau table{border-collapse:collapse;font-size:.9375rem;line-height:1.45}.tableau th,.tableau td{border:1px solid var(--reglure);padding:8px 10px;text-align:start;vertical-align:top;min-inline-size:110px;font-weight:400}.tableau thead th{background:var(--surface-2);font-weight:600}
+.katex{white-space:nowrap}.cahier p,.cahier li{overflow-x:auto;overflow-y:hidden}

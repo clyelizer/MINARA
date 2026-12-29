@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process'
 const DOS = process.argv[2] ?? '/tmp/nek'; mkdirSync(DOS, { recursive: true })
 const PORT = 5190, U = `http://localhost:${PORT}`
 const srv = spawn('node', ['node_modules/vite/bin/vite.js', 'preview', '--port', PORT, '--strictPort'], { stdio: 'ignore' })
-for (let i = 0; i < 50; i++) { try { await fetch(U); break } catch { await new Promise((r) => setTimeout(r, 100)) } }
+for (let i = 0; i < 200; i++) { try { await fetch(U); break } catch { await new Promise((r) => setTimeout(r, 100)) } }
 const b = await p.launch({ executablePath: process.env.CHROME ?? '/usr/bin/google-chrome', args: ['--no-sandbox'] })
 let ko = 0
 const dire = (ok, t, d = '') => { if (!ok) ko++; console.log(ok ? 'ok   ' : 'ÉCHEC', t, ok ? '' : d) }

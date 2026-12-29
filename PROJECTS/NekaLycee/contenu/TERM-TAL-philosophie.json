@@ -1,0 +1,4313 @@
+{
+ "matiere": "TERM-TAL-philosophie",
+ "fiches": [
+  {
+   "id": "TERM-TAL-philosophie--f-etre-et-devenir-1",
+   "chapitre": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+   "titre": "Leçon 1 : Héraclite et Parménide",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu regardes une photo de toi à cinq ans. La taille, le visage, les idées : presque tout a changé. Pourtant tu dis « c’est moi ». Qu’est-ce qui est resté le même ? Cette question ouvre toute l’histoire de la philosophie : les choses sont-elles stables au fond, ou tout est-il en train de devenir autre chose ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Les mots de départ"
+    },
+    {
+     "t": "definition",
+     "texte": "L’être désigne ce qui est, ou le fait même d’exister. Le devenir désigne le passage d’un état à un autre : naître, grandir, se transformer, disparaître."
+    },
+    {
+     "t": "definition",
+     "texte": "La métaphysique est la partie de la philosophie qui étudie l’être en général et les premiers principes de la réalité."
+    },
+    {
+     "t": "p",
+     "texte": "Dire « le fleuve est large » et « le fleuve est » n’est pas la même chose. Dans la première phrase, « est » attribue une qualité. Dans la seconde, il affirme une existence."
+    },
+    {
+     "t": "titre",
+     "texte": "Héraclite : tout change"
+    },
+    {
+     "t": "p",
+     "texte": "Héraclite d’Éphèse, vers 500 avant notre ère, voit le monde comme un flux. On lui rapporte l’idée qu’on ne peut pas entrer deux fois dans le même fleuve : l’eau qui coule n’est plus la même, et celui qui entre a changé lui aussi."
+    },
+    {
+     "t": "p",
+     "texte": "Le feu lui sert d’image, car une flamme ne garde sa forme qu’en consumant sans cesse. Les contraires se répondent : le jour devient nuit, le jeune devient vieux. Le changement n’est pas pour autant un pur désordre. Héraclite appelle logos la loi, ou la raison, qui règle ces transformations."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Applique l’idée d’Héraclite au fleuve Niger.",
+     "corrige": [
+      "L’eau qui passe à Bamako aujourd’hui n’est pas celle d’hier : la matière change.",
+      "Le niveau monte en saison des pluies et baisse en saison sèche : l’état change.",
+      "On l’appelle pourtant toujours Niger, parce que le mouvement suit un cours et un rythme. La stabilité est ici la forme du changement."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Parménide : l’être ne change pas"
+    },
+    {
+     "t": "p",
+     "texte": "Parménide d’Élée, qui enseigne dans le sud de l’Italie vers le début du 5e siècle avant notre ère, soutient la position opposée dans un poème. Il distingue la voie de la vérité, suivie par la raison, et la voie de l’opinion, qui se fie aux apparences."
+    },
+    {
+     "t": "p",
+     "texte": "Son raisonnement est simple et redoutable. L’être est ; le non-être n’est pas. Or changer, ce serait passer de ce qui n’est pas à ce qui est, ou l’inverse. Comme le non-être ne peut ni être ni être pensé, l’être ne peut ni naître, ni périr, ni changer. Le mouvement que nos sens nous montrent est une apparence trompeuse."
+    },
+    {
+     "t": "methode",
+     "titre": "Reconstituer un raisonnement de Parménide",
+     "etapes": [
+      "Point de départ : on ne peut penser que ce qui est.",
+      "Le changement demande que quelque chose qui n’était pas vienne à être.",
+      "Cela obligerait à penser le non-être, ce qui est impossible.",
+      "Conclusion : l’être est un et immobile ; le changement n’est qu’apparent."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Héraclite",
+      "Parménide"
+     ],
+     "lignes": [
+      [
+       "Réalité profonde",
+       "Le devenir réglé par le logos",
+       "L’être un et immobile"
+      ],
+      [
+       "Les sens",
+       "Ils montrent le flux, mais il faut en saisir la loi",
+       "Ils trompent"
+      ],
+      [
+       "Image ou méthode",
+       "Le fleuve, le feu",
+       "La déduction logique"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Platon cherchera à concilier les deux : les choses sensibles changent, mais les Idées, qui sont les modèles que l’intelligence saisit, demeurent. Aristote distinguera ce qu’une chose est déjà et ce qu’elle peut devenir."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux réponses qui cherchent à concilier"
+    },
+    {
+     "t": "p",
+     "texte": "Après Héraclite et Parménide, une difficulté reste. Si tout change, rien ne peut être connu durablement, car ce que je dis d’une chose n’est déjà plus vrai. Si rien ne change, je ne comprends plus ce que je vois chaque jour. Platon et Aristote essaient de garder ce qu’il y a de juste des deux côtés."
+    },
+    {
+     "t": "p",
+     "texte": "Platon sépare deux niveaux. Les cercles que tu traces sur le sable sont tous imparfaits et s’effacent. Le cercle défini par la géométrie ne change pas. La connaissance vraie porte sur ce modèle stable, qu’il appelle l’Idée."
+    },
+    {
+     "t": "p",
+     "texte": "Aristote reste parmi les choses elles-mêmes. Dans tout changement, quelque chose demeure et quelque chose varie. L’enfant qui apprend à lire reste la même personne ; seule change sa capacité, qui passe de la puissance à l’acte. Changer n’est donc pas passer du néant à l’être : c’est réaliser une possibilité déjà présente."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Comment Aristote répondrait-il à l’argument de Parménide ?",
+     "corrige": [
+      "Parménide dit que changer supposerait de sortir quelque chose du non-être.",
+      "Aristote distingue deux façons de ne pas être : ne pas être du tout, et ne pas être encore en acte tout en pouvant l’être.",
+      "La maison n’existe pas en acte dans les briques, mais elles permettent de la bâtir. Le changement devient pensable."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Héraclite ne dit pas que rien n’existe, et Parménide ne dit pas que nos yeux ne voient rien. Le premier cherche une loi dans le changement ; le second refuse de prendre ce que l’on voit pour la vérité de l’être."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Explique en quoi la croissance d’un arbre pose un problème à Parménide.",
+     "corrige": [
+      "La graine n’est pas un arbre ; plus tard il y a un arbre. Quelque chose qui n’était pas semble venir à être.",
+      "Pour Parménide, cette naissance est pensée de façon contradictoire : elle appartient à l’apparence, non à la vérité de l’être."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Héraclite et Parménide font-ils confiance à la raison ?",
+     "corrige": [
+      "Oui tous les deux, mais différemment.",
+      "Héraclite demande à la raison de saisir la loi qui unit les contraires dans le changement. Parménide lui demande de rejeter ce qui se contredit, même si les sens le montrent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-etre-et-devenir-2",
+   "chapitre": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+   "titre": "Leçon 2 : Avicenne et Thomas d’Aquin",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un forgeron montre un morceau de fer : « Ce n’est pas une houe, mais cela peut en devenir une. » Le fer est quelque chose, et il peut devenir autre chose. Les penseurs du Moyen Âge reprennent cette idée pour parler de tout ce qui existe, et la relient à leur foi en un Créateur, musulmane pour Avicenne, chrétienne pour Thomas."
+    },
+    {
+     "t": "titre",
+     "texte": "Deux distinctions à maîtriser"
+    },
+    {
+     "t": "definition",
+     "texte": "L’essence est ce qu’une chose est, ce qui permet de la définir. L’existence est le fait qu’elle soit réellement."
+    },
+    {
+     "t": "definition",
+     "texte": "La puissance est la capacité de devenir quelque chose. L’acte est la réalisation de cette capacité. Une graine est un arbre en puissance."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Distingue essence et existence à propos d’un baobab et d’une licorne, animal imaginaire.",
+     "corrige": [
+      "Je peux dire ce qu’est un baobab et ce qu’est une licorne : chacun a une essence pensable.",
+      "Le baobab existe, la licorne non.",
+      "Savoir ce qu’est une chose ne suffit donc pas pour savoir qu’elle est."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avicenne (Ibn Sina), mort en 1037"
+    },
+    {
+     "t": "p",
+     "texte": "Médecin et philosophe de langue arabe et persane, Avicenne insiste sur la différence entre essence et existence. On peut comprendre ce qu’est un triangle sans savoir s’il en existe un. L’existence ne découle donc pas de l’essence des choses ordinaires."
+    },
+    {
+     "t": "p",
+     "texte": "Ces choses sont dites possibles : elles peuvent exister ou non, et il leur faut une cause. Une chaîne de causes possibles ne suffit pas à s’expliquer elle-même. Avicenne conclut à un Être nécessaire, qui existe par lui-même et dont l’essence n’est pas séparée de l’existence : Dieu."
+    },
+    {
+     "t": "methode",
+     "titre": "Suivre la preuve par l’Être nécessaire",
+     "etapes": [
+      "Il existe quelque chose.",
+      "Ce quelque chose est soit nécessaire par soi, soit seulement possible.",
+      "Le possible a besoin d’une cause pour exister.",
+      "L’ensemble des possibles a lui aussi besoin d’une cause, qui ne soit pas seulement possible.",
+      "Il y a donc un Être nécessaire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Saint Thomas d’Aquin, au 13e siècle"
+    },
+    {
+     "t": "p",
+     "texte": "Religieux et théologien chrétien, Thomas d’Aquin lit Aristote et connaît Avicenne. Il reprend la distinction entre essence et existence. Dans les créatures, les deux sont réellement distinctes : elles reçoivent l’existence. En Dieu seul, elles ne font qu’un."
+    },
+    {
+     "t": "p",
+     "texte": "Le changement s’explique par le passage de la puissance à l’acte. Rien ne se donne à soi-même ce qu’il n’a pas encore : il faut un être déjà en acte pour faire passer un autre de la puissance à l’acte, comme le feu chauffe l’eau. Remontant de moteur en moteur, Thomas conclut à un premier moteur qui n’est mû par rien. Cette preuve est l’une des cinq voies qu’il propose pour montrer que Dieu existe."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Avicenne",
+      "Thomas d’Aquin"
+     ],
+     "lignes": [
+      [
+       "Point de départ",
+       "Le possible et le nécessaire",
+       "Le changement, les causes"
+      ],
+      [
+       "Essence et existence",
+       "Distinctes dans les êtres possibles",
+       "Distinctes dans les créatures"
+      ],
+      [
+       "Dieu",
+       "Être nécessaire par soi",
+       "Pur acte, premier moteur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Thomas défend que la foi et la raison ne se contredisent pas : la raison peut atteindre certaines vérités sur Dieu, la foi en reçoit d’autres. Ces preuves seront discutées, notamment par Kant, qui jugera que la raison ne peut pas démontrer l’existence de Dieu. Refuser une preuve n’est pas prouver le contraire : la philosophie examine ici la valeur des raisonnements, et respecte la liberté de croire ou non."
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi cette question nous concerne"
+    },
+    {
+     "t": "p",
+     "texte": "La distinction entre essence et existence change la façon de s’étonner. Devant une chose, on peut demander : qu’est-ce que c’est ? On peut aussi demander : pourquoi y en a-t-il une, plutôt qu’aucune ? La première question cherche une définition. La seconde cherche une cause ou une raison d’exister."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question",
+      "Ce qu’elle cherche"
+     ],
+     "lignes": [
+      [
+       "Qu’est-ce que c’est ?",
+       "L’essence"
+      ],
+      [
+       "Est-ce que cela existe ?",
+       "L’existence"
+      ],
+      [
+       "D’où vient que cela existe ?",
+       "La cause"
+      ]
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter un sujet sur la foi et la raison avec ces auteurs",
+     "etapes": [
+      "Distingue ce que l’on croit par confiance et ce que l’on établit par un raisonnement.",
+      "Montre que ces penseurs emploient la raison sur des questions qui touchent à leur foi.",
+      "Expose une preuve pas à pas, puis une critique, sans te moquer d’aucune croyance.",
+      "Conclus sur ce que la raison peut ou ne peut pas établir, avec prudence."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "« Possible » ne veut pas dire ici « pas encore arrivé ». Toi qui existes, tu es un être possible au sens d’Avicenne : tu aurais pu ne pas exister."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans un champ, une graine de mil germe. Utilise les mots puissance et acte.",
+     "corrige": [
+      "La graine est en puissance une plante de mil. La plante grandie est cette puissance passée à l’acte.",
+      "L’eau, la chaleur et la terre, déjà en acte, permettent ce passage."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi Avicenne ne peut-il pas expliquer le monde par une suite infinie d’êtres seulement possibles ?",
+     "corrige": [
+      "Chaque être possible reçoit son existence d’un autre. Même infinie, la série entière reste composée d’êtres qui pourraient ne pas être.",
+      "La série elle-même demande donc une raison d’exister, qui ne peut être un de ces êtres possibles. C’est l’Être nécessaire."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-etre-et-devenir-3",
+   "chapitre": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+   "titre": "Leçon 3 : de Descartes à Sartre",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Devant un jeune qui doit choisir un métier, l’un dit : « Il est fait pour le commerce, c’est sa nature. » L’autre répond : « Il deviendra ce qu’il choisira de faire. » Entre ces deux phrases se joue la question moderne et contemporaine : qu’est-ce que l’homme est, et peut-il devenir autre ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Descartes : l’être qui pense"
+    },
+    {
+     "t": "p",
+     "texte": "Au 17e siècle, Descartes veut trouver une certitude que rien ne puisse ébranler. Il doute de tout ce qui peut l’être : des sens, qui trompent parfois, et même des démonstrations. Mais pendant qu’il doute, il pense, et pour penser il faut être. D’où la formule célèbre : « je pense, donc je suis »."
+    },
+    {
+     "t": "p",
+     "texte": "Il distingue ensuite deux substances, c’est-à-dire deux réalités qui peuvent être conçues à part : la pensée, propre à l’âme, et l’étendue, propre aux corps, qui occupe de l’espace. Cette séparation s’appelle le dualisme. L’être de l’homme est d’abord celui d’une chose qui pense, unie à un corps."
+    },
+    {
+     "t": "titre",
+     "texte": "Spinoza : une seule substance"
+    },
+    {
+     "t": "p",
+     "texte": "Spinoza, au 17e siècle aussi, refuse ce partage. Il n’existe selon lui qu’une substance, qu’il nomme Dieu ou la Nature. Elle a une infinité d’attributs, et nous en connaissons deux, la pensée et l’étendue : ce sont deux manières de la comprendre. Les êtres particuliers, toi, un arbre, une pierre, en sont des modes, des façons d’être."
+    },
+    {
+     "t": "p",
+     "texte": "Chaque chose s’efforce de continuer à exister : Spinoza appelle cet effort le conatus. Tout arrive selon la nécessité de la Nature. La liberté ne consiste donc pas à échapper aux causes, mais à les comprendre."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Comment Descartes et Spinoza décrivent-ils la peur avant un examen ?",
+     "corrige": [
+      "Pour Descartes, elle touche l’âme à l’occasion d’un trouble du corps ; la volonté peut apprendre à la maîtriser.",
+      "Pour Spinoza, ce qui se passe dans le corps et ce qui se passe dans l’esprit sont une seule réalité vue de deux côtés. On diminue la peur en comprenant ses causes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Marx : l’être social et l’histoire"
+    },
+    {
+     "t": "p",
+     "texte": "Au 19e siècle, Marx part des hommes qui produisent pour vivre. Il écrit en 1859 : « ce n’est pas la conscience des hommes qui détermine leur être ; c’est inversement leur être social qui détermine leur conscience. » L’être social, c’est la place qu’on occupe dans la production et les rapports avec les autres."
+    },
+    {
+     "t": "p",
+     "texte": "La réalité est historique : les techniques changent, les rapports entre groupes entrent en conflit, les sociétés se transforment. Cette pensée du mouvement par les contradictions s’appelle la dialectique. Elle n’invite pas seulement à contempler. La onzième des Thèses sur Feuerbach, notes rédigées en 1845, dit : « Les philosophes n’ont fait qu’interpréter le monde de différentes manières, ce qui importe c’est de le transformer. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Sartre : l’homme se fait"
+    },
+    {
+     "t": "p",
+     "texte": "Au 20e siècle, Sartre soutient, dans L’existentialisme est un humanisme, publié en 1946, que chez l’homme « l’existence précède l’essence ». Un coupe-papier est fabriqué d’après une idée : son essence vient avant lui. Pour l’homme, dans la version athée de l’existentialisme que défend Sartre, aucun créateur n’a fixé d’avance ce qu’il doit être. Il existe d’abord, puis se définit par ses actes."
+    },
+    {
+     "t": "p",
+     "texte": "Il est donc responsable de ce qu’il fait de lui. Cela ne signifie pas qu’il peut tout : il naît dans une famille, une époque, un corps. Mais il choisit ce qu’il fait de cette situation. Se cacher derrière « c’est ma nature » est ce que Sartre appelle la mauvaise foi, un mensonge à soi-même."
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer Marx et Sartre"
+    },
+    {
+     "t": "p",
+     "texte": "Les deux refusent l’idée d’une nature humaine fixée une fois pour toutes, et tous deux pensent que l’homme devient ce qu’il est par son activité. Ils ne mettent pas l’accent au même endroit. Marx regarde d’abord les conditions collectives : les outils, la propriété, les rapports entre classes, c’est-à-dire entre groupes qui occupent des places différentes dans la production. Sartre regarde d’abord le choix de chaque personne. Sartre s’est lui-même rapproché du marxisme dans la suite de son œuvre, en cherchant à penser ensemble la liberté et l’histoire."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Auteur",
+      "L’être de l’homme"
+     ],
+     "lignes": [
+      [
+       "Descartes",
+       "Une chose qui pense, unie à un corps"
+      ],
+      [
+       "Spinoza",
+       "Un mode de la Nature qui s’efforce de persévérer"
+      ],
+      [
+       "Marx",
+       "Un être social et historique"
+      ],
+      [
+       "Sartre",
+       "Une liberté qui se fait par ses actes"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle : l’homme est-il ce qu’il choisit d’être ?",
+     "corrige": [
+      "Selon Sartre, aucune nature donnée d’avance ne décide à notre place. Le lâche n’est pas né lâche : il se fait lâche par des actes qu’il aurait pu éviter, et peut encore changer.",
+      "Cette thèse rend à chacun sa responsabilité. Un élève qui a échoué ne peut pas conclure qu’il est « nul » pour toujours.",
+      "Marx rappellerait pourtant que les choix ne sont pas également ouverts : une fille qui doit quitter l’école pour travailler ne choisit pas dans les mêmes conditions qu’une autre.",
+      "On peut donc soutenir que l’homme se fait, mais à partir d’une situation qu’il n’a pas faite et qu’il peut, avec d’autres, travailler à changer."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Au devoir, ne présente pas ces auteurs comme une course où le dernier arrivé aurait forcément raison. Chaque position répond à une difficulté précise : Héraclite au spectacle du changement, Parménide à l’exigence de non-contradiction, Avicenne et Thomas à la question de la cause, les modernes à celle de la certitude et de la liberté. Montre d’abord la difficulté, puis la réponse."
+    },
+    {
+     "t": "attention",
+     "texte": "Chez Marx, « détermine » ne signifie pas que les idées ne servent à rien : la thèse de 1845 citée plus haut appelle justement à transformer le monde. Chez Sartre, être libre ne signifie pas obtenir tout ce qu’on veut."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pourquoi le doute de Descartes s’arrête-t-il à « je pense » ?",
+     "corrige": [
+      "Parce que douter est déjà penser. Essayer de douter que je pense, c’est encore penser.",
+      "Cette vérité résiste donc au doute, et de la pensée Descartes tire l’existence de celui qui pense."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un homme dit : « Je crie sur les autres, je suis comme ça. » Que répondrait Sartre ?",
+     "corrige": [
+      "Qu’il se traite comme un objet à l’essence fixe, pour ne pas assumer ses actes : c’est de la mauvaise foi.",
+      "Il n’a peut-être pas choisi ce qu’il ressent, mais il choisit de crier ou de se retenir, et se définit par ce choix."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-etre-et-devenir-4",
+   "chapitre": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+   "titre": "Exercices corrigés : l’être et le devenir",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices reprennent tout le chapitre. Réponds avec tes mots, puis compare."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Associe à chaque idée son auteur : une substance unique ; l’être immobile ; le flux ; l’existence précède l’essence.",
+     "corrige": [
+      "Substance unique : Spinoza. Être immobile : Parménide.",
+      "Flux : Héraclite. L’existence précède l’essence : Sartre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que le dualisme de Descartes ?",
+     "corrige": [
+      "La distinction de deux substances : la pensée et l’étendue.",
+      "Chez l’homme, l’âme et le corps sont distincts mais étroitement unis."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne un exemple de chose en puissance et dis ce qui la fait passer à l’acte.",
+     "corrige": [
+      "Une pâte de banco est un mur en puissance.",
+      "Le maçon, qui sait déjà construire, la façonne et la pose : le mur est alors en acte."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Compare Avicenne et Sartre sur essence et existence.",
+     "corrige": [
+      "Avicenne distingue les deux pour montrer que les êtres possibles reçoivent l’existence d’une cause, et remonte à un Être nécessaire.",
+      "Sartre, parlant de l’homme dans une perspective athée, affirme qu’aucune essence ne précède son existence.",
+      "Les mots sont les mêmes, mais le problème diffère : l’un cherche la cause de l’existence, l’autre la responsabilité de l’homme."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la phrase de Marx sur l’être social avec un exemple fictif.",
+     "corrige": [
+      "Deux personnes n’ont pas la même idée d’une hausse du prix du grain : celle qui vend y voit un gain, celle qui doit acheter une menace.",
+      "Leur position dans la production et l’échange oriente leur manière de penser. L’exemple n’implique pas qu’elles soient incapables de comprendre le point de vue de l’autre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi Spinoza dit-il que comprendre rend plus libre ?",
+     "corrige": [
+      "Celui qui ignore les causes de ses désirs croit choisir alors qu’il est poussé.",
+      "En comprenant ces causes, il n’échappe pas à la nécessité, mais il devient plus capable d’agir par sa propre raison au lieu de subir."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « Peut-on rester le même en changeant ? »",
+     "corrige": [
+      "Un ancien élève revient dans son école dix ans plus tard : on le reconnaît, et pourtant on le trouve transformé.",
+      "Peut-on rester le même en changeant ? Changer, c’est devenir autre ; rester le même, c’est garder son identité, c’est-à-dire ce qui fait que l’on est un seul et même être.",
+      "Le changement détruit-il l’identité, ou celle-ci a-t-elle besoin du changement pour durer ?",
+      "Nous verrons que le devenir semble rendre toute identité impossible, puis ce qui peut demeurer, enfin que l’identité se construit à travers le changement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Propose le plan détaillé de ce sujet.",
+     "corrige": [
+      "I. Tout change : Héraclite et le fleuve ; le corps et les idées changent avec l’âge.",
+      "II. Quelque chose demeure : Parménide pour la raison exigeante ; Descartes avec le sujet qui pense ; la distinction de ce qu’une chose est et de ses qualités passagères.",
+      "III. L’identité se fait dans le devenir : Aristote et le passage de la puissance à l’acte ; Sartre avec l’homme qui se définit par ses actes ; la promesse tenue, qui relie celui d’hier à celui d’aujourd’hui."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige la conclusion de ce devoir.",
+     "corrige": [
+      "Le changement semblait dissoudre l’identité, mais aucun changement ne se comprend sans quelque chose ou quelqu’un qui change.",
+      "On peut donc rester le même en changeant, non comme une pierre immobile, mais comme une personne qui relie ses états par sa mémoire et répond de ses actes."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique ce court raisonnement et discute-le : « Rien ne reste identique, donc personne n’est responsable de ses actes passés. »",
+     "corrige": [
+      "Le raisonnement part d’une thèse inspirée du devenir et conclut que celui d’aujourd’hui est un autre que celui d’hier.",
+      "Il suppose que l’identité exige l’absence totale de changement. Ce présupposé est contestable : un fleuve change et garde son cours.",
+      "La mémoire, la continuité du corps et les engagements pris relient les moments d’une vie. Sartre ajouterait que fuir ses actes en se disant devenu un autre, sans les assumer, ressemble à la mauvaise foi.",
+      "On peut changer réellement, et c’est même pour cela que le regret et la réparation ont un sens."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais opposer Héraclite et Parménide.",
+      "Je sais distinguer essence et existence, puissance et acte.",
+      "Je sais présenter Avicenne et Thomas d’Aquin.",
+      "Je sais comparer Descartes et Spinoza.",
+      "Je sais expliquer ce que Marx et Sartre changent à la question."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-grandes-figures-1",
+   "chapitre": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+   "titre": "Leçon 1 : Rousseau, la nature et le droit",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Deux enfants se disputent un ballon. Le plus grand le prend et dit : « Il est à moi, puisque je l’ai. » Le plus petit sent que quelque chose ne va pas. Avoir la force de prendre, est-ce avoir le droit ? Rousseau, au 18e siècle, pose cette question à l’échelle d’un peuple entier."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui est Rousseau ?"
+    },
+    {
+     "t": "p",
+     "texte": "Jean-Jacques Rousseau, né à Genève, est un écrivain et philosophe du 18e siècle, l’époque des Lumières, où beaucoup d’auteurs veulent examiner les croyances et les pouvoirs par la raison. Rousseau partage cet examen, mais il refuse de croire que le progrès des arts et des sciences rende forcément les hommes meilleurs."
+    },
+    {
+     "t": "titre",
+     "texte": "Une question à contre-courant"
+    },
+    {
+     "t": "p",
+     "texte": "Dans son Discours sur les sciences et les arts, qui le fait connaître, Rousseau soutient que le raffinement des savoirs et des manières n’a pas amélioré les mœurs, c’est-à-dire les façons de se conduire. La politesse peut cacher l’hypocrisie : on apprend à paraître honnête sans le devenir. Rousseau écrit lui-même des livres et de la musique ; il ne demande pas de brûler le savoir, il refuse qu’on le confonde avec la vertu."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Comment utiliser cette thèse dans un devoir sur le progrès ?",
+     "corrige": [
+      "Énoncer la thèse : un progrès des connaissances n’est pas automatiquement un progrès moral.",
+      "Donner un exemple : savoir rédiger un contrat compliqué permet aussi bien de protéger un voisin que de le tromper.",
+      "Indiquer la limite : l’instruction peut également aider à reconnaître la tromperie. Tout dépend de ce qu’on apprend et dans quel but."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "L’état de nature : une hypothèse"
+    },
+    {
+     "t": "definition",
+     "texte": "L’état de nature est la situation que l’on imagine pour les hommes avant toute société organisée et tout pouvoir politique. Chez Rousseau, c’est une hypothèse de raisonnement, et non le récit d’une époque qu’on aurait observée."
+    },
+    {
+     "t": "p",
+     "texte": "Pourquoi l’imaginer ? Pour séparer, dans ce que nous sommes, ce qui vient de la nature et ce qui vient de la vie sociale. Rousseau suppose un homme solitaire, qui a peu de besoins. Il lui prête l’amour de soi, le souci de se conserver, et la pitié, une répugnance à voir souffrir un semblable. Il lui reconnaît aussi la perfectibilité, la capacité d’apprendre et de changer."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Sentiment",
+      "Ce qu’il vise"
+     ],
+     "lignes": [
+      [
+       "Amour de soi",
+       "Se conserver, répondre à ses besoins"
+      ],
+      [
+       "Pitié",
+       "Éviter la souffrance d’autrui"
+      ],
+      [
+       "Amour-propre",
+       "Être préféré aux autres"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avec la vie en société, les hommes se comparent. Naît alors l’amour-propre : on veut paraître plus que les autres. Dans le Discours sur l’origine de l’inégalité, Rousseau montre comment la propriété, puis les lois faites au profit des possédants, fixent des inégalités que la nature n’avait pas établies."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une élève dit : « Rousseau veut que nous retournions vivre dans la brousse. » Corrige.",
+     "corrige": [
+      "L’état de nature est une hypothèse pour juger la société, pas un programme.",
+      "Rousseau ne pense pas que l’on puisse revenir en arrière.",
+      "La vraie question est : comment vivre en société sans perdre sa liberté ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce que la propriété change"
+    },
+    {
+     "t": "p",
+     "texte": "Dans la seconde partie du Discours sur l’inégalité, Rousseau imagine le premier qui, ayant enclos un terrain, parvient à faire croire aux autres qu’il est à lui. Il y voit un tournant. Avec la culture des champs viennent le partage des terres, les règles de propriété, puis l’écart entre ceux qui possèdent et ceux qui doivent travailler pour eux."
+    },
+    {
+     "t": "p",
+     "texte": "Il distingue deux inégalités. L’inégalité naturelle tient à l’âge, à la santé ou à la force. L’inégalité morale ou politique tient à des conventions, c’est-à-dire à des règles admises entre les hommes : richesse, rang, commandement. La seconde peut donc être discutée et changée, puisque les hommes l’ont établie."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Classe : la taille d’un enfant, le droit d’un seul à décider pour tous.",
+     "corrige": [
+      "La taille relève de l’inégalité naturelle.",
+      "Le droit de décider seul relève de l’inégalité politique : il repose sur une convention, ou sur une force que l’on présente comme un droit."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Rousseau ne dit pas que toute possession est un vol ni que tout partage doit disparaître. Dans Du contrat social, il admet la propriété, réglée par la loi, et s’inquiète des écarts si grands que l’un peut acheter l’autre."
+    },
+    {
+     "t": "titre",
+     "texte": "La force ne fait pas droit"
+    },
+    {
+     "t": "p",
+     "texte": "Du contrat social, publié en 1762, commence son premier chapitre par une phrase célèbre : « L’homme est né libre, et partout il est dans les fers. » Les fers sont les chaînes : l’image désigne la soumission. Rousseau cherche ce qui pourrait rendre une autorité légitime, c’est-à-dire juste en droit."
+    },
+    {
+     "t": "p",
+     "texte": "La force ne le peut pas. Si l’on n’obéit que parce que l’autre est plus fort, on cesse de devoir obéir dès qu’on est plus fort que lui. Il conclut : « Convenons donc que force ne fait pas droit. »"
+    },
+    {
+     "t": "methode",
+     "titre": "Reconstruire l’argument contre le droit du plus fort",
+     "etapes": [
+      "Suppose que la force crée le droit.",
+      "Alors toute force plus grande crée un nouveau droit et annule l’ancien.",
+      "Le « droit » ne dit plus rien de plus que la force elle-même.",
+      "Donc un devoir d’obéir ne peut pas venir de la force seule."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Expliquer une phrase célèbre sans la réciter",
+     "etapes": [
+      "Découpe-la en parties : « L’homme est né libre » puis « et partout il est dans les fers ».",
+      "Dis ce que chaque partie affirme : un droit ou une condition d’origine, puis un fait observé.",
+      "Fais voir le contraste : ce qui est n’est pas ce qui devrait être.",
+      "Annonce la question qui en sort : qu’est-ce qui pourrait rendre légitimes les liens entre les hommes ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue « être contraint » et « être obligé ».",
+     "corrige": [
+      "Être contraint, c’est céder à une force à laquelle on ne peut résister.",
+      "Être obligé, c’est reconnaître un devoir. Un voyageur menacé donne son sac par contrainte, sans penser qu’il le doit."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi Rousseau parle-t-il de la pitié dans l’état de nature ?",
+     "corrige": [
+      "Pour montrer que l’homme n’est pas spontanément cruel.",
+      "La pitié modère l’amour de soi avant toute loi. Rousseau s’oppose ainsi à l’idée, développée par Hobbes, d’une guerre naturelle de tous contre tous."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-grandes-figures-2",
+   "chapitre": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+   "titre": "Leçon 2 : Rousseau, le contrat social",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une association de quartier, les membres décident ensemble une cotisation. Celui qui la paie obéit à une règle, mais à une règle qu’il a contribué à faire. Est-ce la même chose que d’obéir à l’ordre d’un maître ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Le contrat social"
+    },
+    {
+     "t": "definition",
+     "texte": "Le contrat social est l’accord par lequel chacun se met, avec tous les autres, sous la direction commune. Il forme un peuple qui se donne à lui-même ses lois."
+    },
+    {
+     "t": "p",
+     "texte": "Chacun renonce à faire tout ce qu’il veut selon sa seule force. Il reçoit en échange la protection de tous et une part égale dans la décision. Comme les conditions sont les mêmes pour tous, personne n’a intérêt à les rendre pénibles aux autres."
+    },
+    {
+     "t": "titre",
+     "texte": "La volonté générale"
+    },
+    {
+     "t": "definition",
+     "texte": "La volonté générale est la volonté du peuple en tant qu’il vise l’intérêt commun. Elle diffère de la volonté de tous, qui n’est que l’addition des intérêts particuliers."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne un exemple fictif de la différence.",
+     "corrige": [
+      "Un village doit entretenir son puits. Chaque famille voudrait, pour elle seule, que les autres travaillent à sa place : additionner ces souhaits ne répare rien.",
+      "Se demander quelle règle est bonne pour tous conduit à répartir le travail entre toutes les familles. C’est la recherche de l’intérêt commun.",
+      "L’exemple simplifie : une majorité peut se tromper sur cet intérêt."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La liberté par la loi"
+    },
+    {
+     "t": "p",
+     "texte": "Rousseau écrit : « l’obéissance à la loi qu’on s’est prescrite est liberté. » Se prescrire une loi, c’est se la donner. Suivre seulement son appétit serait une forme d’esclavage. Rousseau appelle liberté morale celle de l’homme qui obéit à la loi qu’il s’est donnée. Il la distingue de la liberté civile, celle du citoyen protégé par des lois qui valent pour tous."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Liberté",
+      "Sa limite"
+     ],
+     "lignes": [
+      [
+       "Naturelle : faire ce que l’on peut",
+       "Les forces de chacun"
+      ],
+      [
+       "Civile : agir selon la loi commune",
+       "La volonté générale"
+      ],
+      [
+       "Morale : se gouverner soi-même",
+       "La règle qu’on s’est donnée"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La souveraineté, le pouvoir suprême de faire la loi, appartient au peuple. Le gouvernement n’est que chargé d’appliquer les lois."
+    },
+    {
+     "t": "titre",
+     "texte": "Éduquer"
+    },
+    {
+     "t": "p",
+     "texte": "Dans Émile, paru la même année, Rousseau imagine l’éducation d’un enfant. Il veut suivre son développement, le laisser apprendre par l’expérience avant les longs discours, et former un jugement qui ne dépende pas seulement de l’opinion des autres."
+    },
+    {
+     "t": "titre",
+     "texte": "Objections"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "La volonté générale peut servir à faire taire une minorité, si un chef prétend la connaître mieux que les citoyens. Rousseau exige que la loi soit égale pour tous, mais le danger se discute.",
+      "Il juge que la souveraineté ne se représente pas. Dans un grand État, comment réunir tout le peuple ?",
+      "Dans Émile, l’éducation prévue pour Sophie, la future épouse, la subordonne à l’homme. Cette inégalité contredit l’exigence de liberté, et elle a été critiquée."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle : obéir aux lois, est-ce perdre sa liberté ?",
+     "corrige": [
+      "Obéir à une loi n’est pas nécessairement perdre sa liberté. Il faut distinguer l’ordre d’un maître et la règle qu’un peuple se donne.",
+      "Selon Rousseau, « l’obéissance à la loi qu’on s’est prescrite est liberté » : le citoyen y obéit comme à sa propre volonté tournée vers le bien commun.",
+      "Des usagers qui fixent ensemble le tour d’accès à une pompe limitent chacun de leurs caprices, mais aucun ne dépend plus du plus fort.",
+      "Cela vaut seulement si chacun a pu participer et si la règle s’applique à tous. Une loi imposée par quelques-uns à leur profit ne mériterait pas cet éloge."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la souveraineté chez Rousseau, et à qui appartient-elle ?",
+     "corrige": [
+      "C’est le pouvoir suprême de faire la loi.",
+      "Elle appartient au peuple ; le gouvernement exécute."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "« La majorité a toujours raison. » Est-ce la pensée de Rousseau ?",
+     "corrige": [
+      "Non sous cette forme. La volonté générale vise l’intérêt commun et ne se réduit pas à l’addition des intérêts.",
+      "Une majorité qui vote une règle pour accabler une minorité poursuit un intérêt particulier.",
+      "Il reste difficile de savoir qui jugera qu’un vote exprime bien l’intérêt commun : c’est une limite à discuter."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-grandes-figures-3",
+   "chapitre": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+   "titre": "Leçon 3 : Senghor et la négritude",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un étudiant africain arrive à Paris vers 1930. À l’école, on lui a appris que la civilisation venait d’Europe et que les siens n’avaient rien à apporter. Que répondre ? Léopold Sédar Senghor et ses amis répondent par un mot devenu célèbre : la négritude."
+    },
+    {
+     "t": "titre",
+     "texte": "Qui est Senghor ?"
+    },
+    {
+     "t": "p",
+     "texte": "Né à Joal, au Sénégal, en 1906, Senghor est poète, penseur et homme d’État. À Paris, il participe avec Aimé Césaire et Léon-Gontran Damas à la revue L’Étudiant noir, dont un numéro paraît en 1935. Il est président du Sénégal de 1960 à 1980, puis entre à l’Académie française, où il est élu en 1983. Il meurt en 2001."
+    },
+    {
+     "t": "titre",
+     "texte": "La négritude"
+    },
+    {
+     "t": "definition",
+     "texte": "La négritude est, selon Senghor, l’ensemble des valeurs culturelles du monde noir. Il les reconnaît dans les arts, les langues, les manières de vivre et de penser."
+    },
+    {
+     "t": "p",
+     "texte": "Le mot, forgé par Césaire, répond à un mépris. La colonisation justifiait sa domination en présentant les Africains comme sans culture. Affirmer la négritude, c’est retrouver une dignité et refuser que l’assimilation, c’est-à-dire l’adoption forcée ou recommandée de la culture du colonisateur, soit le seul chemin."
+    },
+    {
+     "t": "titre",
+     "texte": "Émotion, rythme, participation"
+    },
+    {
+     "t": "p",
+     "texte": "Dans un essai de 1939, « Ce que l’homme noir apporte », Senghor écrit : « L’émotion est nègre, comme la raison hellène. » Hellène veut dire grec. Il veut mettre en valeur une manière de connaître où l’on sent et participe, au lieu de seulement découper et mesurer à distance. Il donne aussi une grande place au rythme, qui organise selon lui l’art africain."
+    },
+    {
+     "t": "p",
+     "texte": "Plus tard, il précise que la raison est la même chez tous les hommes et qu’il parle de façons différentes de l’employer. Cette précision est importante, car la formule de 1939 peut faire croire que certains peuples raisonnent et que d’autres ne font que sentir."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Critique",
+      "Ce qu’elle reproche"
+     ],
+     "lignes": [
+      [
+       "Sur la nature des peuples",
+       "Attribuer des qualités fixes à tout un groupe"
+      ],
+      [
+       "D’inspiration marxiste",
+       "Laisser au second plan les luttes économiques"
+      ],
+      [
+       "Politique",
+       "Pouvoir servir un ordre hérité de la colonisation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Fanon, dans Les Damnés de la terre, juge aussi qu’une culture ne se ranime pas en célébrant le passé en général : elle vit dans les luttes présentes d’un peuple précis."
+    },
+    {
+     "t": "titre",
+     "texte": "La poésie, autre voie de la pensée"
+    },
+    {
+     "t": "p",
+     "texte": "Senghor n’est pas seulement un théoricien. Ses recueils, comme Chants d’ombre, Hosties noires ou Éthiopiques, font entendre les lieux de son enfance, les tirailleurs, c’est-à-dire les soldats africains engagés dans l’armée française, et le dialogue des continents. Il écrit en français une poésie qu’il veut portée par les rythmes africains. Ce choix illustre sa pensée : utiliser une langue reçue de la colonisation pour exprimer un héritage que celle-ci méprisait. D’autres auteurs africains préfèrent écrire dans leurs langues ; le débat reste ouvert."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois erreurs fréquentes sur Senghor"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Réduire sa pensée à une seule formule, sans dire contre quel mépris il écrit ni ce qu’il précise ensuite.",
+      "Confondre la négritude avec la haine des autres peuples, alors qu’elle mène chez lui à un projet d’échange.",
+      "Présenter la négritude comme l’avis de tous les Africains, alors que des penseurs africains l’ont vivement discutée.",
+      "Oublier que le poète et le président sont un même homme : juge une idée sur ses raisons, et non sur la seule célébrité de son auteur."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La civilisation de l’universel"
+    },
+    {
+     "t": "p",
+     "texte": "Senghor ne veut pas enfermer l’Afrique en elle-même. Il espère une civilisation de l’universel, à laquelle chaque peuple apporte ses richesses. Il défend le métissage culturel : recevoir des autres sans cesser d’être soi. L’universel n’est donc pas une culture unique imposée à tous."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Introduction et plan : « Affirmer sa culture, est-ce se fermer aux autres ? »",
+     "corrige": [
+      "Introduction : lorsqu’un jeune revendique sa langue et ses chants, certains y voient une fidélité, d’autres un repli. Affirmer sa culture, c’est reconnaître et défendre un héritage de manières de vivre et de penser. Cette affirmation sépare-t-elle des autres, ou permet-elle de les rencontrer sans s’effacer ?",
+      "I. Elle peut enfermer : on attribue à un groupe une nature fixe et l’on oppose « nous » et « eux ».",
+      "II. Elle est pourtant nécessaire à qui a été méprisé : la négritude de Senghor répond à la négation coloniale.",
+      "III. Elle s’accomplit dans l’échange : une culture vivante emprunte et donne, comme le veut la civilisation de l’universel."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle sur la troisième partie.",
+     "corrige": [
+      "Affirmer sa culture peut être la condition d’un dialogue véritable, car on ne donne que ce que l’on reconnaît comme sien.",
+      "Senghor imagine une civilisation de l’universel où les peuples apportent leurs richesses au lieu de s’aligner sur un seul modèle.",
+      "Un joueur de kora qui accompagne des instruments venus d’ailleurs n’abandonne pas son art : il le fait entendre autrement.",
+      "L’échange suppose cependant une certaine égalité ; quand une culture est imposée, le mélange peut n’être qu’un effacement."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Présenter un auteur discuté avec justesse",
+     "etapes": [
+      "Dis contre quoi il écrit : ici, le mépris colonial des cultures africaines.",
+      "Expose sa thèse avec ses mots clés, et non avec une caricature.",
+      "Présente une critique précise et le texte ou la formule qu’elle vise.",
+      "Dis ce que l’auteur répond ou pourrait répondre.",
+      "Conclus sur ce que tu retiens et à quelle condition."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Objection et réponse"
+    },
+    {
+     "t": "p",
+     "texte": "On peut demander : les millions d’habitants d’un continent ont-ils vraiment une seule culture ? Le Mali à lui seul compte de nombreuses langues et manières de vivre. Senghor cherche des traits communs sans toujours montrer ces différences. On peut répondre qu’au temps de la domination coloniale, affirmer une dignité commune avait une grande force. Cette réponse explique l’utilité de l’idée ; elle ne prouve pas à elle seule qu’elle décrit exactement chaque société."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi faut-il lire la formule de 1939 avec prudence ?",
+     "corrige": [
+      "Isolée, elle semble partager les facultés entre les peuples : l’émotion aux uns, la raison aux autres. Une telle idée est fausse : tout être humain raisonne et ressent.",
+      "Il faut la replacer dans le projet de Senghor, qui veut réhabiliter des manières de connaître méprisées, et tenir compte de ses précisions ultérieures, sans ignorer la critique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "En quoi l’universel de Senghor diffère-t-il de l’assimilation ?",
+     "corrige": [
+      "L’assimilation demande de prendre la culture d’un autre et de laisser la sienne.",
+      "L’universel de Senghor se construit avec les apports de tous."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-grandes-figures-4",
+   "chapitre": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+   "titre": "Exercices corrigés : Rousseau et Senghor",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces exercices mettent les deux auteurs au travail, séparément puis ensemble."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite deux caractères de l’homme de l’état de nature chez Rousseau.",
+     "corrige": [
+      "L’amour de soi, qui le pousse à se conserver.",
+      "La pitié, qui le rend sensible à la souffrance d’autrui. On peut ajouter la perfectibilité."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la négritude selon Senghor ?",
+     "corrige": [
+      "L’ensemble des valeurs culturelles du monde noir, affirmées contre leur négation par la colonisation."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Explique l’image des « fers » chez Rousseau.",
+     "corrige": [
+      "Les fers sont des chaînes. L’image désigne les dépendances et les dominations de la vie sociale.",
+      "Elle contraste avec la première partie de la phrase : « L’homme est né libre. »"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un chef dit : « Obéissez, car je suis le plus fort. » Répondez avec Rousseau.",
+     "corrige": [
+      "La force explique que l’on cède, mais elle ne crée pas un devoir.",
+      "Si un autre devient plus fort, l’ancien chef n’a plus rien à réclamer selon son propre principe."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Amour de soi et amour-propre : distingue-les avec un exemple.",
+     "corrige": [
+      "Manger parce que l’on a faim relève de l’amour de soi.",
+      "Organiser un repas ruineux pour paraître plus riche que le voisin relève de l’amour-propre, qui naît de la comparaison."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la précision de Senghor sur la raison répond-elle à une critique ?",
+     "corrige": [
+      "On lui reproche de refuser la raison aux Africains.",
+      "En affirmant que la raison est commune à tous, il parle de manières de la mettre en œuvre. La critique peut encore demander si ces manières sont vraiment propres à des peuples entiers."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi Rousseau distingue-t-il l’inégalité naturelle et l’inégalité politique ?",
+     "corrige": [
+      "Pour empêcher de justifier les privilèges par la nature.",
+      "Être plus âgé ou plus fort ne dit pas qui doit posséder ou commander. Les rangs établis par des conventions doivent donc donner leurs raisons."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction du sujet : « La société corrompt-elle l’homme ? »",
+     "corrige": [
+      "Un enfant partage sans hésiter son goûter, puis apprend à envier celui de son camarade : faut-il accuser son entourage ?",
+      "La société corrompt-elle l’homme ? Corrompre, c’est altérer ce qui était bon ou du moins innocent ; la société désigne la vie organisée avec d’autres.",
+      "La vie commune fait-elle naître nos vices, ou est-elle au contraire ce qui rend la morale possible ?",
+      "Nous verrons d’abord les raisons de l’accuser, puis ce qu’elle apporte, enfin quelle société pourrait former des hommes libres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Propose le plan détaillé.",
+     "corrige": [
+      "I. Elle corrompt : la comparaison, l’amour-propre, l’inégalité fixée par les lois des possédants.",
+      "II. Elle humanise : le langage, l’instruction, la morale supposent les autres ; la perfectibilité se développe avec eux.",
+      "III. Tout dépend de l’organisation : le contrat social, la loi égale pour tous et une éducation du jugement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Compare Rousseau et Senghor : que jugent-ils tous deux insuffisant ?",
+     "corrige": [
+      "Rousseau refuse de mesurer la valeur des hommes au seul progrès des sciences et des arts, qui peut accompagner la vanité.",
+      "Senghor refuse de mesurer la valeur des cultures à la seule raison qui calcule et aux techniques de l’Europe.",
+      "Ils ne défendent pas pour autant la même thèse : Rousseau réfléchit surtout à la liberté politique, Senghor à la dignité des cultures et à leur dialogue."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique en un paragraphe : « L’homme est né libre, et partout il est dans les fers. »",
+     "corrige": [
+      "La phrase oppose deux affirmations. La première porte sur ce qui appartient à l’homme par sa naissance : aucun n’est fait pour être la propriété d’un autre.",
+      "La seconde constate, avec « partout », que la soumission est générale. Les « fers » sont une image des dépendances sociales et politiques.",
+      "Le « et » fait éclater la contradiction entre le droit et le fait. Rousseau ne conclut pas qu’il faut quitter toute société : il demande à quelles conditions une autorité serait légitime."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Une élève écrit : « Senghor dit que l’Afrique n’a besoin de personne. » Corrige avec précision.",
+     "corrige": [
+      "C’est le contraire de son projet de civilisation de l’universel, où chaque peuple donne et reçoit.",
+      "Senghor défend une dignité propre, contre l’assimilation, mais aussi le métissage culturel.",
+      "Phrase corrigée : pour Senghor, les Africains doivent reconnaître leurs valeurs afin de participer d’égal à égal à un échange entre les peuples."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais expliquer à quoi sert l’hypothèse de l’état de nature.",
+      "Je sais réfuter le droit du plus fort.",
+      "Je sais définir la volonté générale et discuter ses limites.",
+      "Je sais présenter la négritude et les critiques qu’elle a reçues.",
+      "Je sais expliquer la civilisation de l’universel."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-commentaire-de-texte-1",
+   "chapitre": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+   "titre": "Leçon 1 : lire le texte et dégager sa structure",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand un grand-père raconte un conte, les enfants entendent l’histoire. Puis il demande : « Qu’est-ce que le lièvre voulait vraiment ? Pourquoi le dit-il à ce moment ? » Alors commence le travail d’explication. Commenter un texte de philosophie, c’est faire parler chaque phrase pour comprendre comment l’auteur pense."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qu’est le commentaire de texte"
+    },
+    {
+     "t": "definition",
+     "texte": "Le commentaire de texte philosophique explique un passage : il dégage la question traitée, la thèse de l’auteur et la suite de ses arguments, puis il discute la portée et les limites de cette thèse."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot",
+      "Question à te poser"
+     ],
+     "lignes": [
+      [
+       "Thème",
+       "De quoi le texte parle-t-il ?"
+      ],
+      [
+       "Problème",
+       "À quelle question répond-il ?"
+      ],
+      [
+       "Thèse",
+       "Que répond l’auteur ?"
+      ],
+      [
+       "Argumentation",
+       "Comment le montre-t-il ?"
+      ],
+      [
+       "Enjeu",
+       "Qu’est-ce que cela change pour nous ?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Deux fautes reviennent souvent. La paraphrase répète le texte avec d’autres mots, sans rien expliquer. Le hors-texte récite un cours sur le thème et oublie les phrases de l’auteur."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire en plusieurs fois"
+    },
+    {
+     "t": "methode",
+     "titre": "Faire les trois lectures",
+     "etapes": [
+      "Première lecture : lis d’un trait pour trouver le thème.",
+      "Deuxième lecture : entoure les mots de liaison (mais, donc, car, c’est pourquoi, or) et souligne les notions.",
+      "Troisième lecture : numérote les phrases, découpe le texte en moments et résume chaque moment par un verbe : l’auteur rejette, distingue, prouve, conclut."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Connecteur",
+      "Il annonce souvent"
+     ],
+     "lignes": [
+      [
+       "mais, cependant",
+       "Une objection ou un renversement"
+      ],
+      [
+       "car, en effet",
+       "Une raison"
+      ],
+      [
+       "donc, c’est pourquoi",
+       "Une conclusion"
+      ],
+      [
+       "par exemple",
+       "Une illustration"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Notre texte de travail"
+    },
+    {
+     "t": "p",
+     "texte": "Ce passage n’est d’aucun auteur connu : il a été rédigé pour t’entraîner. Dans un devoir, tu ne lui attribues donc aucun nom et tu écris « l’auteur »."
+    },
+    {
+     "t": "p",
+     "texte": "Texte d’exercice, écrit pour ce cours : « (1) On croit souvent que l’homme libre est celui que personne ne commande. (2) Mais celui que personne ne commande peut obéir à sa colère, à sa peur ou à la mode, et il ne s’en aperçoit pas. (3) Il prend pour sa volonté ce qui le pousse. (4) Être libre, ce n’est donc pas suivre son premier désir ; c’est pouvoir l’examiner avant de le suivre ou de le refuser. (5) C’est pourquoi l’on ne devient pas libre tout seul : il faut avoir appris à donner des raisons, et pour cela avoir rencontré des gens qui en demandent. (6) Celui qui n’a jamais été contredit n’a pas encore eu l’occasion de choisir ce qu’il pense. »"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve le thème, le problème et la thèse de ce texte.",
+     "corrige": [
+      "Thème : la liberté.",
+      "Problème : suffit-il de n’être commandé par personne pour être libre ?",
+      "Thèse : non ; être libre, c’est pouvoir examiner ses désirs avant d’agir, et cette capacité s’apprend avec les autres."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Découpe ce texte en moments.",
+     "corrige": [
+      "Phrases 1 à 3 : l’auteur critique l’opinion courante. Une liberté sans maître peut cacher une soumission à ses propres poussées.",
+      "Phrase 4 : il propose sa définition de la liberté.",
+      "Phrases 5 et 6 : il en tire une conséquence, le rôle des autres et de la contradiction."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Reconnaître la façon dont un auteur avance"
+    },
+    {
+     "t": "p",
+     "texte": "Un texte ne prouve pas toujours de la même manière. Repérer le procédé t’aide à dire ce que fait chaque moment, au lieu de répéter ce qu’il dit."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Procédé",
+      "Comment le reconnaître",
+      "Ce que tu dois montrer"
+     ],
+     "lignes": [
+      [
+       "Réfutation",
+       "L’auteur cite une opinion puis la refuse",
+       "Quelle opinion et pour quelle raison"
+      ],
+      [
+       "Distinction",
+       "Deux mots voisins sont séparés",
+       "Ce que la confusion ferait perdre"
+      ],
+      [
+       "Exemple",
+       "Un cas concret arrive",
+       "Quelle idée il éclaire"
+      ],
+      [
+       "Question",
+       "L’auteur interroge son lecteur",
+       "Quelle réponse il prépare"
+      ],
+      [
+       "Concession",
+       "« Certes », puis « mais »",
+       "Ce qu’il accorde et ce qu’il maintient"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quel procédé domine dans notre texte de travail ?",
+     "corrige": [
+      "Le texte réfute d’abord une opinion (phrases 1 à 3).",
+      "Il distingue ensuite deux choses que l’on confond : suivre son désir et l’examiner avant de le suivre (phrase 4).",
+      "Il tire enfin des conséquences (phrases 5 et 6). Le mouvement va donc de la critique à la définition, puis à ce qu’elle entraîne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Quand un mot te résiste"
+    },
+    {
+     "t": "methode",
+     "titre": "Comprendre un mot difficile sans dictionnaire",
+     "etapes": [
+      "Lis la phrase avant et la phrase après : elles disent souvent la même chose autrement.",
+      "Cherche le contraire que l’auteur lui oppose.",
+      "Essaie de le remplacer par un mot simple et vérifie que la phrase garde du sens.",
+      "Si le doute reste, explique les deux sens possibles et choisis avec une raison tirée du texte."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La thèse n’est pas le thème. « La liberté » n’est pas une thèse, car ce mot n’affirme rien."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dans la phrase 2 du texte, quel mot marque le renversement, et que renverse-t-il ?",
+     "corrige": [
+      "Le mot « Mais ».",
+      "Il renverse l’opinion de la phrase 1, selon laquelle l’absence de maître suffirait à rendre libre."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la phrase 3 est-elle nécessaire à l’argumentation ?",
+     "corrige": [
+      "Elle explique pourquoi on ne remarque pas la soumission : on confond ce qui nous pousse avec ce que l’on veut.",
+      "Sans elle, on pourrait répondre que celui qui suit sa colère sait très bien qu’il est dominé. L’auteur soutient qu’il peut se croire libre au moment même où il ne l’est pas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-commentaire-de-texte-2",
+   "chapitre": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+   "titre": "Leçon 2 : expliquer sans paraphraser",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Expliquer, c’est comme démonter un moteur de moto pour montrer à un apprenti le rôle de chaque pièce. Il ne suffit pas de nommer les pièces : il faut dire ce que chacune fait tourner."
+    },
+    {
+     "t": "titre",
+     "texte": "Expliquer une phrase"
+    },
+    {
+     "t": "methode",
+     "titre": "Faire parler une phrase",
+     "etapes": [
+      "Cite brièvement les mots que tu expliques.",
+      "Définis les notions dans le sens que leur donne le texte.",
+      "Dis quel rôle joue la phrase : objection, raison, définition, conséquence.",
+      "Demande « pourquoi l’auteur peut-il dire cela ? » et donne la raison sous-entendue.",
+      "Invente un exemple qui éclaire, sans remplacer l’explication."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Paraphrase",
+      "Explication"
+     ],
+     "lignes": [
+      [
+       "L’homme peut obéir à sa colère.",
+       "La colère agit ici comme un maître intérieur : elle décide à la place du jugement."
+      ],
+      [
+       "On ne devient pas libre tout seul.",
+       "La liberté suppose un apprentissage, donc des personnes qui interrogent nos raisons."
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Explique la phrase 4 : « Être libre, ce n’est donc pas suivre son premier désir ; c’est pouvoir l’examiner avant de le suivre ou de le refuser. »",
+     "corrige": [
+      "« Donc » montre que la définition découle des phrases précédentes.",
+      "« Premier désir » désigne ce qui nous vient avant toute réflexion. L’auteur ne dit pas que ce désir est mauvais.",
+      "« Le suivre ou le refuser » montre que la liberté n’est pas le refus de tout désir : on peut le suivre librement après examen.",
+      "Exemple : un jeune reçoit son premier salaire et veut tout dépenser en une soirée. Il est libre s’il peut peser ce désir face à ses autres buts, qu’il décide ensuite de dépenser ou non."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Rédiger l’explication d’un moment entier"
+    },
+    {
+     "t": "p",
+     "texte": "Une explication ne traite pas les phrases comme des perles séparées. Elle dit comment chacune appelle la suivante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige l’explication des phrases 5 et 6.",
+     "corrige": [
+      "Après avoir défini la liberté comme un pouvoir d’examen, l’auteur en tire une conséquence, annoncée par « c’est pourquoi ». Si être libre demande d’examiner un désir, il faut savoir le faire. Or ce savoir ne nous est pas donné tout fait.",
+      "« Donner des raisons » signifie dire pourquoi l’on veut une chose, et non seulement que l’on la veut. On l’apprend lorsqu’un autre demande « pourquoi ? ». Un père qui interroge sa fille sur le métier qu’elle choisit, sans décider à sa place, lui fait découvrir ses propres motifs.",
+      "La phrase 6 reprend l’idée sous une forme négative. Celui qui n’a jamais rencontré d’avis contraire tient le sien sans l’avoir comparé à rien. La liberté, qui semblait d’abord être une affaire de solitude, suppose donc une relation avec les autres. Le texte a ainsi renversé son point de départ."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne découpe pas ton explication en une liste numérotée de phrases. Écris des paragraphes, un par moment, et relie-les."
+    },
+    {
+     "t": "titre",
+     "texte": "Repérer ce que le texte suppose"
+    },
+    {
+     "t": "definition",
+     "texte": "Un présupposé est une idée dont l’auteur a besoin mais qu’il ne démontre pas dans le passage."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Quel est le présupposé de la phrase 5 ?",
+     "corrige": [
+      "L’auteur suppose que donner des raisons s’apprend dans l’échange avec autrui.",
+      "On peut demander s’il est impossible de se questionner seul, par exemple en lisant. Cette question servira dans la discussion."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Relier le texte aux auteurs sans le noyer"
+    },
+    {
+     "t": "p",
+     "texte": "Un rapprochement avec un auteur est utile s’il éclaire une phrase précise. Il doit rester court, et tu dois dire ce qui se ressemble et ce qui diffère."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rapproche la phrase 4 d’un auteur.",
+     "corrige": [
+      "Rousseau écrit dans Du contrat social que « l’obéissance à la loi qu’on s’est prescrite est liberté ».",
+      "Point commun : la liberté n’est pas le simple élan du désir.",
+      "Différence : Rousseau pense à l’homme devenu citoyen, qui vit avec les autres sous des lois ; notre texte parle de l’examen qu’une personne fait de ses désirs."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’écris pas « l’auteur a raison » ou « a tort » pendant que tu expliques. Comprends d’abord. La discussion vient ensuite, avec des raisons."
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la phrase 6 : « Celui qui n’a jamais été contredit n’a pas encore eu l’occasion de choisir ce qu’il pense. »",
+     "corrige": [
+      "Être contredit, c’est rencontrer une autre réponse que la sienne. Tant qu’on ne rencontre que son propre avis, on le reçoit comme une évidence.",
+      "« Choisir » suppose au moins deux possibilités. La contradiction les fait apparaître et oblige à donner ses raisons.",
+      "La phrase ne dit pas que la contradiction rend libre à elle seule : elle en donne l’occasion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un élève écrit : « L’auteur parle de la liberté, qui est un grand problème depuis l’Antiquité. Les philosophes en ont beaucoup parlé. » Pourquoi ce passage n’explique-t-il rien ? Récris-le à partir de la phrase 1.",
+     "corrige": [
+      "Il ne cite aucun mot du texte, n’indique aucun argument et conviendrait à n’importe quel texte sur la liberté.",
+      "Réécriture : l’auteur part d’une opinion courante, « on croit souvent », qui identifie la liberté à l’absence de commandement. En la présentant comme une croyance, il annonce qu’il va la mettre en doute."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-commentaire-de-texte-3",
+   "chapitre": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+   "titre": "Leçon 3 : discuter et rédiger le commentaire",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Après avoir écouté un conseil, tu te demandes : est-ce toujours vrai ? Pour qui ? Dans quel cas cela ne marche-t-il pas ? Discuter un texte, c’est poser ces questions avec méthode."
+    },
+    {
+     "t": "titre",
+     "texte": "La discussion"
+    },
+    {
+     "t": "definition",
+     "texte": "La discussion examine la valeur de la thèse : ce qu’elle permet de comprendre, les objections qu’elle rencontre et les limites dans lesquelles elle reste vraie."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire la discussion",
+     "etapes": [
+      "Dis d’abord ce que le texte apporte : quelle erreur il permet d’éviter.",
+      "Choisis une ou deux objections sérieuses, liées aux phrases du texte.",
+      "Cherche comment l’auteur pourrait répondre.",
+      "Conclus sur ce qui reste solide."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Propose une objection et la réponse possible de l’auteur.",
+     "corrige": [
+      "Objection : un prisonnier peut examiner ses désirs avec soin. Dirons-nous qu’il est libre alors qu’il ne peut pas sortir ?",
+      "Réponse possible : il garde une liberté de jugement, mais il a perdu la liberté d’agir. Le texte ne nie pas cette seconde forme ; il montre qu’elle ne suffit pas.",
+      "Bilan : la thèse est forte contre l’idée de liberté comme caprice, mais elle doit être complétée par des droits qui protègent l’action."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige la discussion en entier.",
+     "corrige": [
+      "Le texte a le mérite de défaire une confusion fréquente. Si la liberté n’était que l’absence d’ordres, celui qui dépense tout son argent sous l’effet de la colère serait aussi libre que celui qui réfléchit. Nous sentons pourtant une différence, et le texte la nomme.",
+      "On peut toutefois craindre qu’une telle définition serve à contraindre. Quelqu’un pourrait dire à un autre : « Ton désir n’est pas réfléchi, je décide donc pour toi. » La liberté comme examen deviendrait alors une raison de la supprimer.",
+      "Le texte permet de répondre à ce danger, puisqu’il demande des gens qui interrogent, et non des gens qui ordonnent. Demander des raisons laisse à l’autre le dernier mot sur sa conduite. L’objection montre cependant que cette condition doit être dite clairement et garantie par des droits.",
+      "Reste le cas des décisions urgentes, où l’on n’a pas le temps d’examiner. On peut répondre que les habitudes formées par des examens antérieurs agissent alors pour nous ; mais le texte ne traite pas ce point."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le plan du devoir"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Partie",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Introduction",
+       "Thème, problème, thèse, moments du texte"
+      ],
+      [
+       "Explication",
+       "Les moments dans l’ordre"
+      ],
+      [
+       "Discussion",
+       "Apport, objections, limites"
+      ],
+      [
+       "Conclusion",
+       "Réponse au problème"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige l’introduction du commentaire de notre texte.",
+     "corrige": [
+      "Nous appelons souvent libre celui à qui personne ne donne d’ordres. Le texte que nous étudions met cette évidence en question.",
+      "Il se demande ce que signifie être libre. L’auteur soutient que la liberté consiste à pouvoir examiner ses désirs, et que ce pouvoir s’apprend avec autrui.",
+      "Il critique d’abord l’opinion courante (phrases 1 à 3), propose ensuite une définition (phrase 4), puis montre la place des autres dans cet apprentissage (phrases 5 et 6). Nous expliquerons ce mouvement avant d’en discuter la portée."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle d’explication, sur le premier moment.",
+     "corrige": [
+      "L’auteur commence par une opinion qu’il ne fait pas sienne, comme l’indique « on croit souvent » : la liberté serait l’absence de tout commandement. Il lui oppose un cas que cette définition ne sait pas traiter.",
+      "Celui que personne ne commande peut encore « obéir » à sa colère, à sa peur ou à la mode. Le verbe est choisi avec soin : il désigne une soumission là où l’on ne voyait aucun maître. La mode, qui vient des autres, montre d’ailleurs que ces poussées ne sont pas toutes intérieures.",
+      "La phrase 3 explique enfin pourquoi l’erreur dure : l’homme prend pour sa volonté ce qui le pousse. L’absence de maître visible ne prouve donc pas la liberté."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige la conclusion.",
+     "corrige": [
+      "Le texte montre qu’une liberté réduite à l’absence d’ordres peut cacher une obéissance inaperçue. Il lui oppose le pouvoir d’examiner ses désirs, qui s’apprend au contact de ceux qui demandent des raisons.",
+      "Cette thèse ne dispense pas de protéger la liberté d’agir, mais elle rappelle que les droits ne remplacent pas le jugement de celui qui les exerce."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Se relire avec une grille"
+    },
+    {
+     "t": "p",
+     "texte": "Avant de rendre ta copie, relis-la en te posant des questions précises. Une réponse « non » te montre ce qu’il faut corriger."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Question de relecture",
+      "Si la réponse est non"
+     ],
+     "lignes": [
+      [
+       "Ai-je dit la thèse dès l’introduction ?",
+       "Ajoute une phrase qui affirme quelque chose"
+      ],
+      [
+       "Chaque moment du texte est-il expliqué ?",
+       "Reviens aux phrases oubliées"
+      ],
+      [
+       "Mes citations sont-elles courtes et expliquées ?",
+       "Coupe et commente"
+      ],
+      [
+       "Ma discussion vise-t-elle une phrase du texte ?",
+       "Relie l’objection à cette phrase"
+      ],
+      [
+       "Ma conclusion répond-elle au problème ?",
+       "Écris la réponse en une phrase"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Vérifie aussi la place donnée à chaque partie. L’explication doit être plus longue que la discussion, car c’est le texte que l’on te demande d’abord de comprendre. Si ta discussion occupe la moitié de la copie, tu as sans doute quitté le texte pour réciter ce que tu savais sur le thème."
+    },
+    {
+     "t": "attention",
+     "texte": "Le commentaire suit l’ordre du texte. Sauter d’une phrase à l’autre au hasard cache le mouvement de la pensée, qui est justement ce qu’on te demande de montrer."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que doit contenir la conclusion d’un commentaire ?",
+     "corrige": [
+      "Un bref rappel de la thèse et du chemin de l’auteur.",
+      "Le bilan de la discussion : ce qui est solide et ce qui doit être complété.",
+      "Aucun argument nouveau."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige une objection à la phrase 5, puis une réponse.",
+     "corrige": [
+      "Objection : certaines personnes réfléchissent longtemps seules, en lisant ou en méditant. Les autres ne seraient donc pas nécessaires.",
+      "Réponse : celui qui réfléchit seul le fait avec une langue et des questions qu’il a reçues. Un livre est aussi la parole d’un autre qui donne ses raisons.",
+      "Limite : cela montre que les autres comptent au départ, mais pas qu’il faut toujours leur présence pour juger."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-commentaire-de-texte-4",
+   "chapitre": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+   "titre": "Exercices corrigés : le commentaire de texte",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu vas maintenant travailler sur un second texte, lui aussi écrit pour ce cours. Lis-le deux fois avant de commencer."
+    },
+    {
+     "t": "p",
+     "texte": "Deuxième texte d’exercice, écrit pour ce cours : « (1) Nous disons qu’un outil nous sert, et nous avons raison tant que nous savons pourquoi nous le prenons. (2) Mais il arrive que l’outil suggère lui-même ses usages : la montre nous presse, le téléphone nous appelle, et nous répondons avant de nous être demandé si nous le voulions. (3) Il ne s’agit pas de jeter l’outil, car on ne gagne rien à se priver d’un pouvoir. (4) Il s’agit de reprendre la question des fins, qu’aucun outil ne peut poser à notre place. »"
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel est le thème du texte ?",
+     "corrige": [
+      "Le rapport de l’homme à ses outils, c’est-à-dire à la technique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Relève les mots de liaison importants et dis ce qu’ils annoncent.",
+     "corrige": [
+      "« Mais » (phrase 2) annonce une réserve à la phrase 1.",
+      "« Car » (phrase 3) annonce une raison.",
+      "La répétition de « il s’agit » (phrases 3 et 4) oppose une mauvaise solution à la bonne."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Découpe le texte en trois moments.",
+     "corrige": [
+      "Phrase 1 : l’auteur accorde que l’outil sert, à une condition.",
+      "Phrase 2 : il montre comment cette condition peut manquer.",
+      "Phrases 3 et 4 : il écarte le rejet de l’outil et propose de réfléchir aux fins."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Formule le problème et la thèse.",
+     "corrige": [
+      "Problème : nos outils restent-ils à notre service, ou dirigent-ils nos conduites ?",
+      "Thèse : l’outil reste un moyen seulement si nous reprenons sans cesse la question des buts que nous poursuivons."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique la phrase 2.",
+     "corrige": [
+      "« Suggère » ne veut pas dire que l’outil pense. Sa présence et son fonctionnement invitent à certaines conduites.",
+      "La montre rend le temps visible à chaque instant, ce qui pousse à se hâter. La sonnerie du téléphone demande une réponse immédiate.",
+      "« Avant de nous être demandé » est essentiel : le danger n’est pas de répondre, mais de répondre sans l’avoir décidé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique le sens du mot « fins » et la phrase 4.",
+     "corrige": [
+      "Une fin est ici un but, ce en vue de quoi on agit. Elle s’oppose au moyen.",
+      "Un outil permet d’atteindre un but plus vite ou mieux, mais il ne dit pas si ce but est bon. Cette question revient à ceux qui l’utilisent."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Quelle concession le second texte fait-il, et pourquoi est-elle utile ?",
+     "corrige": [
+      "Il accorde en phrase 1 que l’outil nous sert, et en phrase 3 qu’on ne gagne rien à se priver d’un pouvoir.",
+      "Ces concessions écartent une lecture fausse : l’auteur n’est pas contre la technique. Sa critique porte seulement sur l’oubli des buts."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction complète du commentaire de ce second texte.",
+     "corrige": [
+      "Un élève prend son téléphone pour vérifier l’heure et le repose une demi-heure plus tard. Le texte nous invite à interroger ce genre de conduite.",
+      "Il traite de la question suivante : nos outils restent-ils à notre service ? L’auteur répond qu’ils le restent à condition que nous décidions des fins.",
+      "Après avoir accordé que l’outil nous sert sous condition, il montre comment il peut orienter nos actes, puis refuse de l’abandonner et appelle à réfléchir aux buts."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Propose une discussion en deux arguments et une réponse.",
+     "corrige": [
+      "Apport : le texte évite deux excès, croire l’outil toujours neutre et le déclarer mauvais.",
+      "Objection : certains usages ne dépendent pas d’une décision personnelle. Un employé obligé de répondre à toute heure ne peut pas, seul, reprendre la question des fins.",
+      "Réponse et complément : la question des fins doit alors être posée à plusieurs, par des règles de travail discutées."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Compare la phrase 4 avec l’ambition de Descartes de nous rendre « comme maîtres et possesseurs de la nature ».",
+     "corrige": [
+      "Descartes espère que la connaissance donne aux hommes un grand pouvoir d’agir, notamment pour la santé.",
+      "Le texte ne nie pas l’intérêt de ce pouvoir (phrase 3), mais demande à quoi il doit servir.",
+      "Le rapprochement montre qu’être maître d’un moyen n’est pas encore être maître de ses buts."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’explication de la phrase 3 et montre sa place dans le texte.",
+     "corrige": [
+      "Après avoir montré que l’outil peut orienter nos conduites, le lecteur pourrait conclure qu’il faut s’en débarrasser. L’auteur prévient cette conclusion : « Il ne s’agit pas de jeter l’outil ».",
+      "La raison est donnée par « car » : un pouvoir est un gain, et y renoncer ne nous apprend pas à mieux choisir. Celui qui abandonne son téléphone mais continue d’agir sans penser à ses buts n’a rien réglé.",
+      "La phrase sert donc de passage entre le danger (phrase 2) et le remède (phrase 4)."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer le thème, le problème et la thèse.",
+      "Je sais découper un texte à partir de ses mots de liaison.",
+      "Je sais expliquer une phrase sans la paraphraser.",
+      "Je sais discuter une thèse avec une objection et une réponse.",
+      "Je sais rédiger l’introduction et la conclusion d’un commentaire."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-homme-et-monde-1",
+   "chapitre": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+   "titre": "Leçon 1 : langage et travail",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "À la gare routière, un voyageur qui ne parle pas la langue du chauffeur montre son billet, fait des gestes, finit par se faire comprendre. Puis il rentre et raconte sa journée à sa mère, qui répare un filet en l’écoutant. Parler et travailler : deux activités si ordinaires qu’on oublie de se demander ce qu’elles font de nous."
+    },
+    {
+     "t": "titre",
+     "texte": "Langage, langue, parole"
+    },
+    {
+     "t": "definition",
+     "texte": "Le langage est la capacité d’exprimer et de comprendre à l’aide de signes. Une langue est un système de signes propre à une communauté, comme le bamanankan, le fulfulde ou le français. La parole est l’usage qu’une personne fait d’une langue."
+    },
+    {
+     "t": "p",
+     "texte": "Un signe linguistique unit un son, le signifiant, et une idée, le signifié. Le linguiste Saussure a montré que ce lien est arbitraire : rien dans la suite de sons n’oblige à désigner telle chose. La preuve est que les langues emploient des sons différents pour la même chose. Arbitraire ne veut pas dire que chacun choisit à sa guise : la règle est partagée."
+    },
+    {
+     "t": "p",
+     "texte": "Au Mali, la Constitution de 2023 dit à l’article 31 que les langues nationales sont les langues officielles et que le français est la langue de travail. Ce choix montre qu’une langue n’est pas un simple outil : elle touche à la dignité, à l’école et à l’accès aux droits."
+    },
+    {
+     "t": "titre",
+     "texte": "Les animaux parlent-ils ?"
+    },
+    {
+     "t": "p",
+     "texte": "Beaucoup d’animaux communiquent. Des abeilles indiquent par une danse où trouver de la nourriture. Mais le langage humain permet de combiner un petit nombre de sons en une infinité de phrases, de parler de ce qui est absent, passé ou imaginaire, de mentir et de parler du langage lui-même. Descartes voyait dans la capacité de répondre à propos, dans des situations toujours nouvelles, un signe de la pensée."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Langage humain",
+      "Signaux animaux"
+     ],
+     "lignes": [
+      [
+       "Phrases nouvelles sans fin",
+       "Messages en nombre limité"
+      ],
+      [
+       "On peut répondre et discuter",
+       "Le signal déclenche surtout une conduite"
+      ],
+      [
+       "On peut parler du langage",
+       "Pas de retour connu sur le code"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La comparaison reste prudente : la recherche découvre chez certains animaux des communications plus riches qu’on ne le croyait."
+    },
+    {
+     "t": "titre",
+     "texte": "La parole suffit-elle pour communiquer ?"
+    },
+    {
+     "t": "p",
+     "texte": "Communiquer, c’est mettre quelque chose en commun. Les mots peuvent être ambigus, le ton peut démentir la phrase, et celui qui écoute interprète. La parole peut aussi manipuler. Elle crée pourtant la possibilité de corriger : « Que veux-tu dire ? » La palabre, réunion où l’on parle longuement pour régler un différend, mise sur cette possibilité."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Peut-on tout dire avec des mots ?",
+     "corrige": [
+      "Une douleur ou un deuil semblent dépasser les mots disponibles.",
+      "Bergson juge que les mots, communs à tous, expriment mal ce qu’une expérience a de singulier.",
+      "Hegel, avant Bergson, soutenait au contraire qu’une pensée qui ne trouve pas ses mots reste confuse.",
+      "Position possible : tout n’est pas déjà dit, mais chercher ses mots aide à préciser ce que l’on pense."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Parole, pouvoir et responsabilité"
+    },
+    {
+     "t": "p",
+     "texte": "Parler, c’est aussi agir. Quand on dit « je te le promets », on ne décrit pas une promesse : on la fait. Une insulte blesse, un ordre fait bouger, une rumeur peut briser une réputation. La parole engage donc celui qui parle."
+    },
+    {
+     "t": "p",
+     "texte": "Les réseaux de messages ajoutent un problème : une phrase peut être répétée des centaines de fois sans que personne sache d’où elle vient. La communication est alors rapide, mais la compréhension n’est pas assurée. Avant de transmettre, on peut se demander qui parle, ce qu’il sait et quel effet le message aura."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un message annonce que le puits du quartier est empoisonné, sans source. Que faire avec les outils du cours ?",
+     "corrige": [
+      "Distinguer l’information et la preuve : le message affirme, il n’établit rien.",
+      "Chercher la source et interroger les responsables ou le centre de santé avant d’accuser quelqu’un.",
+      "Conclure : répéter une parole, c’est en partager la responsabilité."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le travail"
+    },
+    {
+     "t": "definition",
+     "texte": "Le travail est l’activité par laquelle l’homme transforme la nature ou rend un service pour répondre à des besoins."
+    },
+    {
+     "t": "p",
+     "texte": "Il est d’abord une contrainte : sans culture du champ, pas de récolte. Dans l’Antiquité grecque, des penseurs comme Aristote plaçaient le loisir consacré à la pensée au-dessus des tâches nécessaires, souvent laissées aux esclaves. La pensée moderne y voit aussi une formation."
+    },
+    {
+     "t": "p",
+     "texte": "Hegel montre, dans la célèbre analyse du maître et du serviteur, que celui qui travaille apprend à se maîtriser et se reconnaît dans son ouvrage. Marx ajoute que le travail peut devenir aliénation : l’ouvrier ne possède ni le produit ni l’organisation de sa tâche, et il se sent étranger à lui-même. Ce n’est pas le travail comme tel qu’il condamne, mais les conditions qui le déforment."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Travail qui forme",
+      "Travail qui aliène"
+     ],
+     "lignes": [
+      [
+       "On comprend ce que l’on fait",
+       "On répète sans comprendre"
+      ],
+      [
+       "On se reconnaît dans le résultat",
+       "Le résultat vous échappe"
+      ],
+      [
+       "On coopère",
+       "On est traité comme un outil"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Travail, loisir et technique"
+    },
+    {
+     "t": "p",
+     "texte": "Les machines peuvent réduire la peine : un moulin épargne des heures de pilon. Ce temps gagné sert-il à apprendre, à se reposer, à participer à la vie commune, ou à produire encore davantage ? La machine ne répond pas seule. La répartition du travail et de ses fruits relève de choix."
+    },
+    {
+     "t": "p",
+     "texte": "Le loisir n’est pas la simple paresse. C’est un temps où l’on n’agit plus sous la pression du besoin : on peut étudier, jouer, créer. Une société où personne n’en aurait laisserait peu de place à la réflexion."
+    },
+    {
+     "t": "attention",
+     "texte": "Ne confonds pas travail et emploi. Une femme qui va chercher l’eau et s’occupe des enfants travaille, même sans salaire."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que veut dire : le signe linguistique est arbitraire ?",
+     "corrige": [
+      "Aucun lien naturel n’impose tel son pour telle idée.",
+      "La preuve : les langues nomment différemment la même chose. Ce lien est pourtant fixé par l’usage commun."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan du sujet : « Ne travaille-t-on que pour vivre ? »",
+     "corrige": [
+      "I. On travaille pour répondre aux besoins : manger, se loger, soigner les siens.",
+      "II. Le travail apporte davantage : savoir-faire, reconnaissance, coopération (Hegel).",
+      "III. Il ne le fait que dans certaines conditions : l’aliénation décrite par Marx montre qu’il faut juger le travail selon la dignité qu’il laisse à la personne."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-homme-et-monde-2",
+   "chapitre": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+   "titre": "Leçon 2 : mondialisation, paix, démocratie et droits",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Le prix du coton que vend une famille dépend en partie d’acheteurs situés très loin. Un conflit dans une région peut faire monter le prix du carburant ailleurs. Nous vivons reliés. Cela rapproche-t-il les peuples, ou multiplie-t-il les occasions de dispute ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La mondialisation"
+    },
+    {
+     "t": "definition",
+     "texte": "La mondialisation est l’intensification des échanges et des dépendances entre les pays : marchandises, capitaux, personnes, informations et idées."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Elle peut apporter",
+      "Elle peut causer"
+     ],
+     "lignes": [
+      [
+       "Des savoirs qui circulent",
+       "La domination des plus forts"
+      ],
+      [
+       "De nouveaux débouchés",
+       "La fragilité des producteurs"
+      ],
+      [
+       "Des solidarités",
+       "L’effacement de pratiques locales"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La question philosophique n’est pas seulement économique : qui décide des règles, et qui en supporte les effets ?"
+    },
+    {
+     "t": "titre",
+     "texte": "La place de l’Afrique dans les échanges"
+    },
+    {
+     "t": "p",
+     "texte": "Pour juger la mondialisation depuis le Mali ou un autre pays africain, pose des questions précises plutôt qu’un oui ou un non général. Qui transforme les matières premières et garde le plus de valeur ? Qui fixe les prix ? Les jeunes peuvent-ils accéder aux savoirs ? Les travailleurs qui partent ailleurs sont-ils protégés ?"
+    },
+    {
+     "t": "methode",
+     "titre": "Juger un effet de la mondialisation",
+     "etapes": [
+      "Nomme l’échange précis : un produit, une personne, une information.",
+      "Dis qui gagne, qui perd et qui décide.",
+      "Sépare les faits établis des opinions.",
+      "Juge avec un critère annoncé : liberté, égalité, dignité ou paix."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La paix"
+    },
+    {
+     "t": "definition",
+     "texte": "La paix n’est pas seulement l’absence de combats. Une paix juste suppose des règles reconnues, la sécurité des personnes et des moyens de régler les désaccords sans violence."
+    },
+    {
+     "t": "p",
+     "texte": "Kant, dans son projet de paix perpétuelle, propose que les États se donnent des institutions justes et s’unissent par des règles communes. Il juge que le commerce pousse les peuples vers la paix. On peut lui objecter que le commerce nourrit aussi des rivalités. L’UNESCO, organisation des Nations unies pour l’éducation, la science et la culture, part de l’idée que la paix se prépare aussi dans les esprits, par l’instruction et la connaissance mutuelle."
+    },
+    {
+     "t": "titre",
+     "texte": "Régler un conflit"
+    },
+    {
+     "t": "p",
+     "texte": "Le désaccord n’est pas la guerre. Une société libre en a sans cesse. Le problème est la manière de le traiter. Le dialogue cherche une entente, la médiation fait appel à une personne qui aide les deux côtés, et la justice tranche selon des règles. Au Mali, le cousinage à plaisanterie, qui autorise certains groupes à se taquiner sans se fâcher, est souvent présenté comme un moyen d’apaiser les tensions. Il ne remplace pas la justice lorsqu’un droit a été violé."
+    },
+    {
+     "t": "titre",
+     "texte": "La démocratie"
+    },
+    {
+     "t": "definition",
+     "texte": "La démocratie est le régime où le pouvoir vient du peuple. Elle suppose des citoyens qui peuvent participer, choisir, critiquer et remplacer les gouvernants selon des règles."
+    },
+    {
+     "t": "p",
+     "texte": "Voter ne suffit pas. Il faut s’informer librement, protéger les minorités et limiter le pouvoir. Montesquieu défend la séparation des pouvoirs : celui qui fait la loi, celui qui l’exécute et celui qui juge ne doivent pas être confondus, pour que le pouvoir arrête le pouvoir. Tocqueville met en garde contre la tyrannie de la majorité."
+    },
+    {
+     "t": "titre",
+     "texte": "Les droits de l’homme"
+    },
+    {
+     "t": "definition",
+     "texte": "Les droits de l’homme sont des droits reconnus à toute personne du seul fait qu’elle est humaine."
+    },
+    {
+     "t": "p",
+     "texte": "La Déclaration universelle des droits de l’homme est adoptée par l’Assemblée générale des Nations unies le 10 décembre 1948. Son article premier commence ainsi : « Tous les êtres humains naissent libres et égaux en dignité et en droits. » L’article 19 protège la liberté d’opinion et d’expression, l’article 23 le droit au travail."
+    },
+    {
+     "t": "p",
+     "texte": "Bien plus tôt, la Charte du Mandé, transmise oralement et située par la tradition au début du 13e siècle, proclame notamment l’inviolabilité de la personne et la paix dans la diversité. L’UNESCO l’a inscrite en 2009 au patrimoine culturel immatériel. Elle montre que le souci de la dignité n’appartient pas à une seule région, sans être pour autant le même texte qu’une déclaration moderne."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Les droits de l’homme sont-ils vraiment universels ?",
+     "corrige": [
+      "Objection : ils ont été formulés à une époque précise et sont parfois invoqués par des États puissants de façon intéressée.",
+      "Réponse : le lieu où une idée est formulée ne décide pas de sa valeur ; une victime, où qu’elle soit, peut s’en réclamer.",
+      "Bilan : leur universalité demande à être pratiquée de la même façon envers tous et discutée dans chaque langue."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle : la démocratie, est-ce le pouvoir de la majorité ?",
+     "corrige": [
+      "La majorité est un moyen nécessaire de décider, mais elle ne suffit pas à définir la démocratie.",
+      "Si la majorité pouvait retirer à une minorité le droit de parler, cette minorité ne pourrait jamais devenir majoritaire et le choix libre disparaîtrait.",
+      "Une assemblée qui interdirait à ses opposants de s’exprimer voterait peut-être à une large majorité, sans débat réel.",
+      "La démocratie est donc le pouvoir de la majorité dans le respect des droits de chacun."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois pièges de ce thème"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Croire qu’une loi ou un texte suffit à faire exister la paix dans les faits.",
+      "Opposer en bloc « la tradition » et « les droits », alors que chaque tradition contient des débats et plusieurs voix.",
+      "Parler de la mondialisation comme d’une force sans auteurs : des États, des entreprises et des citoyens prennent des décisions que l’on peut discuter."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la différence entre paix et simple arrêt des combats.",
+     "corrige": [
+      "L’arrêt des combats peut cacher la menace et l’injustice.",
+      "La paix suppose la sécurité et des moyens reconnus de régler les désaccords."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi la liberté d’expression est-elle utile à la démocratie ?",
+     "corrige": [
+      "Elle permet de s’informer, de comparer et de signaler les erreurs des gouvernants.",
+      "Elle a des limites fixées par la loi, par exemple contre l’appel à la violence, et ces limites doivent elles-mêmes être contrôlées."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-homme-et-monde-3",
+   "chapitre": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+   "titre": "Leçon 3 : religion, cultures et civilisations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Dans une même famille, on peut prier, fêter, se marier selon des règles reçues, regarder les mêmes matches et discuter avec des voisins d’une autre croyance. Comment les convictions et les héritages unissent-ils les hommes sans les opposer ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Religion et société"
+    },
+    {
+     "t": "definition",
+     "texte": "Une religion est un ensemble de croyances et de pratiques tournées vers ce qu’une communauté tient pour sacré. Le sacré est ce qui inspire un respect particulier et se distingue de l’usage ordinaire."
+    },
+    {
+     "t": "definition",
+     "texte": "La laïcité est le principe par lequel l’État ne se confond avec aucune religion et garantit la liberté de croire ou de ne pas croire."
+    },
+    {
+     "t": "p",
+     "texte": "Durkheim, sociologue, insiste sur le lien que la religion crée : des croyances et des rites réunissent ceux qui les partagent. Marx la compare à un opium : elle apaise une souffrance que la société produit. Pour lui, il faut s’attaquer à cette souffrance. Des croyants répondent que la foi n’est pas une fuite : elle appelle aussi à la justice et au secours du prochain."
+    },
+    {
+     "t": "p",
+     "texte": "La philosophie ne tranche pas à la place des consciences. Elle demande comment des personnes de convictions différentes peuvent vivre sous des lois communes. L’article 18 de la Déclaration universelle protège la liberté de pensée, de conscience et de religion."
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter un sujet sur la religion avec justesse",
+     "etapes": [
+      "Distingue la foi d’une personne, l’institution religieuse et l’usage politique de la religion.",
+      "Évite les jugements sur une religion précise et les généralités sur les croyants.",
+      "Présente la force de chaque position avant de la discuter.",
+      "Appuie ta conclusion sur des principes valables pour tous, comme la liberté de conscience."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Cultures et civilisations"
+    },
+    {
+     "t": "definition",
+     "texte": "La culture est l’ensemble des manières de vivre, de penser et de créer qui s’apprennent et se transmettent. On parle souvent de civilisation pour un vaste ensemble de cultures, de techniques et d’institutions sur une longue durée."
+    },
+    {
+     "t": "p",
+     "texte": "La culture s’oppose ici à la nature, à ce qui nous vient par la naissance. Manger est un besoin ; la façon de préparer le repas et de le partager s’apprend."
+    },
+    {
+     "t": "p",
+     "texte": "L’ethnocentrisme consiste à juger les autres à partir de sa propre culture, prise pour mesure de tout. Lévi-Strauss montre que celui qui refuse l’humanité à des peuples qu’il appelle sauvages adopte lui-même une attitude qu’il juge sauvage : croire que seuls les siens sont pleinement humains. Le relativisme culturel demande de comprendre une pratique dans son contexte. Comprendre n’oblige pourtant pas à tout approuver : une coutume qui blesse une personne reste discutable."
+    },
+    {
+     "t": "p",
+     "texte": "Cheikh Anta Diop, savant sénégalais, a combattu l’idée d’une Afrique sans histoire. Dans ses travaux, dont Antériorité des civilisations nègres, il soutient que l’Égypte ancienne appartient à l’histoire de l’Afrique noire et que les civilisations d’Afrique noire ont précédé d’autres foyers de civilisation. Ces thèses ont eu un grand retentissement et restent discutées par les spécialistes sur plusieurs points. Les savoirs transmis par la parole, comme la Charte du Mandé, comptent aussi : l’absence d’écrit ne signifie pas l’absence de pensée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une règle d’héritage écarte les filles dans une communauté imaginaire. Comment la discuter sans ethnocentrisme ?",
+     "corrige": [
+      "D’abord comprendre : quelles raisons sont données, quelles charges accompagnent l’héritage, qui a été consulté ?",
+      "Ensuite juger avec un principe annoncé, ici l’égale dignité des personnes, en écoutant celles que la règle concerne.",
+      "Enfin reconnaître que la critique peut venir de l’intérieur : les membres d’une culture discutent eux-mêmes leurs usages."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Introduction : « Toutes les cultures se valent-elles ? »",
+     "corrige": [
+      "Devant une manière de se saluer différente de la sienne, on peut rire, admirer ou chercher à comprendre.",
+      "Toutes les cultures se valent-elles ? Valoir peut signifier mériter le même respect ou contenir des pratiques également bonnes.",
+      "Comment refuser le mépris d’une culture sans s’interdire de critiquer une injustice ?",
+      "Nous défendrons d’abord l’égale dignité, puis montrerons les limites d’un relativisme complet, avant de chercher les conditions d’une critique juste."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une culture n’est ni immobile ni fermée. Elle emprunte, discute et change de l’intérieur. Évite « les Africains pensent que » ou « les Occidentaux sont » : ces formules effacent les différences."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce que la laïcité ?",
+     "corrige": [
+      "La séparation entre l’État et les religions, avec la garantie de la liberté de croire ou de ne pas croire.",
+      "Elle n’est pas l’interdiction d’avoir une religion."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Distingue ethnocentrisme et attachement à sa culture.",
+     "corrige": [
+      "On peut aimer sa langue et ses usages sans mépriser les autres.",
+      "L’ethnocentrisme commence quand on fait de sa culture la mesure de toutes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-homme-et-monde-4",
+   "chapitre": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+   "titre": "Exercices corrigés : l’homme et le monde",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Huit exercices et plus, qui croisent les thèmes du chapitre. Les situations sont inventées."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe : le langage, la langue, la parole. « Une élève pose une question en bamanankan. »",
+     "corrige": [
+      "Langage : sa capacité à employer des signes. Langue : le bamanankan. Parole : la question qu’elle prononce."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite un effet favorable et un risque de la mondialisation.",
+     "corrige": [
+      "Favorable : un étudiant accède à distance à un cours produit ailleurs.",
+      "Risque : un producteur subit la baisse d’un prix fixé sur des marchés lointains."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Que garantit l’article premier de la Déclaration universelle par les mots cités dans la leçon ?",
+     "corrige": [
+      "L’égalité de tous les êtres humains en dignité et en droits, dès la naissance, et leur liberté."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un atelier impose à un apprenti le même geste toute la journée sans lui montrer le produit fini. Analyse avec Marx.",
+     "corrige": [
+      "L’apprenti ne choisit pas l’organisation et ne voit pas le résultat : il peut se sentir étranger à son activité.",
+      "Lui expliquer l’ensemble, varier les tâches et l’associer aux décisions réduiraient cette aliénation, sans supprimer à eux seuls la question de la propriété."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le commerce entre deux pays garantit-il la paix ?",
+     "corrige": [
+      "Il donne un intérêt à éviter la rupture, puisque chacun perd à la guerre.",
+      "Il ne la garantit pas : un échange inégal ou la lutte pour une ressource peuvent créer des conflits. Des règles justes restent nécessaires."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Explique avec un exemple que comprendre n’est pas approuver.",
+     "corrige": [
+      "On peut étudier pourquoi un groupe écarte les femmes d’une décision : histoire, habitudes, intérêts.",
+      "Cette explication ne prouve pas que l’exclusion est juste."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Que change pour un sujet la différence entre un droit écrit et un droit appliqué ?",
+     "corrige": [
+      "Un texte peut reconnaître le droit à l’instruction alors qu’un enfant n’a pas d’école accessible.",
+      "Le droit écrit donne un principe pour réclamer ; son application demande des moyens, des institutions et des personnes pour le défendre."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction de : « La langue que l’on parle décide-t-elle de ce que l’on pense ? »",
+     "corrige": [
+      "Celui qui traduit un proverbe découvre qu’un mot n’a pas toujours d’équivalent exact.",
+      "La langue que l’on parle décide-t-elle de ce que l’on pense ? Décider voudrait dire fixer d’avance ; penser, former des jugements.",
+      "La langue est-elle une prison pour la pensée, ou un moyen de la former et de la dépasser ?",
+      "Nous examinerons son influence, puis la possibilité de traduire et d’inventer, enfin ce que l’apprentissage d’autres langues apporte."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige la partie II : pourquoi la langue ne décide pas de tout.",
+     "corrige": [
+      "La langue oriente l’attention, mais elle ne ferme pas la pensée. Ce qu’un mot seul ne dit pas, une phrase ou un exemple peuvent souvent l’expliquer.",
+      "La traduction, même imparfaite, en témoigne. Les locuteurs créent aussi des mots lorsque des objets ou des idées nouvelles apparaissent.",
+      "Penser demande donc une langue, mais aussi l’effort de s’en servir autrement."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Plan détaillé : « La démocratie garantit-elle les droits de l’homme ? »",
+     "corrige": [
+      "I. Elle leur donne des moyens : débat, élections, contrôle des gouvernants, justice.",
+      "II. Elle ne les garantit pas seule : une majorité peut opprimer (Tocqueville) ; des droits écrits peuvent rester sans effet.",
+      "III. Il faut une constitution respectée, des juges indépendants (Montesquieu), une école et des citoyens attentifs."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Étude d’une phrase fabriquée pour l’exercice : « La paix ne demande pas que nous pensions tous pareil, mais que nos désaccords aient un lieu pour se dire. » Explique et discute.",
+     "corrige": [
+      "La phrase distingue l’accord sur tout et la paix. Un « lieu » désigne des institutions ou des assemblées où parler.",
+      "Elle est éclairante : vouloir des opinions identiques conduit à faire taire.",
+      "Limite : parler ne suffit pas si certains meurent de faim ou si les décisions ignorent toujours les mêmes. La justice doit accompagner la parole."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige la conclusion de : « La religion unit-elle ou divise-t-elle les hommes ? »",
+     "corrige": [
+      "La religion crée un lien fort entre ceux qui partagent des croyances et des rites, mais ce lien peut servir à exclure ceux qui restent dehors.",
+      "Elle n’unit ou ne divise donc pas automatiquement. La paix entre convictions différentes dépend du respect de la liberté de conscience et de lois égales pour tous."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer langage, langue et parole.",
+      "Je sais analyser le travail comme contrainte, formation et aliénation.",
+      "Je sais discuter les liens entre mondialisation et paix.",
+      "Je sais définir la démocratie et les droits de l’homme.",
+      "Je sais parler de la religion avec justesse.",
+      "Je sais distinguer nature, culture, civilisation et ethnocentrisme."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-epistemologie-1",
+   "chapitre": "TERM-TAL-philosophie-m2-epistemologie",
+   "titre": "Leçon 1 : la naissance de la pensée scientifique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Il pleut enfin après des semaines d’attente. Une personne remercie le ciel, une autre regarde les nuages, une troisième consulte des mesures de vent et d’humidité. Ces attitudes ne posent pas la même question. Quand et comment une explication devient-elle scientifique ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Les mots de départ"
+    },
+    {
+     "t": "definition",
+     "texte": "L’épistémologie est l’étude philosophique des sciences : leurs méthodes, la valeur de leurs connaissances, leur histoire."
+    },
+    {
+     "t": "definition",
+     "texte": "Une science est un ensemble de connaissances organisées qui cherchent à expliquer des phénomènes par des raisons contrôlables par d’autres."
+    },
+    {
+     "t": "p",
+     "texte": "Une opinion est un avis que l’on tient pour vrai sans l’avoir établi. Une croyance est une adhésion qui peut reposer sur la confiance ou la foi. La science demande des preuves que chacun, avec la formation nécessaire, puisse examiner."
+    },
+    {
+     "t": "titre",
+     "texte": "Une histoire en plusieurs lieux"
+    },
+    {
+     "t": "p",
+     "texte": "La pensée scientifique n’est pas née en un jour ni chez un seul peuple. Les anciens Égyptiens et les Mésopotamiens développent des calculs et des observations utiles aux terres et au ciel. Des penseurs grecs cherchent des explications générales et des démonstrations. Des savants de langue arabe traduisent, critiquent et ajoutent : Ibn al-Haytham, vers le 11e siècle, soumet des questions d’optique à des expériences."
+    },
+    {
+     "t": "p",
+     "texte": "En Europe, aux 16e et 17e siècles, se produit un tournant souvent appelé révolution scientifique. Copernic propose que la Terre tourne autour du Soleil. Galilée observe le ciel à la lunette et mathématise le mouvement. Newton relie par les mêmes lois la chute des corps et le mouvement des astres."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Avant le tournant",
+      "Avec la science moderne"
+     ],
+     "lignes": [
+      [
+       "On cherche souvent le but des choses",
+       "On cherche des lois entre phénomènes"
+      ],
+      [
+       "Le monde céleste et le monde terrestre sont séparés",
+       "Les mêmes lois valent pour les deux"
+      ],
+      [
+       "L’autorité des anciens pèse lourd",
+       "Le calcul et l’expérience contrôlent"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qui a rendu le tournant possible"
+    },
+    {
+     "t": "p",
+     "texte": "Un changement scientifique ne tient pas à un seul génie. Il faut des textes conservés et traduits, des écoles, des instruments, des mathématiques, des échanges entre chercheurs et la liberté de discuter. Galilée fut condamné par un tribunal de l’Église catholique pour avoir défendu le mouvement de la Terre. Ce cas montre que la recherche peut entrer en conflit avec une autorité. Il ne montre pas que toute foi s’oppose à toute science : beaucoup de savants, de religions différentes, étaient aussi des croyants."
+    },
+    {
+     "t": "p",
+     "texte": "Une observation ne parle pas toute seule. Chaque jour, on voit le Soleil se lever d’un côté et se coucher de l’autre. Ce fait peut être décrit avec une Terre immobile ou une Terre qui tourne. Il fallait d’autres observations, des calculs et une nouvelle physique pour départager les explications."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Que nous apprend l’exemple du Soleil sur l’expérience quotidienne ?",
+     "corrige": [
+      "Nous observons un mouvement apparent par rapport à notre horizon.",
+      "Ce que l’on voit est réel comme apparence, mais il ne donne pas directement sa cause.",
+      "La science formule des explications et cherche ce qu’elles permettent de prévoir."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La loi des trois états"
+    },
+    {
+     "t": "p",
+     "texte": "Auguste Comte, au 19e siècle, propose que l’esprit passe par trois états. L’état théologique explique par des volontés surnaturelles. L’état métaphysique explique par des forces ou des essences abstraites. L’état positif renonce à chercher la cause première et établit des lois entre les faits."
+    },
+    {
+     "t": "p",
+     "texte": "Ce schéma montre le passage de certaines questions à des recherches de lois. Il est discutable : les façons de penser coexistent, une personne peut être croyante et savante, et toutes les sociétés ne suivent pas une seule ligne."
+    },
+    {
+     "t": "methode",
+     "titre": "Comparer deux explications d’un phénomène",
+     "etapes": [
+      "Nomme précisément le phénomène à expliquer.",
+      "Demande quelles causes chaque explication propose.",
+      "Demande quelle observation pourrait départager les explications.",
+      "Distingue une question sur le mécanisme d’une question sur le sens."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Un enfant demande pourquoi le bois flotte. « Parce qu’il veut monter » ou « parce que sa masse volumique est plus faible que celle de l’eau » : quelle réponse est scientifique ?",
+     "corrige": [
+      "La première prête une volonté au bois sans moyen de contrôle.",
+      "La seconde compare des grandeurs que l’on peut mesurer et permet de prévoir ce que fera un autre objet.",
+      "La seconde est une explication scientifique du flottement d’un morceau de bois plein."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne dis pas que les hommes d’autrefois ne savaient rien. Cultiver, soigner ou construire demandait des savoirs réels. La science moderne change surtout la manière d’organiser et de contrôler les explications."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Distingue opinion et connaissance scientifique.",
+     "corrige": [
+      "L’opinion est tenue pour vraie sans avoir été établie.",
+      "La connaissance scientifique expose ses raisons et ses preuves à l’examen des autres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi faut-il nuancer la loi des trois états ?",
+     "corrige": [
+      "Elle présente une suite unique, alors que les façons d’expliquer peuvent coexister.",
+      "La foi répond aussi à des questions de sens que la loi d’un phénomène ne traite pas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-epistemologie-2",
+   "chapitre": "TERM-TAL-philosophie-m2-epistemologie",
+   "titre": "Leçon 2 : l’esprit scientifique",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une vendeuse remarque que ses tomates se gâtent plus vite dans un panier que dans un autre. Elle pourrait accuser la chance. Elle peut aussi proposer une cause et la mettre à l’épreuve. Ce geste simple éclaire l’esprit scientifique."
+    },
+    {
+     "t": "titre",
+     "texte": "Se méfier des évidences"
+    },
+    {
+     "t": "definition",
+     "texte": "Un obstacle épistémologique, selon Bachelard, est une habitude de pensée qui empêche de connaître : une évidence, un préjugé ou un savoir ancien que l’on ne questionne plus."
+    },
+    {
+     "t": "p",
+     "texte": "Dans La Formation de l’esprit scientifique, Bachelard affirme : « L’opinion pense mal ; elle ne pense pas. » Elle confond facilement ce qui nous est utile avec ce qui est vrai. La science commence en transformant une impression en problème. Il ajoute : « Rien ne va de soi. Rien n’est donné. Tout est construit. » Construire ne veut pas dire inventer les faits à sa guise : il faut choisir une question, des concepts, des instruments et des contrôles."
+    },
+    {
+     "t": "titre",
+     "texte": "Quelques obstacles à reconnaître"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Habitude de pensée",
+      "Question qui la corrige"
+     ],
+     "lignes": [
+      [
+       "« Je l’ai vu une fois »",
+       "Est-ce que cela se répète ?"
+      ],
+      [
+       "« Tout le monde le dit »",
+       "Sur quelles preuves ?"
+      ],
+      [
+       "« L’un est venu après l’autre »",
+       "L’un a-t-il causé l’autre ?"
+      ],
+      [
+       "« Cela confirme mon idée »",
+       "Ai-je cherché les cas contraires ?"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une personne porte une chemise bleue le jour d’une bonne vente et conclut que la couleur a attiré les clients. Que vaut cette preuve ?",
+     "corrige": [
+      "Les deux faits se sont produits le même jour, mais cela ne prouve pas un lien de cause.",
+      "Le prix, le jour du marché ou la qualité des produits peuvent expliquer la vente.",
+      "Il faudrait comparer plusieurs jours en tenant compte de ces autres facteurs."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "L’esprit scientifique ne consiste pas à tout rejeter. Il proportionne sa confiance aux raisons. Nous faisons souvent confiance à des spécialistes, faute de pouvoir tout refaire. Cette confiance est raisonnable si leurs méthodes peuvent être contrôlées, si d’autres spécialistes peuvent les critiquer et si leurs erreurs peuvent être corrigées."
+    },
+    {
+     "t": "titre",
+     "texte": "La démarche expérimentale"
+    },
+    {
+     "t": "p",
+     "texte": "Claude Bernard, médecin du 19e siècle, insiste sur le rôle d’une idée à vérifier. L’expérience ne consiste pas à regarder au hasard."
+    },
+    {
+     "t": "methode",
+     "titre": "Mettre une hypothèse à l’épreuve",
+     "etapes": [
+      "Observer un fait et formuler un problème.",
+      "Proposer une hypothèse, c’est-à-dire une explication provisoire.",
+      "Prévoir ce que l’on doit observer si elle est juste.",
+      "Faire un essai en changeant un seul facteur et en gardant un témoin, un cas de comparaison.",
+      "Comparer les résultats, recommencer, puis accepter provisoirement, corriger ou rejeter."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On suppose que l’humidité fait gâter les tomates plus vite. Propose un essai.",
+     "corrige": [
+      "Prendre deux lots de tomates semblables, dans des paniers semblables, à la même température.",
+      "Garder un lot au sec et l’autre dans un air humide.",
+      "Compter chaque jour les tomates gâtées dans les deux lots.",
+      "Si la différence apparaît et se répète, l’hypothèse est soutenue. Elle n’est pas démontrée pour tous les cas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La science comme œuvre collective"
+    },
+    {
+     "t": "p",
+     "texte": "Un résultat devient plus solide quand d’autres peuvent le discuter. Un chercheur décrit ce qu’il a observé, le matériel utilisé et la suite des opérations. Une autre équipe peut alors refaire l’essai, repérer une erreur ou montrer que le résultat ne vaut que dans certaines conditions."
+    },
+    {
+     "t": "p",
+     "texte": "Cette critique n’est pas une insulte envers celui qui a proposé l’idée. Elle vise les raisons et les preuves. En classe, tu peux pratiquer la même règle : demande à un camarade ce qui justifie sa réponse, explique la tienne et accepte de la corriger."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Deux groupes mesurent la même longueur et ne trouvent pas exactement le même nombre. Que faire avant d’accuser l’un de mentir ?",
+     "corrige": [
+      "Comparer les instruments, l’unité choisie et la façon de lire la mesure.",
+      "Refaire les mesures dans les mêmes conditions et noter l’incertitude, c’est-à-dire la marge liée à la mesure.",
+      "Accepter qu’un petit écart puisse être normal ; chercher la cause d’un écart trop grand."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Vérifier ou réfuter ?"
+    },
+    {
+     "t": "p",
+     "texte": "Voir mille cas favorables ne prouve pas qu’il n’existera jamais de cas contraire. Popper propose qu’une théorie scientifique doit pouvoir être réfutée : elle doit interdire certains résultats, de sorte qu’on puisse en principe la mettre en défaut."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Énoncé",
+      "Peut-on le mettre à l’épreuve ?"
+     ],
+     "lignes": [
+      [
+       "Toutes les graines de ce lot germeront",
+       "Oui : une graine qui ne germe pas suffit"
+      ],
+      [
+       "Il arrivera quelque chose un jour",
+       "Non : aucune observation ne peut le contredire"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Réfutable ne signifie pas faux. Une bonne théorie prend le risque d’être contredite et résiste aux essais. En pratique, un résultat inattendu demande aussi de vérifier l’instrument et les conditions avant d’abandonner une théorie."
+    },
+    {
+     "t": "titre",
+     "texte": "Déterminisme et hasard"
+    },
+    {
+     "t": "definition",
+     "texte": "Le déterminisme est le principe selon lequel les mêmes causes, dans les mêmes conditions, produisent les mêmes effets."
+    },
+    {
+     "t": "p",
+     "texte": "Il guide la recherche des causes. Certains domaines utilisent cependant des probabilités : on prévoit la fréquence d’un résultat sans prévoir chaque cas. Le savant travaille donc aussi avec des incertitudes mesurées."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle : la certitude est-elle le propre de la science ?",
+     "corrige": [
+      "La force de la science ne vient pas d’une certitude définitive, mais de sa capacité à corriger ses erreurs.",
+      "Une théorie est admise lorsqu’elle explique les faits connus et résiste aux contrôles ; de nouveaux faits peuvent en révéler les limites.",
+      "La physique de Newton reste très utile pour beaucoup de mouvements, mais la physique ultérieure a montré qu’elle ne suffit pas dans tous les domaines.",
+      "La révision n’est donc pas un échec de la science : c’est une partie de sa manière de connaître."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’un témoin dans une expérience ?",
+     "corrige": [
+      "Un cas laissé sans la modification étudiée, qui sert de comparaison.",
+      "Il aide à savoir si le changement observé vient bien du facteur testé."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi un seul cas contraire peut-il réfuter « tous les corps en bois flottent » ?",
+     "corrige": [
+      "La phrase porte sur tous les corps en bois. Un morceau de bois assez dense qui coule la contredit.",
+      "Il faut vérifier les conditions : bois plein, eau douce, objet non retenu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-epistemologie-3",
+   "chapitre": "TERM-TAL-philosophie-m2-epistemologie",
+   "titre": "Leçon 3 : art, technique et sciences de l’homme",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un forgeron donne à une houe la courbure qui rend le labour plus facile. Un autre ajoute à un manche un motif qui ne fait pas creuser davantage. Où finit la technique, où commence l’art ? Puis demandons ce que les sciences changent à la vie humaine."
+    },
+    {
+     "t": "titre",
+     "texte": "Technique, art et science"
+    },
+    {
+     "t": "definition",
+     "texte": "La technique est l’ensemble des procédés et des outils employés pour obtenir un résultat."
+    },
+    {
+     "t": "definition",
+     "texte": "L’art, au sens moderne, désigne la création d’œuvres qui sollicitent le regard, l’écoute, l’imagination et le jugement ; au sens ancien, il désigne aussi le savoir-faire."
+    },
+    {
+     "t": "p",
+     "texte": "La technique vise d’abord l’efficacité, mais elle demande de l’invention. L’artiste a besoin de techniques, pourtant son œuvre ne se réduit pas à exécuter une recette. Kant distingue l’art mécanique, qui réalise un but par des règles, et les beaux-arts, qu’il rattache au génie, un talent qui invente au lieu d’appliquer une recette. La frontière n’est pas absolue : un tissu bogolan, un masque ou une mosquée peuvent servir et être admirés."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Technique",
+      "Art"
+     ],
+     "lignes": [
+      [
+       "Question première",
+       "Est-ce que cela fonctionne ?",
+       "Qu’est-ce que cette forme fait voir ?"
+      ],
+      [
+       "Règle",
+       "Procédé reproductible",
+       "Savoir-faire et invention"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La science cherche à comprendre, la technique à agir. Elles se soutiennent : une connaissance sur l’électricité permet des appareils, et les appareils rendent possibles de nouvelles mesures. La technique a aussi précédé bien des explications scientifiques : on peut réussir une poterie sans connaître la chimie de l’argile."
+    },
+    {
+     "t": "titre",
+     "texte": "Les sciences et l’homme"
+    },
+    {
+     "t": "p",
+     "texte": "La biologie, la psychologie, la sociologie et l’histoire étudient des aspects de l’homme. L’être humain est alors à la fois celui qui cherche et l’objet de la recherche. Il peut modifier son comportement quand il sait qu’on l’observe."
+    },
+    {
+     "t": "p",
+     "texte": "Expliquer par des causes, c’est chercher des relations générales. Comprendre cherche le sens qu’une action a pour ceux qui la font. Dilthey insiste sur la compréhension dans les sciences de l’esprit. Une étude sur la migration peut compter les départs et écouter les raisons des personnes : ces méthodes se complètent."
+    },
+    {
+     "t": "titre",
+     "texte": "Trois confusions à éviter au devoir"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Confondre la science avec la technique : comprendre pourquoi une chose se produit n’est pas la même chose que savoir la faire fonctionner.",
+      "Confondre une théorie avec une simple supposition : en science, une théorie est un ensemble organisé d’explications soumis à de nombreux contrôles.",
+      "Opposer en bloc la science et l’art : le chercheur imagine aussi des hypothèses, et l’artiste observe et essaie avec rigueur.",
+      "Faire de la science une personne qui voudrait le bien ou le mal : ce sont des êtres humains qui décident des usages."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La technique peut-elle nous dépasser ?"
+    },
+    {
+     "t": "p",
+     "texte": "Descartes espérait qu’une connaissance pratique de la nature nous permette de nous rendre « comme maîtres et possesseurs de la nature ». Cette ambition soutient la recherche de moyens contre la peine et la maladie. Le mot « comme » mérite attention : il ne signifie pas que l’homme possède un pouvoir total."
+    },
+    {
+     "t": "p",
+     "texte": "Un moyen de transport permet d’aller loin, mais il demande des routes, de l’énergie et de l’entretien. Un outil change aussi les habitudes et les relations. On ne peut donc pas juger une technique seulement par sa vitesse : il faut regarder ce qu’elle rend possible, ce qu’elle rend difficile et qui peut y accéder."
+    },
+    {
+     "t": "titre",
+     "texte": "La conscience dans la science"
+    },
+    {
+     "t": "p",
+     "texte": "Rabelais fait écrire à Gargantua : « science sans conscience n’est que ruine de l’âme. » Dans un devoir, on peut utiliser cette phrase pour rappeler que savoir ne suffit pas à bien agir. Son contexte est une lettre sur l’éducation dans Pantagruel ; elle ne condamne pas le savoir, puisqu’elle encourage précisément à étudier."
+    },
+    {
+     "t": "methode",
+     "titre": "Juger une application scientifique",
+     "etapes": [
+      "Dis ce que la science permet de savoir ou de faire.",
+      "Identifie les personnes qui bénéficient du progrès et celles qui en supportent les risques.",
+      "Vérifie le consentement, la sécurité et l’égalité d’accès.",
+      "Distingue « pouvoir faire » et « devoir faire »."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Introduction : « La science suffit-elle pour savoir comment vivre ? »",
+     "corrige": [
+      "La connaissance permet de traiter l’eau, de prévoir certains dangers et de mieux comprendre le corps. On peut alors espérer qu’elle guide toute notre conduite.",
+      "La science suffit-elle pour savoir comment vivre ? Savoir comment vivre demande de connaître des faits mais aussi de choisir des buts.",
+      "Le savoir sur ce qui est peut-il, à lui seul, dire ce qui doit être ?",
+      "Nous examinerons ses apports, puis ses limites face aux valeurs, avant de montrer le rôle d’une réflexion commune."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Une personne inquiète pour sa santé doit s’adresser à un centre de santé. La philosophie peut réfléchir au consentement et à la confiance, mais elle ne remplace pas un soignant."
+    },
+    {
+     "t": "attention",
+     "texte": "La science n’est pas responsable comme une personne. Des chercheurs, des institutions et des utilisateurs font des choix. Les découvertes peuvent aider et nuire selon ces choix, et certaines applications créent des risques difficiles à prévoir."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne une différence entre art et technique avec un même objet.",
+     "corrige": [
+      "La forme d’un pot qui conserve bien l’eau relève d’une technique.",
+      "Ses formes et décors choisis pour éveiller le regard peuvent lui donner aussi une dimension artistique."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Problématise : « Le progrès scientifique fait-il le progrès de l’humanité ? »",
+     "corrige": [
+      "Il augmente des connaissances et des moyens d’agir, par exemple pour l’accès à l’eau potable.",
+      "Mais des moyens puissants peuvent aussi détruire ou rester réservés à quelques-uns.",
+      "Problématique : le progrès des savoirs entraîne-t-il lui-même une amélioration de la vie, ou seulement sous des choix justes sur leur usage ?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-epistemologie-4",
+   "chapitre": "TERM-TAL-philosophie-m2-epistemologie",
+   "titre": "Exercices corrigés : l’épistémologie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Les situations suivantes sont fictives. Cherche l’idée principale avant de lire le corrigé."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Classe : « Je préfère le bleu », « cet objet coule dans cette eau », « cette règle est injuste ».",
+     "corrige": [
+      "La première phrase est une préférence.",
+      "La deuxième est une affirmation observable.",
+      "La troisième est un jugement moral : des faits comptent, mais ils ne suffisent pas à dire ce qui est juste."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Cite les trois états selon Comte.",
+     "corrige": [
+      "Théologique, métaphysique et positif."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Qu’est-ce qu’une hypothèse ?",
+     "corrige": [
+      "Une explication provisoire, proposée pour être examinée à partir de conséquences observables."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On teste en même temps plus d’eau et plus de lumière sur des plants. Pourquoi ne peut-on attribuer le résultat à l’eau seule ?",
+     "corrige": [
+      "Deux facteurs ont changé. La lumière peut expliquer une partie ou toute la différence.",
+      "Il faut comparer des lots qui reçoivent la même lumière et dont seul l’arrosage diffère."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "« Une science qui corrige ses théories ne vaut rien. » Réponds.",
+     "corrige": [
+      "La correction permet de tenir compte d’erreurs et de faits nouveaux.",
+      "Cela ne rend pas toutes les théories égales : les preuves disponibles permettent de préférer les unes aux autres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Pourquoi une explication par des chiffres ne suffit-elle pas toujours à comprendre une coutume ?",
+     "corrige": [
+      "Les chiffres montrent une fréquence ou une évolution.",
+      "Il faut aussi connaître le sens que les personnes donnent à leurs actes, avec une méthode attentive et sans supposer que toutes pensent pareil."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une application est très efficace mais recueille des informations sans que ses usagers le sachent. Est-elle un progrès ?",
+     "corrige": [
+      "Elle peut être un progrès technique si elle accomplit mieux une tâche.",
+      "Cela ne suffit pas à en faire un progrès pour les personnes : le consentement, la protection des informations et la possibilité de refuser doivent être examinés."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le plan de « La science peut-elle tout expliquer ? »",
+     "corrige": [
+      "I. Elle explique de nombreux phénomènes par des lois et des mécanismes et peut étendre son domaine.",
+      "II. Ses modèles sont provisoires, et certaines questions de sens ou de valeur ne se tranchent pas par une mesure seule.",
+      "III. Ses limites ne justifient pas n’importe quelle réponse : la philosophie doit discuter les raisons, en tenant compte des connaissances établies."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige la partie III de ce devoir en un paragraphe.",
+     "corrige": [
+      "Une question sans réponse aujourd’hui ne prouve pas qu’aucune recherche ne pourra l’éclairer. Il faut donc distinguer deux choses : une ignorance d’aujourd’hui, qui peut disparaître, et la différence de nature entre une question de fait et une question de devoir.",
+      "La science peut prévoir les effets possibles d’une technique. Elle ne décide pas seule quels risques une communauté doit accepter.",
+      "Un débat juste a besoin des deux : des connaissances solides et des raisons sur les buts."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction d’un devoir sur « L’art n’est-il qu’une technique ? »",
+     "corrige": [
+      "Devant un tissu très bien fait, on peut admirer l’adresse de l’artisan et rester arrêté par la beauté de ses formes.",
+      "L’art n’est-il qu’une technique ? La technique est un procédé maîtrisé ; l’art désigne ici une création qui sollicite notre jugement et notre sensibilité.",
+      "La réussite d’un procédé suffit-elle à produire une œuvre, ou l’art dépasse-t-il les règles dont il a pourtant besoin ?",
+      "Nous montrerons son lien au savoir-faire, puis la part d’invention, enfin leur union possible."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Explique et discute la phrase de Bachelard « Rien ne va de soi ».",
+     "corrige": [
+      "Elle demande de questionner ce qui paraît évident. Le mouvement apparent du Soleil peut conduire à croire qu’il tourne autour de nous.",
+      "La science ne rejette pas toute observation : elle l’interroge et la place dans un raisonnement contrôlé.",
+      "Une méfiance sans enquête ne suffit pas. Douter doit préparer des essais et des raisons."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un élève affirme : « La science est neutre, donc les savants n’ont aucune responsabilité. » Discute.",
+     "corrige": [
+      "Une loi qui décrit un phénomène ne dit pas à elle seule quel usage est bon.",
+      "Pourtant, choisir une recherche, faire des essais et publier des résultats sont des actions. Elles peuvent demander le consentement et la prévention de dangers.",
+      "La neutralité d’un énoncé ne supprime donc pas la responsabilité de ceux qui cherchent, financent ou appliquent les connaissances. Elle doit être répartie selon ce que chacun sait et peut faire."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans chaque réponse, sépare bien ce qui a été observé, ce qui en est déduit et ce qui relève d’un choix sur les buts."
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais distinguer opinion, croyance, hypothèse et connaissance scientifique.",
+      "Je sais présenter quelques tournants de l’histoire des sciences.",
+      "Je sais expliquer un obstacle épistémologique et une démarche expérimentale.",
+      "Je sais distinguer art, technique et science.",
+      "Je sais discuter les effets des sciences sur la vie humaine."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-dissertation-1",
+   "chapitre": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+   "titre": "Leçon 1 : lire le sujet et poser le problème",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ta voisine vend des tissus au marché. Sa fille lui demande : « Est-ce juste de vendre le même pagne plus cher à une cliente riche ? » La mère ne peut pas répondre en regardant un prix ou une règle écrite. Elle doit réfléchir à ce que « juste » veut dire. Une dissertation de philosophie commence comme cela : une question qui n’a pas de réponse toute faite, et qu’il faut examiner avec des raisons."
+    },
+    {
+     "t": "titre",
+     "texte": "Ce qu’est une dissertation"
+    },
+    {
+     "t": "definition",
+     "texte": "La dissertation est un devoir rédigé où tu examines une question posée par un sujet. Tu montres pourquoi elle pose un problème, tu confrontes des réponses possibles à l’aide d’arguments, puis tu proposes ta réponse."
+    },
+    {
+     "t": "p",
+     "texte": "Trois choses ne sont pas des dissertations. Réciter un cours, car le sujet pose une question précise et le cours parle de tout. Donner son avis sans raison, car un avis sans argument ne prouve rien. Aligner des auteurs, car une liste de noms n’est pas une pensée."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme de sujet",
+      "Exemple",
+      "Ce qu’on attend"
+     ],
+     "lignes": [
+      [
+       "Question fermée",
+       "La technique libère-t-elle l’homme ?",
+       "Examiner le oui, le non, puis dépasser"
+      ],
+      [
+       "Question ouverte",
+       "Pourquoi travaillons-nous ?",
+       "Chercher et ordonner plusieurs réponses"
+      ],
+      [
+       "Couple de notions",
+       "Langage et pensée",
+       "Trouver toi-même la question qui les relie"
+      ],
+      [
+       "Citation à discuter",
+       "Une phrase suivie de « Qu’en penses-tu ? »",
+       "Expliquer la thèse, puis la mettre à l’épreuve"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire le sujet mot par mot"
+    },
+    {
+     "t": "p",
+     "texte": "La plupart des mauvaises copies viennent d’un sujet lu trop vite. Avant d’écrire, souligne chaque mot important et donne-lui un sens précis."
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser un sujet",
+     "etapes": [
+      "Recopie le sujet en haut de ton brouillon, sans changer un seul mot.",
+      "Repère les notions principales et donne, pour chacune, au moins deux sens.",
+      "Repère les petits mots qui changent tout : « seulement », « toujours », « doit-on », « peut-on », « suffit-il ».",
+      "Cherche le présupposé, c’est-à-dire l’idée que la question tient pour acquise.",
+      "Reformule la question avec tes mots, sans la déformer."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mot du sujet",
+      "Sens à envisager"
+     ],
+     "lignes": [
+      [
+       "Peut-on",
+       "Est-ce possible ? Est-ce permis moralement ?"
+      ],
+      [
+       "Doit-on",
+       "Est-ce une obligation morale ? Une nécessité ?"
+      ],
+      [
+       "Suffit-il",
+       "Est-ce que cela ne laisse rien manquer ? Une chose peut être nécessaire sans suffire."
+      ],
+      [
+       "Toujours",
+       "Existe-t-il au moins un cas contraire ?"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Analyse le sujet : « Suffit-il de parler pour communiquer ? »",
+     "corrige": [
+      "Parler : produire des mots, ou adresser un message à quelqu’un.",
+      "Communiquer : transmettre une information, ou établir une vraie compréhension entre deux personnes.",
+      "Suffit-il : la question admet que parler aide à communiquer, mais demande si cela ne manque de rien.",
+      "Reformulation : la parole garantit-elle à elle seule que l’on se comprenne ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Le cas du sujet-citation"
+    },
+    {
+     "t": "p",
+     "texte": "Parfois le sujet te donne une phrase et te demande de la discuter. Tu ne dois ni l’approuver d’avance ni la démolir. Commence par comprendre ce qu’elle soutient, puis demande-toi dans quels cas elle est vraie et dans quels cas elle cesse de l’être."
+    },
+    {
+     "t": "methode",
+     "titre": "Traiter un sujet-citation",
+     "etapes": [
+      "Explique chaque mot de la phrase, surtout les images.",
+      "Reformule la thèse en une phrase simple.",
+      "Demande à quelle autre thèse elle répond : contre qui est-elle écrite ?",
+      "Donne ses raisons les plus fortes avant de la critiquer.",
+      "Cherche ses limites, puis dis ce que tu en gardes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Prépare le sujet : « Science sans conscience n’est que ruine de l’âme. » Qu’en penses-tu ?",
+     "corrige": [
+      "La phrase vient de la lettre de Gargantua à son fils, dans Pantagruel de Rabelais, publié en 1532. « Science » désigne le savoir ; « conscience » désigne le jugement moral ; « ruine de l’âme » désigne la perte de ce qui fait la valeur d’une personne.",
+      "Thèse : savoir beaucoup ne suffit pas, il faut encore se soucier du bien.",
+      "Raisons : un savoir puissant peut servir à tromper ou à détruire. Plus on sait, plus on peut nuire.",
+      "Limite : la conscience sans savoir peut elle aussi faire du mal. Qui veut soigner un enfant avec les meilleures intentions, mais sans connaissances, risque d’aggraver son état ; il faut alors aller au centre de santé.",
+      "Problématique : le savoir a-t-il besoin d’être guidé par la morale, et la morale peut-elle se passer de savoir ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver le problème"
+    },
+    {
+     "t": "definition",
+     "texte": "La problématique est la question difficile cachée dans le sujet, formulée de façon à faire voir que deux réponses opposées ont chacune de bonnes raisons."
+    },
+    {
+     "t": "p",
+     "texte": "Pour la trouver, cherche une réponse spontanée, celle que tout le monde donnerait. Cherche ensuite une raison sérieuse de la refuser. La tension entre les deux est ton problème."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Construis la problématique du sujet : « Le progrès technique rend-il l’homme plus libre ? »",
+     "corrige": [
+      "Réponse spontanée : oui, la moto, le téléphone ou le moulin à grains font gagner du temps et de la force.",
+      "Raison de douter : on devient dépendant du carburant, de la recharge, du réparateur, et certains outils surveillent leurs usagers.",
+      "Problématique : la technique nous délivre-t-elle de nos contraintes, ou remplace-t-elle les anciennes par de nouvelles dont nous avons moins conscience ?"
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trois erreurs à éviter dès le départ"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Remplacer le sujet par un sujet voisin mieux connu : « le bonheur » n’est pas « le plaisir ».",
+      "Répondre tout de suite par oui ou non, puis chercher des preuves de ce seul côté.",
+      "Définir les mots avec une définition apprise qui ne convient pas à la question posée."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Recopier le sujet et ajouter « telle est la question » n’est pas une problématique. Une suite de cinq questions non plus : choisis la difficulté centrale."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Pour le sujet « Doit-on toujours dire la vérité ? », donne les sens des mots importants et le présupposé.",
+     "corrige": [
+      "Dire la vérité : énoncer ce que l’on croit vrai, sans mentir ni cacher.",
+      "Doit-on : il s’agit d’une obligation morale, pas d’une nécessité physique.",
+      "Toujours : le sujet demande s’il existe des cas où se taire ou mentir serait légitime.",
+      "Présupposé : dire la vérité est en général un devoir. La question porte sur les limites de ce devoir."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Rédige une problématique pour le sujet « La science peut-elle tout expliquer ? »",
+     "corrige": [
+      "Réponse spontanée : la science explique de plus en plus de phénomènes, la pluie, les maladies, le mouvement des astres. Rien ne semble lui échapper à long terme.",
+      "Doute : expliquer comment un phénomène se produit ne dit pas s’il est bon, ni pourquoi il y a quelque chose plutôt que rien.",
+      "Problématique : les succès de la science permettent-ils d’espérer une réponse à toutes nos questions, ou certaines questions, sur le sens et le bien, sont-elles d’une autre nature ?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-dissertation-2",
+   "chapitre": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+   "titre": "Leçon 2 : bâtir le plan et l’introduction",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Avant de construire une case, le maçon trace le plan au sol. S’il commence par le toit, tout s’écroule. Ta dissertation aussi a besoin d’un plan, décidé au brouillon avant la première phrase."
+    },
+    {
+     "t": "titre",
+     "texte": "Chercher les idées"
+    },
+    {
+     "t": "methode",
+     "titre": "Remplir son brouillon",
+     "etapes": [
+      "Note la réponse spontanée et toutes les raisons qui la soutiennent.",
+      "Note les objections : contre-exemples, cas limites, thèses opposées.",
+      "Ajoute les auteurs que tu connais vraiment, avec leur argument et pas seulement leur nom.",
+      "Ajoute des exemples concrets : vie au village et en ville, histoire, sciences, littérature.",
+      "Barre tout ce qui ne répond pas à la question, même si tu le connais bien."
+     ]
+    },
+    {
+     "t": "definition",
+     "texte": "Un argument est une raison qui soutient une thèse. Un exemple est un cas concret qui l’illustre. La thèse est la réponse que l’on défend."
+    },
+    {
+     "t": "p",
+     "texte": "Un exemple seul ne prouve pas une règle générale. Un seul contre-exemple suffit pourtant à montrer qu’une règle dite valable « toujours » est fausse."
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir un plan"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Plan",
+      "Mouvement",
+      "Quand l’utiliser"
+     ],
+     "lignes": [
+      [
+       "Dialectique",
+       "Thèse, objection, dépassement",
+       "Question fermée"
+      ],
+      [
+       "Analytique",
+       "Constat, causes, portée",
+       "Pourquoi, comment"
+      ],
+      [
+       "Progressif",
+       "Trois sens de plus en plus précis",
+       "Notion à définir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dépasser ne veut pas dire répondre « un peu oui, un peu non ». Il faut montrer à quelle condition chaque thèse est vraie, ou changer le sens d’un mot qui créait l’opposition."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Construis un plan dialectique pour : « Le progrès technique rend-il l’homme plus libre ? »",
+     "corrige": [
+      "I. La technique libère. a) Elle épargne l’effort : le moulin motorisé remplace des heures de pilon. b) Elle réduit les distances : un appel joint un parent à l’étranger. c) Descartes espère que la connaissance de la nature nous en rende « comme maîtres et possesseurs ».",
+      "II. Elle crée de nouvelles dépendances. a) Sans courant, beaucoup d’activités s’arrêtent. b) Marx montre que la machine, dans l’usine capitaliste, peut soumettre l’ouvrier à son rythme. c) L’information peut servir à surveiller.",
+      "III. La liberté dépend de l’usage que les hommes choisissent. a) Un outil ne décide pas de ses fins. b) Comprendre et réparer ses outils réduit la dépendance. c) Des lois discutées en commun doivent encadrer les techniques."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Un plan qui dit « oui » en I puis « non » en II sans jamais trancher se contredit. La troisième partie doit répondre à la problématique."
+    },
+    {
+     "t": "titre",
+     "texte": "Rédiger l’introduction"
+    },
+    {
+     "t": "methode",
+     "titre": "Écrire une introduction en quatre temps",
+     "etapes": [
+      "Amener le sujet par une situation précise. Évite « depuis la nuit des temps ».",
+      "Citer le sujet exactement.",
+      "Définir les mots clés et poser la problématique.",
+      "Annoncer les parties en une ou deux phrases simples."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige l’introduction du sujet sur la technique et la liberté.",
+     "corrige": [
+      "Dans beaucoup de quartiers, le téléphone permet d’envoyer de l’argent à sa famille sans voyager. Il semble donc que la technique, c’est-à-dire l’ensemble des outils et des savoir-faire qui transforment la nature, nous rende plus libres.",
+      "Mais celui qui perd son téléphone ou manque de réseau se trouve soudain incapable d’agir. Le progrès technique rend-il l’homme plus libre ?",
+      "Être libre, ce peut être ne pas être empêché, mais aussi décider soi-même de ses fins. La technique nous délivre-t-elle de nos contraintes, ou en fabrique-t-elle de nouvelles ?",
+      "Nous verrons d’abord en quoi elle nous libère, puis quelles dépendances elle crée, enfin à quelles conditions les hommes peuvent en rester maîtres."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un élève commence ainsi : « Depuis toujours, les hommes se posent beaucoup de questions. Nous allons en parler. » Explique deux défauts et corrige.",
+     "corrige": [
+      "Premier défaut : la phrase est si générale qu’elle convient à tous les sujets. Deuxième défaut : rien n’annonce le problème ni le plan.",
+      "Correction possible, pour un sujet sur la vérité : un enfant cache à sa grand-mère malade une mauvaise nouvelle. Fait-il une faute, ou la protège-t-il ? On se demandera si le devoir de vérité vaut dans tous les cas."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Propose un plan en trois parties pour « Pourquoi travaillons-nous ? »",
+     "corrige": [
+      "I. Pour vivre : le travail produit la nourriture, l’abri, le revenu. C’est la réponse de la nécessité.",
+      "II. Pour être reconnus : le travail donne une place parmi les autres. Celui qui sait forger ou soigner est attendu par la communauté.",
+      "III. Pour nous former : en transformant une matière, on développe patience, adresse et intelligence. Cela suppose des conditions de travail qui ne détruisent pas la personne.",
+      "Ce plan est progressif : chaque partie montre ce que la précédente oubliait."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-dissertation-3",
+   "chapitre": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+   "titre": "Leçon 3 : rédiger le développement et conclure",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu as un bon plan au brouillon. Il reste à le transformer en texte. Un correcteur ne devine pas tes idées : il lit seulement ce que tu as écrit."
+    },
+    {
+     "t": "titre",
+     "texte": "Le paragraphe, unité de base"
+    },
+    {
+     "t": "definition",
+     "texte": "Un paragraphe développe une seule idée. Il annonce l’idée, l’explique, l’illustre et dit ce qu’elle apporte à la réponse."
+    },
+    {
+     "t": "methode",
+     "titre": "Construire un paragraphe en quatre phrases au moins",
+     "etapes": [
+      "Affirme l’idée.",
+      "Explique la raison : pourquoi est-ce vrai ?",
+      "Donne un exemple ou l’argument d’un auteur, expliqué.",
+      "Conclus sur la question du sujet et prépare l’idée suivante."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Paragraphe modèle, pour la troisième partie du sujet sur la technique.",
+     "corrige": [
+      "La technique ne décide pourtant pas seule de notre liberté, car un outil ne choisit pas les fins auxquelles il sert.",
+      "Il augmente un pouvoir d’agir, mais ce pouvoir peut être employé pour émanciper ou pour dominer, selon les décisions des hommes et les règles qu’ils se donnent.",
+      "Le même téléphone permet à une coopérative de femmes de comparer les prix du beurre de karité avant de vendre, et permet à un escroc de tromper une personne âgée.",
+      "La liberté ne tient donc pas à la possession de l’outil : elle suppose qu’on le comprenne et qu’on puisse discuter de son usage. Reste à savoir qui doit fixer ces règles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Citer et utiliser un auteur"
+    },
+    {
+     "t": "p",
+     "texte": "Une citation n’est utile que si elle est exacte, attribuée et expliquée. Si tu n’es pas sûr des mots, n’ouvre pas de guillemets : résume la thèse avec tes mots."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Mauvais usage",
+      "Bon usage"
+     ],
+     "lignes": [
+      [
+       "« Comme dit un philosophe… »",
+       "Nommer l’auteur et l’idée précise"
+      ],
+      [
+       "Citation posée sans commentaire",
+       "Expliquer les mots et le lien avec le sujet"
+      ],
+      [
+       "« Il a raison, c’est évident »",
+       "Donner l’argument, puis une limite"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les transitions et la conclusion"
+    },
+    {
+     "t": "definition",
+     "texte": "Une transition est un court passage entre deux parties. Elle fait le bilan de la première et montre pourquoi il faut aller plus loin."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige la transition entre la première et la deuxième partie.",
+     "corrige": [
+      "La technique élargit donc nos pouvoirs : elle épargne l’effort et rapproche les hommes. Mais un pouvoir qui dépend d’un réseau, d’un carburant ou d’un vendeur est-il encore une liberté ?"
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Écrire la conclusion",
+     "etapes": [
+      "Rappelle en deux phrases le chemin suivi.",
+      "Réponds clairement à la question posée.",
+      "Ne présente aucun argument nouveau et ne finis pas par une question qui annule ta réponse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Rédige la conclusion du même devoir.",
+     "corrige": [
+      "La technique nous délivre de bien des efforts, mais elle peut aussi nous rendre dépendants. Elle ne rend donc pas l’homme libre par elle-même.",
+      "Elle le rend plus libre lorsqu’il comprend ses outils et qu’il participe aux décisions sur leur usage."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Gérer le temps et relire"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Étape",
+      "Part du temps"
+     ],
+     "lignes": [
+      [
+       "Analyse et problématique",
+       "Environ un quart"
+      ],
+      [
+       "Plan détaillé",
+       "Environ un quart"
+      ],
+      [
+       "Rédaction",
+       "Un peu moins de la moitié"
+      ],
+      [
+       "Relecture",
+       "Les dernières minutes"
+      ]
+     ]
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Chaque partie est séparée par une ligne et commence par un alinéa.",
+      "Les titres « I » ou « thèse » n’apparaissent pas dans la copie.",
+      "Les noms propres et les titres d’œuvres sont bien écrits, les titres soulignés.",
+      "Chaque phrase a un verbe et un sujet clair."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "« Je pense que » répété à chaque ligne affaiblit le devoir. Écris plutôt l’argument : c’est lui qui doit convaincre."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Remets dans l’ordre ces phrases d’un paragraphe. A : Ainsi, l’école ne libère que si elle apprend à juger. B : Un élève qui sait lire un contrat peut refuser une clause injuste. C : L’instruction peut rendre libre. D : En effet, elle permet de comprendre au lieu d’obéir sans savoir.",
+     "corrige": [
+      "Ordre : C, D, B, A.",
+      "C affirme l’idée, D donne la raison, B illustre, A revient à la question."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Rédige un paragraphe qui défend l’idée suivante : « Un avis partagé par beaucoup de gens n’est pas forcément vrai. »",
+     "corrige": [
+      "Le nombre de ceux qui croient une chose ne suffit pas à la rendre vraie. Une croyance peut en effet se répandre par habitude, par peur ou par confiance, sans que personne l’ait examinée.",
+      "Pendant des siècles, beaucoup de savants et de gens ordinaires ont pensé que le Soleil tournait autour de la Terre ; l’astronomie a montré l’inverse.",
+      "Il faut donc demander à toute opinion, même très commune, sur quelles raisons elle repose."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--f-dissertation-4",
+   "chapitre": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+   "titre": "Exercices corrigés : la dissertation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici une série d’exercices pour t’entraîner à chaque geste de la dissertation. Écris ta réponse avant de lire le corrigé. Plusieurs réponses peuvent être bonnes : compare surtout la façon de raisonner."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne deux sens du mot « nature » qui peuvent servir dans un sujet.",
+     "corrige": [
+      "Premier sens : l’ensemble des êtres et des phénomènes qui n’ont pas été fabriqués par l’homme, comme le fleuve ou la forêt.",
+      "Deuxième sens : ce qui définit un être, son essence, comme dans « la nature de l’homme ». Il faut dire lequel des deux le sujet engage."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dis si chaque formule est une thèse, un argument ou un exemple. A : La coutume n’est pas toujours juste. B : Elle peut maintenir une règle qui fait du tort à une partie du groupe. C : Une règle d’héritage qui écarte les filles.",
+     "corrige": [
+      "A est la thèse : la réponse défendue.",
+      "B est l’argument : la raison qui la soutient.",
+      "C est l’exemple : un cas concret."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Quel plan convient le mieux à « L’argent fait-il le bonheur ? » Justifie.",
+     "corrige": [
+      "Un plan dialectique, car la question est fermée et deux réponses ont des raisons.",
+      "I. L’argent contribue au bonheur en écartant la faim et la maladie non soignée. II. Il ne le garantit pas : la solitude ou l’injustice demeurent. III. Il est un moyen, dont la valeur dépend des fins qu’on lui donne."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Analyse et problématise : « Peut-on être heureux sans les autres ? »",
+     "corrige": [
+      "Heureux : satisfait de façon durable, et pas seulement amusé un moment. Sans les autres : vivre seul, ou ne pas tenir compte d’autrui.",
+      "Réponse spontanée : non, l’homme a besoin d’affection et d’aide. Doute : autrui est aussi source de conflits, et certains sages recherchent la solitude.",
+      "Problématique : les autres sont-ils une condition de notre bonheur, ou un obstacle dont la sagesse devrait nous détacher ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Rédige une transition entre « la loi limite ma liberté » et « la loi protège ma liberté ».",
+     "corrige": [
+      "La loi interdit certains actes et restreint donc ce que je peux faire. Mais si chacun pouvait tout se permettre, le plus fort empêcherait le plus faible d’agir.",
+      "La limite imposée à tous ne serait-elle pas alors la condition de la liberté de chacun ?"
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Voici une conclusion : « Il y a du pour et du contre. Chacun a son avis. Mais qu’est-ce que la liberté ? » Critique-la et réécris-la pour le sujet « La loi s’oppose-t-elle à la liberté ? »",
+     "corrige": [
+      "Défauts : aucune réponse, renvoi à l’avis de chacun, question nouvelle qui annule le devoir.",
+      "Réécriture : la loi contraint celui qui voudrait dominer les autres, mais elle protège chacun contre cette domination. Elle ne s’oppose donc pas à la liberté quand elle est la même pour tous et que les citoyens peuvent la discuter."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige l’introduction complète du sujet « La violence est-elle toujours condamnable ? »",
+     "corrige": [
+      "Quand deux voisins en viennent aux coups pour une limite de champ, chacun condamne la scène. Pourtant, on excuse celui qui repousse par la force une agression.",
+      "La violence est-elle toujours condamnable ? La violence désigne l’usage d’une force qui blesse ou contraint une personne. Condamnable veut dire qu’elle mérite un blâme moral.",
+      "Faut-il rejeter toute violence parce qu’elle nie l’humanité d’autrui, ou admettre qu’elle peut être nécessaire pour défendre cette humanité ?",
+      "Nous examinerons les raisons de la condamner, puis les cas où elle paraît légitime, avant de chercher des critères pour distinguer défense et domination."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Construis le plan détaillé de ce même sujet.",
+     "corrige": [
+      "I. La violence est condamnable. a) Elle traite la personne comme une chose. b) Elle appelle la vengeance et prolonge le conflit. c) La parole et la justice permettent de régler les désaccords.",
+      "II. Elle semble parfois légitime. a) La légitime défense protège la vie. b) L’État dispose d’une force pour faire respecter la loi. c) Fanon, dans Les Damnés de la terre, analyse la violence des colonisés comme une réponse à la violence coloniale.",
+      "III. Elle n’est jamais un bien en elle-même. a) Elle n’est au mieux qu’un dernier recours. b) Elle doit être limitée et proportionnée. c) Le but doit être de rendre la paix et le droit possibles."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Rédige le dernier paragraphe de la troisième partie de ce plan.",
+     "corrige": [
+      "Reconnaître qu’une force peut être nécessaire n’oblige pas à déclarer bonne la violence. Ce qui justifie la défense, c’est la protection des personnes, et cette même raison en fixe la limite.",
+      "Celui qui continue de frapper un agresseur à terre ne se défend plus, il se venge. De la même façon, une force publique qui maltraite un prisonnier trahit le droit qu’elle prétend servir.",
+      "La violence reste donc un mal, que seul peut excuser le refus d’un mal plus grand, et seulement dans la mesure où il le faut."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un sujet demande : « L’homme est-il un loup pour l’homme ? » Explique l’image, puis propose une problématique.",
+     "corrige": [
+      "Le loup évoque ici l’agresseur qui voit en l’autre une proie. La formule vient du poète latin Plaute. Elle est associée à une vision pessimiste, développée notamment par Hobbes : sans pouvoir commun, les hommes vivent dans la méfiance et la guerre.",
+      "Problématique : la violence entre les hommes vient-elle de leur nature, ou des conditions dans lesquelles ils vivent, que de bonnes institutions pourraient changer ?",
+      "Rousseau, par exemple, soutient que les maux de la vie sociale ne prouvent pas une méchanceté originelle de l’homme."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais définir les mots d’un sujet et repérer son présupposé.",
+      "Je sais formuler une problématique à partir d’une tension.",
+      "Je sais choisir un plan et ordonner mes arguments.",
+      "Je sais rédiger une introduction en quatre temps.",
+      "Je sais construire un paragraphe, une transition et une conclusion qui répond."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "TERM-TAL-philosophie--q-etre-et-devenir",
+   "chapitre": "TERM-TAL-philosophie-m1-la-question-de-letre-et-du-devenir",
+   "titre": "Quiz : l’être et le devenir",
+   "questions": [
+    {
+     "q": "Qui est associé à l’image du fleuve toujours changeant ?",
+     "choix": [
+      "Parménide",
+      "Héraclite",
+      "Descartes",
+      "Avicenne"
+     ],
+     "bonne": 1,
+     "explication": "Héraclite pense la réalité comme un devenir réglé."
+    },
+    {
+     "q": "Pour Parménide, le changement est :",
+     "choix": [
+      "la seule réalité",
+      "une création du logos",
+      "une apparence trompeuse"
+     ],
+     "bonne": 2,
+     "explication": "La raison montre que l’être ne peut ni naître ni périr."
+    },
+    {
+     "q": "L’essence d’une chose est :",
+     "choix": [
+      "ce qu’elle est",
+      "le fait qu’elle existe",
+      "son prix",
+      "sa place"
+     ],
+     "bonne": 0,
+     "explication": "L’existence est le fait d’être réellement."
+    },
+    {
+     "q": "Chez Avicenne, l’Être nécessaire :",
+     "choix": [
+      "peut ne pas exister",
+      "reçoit l’existence d’un autre",
+      "est la matière",
+      "existe par lui-même"
+     ],
+     "bonne": 3,
+     "explication": "Tout le reste est possible et demande une cause."
+    },
+    {
+     "q": "Une graine est un arbre :",
+     "choix": [
+      "en puissance",
+      "en acte",
+      "par essence accidentelle"
+     ],
+     "bonne": 0,
+     "explication": "Elle peut le devenir ; elle ne l’est pas encore."
+    },
+    {
+     "q": "Quel est le premier point certain pour Descartes ?",
+     "choix": [
+      "Le monde extérieur existe",
+      "Je pense, donc je suis",
+      "Les sens ne trompent pas"
+     ],
+     "bonne": 1,
+     "explication": "Le doute lui-même est une pensée."
+    },
+    {
+     "q": "Combien de substances Spinoza admet-il ?",
+     "choix": [
+      "Deux",
+      "Une infinité",
+      "Une seule",
+      "Aucune"
+     ],
+     "bonne": 2,
+     "explication": "Il la nomme Dieu ou la Nature."
+    },
+    {
+     "q": "Selon Marx, qu’est-ce qui détermine la conscience ?",
+     "choix": [
+      "Le hasard",
+      "L’être social",
+      "La volonté seule"
+     ],
+     "bonne": 1,
+     "explication": "C’est la thèse de la préface de 1859."
+    },
+    {
+     "q": "Pour Sartre, chez l’homme :",
+     "choix": [
+      "l’essence précède l’existence",
+      "rien ne dépend de lui",
+      "l’existence précède l’essence"
+     ],
+     "bonne": 2,
+     "explication": "L’homme se définit par ses actes."
+    },
+    {
+     "q": "Qui propose les cinq voies pour montrer que Dieu existe ?",
+     "choix": [
+      "Thomas d’Aquin",
+      "Héraclite",
+      "Marx",
+      "Sartre"
+     ],
+     "bonne": 0,
+     "explication": "La voie par le mouvement en est une."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--q-grandes-figures",
+   "chapitre": "TERM-TAL-philosophie-m1-quelques-grandes-figures-de-lhistoire-de-la-pens",
+   "titre": "Quiz : Rousseau et Senghor",
+   "questions": [
+    {
+     "q": "Chez Rousseau, l’état de nature est :",
+     "choix": [
+      "une période datée",
+      "un programme de retour",
+      "une hypothèse de raisonnement",
+      "un pays"
+     ],
+     "bonne": 2,
+     "explication": "Il sert à juger ce qui vient de la société."
+    },
+    {
+     "q": "Quel sentiment naît de la comparaison avec les autres ?",
+     "choix": [
+      "L’amour-propre",
+      "L’amour de soi",
+      "La pitié"
+     ],
+     "bonne": 0,
+     "explication": "On veut être préféré."
+    },
+    {
+     "q": "Pourquoi la force ne fait-elle pas droit ?",
+     "choix": [
+      "Elle n’existe pas",
+      "Toute force plus grande annulerait ce droit",
+      "Elle est toujours juste"
+     ],
+     "bonne": 1,
+     "explication": "Le droit se confondrait avec la force."
+    },
+    {
+     "q": "La volonté générale vise :",
+     "choix": [
+      "l’intérêt du plus riche",
+      "l’addition des désirs",
+      "la volonté d’un chef",
+      "l’intérêt commun"
+     ],
+     "bonne": 3,
+     "explication": "Elle diffère de la volonté de tous."
+    },
+    {
+     "q": "À qui appartient la souveraineté dans Du contrat social ?",
+     "choix": [
+      "Au gouvernement",
+      "Au peuple",
+      "Aux savants"
+     ],
+     "bonne": 1,
+     "explication": "Le gouvernement applique les lois."
+    },
+    {
+     "q": "En quelle année paraît Du contrat social ?",
+     "choix": [
+      "1762",
+      "1848",
+      "1948"
+     ],
+     "bonne": 0,
+     "explication": "C’est aussi l’année d’Émile."
+    },
+    {
+     "q": "La négritude est pour Senghor :",
+     "choix": [
+      "un refus de toute autre culture",
+      "une technique",
+      "l’ensemble des valeurs culturelles du monde noir"
+     ],
+     "bonne": 2,
+     "explication": "Elle affirme une dignité niée."
+    },
+    {
+     "q": "Avec qui Senghor participe-t-il à L’Étudiant noir ?",
+     "choix": [
+      "Rousseau et Hobbes",
+      "Césaire et Damas",
+      "Marx et Sartre"
+     ],
+     "bonne": 1,
+     "explication": "La revue paraît à Paris en 1935."
+    },
+    {
+     "q": "La civilisation de l’universel est :",
+     "choix": [
+      "l’apport de tous les peuples à un bien commun",
+      "la victoire d’une culture",
+      "la fin des cultures"
+     ],
+     "bonne": 0,
+     "explication": "Elle se construit par l’échange."
+    },
+    {
+     "q": "Quelle critique vise la formule de 1939 ?",
+     "choix": [
+      "Elle parle trop d’économie",
+      "Elle refuse tout art",
+      "Elle défend le droit du plus fort",
+      "Elle semble partager la raison et l’émotion entre les peuples"
+     ],
+     "bonne": 3,
+     "explication": "Senghor précise ensuite que la raison est commune."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--q-commentaire-de-texte",
+   "chapitre": "TERM-TAL-philosophie-m1-technique-du-commentaire-de-texte",
+   "titre": "Quiz : technique du commentaire de texte",
+   "questions": [
+    {
+     "q": "Que demande d’abord un commentaire de texte ?",
+     "choix": [
+      "De donner son avis",
+      "D’expliquer la pensée du texte",
+      "De réciter un cours"
+     ],
+     "bonne": 1,
+     "explication": "On explique avant de discuter."
+    },
+    {
+     "q": "Qu’est-ce que la thèse d’un texte ?",
+     "choix": [
+      "Son sujet général",
+      "Sa dernière phrase, toujours",
+      "La réponse que l’auteur donne au problème"
+     ],
+     "bonne": 2,
+     "explication": "Elle affirme quelque chose ; elle peut apparaître n’importe où dans le texte."
+    },
+    {
+     "q": "Répéter le texte avec d’autres mots s’appelle :",
+     "choix": [
+      "la paraphrase",
+      "la discussion",
+      "la transition",
+      "la problématique"
+     ],
+     "bonne": 0,
+     "explication": "La paraphrase ne dit ni pourquoi ni comment l’auteur pense."
+    },
+    {
+     "q": "Que signale souvent le mot « car » ?",
+     "choix": [
+      "Une objection",
+      "Un exemple",
+      "Une conclusion",
+      "Une raison"
+     ],
+     "bonne": 3,
+     "explication": "Il introduit ce qui justifie l’affirmation précédente."
+    },
+    {
+     "q": "Dans le premier texte, que rejette l’auteur ?",
+     "choix": [
+      "Que la liberté soit seulement l’absence de commandement",
+      "Que la liberté s’apprenne",
+      "Que les autres comptent"
+     ],
+     "bonne": 0,
+     "explication": "Les phrases 1 à 3 critiquent cette opinion."
+    },
+    {
+     "q": "Dans le premier texte, être libre, c’est :",
+     "choix": [
+      "suivre son premier désir",
+      "pouvoir examiner son désir",
+      "ne plus rien désirer",
+      "ne jamais être contredit"
+     ],
+     "bonne": 1,
+     "explication": "C’est la définition de la phrase 4."
+    },
+    {
+     "q": "Qu’est-ce qu’un présupposé ?",
+     "choix": [
+      "Une citation",
+      "Un résumé",
+      "Une idée nécessaire au texte mais non démontrée"
+     ],
+     "bonne": 2,
+     "explication": "La discussion peut l’examiner."
+    },
+    {
+     "q": "Dans quel ordre explique-t-on un texte ?",
+     "choix": [
+      "Au hasard",
+      "De la fin vers le début",
+      "Selon les notions préférées",
+      "En suivant le mouvement du texte"
+     ],
+     "bonne": 3,
+     "explication": "L’ordre des arguments fait partie de la pensée de l’auteur."
+    },
+    {
+     "q": "Dans le second texte, que propose l’auteur ?",
+     "choix": [
+      "Jeter l’outil",
+      "Reprendre la question des fins",
+      "Laisser l’outil décider"
+     ],
+     "bonne": 1,
+     "explication": "La phrase 3 écarte le rejet et la phrase 4 propose la solution."
+    },
+    {
+     "q": "Quand un rapprochement avec un auteur est-il utile ?",
+     "choix": [
+      "Quand il éclaire une phrase précise",
+      "Quand il est le plus long possible",
+      "Quand il remplace l’explication"
+     ],
+     "bonne": 0,
+     "explication": "Il doit servir le texte étudié."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--q-homme-et-monde",
+   "chapitre": "TERM-TAL-philosophie-m2-lhomme-et-le-monde",
+   "titre": "Quiz : l’homme et le monde",
+   "questions": [
+    {
+     "q": "Le bamanankan est :",
+     "choix": [
+      "une parole",
+      "une langue",
+      "un signe isolé"
+     ],
+     "bonne": 1,
+     "explication": "C’est un système de signes partagé par une communauté."
+    },
+    {
+     "q": "Pour Saussure, le lien entre signifiant et signifié est :",
+     "choix": [
+      "naturel",
+      "magique",
+      "choisi librement par chacun",
+      "arbitraire"
+     ],
+     "bonne": 3,
+     "explication": "Il est fixé par l’usage, sans nécessité naturelle."
+    },
+    {
+     "q": "Chez Marx, l’aliénation désigne :",
+     "choix": [
+      "la perte de soi dans des conditions de travail qui échappent au travailleur",
+      "tout effort physique",
+      "le repos"
+     ],
+     "bonne": 0,
+     "explication": "Il critique les conditions, non toute activité de travail."
+    },
+    {
+     "q": "La mondialisation désigne :",
+     "choix": [
+      "la fin des pays",
+      "une seule langue mondiale",
+      "l’intensification des échanges et des dépendances"
+     ],
+     "bonne": 2,
+     "explication": "Les frontières demeurent, mais les liens se multiplient."
+    },
+    {
+     "q": "Quand la Déclaration universelle des droits de l’homme est-elle adoptée ?",
+     "choix": [
+      "En 1789",
+      "En 1948",
+      "En 2009",
+      "En 2023"
+     ],
+     "bonne": 1,
+     "explication": "Le 10 décembre 1948."
+    },
+    {
+     "q": "La séparation des pouvoirs est défendue par :",
+     "choix": [
+      "Montesquieu",
+      "Saussure",
+      "Héraclite"
+     ],
+     "bonne": 0,
+     "explication": "Elle vise à empêcher l’abus de pouvoir."
+    },
+    {
+     "q": "La laïcité :",
+     "choix": [
+      "interdit de croire",
+      "impose une religion",
+      "garantit la liberté de croire ou non, sous un État distinct des religions"
+     ],
+     "bonne": 2,
+     "explication": "L’État ne se confond avec aucune religion."
+    },
+    {
+     "q": "L’ethnocentrisme consiste à :",
+     "choix": [
+      "étudier les autres",
+      "juger les autres d’après sa culture prise pour mesure",
+      "aimer sa langue",
+      "traduire"
+     ],
+     "bonne": 1,
+     "explication": "Aimer sa culture n’implique pas de mépriser."
+    },
+    {
+     "q": "Que dit l’article 31 de la Constitution de 2023 du Mali sur le français ?",
+     "choix": [
+      "Il est interdit",
+      "Il est la seule langue officielle",
+      "Il n’est pas mentionné",
+      "Il est la langue de travail"
+     ],
+     "bonne": 3,
+     "explication": "Les langues nationales sont les langues officielles."
+    },
+    {
+     "q": "La Charte du Mandé est inscrite par l’UNESCO au patrimoine culturel immatériel en :",
+     "choix": [
+      "2009",
+      "1948",
+      "1960"
+     ],
+     "bonne": 0,
+     "explication": "La tradition la situe au début du 13e siècle."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--q-epistemologie",
+   "chapitre": "TERM-TAL-philosophie-m2-epistemologie",
+   "titre": "Quiz : épistémologie",
+   "questions": [
+    {
+     "q": "L’épistémologie étudie :",
+     "choix": [
+      "les étoiles seulement",
+      "les sciences et leur valeur",
+      "les œuvres d’art seulement"
+     ],
+     "bonne": 1,
+     "explication": "C’est une réflexion philosophique sur les sciences."
+    },
+    {
+     "q": "Qui propose la loi des trois états ?",
+     "choix": [
+      "Bachelard",
+      "Popper",
+      "Comte"
+     ],
+     "bonne": 2,
+     "explication": "Comte distingue états théologique, métaphysique et positif."
+    },
+    {
+     "q": "Chez Bachelard, un obstacle épistémologique est :",
+     "choix": [
+      "une habitude qui empêche de connaître",
+      "un appareil cassé",
+      "un résultat chiffré"
+     ],
+     "bonne": 0,
+     "explication": "Une évidence peut bloquer la formulation d’un problème."
+    },
+    {
+     "q": "Que sert à faire un témoin expérimental ?",
+     "choix": [
+      "Décorer l’essai",
+      "Remplacer l’hypothèse",
+      "Empêcher toute observation",
+      "Comparer avec le cas modifié"
+     ],
+     "bonne": 3,
+     "explication": "Il aide à isoler l’effet d’un facteur."
+    },
+    {
+     "q": "Pour Popper, une théorie scientifique doit :",
+     "choix": [
+      "être certaine pour toujours",
+      "pouvoir être réfutée en principe",
+      "ne rien interdire"
+     ],
+     "bonne": 1,
+     "explication": "Elle prend le risque d’un résultat contraire."
+    },
+    {
+     "q": "Le déterminisme affirme que :",
+     "choix": [
+      "les mêmes causes dans les mêmes conditions produisent les mêmes effets",
+      "tout est impossible à prévoir",
+      "les valeurs viennent des mesures"
+     ],
+     "bonne": 0,
+     "explication": "C’est un principe de recherche des causes."
+    },
+    {
+     "q": "La technique est surtout :",
+     "choix": [
+      "une opinion",
+      "une foi",
+      "un ensemble de procédés pour obtenir un résultat",
+      "l’étude de l’être"
+     ],
+     "bonne": 2,
+     "explication": "Elle vise à agir efficacement."
+    },
+    {
+     "q": "Dans les sciences humaines, comprendre peut signifier :",
+     "choix": [
+      "ignorer les personnes",
+      "chercher le sens donné aux actions",
+      "supprimer les causes"
+     ],
+     "bonne": 1,
+     "explication": "La compréhension complète l’explication."
+    },
+    {
+     "q": "La phrase « Rien ne va de soi » invite à :",
+     "choix": [
+      "refuser toute connaissance",
+      "suivre l’opinion commune",
+      "ne jamais observer",
+      "questionner les évidences"
+     ],
+     "bonne": 3,
+     "explication": "Elle appelle un travail critique."
+    },
+    {
+     "q": "Que ne prouve pas à lui seul un savoir sur les faits ?",
+     "choix": [
+      "Ce que nous devons choisir",
+      "Qu’un fait observé existe",
+      "Qu’une mesure a été prise"
+     ],
+     "bonne": 0,
+     "explication": "Un devoir demande aussi des raisons sur les valeurs."
+    }
+   ]
+  },
+  {
+   "id": "TERM-TAL-philosophie--q-dissertation",
+   "chapitre": "TERM-TAL-philosophie-m2-technique-de-la-dissertation",
+   "titre": "Quiz : technique de la dissertation",
+   "questions": [
+    {
+     "q": "Qu’est-ce qu’une problématique ?",
+     "choix": [
+      "La répétition du sujet",
+      "La difficulté centrale, avec des réponses opposées qui ont chacune des raisons",
+      "La liste des auteurs à citer",
+      "L’annonce des parties"
+     ],
+     "bonne": 1,
+     "explication": "Elle fait voir pourquoi la réponse ne va pas de soi."
+    },
+    {
+     "q": "Dans « Suffit-il de voir pour savoir ? », que demande « suffit-il » ?",
+     "choix": [
+      "Si voir est interdit",
+      "Si tout le monde voit",
+      "Si voir ne laisse rien manquer au savoir"
+     ],
+     "bonne": 2,
+     "explication": "« Suffire » demande si une condition est assez à elle seule, même si elle est utile."
+    },
+    {
+     "q": "Qu’est-ce que le présupposé d’un sujet ?",
+     "choix": [
+      "Une idée que la question tient pour acquise",
+      "La réponse du correcteur",
+      "Le titre du chapitre",
+      "La dernière phrase du devoir"
+     ],
+     "bonne": 0,
+     "explication": "Le repérer permet de le discuter au lieu de l’accepter sans le voir."
+    },
+    {
+     "q": "Quel plan convient à une question fermée ?",
+     "choix": [
+      "Une liste d’auteurs",
+      "Un récit",
+      "Un résumé du cours",
+      "Un plan dialectique"
+     ],
+     "bonne": 3,
+     "explication": "Il examine une réponse, son objection, puis un dépassement."
+    },
+    {
+     "q": "Combien de contre-exemples faut-il pour réfuter « toujours » ?",
+     "choix": [
+      "Un seul",
+      "Trois",
+      "La moitié des cas"
+     ],
+     "bonne": 0,
+     "explication": "Une règle qui se dit sans exception tombe dès qu’on en trouve une."
+    },
+    {
+     "q": "Que doit contenir l’introduction ?",
+     "choix": [
+      "La réponse finale détaillée",
+      "Le sujet, les définitions, la problématique et l’annonce du plan",
+      "Toutes les citations connues"
+     ],
+     "bonne": 1,
+     "explication": "On pose le problème sans le résoudre d’avance."
+    },
+    {
+     "q": "Que fait une transition ?",
+     "choix": [
+      "Elle change de sujet",
+      "Elle résume tout le cours",
+      "Elle fait un bilan et montre pourquoi aller plus loin"
+     ],
+     "bonne": 2,
+     "explication": "Elle relie les parties par la logique, et pas seulement par « ensuite »."
+    },
+    {
+     "q": "Que faut-il faire si l’on n’est pas sûr des mots d’une citation ?",
+     "choix": [
+      "Les inventer au plus près",
+      "Résumer la thèse sans guillemets",
+      "L’attribuer à un proverbe"
+     ],
+     "bonne": 1,
+     "explication": "Les guillemets promettent les mots exacts."
+    },
+    {
+     "q": "Que ne doit-on pas mettre dans la conclusion ?",
+     "choix": [
+      "La réponse",
+      "Un bref rappel du chemin",
+      "Une position claire",
+      "Un argument nouveau"
+     ],
+     "bonne": 3,
+     "explication": "Un argument nouveau n’aurait pas été examiné."
+    },
+    {
+     "q": "Combien d’idées principales développe un paragraphe ?",
+     "choix": [
+      "Une seule",
+      "Trois au moins",
+      "Autant que possible"
+     ],
+     "bonne": 0,
+     "explication": "Une idée par paragraphe rend le raisonnement lisible."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

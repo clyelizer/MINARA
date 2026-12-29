@@ -1,0 +1,5425 @@
+{
+ "matiere": "11E-S-mathematiques",
+ "fiches": [
+  {
+   "id": "11E-S-mathematiques--f-m1-applications-1",
+   "chapitre": "11E-S-mathematiques-m1-les-applications",
+   "titre": "Leçon 1 : applications, images et restrictions",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au lycée, chaque élève d’une classe reçoit un numéro de table pour la composition. À un élève correspond une table, et une seule. Aucun élève n’est oublié, et personne n’a deux tables. Cette façon de relier deux ensembles s’appelle une application. Dans cette leçon, tu apprends à la reconnaître, puis à calculer des images dans les deux sens."
+    },
+    {
+     "t": "titre",
+     "texte": "Qu’est-ce qu’une application ?"
+    },
+    {
+     "t": "definition",
+     "texte": "Soient $E$ et $F$ deux ensembles. Une application $f$ de $E$ vers $F$ est une relation qui associe à chaque élément $x$ de $E$ un seul élément de $F$, noté $f(x)$. On écrit $f : E \\to F$."
+    },
+    {
+     "t": "p",
+     "texte": "$E$ est l’ensemble de départ et $F$ l’ensemble d’arrivée. $f(x)$ est l’image de $x$. Si $f(x) = y$, on dit que $x$ est un antécédent de $y$. Un élément du départ a exactement une image. Un élément de l’arrivée peut avoir zéro, un ou plusieurs antécédents."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On prend $E = \\{1 ; 2 ; 3\\}$ et $F = \\{a ; b ; c\\}$. On pose $f(1) = a$, $f(2) = a$ et $f(3) = c$. Est-ce une application ? Donne les antécédents de $a$ et de $b$.",
+     "corrige": [
+      "Chaque élément de $E$ a une image, et une seule : $f$ est bien une application.",
+      "Les antécédents de $a$ sont 1 et 2.",
+      "$b$ n’a aucun antécédent. Cela est permis."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La formule seule ne suffit pas : il faut donner les deux ensembles. La formule $f(x) = \\dfrac{1}{x}$ ne définit pas une application de $\\mathbb{R}$ vers $\\mathbb{R}$, car 0 n’a pas d’image. Elle en définit une de $\\mathbb{R}^*$ vers $\\mathbb{R}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Deux applications $f$ et $g$ sont égales si elles ont le même ensemble de départ, le même ensemble d’arrivée, et si $f(x) = g(x)$ pour tout $x$ du départ."
+    },
+    {
+     "t": "titre",
+     "texte": "Image directe d’un ensemble"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $A$ une partie de $E$. L’image directe de $A$ par $f$ est l’ensemble des images des éléments de $A$. On la note $f(A)$."
+    },
+    {
+     "t": "formule",
+     "texte": "f(A) = \\{ f(x) \\;/\\; x \\in A \\}"
+    },
+    {
+     "t": "p",
+     "texte": "Dire que $y$ appartient à $f(A)$, c’est dire qu’il existe au moins un $x$ dans $A$ tel que $y = f(x)$. Pour un intervalle et une fonction donnée par une formule, tu peux t’aider des variations : si $f$ est continue et croissante sur $[a ; b]$, alors $f([a ; b]) = [f(a) ; f(b)]$. Si elle est décroissante, l’ordre des bornes s’inverse."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $f : \\mathbb{R} \\to \\mathbb{R}$ avec $f(x) = x^2$. Calcule $f(\\{-2 ; 1 ; 2\\})$ puis $f([-1 ; 3])$.",
+     "corrige": [
+      "Les images de $-2$, 1 et 2 sont 4, 1 et 4. Donc $f(\\{-2 ; 1 ; 2\\}) = \\{1 ; 4\\}$ : un élément répété ne s’écrit qu’une fois.",
+      "Sur $[-1 ; 0]$, $f$ décroît de 1 à 0. Sur $[0 ; 3]$, elle croît de 0 à 9.",
+      "On réunit : $f([-1 ; 3]) = [0 ; 9]$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Si $f$ n’est pas monotone sur l’intervalle, ne calcule pas seulement les images des bornes. Ici, $f(-1) = 1$ et $f(3) = 9$, mais $f([-1 ; 3])$ n’est pas $[1 ; 9]$."
+    },
+    {
+     "t": "titre",
+     "texte": "Image réciproque d’un ensemble"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $B$ une partie de $F$. L’image réciproque de $B$ par $f$ est l’ensemble des éléments de $E$ dont l’image est dans $B$. On la note $f^{-1}(B)$."
+    },
+    {
+     "t": "formule",
+     "texte": "f^{-1}(B) = \\{ x \\in E \\;/\\; f(x) \\in B \\}"
+    },
+    {
+     "t": "p",
+     "texte": "La notation $f^{-1}(B)$ a un sens pour toute application, même si $f$ n’a pas de réciproque. C’est seulement un ensemble d’antécédents. Il peut être vide."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver une image réciproque",
+     "etapes": [
+      "Écris la condition $f(x) \\in B$ sous forme d’équation ou d’inéquation.",
+      "Résous-la dans l’ensemble de départ $E$.",
+      "Écris l’ensemble des solutions : c’est $f^{-1}(B)$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec $f(x) = x^2$ sur $\\mathbb{R}$, calcule $f^{-1}(\\{4\\})$, $f^{-1}(\\{-1\\})$ et $f^{-1}([1 ; 4])$.",
+     "corrige": [
+      "$x^2 = 4$ donne $f^{-1}(\\{4\\}) = \\{-2 ; 2\\}$.",
+      "$x^2 = -1$ n’a pas de solution réelle : $f^{-1}(\\{-1\\}) = \\varnothing$.",
+      "$1 \\le x^2 \\le 4$ équivaut à $1 \\le |x| \\le 2$. Donc $f^{-1}([1 ; 4]) = [-2 ; -1] \\cup [1 ; 2]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Restriction et prolongement"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $f : E \\to F$ et $A$ une partie de $E$. La restriction de $f$ à $A$ est l’application $g : A \\to F$ telle que $g(x) = f(x)$ pour tout $x$ de $A$. On dit aussi que $f$ est un prolongement de $g$ à $E$."
+    },
+    {
+     "t": "p",
+     "texte": "Restreindre, c’est garder la même règle sur un ensemble de départ plus petit. Prolonger, c’est définir la règle sur un ensemble plus grand sans changer les valeurs anciennes. La restriction est unique. Un prolongement ne l’est pas, car on choisit librement les nouvelles valeurs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $f(x) = |x - 3|$ sur $\\mathbb{R}$. Écris sans valeur absolue la restriction de $f$ à $[3 ; +\\infty[$, puis celle à $]-\\infty ; 3]$.",
+     "corrige": [
+      "Si $x \\ge 3$, alors $x - 3 \\ge 0$ et la restriction est $x \\mapsto x - 3$.",
+      "Si $x \\le 3$, alors $x - 3 \\le 0$ et la restriction est $x \\mapsto 3 - x$.",
+      "Au point 3, les deux écritures donnent 0 : il n’y a pas de contradiction."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $f : \\mathbb{R} \\to \\mathbb{R}$ avec $f(x) = 2x - 1$. Calcule $f([0 ; 4])$ et $f^{-1}([3 ; 9])$.",
+     "corrige": [
+      "$f$ est croissante, $f(0) = -1$ et $f(4) = 7$. Donc $f([0 ; 4]) = [-1 ; 7]$.",
+      "$3 \\le 2x - 1 \\le 9$ donne $4 \\le 2x \\le 10$, soit $2 \\le x \\le 5$. Donc $f^{-1}([3 ; 9]) = [2 ; 5]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $g(x) = x^2 - 4x$ sur $\\mathbb{R}$. Calcule $g([0 ; 5])$ et $g^{-1}(\\{5\\})$.",
+     "corrige": [
+      "$g(x) = (x-2)^2 - 4$. La fonction décroît sur $[0 ; 2]$ puis croît sur $[2 ; 5]$.",
+      "$g(0) = 0$, $g(2) = -4$ et $g(5) = 5$. Donc $g([0 ; 5]) = [-4 ; 5]$.",
+      "$g(x) = 5$ équivaut à $(x-2)^2 = 9$, soit $x = 5$ ou $x = -1$. Donc $g^{-1}(\\{5\\}) = \\{-1 ; 5\\}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-applications-2",
+   "chapitre": "11E-S-mathematiques-m1-les-applications",
+   "titre": "Leçon 2 : injection, surjection, bijection",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une boutique donne un code à chaque article. Si deux articles différents ont le même code, la caisse se trompe. Si un code prévu ne sert à aucun article, il reste libre. Ces deux situations correspondent à deux questions que l’on pose sur toute application : deux éléments peuvent-ils avoir la même image ? Tous les éléments de l’arrivée sont-ils atteints ?"
+    },
+    {
+     "t": "titre",
+     "texte": "Application injective"
+    },
+    {
+     "t": "definition",
+     "texte": "L’application $f : E \\to F$ est injective si deux éléments différents de $E$ ont toujours des images différentes. De façon équivalente : pour tous $a$ et $b$ de $E$, si $f(a) = f(b)$, alors $a = b$."
+    },
+    {
+     "t": "p",
+     "texte": "Autrement dit, chaque élément de $F$ a au plus un antécédent. La deuxième formulation est la plus commode pour les calculs : on part de $f(a) = f(b)$ et on cherche à arriver à $a = b$."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier l’injectivité",
+     "etapes": [
+      "Pour prouver que $f$ est injective : prends $a$ et $b$ dans $E$, suppose $f(a) = f(b)$, et montre que $a = b$.",
+      "Pour prouver qu’elle ne l’est pas : donne un seul contre-exemple, c’est-à-dire deux éléments différents qui ont la même image."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie l’injectivité de $f(x) = 3x + 2$ et de $g(x) = x^2$, définies sur $\\mathbb{R}$.",
+     "corrige": [
+      "Si $f(a) = f(b)$, alors $3a + 2 = 3b + 2$, donc $a = b$. $f$ est injective.",
+      "$g(-1) = g(1) = 1$ alors que $-1 \\ne 1$. $g$ n’est pas injective."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Une application strictement monotone sur un intervalle est injective sur cet intervalle. En effet, si $a < b$, alors $f(a) < f(b)$ ou $f(a) > f(b)$ : les images sont différentes."
+    },
+    {
+     "t": "titre",
+     "texte": "Application surjective"
+    },
+    {
+     "t": "definition",
+     "texte": "L’application $f : E \\to F$ est surjective si tout élément de $F$ a au moins un antécédent dans $E$. Cela revient à dire que $f(E) = F$."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier la surjectivité",
+     "etapes": [
+      "Prends un élément $y$ quelconque de $F$.",
+      "Résous l’équation $f(x) = y$, où l’inconnue est $x$ dans $E$.",
+      "S’il existe au moins une solution pour tout $y$, $f$ est surjective. Sinon, donne un $y$ sans antécédent."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la surjectivité de $f(x) = 3x + 2$ de $\\mathbb{R}$ vers $\\mathbb{R}$, puis de $g(x) = x^2$ de $\\mathbb{R}$ vers $\\mathbb{R}$.",
+     "corrige": [
+      "Soit $y$ un réel. $3x + 2 = y$ donne $x = \\dfrac{y - 2}{3}$, qui est un réel. $f$ est surjective.",
+      "Le réel $-1$ n’a pas d’antécédent par $g$, car un carré est positif. $g$ n’est pas surjective de $\\mathbb{R}$ vers $\\mathbb{R}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La surjectivité dépend de l’ensemble d’arrivée. La même formule $x^2$, vue comme application de $\\mathbb{R}$ vers $[0 ; +\\infty[$, est surjective."
+    },
+    {
+     "t": "titre",
+     "texte": "Application bijective"
+    },
+    {
+     "t": "definition",
+     "texte": "L’application $f : E \\to F$ est bijective si elle est à la fois injective et surjective. Alors tout élément $y$ de $F$ a exactement un antécédent dans $E$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Propriété",
+      "Antécédents d’un $y$ de $F$",
+      "Équation $f(x) = y$"
+     ],
+     "lignes": [
+      [
+       "Injective",
+       "Au plus un",
+       "0 ou 1 solution"
+      ],
+      [
+       "Surjective",
+       "Au moins un",
+       "1 solution ou plus"
+      ],
+      [
+       "Bijective",
+       "Exactement un",
+       "1 solution"
+      ]
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour prouver d’un seul coup que $f$ est bijective, montre que pour tout $y$ de $F$, l’équation $f(x) = y$ a une solution et une seule dans $E$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que $h(x) = \\dfrac{2x+1}{x-1}$ est une bijection de $\\mathbb{R} \\setminus \\{1\\}$ vers $\\mathbb{R} \\setminus \\{2\\}$.",
+     "corrige": [
+      "Vérifions que $h(x)$ n’est jamais égal à 2 : $2x + 1 = 2(x - 1)$ donnerait $1 = -2$, ce qui est faux.",
+      "Soit $y \\ne 2$. $h(x) = y$ s’écrit $2x + 1 = y(x - 1)$, soit $x(y - 2) = y + 1$.",
+      "Comme $y \\ne 2$, il y a une solution unique $x = \\dfrac{y+1}{y-2}$.",
+      "Cette solution est différente de 1, car $y + 1 \\ne y - 2$. $h$ est donc bijective."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’oublie pas de vérifier que la solution trouvée appartient à l’ensemble de départ. Une solution hors de $E$ ne compte pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Cas des ensembles finis"
+    },
+    {
+     "t": "p",
+     "texte": "Si $E$ et $F$ sont finis et ont le même nombre d’éléments, alors une application injective de $E$ vers $F$ atteint autant d’éléments qu’il y en a dans $F$. Elle est donc surjective. Dans ce cas seulement, injective, surjective et bijective veulent dire la même chose."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $E = \\{1 ; 2 ; 3\\}$ et $f : E \\to E$ avec $f(1) = 2$, $f(2) = 3$, $f(3) = 1$. $f$ est-elle bijective ?",
+     "corrige": [
+      "Les trois images 2, 3 et 1 sont différentes : $f$ est injective.",
+      "Le départ et l’arrivée ont tous les deux 3 éléments : $f$ est donc bijective."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $f : \\mathbb{N} \\to \\mathbb{N}$ avec $f(n) = n + 5$. Est-elle injective ? surjective ?",
+     "corrige": [
+      "Si $a + 5 = b + 5$, alors $a = b$ : $f$ est injective.",
+      "L’entier 0 n’a pas d’antécédent, car $-5$ n’est pas un entier naturel. $f$ n’est pas surjective."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $g : [2 ; +\\infty[ \\to [-1 ; +\\infty[$ avec $g(x) = x^2 - 4x + 3$. Montre que $g$ est bijective.",
+     "corrige": [
+      "$g(x) = (x-2)^2 - 1$, donc $g(x) \\ge -1$ : les images sont bien dans l’arrivée.",
+      "Soit $y \\ge -1$. $g(x) = y$ équivaut à $(x-2)^2 = y + 1$.",
+      "Comme $x \\ge 2$, on a $x - 2 \\ge 0$, donc $x = 2 + \\sqrt{y+1}$. La solution est unique : $g$ est bijective."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-applications-3",
+   "chapitre": "11E-S-mathematiques-m1-les-applications",
+   "titre": "Leçon 3 : composée et réciproque",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Au marché, tu changes d’abord le nombre de sacs de riz en masse, puis la masse en prix. Tu enchaînes deux applications, l’une après l’autre. Et si quelqu’un te donne le prix, tu peux remonter la chaîne pour retrouver le nombre de sacs. Ces deux idées sont la composée et la réciproque."
+    },
+    {
+     "t": "titre",
+     "texte": "Composée de deux applications"
+    },
+    {
+     "t": "definition",
+     "texte": "Soient $f : E \\to F$ et $g : F \\to G$. La composée de $f$ par $g$ est l’application $g \\circ f : E \\to G$ définie par $(g \\circ f)(x) = g(f(x))$. On lit « $g$ rond $f$ »."
+    },
+    {
+     "t": "p",
+     "texte": "On applique d’abord $f$, puis $g$, même si $g$ est écrite en premier. La composée existe seulement si les images par $f$ sont dans l’ensemble de départ de $g$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Un sac de riz pèse 50 kg et le kilo vaut 400 F. On pose $f(n) = 50n$ et $g(m) = 400m$. Que représente $g \\circ f$ ?",
+     "corrige": [
+      "$f(n)$ est la masse en kilogrammes de $n$ sacs.",
+      "$(g \\circ f)(n) = g(50n) = 400 \\times 50n = 20\\,000n$.",
+      "C’est le prix en francs de $n$ sacs : 3 sacs coûtent 60 000 F."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soient $f(x) = x + 1$ et $g(x) = x^2$ sur $\\mathbb{R}$. Calcule $g \\circ f$ et $f \\circ g$.",
+     "corrige": [
+      "$(g \\circ f)(x) = g(x+1) = (x+1)^2$.",
+      "$(f \\circ g)(x) = f(x^2) = x^2 + 1$.",
+      "Pour $x = 1$, la première donne 4 et la seconde 2 : les deux composées sont différentes."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "En général, $g \\circ f \\ne f \\circ g$. Ne confonds pas non plus la composée $g \\circ f$ avec le produit $g(x) \\times f(x)$."
+    },
+    {
+     "t": "retenir",
+     "texte": "La composée est associative : $h \\circ (g \\circ f) = (h \\circ g) \\circ f$. Les deux envoient $x$ sur $h(g(f(x)))$."
+    },
+    {
+     "t": "titre",
+     "texte": "Composée et injectivité, surjectivité"
+    },
+    {
+     "t": "p",
+     "texte": "Si $f$ et $g$ sont injectives, alors $g \\circ f$ est injective. Preuve : si $g(f(a)) = g(f(b))$, alors $f(a) = f(b)$ car $g$ est injective, puis $a = b$ car $f$ est injective."
+    },
+    {
+     "t": "p",
+     "texte": "Si $f$ et $g$ sont surjectives, alors $g \\circ f$ est surjective. Preuve : soit $z$ dans $G$. Il existe $y$ dans $F$ tel que $g(y) = z$, puis $x$ dans $E$ tel que $f(x) = y$. Donc $g(f(x)) = z$."
+    },
+    {
+     "t": "retenir",
+     "texte": "La composée de deux bijections est une bijection."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $k(x) = (3x + 2)^3$ sur $\\mathbb{R}$. Montre que $k$ est bijective en l’écrivant comme une composée. On admet que $x \\mapsto x^3$ est une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$.",
+     "corrige": [
+      "On pose $f(x) = 3x + 2$ et $g(x) = x^3$. Alors $k = g \\circ f$.",
+      "$f$ est une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$, et $g$ aussi.",
+      "Leur composée $k$ est donc une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Application réciproque"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $f : E \\to F$ une bijection. Sa réciproque est l’application $f^{-1} : F \\to E$ qui associe à chaque $y$ de $F$ son unique antécédent par $f$."
+    },
+    {
+     "t": "formule",
+     "texte": "y = f(x) \\iff x = f^{-1}(y)"
+    },
+    {
+     "t": "p",
+     "texte": "Seule une bijection a une réciproque. Sans surjectivité, un $y$ n’aurait aucun antécédent. Sans injectivité, il en aurait plusieurs et il faudrait choisir."
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour tout $x$ de $E$, $f^{-1}(f(x)) = x$. Pour tout $y$ de $F$, $f(f^{-1}(y)) = y$. De plus, $f^{-1}$ est bijective et sa réciproque est $f$."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver la réciproque d’une bijection",
+     "etapes": [
+      "Écris $y = f(x)$, avec $y$ dans $F$.",
+      "Résous pour exprimer $x$ en fonction de $y$, en gardant $x$ dans $E$.",
+      "Écris $f^{-1}(y)$ égal à l’expression trouvée. Tu peux ensuite renommer la variable $x$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve la réciproque de $f(x) = 3x + 2$, bijection de $\\mathbb{R}$ sur $\\mathbb{R}$.",
+     "corrige": [
+      "$y = 3x + 2$ donne $x = \\dfrac{y - 2}{3}$.",
+      "Donc $f^{-1}(x) = \\dfrac{x - 2}{3}$.",
+      "Contrôle : $f(4) = 14$ et $f^{-1}(14) = \\dfrac{12}{3} = 4$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Dans un repère orthonormé, les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la droite d’équation $y = x$. En effet, le point $(a ; b)$ est sur l’une quand le point $(b ; a)$ est sur l’autre."
+    },
+    {
+     "t": "titre",
+     "texte": "Réciproque d’une composée"
+    },
+    {
+     "t": "p",
+     "texte": "Si $f$ et $g$ sont des bijections que l’on peut composer, alors on défait d’abord la dernière opération faite."
+    },
+    {
+     "t": "formule",
+     "texte": "(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}"
+    },
+    {
+     "t": "p",
+     "texte": "Pense aux habits : tu mets les chaussettes puis les chaussures. Pour les enlever, tu commences par les chaussures."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Avec $f(x) = 2x$ et $g(x) = x - 5$, vérifie la formule.",
+     "corrige": [
+      "$(g \\circ f)(x) = 2x - 5$. Sa réciproque est $x \\mapsto \\dfrac{x+5}{2}$.",
+      "$g^{-1}(x) = x + 5$ et $f^{-1}(x) = \\dfrac{x}{2}$. Donc $f^{-1}(g^{-1}(x)) = \\dfrac{x+5}{2}$.",
+      "Les deux résultats sont égaux."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soient $f(x) = 2x + 3$ et $g(x) = x^2 - 1$. Calcule $(g \\circ f)(x)$ et $(f \\circ g)(x)$.",
+     "corrige": [
+      "$(g \\circ f)(x) = (2x+3)^2 - 1 = 4x^2 + 12x + 8$.",
+      "$(f \\circ g)(x) = 2(x^2 - 1) + 3 = 2x^2 + 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $u : [0 ; +\\infty[ \\to [1 ; +\\infty[$ avec $u(x) = x^2 + 1$. Montre que $u$ est bijective et donne $u^{-1}$.",
+     "corrige": [
+      "Pour tout $y \\ge 1$, $x^2 + 1 = y$ avec $x \\ge 0$ a une seule solution : $x = \\sqrt{y - 1}$.",
+      "$u$ est donc bijective et $u^{-1}(x) = \\sqrt{x - 1}$ sur $[1 ; +\\infty[$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-applications-4",
+   "chapitre": "11E-S-mathematiques-m1-les-applications",
+   "titre": "Exercices corrigés : les applications",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici neuf exercices, du plus simple au plus long. Cherche chaque exercice sur ton cahier avant de lire le corrigé. Écris toujours l’ensemble de départ et l’ensemble d’arrivée : la réponse en dépend."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$E = \\{1 ; 2 ; 3 ; 4\\}$, $F = \\{a ; b ; c\\}$, $f(1) = b$, $f(2) = a$, $f(3) = b$, $f(4) = a$. Donne $f(\\{1 ; 3\\})$, $f^{-1}(\\{a\\})$ et $f^{-1}(\\{c\\})$. $f$ est-elle injective ? surjective ?",
+     "corrige": [
+      "$f(\\{1 ; 3\\}) = \\{b\\}$.",
+      "$f^{-1}(\\{a\\}) = \\{2 ; 4\\}$ et $f^{-1}(\\{c\\}) = \\varnothing$.",
+      "$f(1) = f(3)$ : pas injective. $c$ n’a pas d’antécédent : pas surjective."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $f(x) = 5 - 2x$ de $\\mathbb{R}$ vers $\\mathbb{R}$. Montre qu’elle est bijective et donne sa réciproque.",
+     "corrige": [
+      "Pour tout réel $y$, $5 - 2x = y$ a une seule solution $x = \\dfrac{5 - y}{2}$.",
+      "$f$ est bijective et $f^{-1}(x) = \\dfrac{5 - x}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $f(x) = \\sqrt{x}$ sur $[0 ; +\\infty[$ et $g(x) = x - 4$ sur $\\mathbb{R}$. Donne $g \\circ f$. Pour quels réels $x$ peut-on calculer $(f \\circ g)(x)$ ?",
+     "corrige": [
+      "$(g \\circ f)(x) = \\sqrt{x} - 4$ pour $x \\ge 0$.",
+      "$(f \\circ g)(x) = \\sqrt{x - 4}$. Il faut $g(x) \\ge 0$, donc $x \\ge 4$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $f(x) = x^2 - 2x$ de $\\mathbb{R}$ vers $\\mathbb{R}$. Étudie l’injectivité et la surjectivité, puis calcule $f([-1 ; 2])$ et $f^{-1}([0 ; 3])$.",
+     "corrige": [
+      "$f(0) = f(2) = 0$ : $f$ n’est pas injective.",
+      "$f(x) = (x-1)^2 - 1 \\ge -1$ : le réel $-2$ n’a pas d’antécédent, donc $f$ n’est pas surjective.",
+      "$f$ décroît sur $[-1 ; 1]$ puis croît. $f(-1) = 3$, $f(1) = -1$, $f(2) = 0$. Donc $f([-1 ; 2]) = [-1 ; 3]$.",
+      "$0 \\le f(x) \\le 3$ équivaut à $1 \\le (x-1)^2 \\le 4$, donc $1 \\le |x - 1| \\le 2$.",
+      "On obtient $f^{-1}([0 ; 3]) = [-1 ; 0] \\cup [2 ; 3]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $h(x) = \\dfrac{x+3}{x-2}$ pour $x \\ne 2$. Trouve le réel $b$ tel que $h$ soit une bijection de $\\mathbb{R} \\setminus \\{2\\}$ sur $\\mathbb{R} \\setminus \\{b\\}$, puis donne $h^{-1}$.",
+     "corrige": [
+      "$h(x) = y$ s’écrit $x + 3 = y(x - 2)$, soit $x(y - 1) = 2y + 3$.",
+      "Si $y = 1$, on obtient $0 = 5$ : impossible. Si $y \\ne 1$, $x = \\dfrac{2y+3}{y-1}$, différent de 2 car $2y + 3 \\ne 2y - 2$.",
+      "Donc $b = 1$ et $h^{-1}(x) = \\dfrac{2x+3}{x-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $g : \\mathbb{R} \\setminus \\{0\\} \\to \\mathbb{R}$ avec $g(x) = \\dfrac{\\sin x}{x}$. On pose $G(0) = 1$ et $G(x) = g(x)$ si $x \\ne 0$. Que représente $G$ pour $g$ ? Est-ce le seul choix possible ?",
+     "corrige": [
+      "$G$ est définie sur $\\mathbb{R}$, plus grand que $\\mathbb{R} \\setminus \\{0\\}$, et coïncide avec $g$ là où $g$ existe : c’est un prolongement de $g$ à $\\mathbb{R}$.",
+      "Ce n’est pas le seul : on pourrait choisir $G(0) = 0$, ce serait encore un prolongement.",
+      "La restriction de chacun de ces prolongements à $\\mathbb{R} \\setminus \\{0\\}$ redonne $g$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = x^2 - 6x + 11$. 1. Calcule $f(\\mathbb{R})$. 2. Soit $g$ la restriction de $f$ à $[3 ; +\\infty[$, à valeurs dans $[2 ; +\\infty[$. Montre que $g$ est bijective et donne $g^{-1}$. 3. Calcule $g^{-1}(11)$.",
+     "corrige": [
+      "1. $f(x) = (x-3)^2 + 2$. Les valeurs prises sont tous les réels au moins égaux à 2 : $f(\\mathbb{R}) = [2 ; +\\infty[$.",
+      "2. Soit $y \\ge 2$. $g(x) = y$ équivaut à $(x-3)^2 = y - 2$.",
+      "Avec $x \\ge 3$, la seule solution est $x = 3 + \\sqrt{y - 2}$. $g$ est bijective et $g^{-1}(x) = 3 + \\sqrt{x - 2}$.",
+      "3. $g^{-1}(11) = 3 + \\sqrt{9} = 6$. Contrôle : $g(6) = 36 - 36 + 11 = 11$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soient $f : E \\to F$ et $g : F \\to G$. Montre que si $g \\circ f$ est injective, alors $f$ est injective. Montre que si $g \\circ f$ est surjective, alors $g$ est surjective.",
+     "corrige": [
+      "Supposons $g \\circ f$ injective. Si $f(a) = f(b)$, on applique $g$ : $g(f(a)) = g(f(b))$. Donc $a = b$, et $f$ est injective.",
+      "Supposons $g \\circ f$ surjective. Soit $z$ dans $G$. Il existe $x$ dans $E$ tel que $g(f(x)) = z$.",
+      "L’élément $y = f(x)$ de $F$ vérifie $g(y) = z$. Donc $g$ est surjective."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f : \\mathbb{R} \\setminus \\{1\\} \\to \\mathbb{R} \\setminus \\{1\\}$ avec $f(x) = \\dfrac{x}{x-1}$. Calcule $f \\circ f$. Que peux-tu en déduire ?",
+     "corrige": [
+      "$f(x)$ n’est jamais égal à 1, car $x \\ne x - 1$. La composée existe bien.",
+      "Au numérateur : $\\dfrac{x}{x-1}$. Au dénominateur : $\\dfrac{x}{x-1} - 1 = \\dfrac{1}{x-1}$.",
+      "Le quotient vaut $x$. Donc $(f \\circ f)(x) = x$.",
+      "Pour tout $y$ de l’arrivée, $f(f(y)) = y$ : $f(y)$ est un antécédent de $y$. Et si $f(a) = f(b)$, on applique $f$ et on obtient $a = b$. $f$ est bijective et $f^{-1} = f$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais dire si une relation est une application en regardant les deux ensembles.",
+      "Je sais calculer une image directe et une image réciproque.",
+      "Je sais restreindre et prolonger une application.",
+      "Je sais prouver qu’une application est injective, surjective ou bijective, et donner un contre-exemple sinon.",
+      "Je sais calculer une composée dans le bon ordre et trouver une réciproque."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-polynomes-1",
+   "chapitre": "11E-S-mathematiques-m1-fonctions-polynomes",
+   "titre": "Leçon 1 : degré, coefficients et opérations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu veux fabriquer une boîte sans couvercle avec une feuille de carton carrée de 30 cm de côté. Tu découpes un petit carré de côté $x$ à chaque coin, puis tu relèves les bords. Le volume de la boîte est $x(30 - 2x)^2$. Si tu développes, tu obtiens $4x^3 - 120x^2 + 900x$. Ce genre d’expression s’appelle un polynôme. Il est partout dès qu’on calcule des aires et des volumes."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition et vocabulaire"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction polynôme $P$ est une fonction définie sur $\\mathbb{R}$ qui peut s’écrire comme ci-dessous, où $n$ est un entier naturel et les $a_i$ des réels."
+    },
+    {
+     "t": "formule",
+     "texte": "P(x) = a_n x^n + \\dots + a_1 x + a_0"
+    },
+    {
+     "t": "p",
+     "texte": "Les réels $a_i$ sont les coefficients. Le terme $a_0$ est le terme constant : il vaut $P(0)$. Si $a_n \\ne 0$, on dit que $P$ est de degré $n$, noté $\\deg P = n$, et que $a_n x^n$ est le terme dominant. Une constante non nulle a le degré 0. Le polynôme nul n’a pas de degré."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expression",
+      "Polynôme ?",
+      "Degré"
+     ],
+     "lignes": [
+      [
+       "$3x^4 - x + 2$",
+       "Oui",
+       "4"
+      ],
+      [
+       "$(x-1)(x^2+1)$",
+       "Oui",
+       "3"
+      ],
+      [
+       "$7$",
+       "Oui",
+       "0"
+      ],
+      [
+       "$\\sqrt{x} + 1$",
+       "Non",
+       "aucun"
+      ],
+      [
+       "$x^2 + \\dfrac{1}{x}$",
+       "Non",
+       "aucun"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne le degré, le terme dominant et le terme constant de $P(x) = (2x-1)(x+3) - 2x^2$.",
+     "corrige": [
+      "On développe d’abord : $2x^2 + 5x - 3 - 2x^2 = 5x - 3$.",
+      "$P$ est de degré 1, son terme dominant est $5x$ et son terme constant est $-3$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne lis jamais le degré avant d’avoir développé et réduit : des termes peuvent se détruire."
+    },
+    {
+     "t": "titre",
+     "texte": "Égalité de deux polynômes"
+    },
+    {
+     "t": "retenir",
+     "texte": "Deux polynômes sont égaux pour tout réel $x$ si et seulement s’ils ont le même degré et les mêmes coefficients pour chaque puissance de $x$."
+    },
+    {
+     "t": "p",
+     "texte": "On admet ce résultat. Il sert à trouver des coefficients inconnus : on développe, puis on identifie terme à terme. Cette technique s’appelle la méthode des coefficients indéterminés."
+    },
+    {
+     "t": "methode",
+     "titre": "Identifier des coefficients",
+     "etapes": [
+      "Développe et ordonne le membre qui contient les inconnues.",
+      "Égale les coefficients des mêmes puissances de $x$.",
+      "Résous le système obtenu, puis contrôle avec une valeur simple de $x$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve $a$, $b$, $c$ tels que $x^2 + 3x + 5 = a(x+1)^2 + b(x+1) + c$ pour tout $x$.",
+     "corrige": [
+      "On développe : $ax^2 + (2a + b)x + (a + b + c)$.",
+      "On identifie : $a = 1$, puis $2a + b = 3$ et $a + b + c = 5$.",
+      "Donc $b = 1$ et $c = 3$.",
+      "Contrôle en $x = -1$ : à gauche $1 - 3 + 5 = 3$, à droite $c = 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Opérations et degré"
+    },
+    {
+     "t": "p",
+     "texte": "La somme, la différence, le produit et la composée de deux polynômes sont des polynômes. Pour le degré de deux polynômes non nuls, on a les règles suivantes."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Opération",
+      "Degré"
+     ],
+     "lignes": [
+      [
+       "$P \\times Q$",
+       "$\\deg P + \\deg Q$"
+      ],
+      [
+       "$P \\circ Q$, avec $\\deg Q \\ge 1$",
+       "$\\deg P \\times \\deg Q$"
+      ],
+      [
+       "$P + Q$, degrés différents",
+       "le plus grand"
+      ],
+      [
+       "$P + Q$, même degré",
+       "au plus ce degré"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour le produit, la raison est simple : le terme dominant du produit est le produit des termes dominants, $a x^n \\times b x^m = ab\\,x^{n+m}$, et $ab \\ne 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$P$ est de degré 3 et $Q$ de degré 5. Quel est le degré de $PQ$ et de $P + Q$ ? Donne un exemple de deux polynômes de degré 2 dont la somme est de degré 1.",
+     "corrige": [
+      "$\\deg(PQ) = 3 + 5 = 8$ et $\\deg(P + Q) = 5$.",
+      "$x^2 + x$ et $-x^2 + 1$ ont pour somme $x + 1$, de degré 1."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Composée de deux polynômes"
+    },
+    {
+     "t": "p",
+     "texte": "Composer, c’est remplacer la variable d’un polynôme par un autre polynôme. Pour calculer $P(Q(x))$, écris $Q(x)$ entre parenthèses partout où il y avait $x$ dans $P$, puis développe avec soin."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $P(x) = x^2 - 3x + 1$ et $Q(x) = 2x + 1$. Calcule $P(Q(x))$.",
+     "corrige": [
+      "$P(Q(x)) = (2x+1)^2 - 3(2x+1) + 1$.",
+      "On développe : $4x^2 + 4x + 1 - 6x - 3 + 1$.",
+      "Donc $P(Q(x)) = 4x^2 - 2x - 1$, de degré $2 \\times 1 = 2$.",
+      "Contrôle en $x = 1$ : $Q(1) = 3$ et $P(3) = 1$. La formule donne aussi 1."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les identités utiles"
+    },
+    {
+     "t": "p",
+     "texte": "Certaines égalités reviennent sans cesse. Les connaître évite de poser des divisions."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Forme développée",
+      "Forme factorisée"
+     ],
+     "lignes": [
+      [
+       "$a^2 - b^2$",
+       "$(a-b)(a+b)$"
+      ],
+      [
+       "$a^3 - b^3$",
+       "$(a-b)(a^2+ab+b^2)$"
+      ],
+      [
+       "$a^3 + b^3$",
+       "$(a+b)(a^2-ab+b^2)$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour vérifier la deuxième ligne, développe le membre de droite : $a^3 + a^2b + ab^2 - a^2b - ab^2 - b^3$. Les termes du milieu se détruisent et il reste $a^3 - b^3$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Factorise $8x^3 - 27$.",
+     "corrige": [
+      "On reconnaît $(2x)^3 - 3^3$.",
+      "Donc $8x^3 - 27 = (2x - 3)(4x^2 + 6x + 9)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Développe $P(x) = (x^2 - 2)(3x + 1)$, puis donne son degré et $P(2)$.",
+     "corrige": [
+      "$P(x) = 3x^3 + x^2 - 6x - 2$, de degré 3.",
+      "$P(2) = 24 + 4 - 12 - 2 = 14$. Contrôle avec la forme factorisée : $2 \\times 7 = 14$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve le polynôme $P$ de degré 2 tel que $P(0) = 1$, $P(1) = 4$ et $P(-1) = 2$.",
+     "corrige": [
+      "On pose $P(x) = ax^2 + bx + c$. $P(0) = 1$ donne $c = 1$.",
+      "$P(1) = 4$ donne $a + b = 3$ et $P(-1) = 2$ donne $a - b = 1$.",
+      "Donc $a = 2$, $b = 1$ et $P(x) = 2x^2 + x + 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-polynomes-2",
+   "chapitre": "11E-S-mathematiques-m1-fonctions-polynomes",
+   "titre": "Leçon 2 : zéros, division et factorisation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu ranges 29 mangues dans des sacs de 4. Tu remplis 7 sacs et il reste 1 mangue : $29 = 4 \\times 7 + 1$. Avec les polynômes, on fait la même chose : on divise, on trouve un quotient et un reste. Quand le reste est nul, on a une factorisation, et les factorisations permettent de résoudre des équations."
+    },
+    {
+     "t": "titre",
+     "texte": "Zéro d’un polynôme"
+    },
+    {
+     "t": "definition",
+     "texte": "Le réel $a$ est un zéro, ou une racine, du polynôme $P$ si $P(a) = 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Parmi 1, $-1$ et 2, lesquels sont des zéros de $P(x) = x^3 - 2x^2 - x + 2$ ?",
+     "corrige": [
+      "$P(1) = 1 - 2 - 1 + 2 = 0$ et $P(-1) = -1 - 2 + 1 + 2 = 0$.",
+      "$P(2) = 8 - 8 - 2 + 2 = 0$. Les trois sont des zéros."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Division euclidienne"
+    },
+    {
+     "t": "p",
+     "texte": "Soient $A$ et $B$ deux polynômes, avec $B$ non nul. Il existe un seul couple $(Q ; R)$ de polynômes tel que $A = BQ + R$, avec $R = 0$ ou $\\deg R < \\deg B$. $Q$ est le quotient et $R$ le reste. On dit que $B$ divise $A$ quand $R = 0$."
+    },
+    {
+     "t": "methode",
+     "titre": "Poser une division de polynômes",
+     "etapes": [
+      "Ordonne $A$ et $B$ suivant les puissances décroissantes.",
+      "Divise le terme dominant de $A$ par celui de $B$ : c’est le premier terme du quotient.",
+      "Multiplie $B$ par ce terme et soustrais le résultat à $A$.",
+      "Recommence avec la différence tant que son degré n’est pas inférieur à celui de $B$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Divise $A(x) = 2x^3 + 3x^2 - x + 5$ par $B(x) = x^2 + 1$.",
+     "corrige": [
+      "Premier terme : $2x$. On a $A - 2x(x^2+1) = 3x^2 - 3x + 5$.",
+      "Deuxième terme : 3. Puis $3x^2 - 3x + 5 - 3(x^2+1) = -3x + 2$.",
+      "Le degré est 1, plus petit que 2 : on s’arrête. $Q(x) = 2x + 3$ et $R(x) = -3x + 2$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Division par $x - a$ et factorisation"
+    },
+    {
+     "t": "p",
+     "texte": "Quand on divise par $x - a$, le reste est de degré plus petit que 1 : c’est une constante $r$. On a donc $P(x) = (x - a)Q(x) + r$. En remplaçant $x$ par $a$, le premier terme s’annule et il reste $P(a) = r$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le reste de la division de $P$ par $x - a$ est $P(a)$. Donc $x - a$ divise $P$ si et seulement si $P(a) = 0$."
+    },
+    {
+     "t": "p",
+     "texte": "Si $P$ est de degré $n \\ge 1$ et si $a$ est un zéro, alors $P(x) = (x-a)Q(x)$ avec $\\deg Q = n - 1$. On baisse le degré d’une unité. En répétant, on voit qu’un polynôme non nul de degré $n$ a au plus $n$ zéros."
+    },
+    {
+     "t": "titre",
+     "texte": "Le schéma de Horner"
+    },
+    {
+     "t": "p",
+     "texte": "C’est une manière rapide de diviser par $x - a$. On écrit tous les coefficients de $P$, même les zéros. On recopie le premier. Puis, à chaque étape, on multiplie le dernier résultat par $a$ et on ajoute le coefficient suivant. Le dernier résultat est le reste $P(a)$, les autres sont les coefficients du quotient."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Factorise $P(x) = 2x^3 - 3x^2 - 3x + 2$ sachant que $P(2) = 0$.",
+     "corrige": [
+      "Coefficients : 2, $-3$, $-3$, 2. On utilise $a = 2$.",
+      "On descend 2. Puis $2 \\times 2 - 3 = 1$, puis $1 \\times 2 - 3 = -1$, puis $-1 \\times 2 + 2 = 0$.",
+      "Le reste est 0 et $P(x) = (x-2)(2x^2 + x - 1)$.",
+      "Le trinôme a pour zéros $-1$ et $\\dfrac{1}{2}$, donc $2x^2 + x - 1 = (x+1)(2x-1)$.",
+      "Finalement : $P(x) = (x-2)(x+1)(2x-1)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Si une puissance manque, écris un coefficient 0. Pour $x^3 - 1$, les coefficients sont 1, 0, 0, $-1$. Et pour diviser par $x + 3$, on prend $a = -3$."
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver un zéro évident"
+    },
+    {
+     "t": "methode",
+     "titre": "Factoriser un polynôme de degré 3",
+     "etapes": [
+      "Essaie les valeurs 1, $-1$, 2, $-2$, puis les autres diviseurs du terme constant.",
+      "Dès que $P(a) = 0$, divise par $x - a$.",
+      "Factorise le quotient de degré 2 s’il a des zéros."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si les coefficients sont entiers et si un zéro est un entier, cet entier divise le terme constant. En effet, $a_0 = -(a_n a^n + \\dots + a_1 a)$ est alors un multiple de $a$. Cela réduit beaucoup les essais."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si la somme des coefficients est nulle, alors 1 est un zéro, car $P(1)$ est cette somme."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Factorise $x^3 - 7x + 6$.",
+     "corrige": [
+      "La somme des coefficients est $1 - 7 + 6 = 0$ : 1 est un zéro.",
+      "Horner avec 1, coefficients 1, 0, $-7$, 6 : on obtient 1, 1, $-6$ et le reste 0.",
+      "$x^2 + x - 6 = (x-2)(x+3)$, donc $x^3 - 7x + 6 = (x-1)(x-2)(x+3)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Sans poser la division, trouve le reste de $P(x) = x^4 - 3x + 1$ par $x - 2$, puis par $x + 1$.",
+     "corrige": [
+      "Reste par $x - 2$ : $P(2) = 16 - 6 + 1 = 11$.",
+      "Reste par $x + 1$ : $P(-1) = 1 + 3 + 1 = 5$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve le réel $m$ tel que $x - 3$ divise $P(x) = x^3 - 2x^2 + mx + 6$, puis factorise $P$.",
+     "corrige": [
+      "$P(3) = 27 - 18 + 3m + 6 = 3m + 15$. Il faut $m = -5$.",
+      "Horner avec 3 sur 1, $-2$, $-5$, 6 : on obtient 1, 1, $-2$, reste 0.",
+      "$x^2 + x - 2 = (x-1)(x+2)$, donc $P(x) = (x-3)(x-1)(x+2)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-polynomes-3",
+   "chapitre": "11E-S-mathematiques-m1-fonctions-polynomes",
+   "titre": "Leçon 3 : signe d’un polynôme",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Une vendeuse de jus calcule son bénéfice en milliers de francs pour $x$ centaines de bouteilles : $B(x) = -x^2 + 8x - 12$. Elle gagne de l’argent quand $B(x)$ est positif et elle en perd quand $B(x)$ est négatif. Savoir le signe d’un polynôme répond à sa question."
+    },
+    {
+     "t": "titre",
+     "texte": "Signe d’un binôme du premier degré"
+    },
+    {
+     "t": "p",
+     "texte": "Pour $a \\ne 0$, $ax + b$ s’annule en $-\\dfrac{b}{a}$. On écrit $ax + b = a\\left(x + \\dfrac{b}{a}\\right)$. La parenthèse est négative avant la racine et positive après."
+    },
+    {
+     "t": "retenir",
+     "texte": "$ax + b$ a le signe de $a$ à droite de sa racine, et le signe contraire à gauche."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne le signe de $6 - 2x$.",
+     "corrige": [
+      "La racine est 3 et le coefficient de $x$ est $-2$, négatif.",
+      "$6 - 2x$ est positif pour $x < 3$, nul en 3, négatif pour $x > 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Signe d’un trinôme"
+    },
+    {
+     "t": "p",
+     "texte": "Soit $T(x) = ax^2 + bx + c$ avec $a \\ne 0$, et $\\Delta = b^2 - 4ac$. Le signe dépend de $\\Delta$. La leçon sur les équations du second degré démontre les formules utilisées ici."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cas",
+      "Signe de $T(x)$"
+     ],
+     "lignes": [
+      [
+       "$\\Delta < 0$",
+       "celui de $a$, partout"
+      ],
+      [
+       "$\\Delta = 0$",
+       "celui de $a$, sauf en la racine"
+      ],
+      [
+       "$\\Delta > 0$",
+       "contraire de $a$ entre les racines"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour quelles valeurs de $x$ le bénéfice $B(x) = -x^2 + 8x - 12$ est-il positif ?",
+     "corrige": [
+      "$\\Delta = 64 - 48 = 16$. Les racines sont 2 et 6.",
+      "$a = -1$ est négatif : $B$ est positif entre les racines.",
+      "La vendeuse gagne de l’argent entre 200 et 600 bouteilles."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Signe d’un produit : le tableau de signes"
+    },
+    {
+     "t": "methode",
+     "titre": "Dresser un tableau de signes",
+     "etapes": [
+      "Factorise le polynôme en binômes et trinômes.",
+      "Cherche les racines de chaque facteur et range-les dans l’ordre croissant.",
+      "Note le signe de chaque facteur sur chaque intervalle.",
+      "Applique la règle des signes à chaque colonne, puis lis la réponse."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie le signe de $P(x) = (x+2)(x-1)(x-4)$.",
+     "corrige": [
+      "Les racines sont $-2$, 1 et 4. Elles découpent la droite en quatre intervalles.",
+      "Pour $x < -2$, les trois facteurs sont négatifs : $P(x) < 0$.",
+      "Entre $-2$ et 1, un facteur est positif et deux sont négatifs : $P(x) > 0$.",
+      "Entre 1 et 4, deux facteurs sont positifs : $P(x) < 0$.",
+      "Pour $x > 4$, tout est positif : $P(x) > 0$."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Intervalle",
+      "Signe de $P(x)$"
+     ],
+     "lignes": [
+      [
+       "$x < -2$",
+       "moins"
+      ],
+      [
+       "$-2 < x < 1$",
+       "plus"
+      ],
+      [
+       "$1 < x < 4$",
+       "moins"
+      ],
+      [
+       "$x > 4$",
+       "plus"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Cas d’un facteur au carré"
+    },
+    {
+     "t": "p",
+     "texte": "Un carré est toujours positif ou nul. Dans $(x-3)^2(x+1)$, le signe est donc celui de $x + 1$, sauf en 3 où le produit est nul. Le signe ne change pas en une racine de ce type, appelée racine double."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $(x-3)^2(x+1) \\le 0$.",
+     "corrige": [
+      "Il faut $x + 1 \\le 0$ ou $(x-3)^2 = 0$.",
+      "L’ensemble des solutions est $]-\\infty ; -1] \\cup \\{3\\}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "N’oublie pas les racines isolées, comme 3 ici. Elles conviennent quand l’inégalité est large."
+    },
+    {
+     "t": "titre",
+     "texte": "Signe en une valeur et comparaison"
+    },
+    {
+     "t": "p",
+     "texte": "Pour connaître le signe de $P(a)$ pour un réel $a$ donné, inutile de calculer $P(a)$ : place $a$ dans le tableau. Par exemple, avec le produit ci-dessus, $\\sqrt{2}$ est entre 1 et 4, donc $P(\\sqrt{2}) < 0$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Le signe de $P(x) - Q(x)$ donne la position des courbes : si la différence est positive, la courbe de $P$ est au-dessus de celle de $Q$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Compare $x^3$ et $x$ pour $x$ réel.",
+     "corrige": [
+      "$x^3 - x = x(x-1)(x+1)$.",
+      "$x^3 \\ge x$ pour $x$ dans $[-1 ; 0] \\cup [1 ; +\\infty[$, et $x^3 \\le x$ ailleurs."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Signe d’un quotient"
+    },
+    {
+     "t": "p",
+     "texte": "Une fonction rationnelle est le quotient de deux polynômes. La règle des signes est la même que pour un produit. Il y a une différence importante : les valeurs qui annulent le dénominateur sont interdites."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une inéquation avec un quotient",
+     "etapes": [
+      "Cherche les valeurs interdites.",
+      "Ramène tout du même côté, pour comparer à 0.",
+      "Réduis au même dénominateur, puis factorise.",
+      "Dresse le tableau de signes et exclus les valeurs interdites."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\dfrac{3x - 1}{x - 2} \\ge 1$.",
+     "corrige": [
+      "La valeur interdite est 2.",
+      "$\\dfrac{3x-1}{x-2} - 1 = \\dfrac{2x + 1}{x - 2}$.",
+      "Les racines des deux facteurs sont $-\\dfrac{1}{2}$ et 2.",
+      "Le quotient est positif à l’extérieur : $S = \\left]-\\infty ; -\\dfrac{1}{2}\\right] \\cup \\,]2 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne multiplie jamais les deux membres par $x - 2$ sans connaître son signe : le sens de l’inégalité pourrait changer."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $x^2 - 5x + 4 < 0$.",
+     "corrige": [
+      "Les racines sont 1 et 4, et $a = 1$ est positif.",
+      "Le trinôme est négatif entre les racines : $S = ]1 ; 4[$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Étudie le signe de $P(x) = x^3 - 3x + 2$.",
+     "corrige": [
+      "$P(1) = 0$. La division donne $P(x) = (x-1)(x^2 + x - 2)$.",
+      "Comme $x^2 + x - 2 = (x-1)(x+2)$, on a $P(x) = (x-1)^2(x+2)$.",
+      "$P(x) < 0$ si $x < -2$, $P(x) > 0$ si $x > -2$ et $x \\ne 1$, et $P$ est nul en $-2$ et en 1."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-polynomes-4",
+   "chapitre": "11E-S-mathematiques-m1-fonctions-polynomes",
+   "titre": "Exercices corrigés : les fonctions polynômes",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici neuf exercices de difficulté croissante. Pour chacun, pense à vérifier tes résultats avec une valeur simple de la variable : c’est rapide et cela évite les erreurs de signe."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $P(x) = 4x^3 - (2x - 1)(2x^2 + 3)$. Donne son degré.",
+     "corrige": [
+      "$(2x-1)(2x^2+3) = 4x^3 - 2x^2 + 6x - 3$.",
+      "$P(x) = 2x^2 - 6x + 3$ : le degré est 2."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Effectue la division de $x^3 + 2x^2 - 5x + 1$ par $x - 2$.",
+     "corrige": [
+      "Horner avec 2 sur 1, 2, $-5$, 1 : on obtient 1, 4, 3 et 7.",
+      "Donc $x^3 + 2x^2 - 5x + 1 = (x-2)(x^2 + 4x + 3) + 7$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous l’inéquation $(2x - 4)(x + 5) \\ge 0$.",
+     "corrige": [
+      "Les racines sont 2 et $-5$. Le coefficient de $x^2$ est 2, positif.",
+      "Le produit est positif à l’extérieur des racines : $S = ]-\\infty ; -5] \\cup [2 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve $a$ et $b$ tels que $x^4 + 4 = (x^2 + ax + 2)(x^2 + bx + 2)$.",
+     "corrige": [
+      "On développe : $x^4 + (a+b)x^3 + (ab + 4)x^2 + 2(a+b)x + 4$.",
+      "Il faut $a + b = 0$ et $ab = -4$. Donc $a = 2$ et $b = -2$, ou l’inverse.",
+      "Ainsi $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $P(x) = x^3 - 4x^2 + x + 6$. Trouve un zéro évident, factorise, puis résous $P(x) > 0$.",
+     "corrige": [
+      "$P(-1) = -1 - 4 - 1 + 6 = 0$.",
+      "Horner avec $-1$ : $P(x) = (x+1)(x^2 - 5x + 6) = (x+1)(x-2)(x-3)$.",
+      "Le tableau de signes donne $P(x) > 0$ pour $x$ dans $]-1 ; 2[ \\cup ]3 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Le reste de la division de $P$ par $x - 1$ est 3 et par $x + 2$ est $-3$. Trouve le reste de la division de $P$ par $(x-1)(x+2)$.",
+     "corrige": [
+      "Le diviseur est de degré 2, donc le reste s’écrit $ax + b$.",
+      "$P(x) = (x-1)(x+2)Q(x) + ax + b$.",
+      "$P(1) = a + b = 3$ et $P(-2) = -2a + b = -3$.",
+      "Par soustraction, $3a = 6$. Donc le reste est $2x + 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On reprend la boîte : $V(x) = x(30 - 2x)^2$, avec $x$ en cm. 1. Quelles valeurs de $x$ ont un sens ? 2. Calcule $V(5)$. 3. Trouve les autres valeurs de $x$ qui donnent le même volume.",
+     "corrige": [
+      "1. Il faut $x > 0$ et $30 - 2x > 0$, donc $0 < x < 15$.",
+      "2. $V(5) = 5 \\times 20^2 = 2\\,000$ cm³, soit 2 litres.",
+      "3. $V(x) - 2\\,000 = 4x^3 - 120x^2 + 900x - 2\\,000$. On divise par 4 : $x^3 - 30x^2 + 225x - 500$.",
+      "5 est un zéro. Horner donne $(x-5)(x^2 - 25x + 100)$, et $x^2 - 25x + 100 = (x-5)(x-20)$.",
+      "$V(x) - 2\\,000 = 4(x-5)^2(x-20)$. La seule autre racine est 20, hors de l’intervalle. Sur $]0 ; 15[$, seul $x = 5$ donne 2 000 cm³.",
+      "Comme $x - 20 < 0$, on a $V(x) \\le 2\\,000$ : c’est le plus grand volume possible."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $P(x) = 2x^4 - 3x^3 - x^2 - 3x + 2$. 1. Vérifie que 2 et $\\dfrac{1}{2}$ sont des zéros. 2. Factorise $P$. 3. Étudie son signe.",
+     "corrige": [
+      "1. $P(2) = 32 - 24 - 4 - 6 + 2 = 0$. En $\\dfrac{1}{2}$ : $\\dfrac{1}{8} - \\dfrac{3}{8} - \\dfrac{1}{4} - \\dfrac{3}{2} + 2 = 0$.",
+      "2. $P$ est divisible par $(x-2)(2x-1) = 2x^2 - 5x + 2$.",
+      "La division donne $P(x) = (2x^2 - 5x + 2)(x^2 + x + 1)$.",
+      "3. Pour $x^2 + x + 1$, $\\Delta = -3 < 0$ : ce facteur est toujours positif.",
+      "$P(x)$ a donc le signe de $(x-2)(2x-1)$ : négatif sur $\\left]\\dfrac{1}{2} ; 2\\right[$, positif à l’extérieur."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $P(x) = x^3 + ax^2 + bx - 6$. 1. Trouve $a$ et $b$ sachant que 2 est un zéro et que le reste de la division par $x + 1$ est $-12$. 2. Factorise $P$. 3. Résous $P(x) \\le 0$.",
+     "corrige": [
+      "1. $P(2) = 8 + 4a + 2b - 6 = 0$ donne $2a + b = -1$.",
+      "$P(-1) = -1 + a - b - 6 = -12$ donne $a - b = -5$.",
+      "En ajoutant : $3a = -6$, donc $a = -2$ et $b = 3$.",
+      "2. Horner avec 2 sur 1, $-2$, 3, $-6$ : on obtient 1, 0, 3, reste 0. Donc $P(x) = (x-2)(x^2+3)$.",
+      "3. $x^2 + 3 > 0$ pour tout $x$. $P(x)$ a le signe de $x - 2$ : $S = ]-\\infty ; 2]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais reconnaître un polynôme et donner son degré.",
+      "Je sais identifier des coefficients.",
+      "Je sais diviser un polynôme, avec la méthode posée ou le schéma de Horner.",
+      "Je sais utiliser un zéro pour factoriser.",
+      "Je sais dresser un tableau de signes et résoudre une inéquation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-equations-1",
+   "chapitre": "11E-S-mathematiques-m1-equations-inequations",
+   "titre": "Leçon 1 : le second degré",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un jardin rectangulaire a une aire de 96 m² et un périmètre de 40 m. Quelles sont ses dimensions ? La longueur et la largeur ont pour somme 20. Si $x$ est l’une d’elles, l’autre vaut $20 - x$, et $x(20 - x) = 96$, soit $x^2 - 20x + 96 = 0$. C’est une équation du second degré."
+    },
+    {
+     "t": "titre",
+     "texte": "Résoudre par la forme canonique"
+    },
+    {
+     "t": "definition",
+     "texte": "Une équation du second degré s’écrit $ax^2 + bx + c = 0$ avec $a \\ne 0$. Son discriminant est $\\Delta = b^2 - 4ac$."
+    },
+    {
+     "t": "p",
+     "texte": "On met $a$ en facteur, puis on reconnaît le début d’un carré. On obtient la forme canonique :"
+    },
+    {
+     "t": "formule",
+     "texte": "a\\left[\\left(x + \\dfrac{b}{2a}\\right)^2 - \\dfrac{\\Delta}{4a^2}\\right]"
+    },
+    {
+     "t": "p",
+     "texte": "Comme $a \\ne 0$, l’équation revient à $\\left(x + \\dfrac{b}{2a}\\right)^2 = \\dfrac{\\Delta}{4a^2}$. Un carré n’est jamais négatif : si $\\Delta < 0$, il n’y a pas de solution. Sinon, on prend les deux racines carrées."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Signe de $\\Delta$",
+      "Solutions réelles"
+     ],
+     "lignes": [
+      [
+       "$\\Delta > 0$",
+       "$\\dfrac{-b \\pm \\sqrt{\\Delta}}{2a}$"
+      ],
+      [
+       "$\\Delta = 0$",
+       "une seule : $\\dfrac{-b}{2a}$"
+      ],
+      [
+       "$\\Delta < 0$",
+       "aucune"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous l’équation du jardin : $x^2 - 20x + 96 = 0$.",
+     "corrige": [
+      "$\\Delta = 400 - 384 = 16$ et $\\sqrt{\\Delta} = 4$.",
+      "$x_1 = \\dfrac{20 - 4}{2} = 8$ et $x_2 = \\dfrac{20 + 4}{2} = 12$.",
+      "Le jardin mesure 12 m sur 8 m. Contrôle : $12 \\times 8 = 96$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Quand $b$ est négatif, $-b$ est positif. Et $b^2$ est toujours positif : écris $(-20)^2 = 400$ avec des parenthèses."
+    },
+    {
+     "t": "titre",
+     "texte": "Pourquoi ces formules : un exemple pas à pas"
+    },
+    {
+     "t": "p",
+     "texte": "Voyons la forme canonique sur des nombres, pour comprendre d’où vient la formule. Prenons $x^2 + 6x - 7 = 0$. Les deux premiers termes sont le début du carré $(x+3)^2 = x^2 + 6x + 9$. On écrit donc $x^2 + 6x - 7 = (x+3)^2 - 16$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Termine la résolution de $(x+3)^2 - 16 = 0$.",
+     "corrige": [
+      "$(x+3)^2 = 16$, donc $x + 3 = 4$ ou $x + 3 = -4$.",
+      "On obtient $x = 1$ ou $x = -7$.",
+      "Avec le discriminant : $\\Delta = 36 + 28 = 64$, et l’on retrouve les mêmes solutions."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $b = 2b'$, on peut calculer le discriminant réduit $\\Delta' = b'^2 - ac$. Les solutions sont alors $\\dfrac{-b' \\pm \\sqrt{\\Delta'}}{a}$. Les nombres sont plus petits."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^2 - 14x + 45 = 0$ avec le discriminant réduit.",
+     "corrige": [
+      "$b' = -7$ et $\\Delta' = 49 - 45 = 4$.",
+      "Les solutions sont $7 - 2 = 5$ et $7 + 2 = 9$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Somme et produit des racines"
+    },
+    {
+     "t": "p",
+     "texte": "Si $\\Delta \\ge 0$, on a $ax^2 + bx + c = a(x - x_1)(x - x_2)$. En développant et en identifiant les coefficients, on trouve :"
+    },
+    {
+     "t": "formule",
+     "texte": "x_1 + x_2 = -\\dfrac{b}{a} \\qquad x_1 x_2 = \\dfrac{c}{a}"
+    },
+    {
+     "t": "retenir",
+     "texte": "Deux nombres de somme $S$ et de produit $P$ sont les solutions de $X^2 - SX + P = 0$. Ils existent si $S^2 - 4P \\ge 0$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Une racine de $3x^2 - 8x + 5 = 0$ est évidente. Trouve l’autre.",
+     "corrige": [
+      "$3 - 8 + 5 = 0$ : 1 est racine.",
+      "Le produit des racines vaut $\\dfrac{5}{3}$. L’autre racine est donc $\\dfrac{5}{3}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Signe du trinôme et inéquations"
+    },
+    {
+     "t": "p",
+     "texte": "Pour $\\Delta > 0$, le produit $(x - x_1)(x - x_2)$ est négatif entre les racines et positif à l’extérieur. Pour $\\Delta < 0$, la forme canonique montre que le crochet est toujours positif."
+    },
+    {
+     "t": "retenir",
+     "texte": "Un trinôme a le signe de $a$, sauf entre ses racines quand il en a deux distinctes."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une inéquation du second degré",
+     "etapes": [
+      "Ramène tout dans un seul membre pour comparer à 0.",
+      "Calcule $\\Delta$ et les racines éventuelles.",
+      "Applique la règle du signe, puis écris l’ensemble des solutions en intervalles."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $2x^2 + x \\ge 6$.",
+     "corrige": [
+      "On écrit $2x^2 + x - 6 \\ge 0$. $\\Delta = 1 + 48 = 49$.",
+      "Les racines sont $-2$ et $\\dfrac{3}{2}$. Ici $a = 2 > 0$.",
+      "$S = \\left]-\\infty ; -2\\right] \\cup \\left[\\dfrac{3}{2} ; +\\infty\\right[$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne divise pas par $x$ pour simplifier. De $x^2 = 5x$, on passe à $x(x - 5) = 0$, qui donne 0 et 5. En divisant, tu perds la solution 0."
+    },
+    {
+     "t": "titre",
+     "texte": "Factoriser et simplifier un quotient"
+    },
+    {
+     "t": "p",
+     "texte": "Les racines servent à factoriser, et la factorisation sert à simplifier. Si le numérateur et le dénominateur ont un facteur commun, on le simplifie, mais seulement là où il n’est pas nul."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Simplifie $f(x) = \\dfrac{x^2 - 3x + 2}{x^2 - 1}$.",
+     "corrige": [
+      "Le dénominateur s’annule en $-1$ et 1 : ces valeurs sont interdites.",
+      "$x^2 - 3x + 2 = (x-1)(x-2)$ et $x^2 - 1 = (x-1)(x+1)$.",
+      "Pour $x$ différent de $-1$ et 1, $f(x) = \\dfrac{x-2}{x+1}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équations avec un paramètre"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Pour quelles valeurs de $m$ l’équation $x^2 - 2x + m = 0$ a-t-elle deux solutions distinctes ?",
+     "corrige": [
+      "$\\Delta = 4 - 4m$.",
+      "Il faut $\\Delta > 0$, donc $m < 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $x^2 - 6x + 9 = 0$ et $x^2 + 2x + 5 = 0$.",
+     "corrige": [
+      "Première : $(x-3)^2 = 0$, donc $S = \\{3\\}$.",
+      "Deuxième : $\\Delta = 4 - 20 = -16 < 0$, donc $S = \\varnothing$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve deux nombres de somme 3 et de produit $-28$.",
+     "corrige": [
+      "Ils sont solutions de $X^2 - 3X - 28 = 0$.",
+      "$\\Delta = 9 + 112 = 121$. Les nombres sont $\\dfrac{3 - 11}{2} = -4$ et $\\dfrac{3 + 11}{2} = 7$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-equations-2",
+   "chapitre": "11E-S-mathematiques-m1-equations-inequations",
+   "titre": "Leçon 2 : bicarrées et degrés supérieurs",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un rectangle a une aire de 12 cm² et une diagonale de 5 cm. Si $x$ est un côté, l’autre vaut $\\dfrac{12}{x}$, et Pythagore donne $x^2 + \\dfrac{144}{x^2} = 25$, soit $x^4 - 25x^2 + 144 = 0$. On n’y voit que $x^4$ et $x^2$. Un changement d’inconnue la ramène au second degré : on trouve $x^2 = 9$ ou $x^2 = 16$, donc des côtés de 3 cm et 4 cm."
+    },
+    {
+     "t": "titre",
+     "texte": "Équations bicarrées"
+    },
+    {
+     "t": "definition",
+     "texte": "Une équation bicarrée s’écrit $ax^4 + bx^2 + c = 0$ avec $a \\ne 0$."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une équation bicarrée",
+     "etapes": [
+      "Pose $X = x^2$, avec la condition $X \\ge 0$.",
+      "Résous $aX^2 + bX + c = 0$.",
+      "Garde les solutions $X$ positives ou nulles.",
+      "Reviens à $x$ : si $X > 0$, $x = \\sqrt{X}$ ou $x = -\\sqrt{X}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^4 - 13x^2 + 36 = 0$.",
+     "corrige": [
+      "Avec $X = x^2$ : $X^2 - 13X + 36 = 0$.",
+      "$\\Delta = 169 - 144 = 25$, donc $X = 4$ ou $X = 9$.",
+      "$x^2 = 4$ donne $\\pm 2$ et $x^2 = 9$ donne $\\pm 3$.",
+      "$S = \\{-3 ; -2 ; 2 ; 3\\}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^4 - x^2 - 12 = 0$.",
+     "corrige": [
+      "$X^2 - X - 12 = 0$ donne $X = 4$ ou $X = -3$.",
+      "$X = -3$ est impossible. Il reste $x^2 = 4$ : $S = \\{-2 ; 2\\}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne t’arrête pas aux valeurs de $X$. L’inconnue demandée est $x$. Et une équation bicarrée peut avoir 0, 1, 2, 3 ou 4 solutions."
+    },
+    {
+     "t": "titre",
+     "texte": "Inéquations bicarrées"
+    },
+    {
+     "t": "p",
+     "texte": "On factorise le trinôme en $X$, puis on remplace $X$ par $x^2$. On étudie alors le signe de chaque facteur."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^4 - 13x^2 + 36 \\le 0$.",
+     "corrige": [
+      "On a $(x^2 - 4)(x^2 - 9) \\le 0$.",
+      "Le produit en $X$ est négatif ou nul pour $4 \\le X \\le 9$, donc $4 \\le x^2 \\le 9$.",
+      "Cela donne $2 \\le |x| \\le 3$ : $S = [-3 ; -2] \\cup [2 ; 3]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équations de degré 3 et plus"
+    },
+    {
+     "t": "p",
+     "texte": "Il n’y a pas, à ton niveau, de formule générale. On cherche une racine évidente $a$, on factorise par $x - a$, puis on recommence. On utilise la règle : un produit est nul si et seulement si l’un de ses facteurs est nul."
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre P(x) = 0",
+     "etapes": [
+      "Essaie 1, $-1$, 2, $-2$, puis les autres diviseurs du terme constant.",
+      "Divise $P(x)$ par $x - a$ avec le schéma de Horner.",
+      "Résous l’équation du degré inférieur obtenue.",
+      "Rassemble toutes les solutions."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^3 - 2x^2 - 5x + 6 = 0$.",
+     "corrige": [
+      "La somme des coefficients est nulle : 1 est racine.",
+      "Horner avec 1 donne 1, $-1$, $-6$, reste 0.",
+      "$x^2 - x - 6 = 0$ a pour solutions $-2$ et 3.",
+      "$S = \\{-2 ; 1 ; 3\\}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x^3 - 2x^2 - 5x + 6 > 0$.",
+     "corrige": [
+      "La factorisation est $(x-1)(x+2)(x-3)$.",
+      "Les racines rangées sont $-2$, 1, 3.",
+      "Le tableau de signes donne $S = ]-2 ; 1[ \\cup ]3 ; +\\infty[$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Équations avec quotient et avec racine"
+    },
+    {
+     "t": "p",
+     "texte": "Deux autres formes reviennent souvent. Dans les deux cas, il faut écrire les conditions avant de calculer."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\dfrac{2}{x-1} = x$.",
+     "corrige": [
+      "Il faut $x \\ne 1$. Alors $2 = x(x-1)$, soit $x^2 - x - 2 = 0$.",
+      "Les solutions sont $-1$ et 2, toutes deux permises."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour $\\sqrt{A} = B$, il faut $B \\ge 0$. Alors l’équation équivaut à $A = B^2$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\sqrt{x + 6} = x$.",
+     "corrige": [
+      "Il faut $x \\ge 0$. On élève au carré : $x + 6 = x^2$.",
+      "$x^2 - x - 6 = 0$ donne $-2$ ou 3.",
+      "Seule la solution 3 vérifie $x \\ge 0$ : $S = \\{3\\}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Changer d’inconnue dans d’autres cas"
+    },
+    {
+     "t": "p",
+     "texte": "L’idée de l’équation bicarrée sert dès qu’une même expression apparaît deux fois, une fois au carré et une fois seule. Cette expression devient la nouvelle inconnue $X$. N’oublie pas la condition que doit vérifier $X$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Expression répétée",
+      "Condition sur $X$"
+     ],
+     "lignes": [
+      [
+       "$X = x^2$",
+       "$X \\ge 0$"
+      ],
+      [
+       "$X = \\sqrt{x}$",
+       "$X \\ge 0$"
+      ],
+      [
+       "$X = |x|$",
+       "$X \\ge 0$"
+      ],
+      [
+       "$X = x^2 + x$",
+       "$X \\ge -\\dfrac{1}{4}$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $x - 5\\sqrt{x} + 6 = 0$.",
+     "corrige": [
+      "On a $x \\ge 0$. On pose $X = \\sqrt{x}$, donc $x = X^2$.",
+      "$X^2 - 5X + 6 = 0$ donne $X = 2$ ou $X = 3$.",
+      "On revient à $x = X^2$ : $S = \\{4 ; 9\\}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $(x^2 + x)^2 - 8(x^2 + x) + 12 = 0$.",
+     "corrige": [
+      "Avec $X = x^2 + x$ : $X^2 - 8X + 12 = 0$, donc $X = 2$ ou $X = 6$.",
+      "$x^2 + x - 2 = 0$ donne $-2$ et 1.",
+      "$x^2 + x - 6 = 0$ donne $-3$ et 2.",
+      "$S = \\{-3 ; -2 ; 1 ; 2\\}$. Ne développe pas au départ : tu obtiendrais un degré 4 difficile."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $x^4 - 5x^2 + 4 = 0$.",
+     "corrige": [
+      "$X^2 - 5X + 4 = 0$ donne $X = 1$ ou $X = 4$.",
+      "$S = \\{-2 ; -1 ; 1 ; 2\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $2x^3 + x^2 - 5x + 2 = 0$.",
+     "corrige": [
+      "$2 + 1 - 5 + 2 = 0$ : 1 est racine.",
+      "Horner donne $(x-1)(2x^2 + 3x - 2) = 0$.",
+      "$2x^2 + 3x - 2$ a pour racines $-2$ et $\\dfrac{1}{2}$. Donc $S = \\left\\{-2 ; \\dfrac{1}{2} ; 1\\right\\}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-equations-3",
+   "chapitre": "11E-S-mathematiques-m1-equations-inequations",
+   "titre": "Leçon 3 : équations et inéquations trigonométriques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Sur une grande roue, un siège repasse à la même hauteur à chaque tour, et même deux fois par tour. Une équation trigonométrique a ce comportement : quand elle a des solutions, elle en a une infinité."
+    },
+    {
+     "t": "titre",
+     "texte": "Les trois équations de base"
+    },
+    {
+     "t": "p",
+     "texte": "On travaille en radians : $\\pi$ radians valent 180 degrés. La lettre $k$ désigne un entier relatif quelconque."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Équation",
+      "Solutions"
+     ],
+     "lignes": [
+      [
+       "$\\cos x = \\cos a$",
+       "$x = a + 2k\\pi$ ou $x = -a + 2k\\pi$"
+      ],
+      [
+       "$\\sin x = \\sin a$",
+       "$x = a + 2k\\pi$ ou $x = \\pi - a + 2k\\pi$"
+      ],
+      [
+       "$\\tan x = \\tan a$, si $\\tan a$ existe",
+       "$x = a + k\\pi$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La raison se lit sur le cercle trigonométrique. Deux angles ont le même cosinus quand leurs points ont la même abscisse : ils sont égaux ou opposés, à des tours près. Ils ont le même sinus quand leurs points ont la même ordonnée : ils sont égaux ou supplémentaires."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Angle",
+      "Cosinus et sinus"
+     ],
+     "lignes": [
+      [
+       "$0$",
+       "$1$ et $0$"
+      ],
+      [
+       "$\\dfrac{\\pi}{6}$",
+       "$\\dfrac{\\sqrt{3}}{2}$ et $\\dfrac{1}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{4}$",
+       "$\\dfrac{\\sqrt{2}}{2}$ et $\\dfrac{\\sqrt{2}}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{3}$",
+       "$\\dfrac{1}{2}$ et $\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{2}$",
+       "$0$ et $1$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos x = \\dfrac{1}{2}$, puis donne les solutions dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "$\\dfrac{1}{2} = \\cos\\dfrac{\\pi}{3}$.",
+      "$x = \\dfrac{\\pi}{3} + 2k\\pi$ ou $x = -\\dfrac{\\pi}{3} + 2k\\pi$.",
+      "Dans $[0 ; 2\\pi[$ : $\\dfrac{\\pi}{3}$ et $\\dfrac{5\\pi}{3}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\sin 2x = \\dfrac{\\sqrt{2}}{2}$.",
+     "corrige": [
+      "$2x = \\dfrac{\\pi}{4} + 2k\\pi$ ou $2x = \\dfrac{3\\pi}{4} + 2k\\pi$.",
+      "On divise tout par 2 : $x = \\dfrac{\\pi}{8} + k\\pi$ ou $x = \\dfrac{3\\pi}{8} + k\\pi$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Quand tu divises par 2, divise aussi $2k\\pi$. Sinon tu perds la moitié des solutions."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $|m| > 1$, les équations $\\cos x = m$ et $\\sin x = m$ n’ont aucune solution."
+    },
+    {
+     "t": "titre",
+     "texte": "Équations qui se ramènent au second degré"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $2\\cos^2 x - 3\\cos x + 1 = 0$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On pose $X = \\cos x$, avec $-1 \\le X \\le 1$.",
+      "$2X^2 - 3X + 1 = 0$ donne $X = 1$ ou $X = \\dfrac{1}{2}$.",
+      "$\\cos x = 1$ donne 0. $\\cos x = \\dfrac{1}{2}$ donne $\\dfrac{\\pi}{3}$ et $\\dfrac{5\\pi}{3}$.",
+      "$S = \\left\\{0 ; \\dfrac{\\pi}{3} ; \\dfrac{5\\pi}{3}\\right\\}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Inéquations trigonométriques"
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre sur un tour",
+     "etapes": [
+      "Résous d’abord l’équation correspondante.",
+      "Place les solutions sur le cercle trigonométrique.",
+      "Repère l’arc qui convient : à droite pour les grands cosinus, en haut pour les grands sinus.",
+      "Lis l’arc dans le sens direct et écris les intervalles dans l’ensemble demandé."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\sin x \\ge \\dfrac{1}{2}$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "$\\sin x = \\dfrac{1}{2}$ pour $\\dfrac{\\pi}{6}$ et $\\dfrac{5\\pi}{6}$.",
+      "Les points d’ordonnée au moins $\\dfrac{1}{2}$ forment l’arc du haut entre ces deux angles.",
+      "$S = \\left[\\dfrac{\\pi}{6} ; \\dfrac{5\\pi}{6}\\right]$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos x < \\dfrac{\\sqrt{2}}{2}$ dans $]-\\pi ; \\pi]$.",
+     "corrige": [
+      "L’égalité a lieu pour $-\\dfrac{\\pi}{4}$ et $\\dfrac{\\pi}{4}$.",
+      "Le cosinus est plus petit à gauche de ces deux points.",
+      "$S = \\left]-\\pi ; -\\dfrac{\\pi}{4}\\right[ \\cup \\left]\\dfrac{\\pi}{4} ; \\pi\\right]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Égalité de deux expressions en x"
+    },
+    {
+     "t": "p",
+     "texte": "Les règles restent valables quand les deux membres contiennent $x$. On écrit les deux familles, puis on résout chacune comme une équation ordinaire."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos 3x = \\cos x$.",
+     "corrige": [
+      "Première famille : $3x = x + 2k\\pi$, donc $x = k\\pi$.",
+      "Deuxième famille : $3x = -x + 2k\\pi$, donc $x = \\dfrac{k\\pi}{2}$.",
+      "La première famille est contenue dans la seconde. Les solutions sont $x = \\dfrac{k\\pi}{2}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour une équation qui mélange sinus et cosinus, transforme l’un en l’autre avec $\\sin x = \\cos\\left(\\dfrac{\\pi}{2} - x\\right)$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos x = \\sin x$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On écrit $\\cos x = \\cos\\left(\\dfrac{\\pi}{2} - x\\right)$.",
+      "$x = \\dfrac{\\pi}{2} - x + 2k\\pi$ donne $x = \\dfrac{\\pi}{4} + k\\pi$.",
+      "$x = x - \\dfrac{\\pi}{2} + 2k\\pi$ est impossible.",
+      "$S = \\left\\{\\dfrac{\\pi}{4} ; \\dfrac{5\\pi}{4}\\right\\}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Ne simplifie jamais par $\\sin x$ ou $\\cos x$ sans étudier le cas où il est nul. De $\\sin x \\cos x = \\sin x$, on passe à $\\sin x(\\cos x - 1) = 0$."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $\\tan x = \\sqrt{3}$.",
+     "corrige": [
+      "$\\sqrt{3} = \\tan\\dfrac{\\pi}{3}$.",
+      "$x = \\dfrac{\\pi}{3} + k\\pi$, avec $k$ entier relatif."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $2\\sin x + \\sqrt{3} = 0$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "$\\sin x = -\\dfrac{\\sqrt{3}}{2} = \\sin\\left(-\\dfrac{\\pi}{3}\\right)$.",
+      "Dans $[0 ; 2\\pi[$, on obtient $x = \\dfrac{4\\pi}{3}$ et $x = \\dfrac{5\\pi}{3}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-equations-4",
+   "chapitre": "11E-S-mathematiques-m1-equations-inequations",
+   "titre": "Exercices corrigés : équations et inéquations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici douze exercices. Avant chaque résolution, pose-toi trois questions : quelles valeurs sont permises, quel est le type de l’équation, et quelle méthode lui correspond."
+    },
+    {
+     "t": "titre",
+     "texte": "Choisir la bonne méthode"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Ce que tu vois",
+      "Ce que tu fais"
+     ],
+     "lignes": [
+      [
+       "Degré 2",
+       "Racine évidente ou $\\Delta$"
+      ],
+      [
+       "Seulement $x^4$ et $x^2$",
+       "Poser $X = x^2$"
+      ],
+      [
+       "Degré 3",
+       "Racine évidente puis division"
+      ],
+      [
+       "Quotient",
+       "Valeurs interdites d’abord"
+      ],
+      [
+       "Cosinus ou sinus au carré",
+       "Poser $X$ entre $-1$ et 1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "À la fin, remplace toujours une solution dans l’équation de départ. Pour une inéquation, teste une valeur prise dans l’ensemble trouvé et une valeur prise en dehors. Ce contrôle prend une minute et repère la plupart des erreurs de signe."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $3x^2 - 2x - 1 = 0$ puis $3x^2 - 2x - 1 < 0$.",
+     "corrige": [
+      "La somme des coefficients est nulle : 1 est racine. Le produit vaut $-\\dfrac{1}{3}$ : l’autre est $-\\dfrac{1}{3}$.",
+      "Le trinôme est négatif entre les racines : $S = \\left]-\\dfrac{1}{3} ; 1\\right[$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $x^4 + 3x^2 - 4 = 0$.",
+     "corrige": [
+      "$X^2 + 3X - 4 = 0$ donne $X = 1$ ou $X = -4$.",
+      "Seul $X = 1$ convient : $S = \\{-1 ; 1\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $2\\cos x - \\sqrt{3} = 0$ dans $]-\\pi ; \\pi]$.",
+     "corrige": [
+      "$\\cos x = \\dfrac{\\sqrt{3}}{2} = \\cos\\dfrac{\\pi}{6}$.",
+      "$S = \\left\\{-\\dfrac{\\pi}{6} ; \\dfrac{\\pi}{6}\\right\\}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\dfrac{x^2 - 4}{x - 3} \\le 0$.",
+     "corrige": [
+      "La valeur 3 est interdite. Les racines du numérateur sont $-2$ et 2.",
+      "On étudie le signe sur les quatre intervalles découpés par $-2$, 2 et 3.",
+      "Les signes sont, dans l’ordre : moins, plus, moins, plus.",
+      "$S = ]-\\infty ; -2] \\cup [2 ; 3[$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\sqrt{2x + 3} = x$.",
+     "corrige": [
+      "Il faut $x \\ge 0$. Alors $2x + 3 = x^2$, soit $x^2 - 2x - 3 = 0$.",
+      "Les racines sont $-1$ et 3. Seule 3 est positive : $S = \\{3\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $2\\sin^2 x + \\sin x - 1 = 0$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On pose $X = \\sin x$ : $2X^2 + X - 1 = 0$ donne $X = -1$ ou $X = \\dfrac{1}{2}$.",
+      "$\\sin x = -1$ donne $\\dfrac{3\\pi}{2}$. $\\sin x = \\dfrac{1}{2}$ donne $\\dfrac{\\pi}{6}$ et $\\dfrac{5\\pi}{6}$.",
+      "$S = \\left\\{\\dfrac{\\pi}{6} ; \\dfrac{5\\pi}{6} ; \\dfrac{3\\pi}{2}\\right\\}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un terrain rectangulaire mesure 30 m sur 20 m. On veut l’entourer, à l’intérieur, d’une allée de largeur constante $x$, de sorte qu’il reste 375 m² à cultiver. Quelle est la largeur de l’allée ?",
+     "corrige": [
+      "La partie cultivée mesure $30 - 2x$ sur $20 - 2x$, avec $0 < x < 10$.",
+      "$(30 - 2x)(20 - 2x) = 375$ donne $4x^2 - 100x + 225 = 0$.",
+      "$\\Delta = 10\\,000 - 3\\,600 = 6\\,400$ et $\\sqrt{\\Delta} = 80$.",
+      "Les solutions sont $2{,}5$ et $22{,}5$. Seule $2{,}5$ est entre 0 et 10.",
+      "L’allée a 2,5 m de large. Contrôle : $25 \\times 15 = 375$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On pose $P(x) = x^4 - 2x^3 - 7x^2 + 8x + 12$. 1. Vérifie que $-1$ et 2 sont racines. 2. Résous $P(x) = 0$. 3. Résous $P(x) \\le 0$.",
+     "corrige": [
+      "1. $P(-1) = 1 + 2 - 7 - 8 + 12 = 0$ et $P(2) = 16 - 16 - 28 + 16 + 12 = 0$.",
+      "2. $(x+1)(x-2) = x^2 - x - 2$. La division donne $P(x) = (x^2 - x - 2)(x^2 - x - 6)$.",
+      "Le second facteur a pour racines $-2$ et 3. Donc $S = \\{-2 ; -1 ; 2 ; 3\\}$.",
+      "3. Les signes alternent et $P$ est positif à l’extrême droite.",
+      "$P(x) \\le 0$ pour $x$ dans $[-2 ; -1] \\cup [2 ; 3]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Résous dans $[0 ; 2\\pi[$ l’inéquation $2\\cos^2 x - \\cos x - 1 > 0$.",
+     "corrige": [
+      "On pose $X = \\cos x$. Les racines de $2X^2 - X - 1$ sont $-\\dfrac{1}{2}$ et 1.",
+      "L’inéquation demande $X < -\\dfrac{1}{2}$ ou $X > 1$. Le second cas est impossible.",
+      "$\\cos x < -\\dfrac{1}{2}$ sur l’arc de gauche, entre $\\dfrac{2\\pi}{3}$ et $\\dfrac{4\\pi}{3}$.",
+      "$S = \\left]\\dfrac{2\\pi}{3} ; \\dfrac{4\\pi}{3}\\right[$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\sin x \\cos x = \\sin x$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On écrit $\\sin x(\\cos x - 1) = 0$.",
+      "$\\sin x = 0$ donne 0 et $\\pi$. $\\cos x = 1$ donne 0.",
+      "$S = \\{0 ; \\pi\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $(E) : x^2 - (m+1)x + m = 0$, où $m$ est un réel. 1. Montre que 1 est toujours solution. 2. Donne l’autre solution. 3. Pour quelles valeurs de $m$ les deux solutions sont-elles confondues ? 4. Résous l’inéquation $x^2 - 4x + 3 \\le 0$.",
+     "corrige": [
+      "1. $1 - (m+1) + m = 0$ pour tout $m$.",
+      "2. Le produit des racines vaut $m$. L’autre solution est donc $m$.",
+      "3. Les solutions sont confondues quand $m = 1$. Contrôle : $\\Delta = (m+1)^2 - 4m = (m-1)^2$.",
+      "4. C’est le cas $m = 3$ : les racines sont 1 et 3, donc $S = [1 ; 3]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les erreurs à éviter"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Erreur",
+      "Correction"
+     ],
+     "lignes": [
+      [
+       "Diviser par $x$",
+       "Mettre en facteur"
+      ],
+      [
+       "Élever au carré sans condition",
+       "Exiger $B \\ge 0$"
+      ],
+      [
+       "Oublier $X \\ge 0$",
+       "Rejeter les valeurs négatives"
+      ],
+      [
+       "Multiplier par $x - 3$ dans une inéquation",
+       "Tableau de signes"
+      ],
+      [
+       "Écrire une seule famille pour $\\cos x = m$",
+       "Écrire les deux familles"
+      ]
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Résous l’inéquation $\\dfrac{x+1}{x-1} \\ge \\dfrac{x}{x+2}$.",
+     "corrige": [
+      "Les valeurs interdites sont 1 et $-2$.",
+      "On met tout à gauche. Le numérateur vaut $(x+1)(x+2) - x(x-1) = 4x + 2$.",
+      "L’inéquation devient $\\dfrac{4x+2}{(x-1)(x+2)} \\ge 0$.",
+      "Les valeurs à ranger sont $-2$, $-\\dfrac{1}{2}$ et 1.",
+      "Les signes du quotient sont, dans l’ordre : moins, plus, moins, plus.",
+      "$S = \\left]-2 ; -\\dfrac{1}{2}\\right] \\cup \\,]1 ; +\\infty[$. Contrôle en $x = 0$ : $-1 \\ge 0$ est faux, et 0 n’est pas dans $S$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais résoudre une équation et une inéquation du second degré.",
+      "Je sais utiliser la somme et le produit des racines.",
+      "Je sais résoudre une équation bicarrée en contrôlant le signe de l’inconnue auxiliaire.",
+      "Je sais résoudre une équation de degré 3 ou 4 en factorisant.",
+      "Je sais écrire toutes les solutions d’une équation trigonométrique et résoudre une inéquation sur un tour."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-trigonometrie-1",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Leçon 1 : angles orientés",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "La grande aiguille d’une montre tourne toujours dans le même sens. Après un quart d’heure, elle a fait un quart de tour. Après une heure et quart, elle est au même endroit, mais elle a fait un tour de plus. Pour décrire une rotation, il faut donc dire de combien on tourne et dans quel sens. C’est le rôle des angles orientés."
+    },
+    {
+     "t": "titre",
+     "texte": "Le radian"
+    },
+    {
+     "t": "definition",
+     "texte": "Sur un cercle de rayon $R$, un angle au centre mesure 1 radian s’il intercepte un arc de longueur $R$."
+    },
+    {
+     "t": "p",
+     "texte": "Un tour complet intercepte un arc de longueur $2\\pi R$ : il mesure donc $2\\pi$ radians, soit 360 degrés. La conversion est proportionnelle :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\pi \\text{ rad} = 180^\\circ"
+    },
+    {
+     "t": "p",
+     "texte": "Pour passer des degrés aux radians, multiplie par $\\dfrac{\\pi}{180}$. Pour le sens inverse, multiplie par $\\dfrac{180}{\\pi}$. Un radian vaut environ 57,3 degrés."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Convertis $135^\\circ$ en radians et $\\dfrac{5\\pi}{6}$ en degrés.",
+     "corrige": [
+      "$135 \\times \\dfrac{\\pi}{180} = \\dfrac{3\\pi}{4}$.",
+      "$\\dfrac{5\\pi}{6} \\times \\dfrac{180}{\\pi} = 150$ degrés."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Sur un cercle de rayon $R$, un angle de $\\alpha$ radians intercepte un arc de longueur $L = R\\alpha$."
+    },
+    {
+     "t": "titre",
+     "texte": "Cercle trigonométrique et angle orienté"
+    },
+    {
+     "t": "definition",
+     "texte": "Le cercle trigonométrique a pour centre $O$, pour rayon 1, et on le parcourt dans le sens direct, c’est-à-dire le sens contraire des aiguilles d’une montre."
+    },
+    {
+     "t": "p",
+     "texte": "L’angle orienté $(\\vec{u}, \\vec{v})$ indique la rotation qui amène la direction de $\\vec{u}$ sur celle de $\\vec{v}$. Il a une infinité de mesures : si $\\alpha$ en est une, les autres sont $\\alpha + 2k\\pi$, avec $k$ entier relatif."
+    },
+    {
+     "t": "definition",
+     "texte": "La mesure principale d’un angle orienté est la seule de ses mesures qui appartient à $]-\\pi ; \\pi]$."
+    },
+    {
+     "t": "methode",
+     "titre": "Trouver la mesure principale",
+     "etapes": [
+      "Cherche un multiple de $2\\pi$ proche de l’angle donné.",
+      "Retranche-le.",
+      "Vérifie que le résultat est dans $]-\\pi ; \\pi]$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne la mesure principale de $\\dfrac{17\\pi}{3}$ et de $-\\dfrac{19\\pi}{4}$.",
+     "corrige": [
+      "$\\dfrac{17\\pi}{3} - 6\\pi = -\\dfrac{\\pi}{3}$, qui est dans l’intervalle.",
+      "$-\\dfrac{19\\pi}{4} + 4\\pi = -\\dfrac{3\\pi}{4}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Propriétés des angles orientés"
+    },
+    {
+     "t": "formule",
+     "texte": "(\\vec{u}, \\vec{v}) + (\\vec{v}, \\vec{w}) = (\\vec{u}, \\vec{w})"
+    },
+    {
+     "t": "p",
+     "texte": "C’est la relation de Chasles : tourner de $\\vec{u}$ à $\\vec{v}$, puis de $\\vec{v}$ à $\\vec{w}$, revient à tourner de $\\vec{u}$ à $\\vec{w}$. L’égalité est vraie à $2k\\pi$ près. On en déduit $(\\vec{v}, \\vec{u}) = -(\\vec{u}, \\vec{v})$ et $(\\vec{u}, -\\vec{v}) = (\\vec{u}, \\vec{v}) + \\pi$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On sait que $(\\vec{u}, \\vec{v}) = \\dfrac{\\pi}{3}$ et $(\\vec{v}, \\vec{w}) = \\dfrac{3\\pi}{4}$. Calcule la mesure principale de $(\\vec{u}, \\vec{w})$.",
+     "corrige": [
+      "Par Chasles : $\\dfrac{\\pi}{3} + \\dfrac{3\\pi}{4} = \\dfrac{13\\pi}{12}$.",
+      "C’est plus grand que $\\pi$. On retranche $2\\pi$ : $-\\dfrac{11\\pi}{12}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Lire un angle dans une figure"
+    },
+    {
+     "t": "p",
+     "texte": "Dans un triangle équilatéral $ABC$ parcouru dans le sens direct, chaque angle géométrique mesure $\\dfrac{\\pi}{3}$. L’angle orienté $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut donc $\\dfrac{\\pi}{3}$ et $(\\overrightarrow{AC}, \\overrightarrow{AB})$ vaut $-\\dfrac{\\pi}{3}$. Attention à l’origine des vecteurs."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dans ce triangle, calcule la mesure principale de $(\\overrightarrow{AB}, \\overrightarrow{BC})$.",
+     "corrige": [
+      "On écrit $\\overrightarrow{BC} = -\\overrightarrow{CB}$ et l’on se ramène au sommet $B$.",
+      "$(\\overrightarrow{AB}, \\overrightarrow{BC}) = (\\overrightarrow{BA}, \\overrightarrow{CB})$, car on a changé les deux vecteurs en leurs opposés.",
+      "$(\\overrightarrow{BA}, \\overrightarrow{CB}) = (\\overrightarrow{BA}, \\overrightarrow{BC}) + \\pi$.",
+      "Dans le sens direct, $(\\overrightarrow{BC}, \\overrightarrow{BA}) = \\dfrac{\\pi}{3}$, donc $(\\overrightarrow{BA}, \\overrightarrow{BC}) = -\\dfrac{\\pi}{3}$.",
+      "Le résultat est $-\\dfrac{\\pi}{3} + \\pi = \\dfrac{2\\pi}{3}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Cosinus, sinus, tangente"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $M$ le point du cercle trigonométrique associé à l’angle $x$. Son abscisse est $\\cos x$ et son ordonnée est $\\sin x$. Si $\\cos x \\ne 0$, on pose $\\tan x = \\dfrac{\\sin x}{\\cos x}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour tout réel $x$ : $-1 \\le \\cos x \\le 1$, $-1 \\le \\sin x \\le 1$ et $\\cos^2 x + \\sin^2 x = 1$."
+    },
+    {
+     "t": "p",
+     "texte": "La dernière égalité est le théorème de Pythagore : $OM = 1$. En divisant par $\\cos^2 x$, quand il n’est pas nul, on obtient $1 + \\tan^2 x = \\dfrac{1}{\\cos^2 x}$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "$x$",
+      "$\\cos x$",
+      "$\\sin x$"
+     ],
+     "lignes": [
+      [
+       "$0$",
+       "1",
+       "0"
+      ],
+      [
+       "$\\dfrac{\\pi}{6}$",
+       "$\\dfrac{\\sqrt{3}}{2}$",
+       "$\\dfrac{1}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{4}$",
+       "$\\dfrac{\\sqrt{2}}{2}$",
+       "$\\dfrac{\\sqrt{2}}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{3}$",
+       "$\\dfrac{1}{2}$",
+       "$\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      [
+       "$\\dfrac{\\pi}{2}$",
+       "0",
+       "1"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On sait que $\\sin x = \\dfrac{3}{5}$ et que $x$ est entre $\\dfrac{\\pi}{2}$ et $\\pi$. Calcule $\\cos x$ et $\\tan x$.",
+     "corrige": [
+      "$\\cos^2 x = 1 - \\dfrac{9}{25} = \\dfrac{16}{25}$.",
+      "Dans cet intervalle, le cosinus est négatif : $\\cos x = -\\dfrac{4}{5}$.",
+      "$\\tan x = -\\dfrac{3}{4}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Placer des angles sur le cercle"
+    },
+    {
+     "t": "p",
+     "texte": "Les solutions de la forme $a + \\dfrac{2k\\pi}{n}$ donnent exactement $n$ points sur le cercle, qui forment un polygone régulier. Il suffit de prendre $k = 0$, 1, 2 et ainsi de suite jusqu’à $n - 1$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Place les points associés à $\\dfrac{\\pi}{6} + \\dfrac{2k\\pi}{3}$, avec $k$ entier.",
+     "corrige": [
+      "Avec $k = 0$ : $\\dfrac{\\pi}{6}$.",
+      "Avec $k = 1$ : $\\dfrac{\\pi}{6} + \\dfrac{2\\pi}{3} = \\dfrac{5\\pi}{6}$.",
+      "Avec $k = 2$ : $\\dfrac{3\\pi}{2}$.",
+      "Avec $k = 3$, on revient au premier point. On obtient les trois sommets d’un triangle équilatéral."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Données fictives. Une roue de 30 cm de rayon tourne de $120^\\circ$. Quelle longueur parcourt un point du bord ?",
+     "corrige": [
+      "$120^\\circ = \\dfrac{2\\pi}{3}$ rad.",
+      "$L = 30 \\times \\dfrac{2\\pi}{3} = 20\\pi$ cm, soit environ 62,8 cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule la mesure principale de $\\dfrac{100\\pi}{3}$, puis son cosinus.",
+     "corrige": [
+      "$\\dfrac{100\\pi}{3} - 34\\pi = -\\dfrac{2\\pi}{3}$, car $34\\pi = \\dfrac{102\\pi}{3}$.",
+      "$\\cos\\left(-\\dfrac{2\\pi}{3}\\right) = -\\dfrac{1}{2}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-trigonometrie-2",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Leçon 2 : formules d’addition",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Tu connais les valeurs exactes pour 30, 45 et 60 degrés. Et pour 75 degrés ? C’est la somme de 45 et de 30. Mais attention : le cosinus d’une somme n’est pas la somme des cosinus. Il faut des formules spéciales."
+    },
+    {
+     "t": "titre",
+     "texte": "Cosinus d’une différence"
+    },
+    {
+     "t": "p",
+     "texte": "Place sur le cercle les points $A$ et $B$ associés aux angles $a$ et $b$. Le produit scalaire des vecteurs $\\overrightarrow{OA}$ et $\\overrightarrow{OB}$ se calcule de deux façons. Avec les coordonnées, il vaut $\\cos a \\cos b + \\sin a \\sin b$. Avec les longueurs, qui valent 1, et l’angle entre les vecteurs, il vaut $\\cos(a - b)$."
+    },
+    {
+     "t": "formule",
+     "texte": "\\cos(a - b) = \\cos a \\cos b + \\sin a \\sin b"
+    },
+    {
+     "t": "p",
+     "texte": "En remplaçant $b$ par $-b$, puis en utilisant $\\sin x = \\cos\\left(\\dfrac{\\pi}{2} - x\\right)$, on obtient les autres formules."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Formule",
+      "Développement"
+     ],
+     "lignes": [
+      [
+       "$\\cos(a+b)$",
+       "$\\cos a \\cos b - \\sin a \\sin b$"
+      ],
+      [
+       "$\\sin(a+b)$",
+       "$\\sin a \\cos b + \\cos a \\sin b$"
+      ],
+      [
+       "$\\sin(a-b)$",
+       "$\\sin a \\cos b - \\cos a \\sin b$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $\\cos 75^\\circ$ et $\\sin 75^\\circ$.",
+     "corrige": [
+      "$\\cos 75^\\circ = \\cos 45^\\circ \\cos 30^\\circ - \\sin 45^\\circ \\sin 30^\\circ$.",
+      "Cela donne $\\dfrac{\\sqrt{6} - \\sqrt{2}}{4}$.",
+      "De même, $\\sin 75^\\circ = \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$\\cos(a+b)$ n’est pas $\\cos a + \\cos b$. Essaie avec $a = b = 0$ : on obtiendrait $1 = 2$."
+    },
+    {
+     "t": "titre",
+     "texte": "Tangente d’une somme"
+    },
+    {
+     "t": "p",
+     "texte": "On divise $\\sin(a+b)$ par $\\cos(a+b)$, puis on divise le haut et le bas par $\\cos a \\cos b$. Quand tout est défini :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\tan(a+b) = \\dfrac{\\tan a + \\tan b}{1 - \\tan a \\tan b}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "On sait que $\\tan a = 2$ et $\\tan b = 3$. Calcule $\\tan(a+b)$.",
+     "corrige": [
+      "$\\tan(a+b) = \\dfrac{2 + 3}{1 - 6}$.",
+      "On obtient $\\tan(a+b) = -1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Formules de duplication"
+    },
+    {
+     "t": "p",
+     "texte": "Il suffit de prendre $b = a$ dans les formules d’addition."
+    },
+    {
+     "t": "formule",
+     "texte": "\\sin 2a = 2\\sin a \\cos a"
+    },
+    {
+     "t": "formule",
+     "texte": "\\cos 2a = \\cos^2 a - \\sin^2 a"
+    },
+    {
+     "t": "p",
+     "texte": "Avec $\\cos^2 a + \\sin^2 a = 1$, on a aussi $\\cos 2a = 2\\cos^2 a - 1$ et $\\cos 2a = 1 - 2\\sin^2 a$. On en tire les formules qui enlèvent les carrés :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\cos^2 a = \\dfrac{1 + \\cos 2a}{2}"
+    },
+    {
+     "t": "formule",
+     "texte": "\\sin^2 a = \\dfrac{1 - \\cos 2a}{2}"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la valeur exacte de $\\cos \\dfrac{\\pi}{8}$.",
+     "corrige": [
+      "$\\cos^2 \\dfrac{\\pi}{8} = \\dfrac{1 + \\cos\\frac{\\pi}{4}}{2} = \\dfrac{2 + \\sqrt{2}}{4}$.",
+      "L’angle est dans le premier quart : le cosinus est positif.",
+      "$\\cos\\dfrac{\\pi}{8} = \\dfrac{\\sqrt{2 + \\sqrt{2}}}{2}$, soit environ 0,924."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Démontrer une égalité trigonométrique",
+     "etapes": [
+      "Pars du membre le plus compliqué.",
+      "Remplace les angles doubles ou les sommes par leurs développements.",
+      "Utilise $\\cos^2 x + \\sin^2 x = 1$, puis simplifie.",
+      "Précise les valeurs pour lesquelles l’égalité a un sens."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que $\\dfrac{\\sin 2x}{1 + \\cos 2x} = \\tan x$ quand $\\cos x \\ne 0$.",
+     "corrige": [
+      "Le numérateur vaut $2\\sin x \\cos x$.",
+      "Le dénominateur vaut $1 + 2\\cos^2 x - 1 = 2\\cos^2 x$.",
+      "Le quotient est $\\dfrac{\\sin x}{\\cos x} = \\tan x$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Du produit à la somme"
+    },
+    {
+     "t": "p",
+     "texte": "En additionnant les formules de $\\cos(a-b)$ et de $\\cos(a+b)$, les termes en sinus se détruisent. En additionnant celles de $\\sin(a+b)$ et de $\\sin(a-b)$, on obtient la seconde égalité."
+    },
+    {
+     "t": "formule",
+     "texte": "\\cos a \\cos b = \\dfrac{\\cos(a-b) + \\cos(a+b)}{2}"
+    },
+    {
+     "t": "formule",
+     "texte": "\\sin a \\cos b = \\dfrac{\\sin(a+b) + \\sin(a-b)}{2}"
+    },
+    {
+     "t": "p",
+     "texte": "Ces égalités transforment un produit en somme, ce qui est utile pour simplifier une expression."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $\\cos 75^\\circ \\times \\cos 15^\\circ$.",
+     "corrige": [
+      "La formule donne $\\dfrac{\\cos 60^\\circ + \\cos 90^\\circ}{2}$.",
+      "Le résultat est $\\dfrac{1}{4}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $\\sin 15^\\circ$.",
+     "corrige": [
+      "$15 = 45 - 30$.",
+      "$\\sin 15^\\circ = \\dfrac{\\sqrt{2}}{2} \\times \\dfrac{\\sqrt{3}}{2} - \\dfrac{\\sqrt{2}}{2} \\times \\dfrac{1}{2} = \\dfrac{\\sqrt{6} - \\sqrt{2}}{4}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On sait que $\\cos a = \\dfrac{4}{5}$ avec $a$ entre 0 et $\\dfrac{\\pi}{2}$. Calcule $\\sin 2a$ et $\\cos 2a$.",
+     "corrige": [
+      "$\\sin a = \\dfrac{3}{5}$, car le sinus est positif ici.",
+      "$\\sin 2a = 2 \\times \\dfrac{3}{5} \\times \\dfrac{4}{5} = \\dfrac{24}{25}$.",
+      "$\\cos 2a = 2 \\times \\dfrac{16}{25} - 1 = \\dfrac{7}{25}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-trigonometrie-3",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Leçon 3 : parité et périodicité",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "La hauteur d’un point fixé sur une roue de vélo qui roule à vitesse constante monte, descend, puis recommence exactement de la même façon. Un phénomène qui se répète est dit périodique. Les fonctions sinus et cosinus sont les modèles de base de ces répétitions."
+    },
+    {
+     "t": "titre",
+     "texte": "Parité"
+    },
+    {
+     "t": "definition",
+     "texte": "Une fonction $f$ est paire si son ensemble de définition est symétrique par rapport à 0 et si $f(-x) = f(x)$. Elle est impaire si $f(-x) = -f(x)$."
+    },
+    {
+     "t": "p",
+     "texte": "Les angles $x$ et $-x$ correspondent à deux points symétriques par rapport à l’axe des abscisses. Même abscisse, ordonnées opposées. Donc :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\cos(-x) = \\cos x \\qquad \\sin(-x) = -\\sin x"
+    },
+    {
+     "t": "p",
+     "texte": "Le cosinus est pair : sa courbe est symétrique par rapport à l’axe des ordonnées. Le sinus et la tangente sont impairs : leurs courbes sont symétriques par rapport à l’origine."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la parité de $f(x) = x\\sin x$ et de $g(x) = x + \\cos x$.",
+     "corrige": [
+      "$f(-x) = (-x)(-\\sin x) = f(x)$ : $f$ est paire.",
+      "$g(-x) = -x + \\cos x$. Avec $x = \\pi$ : $g(\\pi) = \\pi - 1$ et $g(-\\pi) = -\\pi - 1$.",
+      "Ce ne sont ni des valeurs égales ni des valeurs opposées : $g$ n’est ni paire ni impaire."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Périodicité"
+    },
+    {
+     "t": "definition",
+     "texte": "$f$ est périodique de période $T > 0$ si $x + T$ est dans son ensemble de définition et si $f(x + T) = f(x)$ pour tout $x$ de cet ensemble."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Période"
+     ],
+     "lignes": [
+      [
+       "$\\cos x$ et $\\sin x$",
+       "$2\\pi$"
+      ],
+      [
+       "$\\tan x$",
+       "$\\pi$"
+      ],
+      [
+       "$\\cos(ax+b)$, $\\sin(ax+b)$",
+       "$\\dfrac{2\\pi}{|a|}$"
+      ],
+      [
+       "$\\tan(ax+b)$",
+       "$\\dfrac{\\pi}{|a|}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Vérifions pour $\\cos(ax+b)$ avec $a > 0$ : $a\\left(x + \\dfrac{2\\pi}{a}\\right) + b = ax + b + 2\\pi$. Ajouter $2\\pi$ à l’angle ne change pas le cosinus."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne une période de $f(x) = \\sin 3x$ et de $g(x) = \\cos\\left(\\dfrac{x}{2} + 1\\right)$.",
+     "corrige": [
+      "Pour $f$ : $T = \\dfrac{2\\pi}{3}$.",
+      "Pour $g$ : $T = \\dfrac{2\\pi}{1/2} = 4\\pi$."
+     ]
+    },
+    {
+     "t": "methode",
+     "titre": "Réduire l’intervalle d’étude",
+     "etapes": [
+      "Cherche la période $T$ : il suffit d’étudier sur un intervalle de longueur $T$.",
+      "Cherche la parité : si $f$ est paire ou impaire, prends un intervalle centré en 0 ; sa moitié positive suffit.",
+      "Complète la courbe par symétrie, puis par translations."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Sur quel intervalle suffit-il d’étudier $h(x) = \\cos 2x$ ?",
+     "corrige": [
+      "La période est $\\pi$ : on peut prendre $\\left[-\\dfrac{\\pi}{2} ; \\dfrac{\\pi}{2}\\right]$.",
+      "$h$ est paire : il suffit d’étudier sur $\\left[0 ; \\dfrac{\\pi}{2}\\right]$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Allure des courbes de sinus et cosinus"
+    },
+    {
+     "t": "p",
+     "texte": "Sur $[0 ; \\pi]$, quand l’angle augmente, le point du cercle va de la droite vers la gauche : le cosinus décroît de 1 à $-1$. Sur $\\left[-\\dfrac{\\pi}{2} ; \\dfrac{\\pi}{2}\\right]$, le point monte : le sinus croît de $-1$ à 1."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "$x$",
+      "$\\cos x$",
+      "$\\sin x$"
+     ],
+     "lignes": [
+      [
+       "de $0$ à $\\dfrac{\\pi}{2}$",
+       "décroît",
+       "croît"
+      ],
+      [
+       "de $\\dfrac{\\pi}{2}$ à $\\pi$",
+       "décroît",
+       "décroît"
+      ],
+      [
+       "de $\\pi$ à $\\dfrac{3\\pi}{2}$",
+       "croît",
+       "décroît"
+      ],
+      [
+       "de $\\dfrac{3\\pi}{2}$ à $2\\pi$",
+       "croît",
+       "croît"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La courbe du sinus s’obtient en faisant glisser celle du cosinus de $\\dfrac{\\pi}{2}$ vers la droite, car $\\sin x = \\cos\\left(x - \\dfrac{\\pi}{2}\\right)$."
+    },
+    {
+     "t": "titre",
+     "texte": "Angles associés"
+    },
+    {
+     "t": "p",
+     "texte": "Les symétries du cercle donnent d’autres égalités. Tu peux les retrouver par un dessin ou avec les formules d’addition."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Angle",
+      "Cosinus",
+      "Sinus"
+     ],
+     "lignes": [
+      [
+       "$\\pi - x$",
+       "$-\\cos x$",
+       "$\\sin x$"
+      ],
+      [
+       "$\\pi + x$",
+       "$-\\cos x$",
+       "$-\\sin x$"
+      ],
+      [
+       "$\\dfrac{\\pi}{2} - x$",
+       "$\\sin x$",
+       "$\\cos x$"
+      ],
+      [
+       "$\\dfrac{\\pi}{2} + x$",
+       "$-\\sin x$",
+       "$\\cos x$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $\\sin\\dfrac{5\\pi}{6}$ et $\\cos\\dfrac{4\\pi}{3}$.",
+     "corrige": [
+      "$\\dfrac{5\\pi}{6} = \\pi - \\dfrac{\\pi}{6}$, donc le sinus vaut $\\dfrac{1}{2}$.",
+      "$\\dfrac{4\\pi}{3} = \\pi + \\dfrac{\\pi}{3}$, donc le cosinus vaut $-\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Simplifie $A = \\cos(\\pi - x) + \\sin\\left(\\dfrac{\\pi}{2} - x\\right) + \\sin(-x)$.",
+     "corrige": [
+      "$A = -\\cos x + \\cos x - \\sin x$.",
+      "Donc $A = -\\sin x$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre que $f(x) = \\sin 2x + \\tan x$ est impaire et périodique de période $\\pi$.",
+     "corrige": [
+      "$f$ est définie quand $\\cos x \\ne 0$, ensemble symétrique par rapport à 0.",
+      "$f(-x) = -\\sin 2x - \\tan x = -f(x)$ : impaire.",
+      "$f(x+\\pi) = \\sin(2x + 2\\pi) + \\tan(x + \\pi) = f(x)$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-trigonometrie-4",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Leçon 4 : équations et inéquations",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. La profondeur de l’eau dans un bassin varie selon $h(t) = 3 + \\sin t$. À quels instants vaut-elle 3,5 m ? Il faut résoudre $\\sin t = 0{,}5$."
+    },
+    {
+     "t": "titre",
+     "texte": "Équations de base"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Équation",
+      "Solutions, avec $k$ entier"
+     ],
+     "lignes": [
+      [
+       "$\\cos x = \\cos a$",
+       "$\\pm a + 2k\\pi$"
+      ],
+      [
+       "$\\sin x = \\sin a$",
+       "$a + 2k\\pi$ ou $\\pi - a + 2k\\pi$"
+      ],
+      [
+       "$\\tan x = \\tan a$, si $\\tan a$ existe",
+       "$a + k\\pi$"
+      ]
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\sin t = \\dfrac{1}{2}$.",
+     "corrige": [
+      "$\\dfrac{1}{2} = \\sin\\dfrac{\\pi}{6}$.",
+      "$t = \\dfrac{\\pi}{6} + 2k\\pi$ ou $t = \\dfrac{5\\pi}{6} + 2k\\pi$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = \\dfrac{\\sqrt{2}}{2}$.",
+     "corrige": [
+      "$2x - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{4} + 2k\\pi$ donne $x = \\dfrac{7\\pi}{24} + k\\pi$.",
+      "$2x - \\dfrac{\\pi}{3} = -\\dfrac{\\pi}{4} + 2k\\pi$ donne $x = \\dfrac{\\pi}{24} + k\\pi$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Solutions dans un intervalle donné"
+    },
+    {
+     "t": "p",
+     "texte": "Quand on demande les solutions dans un intervalle, écris d’abord les familles générales. Essaie ensuite plusieurs valeurs de $k$ : 0, 1, $-1$, 2. Garde seulement les valeurs qui tombent dans l’intervalle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne les solutions de $\\sin 3x = 1$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "$3x = \\dfrac{\\pi}{2} + 2k\\pi$, donc $x = \\dfrac{\\pi}{6} + \\dfrac{2k\\pi}{3}$.",
+      "Avec $k = 0$, 1 et 2 : $\\dfrac{\\pi}{6}$, $\\dfrac{5\\pi}{6}$ et $\\dfrac{3\\pi}{2}$.",
+      "Avec $k = 3$, on dépasse $2\\pi$. Avec $k = -1$, le nombre est négatif."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Transformer a cos x + b sin x"
+    },
+    {
+     "t": "p",
+     "texte": "Soient $a$ et $b$ non tous deux nuls. On pose $r = \\sqrt{a^2 + b^2}$. Les nombres $\\dfrac{a}{r}$ et $\\dfrac{b}{r}$ ont des carrés de somme 1 : il existe un angle $\\varphi$ tel que $\\cos\\varphi = \\dfrac{a}{r}$ et $\\sin\\varphi = \\dfrac{b}{r}$. Avec la formule de $\\cos(x - \\varphi)$ :"
+    },
+    {
+     "t": "formule",
+     "texte": "a\\cos x + b\\sin x = r\\cos(x - \\varphi)"
+    },
+    {
+     "t": "retenir",
+     "texte": "L’équation $a\\cos x + b\\sin x = c$ a des solutions si et seulement si $c^2 \\le a^2 + b^2$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\cos x + \\sqrt{3}\\sin x = 1$.",
+     "corrige": [
+      "$r = \\sqrt{1 + 3} = 2$. $\\cos\\varphi = \\dfrac{1}{2}$ et $\\sin\\varphi = \\dfrac{\\sqrt{3}}{2}$, donc $\\varphi = \\dfrac{\\pi}{3}$.",
+      "L’équation devient $\\cos\\left(x - \\dfrac{\\pi}{3}\\right) = \\dfrac{1}{2}$.",
+      "$x - \\dfrac{\\pi}{3} = \\pm\\dfrac{\\pi}{3} + 2k\\pi$.",
+      "$x = \\dfrac{2\\pi}{3} + 2k\\pi$ ou $x = 2k\\pi$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Inéquations"
+    },
+    {
+     "t": "methode",
+     "titre": "Résoudre une inéquation avec un angle multiple",
+     "etapes": [
+      "Pose $X$ égal à l’angle, par exemple $X = 2x$.",
+      "Détermine l’intervalle parcouru par $X$ quand $x$ parcourt l’intervalle demandé.",
+      "Résous l’inéquation en $X$ sur le cercle.",
+      "Reviens à $x$ en divisant toutes les bornes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\sin 2x > 0$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "Avec $X = 2x$, $X$ parcourt $[0 ; 4\\pi[$, soit deux tours.",
+      "$\\sin X > 0$ sur $]0 ; \\pi[$ et sur $]2\\pi ; 3\\pi[$.",
+      "$S = \\left]0 ; \\dfrac{\\pi}{2}\\right[ \\cup \\left]\\pi ; \\dfrac{3\\pi}{2}\\right[$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Résous $\\tan x \\ge 1$ dans $\\left]-\\dfrac{\\pi}{2} ; \\dfrac{\\pi}{2}\\right[$.",
+     "corrige": [
+      "La tangente est croissante sur cet intervalle et $\\tan\\dfrac{\\pi}{4} = 1$.",
+      "$S = \\left[\\dfrac{\\pi}{4} ; \\dfrac{\\pi}{2}\\right[$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les erreurs fréquentes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Erreur",
+      "Correction"
+     ],
+     "lignes": [
+      [
+       "Une seule famille pour le cosinus",
+       "Deux familles"
+      ],
+      [
+       "Oublier de diviser $2k\\pi$",
+       "Diviser tous les termes"
+      ],
+      [
+       "$\\sin x = 2$ a des solutions",
+       "Aucune solution"
+      ],
+      [
+       "Calculatrice en degrés",
+       "Passer en radians"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour vérifier une famille de solutions, prends $k = 0$ puis $k = 1$ et remplace dans l’équation de départ. Si l’une des deux valeurs ne convient pas, reprends le calcul."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Résous $2\\cos x + 1 = 0$ dans $]-\\pi ; \\pi]$.",
+     "corrige": [
+      "$\\cos x = -\\dfrac{1}{2} = \\cos\\dfrac{2\\pi}{3}$.",
+      "$S = \\left\\{-\\dfrac{2\\pi}{3} ; \\dfrac{2\\pi}{3}\\right\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\cos 2x + 3\\sin x - 2 = 0$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On remplace $\\cos 2x$ par $1 - 2\\sin^2 x$ : $-2\\sin^2 x + 3\\sin x - 1 = 0$.",
+      "Avec $X = \\sin x$ : $2X^2 - 3X + 1 = 0$, donc $X = 1$ ou $X = \\dfrac{1}{2}$.",
+      "$S = \\left\\{\\dfrac{\\pi}{6} ; \\dfrac{\\pi}{2} ; \\dfrac{5\\pi}{6}\\right\\}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-trigonometrie-5",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Exercices corrigés : la trigonométrie",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici dix exercices qui mélangent tout le chapitre. Dessine le cercle trigonométrique à chaque fois que tu hésites sur un signe : un petit schéma vaut mieux qu’une formule mal retenue."
+    },
+    {
+     "t": "titre",
+     "texte": "Les repères à garder en tête"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Premier quart, de $0$ à $\\dfrac{\\pi}{2}$ : cosinus et sinus positifs.",
+      "Deuxième quart : cosinus négatif, sinus positif.",
+      "Troisième quart : cosinus et sinus négatifs.",
+      "Quatrième quart : cosinus positif, sinus négatif."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avant d’écrire un résultat, repère le quart de cercle de ton angle : le signe doit correspondre. Contrôle aussi qu’un cosinus ou un sinus reste entre $-1$ et 1. Enfin, dans une équation, teste une solution de chaque famille."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Convertis $210^\\circ$ en radians et donne la mesure principale.",
+     "corrige": [
+      "$210 \\times \\dfrac{\\pi}{180} = \\dfrac{7\\pi}{6}$.",
+      "Mesure principale : $\\dfrac{7\\pi}{6} - 2\\pi = -\\dfrac{5\\pi}{6}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $\\cos\\dfrac{23\\pi}{6}$ et $\\sin\\dfrac{23\\pi}{6}$.",
+     "corrige": [
+      "$\\dfrac{23\\pi}{6} - 4\\pi = -\\dfrac{\\pi}{6}$.",
+      "Le cosinus vaut $\\dfrac{\\sqrt{3}}{2}$ et le sinus $-\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Développe et simplifie $\\cos\\left(x + \\dfrac{\\pi}{4}\\right) + \\cos\\left(x - \\dfrac{\\pi}{4}\\right)$.",
+     "corrige": [
+      "Les termes en sinus sont opposés et se détruisent.",
+      "Il reste $2\\cos x \\cos\\dfrac{\\pi}{4} = \\sqrt{2}\\cos x$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Montre que $\\cos^4 x - \\sin^4 x = \\cos 2x$ pour tout réel $x$.",
+     "corrige": [
+      "C’est une différence de deux carrés : $(\\cos^2 x - \\sin^2 x)(\\cos^2 x + \\sin^2 x)$.",
+      "Le second facteur vaut 1 et le premier vaut $\\cos 2x$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule la valeur exacte de $\\tan\\dfrac{7\\pi}{12}$.",
+     "corrige": [
+      "$\\dfrac{7\\pi}{12} = \\dfrac{\\pi}{3} + \\dfrac{\\pi}{4}$.",
+      "$\\tan\\dfrac{7\\pi}{12} = \\dfrac{\\sqrt{3} + 1}{1 - \\sqrt{3}}$.",
+      "En multipliant haut et bas par $1 + \\sqrt{3}$, on obtient $-2 - \\sqrt{3}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\tan 2x = \\sqrt{3}$ dans $[0 ; \\pi]$.",
+     "corrige": [
+      "$2x = \\dfrac{\\pi}{3} + k\\pi$, donc $x = \\dfrac{\\pi}{6} + \\dfrac{k\\pi}{2}$.",
+      "Dans $[0 ; \\pi]$ : $S = \\left\\{\\dfrac{\\pi}{6} ; \\dfrac{2\\pi}{3}\\right\\}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "On pose $f(x) = \\sin x + \\cos x$. 1. Écris $f(x)$ sous la forme $r\\cos(x - \\varphi)$. 2. Donne le maximum et le minimum. 3. Résous $f(x) = 1$ dans $[0 ; 2\\pi[$. 4. Résous $f(x) \\ge 1$ sur le même intervalle.",
+     "corrige": [
+      "1. $r = \\sqrt{2}$ et $\\varphi = \\dfrac{\\pi}{4}$ : $f(x) = \\sqrt{2}\\cos\\left(x - \\dfrac{\\pi}{4}\\right)$.",
+      "2. Maximum $\\sqrt{2}$, minimum $-\\sqrt{2}$.",
+      "3. $\\cos\\left(x - \\dfrac{\\pi}{4}\\right) = \\dfrac{\\sqrt{2}}{2}$ donne $x = \\dfrac{\\pi}{2} + 2k\\pi$ ou $x = 2k\\pi$. Donc $S = \\left\\{0 ; \\dfrac{\\pi}{2}\\right\\}$.",
+      "4. Il faut $x - \\dfrac{\\pi}{4}$ entre $-\\dfrac{\\pi}{4}$ et $\\dfrac{\\pi}{4}$, à des tours près.",
+      "Donc $S = \\left[0 ; \\dfrac{\\pi}{2}\\right]$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. La température dans un hangar, en degrés, est $T(t) = 30 + 6\\sin\\left(\\dfrac{\\pi t}{12}\\right)$, où $t$ est le nombre d’heures après 8 h, avec $0 \\le t \\le 24$. 1. Donne la période. 2. Quelle est la température maximale et à quelle heure ? 3. Pendant combien de temps dépasse-t-elle 33 degrés ?",
+     "corrige": [
+      "1. La période est $2\\pi \\div \\dfrac{\\pi}{12} = 24$ heures.",
+      "2. Le maximum est $30 + 6 = 36$ degrés, quand $\\dfrac{\\pi t}{12} = \\dfrac{\\pi}{2}$, soit $t = 6$, donc à 14 h.",
+      "3. $T(t) > 33$ équivaut à $\\sin\\left(\\dfrac{\\pi t}{12}\\right) > \\dfrac{1}{2}$.",
+      "L’angle doit être entre $\\dfrac{\\pi}{6}$ et $\\dfrac{5\\pi}{6}$, donc $2 < t < 10$.",
+      "La température dépasse 33 degrés pendant 8 heures, de 10 h à 18 h."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Résous $\\sin x = \\cos 2x$ dans $[0 ; 2\\pi[$.",
+     "corrige": [
+      "On remplace $\\cos 2x$ par $1 - 2\\sin^2 x$ : $2\\sin^2 x + \\sin x - 1 = 0$.",
+      "Avec $X = \\sin x$ : $X = -1$ ou $X = \\dfrac{1}{2}$.",
+      "$S = \\left\\{\\dfrac{\\pi}{6} ; \\dfrac{5\\pi}{6} ; \\dfrac{3\\pi}{2}\\right\\}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "1. Montre que $\\cos 3x = 4\\cos^3 x - 3\\cos x$. 2. Déduis-en les solutions de $4X^3 - 3X = \\dfrac{1}{2}$ sous forme de cosinus.",
+     "corrige": [
+      "1. $\\cos 3x = \\cos 2x \\cos x - \\sin 2x \\sin x$.",
+      "On remplace : $(2\\cos^2 x - 1)\\cos x - 2\\sin^2 x \\cos x$.",
+      "Avec $\\sin^2 x = 1 - \\cos^2 x$, on obtient $4\\cos^3 x - 3\\cos x$.",
+      "2. Avec $X = \\cos x$, l’équation devient $\\cos 3x = \\dfrac{1}{2}$, soit $3x = \\pm\\dfrac{\\pi}{3} + 2k\\pi$.",
+      "Les valeurs distinctes de $X$ sont $\\cos\\dfrac{\\pi}{9}$, $\\cos\\dfrac{5\\pi}{9}$ et $\\cos\\dfrac{7\\pi}{9}$.",
+      "Une équation de degré 3 a au plus trois solutions : on les a toutes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais convertir des mesures et trouver une mesure principale.",
+      "Je sais utiliser la relation de Chasles pour les angles orientés.",
+      "Je connais les formules d’addition et de duplication.",
+      "Je sais étudier la parité et la périodicité.",
+      "Je sais résoudre les équations et inéquations trigonométriques."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-limites-1",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Leçon 1 : limites en un point",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une moto roule sur la route. Tu veux sa vitesse à un instant précis, pas sa vitesse moyenne. Tu mesures la distance parcourue pendant 10 secondes, puis pendant 1 seconde, puis pendant un dixième de seconde. Plus la durée est courte, plus le résultat se rapproche d’un certain nombre. Ce nombre vers lequel on tend s’appelle une limite."
+    },
+    {
+     "t": "titre",
+     "texte": "Limite en un point"
+    },
+    {
+     "t": "definition",
+     "texte": "On dit que $f(x)$ a pour limite $\\ell$ quand $x$ tend vers $a$ si $f(x)$ devient aussi proche de $\\ell$ qu’on veut dès que $x$ est assez proche de $a$. On écrit :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\lim_{x \\to a} f(x) = \\ell"
+    },
+    {
+     "t": "p",
+     "texte": "La fonction peut ne pas être définie en $a$. Ce qui compte, ce sont les valeurs autour de $a$. Si une limite existe, elle est unique."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "$x$",
+      "$\\dfrac{x^2 - 1}{x - 1}$"
+     ],
+     "lignes": [
+      [
+       "0,9",
+       "1,9"
+      ],
+      [
+       "0,99",
+       "1,99"
+      ],
+      [
+       "1,01",
+       "2,01"
+      ],
+      [
+       "1,1",
+       "2,1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La fonction n’existe pas en 1. Pourtant ses valeurs se rapprochent de 2. On le prouve : pour $x \\ne 1$, le quotient est égal à $x + 1$."
+    },
+    {
+     "t": "titre",
+     "texte": "Limites de référence et opérations"
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour un polynôme, et pour un quotient de polynômes dont le dénominateur ne s’annule pas en $a$, la limite en $a$ est la valeur en $a$. De même $\\sqrt{x}$ tend vers $\\sqrt{a}$ si $a \\ge 0$, et $\\cos x$, $\\sin x$ tendent vers $\\cos a$, $\\sin a$."
+    },
+    {
+     "t": "p",
+     "texte": "La limite d’une somme est la somme des limites. Celle d’un produit est le produit des limites. Celle d’un quotient est le quotient, si la limite du dénominateur n’est pas nulle."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite en 2 de $\\dfrac{x^2 + 3}{x + 5}$.",
+     "corrige": [
+      "Le dénominateur vaut 7 en 2, il n’est pas nul.",
+      "La limite est $\\dfrac{7}{7} = 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La forme zéro sur zéro"
+    },
+    {
+     "t": "p",
+     "texte": "Si le numérateur et le dénominateur tendent tous deux vers 0, on ne peut pas conclure directement. La forme est indéterminée. Il faut transformer l’écriture."
+    },
+    {
+     "t": "methode",
+     "titre": "Lever la forme zéro sur zéro",
+     "etapes": [
+      "Avec des polynômes, factorise en haut et en bas par $x - a$, puis simplifie.",
+      "Avec une racine, multiplie haut et bas par l’expression conjuguée.",
+      "Calcule ensuite la limite de l’expression simplifiée."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule les limites de $\\dfrac{x^2 - 5x + 6}{x - 2}$ en 2 et de $\\dfrac{\\sqrt{x} - 3}{x - 9}$ en 9.",
+     "corrige": [
+      "Pour la première : $(x-2)(x-3)$ au numérateur, donc le quotient vaut $x - 3$. La limite est $-1$.",
+      "Pour la seconde : $x - 9 = (\\sqrt{x} - 3)(\\sqrt{x} + 3)$.",
+      "Le quotient vaut $\\dfrac{1}{\\sqrt{x} + 3}$. La limite est $\\dfrac{1}{6}$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "On admet aussi un résultat très utile, en radians : $\\dfrac{\\sin x}{x}$ tend vers 1 quand $x$ tend vers 0."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite en 0 de $\\dfrac{\\sin 3x}{x}$.",
+     "corrige": [
+      "On écrit $3 \\times \\dfrac{\\sin 3x}{3x}$.",
+      "Quand $x$ tend vers 0, $3x$ aussi. La limite est $3 \\times 1 = 3$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Limites à gauche et à droite"
+    },
+    {
+     "t": "definition",
+     "texte": "La limite à droite en $a$, notée $\\lim_{x \\to a^+}$, ne regarde que les $x > a$. La limite à gauche, notée $\\lim_{x \\to a^-}$, ne regarde que les $x < a$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $f$ est définie de part et d’autre de $a$, alors $f(x)$ tend vers $\\ell$ quand $x$ tend vers $a$, avec $x \\ne a$, si et seulement si les limites à gauche et à droite valent toutes deux $\\ell$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie la limite en 0 de $\\dfrac{|x|}{x}$.",
+     "corrige": [
+      "Pour $x > 0$, le quotient vaut 1. Pour $x < 0$, il vaut $-1$.",
+      "La limite à droite est 1, à gauche $-1$. Il n’y a pas de limite en 0."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Limites infinies en un point"
+    },
+    {
+     "t": "p",
+     "texte": "Quand le dénominateur tend vers 0 et le numérateur vers un nombre non nul, le quotient devient très grand en valeur absolue. Son signe se lit sur le signe du dénominateur de chaque côté. La droite $x = a$ est alors une asymptote verticale."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie les limites en 1 de $f(x) = \\dfrac{x+2}{x-1}$.",
+     "corrige": [
+      "Le numérateur tend vers 3, positif.",
+      "À droite, $x - 1 > 0$ : la limite est $+\\infty$.",
+      "À gauche, $x - 1 < 0$ : la limite est $-\\infty$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Comparer et encadrer"
+    },
+    {
+     "t": "retenir",
+     "texte": "Si $g(x) \\le f(x) \\le h(x)$ près de $a$, et si $g$ et $h$ ont la même limite $\\ell$ en $a$, alors $f$ a aussi la limite $\\ell$. C’est le théorème des gendarmes."
+    },
+    {
+     "t": "p",
+     "texte": "Il est utile quand une partie de l’expression oscille sans avoir de limite, comme $\\sin\\dfrac{1}{x}$ près de 0."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule la limite en 0 de $x^2 \\sin\\dfrac{1}{x}$.",
+     "corrige": [
+      "Un sinus est entre $-1$ et 1. Comme $x^2 \\ge 0$ : $-x^2 \\le x^2\\sin\\dfrac{1}{x} \\le x^2$.",
+      "Les deux fonctions qui encadrent tendent vers 0.",
+      "La limite cherchée est 0."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Les erreurs fréquentes"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Erreur",
+      "Correction"
+     ],
+     "lignes": [
+      [
+       "Écrire $\\dfrac{0}{0} = 1$",
+       "Transformer l’écriture"
+      ],
+      [
+       "Écrire $\\dfrac{3}{0} = \\infty$",
+       "Chercher le signe de chaque côté"
+      ],
+      [
+       "Calculer $f(a)$ sans vérifier",
+       "Voir si $f$ est définie en $a$"
+      ]
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la limite en 3 de $\\dfrac{x^2 - 9}{x - 3}$.",
+     "corrige": [
+      "Le quotient vaut $x + 3$ pour $x \\ne 3$.",
+      "La limite est 6."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule la limite en 0 de $\\dfrac{\\sqrt{x+4} - 2}{x}$.",
+     "corrige": [
+      "On multiplie par le conjugué : le numérateur devient $x + 4 - 4 = x$.",
+      "Le quotient vaut $\\dfrac{1}{\\sqrt{x+4} + 2}$, de limite $\\dfrac{1}{4}$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-limites-2",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Leçon 2 : continuité en un point",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Quand tu traces la température au cours d’une journée, tu ne lèves pas le crayon : elle ne saute pas d’une valeur à une autre. Le prix d’un timbre selon la masse d’une lettre, lui, saute à certains seuils. La continuité distingue ces deux comportements."
+    },
+    {
+     "t": "titre",
+     "texte": "Continuité en un point"
+    },
+    {
+     "t": "definition",
+     "texte": "Soit $f$ définie sur un intervalle contenant $a$. $f$ est continue en $a$ si :"
+    },
+    {
+     "t": "formule",
+     "texte": "\\lim_{x \\to a} f(x) = f(a)"
+    },
+    {
+     "t": "p",
+     "texte": "Trois conditions sont cachées dans cette égalité : $f(a)$ existe, la limite existe, et les deux sont égales."
+    },
+    {
+     "t": "definition",
+     "texte": "$f$ est continue à droite en $a$ si sa limite à droite vaut $f(a)$. Elle est continue à gauche si sa limite à gauche vaut $f(a)$. Une fonction est continue en un point intérieur quand elle l’est à gauche et à droite."
+    },
+    {
+     "t": "retenir",
+     "texte": "Les polynômes, les quotients de polynômes, la racine carrée, le cosinus et le sinus sont continus en tout point de leur ensemble de définition. Les sommes, produits, quotients et composées de fonctions continues le sont aussi, là où ils sont définis."
+    },
+    {
+     "t": "methode",
+     "titre": "Étudier la continuité d’une fonction définie par morceaux",
+     "etapes": [
+      "Calcule $f(a)$.",
+      "Calcule la limite à gauche avec la formule valable avant $a$.",
+      "Calcule la limite à droite avec la formule valable après $a$.",
+      "Compare les trois nombres."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $f(x) = x + 2$ si $x < 1$ et $f(x) = 4 - x^2$ si $x \\ge 1$. $f$ est-elle continue en 1 ?",
+     "corrige": [
+      "$f(1) = 4 - 1 = 3$.",
+      "À gauche, la limite est $1 + 2 = 3$. À droite, elle vaut 3.",
+      "Les trois nombres sont égaux : $f$ est continue en 1."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "La fonction partie entière $E(x)$ donne le plus grand entier inférieur ou égal à $x$. Est-elle continue en 2 ?",
+     "corrige": [
+      "$E(2) = 2$. Juste à droite de 2, $E(x) = 2$.",
+      "Juste à gauche, $E(x) = 1$.",
+      "$E$ est continue à droite en 2, mais pas à gauche : elle n’est pas continue en 2."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Trouver un paramètre"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve $m$ pour que $g$ soit continue en 2, avec $g(x) = \\dfrac{x^2 - 4}{x - 2}$ si $x \\ne 2$ et $g(2) = m$.",
+     "corrige": [
+      "Pour $x \\ne 2$, $g(x) = x + 2$, de limite 4.",
+      "Il faut donc $m = 4$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Prolongement par continuité"
+    },
+    {
+     "t": "p",
+     "texte": "Si $f$ n’est pas définie en $a$ mais a une limite finie $\\ell$ en ce point, on peut lui donner la valeur $\\ell$ en $a$. La nouvelle fonction est continue en $a$ : c’est le prolongement par continuité de $f$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Peut-on prolonger par continuité $h(x) = \\dfrac{\\sin x}{x}$ en 0 ?",
+     "corrige": [
+      "La limite en 0 vaut 1.",
+      "Oui : on pose $H(0) = 1$ et $H(x) = h(x)$ ailleurs."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Une limite infinie, ou deux limites latérales différentes, ne permettent pas de prolonger par continuité."
+    },
+    {
+     "t": "titre",
+     "texte": "Lire la continuité sur une courbe"
+    },
+    {
+     "t": "p",
+     "texte": "Sur un graphique, une fonction continue sur un intervalle a une courbe d’un seul trait. Un saut montre que les limites à gauche et à droite sont différentes. Un trou isolé montre que la limite existe, mais que la valeur en ce point est absente ou différente."
+    },
+    {
+     "t": "titre",
+     "texte": "Valeurs intermédiaires"
+    },
+    {
+     "t": "retenir",
+     "texte": "On admet : si $f$ est continue sur $[a ; b]$, elle prend toutes les valeurs comprises entre $f(a)$ et $f(b)$. En particulier, si $f(a)$ et $f(b)$ sont de signes contraires, l’équation $f(x) = 0$ a au moins une solution entre $a$ et $b$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que $x^3 + x - 1 = 0$ a une solution entre 0 et 1.",
+     "corrige": [
+      "$f(x) = x^3 + x - 1$ est un polynôme, donc continue.",
+      "$f(0) = -1 < 0$ et $f(1) = 1 > 0$.",
+      "Il existe donc une solution dans $]0 ; 1[$.",
+      "Comme $f(0{,}6) < 0$ et $f(0{,}7) > 0$, cette solution est entre 0,6 et 0,7."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On pose $f(x) = 2x - 1$ si $x \\le 0$ et $f(x) = x^2 + 1$ si $x > 0$. Étudie la continuité en 0.",
+     "corrige": [
+      "$f(0) = -1$, limite à gauche $-1$, limite à droite 1.",
+      "$f$ est continue à gauche, mais pas continue en 0."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve $a$ pour que $f$ soit continue en 3, avec $f(x) = ax + 1$ si $x < 3$ et $f(x) = x^2 - 2$ si $x \\ge 3$.",
+     "corrige": [
+      "$f(3) = 7$ et la limite à gauche vaut $3a + 1$.",
+      "$3a + 1 = 7$ donne $a = 2$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-limites-3",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Leçon 3 : nombre dérivé et tangente",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. La distance parcourue par un mobile, en mètres, est $d(t) = t^2$. Entre $t = 3$ et $t = 3 + h$, la vitesse moyenne est $\\dfrac{(3+h)^2 - 9}{h} = 6 + h$. Quand $h$ tend vers 0, elle tend vers 6 m/s : c’est la vitesse à l’instant 3."
+    },
+    {
+     "t": "titre",
+     "texte": "Nombre dérivé"
+    },
+    {
+     "t": "definition",
+     "texte": "$f$ est dérivable en $a$ si le taux de variation a une limite finie quand $h$ tend vers 0. Cette limite est le nombre dérivé, noté $f'(a)$."
+    },
+    {
+     "t": "formule",
+     "texte": "f'(a) = \\lim_{h \\to 0} \\dfrac{f(a+h) - f(a)}{h}"
+    },
+    {
+     "t": "p",
+     "texte": "On peut écrire aussi, avec $x = a + h$, la limite de $\\dfrac{f(x) - f(a)}{x - a}$ quand $x$ tend vers $a$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule le nombre dérivé de $f(x) = x^2 + 3x$ en 1.",
+     "corrige": [
+      "$f(1+h) = (1+h)^2 + 3(1+h) = 4 + 5h + h^2$.",
+      "Le taux vaut $\\dfrac{5h + h^2}{h} = 5 + h$.",
+      "Donc $f'(1) = 5$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Dérivabilité à gauche et à droite"
+    },
+    {
+     "t": "p",
+     "texte": "On définit les nombres dérivés à droite et à gauche avec les limites correspondantes. $f$ est dérivable en $a$ si les deux existent et sont égaux."
+    },
+    {
+     "t": "exemple",
+     "enonce": "La valeur absolue $|x|$ est-elle dérivable en 0 ?",
+     "corrige": [
+      "Le taux vaut $\\dfrac{|h|}{h}$ : il vaut 1 à droite et $-1$ à gauche.",
+      "Les deux nombres diffèrent : $|x|$ n’est pas dérivable en 0, mais elle y est continue."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Une fonction dérivable en un point est continue en ce point. La réciproque est fausse."
+    },
+    {
+     "t": "p",
+     "texte": "Preuve : $f(a+h) - f(a) = h \\times \\dfrac{f(a+h) - f(a)}{h}$. Quand $h$ tend vers 0, le premier facteur tend vers 0 et le second vers $f'(a)$. Le produit tend vers 0."
+    },
+    {
+     "t": "titre",
+     "texte": "Tangente à une courbe"
+    },
+    {
+     "t": "p",
+     "texte": "Le taux de variation est le coefficient directeur de la droite qui passe par les points d’abscisses $a$ et $a + h$. Quand $h$ tend vers 0, cette sécante se rapproche d’une droite limite : la tangente."
+    },
+    {
+     "t": "definition",
+     "texte": "Si $f$ est dérivable en $a$, la tangente à la courbe au point d’abscisse $a$ a pour coefficient directeur $f'(a)$."
+    },
+    {
+     "t": "formule",
+     "texte": "y = f'(a)(x - a) + f(a)"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne la tangente à la courbe de $f(x) = x^2 + 3x$ au point d’abscisse 1.",
+     "corrige": [
+      "$f(1) = 4$ et $f'(1) = 5$.",
+      "$y = 5(x - 1) + 4$, soit $y = 5x - 1$."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si $f'(a) = 0$, la tangente est horizontale. Si le taux de variation tend vers l’infini et que $f$ est continue en $a$, la courbe a une tangente verticale. C’est le cas de $\\sqrt{x}$ en 0."
+    },
+    {
+     "t": "titre",
+     "texte": "Approximation affine"
+    },
+    {
+     "t": "p",
+     "texte": "Près de $a$, la tangente est très proche de la courbe. On a donc $f(a+h) \\approx f(a) + h f'(a)$ quand $h$ est petit."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Donne une valeur approchée de $1{,}02^2 + 3 \\times 1{,}02$.",
+     "corrige": [
+      "On prend $a = 1$ et $h = 0{,}02$ : $4 + 5 \\times 0{,}02 = 4{,}1$.",
+      "La valeur exacte est $4{,}1004$ : l’écart est très faible."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "La méthode pour une tangente"
+    },
+    {
+     "t": "methode",
+     "titre": "Écrire l’équation d’une tangente",
+     "etapes": [
+      "Calcule $f(a)$ : c’est l’ordonnée du point de contact.",
+      "Calcule $f'(a)$ : c’est le coefficient directeur.",
+      "Remplace dans $y = f'(a)(x - a) + f(a)$.",
+      "Contrôle : avec $x = a$, tu dois retrouver $f(a)$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$f'(a)$ est un nombre. Ne mets pas $f'(x)$ comme coefficient directeur : l’équation obtenue ne serait plus celle d’une droite."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule $f'(2)$ pour $f(x) = x^2$ avec la définition.",
+     "corrige": [
+      "Le taux vaut $\\dfrac{(2+h)^2 - 4}{h} = 4 + h$.",
+      "Donc $f'(2) = 4$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Avec la définition, calcule $f'(2)$ pour $f(x) = \\dfrac{1}{x}$, puis l’équation de la tangente.",
+     "corrige": [
+      "Le taux vaut $\\dfrac{1}{h}\\left(\\dfrac{1}{2+h} - \\dfrac{1}{2}\\right) = \\dfrac{-1}{2(2+h)}$.",
+      "Donc $f'(2) = -\\dfrac{1}{4}$.",
+      "La tangente est $y = -\\dfrac{1}{4}x + 1$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-limites-4",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Leçon 4 : fonction dérivée et dérivées successives",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Calculer un nombre dérivé avec une limite à chaque point serait long. On calcule une fois pour toutes la dérivée en un point quelconque $x$ : on obtient une nouvelle fonction, la fonction dérivée."
+    },
+    {
+     "t": "titre",
+     "texte": "Fonction dérivée"
+    },
+    {
+     "t": "definition",
+     "texte": "Si $f$ est dérivable en tout point d’un intervalle $I$, la fonction $x \\mapsto f'(x)$ est la dérivée de $f$ sur $I$."
+    },
+    {
+     "t": "p",
+     "texte": "Démontrons la formule pour $x^2$ : le taux vaut $\\dfrac{(x+h)^2 - x^2}{h} = 2x + h$, qui tend vers $2x$. Pour $\\sqrt{x}$ avec $x > 0$, l’expression conjuguée donne $\\dfrac{1}{\\sqrt{x+h} + \\sqrt{x}}$, qui tend vers $\\dfrac{1}{2\\sqrt{x}}$. En 0, $\\sqrt{x}$ n’est pas dérivable : dans les formules avec $\\sqrt{x}$ ou $\\sqrt{u}$, il faut $x > 0$ ou $u > 0$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Dérivée"
+     ],
+     "lignes": [
+      [
+       "constante",
+       "$0$"
+      ],
+      [
+       "$x$",
+       "$1$"
+      ],
+      [
+       "$x^n$",
+       "$n x^{n-1}$"
+      ],
+      [
+       "$\\dfrac{1}{x}$",
+       "$-\\dfrac{1}{x^2}$"
+      ],
+      [
+       "$\\sqrt{x}$",
+       "$\\dfrac{1}{2\\sqrt{x}}$"
+      ],
+      [
+       "$\\sin x$",
+       "$\\cos x$"
+      ],
+      [
+       "$\\cos x$",
+       "$-\\sin x$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Règles de calcul"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Fonction",
+      "Dérivée"
+     ],
+     "lignes": [
+      [
+       "$u + v$",
+       "$u' + v'$"
+      ],
+      [
+       "$ku$",
+       "$ku'$"
+      ],
+      [
+       "$uv$",
+       "$u'v + uv'$"
+      ],
+      [
+       "$\\dfrac{u}{v}$",
+       "$\\dfrac{u'v - uv'}{v^2}$"
+      ],
+      [
+       "$u^n$",
+       "$n u' u^{n-1}$"
+      ],
+      [
+       "$\\sqrt{u}$",
+       "$\\dfrac{u'}{2\\sqrt{u}}$"
+      ],
+      [
+       "$g(ax+b)$",
+       "$a\\,g'(ax+b)$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pour le produit, on écrit $u(x+h)v(x+h) - u(x)v(x)$ comme la somme de $[u(x+h) - u(x)]v(x+h)$ et de $u(x)[v(x+h) - v(x)]$. On divise par $h$ et on passe à la limite : on obtient $u'v + uv'$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $f(x) = 3x^4 - 5x^2 + 7$.",
+     "corrige": [
+      "$f'(x) = 12x^3 - 10x$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $g(x) = (2x+1)(x^2 - 3)$.",
+     "corrige": [
+      "$g'(x) = 2(x^2 - 3) + (2x+1)(2x)$.",
+      "$g'(x) = 6x^2 + 2x - 6$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $k(x) = \\dfrac{x - 1}{x + 2}$ pour $x \\ne -2$.",
+     "corrige": [
+      "$k'(x) = \\dfrac{(x+2) - (x-1)}{(x+2)^2}$.",
+      "$k'(x) = \\dfrac{3}{(x+2)^2}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Dérive $m(x) = (3x - 2)^5$ et $n(x) = \\sqrt{x^2 + 1}$.",
+     "corrige": [
+      "$m'(x) = 5 \\times 3 (3x-2)^4 = 15(3x-2)^4$.",
+      "$n'(x) = \\dfrac{2x}{2\\sqrt{x^2+1}} = \\dfrac{x}{\\sqrt{x^2+1}}$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "La dérivée d’un produit n’est pas le produit des dérivées. Et n’oublie pas le facteur $u'$ dans $u^n$ ou $\\sqrt{u}$."
+    },
+    {
+     "t": "titre",
+     "texte": "Dérivées successives"
+    },
+    {
+     "t": "definition",
+     "texte": "Si $f'$ est elle-même dérivable, sa dérivée est la dérivée seconde $f''$. En continuant, on obtient la dérivée d’ordre $n$, notée $f^{(n)}$."
+    },
+    {
+     "t": "p",
+     "texte": "Pour un mouvement, la dérivée de la position est la vitesse, et la dérivée de la vitesse est l’accélération."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule les dérivées successives de $p(x) = x^3 - 2x$.",
+     "corrige": [
+      "$p'(x) = 3x^2 - 2$ et $p''(x) = 6x$.",
+      "$p^{(3)}(x) = 6$ et toutes les suivantes sont nulles."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Montre que $f(x) = \\sin 2x$ vérifie $f''(x) + 4f(x) = 0$.",
+     "corrige": [
+      "$f'(x) = 2\\cos 2x$.",
+      "$f''(x) = -4\\sin 2x = -4f(x)$, ce qui donne l’égalité."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "À quoi sert le signe de la dérivée"
+    },
+    {
+     "t": "retenir",
+     "texte": "On admet : si la dérivée est positive sur un intervalle, la fonction y est croissante. Si elle est négative, la fonction y est décroissante."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Étudie les variations de $f(x) = x^3 - 3x$.",
+     "corrige": [
+      "$f'(x) = 3(x-1)(x+1)$.",
+      "$f'$ est positive à l’extérieur de $[-1 ; 1]$ et négative à l’intérieur.",
+      "$f$ croît, puis décroît de $f(-1) = 2$ à $f(1) = -2$, puis croît."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Bien choisir la règle"
+    },
+    {
+     "t": "methode",
+     "titre": "Dériver une expression",
+     "etapes": [
+      "Repère la dernière opération : somme, produit, quotient ou puissance.",
+      "Nomme les morceaux u et v, puis calcule leurs dérivées à part.",
+      "Applique la formule qui correspond.",
+      "Réduis et factorise si tu dois étudier le signe."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Pense aussi à transformer avant de dériver. Par exemple, $\\dfrac{x^3 + x}{x}$ vaut $x^2 + 1$ pour $x \\ne 0$. Sa dérivée est alors $2x$, sans formule de quotient."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dérive $f(x) = x^2 + \\dfrac{4}{x}$ pour $x \\ne 0$.",
+     "corrige": [
+      "$f'(x) = 2x - \\dfrac{4}{x^2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Dérive $f(x) = x\\cos x$ deux fois.",
+     "corrige": [
+      "$f'(x) = \\cos x - x\\sin x$.",
+      "$f''(x) = -\\sin x - \\sin x - x\\cos x = -2\\sin x - x\\cos x$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-limites-5",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Exercices corrigés : limite, continuité et dérivation",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici dix exercices de synthèse. Précise toujours l’ensemble où ta fonction est définie et dérivable avant de commencer les calculs."
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Calcule la limite en $-1$ de $\\dfrac{x^2 + 3x + 2}{x + 1}$.",
+     "corrige": [
+      "Le numérateur vaut $(x+1)(x+2)$.",
+      "La limite est celle de $x + 2$, soit 1."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Dérive $f(x) = \\dfrac{2x}{x^2 + 1}$.",
+     "corrige": [
+      "$f'(x) = \\dfrac{2(x^2+1) - 2x \\times 2x}{(x^2+1)^2}$.",
+      "$f'(x) = \\dfrac{2 - 2x^2}{(x^2+1)^2}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Donne la tangente à la courbe de $f(x) = \\sqrt{x}$ au point d’abscisse 4.",
+     "corrige": [
+      "$f(4) = 2$ et $f'(4) = \\dfrac{1}{4}$.",
+      "$y = \\dfrac{1}{4}x + 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve les points de la courbe de $f(x) = x^3 - 3x^2$ où la tangente est parallèle à la droite $y = 9x - 1$.",
+     "corrige": [
+      "On résout $f'(x) = 9$ : $3x^2 - 6x - 9 = 0$.",
+      "Les solutions sont $-1$ et 3.",
+      "$f(-1) = -4$ et $f(3) = 0$. Les points sont $(-1 ; -4)$ et $(3 ; 0)$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $f(x) = x^2$ si $x \\le 1$ et $f(x) = 2x - 1$ si $x > 1$. $f$ est-elle continue, puis dérivable en 1 ?",
+     "corrige": [
+      "$f(1) = 1$ et la limite à droite vaut 1 : $f$ est continue.",
+      "À gauche, le taux vaut $\\dfrac{x^2 - 1}{x - 1} = x + 1$, de limite 2.",
+      "À droite, il vaut $\\dfrac{2x - 2}{x - 1} = 2$.",
+      "Les deux sont égaux : $f$ est dérivable en 1 et $f'(1) = 2$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Calcule la limite en 0 de $\\dfrac{1 - \\cos x}{x^2}$.",
+     "corrige": [
+      "On a $1 - \\cos x = 2\\sin^2\\dfrac{x}{2}$.",
+      "Le quotient vaut $\\dfrac{1}{2}\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2$.",
+      "La limite est $\\dfrac{1}{2}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $f(x) = \\dfrac{x^2 + 3}{x - 1}$. 1. Ensemble de définition et limites en 1. 2. Dérivée et variations. 3. Tangente au point d’abscisse 0.",
+     "corrige": [
+      "1. $x \\ne 1$. Le numérateur tend vers 4. La limite est $-\\infty$ à gauche et $+\\infty$ à droite.",
+      "2. $f'(x) = \\dfrac{x^2 - 2x - 3}{(x-1)^2} = \\dfrac{(x+1)(x-3)}{(x-1)^2}$.",
+      "$f$ croît sur $]-\\infty ; -1]$, décroît sur $[-1 ; 1[$ et sur $]1 ; 3]$, puis croît sur $[3 ; +\\infty[$.",
+      "Les valeurs remarquables sont $f(-1) = -2$ et $f(3) = 6$.",
+      "3. $f(0) = -3$ et $f'(0) = -3$ : la tangente est $y = -3x - 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une boîte à base carrée sans couvercle doit contenir 32 litres, soit 32 dm³. Quelles dimensions utilisent le moins de métal ?",
+     "corrige": [
+      "Soit $x$ le côté de la base en dm et $h$ la hauteur. $x^2 h = 32$, donc $h = \\dfrac{32}{x^2}$.",
+      "La surface vaut $S(x) = x^2 + 4xh = x^2 + \\dfrac{128}{x}$, avec $x > 0$.",
+      "$S'(x) = 2x - \\dfrac{128}{x^2} = \\dfrac{2(x^3 - 64)}{x^2}$.",
+      "$S'$ est négative avant 4 et positive après : le minimum est en $x = 4$.",
+      "Alors $h = 2$ dm et $S = 48$ dm². La base mesure 40 cm de côté et la hauteur 20 cm."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve $a$ et $b$ pour que la courbe de $f(x) = x^2 + ax + b$ ait en son point d’abscisse 1 la tangente $y = 4x + 2$.",
+     "corrige": [
+      "Il faut $f'(1) = 4$ : $2 + a = 4$, donc $a = 2$.",
+      "Il faut $f(1) = 6$ : $1 + 2 + b = 6$, donc $b = 3$.",
+      "$f(x) = x^2 + 2x + 3$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Un projectile a pour hauteur $z(t) = -5t^2 + 20t + 1$, en mètres, après $t$ secondes. Donne sa vitesse à l’instant $t$, sa hauteur maximale et son accélération.",
+     "corrige": [
+      "La vitesse verticale est $z'(t) = -10t + 20$, en m/s.",
+      "Elle est positive avant 2 s, nulle à 2 s, négative après.",
+      "La hauteur maximale est $z(2) = -20 + 40 + 1 = 21$ m.",
+      "L’accélération est $z''(t) = -10$ m/s². Elle est constante et dirigée vers le bas."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais calculer une limite en un point, y compris la forme zéro sur zéro.",
+      "Je sais comparer les limites à gauche et à droite.",
+      "Je sais étudier la continuité et prolonger une fonction.",
+      "Je sais calculer un nombre dérivé avec la définition et écrire une tangente.",
+      "Je sais dériver une somme, un produit, un quotient, une puissance, et dériver plusieurs fois."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-suites-1",
+   "chapitre": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+   "titre": "Leçon 1 : suites et récurrence",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Imagine des élèves en file, très serrés. Le premier reçoit une nouvelle et la dit à son voisin. Chaque élève qui l’apprend la dit au suivant. Alors toute la file finit par la connaître. Ce raisonnement permet de prouver qu’une propriété est vraie pour une infinité de nombres entiers : c’est la récurrence."
+    },
+    {
+     "t": "titre",
+     "texte": "Les suites de nombres"
+    },
+    {
+     "t": "definition",
+     "texte": "Une suite est une fonction définie sur les entiers naturels, ou sur les entiers à partir d’un certain rang. L’image de $n$ se note $u_n$ : c’est le terme de rang $n$. La suite se note $(u_n)$."
+    },
+    {
+     "t": "p",
+     "texte": "Une suite peut être donnée par une formule en fonction de $n$, ou par son premier terme et une règle pour passer d’un terme au suivant. La seconde façon s’appelle une relation de récurrence."
+    },
+    {
+     "t": "exemple",
+     "enonce": "On pose $u_n = n^2 + 1$. On pose aussi $v_0 = 1$ et $v_{n+1} = 2v_n + 3$. Calcule $u_4$ et $v_3$.",
+     "corrige": [
+      "$u_4 = 16 + 1 = 17$, calculé directement.",
+      "$v_1 = 5$, puis $v_2 = 13$, puis $v_3 = 29$, calculés l’un après l’autre."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "$u_{n+1}$ est le terme suivant. $u_n + 1$ est le terme de rang $n$ augmenté de 1. Ne les confonds pas."
+    },
+    {
+     "t": "titre",
+     "texte": "Le principe de récurrence"
+    },
+    {
+     "t": "retenir",
+     "texte": "Soit $P(n)$ une propriété. Si $P(n_0)$ est vraie, et si, pour tout entier $k \\ge n_0$, $P(k)$ entraîne $P(k+1)$, alors $P(n)$ est vraie pour tout $n \\ge n_0$."
+    },
+    {
+     "t": "p",
+     "texte": "La première condition s’appelle l’initialisation : elle lance la chaîne. La seconde s’appelle l’hérédité : elle transmet la propriété d’un rang au suivant. On admet ce principe."
+    },
+    {
+     "t": "methode",
+     "titre": "Rédiger une récurrence",
+     "etapes": [
+      "Énonce la propriété $P(n)$.",
+      "Initialisation : vérifie $P(n_0)$.",
+      "Hérédité : suppose $P(k)$ vraie pour un entier $k \\ge n_0$, puis démontre $P(k+1)$.",
+      "Conclus pour tous les rangs concernés."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Démontre que pour tout $n \\ge 1$ : $1 + 3 + 5 + \\dots + (2n - 1) = n^2$.",
+     "corrige": [
+      "$P(n)$ : la somme des $n$ premiers nombres impairs vaut $n^2$.",
+      "Initialisation : pour $n = 1$, la somme vaut 1 et $1^2 = 1$.",
+      "Hérédité : supposons la somme des $k$ premiers égale à $k^2$. Le nombre impair suivant est $2k + 1$.",
+      "La somme des $k + 1$ premiers vaut $k^2 + 2k + 1 = (k+1)^2$. C’est $P(k+1)$.",
+      "La propriété est donc vraie pour tout $n \\ge 1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Deviner avant de démontrer"
+    },
+    {
+     "t": "p",
+     "texte": "La récurrence prouve une formule, mais elle ne la trouve pas. Pour la trouver, calcule les premiers termes, observe, propose une formule, puis démontre-la."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Soit $w_0 = 0$ et $w_{n+1} = w_n + 2n + 1$. Devine puis démontre une formule pour $w_n$.",
+     "corrige": [
+      "On calcule : $w_1 = 1$, $w_2 = 4$, $w_3 = 9$, $w_4 = 16$. On propose $w_n = n^2$.",
+      "Au rang 0, $w_0 = 0 = 0^2$.",
+      "Si $w_k = k^2$, alors $w_{k+1} = k^2 + 2k + 1 = (k+1)^2$.",
+      "La conjecture est démontrée."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Le mot conjecture désigne une propriété que l’on pense vraie sans l’avoir encore prouvée. Quelques exemples réussis ne suffisent jamais : ils donnent seulement une idée."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Le nombre $n^2 + n + 11$ est-il toujours premier ? Un nombre premier a exactement deux diviseurs.",
+     "corrige": [
+      "Pour $n = 0$, 1, 2, 3, on trouve 11, 13, 17, 23, tous premiers.",
+      "Pour $n = 10$, on trouve 121, qui vaut $11 \\times 11$.",
+      "La conjecture est fausse. Un seul contre-exemple suffit."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Récurrence et inégalités"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Démontre que $2^n \\ge n + 1$ pour tout entier naturel $n$.",
+     "corrige": [
+      "Pour $n = 0$ : $1 \\ge 1$, c’est vrai.",
+      "Supposons $2^k \\ge k + 1$. On multiplie par 2 : $2^{k+1} \\ge 2k + 2$.",
+      "Or $2k + 2 = (k + 2) + k \\ge k + 2$.",
+      "Donc $2^{k+1} \\ge k + 2$. La propriété est vraie pour tout $n$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Récurrence et divisibilité"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Démontre que $7^n - 1$ est un multiple de 6 pour tout entier naturel $n$.",
+     "corrige": [
+      "Pour $n = 0$ : $7^0 - 1 = 0$, multiple de 6.",
+      "Supposons $7^k - 1 = 6a$, avec $a$ entier. Alors $7^k = 6a + 1$.",
+      "$7^{k+1} - 1 = 7(6a + 1) - 1 = 42a + 6 = 6(7a + 1)$.",
+      "C’est un multiple de 6, ce qui achève la récurrence."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Les deux étapes sont obligatoires. La propriété « $10^n + 1$ est un multiple de 9 » est héréditaire, mais fausse à tous les rangs : sans initialisation, on prouverait une absurdité."
+    },
+    {
+     "t": "p",
+     "texte": "Vérifions cette hérédité : si $10^k + 1 = 9a$, alors $10^{k+1} + 1 = 10(9a - 1) + 1 = 9(10a - 1)$. La transmission fonctionne, mais aucun premier rang n’est vrai."
+    },
+    {
+     "t": "attention",
+     "texte": "Dans l’hérédité, on ne suppose pas $P(k)$ vraie pour tous les $k$. On la suppose pour un rang $k$ quelconque mais fixé."
+    },
+    {
+     "t": "titre",
+     "texte": "Les erreurs de rédaction"
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Erreur",
+      "Correction"
+     ],
+     "lignes": [
+      [
+       "Supposer la propriété pour tout rang",
+       "La supposer pour un seul rang fixé"
+      ],
+      [
+       "Sauter l’initialisation",
+       "Toujours vérifier le premier rang"
+      ],
+      [
+       "Ne pas utiliser l’hypothèse",
+       "Dire clairement où elle sert"
+      ],
+      [
+       "Oublier la conclusion",
+       "Écrire pour quels rangs c’est vrai"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Avant l’hérédité, écris sur ton brouillon ce que tu supposes et ce que tu veux obtenir. Tu sais alors vers quelle expression diriger ton calcul."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Soit $u_0 = 2$ et $u_{n+1} = u_n + 3$. Démontre que $u_n = 3n + 2$.",
+     "corrige": [
+      "Pour $n = 0$ : $3 \\times 0 + 2 = 2 = u_0$.",
+      "Si $u_k = 3k + 2$, alors $u_{k+1} = 3k + 5 = 3(k+1) + 2$.",
+      "La formule est vraie pour tout $n$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Soit $u_0 = 0$ et $u_{n+1} = \\dfrac{u_n + 4}{2}$. Démontre que $u_n < 4$ pour tout $n$.",
+     "corrige": [
+      "$u_0 = 0 < 4$.",
+      "Si $u_k < 4$, alors $u_k + 4 < 8$, donc $u_{k+1} < 4$.",
+      "La propriété est vraie pour tout $n$."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-suites-2",
+   "chapitre": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+   "titre": "Leçon 2 : suites arithmétiques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Une association a 10 000 F dans sa caisse et ajoute 2 500 F chaque semaine. Les sommes successives sont 10 000, 12 500, 15 000. On ajoute toujours le même nombre : la suite est arithmétique."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Une suite $(u_n)$ est arithmétique s’il existe un réel $r$ tel que, pour tout $n$, $u_{n+1} = u_n + r$. Le réel $r$ est la raison."
+    },
+    {
+     "t": "methode",
+     "titre": "Reconnaître une suite arithmétique",
+     "etapes": [
+      "Calcule $u_{n+1} - u_n$ pour $n$ quelconque.",
+      "Si le résultat ne dépend pas de $n$, la suite est arithmétique et ce résultat est la raison.",
+      "Sinon, donne un contre-exemple : deux différences différentes."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "Les suites $u_n = 4n - 7$ et $v_n = n^2$ sont-elles arithmétiques ?",
+     "corrige": [
+      "$u_{n+1} - u_n = 4$ : oui, de raison 4.",
+      "$v_1 - v_0 = 1$ et $v_2 - v_1 = 3$ : non."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Terme général"
+    },
+    {
+     "t": "p",
+     "texte": "Pour aller de $u_0$ à $u_n$, on ajoute $r$ exactement $n$ fois. On le démontre par récurrence : c’est vrai au rang 0, et si $u_k = u_0 + kr$, alors $u_{k+1} = u_0 + (k+1)r$."
+    },
+    {
+     "t": "formule",
+     "texte": "u_n = u_0 + nr \\qquad u_n = u_p + (n - p)r"
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est arithmétique avec $u_4 = 19$ et $u_9 = 44$. Trouve $r$, $u_0$ et $u_{20}$.",
+     "corrige": [
+      "$u_9 - u_4 = 5r = 25$, donc $r = 5$.",
+      "$u_0 = 19 - 4 \\times 5 = -1$.",
+      "$u_{20} = -1 + 20 \\times 5 = 99$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Sens de variation"
+    },
+    {
+     "t": "retenir",
+     "texte": "La suite est croissante si $r > 0$, décroissante si $r < 0$, constante si $r = 0$."
+    },
+    {
+     "t": "p",
+     "texte": "Trois nombres $a$, $b$, $c$ sont trois termes consécutifs d’une suite arithmétique si et seulement si $2b = a + c$. Le terme du milieu est la moyenne des deux autres."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve $x$ pour que $x$, $2x + 1$ et $x + 8$ soient consécutifs.",
+     "corrige": [
+      "$2(2x + 1) = x + (x + 8)$, donc $4x + 2 = 2x + 8$.",
+      "$x = 3$ : on obtient 3, 7, 11."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Représentation graphique"
+    },
+    {
+     "t": "p",
+     "texte": "Si l’on place les points $(n ; u_n)$ dans un repère, ceux d’une suite arithmétique sont alignés. En effet, $u_n = u_0 + nr$ est de la forme d’une fonction affine, de coefficient directeur $r$."
+    },
+    {
+     "t": "titre",
+     "texte": "Intercaler des termes"
+    },
+    {
+     "t": "exemple",
+     "enonce": "Trouve trois nombres à placer entre 5 et 29 pour obtenir cinq termes consécutifs d’une suite arithmétique.",
+     "corrige": [
+      "De 5 à 29, il y a 4 pas : $29 = 5 + 4r$, donc $r = 6$.",
+      "Les trois nombres sont 11, 17 et 23."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Retrouver le nombre de termes"
+    },
+    {
+     "t": "exemple",
+     "enonce": "La somme $1 + 2 + \\dots + n$ vaut 210. Trouve $n$.",
+     "corrige": [
+      "$\\dfrac{n(n+1)}{2} = 210$ donne $n^2 + n - 420 = 0$.",
+      "$\\Delta = 1 + 1\\,680 = 1\\,681 = 41^2$.",
+      "La solution positive est $n = 20$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Somme de termes consécutifs"
+    },
+    {
+     "t": "p",
+     "texte": "Écris $S = 1 + 2 + \\dots + n$, puis la même somme à l’envers. Additionne colonne par colonne : chaque colonne vaut $n + 1$, et il y en a $n$. Donc $2S = n(n+1)$."
+    },
+    {
+     "t": "formule",
+     "texte": "1 + 2 + \\dots + n = \\dfrac{n(n+1)}{2}"
+    },
+    {
+     "t": "p",
+     "texte": "La même astuce marche pour toute suite arithmétique."
+    },
+    {
+     "t": "retenir",
+     "texte": "La somme de termes consécutifs est égale au nombre de termes multiplié par la moyenne du premier et du dernier."
+    },
+    {
+     "t": "formule",
+     "texte": "S = N \\times \\dfrac{\\text{premier} + \\text{dernier}}{2}"
+    },
+    {
+     "t": "attention",
+     "texte": "De $u_p$ à $u_n$, il y a $N = n - p + 1$ termes. De $u_0$ à $u_{10}$, il y en a 11."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $S = 7 + 10 + 13 + \\dots + 100$.",
+     "corrige": [
+      "C’est une suite arithmétique de raison 3.",
+      "Le nombre de termes est $\\dfrac{100 - 7}{3} + 1 = 32$.",
+      "$S = 32 \\times \\dfrac{7 + 100}{2} = 1\\,712$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Somme avec le terme général"
+    },
+    {
+     "t": "p",
+     "texte": "Quand on connaît $u_0$ et $r$, on calcule d’abord le dernier terme, puis on applique la formule. Ne saute pas le comptage des termes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est arithmétique, $u_0 = 4$ et $r = 3$. Calcule $u_5 + u_6 + \\dots + u_{14}$.",
+     "corrige": [
+      "$u_5 = 4 + 15 = 19$ et $u_{14} = 4 + 42 = 46$.",
+      "Il y a $14 - 5 + 1 = 10$ termes.",
+      "La somme vaut $10 \\times \\dfrac{19 + 46}{2} = 325$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$(u_n)$ est arithmétique, $u_0 = 50$ et $r = -4$. Calcule $u_{12}$ et le premier rang où $u_n < 0$.",
+     "corrige": [
+      "$u_{12} = 50 - 48 = 2$.",
+      "$50 - 4n < 0$ donne $n > 12{,}5$. C’est le rang 13."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Données fictives. Un groupe d’élèves épargne 1 000 F la première semaine, puis chaque semaine 500 F de plus que la précédente. Combien a-t-il épargné après 20 semaines ?",
+     "corrige": [
+      "Le versement de la semaine $n$ est $v_n = 1\\,000 + 500(n-1)$.",
+      "$v_{20} = 10\\,500$ F.",
+      "Total : $20 \\times \\dfrac{1\\,000 + 10\\,500}{2} = 115\\,000$ F."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-suites-3",
+   "chapitre": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+   "titre": "Leçon 3 : suites géométriques",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Données fictives. Une population de poissons dans un bassin double chaque mois : 50, 100, 200, 400. On ne gagne pas le même nombre chaque mois, on multiplie par le même nombre. La suite est géométrique."
+    },
+    {
+     "t": "titre",
+     "texte": "Définition"
+    },
+    {
+     "t": "definition",
+     "texte": "Une suite $(u_n)$ est géométrique s’il existe un réel $q$ tel que, pour tout $n$, $u_{n+1} = q\\,u_n$. Le réel $q$ est la raison."
+    },
+    {
+     "t": "methode",
+     "titre": "Reconnaître une suite géométrique",
+     "etapes": [
+      "Exprime $u_{n+1}$ en fonction de $u_n$.",
+      "Vérifie que $u_{n+1} = q\\,u_n$ avec $q$ indépendant de $n$.",
+      "Si les termes sont non nuls, tu peux étudier le quotient $\\dfrac{u_{n+1}}{u_n}$."
+     ]
+    },
+    {
+     "t": "exemple",
+     "enonce": "La suite $u_n = 5 \\times 3^n$ est-elle géométrique ?",
+     "corrige": [
+      "$u_{n+1} = 5 \\times 3^{n+1} = 3 \\times u_n$.",
+      "Oui, de raison 3 et de premier terme 5."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Terme général"
+    },
+    {
+     "t": "formule",
+     "texte": "u_n = u_0\\,q^n \\qquad u_n = u_p\\,q^{\\,n-p}"
+    },
+    {
+     "t": "p",
+     "texte": "On multiplie par $q$ à chaque pas, et il y a $n$ pas de 0 à $n$. La seconde formule suppose $q \\ne 0$ si $n < p$."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est géométrique à termes positifs, $u_2 = 18$ et $u_5 = 486$. Trouve $q$ et $u_0$.",
+     "corrige": [
+      "$u_5 = u_2\\,q^3$, donc $q^3 = 27$ et $q = 3$.",
+      "$u_0 = \\dfrac{18}{9} = 2$."
+     ]
+    },
+    {
+     "t": "retenir",
+     "texte": "Trois nombres non nuls $a$, $b$, $c$ sont consécutifs dans une suite géométrique si et seulement si $b^2 = ac$."
+    },
+    {
+     "t": "titre",
+     "texte": "Sens de variation"
+    },
+    {
+     "t": "p",
+     "texte": "On a $u_{n+1} - u_n = u_0\\,q^n(q - 1)$. Pour $q > 0$, le signe est celui de $u_0(q-1)$."
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "Cas, avec $u_0 > 0$",
+      "Sens"
+     ],
+     "lignes": [
+      [
+       "$q > 1$",
+       "croissante"
+      ],
+      [
+       "$0 < q < 1$",
+       "décroissante"
+      ],
+      [
+       "$q = 1$",
+       "constante"
+      ],
+      [
+       "$q < 0$",
+       "ni l’un ni l’autre"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Chercher un rang sans formule savante"
+    },
+    {
+     "t": "p",
+     "texte": "Pour savoir à partir de quel rang une suite géométrique dépasse une valeur, calcule les termes l’un après l’autre, à la calculatrice si besoin, et range-les dans un tableau."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. Une somme de 50 000 F double tous les ans. Après combien d’années dépasse-t-elle 1 000 000 F ?",
+     "corrige": [
+      "Après $n$ années, elle vaut $50\\,000 \\times 2^n$ F.",
+      "Il faut $2^n > 20$.",
+      "$2^4 = 16$ est trop petit et $2^5 = 32$ convient. Il faut 5 années."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Des intérêts simples ajoutent chaque année la même somme : la suite est arithmétique. Des intérêts composés multiplient par le même nombre : la suite est géométrique."
+    },
+    {
+     "t": "titre",
+     "texte": "Somme de termes consécutifs"
+    },
+    {
+     "t": "p",
+     "texte": "Posons $S = 1 + q + q^2 + \\dots + q^n$. Alors $qS = q + q^2 + \\dots + q^{n+1}$. En soustrayant, presque tout se simplifie : $S - qS = 1 - q^{n+1}$. Pour $q \\ne 1$, on divise par $1 - q$."
+    },
+    {
+     "t": "formule",
+     "texte": "1 + q + \\dots + q^n = \\dfrac{1 - q^{n+1}}{1 - q}"
+    },
+    {
+     "t": "retenir",
+     "texte": "Pour $q \\ne 1$, la somme est égale au premier terme multiplié par $\\dfrac{1 - q^N}{1 - q}$, où $N$ est le nombre de termes. Si $q = 1$, elle vaut $N$ fois le premier terme."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Calcule $S = 2 + 6 + 18 + \\dots + 1\\,458$.",
+     "corrige": [
+      "La raison est 3 et $1\\,458 = 2 \\times 3^6$ : il y a 7 termes.",
+      "$S = 2 \\times \\dfrac{1 - 3^7}{1 - 3} = 3^7 - 1$.",
+      "$S = 2\\,186$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pourcentages et placements"
+    },
+    {
+     "t": "p",
+     "texte": "Augmenter de $t$ pour cent, c’est multiplier par $1 + \\dfrac{t}{100}$. Diminuer de $t$ pour cent, c’est multiplier par $1 - \\dfrac{t}{100}$. Des variations répétées au même taux donnent donc une suite géométrique."
+    },
+    {
+     "t": "exemple",
+     "enonce": "Données fictives. On place 100 000 F à 6 % par an à intérêts composés. Quelle somme a-t-on après 3 ans ?",
+     "corrige": [
+      "Chaque année, la somme est multipliée par 1,06.",
+      "$C_3 = 100\\,000 \\times 1{,}06^3$.",
+      "$C_3 = 119\\,101{,}6$ F, soit environ 119 102 F."
+     ]
+    },
+    {
+     "t": "tableau",
+     "entetes": [
+      "",
+      "Arithmétique",
+      "Géométrique"
+     ],
+     "lignes": [
+      [
+       "Passage",
+       "$+r$",
+       "$\\times q$"
+      ],
+      [
+       "Terme",
+       "$u_0 + nr$",
+       "$u_0\\,q^n$"
+      ],
+      [
+       "Trois termes",
+       "$2b = a + c$",
+       "$b^2 = ac$"
+      ]
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Somme qui ne commence pas à zéro"
+    },
+    {
+     "t": "p",
+     "texte": "La formule avec le premier terme marche quel que soit le rang de départ. Repère seulement le premier terme écrit dans la somme et le nombre de termes."
+    },
+    {
+     "t": "exemple",
+     "enonce": "$(u_n)$ est géométrique, $u_0 = 1$ et $q = 2$. Calcule $u_3 + u_4 + \\dots + u_8$.",
+     "corrige": [
+      "Le premier terme de la somme est $u_3 = 8$.",
+      "Il y a $8 - 3 + 1 = 6$ termes.",
+      "La somme vaut $8 \\times \\dfrac{2^6 - 1}{2 - 1} = 8 \\times 63 = 504$."
+     ]
+    },
+    {
+     "t": "attention",
+     "texte": "Dans la formule, l’exposant de $q$ est le nombre de termes, ici 6, et non le dernier rang, 8."
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$(u_n)$ est géométrique, $u_0 = 80$ et $q = \\dfrac{1}{2}$. Calcule $u_4$ et $u_0 + \\dots + u_4$.",
+     "corrige": [
+      "$u_4 = \\dfrac{80}{16} = 5$.",
+      "Somme : $80 + 40 + 20 + 10 + 5 = 155$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trouve $x > 0$ tel que $x$, $x + 4$ et $x + 12$ soient trois termes consécutifs d’une suite géométrique.",
+     "corrige": [
+      "$(x+4)^2 = x(x+12)$, soit $8x + 16 = 12x$.",
+      "$x = 4$ : on obtient 4, 8, 16, de raison 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--f-m1-suites-4",
+   "chapitre": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+   "titre": "Exercices corrigés : les suites",
+   "redige_le": "2026-12-29",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Voici onze exercices qui reprennent les trois leçons. Commence par identifier le type de suite : presque toute la suite de la résolution en dépend."
+    },
+    {
+     "t": "titre",
+     "texte": "Comment démarrer un exercice de suites"
+    },
+    {
+     "t": "methode",
+     "titre": "Analyser l’énoncé",
+     "etapes": [
+      "Écris le premier terme et son rang.",
+      "Traduis la phrase qui fait passer d’un terme au suivant.",
+      "Décide si la suite est arithmétique, géométrique ou autre.",
+      "Si elle est autre, cherche la suite auxiliaire proposée par l’énoncé.",
+      "Vérifie ta formule sur les deux premiers termes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour s’entraîner"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$(u_n)$ est arithmétique avec $u_1 = 8$ et $r = 6$. Calcule $u_{15}$.",
+     "corrige": [
+      "$u_{15} = u_1 + 14r = 8 + 84 = 92$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "$(u_n)$ est géométrique avec $u_1 = 3$ et $q = -2$. Calcule $u_6$.",
+     "corrige": [
+      "$u_6 = u_1 q^5 = 3 \\times (-32) = -96$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Démontre par récurrence que $0 + 1 + 2 + \\dots + n = \\dfrac{n(n+1)}{2}$.",
+     "corrige": [
+      "Au rang 0, les deux membres valent 0.",
+      "Si l’égalité est vraie au rang $k$, la somme suivante vaut $\\dfrac{k(k+1)}{2} + k + 1$.",
+      "Cela donne $\\dfrac{(k+1)(k+2)}{2}$, ce qui est l’égalité au rang $k+1$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour consolider"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "La somme des $n$ premiers termes d’une suite est $S_n = 3n^2 + 2n$ pour $n \\ge 1$. On note $u_1, u_2, \\dots$ les termes. Calcule $u_1$ puis $u_n$, et donne la nature de la suite.",
+     "corrige": [
+      "$u_1 = S_1 = 5$.",
+      "Pour $n \\ge 2$ : $u_n = S_n - S_{n-1} = 6n - 1$.",
+      "La formule donne aussi 5 pour $n = 1$. La suite est arithmétique de raison 6."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "On pose $u_0 = 1$ et $u_{n+1} = 3u_n + 4$, puis $v_n = u_n + 2$. Montre que $(v_n)$ est géométrique et exprime $u_n$.",
+     "corrige": [
+      "$v_{n+1} = u_{n+1} + 2 = 3u_n + 6 = 3v_n$.",
+      "$v_0 = 3$, donc $v_n = 3 \\times 3^n = 3^{n+1}$.",
+      "$u_n = 3^{n+1} - 2$. Contrôle : $u_1 = 7$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Trois nombres consécutifs d’une suite arithmétique ont pour somme 24 et pour produit 440. Trouve-les.",
+     "corrige": [
+      "On les note $b - r$, $b$, $b + r$. La somme donne $3b = 24$, donc $b = 8$.",
+      "Le produit : $8(64 - r^2) = 440$, donc $64 - r^2 = 55$ et $r = \\pm 3$.",
+      "Les nombres sont 5, 8 et 11."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Démontre que $4^n + 2$ est divisible par 3 pour tout entier naturel $n$.",
+     "corrige": [
+      "Au rang 0 : $1 + 2 = 3$.",
+      "Si $4^k + 2 = 3a$, alors $4^k = 3a - 2$.",
+      "$4^{k+1} + 2 = 4(3a - 2) + 2 = 12a - 6 = 3(4a - 2)$.",
+      "La propriété est vraie pour tout $n$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Pour approfondir"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Deux offres de salaire annuel. Offre A : 1 200 000 F la première année, puis 60 000 F de plus chaque année. Offre B : 1 200 000 F, puis 4 % de plus chaque année. 1. Donne les salaires de l’année $n$. 2. Compare à la 2e et à la 5e année. 3. Calcule le total sur 5 ans.",
+     "corrige": [
+      "1. $a_n = 1\\,200\\,000 + 60\\,000(n - 1)$ et $b_n = 1\\,200\\,000 \\times 1{,}04^{\\,n-1}$.",
+      "2. $a_2 = 1\\,260\\,000$ et $b_2 = 1\\,248\\,000$ : A est meilleure.",
+      "$a_5 = 1\\,440\\,000$ et $b_5 \\approx 1\\,403\\,830$ : A reste meilleure.",
+      "3. Total A : $5 \\times \\dfrac{1\\,200\\,000 + 1\\,440\\,000}{2} = 6\\,600\\,000$ F.",
+      "Total B : $1\\,200\\,000 \\times \\dfrac{1{,}04^5 - 1}{0{,}04} \\approx 6\\,499\\,587$ F.",
+      "Sur 5 ans, A rapporte environ 100 000 F de plus."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Soit $u_0 = 2$ et $u_{n+1} = \\dfrac{u_n}{1 + u_n}$. 1. Montre que $u_n > 0$. 2. On pose $v_n = \\dfrac{1}{u_n}$. Montre que $(v_n)$ est arithmétique. 3. Exprime $u_n$.",
+     "corrige": [
+      "1. $u_0 = 2 > 0$. Si $u_k > 0$, alors $u_{k+1}$ est un quotient de nombres positifs.",
+      "2. $v_{n+1} = \\dfrac{1 + u_n}{u_n} = v_n + 1$. La raison est 1.",
+      "3. $v_0 = \\dfrac{1}{2}$, donc $v_n = n + \\dfrac{1}{2}$.",
+      "$u_n = \\dfrac{2}{2n + 1}$. Contrôle : $u_1 = \\dfrac{2}{3}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Démontre par récurrence que $1^2 + 2^2 + \\dots + n^2 = \\dfrac{n(n+1)(2n+1)}{6}$ pour $n \\ge 1$.",
+     "corrige": [
+      "Au rang 1 : les deux membres valent 1.",
+      "On suppose l’égalité au rang $k$ et on ajoute $(k+1)^2$.",
+      "En factorisant par $k + 1$ : $\\dfrac{(k+1)(2k^2 + k + 6k + 6)}{6}$.",
+      "Or $2k^2 + 7k + 6 = (k+2)(2k+3)$. On obtient la formule au rang $k + 1$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Données fictives. Une ville fictive compte 20 000 habitants. Chaque année, sa population augmente de 2 % et 100 personnes de plus s’y installent. On note $p_n$ la population après $n$ années. 1. Écris la relation de récurrence. 2. On pose $v_n = p_n + 5\\,000$. Montre que $(v_n)$ est géométrique. 3. Estime la population après 3 ans.",
+     "corrige": [
+      "1. $p_{n+1} = 1{,}02\\,p_n + 100$, avec $p_0 = 20\\,000$.",
+      "2. $v_{n+1} = 1{,}02\\,p_n + 5\\,100 = 1{,}02\\,(p_n + 5\\,000) = 1{,}02\\,v_n$.",
+      "La raison est $1{,}02$ et $v_0 = 25\\,000$.",
+      "3. $p_3 = 25\\,000 \\times 1{,}02^3 - 5\\,000 = 21\\,530{,}2$.",
+      "La population est d’environ 21 530 habitants."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Avant de passer au chapitre suivant"
+    },
+    {
+     "t": "liste",
+     "items": [
+      "Je sais rédiger une récurrence avec initialisation, hérédité et conclusion.",
+      "Je sais reconnaître une suite arithmétique ou géométrique.",
+      "Je sais calculer un terme à partir de n’importe quel autre.",
+      "Je sais compter les termes et calculer leur somme.",
+      "Je sais traduire un pourcentage répété par une suite géométrique."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "11E-S-mathematiques--q-m1-applications",
+   "chapitre": "11E-S-mathematiques-m1-les-applications",
+   "titre": "Quiz : les applications",
+   "questions": [
+    {
+     "q": "Laquelle de ces formules définit une application de $\\mathbb{R}$ vers $\\mathbb{R}$ ?",
+     "choix": [
+      "$x \\mapsto \\dfrac{1}{x}$",
+      "$x \\mapsto \\sqrt{x}$",
+      "$x \\mapsto x^2 + 1$",
+      "$x \\mapsto \\dfrac{1}{x-2}$"
+     ],
+     "bonne": 2,
+     "explication": "Seule $x^2 + 1$ existe pour tout réel. Les autres ne sont pas définies partout."
+    },
+    {
+     "q": "Avec $f(x) = x^2$, que vaut $f([-2 ; 1])$ ?",
+     "choix": [
+      "$[0 ; 4]$",
+      "$[1 ; 4]$",
+      "$[-4 ; 1]$",
+      "$[0 ; 1]$"
+     ],
+     "bonne": 0,
+     "explication": "$f$ décroît de 4 à 0 sur $[-2 ; 0]$, puis croît de 0 à 1. On réunit : $[0 ; 4]$."
+    },
+    {
+     "q": "Avec $f(x) = x^2$, que vaut $f^{-1}(\\{9\\})$ ?",
+     "choix": [
+      "$\\{3\\}$",
+      "$\\{-3 ; 3\\}$",
+      "$\\{81\\}$",
+      "$\\varnothing$"
+     ],
+     "bonne": 1,
+     "explication": "On cherche tous les réels de carré 9 : ce sont $-3$ et 3."
+    },
+    {
+     "q": "$f$ est injective quand :",
+     "choix": [
+      "tout élément de l’arrivée a un antécédent",
+      "tout élément du départ a une image",
+      "deux images sont toujours égales",
+      "$f(a) = f(b)$ entraîne $a = b$"
+     ],
+     "bonne": 3,
+     "explication": "C’est la définition : des images égales obligent les éléments de départ à être égaux."
+    },
+    {
+     "q": "L’application $n \\mapsto 2n$ de $\\mathbb{N}$ vers $\\mathbb{N}$ est :",
+     "choix": [
+      "surjective et non injective",
+      "injective et non surjective",
+      "bijective",
+      "ni injective ni surjective"
+     ],
+     "bonne": 1,
+     "explication": "Deux entiers différents ont des doubles différents. Mais 1 n’a pas d’antécédent."
+    },
+    {
+     "q": "$f(x) = x + 1$ et $g(x) = 3x$. Que vaut $(g \\circ f)(2)$ ?",
+     "choix": [
+      "7",
+      "8",
+      "9",
+      "18"
+     ],
+     "bonne": 2,
+     "explication": "$f(2) = 3$, puis $g(3) = 9$. On applique $f$ en premier."
+    },
+    {
+     "q": "Quelle est la réciproque de $f(x) = 4x - 8$ ?",
+     "choix": [
+      "$\\dfrac{x+8}{4}$",
+      "$\\dfrac{x}{4} - 2$",
+      "$8 - 4x$",
+      "$\\dfrac{1}{4x-8}$"
+     ],
+     "bonne": 0,
+     "explication": "$y = 4x - 8$ donne $x = \\dfrac{y+8}{4}$. Le symbole $f^{-1}$ ne désigne pas l’inverse $\\dfrac{1}{f(x)}$."
+    },
+    {
+     "q": "Pour des bijections, $(g \\circ f)^{-1}$ est égale à :",
+     "choix": [
+      "$g^{-1} \\circ f^{-1}$",
+      "$f \\circ g$",
+      "$g \\circ f$",
+      "$f^{-1} \\circ g^{-1}$"
+     ],
+     "bonne": 3,
+     "explication": "On défait d’abord la dernière application faite, qui est $g$."
+    },
+    {
+     "q": "Quelle application est bijective ?",
+     "choix": [
+      "$x^2$ de $\\mathbb{R}$ vers $\\mathbb{R}$",
+      "$x^2$ de $\\mathbb{R}$ vers $[0 ; +\\infty[$",
+      "$x^2$ de $[0 ; +\\infty[$ vers $[0 ; +\\infty[$",
+      "$x^2$ de $[0 ; +\\infty[$ vers $\\mathbb{R}$"
+     ],
+     "bonne": 2,
+     "explication": "Sur $[0 ; +\\infty[$, chaque réel positif a une seule racine carrée positive."
+    },
+    {
+     "q": "La restriction de $f$ à une partie $A$ de son ensemble de départ :",
+     "choix": [
+      "change les images des éléments de $A$",
+      "garde la même règle avec $A$ comme départ",
+      "a un ensemble de départ plus grand",
+      "est toujours bijective"
+     ],
+     "bonne": 1,
+     "explication": "Les images ne changent pas. Seul le départ devient plus petit."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m1-polynomes",
+   "chapitre": "11E-S-mathematiques-m1-fonctions-polynomes",
+   "titre": "Quiz : les fonctions polynômes",
+   "questions": [
+    {
+     "q": "Quel est le degré de $(x^2 + 1)(x^3 - x)$ ?",
+     "choix": [
+      "3",
+      "5",
+      "6",
+      "2"
+     ],
+     "bonne": 1,
+     "explication": "Les degrés s’ajoutent dans un produit : $2 + 3 = 5$."
+    },
+    {
+     "q": "Laquelle de ces expressions est un polynôme ?",
+     "choix": [
+      "$\\sqrt{x^3}$",
+      "$\\dfrac{1}{x+1}$",
+      "$x^3 - \\sqrt{2}\\,x$",
+      "$|x|$"
+     ],
+     "bonne": 2,
+     "explication": "Un coefficient peut être $\\sqrt{2}$. En revanche, la variable ne doit être ni sous une racine, ni au dénominateur."
+    },
+    {
+     "q": "Quel est le reste de la division de $x^3 + 1$ par $x - 1$ ?",
+     "choix": [
+      "2",
+      "0",
+      "1",
+      "$-2$"
+     ],
+     "bonne": 0,
+     "explication": "Le reste est la valeur en 1 : $1 + 1 = 2$."
+    },
+    {
+     "q": "Quel polynôme est divisible par $x + 2$ ?",
+     "choix": [
+      "$x^2 + 4$",
+      "$x^2 - 2x$",
+      "$x^2 + 2x + 1$",
+      "$x^2 - 4$"
+     ],
+     "bonne": 3,
+     "explication": "Il faut $P(-2) = 0$ : $4 - 4 = 0$."
+    },
+    {
+     "q": "Combien de zéros réels au plus peut avoir un polynôme non nul de degré 4 ?",
+     "choix": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "bonne": 2,
+     "explication": "Chaque zéro donne un facteur $x - a$ : il ne peut pas y en avoir plus que le degré."
+    },
+    {
+     "q": "Dans la division de $2x^3 - x + 4$ par $x - 1$ avec Horner, quels coefficients écrit-on ?",
+     "choix": [
+      "2, 0, $-1$, 4",
+      "2, $-1$, 4",
+      "2, 1, 4",
+      "2, 0, 1, 4"
+     ],
+     "bonne": 0,
+     "explication": "Le coefficient de $x^2$ est 0 et il faut l’écrire."
+    },
+    {
+     "q": "Où le trinôme $x^2 - 4x + 3$ est-il négatif ?",
+     "choix": [
+      "$]-\\infty ; 1[$",
+      "$]1 ; 3[$",
+      "$]3 ; +\\infty[$",
+      "$]-3 ; -1[$"
+     ],
+     "bonne": 1,
+     "explication": "Les racines sont 1 et 3 et le signe est contraire à celui de $a = 1$ entre elles."
+    },
+    {
+     "q": "Quel est le signe de $x^2 + x + 5$ ?",
+     "choix": [
+      "toujours négatif",
+      "change deux fois",
+      "nul en un point",
+      "toujours positif"
+     ],
+     "bonne": 3,
+     "explication": "$\\Delta = 1 - 20 = -19 < 0$ et $a = 1 > 0$."
+    },
+    {
+     "q": "Quelle factorisation de $x^3 - x^2 - 2x$ est correcte ?",
+     "choix": [
+      "$x(x-2)(x+1)$",
+      "$x(x+2)(x-1)$",
+      "$x^2(x-3)$",
+      "$(x-2)(x+1)$"
+     ],
+     "bonne": 0,
+     "explication": "On met $x$ en facteur : $x(x^2 - x - 2) = x(x-2)(x+1)$."
+    },
+    {
+     "q": "L’ensemble des solutions de $(x-1)^2 > 0$ est :",
+     "choix": [
+      "$\\mathbb{R}$",
+      "$]1 ; +\\infty[$",
+      "$\\mathbb{R} \\setminus \\{1\\}$",
+      "$\\varnothing$"
+     ],
+     "bonne": 2,
+     "explication": "Un carré est positif et ne s’annule qu’en 1."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m1-equations",
+   "chapitre": "11E-S-mathematiques-m1-equations-inequations",
+   "titre": "Quiz : les équations et inéquations",
+   "questions": [
+    {
+     "q": "Quel est le discriminant de $x^2 - 5x + 6 = 0$ ?",
+     "choix": [
+      "$-1$",
+      "1",
+      "49",
+      "25"
+     ],
+     "bonne": 1,
+     "explication": "$\\Delta = 25 - 24 = 1$."
+    },
+    {
+     "q": "Quelle est la somme des racines de $2x^2 - 10x + 3 = 0$ ?",
+     "choix": [
+      "10",
+      "$-5$",
+      "$\\dfrac{3}{2}$",
+      "5"
+     ],
+     "bonne": 3,
+     "explication": "La somme vaut $-\\dfrac{b}{a} = \\dfrac{10}{2} = 5$."
+    },
+    {
+     "q": "L’ensemble des solutions de $x^2 - 9 \\le 0$ est :",
+     "choix": [
+      "$[-3 ; 3]$",
+      "$]-\\infty ; 3]$",
+      "$\\{-3 ; 3\\}$",
+      "$[0 ; 3]$"
+     ],
+     "bonne": 0,
+     "explication": "Le trinôme est négatif entre ses racines $-3$ et 3."
+    },
+    {
+     "q": "Combien de solutions réelles a $x^4 + 5x^2 + 4 = 0$ ?",
+     "choix": [
+      "4",
+      "2",
+      "0",
+      "1"
+     ],
+     "bonne": 2,
+     "explication": "Pour tout réel $x$, le premier membre vaut au moins 4."
+    },
+    {
+     "q": "Combien de solutions réelles a $x^4 - 4x^2 = 0$ ?",
+     "choix": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ],
+     "bonne": 1,
+     "explication": "$x^2(x^2 - 4) = 0$ donne 0, 2 et $-2$."
+    },
+    {
+     "q": "Quelle est une racine évidente de $x^3 + 2x^2 - x - 2$ ?",
+     "choix": [
+      "0",
+      "2",
+      "3",
+      "1"
+     ],
+     "bonne": 3,
+     "explication": "$1 + 2 - 1 - 2 = 0$."
+    },
+    {
+     "q": "Les solutions de $\\sqrt{x} = x - 2$ sont :",
+     "choix": [
+      "1 et 4",
+      "1 seulement",
+      "4 seulement",
+      "aucune"
+     ],
+     "bonne": 2,
+     "explication": "Il faut $x \\ge 2$. $x = (x-2)^2$ donne 1 ou 4, et seul 4 convient."
+    },
+    {
+     "q": "Les solutions de $\\sin x = 0$ sont :",
+     "choix": [
+      "$k\\pi$",
+      "$2k\\pi$",
+      "$\\dfrac{\\pi}{2} + k\\pi$",
+      "$\\dfrac{\\pi}{2} + 2k\\pi$"
+     ],
+     "bonne": 0,
+     "explication": "Le point du cercle a une ordonnée nulle tous les demi-tours."
+    },
+    {
+     "q": "Dans $[0 ; 2\\pi[$, combien de solutions a $\\cos x = -\\dfrac{1}{2}$ ?",
+     "choix": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ],
+     "bonne": 2,
+     "explication": "Ce sont $\\dfrac{2\\pi}{3}$ et $\\dfrac{4\\pi}{3}$."
+    },
+    {
+     "q": "Dans $[0 ; 2\\pi[$, que donne $\\cos x > 0$ ?",
+     "choix": [
+      "$]0 ; \\pi[$",
+      "$\\left[0 ; \\dfrac{\\pi}{2}\\right[ \\cup \\left]\\dfrac{3\\pi}{2} ; 2\\pi\\right[$",
+      "$\\left]\\dfrac{\\pi}{2} ; \\dfrac{3\\pi}{2}\\right[$",
+      "$]\\pi ; 2\\pi[$"
+     ],
+     "bonne": 1,
+     "explication": "Le cosinus est positif pour les points à droite de l’axe vertical."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m1-trigonometrie",
+   "chapitre": "11E-S-mathematiques-m1-trigonometrie",
+   "titre": "Quiz : la trigonométrie",
+   "questions": [
+    {
+     "q": "Combien de radians vaut $60^\\circ$ ?",
+     "choix": [
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{2\\pi}{3}$"
+     ],
+     "bonne": 1,
+     "explication": "$60 \\times \\dfrac{\\pi}{180} = \\dfrac{\\pi}{3}$."
+    },
+    {
+     "q": "Quelle est la mesure principale de $\\dfrac{9\\pi}{4}$ ?",
+     "choix": [
+      "$-\\dfrac{\\pi}{4}$",
+      "$\\dfrac{9\\pi}{4}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{3\\pi}{4}$"
+     ],
+     "bonne": 2,
+     "explication": "On retranche $2\\pi$ : $\\dfrac{9\\pi}{4} - \\dfrac{8\\pi}{4} = \\dfrac{\\pi}{4}$."
+    },
+    {
+     "q": "$\\cos(a+b)$ est égal à :",
+     "choix": [
+      "$\\cos a \\cos b - \\sin a \\sin b$",
+      "$\\cos a \\cos b + \\sin a \\sin b$",
+      "$\\cos a + \\cos b$",
+      "$\\sin a \\cos b + \\cos a \\sin b$"
+     ],
+     "bonne": 0,
+     "explication": "C’est la formule d’addition, avec un signe moins."
+    },
+    {
+     "q": "$\\sin 2x$ est égal à :",
+     "choix": [
+      "$2\\sin x$",
+      "$\\sin^2 x$",
+      "$1 - 2\\cos^2 x$",
+      "$2\\sin x\\cos x$"
+     ],
+     "bonne": 3,
+     "explication": "On prend $a = b = x$ dans $\\sin(a+b)$."
+    },
+    {
+     "q": "Quelle fonction est paire ?",
+     "choix": [
+      "$\\sin x$",
+      "$\\tan x$",
+      "$x^2\\cos x$",
+      "$x\\cos x$"
+     ],
+     "bonne": 2,
+     "explication": "$(-x)^2\\cos(-x) = x^2\\cos x$."
+    },
+    {
+     "q": "Quelle est la plus petite période de $\\cos 4x$ ?",
+     "choix": [
+      "$2\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$8\\pi$",
+      "$\\dfrac{\\pi}{4}$"
+     ],
+     "bonne": 1,
+     "explication": "$\\dfrac{2\\pi}{4} = \\dfrac{\\pi}{2}$."
+    },
+    {
+     "q": "$\\sin(\\pi - x)$ est égal à :",
+     "choix": [
+      "$\\sin x$",
+      "$-\\sin x$",
+      "$\\cos x$",
+      "$-\\cos x$"
+     ],
+     "bonne": 0,
+     "explication": "Les deux points du cercle ont la même ordonnée."
+    },
+    {
+     "q": "Les solutions de $\\cos x = 1$ sont :",
+     "choix": [
+      "$k\\pi$",
+      "$\\dfrac{\\pi}{2} + 2k\\pi$",
+      "$\\pi + 2k\\pi$",
+      "$2k\\pi$"
+     ],
+     "bonne": 3,
+     "explication": "Le cosinus vaut 1 seulement au point de départ, à des tours près."
+    },
+    {
+     "q": "Quel est le maximum de $3\\cos x + 4\\sin x$ ?",
+     "choix": [
+      "7",
+      "5",
+      "25",
+      "4"
+     ],
+     "bonne": 1,
+     "explication": "Le maximum est $\\sqrt{3^2 + 4^2} = 5$."
+    },
+    {
+     "q": "Dans $[0 ; 2\\pi[$, les solutions de $\\sin x < 0$ forment :",
+     "choix": [
+      "$]0 ; \\pi[$",
+      "$\\left]\\dfrac{\\pi}{2} ; \\dfrac{3\\pi}{2}\\right[$",
+      "$]\\pi ; 2\\pi[$",
+      "$[\\pi ; 2\\pi[$"
+     ],
+     "bonne": 2,
+     "explication": "Le sinus est négatif sur la moitié basse du cercle, et nul en $\\pi$, qu’on exclut."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m1-limites",
+   "chapitre": "11E-S-mathematiques-m1-limite-continuite-et-derivation",
+   "titre": "Quiz : limite, continuité et dérivation",
+   "questions": [
+    {
+     "q": "Quelle est la limite en 2 de $x^2 - 3x + 5$ ?",
+     "choix": [
+      "5",
+      "3",
+      "7",
+      "15"
+     ],
+     "bonne": 1,
+     "explication": "C’est un polynôme : $4 - 6 + 5 = 3$."
+    },
+    {
+     "q": "Quelle est la limite en 1 de $\\dfrac{x^2 - 1}{x - 1}$ ?",
+     "choix": [
+      "0",
+      "1",
+      "2",
+      "elle n’existe pas"
+     ],
+     "bonne": 2,
+     "explication": "Le quotient vaut $x + 1$ pour $x \\ne 1$."
+    },
+    {
+     "q": "Quelle est la limite à gauche en 0 de $\\dfrac{1}{x}$ ?",
+     "choix": [
+      "$-\\infty$",
+      "$+\\infty$",
+      "0",
+      "1"
+     ],
+     "bonne": 0,
+     "explication": "Le dénominateur tend vers 0 en restant négatif."
+    },
+    {
+     "q": "$f$ est continue en $a$ quand :",
+     "choix": [
+      "$f(a)$ existe",
+      "la limite en $a$ existe",
+      "$f$ est définie autour de $a$",
+      "la limite en $a$ vaut $f(a)$"
+     ],
+     "bonne": 3,
+     "explication": "Il faut que la limite existe et soit égale à la valeur."
+    },
+    {
+     "q": "Quelle affirmation est vraie ?",
+     "choix": [
+      "Toute fonction continue est dérivable",
+      "Toute fonction dérivable est continue",
+      "La valeur absolue est dérivable en 0",
+      "La partie entière est continue en 1"
+     ],
+     "bonne": 1,
+     "explication": "La dérivabilité entraîne la continuité, pas l’inverse."
+    },
+    {
+     "q": "Quel est le coefficient directeur de la tangente à $y = x^3$ en $x = 2$ ?",
+     "choix": [
+      "8",
+      "6",
+      "12",
+      "4"
+     ],
+     "bonne": 2,
+     "explication": "$f'(x) = 3x^2$, donc $f'(2) = 12$."
+    },
+    {
+     "q": "Quelle est la dérivée de $(2x+1)^3$ ?",
+     "choix": [
+      "$3(2x+1)^2$",
+      "$6x^2$",
+      "$2(2x+1)^3$",
+      "$6(2x+1)^2$"
+     ],
+     "bonne": 3,
+     "explication": "On multiplie par la dérivée de $2x+1$, qui vaut 2."
+    },
+    {
+     "q": "Quelle est la dérivée seconde de $x^4$ ?",
+     "choix": [
+      "$12x^2$",
+      "$4x^3$",
+      "$24x$",
+      "$12x^3$"
+     ],
+     "bonne": 0,
+     "explication": "On dérive $4x^3$ et on obtient $12x^2$."
+    },
+    {
+     "q": "Quelle est la limite en 0 de $\\dfrac{\\sin 5x}{x}$ ?",
+     "choix": [
+      "1",
+      "0",
+      "5",
+      "$\\dfrac{1}{5}$"
+     ],
+     "bonne": 2,
+     "explication": "On écrit $5 \\times \\dfrac{\\sin 5x}{5x}$."
+    },
+    {
+     "q": "La tangente à la courbe en $a$ est horizontale quand :",
+     "choix": [
+      "$f(a) = 0$",
+      "$f'(a) = 0$",
+      "$f'(a) = 1$",
+      "$f''(a) = 0$"
+     ],
+     "bonne": 1,
+     "explication": "Une droite horizontale a un coefficient directeur nul."
+    }
+   ]
+  },
+  {
+   "id": "11E-S-mathematiques--q-m1-suites",
+   "chapitre": "11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques",
+   "titre": "Quiz : les suites arithmétiques et géométriques",
+   "questions": [
+    {
+     "q": "$u_0 = 1$ et $u_{n+1} = 2u_n + 3$. Que vaut $u_2$ ?",
+     "choix": [
+      "5",
+      "13",
+      "9",
+      "29"
+     ],
+     "bonne": 1,
+     "explication": "$u_1 = 5$, puis $u_2 = 13$."
+    },
+    {
+     "q": "Que vérifie-t-on dans l’initialisation d’une récurrence ?",
+     "choix": [
+      "La propriété au rang suivant",
+      "La propriété pour tous les rangs",
+      "La propriété au premier rang",
+      "La formule de la somme"
+     ],
+     "bonne": 2,
+     "explication": "L’initialisation établit le point de départ de la chaîne."
+    },
+    {
+     "q": "$(u_n)$ est arithmétique, $u_0 = 3$ et $r = 5$. Que vaut $u_{10}$ ?",
+     "choix": [
+      "53",
+      "48",
+      "58",
+      "35"
+     ],
+     "bonne": 0,
+     "explication": "$u_{10} = 3 + 10 \\times 5 = 53$."
+    },
+    {
+     "q": "Combien y a-t-il de termes de $u_5$ à $u_{20}$ ?",
+     "choix": [
+      "14",
+      "15",
+      "17",
+      "16"
+     ],
+     "bonne": 3,
+     "explication": "$20 - 5 + 1 = 16$."
+    },
+    {
+     "q": "Que vaut $1 + 2 + \\dots + 100$ ?",
+     "choix": [
+      "5 000",
+      "10 100",
+      "5 050",
+      "4 950"
+     ],
+     "bonne": 2,
+     "explication": "$\\dfrac{100 \\times 101}{2} = 5\\,050$."
+    },
+    {
+     "q": "$(u_n)$ est géométrique, $u_0 = 2$ et $q = 3$. Que vaut $u_4$ ?",
+     "choix": [
+      "24",
+      "162",
+      "486",
+      "14"
+     ],
+     "bonne": 1,
+     "explication": "$2 \\times 3^4 = 162$."
+    },
+    {
+     "q": "Une baisse de 20 % correspond à une multiplication par :",
+     "choix": [
+      "0,8",
+      "0,2",
+      "1,2",
+      "$-20$"
+     ],
+     "bonne": 0,
+     "explication": "$1 - \\dfrac{20}{100} = 0{,}8$."
+    },
+    {
+     "q": "Que vaut $1 + 3 + 9 + 27 + 81$ ?",
+     "choix": [
+      "120",
+      "243",
+      "242",
+      "121"
+     ],
+     "bonne": 3,
+     "explication": "$\\dfrac{3^5 - 1}{3 - 1} = 121$."
+    },
+    {
+     "q": "Quelle suite est géométrique ?",
+     "choix": [
+      "$u_n = 3n + 1$",
+      "$u_n = n^3$",
+      "$u_n = \\dfrac{4}{5^n}$",
+      "$u_n = 2^n + 1$"
+     ],
+     "bonne": 2,
+     "explication": "On passe d’un terme au suivant en multipliant par $\\dfrac{1}{5}$."
+    },
+    {
+     "q": "Les nombres 2, $x$, 18 sont consécutifs dans une suite géométrique à termes positifs. Que vaut $x$ ?",
+     "choix": [
+      "10",
+      "6",
+      "8",
+      "36"
+     ],
+     "bonne": 1,
+     "explication": "$x^2 = 36$ et $x > 0$, donc $x = 6$."
+    }
+   ]
+  }
+ ],
+ "sujets": []
+}

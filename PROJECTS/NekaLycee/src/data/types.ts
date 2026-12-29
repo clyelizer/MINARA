@@ -37,9 +37,13 @@ export interface Epreuve { epreuve: string; matiere: string; coefficient: number
 
 /** Texte : $...$ délimite une formule en ligne. */
 export type Bloc =
-  | { t: 'titre' | 'p' | 'formule' | 'retenir'; texte: string }
+  | { t: 'titre' | 'p' | 'formule' | 'retenir' | 'definition' | 'attention'; texte: string }
   | { t: 'liste'; items: string[] }
-  | { t: 'exercice'; enonce: string; corrige: string }
+  | { t: 'methode'; titre: string; etapes: string[] }
+  | { t: 'tableau'; entetes: string[]; lignes: string[][] }
+  | { t: 'exemple'; enonce: string; corrige: string[] }
+  /** niveau : 1 application, 2 consolidation, 3 approfondissement. */
+  | { t: 'exercice'; niveau?: 1 | 2 | 3; enonce: string; corrige: string | string[] }
 export interface QuestionQuiz { q: string; choix: string[]; bonne: number; explication: string }
 export interface Quiz { id: string; titre: string; chapitre?: string; questions: QuestionQuiz[] }
 /** Un fichier de contenu/ : tout ce que l'équipe a rédigé pour une matière. */
