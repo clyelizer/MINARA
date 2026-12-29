@@ -4,7 +4,7 @@ import { CLASSES, SOURCES, TYPES, chapitre, classe, matiere, matieresDe, type So
 import { nouvelId } from '@/store/db'
 import { Avis, Etiquette, Icone, Vide } from '@/ui'
 import { Champ, ETATS, LienExterne, Page, TiroirMotif, dateHeure, nomDe, tonEtat, useOperation, type Contexte } from './commun'
-import { ACTIONS, DROITS, actionsPossibles, agir, creer, erreursSaisie, modifier, peut, type Action, type Droits, type RessourceEquipe, type Saisie } from './regles'
+import { ACTIONS, DROITS, actionsPossibles, agir, creer, erreursSaisie, modifier, peutCreer, type Action, type Droits, type RessourceEquipe, type Saisie } from './regles'
 import { executer } from './store'
 
 const LISTE = { vers: '/equipe/ressources', texte: 'Ressources' }
@@ -12,8 +12,8 @@ export const Lignes = ({ l, etat }: { l: RessourceEquipe[]; etat: Contexte['etat
   <ul className="lignes">{l.map((r) => <li key={r.id} className="ligne"><Link to={`/equipe/ressources/${r.id}`}><span className="txt"><strong>{r.titre}</strong><span>{TYPES[r.type]}, {classe(r.classe)?.court}, {matiere(r.matiere)?.nom}. {nomDe(etat, r.auteur)}</span></span><Etiquette ton={tonEtat(r.etat)}>{ETATS[r.etat]}</Etiquette><Icone nom="caret-right" /></Link></li>)}</ul>
 )
 export const Liste = () => (
-  <Page titre="Ressources" sous="Du brouillon à la publication" action={({ moi }) => peut(moi, 'resource.create') && <Link className="btn principal" to="/equipe/ressources/nouvelle"><Icone nom="plus" />Créer un brouillon</Link>}>
-    {({ etat, moi }) => etat.ressources.length ? <Lignes etat={etat} l={[...etat.ressources].reverse()} /> : <Vide>{peut(moi, 'resource.create') ? 'Aucune ressource pour l’instant. Créez un premier brouillon.' : 'Aucune ressource pour l’instant. Ce compte ne peut pas en créer : choisissez le Compte Contribution.'}</Vide>}
+  <Page titre="Ressources" sous="Du brouillon à la publication" action={({ moi }) => peutCreer(moi) && <Link className="btn principal" to="/equipe/ressources/nouvelle"><Icone nom="plus" />Créer un brouillon</Link>}>
+    {({ etat, moi }) => etat.ressources.length ? <Lignes etat={etat} l={[...etat.ressources].reverse()} /> : <Vide>{peutCreer(moi) ? 'Aucune ressource pour l’instant. Créez un premier brouillon.' : 'Aucune ressource pour l’instant. Ce compte n’a pas la permission d’en créer.'}</Vide>}
   </Page>
 )
 
@@ -34,12 +34,12 @@ export function Edition() {
   return <Page titre={id ? 'Modifier la ressource' : 'Nouveau brouillon'} retour={id ? { vers: `/equipe/ressources/${id}`, texte: 'Ressource' } : LISTE}>{({ etat, moi }) => {
     const r = etat.ressources.find((x) => x.id === id)
     if (id && !r) return <Vide>Cette ressource n’existe pas.</Vide>
-    if (!peut(moi, 'resource.create') || (r && (r.auteur !== moi.id || (r.etat !== 'draft' && r.etat !== 'rejected')))) return <Vide>{r ? 'Seul l’auteur modifie sa ressource, avant l’envoi ou après une demande de correction.' : 'Ce compte ne peut pas créer de ressource.'}</Vide>
-    return <Formulaire key={moi.id} moi={moi.id} r={r} />
+    if (!peutCreer(moi, r?.type) || (r && (r.auteur !== moi.id || (r.etat !== 'draft' && r.etat !== 'rejected')))) return <Vide>{r ? 'Seul l’auteur modifie sa ressource, avant l’envoi ou après une demande de correction.' : 'Ce compte n’a pas la permission de créer. L’administrateur peut la donner dans « Comptes et permissions ».'}</Vide>
+    return <Formulaire key={moi.id} moi={moi.id} r={r} types={(Object.keys(TYPES) as TypeRessource[]).filter((t) => peutCreer(moi, t))} />
   }}</Page>
 }
-function Formulaire({ moi, r }: { moi: string; r?: RessourceEquipe }) {
-  const [s, set] = useState<Saisie>(r ?? VIDE)
+function Formulaire({ moi, r, types }: { moi: string; r?: RessourceEquipe; types: TypeRessource[] }) {
+  const [s, set] = useState<Saisie>(r ?? { ...VIDE, type: types.includes('course') ? 'course' : types[0] })
   const [tente, setTente] = useState(false)
   const { lancer, occupe, retour } = useOperation()
   const aller = useNavigate()
@@ -57,7 +57,7 @@ function Formulaire({ moi, r }: { moi: string; r?: RessourceEquipe }) {
     <form className="eq-form" noValidate onSubmit={(e) => { e.preventDefault(); void envoyer(e.currentTarget) }}>
       <Champ nom="Titre" erreur={err.titre}>{texte('titre')}</Champ>
       <div className="grille-2">
-        <Champ nom="Type"><select className="saisie" value={s.type} onChange={(e) => maj({ type: e.target.value as TypeRessource })}>{Object.entries(TYPES).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></Champ>
+        <Champ nom="Type"><select className="saisie" value={s.type} onChange={(e) => maj({ type: e.target.value as TypeRessource })}>{types.map((k) => <option key={k} value={k}>{TYPES[k]}</option>)}</select></Champ>
         <Champ nom="Classe" erreur={err.classe}><select className="saisie" value={s.classe} aria-invalid={!!err.classe} onChange={(e) => maj({ classe: e.target.value, matiere: '', chapitre: undefined })}><option value="">Choisir</option>{CLASSES.map((c) => <option key={c.id} value={c.id}>{c.nom}</option>)}</select></Champ>
         <Champ nom="Matière" erreur={err.matiere} aide={s.classe && !matieresDe(s.classe).length ? 'Aucune matière recensée pour cette classe.' : undefined}><select className="saisie" value={s.matiere} disabled={!s.classe} aria-invalid={!!err.matiere} onChange={(e) => maj({ matiere: e.target.value, chapitre: undefined })}><option value="">Choisir</option>{matieresDe(s.classe).map((x) => <option key={x.id} value={x.id}>{x.nom}</option>)}</select></Champ>
         <Champ nom="Chapitre, facultatif" aide={m && !m.modules.length ? 'Aucun chapitre recensé pour cette matière.' : undefined}><select className="saisie" value={s.chapitre ?? ''} disabled={!m?.modules.length} onChange={(e) => maj({ chapitre: e.target.value || undefined })}><option value="">Toute la matière</option>{m?.modules.map((mo) => <optgroup key={mo.id} label={mo.titre}>{mo.chapitres.map((c) => <option key={c.id} value={c.id}>{c.titre}</option>)}</optgroup>)}</select></Champ>
@@ -87,7 +87,7 @@ export function Fiche() {
     const possibles = actionsPossibles(etat, moi.id, id)
     const faire = (a: Action, motif?: string) => lancer(() => executer((e) => agir(e, moi.id, id, a, Date.now(), motif)))
     const positives = possibles.filter((a) => a !== 'refuser' && a !== 'retirer')
-    const enCorrection = r.auteur === moi.id && (r.etat === 'draft' || r.etat === 'rejected') && peut(moi, 'resource.create')
+    const enCorrection = r.auteur === moi.id && (r.etat === 'draft' || r.etat === 'rejected') && peutCreer(moi, r.type)
     const refus = r.etat === 'rejected' ? r.relectures.findLast((x) => x.avis === 'refuse') : undefined
     const lu = (g: 'contenu' | 'droits') => r.relectures.find((x) => x.genre === g && x.avis === 'approuve')
     const etapes: [boolean, string][] = [

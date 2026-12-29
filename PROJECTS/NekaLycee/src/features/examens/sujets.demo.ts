@@ -1,11 +1,13 @@
 import { matiere as uneMatiere } from '@/data'
 import rediges from '@/data/contenu.sujets.json'
 import { lot } from '@/data/fiches'
+import type { Figure, Ressource, TableauSujet } from '@/data'
 // Sujets originaux écrits pour essayer le simulateur : démonstration, non relus par un enseignant.
 // Aucune durée, aucun coefficient ni barème : rien de tel n'est sourcé.
 export interface Question { id: string; enonce: string; corrige: string[] }
-export interface Exercice { id: string; titre: string; enonce: string; formule?: string; questions: Question[] }
-export interface Sujet { id: string; titre: string; type: 'Devoir' | 'Composition' | 'Sujet d’entraînement'; matiere: string; classes: string[]; exercices: Exercice[] }
+export interface Exercice { id: string; titre: string; enonce: string; formule?: string; figures?: Figure[]; tableaux?: TableauSujet[]; questions: Question[] }
+export interface Sujet { id: string; titre: string; type: 'Devoir' | 'Composition' | 'Sujet d’entraînement' | 'Sujet du bac'; matiere: string; classes: string[]; annee?: number; source?: { nom?: string; url: string }; consignes?: string[]; exercices: Exercice[] }
+export const estBac = (s: Sujet) => s.type === 'Sujet du bac'
 
 const r = String.raw
 
@@ -91,9 +93,9 @@ export const SUJETS: Sujet[] = [
     ],
   },
   // Plan seulement, énoncés vides : chargerSujet apporte le texte.
-  ...(rediges as [string, string, Sujet['type'], [string, number][]][]).map(([id, titre, type, ex]): Sujet => {
+  ...(rediges as unknown as [string, string, Sujet['type'], [string, number][], number?, string?][]).map(([id, titre, type, ex, annee, url]): Sujet => {
     const m = uneMatiere(id.split('--')[0])!
-    return { id, titre, type, matiere: m.nom, classes: [m.classe], exercices: ex.map(([t, n], i) => ({ id: `e${i + 1}`, titre: t, enonce: '', questions: Array.from({ length: n }, (_, j) => ({ id: `e${i + 1}q${j + 1}`, enonce: '', corrige: [] })) })) }
+    return { id, titre, type, matiere: m.nom, classes: [m.classe], ...(annee && { annee }), ...(url && { source: { url } }), exercices: ex.map(([t, n], i) => ({ id: `e${i + 1}`, titre: t, enonce: '', questions: Array.from({ length: n }, (_, j) => ({ id: `e${i + 1}q${j + 1}`, enonce: '', corrige: [] })) })) }
   }),
 ]
 export const sujet = (id: string | undefined) => SUJETS.find((s) => s.id === id)
@@ -102,8 +104,11 @@ export async function chargerSujet(id: string): Promise<Sujet | undefined> {
   const s = sujet(id)
   if (!s || !id.includes('--s-')) return s
   const x = (await lot(id.split('--')[0]))?.sujets?.find((y) => y.id === id)
-  return x && { ...s, exercices: x.exercices.map((e, i) => ({ ...e, id: `e${i + 1}`, questions: e.questions.map((q, j) => ({ ...q, id: `e${i + 1}q${j + 1}` })) })) }
+  return x && { ...s, consignes: x.consignes, source: x.source, exercices: x.exercices.map((e, i) => ({ ...e, id: `e${i + 1}`, questions: e.questions.map((q, j) => ({ ...q, id: `e${i + 1}q${j + 1}` })) })) }
 }
+/** Un lien externe disparaît des listes dès que son sujet est recopié dans l'application. */
+const RECOPIES = new Set(SUJETS.flatMap((s) => (s.source ? [s.source.url] : [])))
+export const pasRecopie = (r: Ressource) => !r.url || !RECOPIES.has(r.url)
 export const sujetsDe = (classe: string) => SUJETS.filter((s) => s.classes.includes(classe))
 export interface Etape { exercice: Exercice; numeroExercice: number; question: Question; numero: number }
 export const etapes = (s: Sujet): Etape[] => s.exercices.flatMap((exercice, i) => exercice.questions.map((question, j) => ({ exercice, numeroExercice: i + 1, question, numero: j + 1 })))

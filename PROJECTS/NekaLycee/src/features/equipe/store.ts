@@ -2,11 +2,11 @@ import { change, db, useLecture, type Signalement } from '@/store/db'
 import { Refus, etatInitial, traiterSignalement, verifierJournal, type Etat, type EtatSignalement } from './regles'
 
 // Mode démonstration : tout reste dans ce navigateur. Le branchement Supabase remplacera ce seul fichier.
-const CLE = 'equipe:etat', ACTEUR = 'equipe:acteur'
+const CLE = 'equipe:etat2', ACTEUR = 'equipe:acteur'
 export const useEquipe = () => useLecture('divers', async () => {
   const b = await db()
   const etat = ((await b.get('divers', CLE)) as Etat | undefined) ?? etatInitial()
-  const acteur = ((await b.get('divers', ACTEUR)) as string | undefined) ?? 'contrib'
+  const acteur = ((await b.get('divers', ACTEUR)) as string | undefined) ?? 'admin'
   return { etat, moi: etat.personnes.find((p) => p.id === acteur) ?? etat.personnes[0] }
 })
 export async function choisirActeur(id: string) { await (await db()).put('divers', id, ACTEUR); change('divers') }

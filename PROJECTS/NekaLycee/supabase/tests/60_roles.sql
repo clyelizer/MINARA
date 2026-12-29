@@ -1,0 +1,27 @@
+-- Rôles et permissions données une par une
+reset role; insert into auth.users values('00000000-0000-0000-0000-0000000000a1');
+select tests.verifier('compte neuf : étudiant et profil', (select array_agg(role_code)=array['student'] from user_roles where user_id='00000000-0000-0000-0000-0000000000a1') and exists(select 1 from profiles where user_id='00000000-0000-0000-0000-0000000000a1'));
+select tests.verifier('trois rôles seulement', (select count(*) from roles)=3);
+set role authenticated; set t.aal='aal2'; set t.uid='00000000-0000-0000-0000-0000000000a1';
+select tests.refuser('étudiant crée un cours', 'row-level security', $q$ insert into resources(country_code,kind,title,source_id,external_url,created_by) values('ML','course','C','50000000-0000-0000-0000-000000000001','https://exemple.test',auth.uid()) $q$);
+select tests.refuser('étudiant se donne une permission', 'row-level security', $q$ insert into user_permissions(user_id,permission_code) values(auth.uid(),'course.create') $q$);
+select tests.refuser('étudiant devient contributeur seul', 'row-level security', $q$ insert into user_roles(user_id,role_code) values(auth.uid(),'contributor') $q$);
+set t.uid='00000000-0000-0000-0000-000000000009';
+insert into user_permissions(user_id,permission_code) values('00000000-0000-0000-0000-0000000000a1','course.create');
+set t.uid='00000000-0000-0000-0000-0000000000a1';
+select tests.verifier('permission sans rôle de contributeur : sans effet', not has_permission('course.create','ML'));
+set t.uid='00000000-0000-0000-0000-000000000009';
+insert into user_roles(user_id,role_code) values('00000000-0000-0000-0000-0000000000a1','contributor');
+select tests.refuser('permission réservée à l’administrateur', 'row-level security', $q$ insert into user_permissions(user_id,permission_code) values('00000000-0000-0000-0000-0000000000a1','role.assign') $q$);
+select tests.refuser('administrateur se donne une permission', 'row-level security', $q$ insert into user_permissions(user_id,permission_code) values(auth.uid(),'exam.create') $q$);
+set t.uid='00000000-0000-0000-0000-0000000000a1';
+insert into resources(id,country_code,kind,title,source_id,external_url,created_by) values('90000000-0000-0000-0000-0000000000a1','ML','course','Cours','50000000-0000-0000-0000-000000000001','https://exemple.test',auth.uid());
+select tests.refuser('permission des cours utilisée pour un examen', 'row-level security', $q$ insert into resources(country_code,kind,title,source_id,external_url,created_by) values('ML','exam','E','50000000-0000-0000-0000-000000000001','https://exemple.test',auth.uid()) $q$);
+select tests.refuser('cours changé en examen', 'row-level security', $q$ update resources set kind='exam' where id='90000000-0000-0000-0000-0000000000a1' $q$);
+set t.uid='00000000-0000-0000-0000-000000000009';
+update user_permissions set revoked_at=now() where user_id='00000000-0000-0000-0000-0000000000a1';
+set t.uid='00000000-0000-0000-0000-0000000000a1';
+select tests.verifier('permission retirée', not has_permission('course.create','ML'));
+reset role;
+select tests.verifier('attributions au journal', count(*)>=2) from audit_log where entity='user_permissions' and actor='00000000-0000-0000-0000-000000000009';
+set role authenticated;

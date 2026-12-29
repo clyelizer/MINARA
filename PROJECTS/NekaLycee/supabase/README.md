@@ -3,6 +3,7 @@
 | Fichier | Rôle |
 |---|---|
 | `migrations/20261229000000_socle.sql` | Tables, vues, déclencheurs, règles d'accès |
+| `migrations/20261230000000_roles.sql` | Trois rôles (étudiant, contributeur, administrateur) et permissions données une par une |
 | `generer-seed.mjs` | Produit `seed.sql` depuis `src/data/referentiel.json` |
 | `seed.sql` | Référentiel malien provisoire : version `draft`, donc invisible du public. Aucun coefficient, aucune durée |
 | `tests/executer.sh` | Rejoue tout sur un PostgreSQL local jetable, code de sortie non nul au premier échec |
@@ -20,8 +21,8 @@ supabase/tests/executer.sh        # PostgreSQL 16 requis ; PG_BIN, PG_DOSSIER et
 2. `npx supabase link --project-ref <référence>`, puis `npx supabase db push` pour la migration.
 3. Charger `seed.sql` depuis l'éditeur SQL ou avec `psql`.
 4. Activer la double authentification et créer les comptes de l'équipe.
-5. Attribuer le premier `super_admin` depuis l'éditeur SQL : l'application interdit de s'attribuer un rôle.
-   `insert into user_roles (user_id, role_code) values ('<identifiant>', 'super_admin');`
+5. Attribuer le premier `admin` depuis l'éditeur SQL : l'application interdit de s'attribuer un rôle.
+   `insert into user_roles (user_id, role_code) values ('<identifiant>', 'admin');`
 6. L'application n'utilisera que l'URL du projet et la clé publique. La clé d'administration ne va jamais dans le navigateur ni dans le dépôt.
 
 ## Pas encore testé ou écrit

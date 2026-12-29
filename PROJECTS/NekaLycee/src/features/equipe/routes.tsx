@@ -1,5 +1,5 @@
 import { Link, Route, Routes } from 'react-router-dom'
-import { EnTete, Icone, Vide, type NomIcone } from '@/ui'
+import { Avis, EnTete, Icone, Vide, type NomIcone } from '@/ui'
 import { Page } from './commun'
 import { FicheImport, ListeImports, NouvelImport } from './Palmares'
 import { actionsPossibles, peut } from './regles'
@@ -19,9 +19,11 @@ function Sommaire() {
       ['relecture', 'File de relecture', enFile ? `${enFile} à traiter avec ce compte` : 'Rien à traiter avec ce compte', 'clipboard-text'],
       ['palmares', 'Imports du palmarès', imports ? `${imports} à publier avec ce compte` : 'Importer une liste officielle sans identités', 'ranking'],
       ['signalements', 'Signalements', !peut(moi, 'claim.handle') ? 'Non accessible avec ce compte' : ouverts ? `${ouverts} en cours` : 'Aucun en cours', 'flag'],
-      ['comptes', 'Comptes et rôles', 'Qui peut faire quoi', 'users-three'],
+      ['comptes', 'Comptes et permissions', peut(moi, 'user.manage') ? 'Donner ou retirer le droit de créer, relire, publier' : 'Réservé à l’administrateur', 'users-three'],
       ['journal', 'Journal', 'Historique des décisions', 'clock-counter-clockwise'],
     ]
+    if (moi.role === 'admin') l.unshift(...l.splice(4, 1))
+    if (moi.role === 'student') return <Avis icone="lock-simple">Un étudiant n’a pas accès à cet espace. Il utilise les cours, les examens et la bibliothèque, avec ou sans compte.</Avis>
     return <ul className="lignes">{l.map(([v, t, d, i]) => <li key={v} className="ligne"><Link to={`/equipe/${v}`}><Icone nom={i} /><span className="txt"><strong>{t}</strong><span>{d}</span></span><Icone nom="caret-right" /></Link></li>)}</ul>
   }}</Page>
 }

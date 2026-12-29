@@ -9138,6 +9138,1319 @@
      "formule": "f(t) = 8\\left(e^{-t/4} - e^{-t}\\right)"
     }
    ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2020",
+   "titre": "Bac 2020 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSExp-2020-Maths.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (6 points chacun) et un problème (8 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "On se propose de résoudre, dans $\\mathbb{C}$, l’équation $(E): z^3-\\left(2+i\\sqrt2\\right)z^2+2\\left(1+i\\sqrt2\\right)z-2i\\sqrt2=0$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine le réel $y$ tel que $iy$ soit une solution de $(E)$.",
+       "corrige": [
+        "On remplace $z$ par $iy$. La partie réelle donne $2y^2-2\\sqrt2\\,y=0$, donc $y=0$ ou $y=\\sqrt2$.",
+        "La partie imaginaire est $-y^3+\\sqrt2\\,y^2+2y-2\\sqrt2=0$. Seul $y=\\sqrt2$ convient.",
+        "La solution cherchée est $i\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine les réels $a$ et $b$ tels que, pour tout nombre complexe $z$, on ait : $z^3-\\left(2+i\\sqrt2\\right)z^2+2\\left(1+i\\sqrt2\\right)z-2i\\sqrt2=(z-iy)\\left(z^2+az+b\\right)$.",
+       "corrige": [
+        "Avec $y=\\sqrt2$ : le second membre vaut $z^3+(a-i\\sqrt2)z^2+(b-i\\sqrt2\\,a)z-i\\sqrt2\\,b$.",
+        "On identifie : $a-i\\sqrt2=-2-i\\sqrt2$ donc $a=-2$ ; $-i\\sqrt2\\,b=-2i\\sqrt2$ donc $b=2$."
+       ]
+      },
+      {
+       "enonce": "3. Achève la résolution de $(E)$ puis écris chacune des solutions sous forme trigonométrique.",
+       "corrige": [
+        "$z^2-2z+2=0$ : $\\Delta=-4$, les racines sont $1+i$ et $1-i$.",
+        "$i\\sqrt2=\\sqrt2\\left(\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}\\right)$.",
+        "$1+i=\\sqrt2\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)$.",
+        "$1-i=\\sqrt2\\left(\\cos\\left(-\\frac{\\pi}{4}\\right)+i\\sin\\left(-\\frac{\\pi}{4}\\right)\\right)$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "On considère la suite numérique $(U_n)_{n\\in\\mathbb{N}}$ définie par : $U_n=e^{2n-1}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule $U_0$, $U_1$, $U_2$, $U_3$ et $U_{n+1}$.",
+       "corrige": [
+        "$U_0=e^{-1}$, $U_1=e$, $U_2=e^3$, $U_3=e^5$.",
+        "$U_{n+1}=e^{2(n+1)-1}=e^{2n+1}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Démontre que $(U_n)$ est une suite géométrique dont on précisera la raison.",
+       "corrige": [
+        "$\\dfrac{U_{n+1}}{U_n}=e^{(2n+1)-(2n-1)}=e^2$.",
+        "Le quotient est constant : $(U_n)$ est géométrique de raison $e^2$."
+       ]
+      },
+      {
+       "enonce": "1.c) Exprime en fonction de $n$ la somme $S_n=U_0+U_1+\\dots+U_n$.",
+       "corrige": [
+        "Il y a $n+1$ termes.",
+        "$S_n=e^{-1}\\times\\dfrac{e^{2(n+1)}-1}{e^2-1}$."
+       ]
+      },
+      {
+       "enonce": "1.d) Calcule $\\lim S_n$ quand $n$ tend vers $+\\infty$.",
+       "corrige": [
+        "Le document écrit $x\\to+\\infty$ : il faut lire $n\\to+\\infty$.",
+        "Comme $e^2>1$, $e^{2n+2}\\to+\\infty$. Donc $\\lim S_n=+\\infty$."
+       ]
+      },
+      {
+       "enonce": "1.e) Trouve la valeur minimum de $n$ telle que $S_n\\ge 10$.",
+       "corrige": [
+        "$S_0\\approx 0{,}37$, $S_1\\approx 3{,}09$ et $S_2\\approx 23{,}17$.",
+        "La suite $(S_n)$ est croissante. La plus petite valeur est $n=2$."
+       ]
+      },
+      {
+       "enonce": "2. Soit la suite $(V_n)$ définie par : $\\forall n\\in\\mathbb{N}$, $V_n=\\ln(U_n)$. On pose $T_n=V_0+V_1+\\dots+V_n$. Exprime le produit $P_n=U_0\\times U_1\\times\\dots\\times U_n$ en fonction de $T_n$.",
+       "corrige": [
+        "$\\ln P_n=\\ln U_0+\\ln U_1+\\dots+\\ln U_n=T_n$.",
+        "Donc $P_n=e^{T_n}$.",
+        "Comme $V_n=2n-1$, on a $T_n=n^2-1$ et $P_n=e^{n^2-1}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "On considère la fonction numérique $f$ définie sur $\\left]-\\infty;+\\infty\\right[$ par $f(x)=2x+1-x\\,e^{x-1}$ et on note $(C_f)$ la courbe représentative de $f$ dans le plan muni d’un repère orthonormé $(O;\\vec i,\\vec j)$ d’unité graphique 2 cm.",
+     "questions": [
+      {
+       "enonce": "1. Calcule les limites de $f$ en $-\\infty$ et en $+\\infty$.",
+       "corrige": [
+        "En $-\\infty$ : $x\\,e^{x-1}\\to 0$ (croissances comparées). Donc $f(x)\\to-\\infty$.",
+        "En $+\\infty$ : $f(x)=x\\left(2-e^{x-1}\\right)+1\\to-\\infty$."
+       ]
+      },
+      {
+       "enonce": "2. Démontre que la droite $(\\Delta)$ d’équation $y=2x+1$ est asymptote à $(C_f)$ au voisinage de $-\\infty$ puis précise la position relative de $(C_f)$ et $(\\Delta)$.",
+       "corrige": [
+        "$f(x)-(2x+1)=-x\\,e^{x-1}\\to 0$ quand $x\\to-\\infty$.",
+        "Cette différence a le signe de $-x$.",
+        "$(C_f)$ est au-dessus de $(\\Delta)$ pour $x<0$, en dessous pour $x>0$, et la coupe en $(0\\,;1)$."
+       ]
+      },
+      {
+       "enonce": "3.a) Étudie les variations de la fonction dérivée $f'$ de $f$.",
+       "corrige": [
+        "$f'(x)=2-(x+1)e^{x-1}$ et $f''(x)=-(x+2)e^{x-1}$.",
+        "$f'$ est croissante sur $\\left]-\\infty,-2\\right]$ puis décroissante sur $\\left[-2,+\\infty\\right[$.",
+        "$f'$ tend vers $2$ en $-\\infty$, vaut $2+e^{-3}$ en $-2$ et tend vers $-\\infty$ en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "3.b) Calcule $f'(1)$ puis en déduis le signe de $f'(x)$ sur $\\left]-\\infty;+\\infty\\right[$.",
+       "corrige": [
+        "$f'(1)=2-2e^0=0$.",
+        "Sur $\\left]-\\infty,-2\\right]$, $f'(x)>2>0$. Ensuite $f'$ décroît et s’annule en $1$.",
+        "Donc $f'(x)>0$ pour $x<1$ et $f'(x)<0$ pour $x>1$."
+       ]
+      },
+      {
+       "enonce": "3.c) Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f$ est croissante sur $\\left]-\\infty,1\\right]$ et décroissante sur $\\left[1,+\\infty\\right[$.",
+        "Elle monte de $-\\infty$ à $f(1)=2$, puis descend vers $-\\infty$."
+       ]
+      },
+      {
+       "enonce": "4. Démontre que l’équation $f(x)=0$ admet deux solutions $\\alpha$ et $\\beta$ telles que $1{,}9<\\alpha<2$ et $-0{,}6<\\beta<-0{,}5$.",
+       "corrige": [
+        "Sur chacun des intervalles $\\left]-\\infty,1\\right]$ et $\\left[1,+\\infty\\right[$, $f$ est continue et monotone, avec un maximum $2>0$ : une solution sur chacun.",
+        "$f(1{,}9)\\approx 0{,}13>0$ et $f(2)=5-2e\\approx -0{,}44<0$. Donc $1{,}9<\\alpha<2$.",
+        "$f(-0{,}6)\\approx -0{,}08<0$ et $f(-0{,}5)\\approx 0{,}11>0$. Donc $-0{,}6<\\beta<-0{,}5$."
+       ]
+      },
+      {
+       "enonce": "5. Calcule la limite de $\\dfrac{f(x)}{x}$ en $+\\infty$ puis en donne une interprétation géométrique.",
+       "corrige": [
+        "$\\dfrac{f(x)}{x}=2+\\dfrac1x-e^{x-1}\\to-\\infty$.",
+        "$(C_f)$ a en $+\\infty$ une branche parabolique de direction l’axe des ordonnées."
+       ]
+      },
+      {
+       "enonce": "6. Trace $(C_f)$ et $(\\Delta)$.",
+       "corrige": [
+        "Points : $(-3\\,;-4{,}95)$, $(-2\\,;-2{,}90)$, $(-1\\,;-0{,}86)$, $(0\\,;1)$.",
+        "Puis $(1\\,;2)$, $(1{,}5\\,;1{,}53)$, $(2\\,;-0{,}44)$, $(2{,}5\\,;-5{,}20)$.",
+        "Tangente horizontale en $(1\\,;2)$. $(\\Delta)$ est asymptote en $-\\infty$ seulement."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2021",
+   "titre": "Bac 2021 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/tsexpba2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (6 points et 5 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "On considère, dans $\\mathbb{C}$, le polynôme $p(z)$ suivant : $p(z)=z^3+9iz^2+2(-11+6i)z-3(12+4i)$.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que l’équation $p(z)=0$ admet une solution réelle notée $z_1$ que l’on déterminera.",
+       "corrige": [
+        "Pour $z=x$ réel : la partie réelle donne $x^3-22x-36=0$, la partie imaginaire $9x^2+12x-12=0$.",
+        "La seconde a pour solutions $x=\\frac23$ et $x=-2$. Seul $-2$ vérifie la première. Donc $z_1=-2$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine le polynôme $q(z)$ tel que $p(z)=(z-z_1)\\,q(z)$.",
+       "corrige": [
+        "On cherche $p(z)=(z+2)(z^2+bz+c)$.",
+        "On identifie : $b+2=9i$ et $2c=-36-12i$.",
+        "Donc $q(z)=z^2+(-2+9i)z-18-6i$."
+       ]
+      },
+      {
+       "enonce": "3. Démontre que l’équation $q(z)=0$ admet une solution imaginaire pure notée $z_2$ que l’on déterminera.",
+       "corrige": [
+        "Pour $z=iy$ : la partie réelle donne $-y^2-9y-18=0$, la partie imaginaire $-2y-6=0$.",
+        "$y=-3$ vérifie les deux équations. Donc $z_2=-3i$."
+       ]
+      },
+      {
+       "enonce": "4. Résous, dans $\\mathbb{C}$, l’équation $p(z)=0$.",
+       "corrige": [
+        "La somme des racines de $q$ vaut $2-9i$. La seconde racine est $2-9i+3i=2-6i$.",
+        "L’ensemble des solutions est $\\{-2\\,;-3i\\,;2-6i\\}$."
+       ]
+      },
+      {
+       "enonce": "5. On note $z_3$ la troisième solution de l’équation $p(z)=0$. Démontre que les points $A$, $B$ et $C$ du plan complexe d’affixes respectives $z_1$, $z_2$ et $z_3$ sont alignés.",
+       "corrige": [
+        "$z_3=2-6i$. On a $z_3-z_1=4-6i$ et $z_2-z_1=2-3i$.",
+        "$\\dfrac{z_3-z_1}{z_2-z_1}=2$ est un réel : $A$, $B$ et $C$ sont alignés. Le point $B$ est le milieu de $[AC]$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Soit la suite $(u_n)$ définie par : $u_1=-2$ et $u_{n+1}=\\dfrac{u_n}{1-u_n}$. $(v_n)$ est la suite définie par : $v_n=\\dfrac{u_n+1}{u_n}$.",
+     "questions": [
+      {
+       "enonce": "1. Exprime $v_{n+1}$ en fonction de $v_n$.",
+       "corrige": [
+        "On écrit $v_n=1+\\dfrac{1}{u_n}$.",
+        "$v_{n+1}=1+\\dfrac{1-u_n}{u_n}=\\dfrac{1}{u_n}$.",
+        "Or $\\dfrac1{u_n}=v_n-1$. Donc $v_{n+1}=v_n-1$."
+       ]
+      },
+      {
+       "enonce": "2. Déduis-en la nature de la suite $(v_n)$.",
+       "corrige": [
+        "$(v_n)$ est arithmétique de raison $-1$, de premier terme $v_1=\\dfrac12$."
+       ]
+      },
+      {
+       "enonce": "3. Exprime $v_n$ en fonction de $n$ puis $u_n$ en fonction de $n$.",
+       "corrige": [
+        "$v_n=v_1-(n-1)=\\dfrac32-n$.",
+        "$u_n=\\dfrac{1}{v_n-1}=\\dfrac{1}{\\frac12-n}=\\dfrac{2}{1-2n}$."
+       ]
+      },
+      {
+       "enonce": "4.a) On pose $S_n=v_1+v_2+\\dots+v_n$. Exprime $S_n$ en fonction de $n$.",
+       "corrige": [
+        "$S_n=\\dfrac{n(v_1+v_n)}{2}=\\dfrac{n(2-n)}{2}$."
+       ]
+      },
+      {
+       "enonce": "4.b) Calcule la somme des 30 premiers termes de la suite $(v_n)$.",
+       "corrige": [
+        "$S_{30}=\\dfrac{30\\times(-28)}{2}=-420$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie I",
+     "enonce": "Soit la fonction $g$ définie sur $\\left]0;+\\infty\\right[$ par : $g(x)=-x^2+1-\\ln x$.",
+     "questions": [
+      {
+       "enonce": "1. Dresse le tableau de variations de $g$.",
+       "corrige": [
+        "$g'(x)=-2x-\\dfrac1x<0$ : $g$ est strictement décroissante.",
+        "En $0^+$, $g(x)\\to+\\infty$. En $+\\infty$, $g(x)\\to-\\infty$.",
+        "Tableau : une seule flèche descendante, de $+\\infty$ à $-\\infty$."
+       ]
+      },
+      {
+       "enonce": "2. Calcule $g(1)$ puis étudie le signe de $g(x)$ suivant les valeurs de $x$.",
+       "corrige": [
+        "$g(1)=-1+1-0=0$.",
+        "$g(x)>0$ sur $\\left]0,1\\right[$ et $g(x)<0$ sur $\\left]1,+\\infty\\right[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie II",
+     "enonce": "Soit la fonction $f$ définie sur $\\left]0;+\\infty\\right[$ par : $f(x)=-\\dfrac12x+1+\\dfrac{\\ln x}{2x}$.",
+     "questions": [
+      {
+       "enonce": "1. Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f'(x)=-\\dfrac12+\\dfrac{1-\\ln x}{2x^2}=\\dfrac{g(x)}{2x^2}$.",
+        "$f$ croît sur $\\left]0,1\\right]$ et décroît sur $\\left[1,+\\infty\\right[$. Maximum : $f(1)=\\dfrac12$.",
+        "$\\displaystyle\\lim_{x\\to0^+}f(x)=-\\infty$ et $\\displaystyle\\lim_{x\\to+\\infty}f(x)=-\\infty$."
+       ]
+      },
+      {
+       "enonce": "2. Démontre que l’équation $f(x)=0$ admet deux solutions notées $\\alpha$ et $\\beta$ avec $\\alpha<\\beta$.",
+       "corrige": [
+        "Sur $\\left]0,1\\right]$, $f$ est continue et croissante de $-\\infty$ à $\\frac12$ : une solution $\\alpha$.",
+        "Sur $\\left[1,+\\infty\\right[$, $f$ est continue et décroissante de $\\frac12$ à $-\\infty$ : une solution $\\beta$.",
+        "À la calculatrice : $\\alpha\\approx 0{,}48$ et $\\beta\\approx 2{,}36$."
+       ]
+      },
+      {
+       "enonce": "3.a) Montre que la droite $(\\Delta)$ d’équation $y=-\\dfrac12x+1$ est asymptote à la courbe $(C)$ de $f$ au voisinage de $+\\infty$.",
+       "corrige": [
+        "$f(x)-\\left(-\\frac12x+1\\right)=\\dfrac{\\ln x}{2x}\\to 0$ quand $x\\to+\\infty$."
+       ]
+      },
+      {
+       "enonce": "3.b) Étudie la position relative de $(C)$ et $(\\Delta)$.",
+       "corrige": [
+        "La différence $\\dfrac{\\ln x}{2x}$ a le signe de $\\ln x$.",
+        "$(C)$ est sous $(\\Delta)$ sur $\\left]0,1\\right[$, au-dessus sur $\\left]1,+\\infty\\right[$, et la coupe en $\\left(1\\,;\\frac12\\right)$."
+       ]
+      },
+      {
+       "enonce": "4. Trace $(C)$ et $(\\Delta)$ dans le même repère.",
+       "corrige": [
+        "Asymptotes : la droite $x=0$ et la droite $(\\Delta)$. Tangente horizontale au point $(1\\,;0{,}5)$.",
+        "Points : $(0{,}25\\,;-1{,}90)$, $(0{,}5\\,;0{,}06)$, $(1\\,;0{,}5)$, $(2\\,;0{,}17)$, $(3\\,;-0{,}32)$, $(4\\,;-0{,}83)$, $(6\\,;-1{,}85)$."
+       ]
+      },
+      {
+       "enonce": "5. Calcule en fonction de $\\alpha$ et $\\beta$ l’aire de la partie du plan délimitée par la courbe $(C)$ et l’axe des abscisses.",
+       "corrige": [
+        "La courbe est au-dessus de l’axe sur $[\\alpha,\\beta]$.",
+        "Une primitive de $\\dfrac{\\ln x}{2x}$ est $\\dfrac{(\\ln x)^2}{4}$.",
+        "$\\mathcal A=\\left[-\\dfrac{x^2}{4}+x+\\dfrac{(\\ln x)^2}{4}\\right]_{\\alpha}^{\\beta}$.",
+        "$\\mathcal A=\\beta-\\alpha-\\dfrac{\\beta^2-\\alpha^2}{4}+\\dfrac{(\\ln\\beta)^2-(\\ln\\alpha)^2}{4}$, en unités d’aire."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2022",
+   "titre": "Bac 2022 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/TSexp-BAC-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (5 points chacun) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "On considère la fonction $f$, dont le tableau de variations est donné ci-dessous.\nEn plus, on dispose des indications suivantes : $f(-3)=-1$, $f(-2)=-2$, $f(1)=-2$, $f(9)=-\\dfrac12$.",
+     "figures": [
+      {
+       "src": "annales/tsexp2022-1.webp",
+       "alt": "Tableau de variations de f. Valeurs de x : -5, 0, 5, 7, plus l’infini, avec une double barre en 0. La ligne de f'(x) est vide. f décroît de 1/2 en -5 vers moins l’infini en 0, croît de moins l’infini jusqu’à 2 en 5, décroît jusqu’à -1 en 7, puis croît vers 0 en plus l’infini."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1. Reproduis et complète le tableau ci-dessus.",
+       "corrige": [
+        "Il manque les signes de $f'(x)$. Ils se déduisent des flèches.",
+        "$f'(x)<0$ sur $]-5\\,;0[$, $f'(x)>0$ sur $]0\\,;5[$, $f'(x)<0$ sur $]5\\,;7[$ et $f'(x)>0$ sur $]7\\,;+\\infty[$.",
+        "Aux traits placés sous $5$ et $7$, $f'(x)=0$ (maximum puis minimum). En $0$, la double barre reste : $f$ n’est pas définie."
+       ]
+      },
+      {
+       "enonce": "2. Donne : le domaine de définition de $f$, les asymptotes et le nombre des solutions de l’équation $f(x)=0$.",
+       "corrige": [
+        "$D_f=[-5\\,;0[\\,\\cup\\,]0\\,;+\\infty[$.",
+        "La droite $x=0$ est asymptote verticale. La droite $y=0$ est asymptote horizontale en $+\\infty$.",
+        "Sur $[-5\\,;0[$, $f$ passe de $\\frac12$ à $-\\infty$ : une solution. Sur $]0\\,;5]$, de $-\\infty$ à $2$ : une solution.",
+        "Sur $[5\\,;7]$, de $2$ à $-1$ : une solution. Sur $[7\\,;+\\infty[$, $f$ reste négative : aucune.",
+        "L’équation $f(x)=0$ a exactement 3 solutions."
+       ]
+      },
+      {
+       "enonce": "3. Construis dans un repère orthonormé $(O;\\vec i,\\vec j)$ les asymptotes à $(C_f)$ et la courbe $(C_f)$.",
+       "corrige": [
+        "Trace l’axe des ordonnées ($x=0$) et l’axe des abscisses ($y=0$), qui sont les asymptotes.",
+        "Place les points $(-5\\,;0{,}5)$, $(-3\\,;-1)$, $(-2\\,;-2)$, $(1\\,;-2)$, $(5\\,;2)$, $(7\\,;-1)$ et $(9\\,;-0{,}5)$.",
+        "Mets une tangente horizontale en $x=5$ et $x=7$, puis relie les points en suivant les variations.",
+        "Après $x=9$, la courbe monte vers l’axe des abscisses sans le toucher."
+       ]
+      },
+      {
+       "enonce": "4. Résous graphiquement : l’équation $f(x)=-2$ et l’inéquation $f(x)\\ge 0$.",
+       "corrige": [
+        "La droite $y=-2$ rencontre la courbe aux points d’abscisses $-2$ et $1$. D’après le tableau, il n’y en a pas d’autre : $S=\\{-2\\,;1\\}$.",
+        "Soit $\\alpha<\\beta<\\gamma$ les trois solutions de $f(x)=0$, avec $\\alpha\\in\\,]-5\\,;-3[$, $\\beta\\in\\,]1\\,;5[$ et $\\gamma\\in\\,]5\\,;7[$.",
+        "La courbe est au-dessus de l’axe des abscisses pour $x\\in[-5\\,;\\alpha]\\cup[\\beta\\,;\\gamma]$.",
+        "Les valeurs de $\\alpha$, $\\beta$ et $\\gamma$ se lisent sur ton dessin."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Soit $(U_n)_{n\\in\\mathbb{N}}$ la suite géométrique de 1er terme $U_0=4$ et de raison $\\dfrac12$.\nSoit $(V_n)_{n\\in\\mathbb{N}}$ la suite arithmétique de 1er terme $V_0=\\dfrac{\\pi}{4}$ et de raison $\\dfrac{\\pi}{2}$.\nPour tout entier naturel $n$, on pose $Z_n$ le nombre complexe de module $U_n$ et dont un argument est $V_n$.",
+     "questions": [
+      {
+       "enonce": "1.a) Exprime $U_n$ et $V_n$ en fonction de $n$.",
+       "corrige": [
+        "$U_n=4\\left(\\dfrac12\\right)^n$ et $V_n=\\dfrac{\\pi}{4}+n\\dfrac{\\pi}{2}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Déduis-en $Z_n$.",
+       "corrige": [
+        "$Z_n=U_n\\,e^{iV_n}=4\\left(\\dfrac12\\right)^n e^{i\\left(\\frac{\\pi}{4}+n\\frac{\\pi}{2}\\right)}$."
+       ]
+      },
+      {
+       "enonce": "2. Démontre que $(Z_n)$ est une suite géométrique de raison $\\dfrac12 i$ et de 1er terme $Z_0=2\\sqrt2+2i\\sqrt2$.",
+       "corrige": [
+        "$\\dfrac{Z_{n+1}}{Z_n}=\\dfrac12\\,e^{i\\pi/2}=\\dfrac12 i$. Le quotient est constant.",
+        "$Z_0=4e^{i\\pi/4}=4\\left(\\dfrac{\\sqrt2}{2}+i\\dfrac{\\sqrt2}{2}\\right)=2\\sqrt2+2i\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "3. Soit le plan complexe $P$, rapporté au repère orthogonal direct $(O,\\vec u,\\vec v)$ et $M_n$ le point d’affixe $Z_n$. Détermine la nature de la transformation $F$ qui au point $M_n$ associe le point $M_{n+1}$ d’affixe $Z_{n+1}$ puis donne ses éléments caractéristiques.",
+       "corrige": [
+        "On a $Z_{n+1}=\\dfrac i2 Z_n$. L’écriture de $F$ est $z'=\\dfrac i2 z$. Le repère doit être orthonormé.",
+        "$F$ est la similitude directe de centre $O$, de rapport $\\dfrac12$ et d’angle $\\dfrac{\\pi}{2}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie A",
+     "enonce": "Une étude porte sur la croissance en taille d’une espèce de poisson dans une cage de pisciculture, en fonction de l’âge des poissons.\nSur un échantillonnage et pour une courte durée, les relevés ont donné les résultats consignés dans le tableau ci-dessous.",
+     "tableaux": [
+      {
+       "entetes": [
+        "Âge (semaines)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "lignes": [
+        [
+         "Taille (cm)",
+         "10",
+         "18",
+         "25",
+         "33",
+         "40",
+         "41",
+         "50",
+         "53"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1. Soit $G$ le point moyen du nuage de points associé à ce tableau. On considère la droite $(D)$ passant par $G$ et de coefficient directeur $6{,}14$. Détermine une équation de cette droite $(D)$.",
+       "corrige": [
+        "La moyenne des âges est $\\bar t=\\dfrac{36}{8}=4{,}5$. La moyenne des tailles est $\\bar y=\\dfrac{270}{8}=33{,}75$.",
+        "$(D)$ : $y-33{,}75=6{,}14\\,(t-4{,}5)$.",
+        "Donc $y=6{,}14\\,t+6{,}12$."
+       ]
+      },
+      {
+       "enonce": "2. On considère que la fonction affine représentée par la droite $(D)$ traduit l’évolution de la taille en fonction de l’âge des poissons dans les unités considérées. Détermine selon ce modèle la taille d’un poisson de douze $(12)$ semaines.",
+       "corrige": [
+        "$y=6{,}14\\times 12+6{,}12=79{,}8$. Le poisson mesure environ $79{,}8$ cm."
+       ]
+      },
+      {
+       "enonce": "3. On estime que l’espérance de vie d’un poisson en eau douce est de trois $(3)$ années. Calcule, avec le modèle retenu, la taille atteinte au bout de trois $(3)$ ans.",
+       "corrige": [
+        "On compte 52 semaines par an, donc 3 ans font 156 semaines.",
+        "$y=6{,}14\\times 156+6{,}12\\approx 964$ cm, soit plus de 9 mètres.",
+        "Ce résultat n’est pas réaliste : le modèle affine ne vaut que sur une courte durée."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie B",
+     "enonce": "En fait, des relevés sur une longue durée ont permis d’établir que la taille $g(t)$ des poissons exprimée en centimètres selon l’âge $t$ exprimé en semaines est donnée par : $g(t)=87{,}5\\left(1-e^{-0{,}12t}\\right)$.",
+     "questions": [
+      {
+       "enonce": "1.a) Détermine la limite de la fonction $g$ en $+\\infty$, puis donne une interprétation.",
+       "corrige": [
+        "$e^{-0{,}12t}\\to 0$, donc $g(t)\\to 87{,}5$.",
+        "La taille des poissons ne dépasse pas $87{,}5$ cm : elle se stabilise près de cette valeur."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine la dérivée $g'$ de la fonction $g$ sur $[0;+\\infty[$.",
+       "corrige": [
+        "$g'(t)=87{,}5\\times 0{,}12\\,e^{-0{,}12t}=10{,}5\\,e^{-0{,}12t}$."
+       ]
+      },
+      {
+       "enonce": "1.c) Étudie les variations de la fonction $g$ sur $[0;+\\infty[$.",
+       "corrige": [
+        "$g'(t)>0$ : $g$ est strictement croissante, de $g(0)=0$ vers $87{,}5$."
+       ]
+      },
+      {
+       "enonce": "2.a) Calcule avec ce modèle la taille d’un poisson de trois ans.",
+       "corrige": [
+        "$t=156$ semaines. $e^{-0{,}12\\times 156}$ est presque nul, donc $g(156)\\approx 87{,}5$ cm."
+       ]
+      },
+      {
+       "enonce": "2.b) Détermine l’âge théorique d’un poisson de taille 80 cm.",
+       "corrige": [
+        "$g(t)=80$ donne $e^{-0{,}12t}=1-\\dfrac{80}{87{,}5}=\\dfrac{3}{35}$.",
+        "$t=\\dfrac{\\ln\\left(35/3\\right)}{0{,}12}\\approx 20{,}5$. Le poisson a environ 20 semaines et demie."
+       ]
+      },
+      {
+       "enonce": "3. Trace la courbe représentative de la fonction $g$ sur l’intervalle $[0;15[$ et la droite $(D)$ de la partie A dans le même repère. On prendra pour unité graphique 1 cm pour une semaine en abscisse et 1 cm pour 10 cm en ordonnée. Donne une interprétation du graphique ainsi obtenu.",
+       "corrige": [
+        "Points de la courbe $(t\\,;g(t))$ : $(0\\,;0)$, $(1\\,;9{,}9)$, $(2\\,;18{,}7)$, $(4\\,;33{,}4)$, $(6\\,;44{,}9)$.",
+        "Puis $(8\\,;54{,}0)$, $(10\\,;61{,}1)$, $(12\\,;66{,}8)$, $(15\\,;73{,}0)$.",
+        "La droite $(D)$ passe par $(0\\,;6{,}12)$ et $(12\\,;79{,}8)$.",
+        "Jusqu’à environ 8 semaines, les deux tracés sont proches. Ensuite la droite monte beaucoup plus vite que la courbe.",
+        "Le modèle affine convient pour une courte durée. Pour une longue durée, il faut le modèle $g$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2023",
+   "titre": "Bac 2023 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-TSEXP-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (4 points et 6 points) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (4 points)",
+     "enonce": "Cet exercice comporte deux questions indépendantes : une fonction rationnelle et deux intégrales.",
+     "questions": [
+      {
+       "enonce": "1.a) Soit la fonction $h : x\\mapsto h(x)=\\dfrac{x^2-2x-2}{x^3-1}$. Détermine trois nombres réels $a$, $b$ et $c$ tels que : $\\forall x\\in\\mathbb{R}-\\{1\\}$, $h(x)=\\dfrac{a}{x-1}+\\dfrac{bx+c}{x^2+x+1}$.",
+       "corrige": [
+        "On réduit au même dénominateur : $a(x^2+x+1)+(bx+c)(x-1)=x^2-2x-2$.",
+        "Pour $x=1$ : $3a=-3$, donc $a=-1$.",
+        "Coefficient de $x^2$ : $a+b=1$, donc $b=2$. Terme constant : $a-c=-2$, donc $c=1$."
+       ]
+      },
+      {
+       "enonce": "1.b) Déduis-en la primitive $H$ de $h$ sur $\\left]-\\infty,1\\right[$ telle que : $H(-1)=-\\ln 2$.",
+       "corrige": [
+        "$h(x)=-\\dfrac{1}{x-1}+\\dfrac{2x+1}{x^2+x+1}$.",
+        "Sur $\\left]-\\infty,1\\right[$ : $H(x)=-\\ln(1-x)+\\ln(x^2+x+1)+K$.",
+        "$H(-1)=-\\ln 2+\\ln 1+K$. Donc $K=0$ et $H(x)=\\ln\\dfrac{x^2+x+1}{1-x}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit $x$ un nombre réel, $I(x)$ et $J(x)$ les intégrales : $I(x)=\\displaystyle\\int_0^x\\cos^2t\\,dt$ et $J(x)=\\displaystyle\\int_0^x\\sin^2t\\,dt$. Calcule $I(x)+J(x)$ et $I(x)-J(x)$.",
+       "corrige": [
+        "$I(x)+J(x)=\\displaystyle\\int_0^x 1\\,dt=x$.",
+        "$I(x)-J(x)=\\displaystyle\\int_0^x\\cos 2t\\,dt=\\dfrac12\\sin 2x$."
+       ]
+      },
+      {
+       "enonce": "2.b) Déduis-en $I(x)$ et $J(x)$.",
+       "corrige": [
+        "En additionnant puis en soustrayant les deux égalités, on obtient :",
+        "$I(x)=\\dfrac x2+\\dfrac14\\sin 2x$ et $J(x)=\\dfrac x2-\\dfrac14\\sin 2x$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points), partie I",
+     "enonce": "Le plan est muni d’un repère orthonormé $(O;\\vec u,\\vec v)$.",
+     "questions": [
+      {
+       "enonce": "1. Résous, dans $\\mathbb{C}$, l’équation $z^2-(2+6i)z-16+12i=0$.",
+       "corrige": [
+        "$\\Delta=(2+6i)^2-4(-16+12i)=32-24i$.",
+        "$(6-2i)^2=32-24i$.",
+        "Les solutions sont $\\dfrac{2+6i+6-2i}{2}=4+2i$ et $\\dfrac{2+6i-6+2i}{2}=-2+4i$."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit $p(z)=z^3-(4+6i)z^2-(12-24i)z+32-24i$. Montre que l’équation $p(z)=0$ admet une solution réelle $z_0$.",
+       "corrige": [
+        "Pour $z=x$ réel, il faut $x^3-4x^2-12x+32=0$ et $-6x^2+24x-24=0$.",
+        "La seconde équation s’écrit $-6(x-2)^2=0$, donc $x=2$. Ce nombre vérifie aussi la première. Ainsi $z_0=2$."
+       ]
+      },
+      {
+       "enonce": "2.b) Factorise $p(z)$ puis résous, dans $\\mathbb{C}$, l’équation $p(z)=0$.",
+       "corrige": [
+        "$p(z)=(z-2)\\left(z^2-(2+6i)z-16+12i\\right)$.",
+        "D’après la question 1, l’ensemble des solutions est $\\{2\\,;4+2i\\,;-2+4i\\}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points), partie II",
+     "enonce": "On donne les points $A$, $B$ et $C$ d’affixes respectives $z_A=2$, $z_B=4+2i$ et $z_C=-2+4i$.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule le rapport $\\dfrac{z_C-z_A}{z_B-z_A}$ puis déduis-en la nature du triangle $ABC$.",
+       "corrige": [
+        "$\\dfrac{z_C-z_A}{z_B-z_A}=\\dfrac{-4+4i}{2+2i}=2i$.",
+        "L’argument vaut $\\frac{\\pi}{2}$ : le triangle $ABC$ est rectangle en $A$, avec $AC=2AB$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine l’ensemble $(E)$ des points du plan vérifiant $|z-4-2i|=|z+2-4i|$.",
+       "corrige": [
+        "La condition s’écrit $MB=MC$.",
+        "$(E)$ est la médiatrice du segment $[BC]$. En coordonnées, elle a pour équation $y=3x$."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit $s$ la similitude directe telle que $s(A)=A$ et $s(B)=C$. Détermine le rapport $k$ et l’angle $\\theta$ de $s$.",
+       "corrige": [
+        "$A$ est le centre et $z_C-z_A=2i\\,(z_B-z_A)$.",
+        "Donc $k=|2i|=2$ et $\\theta=\\dfrac{\\pi}{2}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Déduis-en l’expression de $s$.",
+       "corrige": [
+        "$z'-2=2i(z-2)$, soit $z'=2iz+2-4i$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie A",
+     "enonce": "Le plan est rapporté au repère orthonormé $(O;\\vec u,\\vec v)$ d’unité graphique 2 cm.\nSoit $g$ la fonction définie par $g(x)=\\dfrac{x^2+x+1}{x^2+x}$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine l’ensemble de définition $D_g$ de $g$.",
+       "corrige": [
+        "Il faut $x^2+x=x(x+1)\\ne 0$. Donc $D_g=\\mathbb{R}-\\{-1\\,;0\\}$."
+       ]
+      },
+      {
+       "enonce": "2. Résous, sur $D_g$, l’inéquation $g(x)\\ge 0$.",
+       "corrige": [
+        "$x^2+x+1>0$ pour tout réel $x$ (discriminant négatif).",
+        "$g(x)$ a le signe de $x(x+1)$. Les solutions sont $\\left]-\\infty,-1\\right[\\cup\\left]0,+\\infty\\right[$."
+       ]
+      },
+      {
+       "enonce": "3. Détermine trois nombres réels $a$, $b$ et $c$ tels que pour tout $x\\in D_g$ : $g(x)=a+\\dfrac bx+\\dfrac{c}{x+1}$.",
+       "corrige": [
+        "$g(x)=1+\\dfrac{1}{x(x+1)}$.",
+        "Or $\\dfrac{1}{x(x+1)}=\\dfrac1x-\\dfrac{1}{x+1}$. Donc $a=1$, $b=1$ et $c=-1$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie B",
+     "enonce": "Soit la fonction $f$ définie de $\\mathbb{R}$ vers $\\mathbb{R}$ par : $f(x)=x+2+\\ln\\left|\\dfrac{x}{x+1}\\right|$. Soit $(C)$ la représentation graphique de $f$ dans le repère $(O;\\vec i,\\vec j)$.",
+     "questions": [
+      {
+       "enonce": "1. Étudie les variations de $f$.",
+       "corrige": [
+        "$f$ est définie sur $\\mathbb{R}-\\{-1\\,;0\\}$.",
+        "$f(x)=x+2+\\ln|x|-\\ln|x+1|$, donc $f'(x)=1+\\dfrac1x-\\dfrac{1}{x+1}=g(x)$.",
+        "D’après A.2 : $f$ est croissante sur $\\left]-\\infty,-1\\right[$, décroissante sur $\\left]-1,0\\right[$ et croissante sur $\\left]0,+\\infty\\right[$."
+       ]
+      },
+      {
+       "enonce": "2.a) Montre que la droite $(D)$ d’équation $y=x+2$ est asymptote à $(C)$.",
+       "corrige": [
+        "$f(x)-(x+2)=\\ln\\left|\\dfrac{x}{x+1}\\right|$.",
+        "Quand $x\\to\\pm\\infty$, $\\dfrac{x}{x+1}\\to 1$, donc la différence tend vers $0$."
+       ]
+      },
+      {
+       "enonce": "2.b) Précise la position de $(C)$ par rapport à $(D)$.",
+       "corrige": [
+        "$\\ln\\left|\\dfrac{x}{x+1}\\right|>0$ équivaut à $|x|>|x+1|$, soit $x<-\\frac12$.",
+        "$(C)$ est au-dessus de $(D)$ pour $x<-\\frac12$ (avec $x\\ne -1$) et au-dessous pour $x>-\\frac12$ (avec $x\\ne 0$)."
+       ]
+      },
+      {
+       "enonce": "2.c) Détermine les coordonnées du point d’intersection de $(C)$ et $(D)$ puis écris une équation de la tangente à $(C)$ en ce point.",
+       "corrige": [
+        "$(C)$ coupe $(D)$ au point d’abscisse $-\\frac12$ : c’est $\\left(-\\frac12\\,;\\frac32\\right)$.",
+        "La pente vaut $f'\\left(-\\frac12\\right)=g\\left(-\\frac12\\right)=-3$.",
+        "La tangente est $y-\\frac32=-3\\left(x+\\frac12\\right)$, soit $y=-3x$."
+       ]
+      },
+      {
+       "enonce": "3. Étudie le comportement de $f$ aux bornes de son ensemble de définition.",
+       "corrige": [
+        "$\\displaystyle\\lim_{x\\to-\\infty}f(x)=-\\infty$ et $\\displaystyle\\lim_{x\\to+\\infty}f(x)=+\\infty$.",
+        "En $-1$ (des deux côtés), $\\left|\\dfrac{x}{x+1}\\right|\\to+\\infty$, donc $f(x)\\to+\\infty$.",
+        "En $0$ (des deux côtés), $\\left|\\dfrac{x}{x+1}\\right|\\to 0$, donc $f(x)\\to-\\infty$.",
+        "Les droites $x=-1$ et $x=0$ sont des asymptotes verticales."
+       ]
+      },
+      {
+       "enonce": "4.a) Trace la courbe $(C)$ et la droite $(D)$.",
+       "corrige": [
+        "Trace $(D)$ et les asymptotes $x=-1$ et $x=0$. La courbe a trois branches.",
+        "Points : $(-4\\,;-1{,}71)$, $(-2\\,;0{,}69)$, $(-1{,}5\\,;1{,}60)$, $(-0{,}5\\,;1{,}5)$.",
+        "Puis $(0{,}5\\,;1{,}40)$, $(1\\,;2{,}31)$, $(3\\,;4{,}71)$. Sur le dessin, une unité vaut 2 cm."
+       ]
+      },
+      {
+       "enonce": "4.b) Précise les points d’intersection de $(C)$ et de la droite $(D')$ d’équation $y=x$.",
+       "corrige": [
+        "$f(x)=x$ équivaut à $\\ln\\left|\\dfrac{x}{x+1}\\right|=-2$, soit $\\dfrac{x}{x+1}=\\pm e^{-2}$.",
+        "On obtient $x=\\dfrac{1}{e^2-1}\\approx 0{,}16$ ou $x=-\\dfrac{1}{e^2+1}\\approx -0{,}12$.",
+        "Chaque point a son ordonnée égale à son abscisse."
+       ]
+      },
+      {
+       "enonce": "5. Montre que le point $A\\left(-\\dfrac12\\,;\\dfrac32\\right)$ est un centre de symétrie de $(C)$.",
+       "corrige": [
+        "Si $x\\in D_g$, alors $-1-x\\in D_g$.",
+        "$f(-1-x)=1-x+\\ln\\left|\\dfrac{x+1}{x}\\right|$.",
+        "Donc $f(-1-x)+f(x)=3+\\ln 1=3=2\\times\\dfrac32$. Le point $A$ est centre de symétrie."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2024",
+   "titre": "Bac 2024 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATH-TSEXP-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (5 points chacun) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "On considère le polynôme complexe $p$ de variable $z$ défini par : $p(z)=z^3+z^2-(5+4i)z-21+12i$.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule $p(3)$.",
+       "corrige": [
+        "$p(3)=27+9-15-12i-21+12i=0$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine les nombres $a$, $b$ et $c$ tels que $p(z)=(z-3)\\left(az^2+bz+c\\right)$.",
+       "corrige": [
+        "On développe : $(z-3)(az^2+bz+c)=az^3+(b-3a)z^2+(c-3b)z-3c$.",
+        "On identifie : $a=1$ ; $b-3=1$ donc $b=4$ ; $c-12=-5-4i$ donc $c=7-4i$.",
+        "Vérification : $-3c=-21+12i$."
+       ]
+      },
+      {
+       "enonce": "1.c) Résous, dans $\\mathbb{C}$, l’équation $p(z)=0$.",
+       "corrige": [
+        "$z=3$, ou $z^2+4z+7-4i=0$.",
+        "$\\Delta=16-4(7-4i)=-12+16i=(2+4i)^2$.",
+        "Les racines sont $\\dfrac{-4+2+4i}{2}=-1+2i$ et $\\dfrac{-4-2-4i}{2}=-3-2i$.",
+        "L’ensemble des solutions est $\\{3\\,;-1+2i\\,;-3-2i\\}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Dans le plan complexe muni du repère $(O;\\vec e_1,\\vec e_2)$, on considère les points $A$, $B$ et $C$ d’affixes respectives $z_A=-1+2i$, $z_A=-3-2i$ et $z_C=3$. Place les points $A$, $B$ et $C$ dans le repère.",
+       "corrige": [
+        "Erreur dans l’énoncé : la deuxième affixe est celle de $B$. On lit $z_B=-3-2i$.",
+        "On place $A(-1\\,;2)$, $B(-3\\,;-2)$ et $C(3\\,;0)$."
+       ]
+      },
+      {
+       "enonce": "2.b) Écris sous forme exponentielle le nombre complexe $\\dfrac{z_B-z_A}{z_C-z_A}$ puis déduis-en la nature du triangle $ABC$.",
+       "corrige": [
+        "$\\dfrac{z_B-z_A}{z_C-z_A}=\\dfrac{-2-4i}{4-2i}$.",
+        "En multipliant par le conjugué $4+2i$ : $\\dfrac{-20i}{20}=-i=e^{-i\\pi/2}$.",
+        "Le module vaut $1$, donc $AB=AC$. L’argument vaut $-\\frac{\\pi}{2}$, donc l’angle en $A$ est droit.",
+        "Le triangle $ABC$ est rectangle isocèle en $A$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Un éleveur du Gourma possède trois moutons de couleur blanche et cinq moutons de couleur noire.\nPour célébrer la grande fête, il décide d’abattre au hasard quatre de ses moutons.",
+     "questions": [
+      {
+       "enonce": "1.a) Soit $X$ le nombre de moutons blancs tués. Détermine la loi de probabilité de $X$.",
+       "corrige": [
+        "Il y a $C_8^4=70$ choix possibles, tous de même probabilité.",
+        "$p(X=k)=\\dfrac{C_3^k\\times C_5^{4-k}}{70}$ pour $k=0,1,2,3$.",
+        "$p(X=0)=\\frac{5}{70}=\\frac1{14}$ et $p(X=1)=\\frac{30}{70}=\\frac37$.",
+        "$p(X=2)=\\frac{30}{70}=\\frac37$ et $p(X=3)=\\frac{5}{70}=\\frac1{14}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Calcule l’espérance mathématique $E(X)$ et l’écart type de $X$.",
+       "corrige": [
+        "$E(X)=\\dfrac{0\\times 5+1\\times 30+2\\times 30+3\\times 5}{70}=1{,}5$.",
+        "$E(X^2)=\\dfrac{30+4\\times 30+9\\times 5}{70}=\\dfrac{39}{14}$.",
+        "$V(X)=\\dfrac{39}{14}-\\dfrac94=\\dfrac{15}{28}$, donc $\\sigma(X)=\\sqrt{\\dfrac{15}{28}}\\approx 0{,}73$."
+       ]
+      },
+      {
+       "enonce": "2.a) On estime qu’un mouton blanc donne environ 20 kilogrammes de viande et qu’un mouton noir donne 15 kilogrammes de viande. L’organisation trouve qu’il faut au moins 65 kilogrammes de viande pour satisfaire les invités. Soit $A$ l’évènement « on a tué au moins deux moutons blancs » et $B$ l’évènement « il y a assez de viande pour satisfaire les invités ». Calcule $p(A)$ et $p(B)$.",
+       "corrige": [
+        "$p(A)=p(X=2)+p(X=3)=\\frac{35}{70}=\\frac12$.",
+        "Avec $X$ moutons blancs, la masse de viande est $20X+15(4-X)=60+5X$ kg.",
+        "$60+5X\\ge 65$ équivaut à $X\\ge 1$. Donc $p(B)=1-p(X=0)=\\frac{13}{14}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Calcule $p(B/A)$.",
+       "corrige": [
+        "Si on a au moins deux moutons blancs, on en a au moins un : $A$ est inclus dans $B$.",
+        "Donc $p(A\\cap B)=p(A)$ et $p(B/A)=1$."
+       ]
+      },
+      {
+       "enonce": "2.c) Les évènements $A$ et $B$ sont-ils indépendants ? Justifie ta réponse.",
+       "corrige": [
+        "Non. $p(B/A)=1$ est différent de $p(B)=\\frac{13}{14}$.",
+        "Autrement dit, $p(A\\cap B)=\\frac12$ alors que $p(A)\\times p(B)=\\frac{13}{28}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie A",
+     "enonce": "Soit la fonction $f$ définie sur $[10\\,;100]$ par : $f(x)=\\dfrac{-2+\\ln x}{x}$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule $f'(x)$ sur $[10\\,;100]$.",
+       "corrige": [
+        "On dérive un quotient : $f'(x)=\\dfrac{\\frac1x\\times x-(-2+\\ln x)}{x^2}=\\dfrac{3-\\ln x}{x^2}$."
+       ]
+      },
+      {
+       "enonce": "2. Étudie le signe de $f'(x)$ sur $[10\\,;100]$.",
+       "corrige": [
+        "$x^2>0$ : le signe est celui de $3-\\ln x$.",
+        "$f'(x)>0$ pour $x<e^3$, $f'(e^3)=0$ et $f'(x)<0$ pour $x>e^3$, avec $e^3\\approx 20{,}09$."
+       ]
+      },
+      {
+       "enonce": "3. Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f$ est croissante sur $[10\\,;e^3]$ et décroissante sur $[e^3\\,;100]$.",
+        "$f(10)\\approx 0{,}030$ ; $f(e^3)=\\dfrac{1}{e^3}\\approx 0{,}050$ ; $f(100)\\approx 0{,}026$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie B",
+     "enonce": "On se propose d’exprimer la capacité pulmonaire de l’être humain en fonction de son âge ; $x$ représenté en années et $g(x)$ la capacité pulmonaire en litres.\nUne étude a montré que sur l’intervalle $[10\\,;100]$, $g$ se modélise de la façon suivante : $g(x)=110\\,f(x)$ où $f$ est la fonction définie dans la partie A.",
+     "questions": [
+      {
+       "enonce": "1. Calcule la capacité pulmonaire à 10 ans ; 30 ans et 60 ans.",
+       "corrige": [
+        "$g(x)=\\dfrac{110(\\ln x-2)}{x}$.",
+        "$g(10)\\approx 3{,}33$ L ; $g(30)\\approx 5{,}14$ L ; $g(60)\\approx 3{,}84$ L."
+       ]
+      },
+      {
+       "enonce": "2. Trace la courbe représentative de $g$ dans un repère orthogonal (en abscisse : 2 cm pour 10 ans et en ordonnée : 3 cm pour 1 litre).",
+       "corrige": [
+        "$g$ a les mêmes variations que $f$, car $110>0$.",
+        "Points (âge ; litres) : $(10\\,;3{,}33)$, $(15\\,;5{,}19)$, $(20\\,;5{,}48)$, $(30\\,;5{,}14)$, $(40\\,;4{,}64)$.",
+        "Puis $(50\\,;4{,}21)$, $(60\\,;3{,}84)$, $(80\\,;3{,}28)$, $(100\\,;2{,}87)$.",
+        "Relie ces points par une courbe lisse : elle monte vite, atteint son sommet vers 20 ans, puis descend lentement."
+       ]
+      },
+      {
+       "enonce": "3. À quel âge la capacité pulmonaire est-elle maximale ?",
+       "corrige": [
+        "Le maximum est atteint pour $x=e^3\\approx 20{,}09$, soit vers 20 ans.",
+        "La capacité vaut alors $g(e^3)=\\dfrac{110}{e^3}\\approx 5{,}48$ L."
+       ]
+      },
+      {
+       "enonce": "4. Détermine graphiquement l’intervalle de temps durant lequel la capacité pulmonaire reste supérieure ou égale à cinq litres.",
+       "corrige": [
+        "On trace la droite horizontale $y=5$ et on lit les abscisses des deux points d’intersection avec la courbe.",
+        "On lit environ $13{,}9$ et $32{,}8$ (la calculatrice confirme ces valeurs).",
+        "La capacité est d’au moins 5 litres à peu près de 14 ans à 33 ans."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2025",
+   "titre": "Bac 2025 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (5 points et 6 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "Pour tout nombre complexe $z$, on définit le polynôme : $p(z)=z^3+2\\left(-1+\\sqrt2\\right)z^2+4\\left(1-\\sqrt2\\right)z-8$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule $p(2)$.",
+       "corrige": [
+        "$p(2)=8+8\\left(-1+\\sqrt2\\right)+8\\left(1-\\sqrt2\\right)-8$.",
+        "Les termes se compensent : $p(2)=0$."
+       ]
+      },
+      {
+       "enonce": "2. Résous dans $\\mathbb{C}$ l’équation $p(z)=0$. On appelle $z_1$ et $z_2$ les solutions de l’équation autres que la solution réelle, $z_1$ ayant la partie imaginaire positive. Calcule $z_1+z_2$ puis détermine le module et un argument de chacun des nombres complexes $z_1$ et $z_2$.",
+       "corrige": [
+        "Comme $p(2)=0$ : $p(z)=(z-2)\\left(z^2+2\\sqrt2\\,z+4\\right)$.",
+        "Pour le trinôme, $\\Delta=8-16=-8=\\left(2i\\sqrt2\\right)^2$.",
+        "Les solutions sont $2$, $z_1=-\\sqrt2+i\\sqrt2$ et $z_2=-\\sqrt2-i\\sqrt2$.",
+        "$z_1+z_2=-2\\sqrt2$.",
+        "$|z_1|=|z_2|=2$. Un argument de $z_1$ est $\\frac{3\\pi}{4}$, un argument de $z_2$ est $-\\frac{3\\pi}{4}$."
+       ]
+      },
+      {
+       "enonce": "3.a) Place dans le plan muni d’un repère orthonormal direct $(O;\\vec u,\\vec v)$, unité graphique 2 cm, les points suivants : on donne les points $A$ d’affixe $2$, $B$ et $C$ d’affixes respectives $z_1$ et $z_2$ ; $I$ est le milieu de $[AB]$.",
+       "corrige": [
+        "$A(2\\,;0)$, $B(-1{,}41\\,;1{,}41)$ et $C(-1{,}41\\,;-1{,}41)$. Les trois points sont sur le cercle de centre $O$ et de rayon $2$ (4 cm sur le dessin).",
+        "$I$, milieu de $[AB]$, a pour coordonnées environ $(0{,}29\\,;0{,}71)$."
+       ]
+      },
+      {
+       "enonce": "3.b) Détermine la nature du triangle $OAB$ puis calcule l’affixe $z_I$ de $I$ puis le module de $z_I$.",
+       "corrige": [
+        "$OA=OB=2$ : le triangle $OAB$ est isocèle en $O$. L’angle en $O$ mesure $\\frac{3\\pi}{4}$.",
+        "$z_I=\\dfrac{2+z_1}{2}=\\dfrac{2-\\sqrt2}{2}+i\\dfrac{\\sqrt2}{2}$.",
+        "$|z_I|^2=\\left(1-\\frac{\\sqrt2}{2}\\right)^2+\\frac12=2-\\sqrt2$. Donc $|z_I|=\\sqrt{2-\\sqrt2}$."
+       ]
+      },
+      {
+       "enonce": "3.c) Déduis-en des résultats précédents les valeurs exactes de $\\cos\\dfrac{3\\pi}{8}$ et $\\sin\\dfrac{3\\pi}{8}$.",
+       "corrige": [
+        "Dans le triangle isocèle $OAB$, la médiane $(OI)$ est aussi la bissectrice de l’angle en $O$. Donc $\\arg z_I=\\frac{3\\pi}{8}$.",
+        "$\\cos\\frac{3\\pi}{8}=\\dfrac{\\text{Re}(z_I)}{|z_I|}=\\dfrac{2-\\sqrt2}{2\\sqrt{2-\\sqrt2}}=\\dfrac{\\sqrt{2-\\sqrt2}}{2}$.",
+        "$\\sin\\frac{3\\pi}{8}=\\dfrac{\\sqrt2}{2\\sqrt{2-\\sqrt2}}=\\dfrac{\\sqrt{2+\\sqrt2}}{2}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points), partie I (3 points)",
+     "enonce": "On pose pour tout $u\\in\\mathbb{R}-\\{-1\\,;1\\}$, $f(u)=\\dfrac{u}{\\left(u^2-1\\right)^2}$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine une primitive $F$ de $f$ sur l’intervalle $\\left]1;+\\infty\\right[$.",
+       "corrige": [
+        "On reconnaît la forme $\\frac12\\times\\dfrac{v'}{v^2}$ avec $v=u^2-1$.",
+        "Une primitive est $F(u)=-\\dfrac{1}{2\\left(u^2-1\\right)}$."
+       ]
+      },
+      {
+       "enonce": "2. On pose pour tout $u\\in\\mathbb{R}-\\{-1\\,;0\\,;1\\}$, $g(u)=\\dfrac{1}{u\\left(u^2-1\\right)}$. Détermine les réels $a$, $b$ et $c$ tels que pour tout $u$ de cet ensemble, on ait $g(u)=\\dfrac{a}{u}+\\dfrac{b}{u-1}+\\dfrac{c}{u+1}$. Déduis-en une primitive $G$ de $g$ sur l’intervalle $\\left]1;+\\infty\\right[$.",
+       "corrige": [
+        "On multiplie par $u$ puis on fait $u=0$ : $a=-1$.",
+        "De même, avec $u-1$ puis $u=1$ : $b=\\frac12$. Avec $u+1$ puis $u=-1$ : $c=\\frac12$.",
+        "Une primitive est $G(u)=-\\ln u+\\frac12\\ln(u-1)+\\frac12\\ln(u+1)$, soit $G(u)=-\\ln u+\\frac12\\ln\\left(u^2-1\\right)$."
+       ]
+      },
+      {
+       "enonce": "3. À l’aide d’une intégration par parties, calcule, pour $x>1$, $J(x)=\\displaystyle\\int_2^x\\dfrac{u\\ln u}{\\left(u^2-1\\right)^2}\\,du$.",
+       "corrige": [
+        "On dérive $\\ln u$ et on primitive $f(u)$ en $F(u)$.",
+        "$J(x)=\\left[-\\dfrac{\\ln u}{2(u^2-1)}\\right]_2^x+\\dfrac12\\displaystyle\\int_2^x g(u)\\,du$.",
+        "$J(x)=-\\dfrac{\\ln x}{2(x^2-1)}+\\dfrac{\\ln 2}{6}+\\dfrac12\\left(G(x)-G(2)\\right)$, avec $G(2)=-\\ln 2+\\frac12\\ln 3$.",
+        "$J(x)=-\\dfrac{\\ln x}{2(x^2-1)}-\\dfrac12\\ln x+\\dfrac14\\ln(x^2-1)+\\dfrac23\\ln 2-\\dfrac14\\ln 3$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points), partie II (3 points)",
+     "enonce": "Un pêcheur capture 100 tonnes de poissons un premier mois ; ensuite cette quantité diminue de 5 % chaque mois. Il cessera son activité à la fin du mois dès qu’il passe sous son seuil de rentabilité : 30 tonnes par mois.",
+     "questions": [
+      {
+       "enonce": "Combien de tonnes de poissons aura-t-il pêchées au total ?",
+       "corrige": [
+        "La prise du mois $n$ est $u_n=100\\times 0{,}95^{\\,n-1}$ : suite géométrique de raison $0{,}95$.",
+        "On cherche le premier mois où $u_n<30$, soit $0{,}95^{\\,n-1}<0{,}3$, donc $n-1>\\dfrac{\\ln 0{,}3}{\\ln 0{,}95}\\approx 23{,}47$.",
+        "Le premier entier qui convient est $n=25$. On a $u_{24}\\approx 30{,}74$ et $u_{25}\\approx 29{,}20$.",
+        "Il arrête à la fin du 25e mois : ce mois est donc compté.",
+        "Total : $S=100\\times\\dfrac{1-0{,}95^{25}}{1-0{,}95}=2000\\left(1-0{,}95^{25}\\right)\\approx 1445{,}22$ tonnes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "Soit $f$ la fonction définie par $f(x)=\\dfrac{x^3+5x^2+9x+5}{2x^2+2}$ et on note $(C)$ la courbe représentative dans le repère $(O;\\vec i,\\vec j)$.",
+     "questions": [
+      {
+       "enonce": "1. Démontre qu’il existe trois réels $a$, $b$ et $c$ tels que $f(x)=ax+b+\\dfrac{cx}{x^2+1}$.",
+       "corrige": [
+        "La division donne $x^3+5x^2+9x+5=(x^2+1)(x+5)+8x$.",
+        "Donc $f(x)=\\dfrac{x+5}{2}+\\dfrac{4x}{x^2+1}$. Ainsi $a=\\frac12$, $b=\\frac52$ et $c=4$."
+       ]
+      },
+      {
+       "enonce": "2.a) Calcule $\\displaystyle\\lim_{x\\to-\\infty}f(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}f(x)$.",
+       "corrige": [
+        "$\\dfrac{4x}{x^2+1}\\to 0$. Donc $f(x)\\to-\\infty$ en $-\\infty$ et $f(x)\\to+\\infty$ en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.b) Détermine l’équation de la droite $(D)$ asymptote oblique à $(C)$.",
+       "corrige": [
+        "$f(x)-\\left(\\frac12x+\\frac52\\right)=\\dfrac{4x}{x^2+1}\\to 0$ aux deux infinis.",
+        "$(D): y=\\frac12x+\\frac52$."
+       ]
+      },
+      {
+       "enonce": "2.c) Étudie la position relative de $(C)$ par rapport à $(D)$.",
+       "corrige": [
+        "La différence $\\dfrac{4x}{x^2+1}$ a le signe de $x$.",
+        "$(C)$ est sous $(D)$ pour $x<0$, au-dessus pour $x>0$. Elle coupe $(D)$ au point d’abscisse $0$."
+       ]
+      },
+      {
+       "enonce": "3. Étudie les variations de $f$ sur son domaine de définition.",
+       "corrige": [
+        "$f$ est définie sur $\\mathbb{R}$. $f'(x)=\\dfrac12+\\dfrac{4(1-x^2)}{(x^2+1)^2}$.",
+        "En réduisant : $f'(x)=\\dfrac{(x^2-3)^2}{2(x^2+1)^2}$.",
+        "$f'(x)\\ge 0$ et ne s’annule qu’en $-\\sqrt3$ et $\\sqrt3$. Donc $f$ est strictement croissante sur $\\mathbb{R}$."
+       ]
+      },
+      {
+       "enonce": "4.a) Détermine les coordonnées des points de la courbe $(C)$ où la tangente est parallèle à la droite $(D)$ puis détermine l’équation de la tangente à $(C)$ en chacun de ces points.",
+       "corrige": [
+        "On résout $f'(x)=\\frac12$, soit $\\dfrac{4(1-x^2)}{(x^2+1)^2}=0$ : $x=-1$ ou $x=1$.",
+        "Les points sont $(-1\\,;0)$ et $(1\\,;5)$.",
+        "Les tangentes sont $y=\\frac12x+\\frac12$ au premier et $y=\\frac12x+\\frac92$ au second."
+       ]
+      },
+      {
+       "enonce": "4.b) Démontre que le point $I\\left(0;\\dfrac52\\right)$ est un centre de symétrie de $(C)$.",
+       "corrige": [
+        "$f$ est définie sur $\\mathbb{R}$, symétrique par rapport à $0$.",
+        "$f(-x)=-\\frac12x+\\frac52-\\dfrac{4x}{x^2+1}$, donc $f(-x)+f(x)=5=2\\times\\frac52$.",
+        "Le point $I$ est bien un centre de symétrie."
+       ]
+      },
+      {
+       "enonce": "5. Trace $(C)$ et $(D)$.",
+       "corrige": [
+        "Trace $(D)$ et les deux tangentes parallèles à $(D)$.",
+        "Points : $(-5\\,;-0{,}77)$, $(-3\\,;-0{,}2)$, $(-1\\,;0)$, $(0\\,;2{,}5)$, $(1\\,;5)$, $(3\\,;5{,}2)$, $(5\\,;5{,}77)$.",
+        "La tangente en $I$ a pour coefficient directeur $\\frac92$. Aux points d’abscisses $-\\sqrt3$ et $\\sqrt3$, la tangente est horizontale et traverse la courbe."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "Soit $g$ la fonction définie sur $\\mathbb{R}$ par $g(x)=\\dfrac{x^2}{4}+\\dfrac52x+2\\ln\\left(x^2+1\\right)$.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que la fonction $g$ est une primitive sur $\\mathbb{R}$ de la fonction $f$ qui s’annule en zéro.",
+       "corrige": [
+        "$g'(x)=\\dfrac x2+\\dfrac52+\\dfrac{4x}{x^2+1}=f(x)$.",
+        "De plus $g(0)=2\\ln 1=0$."
+       ]
+      },
+      {
+       "enonce": "2.a) Étudie le sens de variations de la fonction $g$ sur $\\mathbb{R}$.",
+       "corrige": [
+        "$g'(x)=f(x)$. Or $x^3+5x^2+9x+5=(x+1)(x^2+4x+5)$, et $x^2+4x+5>0$.",
+        "$f(x)$ a donc le signe de $x+1$.",
+        "$g$ est décroissante sur $\\left]-\\infty,-1\\right]$ et croissante sur $\\left[-1,+\\infty\\right[$. Minimum : $g(-1)=2\\ln 2-\\frac94\\approx -0{,}86$."
+       ]
+      },
+      {
+       "enonce": "2.b) Calcule $\\displaystyle\\lim_{x\\to-\\infty}g(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}g(x)$.",
+       "corrige": [
+        "En $+\\infty$, tous les termes sont positifs et tendent vers $+\\infty$.",
+        "En $-\\infty$ : $\\dfrac{x^2}{4}+\\dfrac52x=\\dfrac{x(x+10)}{4}\\to+\\infty$ et $2\\ln(x^2+1)\\to+\\infty$.",
+        "Les deux limites valent $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "3.a) Soit $\\alpha\\in\\mathbb{R}_+$. Calcule en fonction de $\\alpha$ l’aire $A(\\alpha)$ en $\\text{cm}^2$ de l’ensemble des points $M(x,y)$ du plan tels que $0\\le\\alpha\\le x$ et $\\dfrac12x+\\dfrac52\\le y\\le f(x)$.",
+       "corrige": [
+        "Erreur dans l’énoncé : avec $0\\le\\alpha\\le x$, le domaine ne serait pas borné et son aire serait infinie. Il faut lire $0\\le x\\le\\alpha$.",
+        "L’énoncé du problème ne donne pas l’unité du repère. On prend 1 cm sur chaque axe.",
+        "$A(\\alpha)=\\displaystyle\\int_0^{\\alpha}\\dfrac{4x}{x^2+1}dx=\\left[2\\ln(x^2+1)\\right]_0^{\\alpha}$.",
+        "$A(\\alpha)=2\\ln(\\alpha^2+1)$ en $\\text{cm}^2$."
+       ]
+      },
+      {
+       "enonce": "3.b) Pour quelles valeurs de $\\alpha$ a-t-on $A(\\alpha)\\le 1$ ?",
+       "corrige": [
+        "$2\\ln(\\alpha^2+1)\\le 1$ équivaut à $\\alpha^2+1\\le\\sqrt e$.",
+        "Comme $\\alpha\\ge 0$ : $0\\le\\alpha\\le\\sqrt{\\sqrt e-1}\\approx 0{,}81$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-mathematiques--s-bac-2026",
+   "titre": "Bac 2026 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-MATHS-TSExp-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comporte deux exercices (6 points et 5 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "On considère, dans l’ensemble des nombres complexes $\\mathbb{C}$, le polynôme $p(z)=z^3-(3+5i)z^2+(-4+9i)z+6-4i$, vérifiant les conditions suivantes :\nl’équation $p(z)=0$ admet une solution réelle ;\nles solutions $z_A$, $z_B$ et $z_C$ de l’équation $p(z)=0$ sont telles que : $z_A$ est la solution réelle, $z_B$ est la solution imaginaire pure et $z_C$ la troisième solution.\nUne entreprise de BTP a reçu le marché de construction d’un centre de santé sur un terrain rectangulaire dont les dimensions sont : $10|z_A|$ m et $4|z_B|$ m. Le centre comporte $n=(|z_C|)^2$ bureaux et un hangar, pour le parking des motos, dont la forme géométrique est donnée par l’ensemble $(H): |z-2-3i|=4$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine les dimensions du terrain.",
+       "corrige": [
+        "Cherchons la solution réelle $x$. En séparant la partie réelle et la partie imaginaire de $p(x)=0$ : $x^3-3x^2-4x+6=0$ et $-5x^2+9x-4=0$.",
+        "La seconde équation a pour solutions $x=1$ et $x=\\frac45$. Seul $x=1$ vérifie la première. Donc $z_A=1$.",
+        "On factorise : $p(z)=(z-1)\\left(z^2-(2+5i)z-6+4i\\right)$.",
+        "Cherchons la solution imaginaire pure $iy$ du second facteur : $-y^2+5y-6+i(4-2y)=0$. Il faut $y=2$, qui vérifie aussi $-y^2+5y-6=0$. Donc $z_B=2i$.",
+        "Les dimensions sont $10|z_A|=10$ m et $4|z_B|=8$ m. Le terrain mesure 10 m sur 8 m."
+       ]
+      },
+      {
+       "enonce": "2. Détermine le nombre de bureaux.",
+       "corrige": [
+        "La somme des trois solutions vaut $3+5i$. Donc $z_C=3+5i-1-2i=2+3i$.",
+        "$n=|z_C|^2=2^2+3^2=13$. Le centre comporte 13 bureaux."
+       ]
+      },
+      {
+       "enonce": "3. Détermine la forme géométrique du hangar.",
+       "corrige": [
+        "$|z-2-3i|=4$ signifie que la distance du point $M(z)$ au point $\\Omega(2+3i)$ vaut $4$.",
+        "$(H)$ est donc le cercle de centre $\\Omega(2\\,;3)$ et de rayon $4$. Le hangar a une forme circulaire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "SAMBOU-SA, une société de conservation de produits agricoles, a acheté 5000 tonnes de riz aux paysans en 2011. La société décide d’augmenter de 5 % ses achats chaque année par rapport à l’année précédente.\nOn note, pour tout entier $n$, $Q_n$ la quantité de tonnes de riz achetée en l’an $(2011+n)$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule la quantité de tonnes de riz achetée en 2012, 2013 et 2014.",
+       "corrige": [
+        "Augmenter de 5 % revient à multiplier par $1{,}05$. On part de $Q_0=5000$.",
+        "2012 : $Q_1=5000\\times 1{,}05=5250$ tonnes.",
+        "2013 : $Q_2=5250\\times 1{,}05=5512{,}5$ tonnes.",
+        "2014 : $Q_3=5512{,}5\\times 1{,}05\\approx 5788{,}13$ tonnes."
+       ]
+      },
+      {
+       "enonce": "2. Détermine la nature de la suite $(Q_n)$.",
+       "corrige": [
+        "Pour tout entier $n$, $Q_{n+1}=1{,}05\\,Q_n$.",
+        "$(Q_n)$ est une suite géométrique de raison $1{,}05$ et de premier terme $Q_0=5000$. Donc $Q_n=5000\\times 1{,}05^n$."
+       ]
+      },
+      {
+       "enonce": "3.a) Détermine l’année où la quantité de tonnes de riz achetée sera supérieure à $10\\,000$ tonnes.",
+       "corrige": [
+        "On résout $5000\\times 1{,}05^n>10\\,000$, soit $1{,}05^n>2$.",
+        "En prenant le logarithme : $n>\\dfrac{\\ln 2}{\\ln 1{,}05}\\approx 14{,}21$. Le premier entier qui convient est $n=15$.",
+        "C’est l’année $2011+15=2026$ (environ $10\\,395$ tonnes). C’est la première année où le seuil est dépassé."
+       ]
+      },
+      {
+       "enonce": "3.b) Détermine la quantité totale de riz achetée par cette société de 2011 à la fin de l’année 2020.",
+       "corrige": [
+        "De 2011 à 2020, il y a 10 années : de $Q_0$ à $Q_9$.",
+        "$S=Q_0\\times\\dfrac{1{,}05^{10}-1}{1{,}05-1}=100\\,000\\times\\left(1{,}05^{10}-1\\right)$.",
+        "$S\\approx 62\\,889{,}46$ tonnes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points)",
+     "enonce": "La propagation d’une grippe atypique a inquiété les autorités de la commune de Bandia. En plus de l’appel au civisme lancé par le Maire de la commune, les autorités communales ont fait appel à une équipe technique pour évaluer la vitesse de propagation avec comme défi de limiter le nombre de cas positifs à moins d’une centaine.\nL’équipe technique a estimé que la vitesse de propagation de la grippe peut être modélisée par : $v(t)=\\dfrac{80e^{-0{,}5t}}{5-4e^{-0{,}5t}}$ où $t$ désigne le nombre de jours écoulés à partir du début de l’épidémie dans ladite ville. Cette fonction vitesse $v(t)$ est en effet la dérivée de la fonction population notée $p(t)$ définie sur $[0,+\\infty[$.\nÀ l’état initial $(t=0)$ le nombre de cas positifs était de 10 individus.\nTu prendras la valeur approchée de $p(t)$ par défaut à l’unité près si elle n’est pas entière.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que $p(t)=40\\ln\\left(5-4e^{-0{,}5t}\\right)+10$.",
+       "corrige": [
+        "On pose $u(t)=5-4e^{-0{,}5t}$. Pour $t\\ge 0$, $u(t)\\ge 1$, donc $u(t)>0$.",
+        "$u'(t)=2e^{-0{,}5t}$. Donc $v(t)=40\\times\\dfrac{u'(t)}{u(t)}$.",
+        "Les primitives de $v$ sont $p(t)=40\\ln u(t)+C$.",
+        "$p(0)=10$ et $\\ln u(0)=\\ln 1=0$, donc $C=10$. On obtient bien $p(t)=40\\ln\\left(5-4e^{-0{,}5t}\\right)+10$."
+       ]
+      },
+      {
+       "enonce": "2.a) Évalue le nombre de cas positifs au bout de 3 jours.",
+       "corrige": [
+        "$p(3)=40\\ln\\left(5-4e^{-1{,}5}\\right)+10\\approx 66{,}51$.",
+        "Au bout de 3 jours, il y a 66 cas positifs."
+       ]
+      },
+      {
+       "enonce": "2.b) Évalue le nombre de jours au bout duquel le nombre de cas positifs atteindra $73$.",
+       "corrige": [
+        "$p(t)=73$ donne $\\ln\\left(5-4e^{-0{,}5t}\\right)=\\frac{63}{40}$.",
+        "Donc $e^{-0{,}5t}=\\dfrac{5-e^{63/40}}{4}$, puis $t=-2\\ln\\left(\\dfrac{5-e^{63/40}}{4}\\right)\\approx 6{,}33$.",
+        "Le nombre de cas atteint 73 au bout d’environ $6{,}3$ jours, donc au cours du 7e jour."
+       ]
+      },
+      {
+       "enonce": "2.c) Comment évalues-tu la population de malades entre le premier et le dixième jour ?",
+       "corrige": [
+        "$p(1)\\approx 47{,}82$, soit 47 cas. $p(10)\\approx 74{,}16$, soit 74 cas.",
+        "Comme $v(t)>0$, $p$ est croissante. Entre le 1er et le 10e jour, le nombre de malades passe de 47 à 74.",
+        "La hausse ralentit beaucoup : environ 25 cas de plus entre le 1er et le 6e jour, puis seulement 2 entre le 6e et le 10e."
+       ]
+      },
+      {
+       "enonce": "3.a) Calcule $\\displaystyle\\lim_{t\\to+\\infty}p(t)$ puis donne une interprétation concrète de ce résultat.",
+       "corrige": [
+        "Quand $t\\to+\\infty$, $e^{-0{,}5t}\\to 0$, donc $p(t)\\to 40\\ln 5+10\\approx 74{,}38$.",
+        "À long terme, le nombre de cas positifs se stabilise vers 74 et ne dépasse jamais cette valeur."
+       ]
+      },
+      {
+       "enonce": "3.b) Peut-on conclure que le défi est relevé dans ces conditions ?",
+       "corrige": [
+        "Oui. Le nombre de cas reste inférieur à $74{,}4$, donc bien inférieur à 100. D’après ce modèle, le défi est relevé."
+       ]
+      },
+      {
+       "enonce": "3.c) Dresse le tableau de variations de $p(t)$.",
+       "corrige": [
+        "$p'(t)=v(t)>0$ sur $[0,+\\infty[$.",
+        "Tableau : $p$ est strictement croissante, de $p(0)=10$ jusqu’à la limite $40\\ln 5+10\\approx 74{,}38$ en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "4. Complète le tableau (placé avec l’énoncé, au-dessus des questions) puis trace la représentation graphique de la fonction $p(t)$. Prends 1 cm pour l’unité sur $(Ox)$ et 1 cm pour 20 unités sur $(Oy)$.",
+       "corrige": [
+        "Valeurs par défaut à l’unité près : pour $t=0\\,;0{,}5\\,;1\\,;2$, on trouve $10\\,;35\\,;47\\,;60$.",
+        "Pour $t=3\\,;4\\,;5\\,;6$, on trouve $66\\,;69\\,;71\\,;72$.",
+        "Place ces points, avec $t$ en abscisse : la hauteur d’un point en cm est $p(t)$ divisé par 20. Par exemple, $10$ cas font $0{,}5$ cm.",
+        "Trace aussi l’asymptote horizontale $y=40\\ln 5+10\\approx 74{,}4$. La courbe monte vite au début, puis s’aplatit sous cette droite."
+       ]
+      },
+      {
+       "enonce": "5. Calcule la vitesse moyenne de la propagation de la maladie.",
+       "corrige": [
+        "Précision : l’énoncé ne donne pas l’intervalle de temps. On prend celui du tableau, de $t=0$ à $t=6$.",
+        "Vitesse moyenne : $\\dfrac{p(6)-p(0)}{6-0}\\approx\\dfrac{72{,}75-10}{6}\\approx 10{,}46$.",
+        "La maladie s’est propagée en moyenne d’environ 10 nouveaux cas par jour pendant les 6 premiers jours."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "t",
+        "0",
+        "0,5",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "lignes": [
+        [
+         "p(t)",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -4355,6 +4355,2838 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2018",
+   "titre": "Bac 2018 : économie",
+   "type": "Sujet du bac",
+   "annee": 2018,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-Economie-2018.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "L’analyse de document est obligatoire et commune aux deux sujets.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (05 points)",
+     "enonce": "Contributions des secteurs à la croissance réelle du PIB du Mali. Sur le document, les nombres soulignés sont -1,5 (secteur primaire, 2004), 2,1 (secteur tertiaire, moyenne 2007/2010) et 5,8 (total, 2010).\nSource : INSAT. Unité : point de % dans le taux de croissance du PIB. CSCRP : Cadre Stratégique de Croissance et de Réduction de la Pauvreté.\nConsigne : à partir du tableau ci-dessus, réponds aux questions.",
+     "questions": [
+      {
+       "enonce": "1°) Donne la signification des chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "Une contribution dit combien de points le secteur apporte au taux de croissance du PIB.",
+        "-1,5 : en 2004, le secteur primaire a retiré 1,5 point à la croissance du PIB.",
+        "2,1 : de 2007 à 2010, le secteur tertiaire a apporté en moyenne 2,1 points à la croissance chaque année.",
+        "5,8 : en 2010, le PIB réel du Mali a augmenté de 5,8 %."
+       ]
+      },
+      {
+       "enonce": "2°) Calcule le TAAM du secteur secondaire sur la période 2005-2006 et sur celle de 2008-2010. Que constates-tu ? (2,5 pts)",
+       "corrige": [
+        "Remarque sur l’énoncé : le tableau donne des contributions en points et non la production du secteur. Le taux demandé porte donc seulement sur la contribution, et non sur la production du secteur secondaire.",
+        "2005-2006 : la contribution passe de 1,8 à 1,8 point.",
+        "$\\left(\\dfrac{1{,}8}{1{,}8} - 1\\right) \\times 100 = 0$ %.",
+        "2008-2010 : la contribution passe de -0,9 à -0,4 point, sur 2 ans.",
+        "Le calcul attendu donne $\\left[\\left(\\dfrac{-0{,}4}{-0{,}9}\\right)^{\\frac{1}{2}} - 1\\right] \\times 100 \\approx -33{,}3$ %.",
+        "Constat : en 2005 et 2006, le secondaire soutient la croissance de façon stable. De 2008 à 2010, il la freine, car sa contribution est négative. Le résultat de -33,3 % signifie que ce frein diminue d’environ un tiers par an en valeur absolue, pas que la production recule de 33 %.",
+        "Moyennes : 1,4 point en 2004/2006 contre -0,4 point en 2007/2010, loin de la prévision de 1,6."
+       ]
+      },
+      {
+       "enonce": "3°) Que penses-tu de la contribution des taxes indirectes à la croissance réelle du PIB du Mali sur la période ? Justifie ta réponse avec des chiffres (1pt).",
+       "corrige": [
+        "Elle est faible et irrégulière.",
+        "Elle varie entre -1,3 point (2006) et 0,8 point (2004), avec aussi -0,1 point en 2008.",
+        "En moyenne, elle est nulle en 2004/2006 (0,0) et de 0,3 point en 2007/2010, pour une croissance moyenne de 4,6 puis 5,0 %."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Contributions",
+        "2004",
+        "2005",
+        "2006",
+        "Moyenne 2004/2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "Moyenne 2007/2010"
+       ],
+       "lignes": [
+        [
+         "Secteur primaire",
+         "-1,5",
+         "2,3",
+         "1,5",
+         "0,8",
+         "0,9",
+         "4,4",
+         "2,0",
+         "4,2",
+         "2,9"
+        ],
+        [
+         "Prévisions CSCRP",
+         "",
+         "",
+         "",
+         "",
+         "2,1",
+         "2,1",
+         "2,1",
+         "2,1",
+         "2,1"
+        ],
+        [
+         "Secteur secondaire",
+         "0,6",
+         "1,8",
+         "1,8",
+         "1,4",
+         "-1,0",
+         "-0,9",
+         "0,7",
+         "-0,4",
+         "-0,4"
+        ],
+        [
+         "Prévisions CSCRP",
+         "",
+         "",
+         "",
+         "",
+         "1,7",
+         "1,5",
+         "1,6",
+         "1,6",
+         "1,6"
+        ],
+        [
+         "Secteur tertiaire",
+         "2,4",
+         "1,6",
+         "3,3",
+         "2,4",
+         "3,8",
+         "1,6",
+         "1,3",
+         "1,7",
+         "2,1"
+        ],
+        [
+         "Prévisions CSCRP",
+         "",
+         "",
+         "",
+         "",
+         "2,7",
+         "2,6",
+         "2,6",
+         "3,0",
+         "2,7"
+        ],
+        [
+         "Taxes indirectes",
+         "0,8",
+         "0,4",
+         "-1,3",
+         "0,0",
+         "0,6",
+         "-0,1",
+         "0,4",
+         "0,3",
+         "0,3"
+        ],
+        [
+         "Total = taux de croissance global",
+         "2,3",
+         "6,1",
+         "5,3",
+         "4,6",
+         "4,3",
+         "5,0",
+         "4,5",
+         "5,8",
+         "5,0"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n° 1",
+     "enonce": "Malgré un certain nombre d’atouts, la gestion des conséquences du vieillissement démographique rencontre des difficultés dans les pays touchés.\nDocument 1 : L’évolution du vieillissement. Texte de Gaëlle Picut, « Le vieillissement démographique : un boulet pour la croissance en Europe », Le Monde, 10 avril 2015, à lire sur le document d’origine.\nDocument 2 : indicateur conjoncturel de fécondité dans quelques pays développés. Sources : Eurostat, Indicateurs de fécondité, 2017 ; Atlas de la population mondiale, Ined (données ONU 2015) ; ONU, Ined, base des pays développés pour les données 1980, 1990 et 2000. Voir le premier tableau.\nDocument 3 : durées requises (ou prévisibles) par région pour le passage des proportions de 65 ans et plus de 5 à 10, de 10 à 15 et de 15 à 20 %. Source des données de base : United Nations, 1999 ; Mitchell, 1992. Hypothèse moyenne des Nations Unies. Voir le deuxième tableau.\nDocument 4 : Les tendances passées et futures du vieillissement démographique dans l’UE. Texte de Gaëlle Picut, même article du Monde, 10 avril 2015, à lire sur le document d’origine.\nDocument 5 : proportion de moins de 20 ans, de plus de 65 ans dans dix régions du monde. Source : United Nations, 1999. Voir le troisième tableau.",
+     "questions": [
+      {
+       "enonce": "Après avoir évoqué la reprise des naissances dans les pays capitalistes développés, tu montreras si celle-ci est à même d’infléchir la courbe ascendante du vieillissement.",
+       "corrige": [
+        "Analyse du sujet : « infléchir » veut dire changer la direction. Il faut montrer d’abord la reprise des naissances, puis juger si elle suffit à freiner le vieillissement.",
+        "Problématique : la reprise de la fécondité observée dans certains pays développés peut-elle arrêter leur vieillissement ?",
+        "Introduction rédigée : « Les pays capitalistes développés vieillissent : la part des personnes âgées y augmente. Or certains d’entre eux ont connu une reprise des naissances depuis les années 1990 ou 2000. Cette reprise peut-elle infléchir la courbe du vieillissement ? Nous l’observerons d’abord, puis nous en montrerons les limites. »",
+        "I. Une reprise réelle mais inégale. D’après le document 2, la fécondité de la France passe de 1,78 enfant par femme en 1990 à 1,96 en 2015, après 2,03 en 2010 ; celle du Royaume-Uni de 1,64 en 2000 à 1,92 en 2010. L’Allemagne, l’Italie et le Japon restent très bas. Après 2010, elle recule en France, au Royaume-Uni et aux Etats-Unis.",
+        "Causes possibles : politiques familiales, conciliation entre travail et famille, naissances reportées à un âge plus tardif, immigration.",
+        "II. Une reprise insuffisante. Presque partout, la fécondité reste sous 2,1, le seuil de remplacement des générations. Les enfants d’aujourd’hui ne travailleront que dans une vingtaine d’années. La hausse de l’espérance de vie et la retraite du baby-boom continuent d’augmenter le nombre de personnes âgées.",
+        "Chiffres : dans les pays développés, les plus de 65 ans passeraient de 14,4 % en 2000 à 20,9 % en 2025, et les moins de 20 ans de 25 à 21 % (document 5). Dans l’Union européenne, la part des 65 ans et plus atteindrait 28,7 % en 2080 contre 18,5 % en 2014 (document 4).",
+        "III. D’autres réponses : emploi des femmes et des seniors, âge de la retraite, productivité, immigration, adaptation des systèmes de santé.",
+        "Conclusion rédigée : « La reprise des naissances peut ralentir le vieillissement à long terme, mais elle ne peut pas l’inverser : elle reste trop faible, inégale et lente à produire ses effets. Les pays développés doivent donc surtout s’adapter à une population plus âgée. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Indicateur de fécondité",
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2015"
+       ],
+       "lignes": [
+        [
+         "Allemagne",
+         "1,56",
+         "1,45",
+         "1,38",
+         "1,39",
+         "1,50"
+        ],
+        [
+         "France",
+         "1,95",
+         "1,78",
+         "1,89",
+         "2,03",
+         "1,96"
+        ],
+        [
+         "Italie",
+         "1,64",
+         "1,33",
+         "1,26",
+         "1,46",
+         "1,35"
+        ],
+        [
+         "Royaume-Uni",
+         "1,90",
+         "1,83",
+         "1,64",
+         "1,92",
+         "1,80"
+        ],
+        [
+         "Etats-Unis",
+         "1,84",
+         "2,08",
+         "2,06",
+         "2,01",
+         "1,88"
+        ],
+        [
+         "Japon",
+         "1,75",
+         "1,54",
+         "1,36",
+         "1,37",
+         "1,43"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Région et pays",
+        "Année des 5 %",
+        "Durée de 5 à 10 %",
+        "Durée de 10 à 15 %",
+        "Durée de 15 à 20 %",
+        "Année des 20 %",
+        "Durée totale du processus"
+       ],
+       "lignes": [
+        [
+         "Europe",
+         "1850",
+         "108",
+         "33",
+         "21",
+         "2022",
+         "162"
+        ],
+        [
+         "Amérique du Nord",
+         "1925",
+         "47",
+         "43",
+         "13",
+         "2028",
+         "103"
+        ],
+        [
+         "Asie de l’Est",
+         "1979",
+         "33",
+         "15",
+         "10",
+         "2037",
+         "58"
+        ],
+        [
+         "Asie du Sud",
+         "2005",
+         "27",
+         "15",
+         "-",
+         "Vers fin 21è",
+         "±100"
+        ],
+        [
+         "Amérique centrale",
+         "2005",
+         "26",
+         "14",
+         "-",
+         "Vers 2070",
+         "±65"
+        ],
+        [
+         "Amérique du Sud",
+         "1991",
+         "34",
+         "18",
+         "-",
+         "Vers 2080",
+         "±90"
+        ],
+        [
+         "Monde en développement",
+         "1999",
+         "32",
+         "29",
+         "-",
+         "Vers fin 21è",
+         "±100"
+        ],
+        [
+         "Monde développé",
+         "1890",
+         "80",
+         "32",
+         "20",
+         "2022",
+         "132"
+        ],
+        [
+         "Ensemble du monde",
+         "1947",
+         "75",
+         "21",
+         "-",
+         "Vers fin 21è",
+         "±150"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Grande région",
+        "Moins de 20 ans 1975 (%)",
+        "Moins de 20 ans 2000 (%)",
+        "Moins de 20 ans 2025 (%)",
+        "Plus de 65 ans 1975 (%)",
+        "Plus de 65 ans 2000 (%)",
+        "Plus de 65 ans 2025 (%)"
+       ],
+       "lignes": [
+        [
+         "Afrique du Nord",
+         "55",
+         "47",
+         "34",
+         "3,8",
+         "4,0",
+         "7,0"
+        ],
+        [
+         "Afrique sub-sahara",
+         "55",
+         "54",
+         "46",
+         "3,1",
+         "3,3",
+         "3,7"
+        ],
+        [
+         "Amérique centrale",
+         "57",
+         "45",
+         "33",
+         "3,7",
+         "4,5",
+         "8,4"
+        ],
+        [
+         "Amérique du Sud",
+         "50",
+         "40",
+         "31",
+         "4,4",
+         "5,6",
+         "9,8"
+        ],
+        [
+         "Asie de l’Est",
+         "47",
+         "32",
+         "21",
+         "4,7",
+         "7,7",
+         "14,2"
+        ],
+        [
+         "Asie de l’Ouest",
+         "52",
+         "45",
+         "37",
+         "4,3",
+         "4,8",
+         "7,3"
+        ],
+        [
+         "Asie Sud et Centre",
+         "52",
+         "43",
+         "32",
+         "3,6",
+         "4,6",
+         "8,0"
+        ],
+        [
+         "Océanie",
+         "41",
+         "33",
+         "28",
+         "7,5",
+         "10,0",
+         "14,8"
+        ],
+        [
+         "Amérique du Nord",
+         "35",
+         "28",
+         "24",
+         "10,3",
+         "12,5",
+         "19,0"
+        ],
+        [
+         "Europe",
+         "32",
+         "24",
+         "20",
+         "11,4",
+         "14,7",
+         "21,0"
+        ],
+        [
+         "Pays pauvres",
+         "55",
+         "53",
+         "45",
+         "3,1",
+         "3,1",
+         "4,0"
+        ],
+        [
+         "Pays intermédiaires",
+         "51",
+         "41",
+         "31",
+         "4,0",
+         "5,4",
+         "9,4"
+        ],
+        [
+         "Pays développés",
+         "33",
+         "25",
+         "21",
+         "10,7",
+         "14,4",
+         "20,9"
+        ],
+        [
+         "Le monde",
+         "47",
+         "39",
+         "31",
+         "5,6",
+         "6,9",
+         "10,4"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n° 2",
+     "enonce": "Pour le financement de leurs efforts d’investissement, les PED ont aussi recours aux IDE (Investissements Directs Étrangers).\nDocument 1 : IDE et industries manufacturières en Afrique. Texte de Pigato et Tang, « IDE et industries manufacturière en Afrique » (2015), à lire sur le document d’origine.\nDocument 2 : IDE chinois en faveur de nouveaux projets, 2003-2014. Source : MOFCOM ; Conseil des affaires d’Etat de Chine ; Pigato et Tang (2015). Voir le premier tableau.\nDocument 3 : sources extérieures de financement du développement des PED, 2007-2015 (en milliards de dollars). Source : CNUCED, d’après les données du FMI, 2016. Voir le graphique.\nDocument 4 : entrées d’IDE par catégorie et par région, 2014, 2016, 2017 (en milliards de dollars). Source : CNUCED, base de données sur l’IDE et les entreprises multinationales. Voir le second tableau.\nDocument 5 : IDE chinois par secteur, 2013. Voir le diagramme.",
+     "questions": [
+      {
+       "enonce": "Après avoir évoqué l’afflux des IDE dans les PED, tu montreras s’ils sont à mesure d’assurer le décollage économique ou la consolidation de l’émergence de ces pays.",
+       "corrige": [
+        "Analyse du sujet : un IDE est un investissement fait par une entreprise d’un pays dans un autre, pour y contrôler une activité. Le décollage est le début d’une croissance durable ; un pays émergent est un pays en développement qui s’industrialise et croît vite.",
+        "Problématique : les IDE, de plus en plus nombreux dans les PED, suffisent-ils à les faire décoller ou à consolider leur émergence ?",
+        "Introduction rédigée : « Pour investir, les pays en développement manquent souvent d’épargne. Ils cherchent donc des capitaux à l’étranger, notamment des investissements directs étrangers. Ceux-ci affluent, mais de façon inégale. Peuvent-ils assurer le décollage ou consolider l’émergence ? Nous décrirons cet afflux, puis ses apports et ses limites. »",
+        "I. Un afflux important mais inégal. En 2017, les PED reçoivent 740 milliards de dollars, contre 704 en 2014 ; l’Asie en reçoit 515, l’Amérique latine 130, l’Afrique seulement 65 (document 4). Les IDE sont la première source extérieure de financement sur le graphique, sur la plupart de la période. La Chine investit surtout dans les industries extractives (31 % en 2013).",
+        "II. Des apports. Capitaux, emplois, techniques, savoir-faire, exportations, recettes fiscales. Les projets chinois du document 2 dans les industries manufacturières représentent 13 284 millions de dollars et 77 projets.",
+        "III. Des limites. Concentration sur quelques pays et sur les matières premières, rapatriement des bénéfices, peu de liens avec les entreprises locales, dégâts environnementaux, dépendance, instabilité des flux.",
+        "Les conditions du succès : paix, stabilité, infrastructures, formation, règles claires, partenariats avec les entreprises locales, mobilisation de l’épargne nationale. Les pays d’Asie de l’Est ont combiné ces éléments.",
+        "Remarque : dans le document 4, les trois groupes de 2017 (1 080, 740 et 85) font 1 905 et non 1 870. Le titre annonce aussi 2014, 2016 et 2017 alors que le tableau contient 2015.",
+        "Conclusion rédigée : « Les IDE peuvent accélérer le développement et soutenir l’émergence, mais ils ne la garantissent pas. Ils sont efficaces quand le pays d’accueil les oriente vers la transformation et l’emploi, et construit ses propres capacités. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Secteur",
+        "Nombre moyen d’emplois créés",
+        "Investissement total (millions de dollars)",
+        "Nombre de projets"
+       ],
+       "lignes": [
+        [
+         "Industries manufacturières",
+         "510",
+         "13 284",
+         "77"
+        ],
+        [
+         "Industries extractives",
+         "1 064",
+         "8 726",
+         "14"
+        ],
+        [
+         "Construction",
+         "1 415",
+         "4 650",
+         "4"
+        ],
+        [
+         "TIC et infrastructures Internet",
+         "322",
+         "1 850",
+         "4"
+        ],
+        [
+         "Electricité",
+         "66",
+         "1 351",
+         "4"
+        ],
+        [
+         "Autres activités commerciales",
+         "156",
+         "150",
+         "8"
+        ],
+        [
+         "Ventes, marketing et activités de soutien",
+         "15",
+         "149",
+         "23"
+        ],
+        [
+         "Logistique et distribution",
+         "133",
+         "147",
+         "3"
+        ],
+        [
+         "Services aux entreprises",
+         "17",
+         "84",
+         "8"
+        ],
+        [
+         "Education et formation",
+         "75",
+         "73",
+         "8"
+        ],
+        [
+         "Commerce de détail",
+         "38",
+         "32",
+         "4"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Groupe de pays/région",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+       ],
+       "lignes": [
+        [
+         "Ensemble du monde",
+         "1324",
+         "1774",
+         "1746",
+         "1870"
+        ],
+        [
+         "Pays développés",
+         "563",
+         "984",
+         "1032",
+         "1080"
+        ],
+        [
+         "Europe",
+         "272",
+         "566",
+         "533",
+         "560"
+        ],
+        [
+         "Amérique du Nord",
+         "231",
+         "390",
+         "425",
+         "360"
+        ],
+        [
+         "Pays en développement",
+         "704",
+         "752",
+         "646",
+         "740"
+        ],
+        [
+         "Afrique",
+         "71",
+         "61",
+         "59",
+         "65"
+        ],
+        [
+         "Asie",
+         "460",
+         "524",
+         "443",
+         "515"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "170",
+         "165",
+         "142",
+         "130"
+        ],
+        [
+         "Pays en transition",
+         "57",
+         "38",
+         "68",
+         "85"
+        ]
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/eco2018-1.webp",
+       "alt": "Graphique de 2007 à 2016 : l’investissement étranger direct reste entre environ 450 et 750 milliards de dollars ; les envois de fonds montent régulièrement d’environ 200 à 430 ; l’aide publique au développement reste vers 100 à 150 ; les investissements de portefeuille et les autres investissements varient fortement, parfois négatifs."
+      },
+      {
+       "src": "annales/eco2018-2.webp",
+       "alt": "Diagramme des IDE chinois par secteur en 2013 : industries extractives 31 %, finance 20 %, autres 18 %, construction 16 %, industries manufacturières 15 %."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2019",
+   "titre": "Bac 2019 : économie",
+   "type": "Sujet du bac",
+   "annee": 2019,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Economie-2019.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4. Session d’août 2019.",
+    "L’analyse de document est obligatoire et commune aux deux sujets.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (05 points)",
+     "enonce": "Taux moyen annuel (%) de croissance des effectifs de la population des plus de 65 ans selon le type de pays et par période de 1950 à 2050. Sur le document, les nombres soulignés sont 2,5 (pays les plus pauvres, 1950-75), 1,9 (pays développés, 1975-00) et 3,0 (le monde, 2025-50).\nSource : United Nations, 1999. Hypothèse moyenne.\nConsigne : à partir du tableau ci-dessus, réponds aux questions.",
+     "questions": [
+      {
+       "enonce": "1°) Donne la signification des chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "2,5 : de 1950 à 1975, dans les pays les plus pauvres, le nombre de personnes de plus de 65 ans a augmenté en moyenne de 2,5 % par an.",
+        "1,9 : de 1975 à 2000, dans les pays développés, il a augmenté en moyenne de 1,9 % par an.",
+        "3,0 : de 2025 à 2050, dans le monde, il augmenterait en moyenne de 3 % par an (projection)."
+       ]
+      },
+      {
+       "enonce": "2°) Quels sont les types de pays parmi les trois qui connaîtront la croissance la plus forte et celle la plus faible des effectifs de sa population sur la période 1950-2050. Justifiez par des calculs (3,5 pts).",
+       "corrige": [
+        "Il faut enchaîner les quatre périodes de 25 ans. Le coefficient multiplicateur sur 100 ans est le produit des quatre coefficients. Il s’agit des effectifs des plus de 65 ans.",
+        "$CM = (1+t_1)^{25} \\times (1+t_2)^{25} \\times (1+t_3)^{25} \\times (1+t_4)^{25}$",
+        "Pays les plus pauvres : $(1{,}025 \\times 1{,}033 \\times 1{,}044 \\times 1{,}068)^{25} \\approx 63{,}4$.",
+        "Pays intermédiaires : $(1{,}03 \\times 1{,}043 \\times 1{,}048 \\times 1{,}038)^{25} \\approx 49{,}2$.",
+        "Pays développés : $(1{,}029 \\times 1{,}019 \\times 1{,}017 \\times 1{,}007)^{25} \\approx 5{,}9$.",
+        "La croissance la plus forte est celle des pays les plus pauvres : le nombre de personnes âgées y serait multiplié par environ 63, soit environ 4,2 % par an en moyenne.",
+        "La plus faible est celle des pays développés : multiplié par environ 6, soit environ 1,8 % par an en moyenne."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Groupes de pays",
+        "1950-75",
+        "1975-00",
+        "2000-25",
+        "2025-50"
+       ],
+       "lignes": [
+        [
+         "Pays les plus pauvres",
+         "2,5",
+         "3,3",
+         "4,4",
+         "6,8"
+        ],
+        [
+         "Pays intermédiaires",
+         "3,0",
+         "4,3",
+         "4,8",
+         "3,8"
+        ],
+        [
+         "Pays développés",
+         "2,9",
+         "1,9",
+         "1,7",
+         "0,7"
+        ],
+        [
+         "Le Monde",
+         "2,9",
+         "3,1",
+         "3,6",
+         "3,0"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n° 1",
+     "enonce": "Les géants démographiques sont généralement situés dans les PED. En outre, les PIC (Pays Industrialisés Capitalistes) ont une population aussi nombreuse pouvant varier entre 80 et plus de 100 millions de personnes.\nDocument 1 : la croissance démographique. La forte croissance démographique ira en se poursuivant, même si certains pays connaîtront une décroissance de leur population. D’ici la fin du siècle, la planète devrait encore accueillir un nombre de personnes équivalent à plus de 40 % de sa population actuelle. De nos jours se posent également de nouveaux défis démographiques. Il s’agit de la forte fécondité qui persiste dans les pays les plus pauvres (la plupart des 48 pays dits « moins avancés »), de la faible fécondité et parfois de la dépopulation dans plusieurs pays industrialisés (en Europe) et même dans certains pays émergents (en Asie) et, surtout, des transformations de la structure par âge suite au processus de transition démographique.\nDocument 2 : évolution de la population mondiale 1960-2010. Source : Nations Unies, Département des affaires économiques et sociales, Division de la population : Perspectives démographiques mondiales, révision de 2010. Voir les deux premiers tableaux.\nDocument 3 : taux d’accroissement annuel (en %) de l’Afrique du Nord, de l’Asie occidentale et de l’Amérique latine et Caraïbes. Source : World Population Prospects, The 2010 Revision, United Nations, 2011. Voir le graphique.\nDocument 4 : le reclassement prévisible des pays. Source : ONU 2011, Projections de population mondiale. Voir le dernier tableau.",
+     "questions": [
+      {
+       "enonce": "Après avoir étudié l’évolution de la population mondiale, tu préciseras les facteurs qui distinguent l’évolution démographique dans les deux régions.",
+       "corrige": [
+        "Analyse du sujet : d’abord décrire la hausse de la population mondiale avec les documents, ensuite expliquer pourquoi elle diffère entre les PED et les pays industrialisés.",
+        "Problématique : comment la population mondiale a-t-elle évolué, et pourquoi les PED et les pays industrialisés ne suivent-ils pas le même chemin ?",
+        "Introduction rédigée : « La population mondiale a plus que doublé en un demi-siècle. Cette croissance est très inégale : les géants démographiques sont surtout dans les pays en développement, tandis que les pays industrialisés progressent lentement. Nous étudierons l’évolution d’ensemble, puis les facteurs qui distinguent les deux groupes. »",
+        "I. L’évolution mondiale. De 3 038 millions en 1960 à 6 896 millions en 2010, soit environ 2,3 fois plus. L’Afrique passe de 287 à 1 022 millions (environ 3,6 fois plus), l’Europe seulement de 604 à 738 millions ; la part de l’Europe tombe de 19,9 à 10,7 %.",
+        "En 2050, l’Inde (1 692 millions) passerait devant la Chine (1 296 millions) ; le Nigeria monterait à 390 millions, tandis que la Russie et le Japon sortent des dix premiers.",
+        "II. Les facteurs de différence. Dans les PED : mortalité en forte baisse, fécondité longtemps élevée, population jeune, mariages précoces, scolarisation des filles insuffisante, rôle économique et social des enfants.",
+        "Dans les pays industrialisés : transition démographique achevée, faible fécondité, mariage tardif, travail des femmes, coût de l’enfant, contraception répandue, vieillissement ; l’immigration soutient la population.",
+        "Différences entre PED : le document 3 montre une baisse régulière du taux en Amérique latine, plus irrégulière en Afrique du Nord et en Asie occidentale.",
+        "Conclusion rédigée : « La croissance mondiale vient surtout des pays en développement, qui n’ont pas achevé leur transition démographique, alors que les pays industrialisés vieillissent. Ces évolutions opposées posent des défis différents : l’emploi et l’école pour les uns, les retraites et la main-d’œuvre pour les autres. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Population (millions)",
+        "1960",
+        "1965",
+        "1970",
+        "1975",
+        "1980",
+        "1985",
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010"
+       ],
+       "lignes": [
+        [
+         "Monde",
+         "3038",
+         "3333",
+         "3696",
+         "4076",
+         "4453",
+         "4863",
+         "5306",
+         "5726",
+         "6123",
+         "6507",
+         "6896"
+        ],
+        [
+         "Europe (1)",
+         "604",
+         "634",
+         "656",
+         "676",
+         "693",
+         "707",
+         "720",
+         "727",
+         "727",
+         "731",
+         "738"
+        ],
+        [
+         "Afrique",
+         "287",
+         "324",
+         "368",
+         "420",
+         "483",
+         "555",
+         "635",
+         "721",
+         "811",
+         "911",
+         "1022"
+        ],
+        [
+         "Asie",
+         "1708",
+         "1886",
+         "2135",
+         "2393",
+         "2638",
+         "2907",
+         "3199",
+         "3470",
+         "3719",
+         "3945",
+         "4164"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "220",
+         "253",
+         "286",
+         "323",
+         "362",
+         "402",
+         "443",
+         "483",
+         "521",
+         "557",
+         "590"
+        ],
+        [
+         "Amérique du Nord",
+         "204",
+         "219",
+         "231",
+         "242",
+         "254",
+         "267",
+         "281",
+         "296",
+         "313",
+         "329",
+         "345"
+        ],
+        [
+         "Océanie",
+         "16",
+         "17",
+         "20",
+         "21",
+         "23",
+         "25",
+         "27",
+         "29",
+         "31",
+         "34",
+         "37"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Part de la population mondiale (%)",
+        "1960",
+        "1965",
+        "1970",
+        "1975",
+        "1980",
+        "1985",
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010"
+       ],
+       "lignes": [
+        [
+         "Europe (1)",
+         "19,9",
+         "19,0",
+         "17,7",
+         "16,6",
+         "15,6",
+         "14,5",
+         "13,6",
+         "12,7",
+         "11,9",
+         "11,2",
+         "10,7"
+        ],
+        [
+         "Afrique",
+         "9,4",
+         "9,7",
+         "10,0",
+         "10,3",
+         "10,8",
+         "11,4",
+         "12,0",
+         "12,6",
+         "13,2",
+         "14,0",
+         "14,8"
+        ],
+        [
+         "Asie",
+         "56,2",
+         "56,6",
+         "57,8",
+         "58,7",
+         "59,2",
+         "59,8",
+         "60,3",
+         "60,6",
+         "60,7",
+         "60,6",
+         "60,4"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "7,2",
+         "7,6",
+         "7,7",
+         "7,9",
+         "8,1",
+         "8,3",
+         "8,3",
+         "8,4",
+         "8,5",
+         "8,6",
+         "8,6"
+        ],
+        [
+         "Amérique du Nord",
+         "6,7",
+         "6,6",
+         "6,3",
+         "5,9",
+         "5,7",
+         "5,5",
+         "5,3",
+         "5,2",
+         "5,1",
+         "5,1",
+         "5,0"
+        ],
+        [
+         "Océanie",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5",
+         "0,5"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Rang",
+        "Les plus peuplés en 2010",
+        "Millions",
+        "Le plus de naissances en 2010",
+        "Millions",
+        "Les plus peuplés en 2050 (projection moyenne)",
+        "Millions"
+       ],
+       "lignes": [
+        [
+         "1",
+         "Chine",
+         "1341",
+         "Inde",
+         "27,2",
+         "Inde",
+         "1692"
+        ],
+        [
+         "2",
+         "Inde",
+         "1225",
+         "Chine",
+         "16,5",
+         "Chine",
+         "1296"
+        ],
+        [
+         "3",
+         "Etats Unis",
+         "310",
+         "Nigéria",
+         "6,3",
+         "Etats Unis",
+         "403"
+        ],
+        [
+         "4",
+         "Indonésie",
+         "240",
+         "Pakistan",
+         "4,7",
+         "Nigéria",
+         "390"
+        ],
+        [
+         "5",
+         "Brésil",
+         "195",
+         "Indonésie",
+         "4,4",
+         "Indonésie",
+         "293"
+        ],
+        [
+         "6",
+         "Pakistan",
+         "176",
+         "Etats Unis",
+         "4,3",
+         "Pakistan",
+         "275"
+        ],
+        [
+         "7",
+         "Nigéria",
+         "158",
+         "Bangladesh",
+         "3,0",
+         "Brésil",
+         "223"
+        ],
+        [
+         "8",
+         "Bangladesh",
+         "149",
+         "Brésil",
+         "3,0",
+         "Bangladesh",
+         "194"
+        ],
+        [
+         "9",
+         "Russie",
+         "143",
+         "Congo",
+         "2,9",
+         "Philippines",
+         "155"
+        ],
+        [
+         "10",
+         "Japon",
+         "127",
+         "Ethiopie",
+         "2,6",
+         "Congo",
+         "149"
+        ]
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/eco2019-1.webp",
+       "alt": "Graphique du taux d’accroissement annuel de 1950-1955 à 2010-2015 : l’Amérique latine et les Caraïbes baissent régulièrement d’environ 2,7 % à 1,1 % ; l’Afrique du Nord et l’Asie occidentale restent vers 2,5 à 2,8 % jusqu’en 1980-1985 puis baissent, vers 1,7 % et 1,9 % à la fin, avec une remontée de l’Asie occidentale vers 2005-2010."
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n° 2",
+     "enonce": "Les entreprises capitalistes peuvent recruter les travailleurs sur le marché interne ou sur le marché externe.\nDocument 1 : Segmentation et répartition des actifs. Texte de l’INSEE, INSEE Références, paru le 4 juillet 2017, à lire sur le document d’origine.\nDocument 2 : caractéristiques des groupes du marché du travail luxembourgeois (secteur privé) selon les variables actives. Source : enquête sur la structure des salaires en 2006. Voir le premier tableau.\nDocument 3 : segmentation et répartition des actifs. Ce document reprend le texte du document 1.\nDocument 4 : salariés, non-salariés, contrats à durée déterminée (CDD), contrats à durée indéterminée (CDI), chiffres 2016. Source : INSEE, enquête 2016. Voir le second tableau.",
+     "questions": [
+      {
+       "enonce": "Après avoir montré que la segmentation existe toujours sur le marché du travail des pays capitalistes développés, tu distingueras les différentes couches qui y sont exposées.",
+       "corrige": [
+        "Analyse du sujet : la segmentation est la division du marché du travail en parties qui n’offrent pas les mêmes conditions. Il faut prouver qu’elle existe, puis dire qui la subit.",
+        "Problématique : le marché du travail des pays développés est-il toujours coupé en deux, et qui se trouve du mauvais côté ?",
+        "Introduction rédigée : « Dans les pays capitalistes développés, tous les travailleurs n’ont pas la même sécurité. Certains ont un emploi stable et bien protégé, d’autres enchaînent des emplois courts. On parle de segmentation du marché du travail. Existe-t-elle toujours, et quelles catégories sont les plus exposées ? »",
+        "I. La segmentation existe. Le marché primaire offre stabilité, meilleurs salaires et carrière, souvent par le marché interne (promotion dans l’entreprise). Le marché secondaire offre emplois précaires, peu payés, recrutés sur le marché externe.",
+        "Preuves : en France en 2012, sur 32 millions de personnes ayant eu un emploi, 21 millions relevaient du segment primaire et 7 millions du segment secondaire ; 20 % de ces dernières vivaient dans un ménage pauvre, contre 4 % dans le primaire (document 1).",
+        "Au Luxembourg, le document 2 distingue un marché secondaire (25,1 %), un primaire (23,4 %) et un intermédiaire (51,5 %). En 2016, en France, 10,5 % des salariés étaient en CDD et 2,7 % en intérim (document 4).",
+        "II. Les couches exposées. Les jeunes (32,1 % des salariés de 15 à 24 ans en CDD contre 5,9 % des 50 ans et plus), les femmes (12,3 % en CDD contre 8,6 % des hommes), les peu diplômés, les personnes issues de l’immigration ; les ouvriers et employés les moins qualifiés.",
+        "Conclusion rédigée : « La segmentation demeure : une partie des travailleurs est protégée, une autre reste dans la précarité, surtout les jeunes, les femmes, les peu diplômés et les immigrés. La formation et des droits mieux adaptés peuvent réduire cette coupure. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "En %",
+        "Total",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "lignes": [
+        [
+         "Groupe",
+         "-",
+         "Secondaire",
+         "Secondaire",
+         "Secondaire",
+         "Secondaire",
+         "Primaire",
+         "Primaire",
+         "Primaire",
+         "Intermédiaire"
+        ],
+        [
+         "Poids de la classe",
+         "-",
+         "4,9",
+         "6,5",
+         "8,7",
+         "5,0",
+         "8,0",
+         "8,3",
+         "7,1",
+         "51,5"
+        ],
+        [
+         "Ouvriers",
+         "46",
+         "0",
+         "15",
+         "53",
+         "72",
+         "24",
+         "6",
+         "0",
+         "67"
+        ],
+        [
+         "Employés",
+         "54",
+         "100",
+         "85",
+         "47",
+         "28",
+         "76",
+         "94",
+         "100",
+         "33"
+        ],
+        [
+         "Temps partiel",
+         "12",
+         "22",
+         "19",
+         "26",
+         "22",
+         "6",
+         "0",
+         "0",
+         "12"
+        ],
+        [
+         "Temps plein",
+         "88",
+         "78",
+         "81",
+         "74",
+         "78",
+         "94",
+         "100",
+         "100",
+         "88"
+        ],
+        [
+         "CDI",
+         "94",
+         "95",
+         "100",
+         "100",
+         "0",
+         "100",
+         "100",
+         "100",
+         "100"
+        ],
+        [
+         "Autres contrats que CDI",
+         "6",
+         "5",
+         "0",
+         "0",
+         "100",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Chiffres 2016",
+        "Ensemble (milliers)",
+        "Ensemble (%)",
+        "Femmes (%)",
+        "Hommes (%)",
+        "15-24 ans (%)",
+        "25-49 ans (%)",
+        "50 ans et plus (%)"
+       ],
+       "lignes": [
+        [
+         "Non-salariés",
+         "3140",
+         "11,8",
+         "8,4",
+         "15,0",
+         "2,7",
+         "10,5",
+         "16,9"
+        ],
+        [
+         "Salariés",
+         "23442",
+         "88,2",
+         "91,6",
+         "85,0",
+         "97,3",
+         "89,5",
+         "83,1"
+        ],
+        [
+         "Contrat à durée indéterminée",
+         "19987",
+         "85,3",
+         "85,1",
+         "85,4",
+         "44,0",
+         "87,5",
+         "92,8"
+        ],
+        [
+         "Contrat à durée déterminée",
+         "2453",
+         "10,5",
+         "12,3",
+         "8,6",
+         "32,1",
+         "9,5",
+         "5,9"
+        ],
+        [
+         "Apprentissage",
+         "379",
+         "1,6",
+         "1,1",
+         "2,1",
+         "16,6",
+         "0,3",
+         "0,0"
+        ],
+        [
+         "Intérim",
+         "624",
+         "2,7",
+         "1,5",
+         "3,8",
+         "7,2",
+         "2,7",
+         "1,2"
+        ],
+        [
+         "Ensemble",
+         "23442",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0"
+        ],
+        [
+         "Ensemble des emplois",
+         "26584",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0",
+         "100,0"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2020",
+   "titre": "Bac 2020 : économie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Economie-2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4. Session de septembre 2020.",
+    "L’analyse de document est obligatoire et commune aux deux sujets.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (05 points)",
+     "enonce": "Evolution de la fécondité en Chine (1970-2000). Sur le document, les nombres soulignés sont 5,7 (Chine, 1970), 2,4 (milieu rural, 1985) et 1,2 (milieu urbain, 2000).\nSource : Shengli Chen.",
+     "questions": [
+      {
+       "enonce": "1°) Interprète les chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "Ce tableau donne le nombre moyen d’enfants par femme.",
+        "5,7 : en 1970, une femme chinoise avait en moyenne 5,7 enfants.",
+        "2,4 : en 1985, en milieu rural, une femme avait en moyenne 2,4 enfants.",
+        "1,2 : en 2000, en milieu urbain, une femme avait en moyenne 1,2 enfant."
+       ]
+      },
+      {
+       "enonce": "2°) Calcule le TAAM de la fécondité dans les deux milieux en Chine sur la période 1970-2000. Dis à partir des résultats obtenus quel milieu enregistre l’évolution la plus importante de la fécondité (2,5 pts).",
+       "corrige": [
+        "$TAAM = \\left[\\left(\\dfrac{V_{2000}}{V_{1970}}\\right)^{\\frac{1}{30}} - 1\\right] \\times 100$, avec 30 années.",
+        "Milieu urbain : $\\left[\\left(\\dfrac{1{,}2}{3{,}2}\\right)^{\\frac{1}{30}} - 1\\right] \\times 100 \\approx -3{,}22$ % par an.",
+        "Milieu rural : $\\left[\\left(\\dfrac{2{,}0}{6{,}3}\\right)^{\\frac{1}{30}} - 1\\right] \\times 100 \\approx -3{,}75$ % par an.",
+        "Le milieu rural connaît l’évolution la plus importante : la fécondité y baisse en moyenne plus vite (en tout environ 68 %, contre environ 63 % en ville)."
+       ]
+      },
+      {
+       "enonce": "3°) Avec chiffre à l’appui dis en quelle année et dans quel milieu en Chine la politique de l’enfant unique est strictement respectée. (1 pt)",
+       "corrige": [
+        "C’est en milieu urbain que la fécondité est la plus proche d’un enfant par femme : 1,2 enfant en 2000, valeur déjà atteinte en 1980.",
+        "Si on ne cite qu’une année, choisis 2000, en précisant que la politique, lancée à la fin des années 1970, est alors appliquée depuis une vingtaine d’années. Même là, la moyenne dépasse un peu 1."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Fécondité",
+        "1970",
+        "1975",
+        "1980",
+        "1985",
+        "1990",
+        "2000"
+       ],
+       "lignes": [
+        [
+         "Chine",
+         "5,7",
+         "3,6",
+         "2,3",
+         "2,1",
+         "2,3",
+         "1,8"
+        ],
+        [
+         "Milieu urbain",
+         "3,2",
+         "1,8",
+         "1,2",
+         "1,3",
+         "1,6",
+         "1,2"
+        ],
+        [
+         "Milieu rural",
+         "6,3",
+         "4,0",
+         "2,6",
+         "2,4",
+         "2,8",
+         "2,0"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet 1",
+     "enonce": "Pour se développer, les pays du tiers-monde doivent nécessairement avoir une maîtrise de leur croissance démographique.\nDocument 1 : croissance présumée des effectifs de la population des principales régions du monde en développement (1975-2074, en millions de personnes). Source : UN Concise Report on the World Population Situation in 1970-1975, New York, 1974, p. 59. Voir le premier tableau.\nDocument 2 : La natalité élevée. Texte de Jean-Joseph Boillot (entretien), « Quel rôle la démographie joue-t-elle dans le ralentissement asiatique ? », Atlantico, 29 juillet 2013, à lire sur le document d’origine.\nDocument 3 : accroissement naturel en 2005-2010, par régions (en pour mille). Source : United Nations, World Population Prospects, The 2006 Revision. Voir le second tableau.\nDocument 4 : La forte croissance démographique aussi un danger. Texte de Alain Faujas, « Croissance démographique en Afrique : une chance pour certains, un frein pour d’autres », 15 septembre 2015, à lire sur le document d’origine.\nDocument 5 : La forte croissance démographique une chance pour l’Afrique ?. Texte de Alain Faujas, même article, 15 septembre 2015, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "A l’aide des documents ci-joints et de tes connaissances, tu montreras les effets possibles d’une population nombreuse sur leur épanouissement.",
+       "corrige": [
+        "Analyse du sujet : « effets possibles » invite à montrer les effets négatifs mais aussi positifs d’une population nombreuse, en lien avec la maîtrise de la croissance. « Épanouissement » veut dire ici développement et bien-être.",
+        "Problématique : une population nombreuse empêche-t-elle le développement du tiers-monde, ou peut-elle y contribuer ?",
+        "Introduction rédigée : « Les pays du tiers-monde connaissent une forte croissance de leur population, surtout en Afrique. Certains pensent qu’ils ne peuvent se développer sans la maîtriser. Pourtant, une population nombreuse peut aussi être une richesse. Quels sont ses effets possibles sur leur épanouissement ? Nous étudierons les risques, puis les chances et leurs conditions. »",
+        "Constat : les pays en développement passeraient de 1 996 millions d’habitants en 1975 à 9 051 millions en 2075 (document 1). En 2005-2010, l’accroissement naturel était de 23 ‰ en Afrique et 23,7 ‰ dans les pays les moins avancés, contre 0,6 ‰ dans les régions développées.",
+        "I. Effets négatifs. Besoins énormes en nourriture, écoles, santé, logements ; chômage et sous-emploi ; faible épargne ; pauvreté ; pression sur l’environnement ; tensions et émigration.",
+        "II. Effets positifs possibles. Main-d’œuvre abondante, grand marché, créativité, poids politique ; dividende démographique quand la part des enfants diminue et que les adultes actifs sont nombreux (exemples : Asie de l’Est).",
+        "III. Les conditions. Ralentir la croissance (planification familiale, scolarisation des filles, santé), former les jeunes, créer des emplois, bien gouverner.",
+        "Remarque : dans le document 3, la ligne « Afrique septentrionale 6,0 » est suspecte, car l’Afrique du Nord figure déjà avec 17,8 ; il s’agit probablement d’une autre sous-région.",
+        "Conclusion rédigée : « Une population nombreuse n’est ni une malédiction ni une chance en elle-même. Elle freine le développement quand la croissance dépasse les moyens du pays ; elle le soutient quand les jeunes sont instruits et employés. La maîtrise démographique est utile, mais elle ne remplace pas l’investissement dans les personnes. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Régions",
+        "1975",
+        "2000",
+        "2025",
+        "2050",
+        "2075"
+       ],
+       "lignes": [
+        [
+         "Pays en développement",
+         "1996",
+         "3843",
+         "6091",
+         "8029",
+         "9051"
+        ],
+        [
+         "Asie",
+         "1268",
+         "2384",
+         "3651",
+         "4715",
+         "5232"
+        ],
+        [
+         "Afrique",
+         "402",
+         "834",
+         "1479",
+         "2112",
+         "2522"
+        ],
+        [
+         "Amérique Latine",
+         "326",
+         "625",
+         "961",
+         "1202",
+         "1297"
+        ],
+        [
+         "Ensemble du monde",
+         "3988",
+         "6406",
+         "9065",
+         "11163",
+         "12210"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Région",
+        "Accroissement naturel (‰)"
+       ],
+       "lignes": [
+        [
+         "MONDE",
+         "11,7"
+        ],
+        [
+         "Régions développées",
+         "0,6"
+        ],
+        [
+         "Régions en développement",
+         "14,2"
+        ],
+        [
+         "dont Pays les moins développés",
+         "23,7"
+        ],
+        [
+         "dont autres régions en développement",
+         "12,5"
+        ],
+        [
+         "AFRIQUE",
+         "23,0"
+        ],
+        [
+         "Afrique de l’Est",
+         "25,6"
+        ],
+        [
+         "Afrique centrale",
+         "28,0"
+        ],
+        [
+         "Afrique du Nord",
+         "17,8"
+        ],
+        [
+         "Afrique septentrionale",
+         "6,0"
+        ],
+        [
+         "Afrique de l’Ouest",
+         "24,8"
+        ],
+        [
+         "ASIE",
+         "11,6"
+        ],
+        [
+         "Asie de l’Est",
+         "5,4"
+        ],
+        [
+         "Asie centrale du Sud",
+         "15,8"
+        ],
+        [
+         "Asie du Sud-est",
+         "13,3"
+        ],
+        [
+         "Asie de l’Ouest",
+         "17,9"
+        ],
+        [
+         "EUROPE",
+         "-1,5"
+        ],
+        [
+         "Europe de l’Est",
+         "-4,5"
+        ],
+        [
+         "Europe du Nord",
+         "1,7"
+        ],
+        [
+         "Europe du Sud",
+         "0,2"
+        ],
+        [
+         "Europe de l’Ouest",
+         "0,2"
+        ],
+        [
+         "A. LATINE ET CARAÏBES",
+         "13,9"
+        ],
+        [
+         "Caraïbes",
+         "11,5"
+        ],
+        [
+         "Amérique centrale",
+         "16,6"
+        ],
+        [
+         "Amérique du sud",
+         "13,2"
+        ],
+        [
+         "AMERIQUE DU NORD",
+         "5,3"
+        ],
+        [
+         "OCEANIE",
+         "9,2"
+        ],
+        [
+         "Australie/Nouvelle Zélande",
+         "5,4"
+        ],
+        [
+         "Mélanésie",
+         "19,5"
+        ],
+        [
+         "Micronésie",
+         "17,0"
+        ],
+        [
+         "Polynésie",
+         "17,0"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n° 2",
+     "enonce": "Dans les Pays Capitalistes Développés les systèmes de protection sociale peinent à offrir de meilleures perspectives aux retraités.\nDocument 1 : Evolution de la population de l’Union européenne. Texte de l’INSEE, « Tableaux de l’économie française », édition 2016, d’après les projections d’Eurostat, à lire sur le document d’origine.\nDocument 2 : population et structure par âge dans le monde en 2014 (en %). Source : ONU (Demographic Yearbook 2014). Voir le premier tableau.\nDocument 3 : Changements de la structure par âge. Texte de l’INSEE, « Tableaux de l’économie française », édition 2016, à lire sur le document d’origine.\nDocument 4 : taux de dépendance économique du troisième âge dans les pays de l’OCDE : population des 65 ans et plus / population des 15-64 ans. Source : OCDE (1988). Voir le second tableau.\nDocument 5 : Uniformisation et augmentation de l’âge de départ à la retraite et la durée requise. Texte de TSLR, publication du 2 mars 2017, à lire sur le document d’origine.\nDocument 6 : Dégradation du ratio cotisants-retraités. Texte de TSLR, publication du 2 mars 2017, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "A l’aide de tes connaissances et des documents ci-joints tu analyseras l’évolution du rapport Actif/Inactif dans ces pays et ensuite tu proposeras les solutions possibles pour assurer le paiement régulier des pensions de retraite.",
+       "corrige": [
+        "Analyse du sujet : le rapport actif/inactif compare ceux qui travaillent (et cotisent) à ceux qui ne travaillent pas, ici surtout les retraités. Deux parties : son évolution, puis les solutions.",
+        "Problématique : comment payer les retraites quand le nombre d’actifs par retraité diminue ?",
+        "Introduction rédigée : « Dans les pays capitalistes développés, la protection sociale assure un revenu aux personnes âgées. Mais avec le vieillissement, les retraités deviennent plus nombreux par rapport aux actifs. Comment ce rapport évolue-t-il, et quelles solutions permettent de payer régulièrement les pensions ? »",
+        "I. Une dégradation. Causes : hausse de l’espérance de vie, baisse de la fécondité, départ à la retraite du baby-boom, études plus longues.",
+        "Chiffres (document 4) : le nombre de personnes de 65 ans et plus pour 100 personnes de 15 à 64 ans passerait, de 1980 à 2050, de 17,1 à 31,8 aux Etats-Unis, de 13,4 à 37,6 au Japon, de 23,4 à 42,3 en Allemagne et de 21,9 à 37,8 en France.",
+        "En Europe, les 65 ans et plus représentaient 17,3 % de la population en 2014, contre 3,5 % en Afrique (document 2). Dans l’Union européenne, il n’y aurait plus que deux personnes d’âge actif pour une personne âgée en 2060 (document 1).",
+        "II. Les solutions. Dans un système par répartition (les actifs paient les retraités), on peut : relever l’âge de départ ou la durée de cotisation ; augmenter les cotisations ou les impôts ; modérer les pensions ; développer un complément par capitalisation (épargne placée).",
+        "Augmenter le nombre de cotisants : emploi des jeunes, des femmes et des seniors, immigration, politique familiale ; et augmenter la productivité.",
+        "Chaque solution a un coût social : il faut un partage jugé juste entre les générations et tenir compte des métiers pénibles.",
+        "Conclusion rédigée : « Le vieillissement réduit le nombre d’actifs par retraité et menace l’équilibre des retraites. Aucune mesure ne suffit seule : il faut combiner emploi, durée d’activité, financement et productivité, en préservant la solidarité entre les générations. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Régions",
+        "Moins de 15 ans",
+        "15 à 64 ans",
+        "65 ans ou plus"
+       ],
+       "lignes": [
+        [
+         "Afrique",
+         "41,1",
+         "55,4",
+         "3,5"
+        ],
+        [
+         "Amérique Latine, Caraïbe",
+         "26,1",
+         "66,5",
+         "7,4"
+        ],
+        [
+         "Amérique Septentrionale",
+         "18,8",
+         "66,7",
+         "14,5"
+        ],
+        [
+         "Asie",
+         "24,6",
+         "68,0",
+         "7,3"
+        ],
+        [
+         "Europe",
+         "15,7",
+         "67,1",
+         "17,3"
+        ],
+        [
+         "Océanie",
+         "23,6",
+         "64,8",
+         "11,7"
+        ],
+        [
+         "Monde",
+         "26,2",
+         "65,7",
+         "8,1"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "PAYS",
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2020",
+        "2030",
+        "2040",
+        "2050"
+       ],
+       "lignes": [
+        [
+         "Etats Unis",
+         "17,1",
+         "18,7",
+         "18,3",
+         "18,5",
+         "25,0",
+         "31,7",
+         "32,4",
+         "31,8"
+        ],
+        [
+         "Japon",
+         "13,4",
+         "16,6",
+         "22,4",
+         "27,5",
+         "33,7",
+         "31,8",
+         "37,5",
+         "37,6"
+        ],
+        [
+         "Allemagne",
+         "23,4",
+         "22,5",
+         "25,1",
+         "30,3",
+         "33,2",
+         "43,4",
+         "48,8",
+         "42,3"
+        ],
+        [
+         "France",
+         "21,9",
+         "21,0",
+         "23,1",
+         "24,0",
+         "30,5",
+         "35,9",
+         "38,7",
+         "37,8"
+        ],
+        [
+         "Royaume Uni",
+         "23,3",
+         "23,1",
+         "22,3",
+         "22,1",
+         "25,6",
+         "31,3",
+         "33,1",
+         "30,4"
+        ],
+        [
+         "Italie",
+         "20,8",
+         "20,3",
+         "22,9",
+         "25,6",
+         "28,7",
+         "35,3",
+         "42,1",
+         "37,8"
+        ],
+        [
+         "Canada",
+         "14,1",
+         "16,8",
+         "19,0",
+         "21,3",
+         "29,0",
+         "37,2",
+         "37,8",
+         "36,4"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2024",
+   "titre": "Bac 2024 : économie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECO-TSECO-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "L’analyse de document est obligatoire et commune aux deux sujets.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (5 points)",
+     "enonce": "Croissance présumée des effectifs de la population des principales régions du monde en développement (1975-2074, en millions de personnes). Sur le document, les nombres soulignés sont 1996 (pays en développement, 1975), 3651 (Asie, 2025) et 1202 (Amérique latine, 2050).\nSource : UN Concise Report on the World Population Situation in 1970-1975, New York, 1974, p. 5.",
+     "questions": [
+      {
+       "enonce": "1) Fais une phrase avec les chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "En 1975, les pays en développement comptaient 1 996 millions d’habitants, soit près de 2 milliards.",
+        "Selon la projection, l’Asie compterait 3 651 millions d’habitants en 2025.",
+        "Selon la projection, l’Amérique latine compterait 1 202 millions d’habitants en 2050."
+       ]
+      },
+      {
+       "enonce": "2) Calcule les indices de la population de l’Afrique base 100 l’année précédente sur la période 1975-2075. Interprète le premier résultat (2,5 pts).",
+       "corrige": [
+        "Base 100 l’année précédente veut dire : chaque valeur est comparée à la date qui la précède dans le tableau (indices en chaîne).",
+        "$\\text{indice} = \\dfrac{\\text{valeur de la date}}{\\text{valeur de la date précédente}} \\times 100$",
+        "2000 : $\\dfrac{834}{402} \\times 100 \\approx 207{,}5$.",
+        "2025 : $\\dfrac{1479}{834} \\times 100 \\approx 177{,}3$.",
+        "2050 : $\\dfrac{2112}{1479} \\times 100 \\approx 142{,}8$.",
+        "2075 : $\\dfrac{2522}{2112} \\times 100 \\approx 119{,}4$.",
+        "Interprétation du premier résultat : pour 100 habitants en Afrique en 1975, il y en avait environ 207,5 en 2000. La population a donc augmenté d’environ 107,5 %, elle a plus que doublé.",
+        "1975 est la première date : elle n’a pas d’indice, faute de valeur précédente. Le titre dit 1974 mais le tableau va jusqu’à 2075 : c’est une erreur du titre."
+       ]
+      },
+      {
+       "enonce": "3) Par combien la population du monde serait multipliée sur la période 1975-2075 (1 pt).",
+       "corrige": [
+        "$\\dfrac{12210}{3988} \\approx 3{,}06$.",
+        "La population mondiale serait multipliée par environ 3,06 entre 1975 et 2075, soit un peu plus que triplée."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Régions",
+        "1975",
+        "2000",
+        "2025",
+        "2050",
+        "2075"
+       ],
+       "lignes": [
+        [
+         "Pays en développement",
+         "1 996",
+         "3 843",
+         "6 091",
+         "8 029",
+         "9 051"
+        ],
+        [
+         "Asie",
+         "1 268",
+         "2 384",
+         "3 651",
+         "4 715",
+         "5 232"
+        ],
+        [
+         "Afrique",
+         "402",
+         "834",
+         "1 479",
+         "2 112",
+         "2 522"
+        ],
+        [
+         "Amérique Latine",
+         "326",
+         "625",
+         "961",
+         "1 202",
+         "1 297"
+        ],
+        [
+         "Ensemble du monde",
+         "3 988",
+         "6 406",
+         "9 065",
+         "11 163",
+         "12 210"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n°1",
+     "enonce": "On évoque encore et toujours le baby-boom que les pays capitalistes développés ont connu.\nDocument 1 : Le changement démographique devient vraiment visible. Texte de Peter Grünenfelder et Daniel Müller-Jentsch, 3 juillet 2017. Note du document : « boomer » désigne une personne née pendant le baby-boom (1945-1965), donc âgée de 55 à 75 ans environ dans les années 2010-2020, à lire sur le document d’origine.\nDocument 2 : Le baby-boom : un phénomène localisé, en Europe, au quart nord-ouest du continent. Texte de A. Monnier, Population & Sociétés, n° 431, Ined, février 2007 (source : Eurostat), à lire sur le document d’origine.\nDocument 3 : Texte de A. Monnier, Population & Sociétés, n° 431, Ined, février 2007, à lire sur le document d’origine.\nDocument 4 : Le départ en retraite des baby-boomers va-t-il permettre de réduire le chômage ? Texte de Catherine Bonvalet, Céline Clément et Jim Ogg, « Le phénomène du baby-boom », dans Réinventer la famille (2011), pages 23 à 56, à lire sur le document d’origine.\nDocument 5 : répartition des femmes selon le nombre d’enfants, par génération. Source indiquée : Recensement de la population 1931-1946. Voir le tableau.",
+     "questions": [
+      {
+       "enonce": "Dans une première partie tu évoqueras ses bienfaits sur l’économie et dans une deuxième partie les inquiétudes qu’il suscite concernant ces pays.",
+       "corrige": [
+        "Analyse du sujet : le baby-boom est la forte hausse des naissances qui a suivi la Seconde Guerre mondiale dans plusieurs pays développés, jusqu’au milieu des années 1960 environ. Il faut distinguer ses effets passés positifs et les inquiétudes liées au vieillissement de ces générations.",
+        "Problématique : comment le baby-boom, moteur de la croissance d’hier, est-il devenu une source d’inquiétude aujourd’hui ?",
+        "Introduction rédigée : « Après la Seconde Guerre mondiale, plusieurs pays capitalistes développés ont connu une reprise inattendue de la fécondité, appelée baby-boom. Ces générations nombreuses ont marqué leur économie pendant toute leur vie. Elles partent aujourd’hui à la retraite. Quels bienfaits le baby-boom a-t-il apportés, et quelles inquiétudes suscite-t-il désormais ? »",
+        "I. Les bienfaits. A. Une demande en hausse : logements, écoles, biens pour enfants puis biens de consommation, ce qui a stimulé la production et l’investissement pendant les Trente Glorieuses.",
+        "B. Une main-d’œuvre abondante, jeune et de mieux en mieux formée à partir des années 1960, favorable à la productivité et à l’innovation.",
+        "C. De nombreux actifs qui cotisent et paient des impôts, ce qui a financé la protection sociale et les retraites des aînés.",
+        "II. Les inquiétudes. A. Le vieillissement : départ massif à la retraite, plus de retraités pour chaque actif, pression sur les systèmes de retraite.",
+        "B. Les dépenses de santé et de dépendance augmentent, alors que les recettes fiscales risquent de baisser.",
+        "C. La pénurie de travailleurs qualifiés, le recul possible de la croissance et de l’innovation. Le départ des anciens ne réduit pas automatiquement le chômage, car les compétences ne correspondent pas toujours.",
+        "Des réponses possibles : âge de départ plus tardif, hausse de l’emploi des femmes et des seniors, immigration, politique familiale, gains de productivité.",
+        "Le document 5 montre que la part des femmes sans enfant est plus faible dans les générations 1942-1951 (environ 10 à 11 %) que dans celles de 1902-1911 (plus de 20 %). Sa source, un recensement de 1931-1946, ne peut pas couvrir des générations nées jusqu’en 1966 : ne la cite pas comme sûre.",
+        "Conclusion rédigée : « Le baby-boom a d’abord été une chance, en soutenant la demande et l’offre de travail. Ses générations, devenues âgées, posent maintenant le problème du financement des retraites et de la santé. Les pays développés doivent donc adapter leur économie à une population vieillissante, pendant que beaucoup de pays du Sud doivent au contraire accueillir une jeunesse très nombreuse. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Générations",
+        "0 enfant",
+        "1 enfant",
+        "2 enfants",
+        "3 enfants",
+        "4 enfants et +",
+        "Descendance finale"
+       ],
+       "lignes": [
+        [
+         "Avant 1857",
+         "19,1",
+         "15,5",
+         "18,5",
+         "14,3",
+         "32,7",
+         "2,91"
+        ],
+        [
+         "1857-1861",
+         "20,1",
+         "15,9",
+         "18,5",
+         "14,1",
+         "31,5",
+         "2,83"
+        ],
+        [
+         "1902-1906",
+         "22,8",
+         "24,7",
+         "21,6",
+         "12,6",
+         "21,8",
+         "2,05"
+        ],
+        [
+         "1907-1911",
+         "20,6",
+         "23,2",
+         "22,2",
+         "14,0",
+         "20,0",
+         "2,15"
+        ],
+        [
+         "1942-1946",
+         "10,3",
+         "19,5",
+         "36,6",
+         "19,8",
+         "13,7",
+         "2,24"
+        ],
+        [
+         "1947-1951",
+         "10,6",
+         "20,0",
+         "38,6",
+         "20,0",
+         "10,9",
+         "2,13"
+        ],
+        [
+         "1957-1969",
+         "11,9",
+         "18,5",
+         "38,3",
+         "21,2",
+         "10,1",
+         "2,06"
+        ],
+        [
+         "1962-1966",
+         "14,1",
+         "18,6",
+         "38,6",
+         "19,4",
+         "9,3",
+         "1,97"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n°2",
+     "enonce": "Aujourd’hui certains pays du Tiers monde ne paniquent nullement d’avoir une population qui dépasse le milliard d’habitants.\nDocument 1 : L’urbanisation au cœur de la relance économique. Texte de Jean-Marc Quitté et Richard Maire, « Chine-Inde : course au développement et impacts socio-environnementaux », à lire sur le document d’origine.\nDocument 2 : la place de la Chine et de l’Inde. Principales caractéristiques géographiques et économiques de la Chine et de l’Inde au sein du BRICS, comparaison avec les Etats-Unis et le Japon, année 2010. Source : Bilan Économie du Monde, 2011. Voir le tableau.\nDocument 3 : Texte de Narinder Nanu (AFP), cité par Libération, à propos des projections de population de la Chine et de l’Inde (données de l’ONU, 2022), à lire sur le document d’origine.\nDocument 4 : Texte de Diana Hochraich, « Chine, Inde : les puissances de demain ? », Le Débat, 2009/1, n° 153, pages 143 à 155, à lire sur le document d’origine.\nDocument 5 : Quel avenir pour ces politiques ? Texte de Diana Hochraich, « Chine, Inde : les puissances de demain ? », Le Débat, 2009/1, n° 153, pages 143 à 155, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "Après avoir dit comment ces pays ont atteint cet effectif hallucinant tu aborderas les atouts dont ils disposent pour assurer leur développement.",
+       "corrige": [
+        "Analyse du sujet : les pays du Tiers monde de plus d’un milliard d’habitants sont la Chine et l’Inde. Deux questions : les causes de cet effectif, puis les atouts pour le développement.",
+        "Problématique : comment la Chine et l’Inde sont-elles devenues des géants démographiques, et pourquoi ce nombre peut-il être une force ?",
+        "Introduction rédigée : « Avec plus d’un milliard d’habitants chacune, la Chine et l’Inde rassemblent à elles seules plus du tiers de l’humanité. Ce nombre, longtemps vu comme un danger, ne les effraie plus. Comment l’ont-elles atteint, et de quels atouts disposent-elles pour se développer ? »",
+        "I. Comment elles en sont arrivées là. A. Un peuplement ancien et dense, lié à de grandes plaines fertiles et à la riziculture.",
+        "B. Au vingtième siècle, la mortalité a fortement baissé (santé, vaccins, alimentation) alors que la natalité restait élevée : c’est la transition démographique.",
+        "C. Une valorisation des familles nombreuses et des garçons. Les politiques de contrôle des naissances (enfant unique en Chine à partir de la fin des années 1970) ont freiné la croissance sans effacer l’effectif déjà acquis. L’Inde a dépassé la Chine en 2023 selon l’ONU.",
+        "II. Les atouts. A. Une main-d’œuvre très nombreuse, de mieux en mieux formée, et un immense marché intérieur avec une classe moyenne en hausse.",
+        "B. Une croissance forte : d’après le document 2, en 2010, 10,5 % pour la Chine et 9,7 % pour l’Inde.",
+        "C. De vastes territoires et ressources, l’urbanisation, la science et la technique (informatique en Inde, industrie en Chine), l’ouverture aux échanges, l’appartenance aux BRICS.",
+        "Limites à signaler : inégalités, pollution, PIB par habitant encore bien plus faible qu’aux Etats-Unis (4 283 dollars en Chine et 1 176 en Inde contre 47 132), vieillissement en Chine.",
+        "Sur le document 2, l’Inde et la Russie portent le même rang (10) : c’est sans doute une erreur, sans effet sur le sujet. Les deux nombres d’espérance de vie correspondent aux femmes puis aux hommes, les femmes vivant en général plus longtemps.",
+        "Conclusion rédigée : « La Chine et l’Inde doivent leur effectif à une histoire ancienne et à la baisse rapide de la mortalité. Leur population est devenue un atout grâce à la croissance, à la formation et à l’ouverture. Mais le nombre ne suffit pas : le développement exige aussi de réduire les inégalités et de protéger l’environnement. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Pays (classement mondial PIB)",
+        "Superficie (km²)",
+        "Population (millions)",
+        "Densité (hab./km²)",
+        "Espérance de vie en 2009",
+        "Croissance (%)",
+        "PIB réel (milliards de dollars)",
+        "PIB par habitant (dollars)"
+       ],
+       "lignes": [
+        [
+         "Brésil (8)",
+         "8 547 000",
+         "195",
+         "22,8",
+         "77 - 69",
+         "7,5",
+         "2023",
+         "10 471"
+        ],
+        [
+         "Russie (10)",
+         "17 075 000",
+         "141",
+         "8,2",
+         "74 - 61",
+         "4",
+         "1 477",
+         "10 522"
+        ],
+        [
+         "Inde (10)",
+         "3 287 000",
+         "1 214",
+         "369",
+         "65 - 63",
+         "9,7",
+         "1 430",
+         "1 176"
+        ],
+        [
+         "Chine (2)",
+         "9 597 000",
+         "1 354",
+         "141",
+         "75 - 71",
+         "10,5",
+         "5 475",
+         "4 283"
+        ],
+        [
+         "Afrique du Sud (27)",
+         "1 221 000",
+         "50,5",
+         "41,3",
+         "54 - 50",
+         "3",
+         "354",
+         "7 101"
+        ],
+        [
+         "États-Unis (1)",
+         "9 363 000",
+         "317",
+         "33,9",
+         "80 - 75",
+         "2,6",
+         "14 624",
+         "47 132"
+        ],
+        [
+         "Japon (3)",
+         "378 000",
+         "127",
+         "336",
+         "86 - 79",
+         "3",
+         "5 391",
+         "42 325"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2025",
+   "titre": "Bac 2025 : économie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-TSEco-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "La partie « I. Analyse de document » est obligatoire et commune aux deux sujets.",
+    "Dans la partie « II. Dissertation », le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (05 points)",
+     "enonce": "Croissance présumée des effectifs de la population des principales régions du monde en développement (1975-2075, en millions de personnes). Sur le document, les nombres soulignés sont 1268 (Asie, 1975) et 1479 (Afrique, 2025).",
+     "questions": [
+      {
+       "enonce": "1) Fais une phrase avec les chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "1268 : en 1975, l’Asie comptait 1 268 millions d’habitants, soit plus de 1,2 milliard de personnes.",
+        "1479 : en 2025, selon cette projection, l’Afrique compte 1 479 millions d’habitants, soit près de 1,5 milliard de personnes.",
+        "Une bonne phrase dit la date, la région, la valeur et l’unité."
+       ]
+      },
+      {
+       "enonce": "2) Calcule de deux façons le TAAM de la population des PED (2 pts).",
+       "corrige": [
+        "Le TAAM est le taux d’accroissement annuel moyen. La période n’est pas précisée : on prend toute la période du tableau, de 1975 à 2075, soit 100 ans.",
+        "Coefficient multiplicateur : $\\dfrac{9051}{1996} \\approx 4{,}5346$.",
+        "Première façon, avec la racine : $TAAM = \\left(4{,}5346^{\\frac{1}{100}} - 1\\right) \\times 100 \\approx 1{,}52$ %.",
+        "Deuxième façon, avec les logarithmes : $\\log(1+t) = \\dfrac{\\log 4{,}5346}{100} \\approx 0{,}006565$, donc $1+t = 10^{0{,}006565} \\approx 1{,}01523$ et $t \\approx 1{,}52$ %.",
+        "On peut aussi partir du taux global, environ 353,46 % : on ajoute 1 au taux écrit en nombre décimal (3,5346), puis on prend la racine centième. Attention, on ne divise jamais le taux global par 100 ans.",
+        "De 1975 à 2075, la population des PED augmenterait en moyenne d’environ 1,52 % par an."
+       ]
+      },
+      {
+       "enonce": "3) Quelle est l’idée principale qui se dégage de la dernière ligne du tableau ? (1,5 pt)",
+       "corrige": [
+        "La dernière ligne concerne l’Amérique latine : 326, 625, 961, 1202 puis 1297 millions.",
+        "Sa population augmente pendant toute la période et serait multipliée par environ 4 en un siècle.",
+        "Mais la croissance ralentit fortement : environ 92 % de 1975 à 2000, 54 % de 2000 à 2025, 25 % de 2025 à 2050 et seulement 8 % de 2050 à 2075.",
+        "Idée principale : la population de l’Amérique latine continue de croître, de plus en plus lentement, et tend à se stabiliser. C’est le signe d’une transition démographique avancée."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Régions",
+        "1975",
+        "2000",
+        "2025",
+        "2050",
+        "2075"
+       ],
+       "lignes": [
+        [
+         "Pays en développement",
+         "1996",
+         "3843",
+         "6091",
+         "8029",
+         "9051"
+        ],
+        [
+         "Asie",
+         "1268",
+         "2384",
+         "3651",
+         "4715",
+         "5232"
+        ],
+        [
+         "Afrique",
+         "402",
+         "834",
+         "1479",
+         "2112",
+         "2522"
+        ],
+        [
+         "Amérique Latine",
+         "326",
+         "625",
+         "961",
+         "1202",
+         "1297"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet 1",
+     "enonce": "Les problèmes démographiques du Tiers monde ont toujours suscité des débats.\nDocument 1 : Quelques atouts de la démographie malgré sa croissance. Texte de Marie de Vergès, Simon Demarcq et Benjamin Martinez, « La croissance africaine encore bridée par sa démographie galopante », publié le 2 juin 2024, à lire sur le document d’origine.\nDocument 2 : L’Afrique dans le contexte mondial des années 2000 et 2010. Texte de Dominique Tabutin et Bruno Schoumaker, « La démographie de l’Afrique subsaharienne au XXIe siècle », Population, 2020, volume 75, pages 169 à 295, à lire sur le document d’origine.\nDocument 3 : population totale estimée, 2015-2100. Sources : données compilées et calculées à partir de la base de données de la Division de la population des Nations Unies. Voir le tableau.\nDocument 4 : Quelques atouts malgré l’accroissement démographique. Texte de Jean-Marie Dupont, article publié le 21 août 1974, à lire sur le document d’origine.\nDocument 5 : Les pays avec une croissance démographique projetée. Texte de l’ONU (DESA), « Les défis démographiques. Perspectives de la population mondiale 2024 », à lire sur le document d’origine.\nDocument 6 : Monde, estimation 2025. Source : World Population Prospects, Nations Unies, 2024. Voir le tableau.",
+     "questions": [
+      {
+       "enonce": "Après avoir abordé les conséquences d’une population nombreuse sur l’économie des PED, tu diras ensuite s’ils ont pu trouver des solutions à leurs problèmes démographiques.",
+       "corrige": [
+        "Analyse du sujet : les problèmes démographiques du Tiers monde sont surtout la croissance rapide d’une population jeune. Il faut d’abord montrer ses effets sur l’économie, négatifs mais aussi positifs, puis juger les solutions.",
+        "Problématique : une population nombreuse est-elle un frein ou un atout pour l’économie des PED, et les solutions trouvées ont-elles réglé le problème ?",
+        "Introduction rédigée : « Depuis le milieu du vingtième siècle, la population des pays du Tiers monde augmente très vite, car la mortalité a reculé plus tôt que la natalité. Cette croissance nourrit des débats : les uns y voient un frein au développement, les autres une richesse en hommes. Quelles sont les conséquences d’une population nombreuse sur l’économie des PED, et ont-ils trouvé des solutions ? Nous étudierons d’abord ces conséquences, puis les réponses et leurs limites. »",
+        "I. Les conséquences. A. Des charges lourdes : nourrir, soigner, scolariser et loger davantage de personnes. Une grande part de jeunes dépend des actifs. L’épargne et l’investissement sont plus faibles.",
+        "B. Des tensions : chômage et sous-emploi, pauvreté, exode rural, bidonvilles, pression sur les terres, l’eau et les forêts, émigration.",
+        "C. Des atouts : une main-d’œuvre abondante, un grand marché de consommateurs, et un dividende démographique possible quand la part des actifs augmente.",
+        "Chiffres utiles (document 3) : de 2015 à 2100, la population de l’Afrique passerait de 1 186 à 4 387 millions, soit une hausse d’environ 270 %, contre environ 53 % pour le monde.",
+        "II. Les solutions. A. Agir sur les naissances : planification familiale, scolarisation des filles, recul de l’âge au mariage, santé de la mère et de l’enfant. La Chine a appliqué la politique de l’enfant unique pendant plusieurs décennies, puis l’a abandonnée.",
+        "B. Agir sur l’économie : augmenter la production agricole, industrialiser, former les jeunes, créer des emplois.",
+        "C. Un bilan inégal : beaucoup de pays d’Asie et d’Amérique latine ont fortement réduit leur fécondité ; en Afrique subsaharienne, elle baisse plus lentement et reste élevée. Obstacles : pauvreté, faible scolarisation, valeurs sociales, moyens limités des États.",
+        "Attention au document 6 : il donne 1,55 enfant par femme pour l’Afrique, ce qui est manifestement faux, car la fécondité africaine est bien plus élevée. N’utilise pas cette valeur. Son taux de croissance semble exprimé en pour mille et non en pourcentage. Deux cases sont illisibles sur le document (natalité de l’Europe dans le document 6, population de l’Europe en 2050 dans le document 3).",
+        "Conclusion rédigée : « Une population nombreuse pèse sur l’économie des PED quand les écoles, les emplois et la production ne suivent pas, mais elle peut devenir une force. Les solutions ont réussi surtout là où la santé, l’instruction et l’emploi ont progressé ensemble. Pour une partie de l’Afrique, le défi reste entier : transformer sa jeunesse en moteur du développement. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Population (millions)",
+        "2015",
+        "2030",
+        "2050",
+        "2100",
+        "Évolution 2015-2100 (%)"
+       ],
+       "lignes": [
+        [
+         "Monde",
+         "7349",
+         "8501",
+         "9725",
+         "11213",
+         "52,58"
+        ],
+        [
+         "Afrique",
+         "1186",
+         "1679",
+         "2478",
+         "4387",
+         "269,89"
+        ],
+        [
+         "Asie",
+         "4393",
+         "4923",
+         "5267",
+         "4889",
+         "11,29"
+        ],
+        [
+         "Europe",
+         "738",
+         "734",
+         "[illisible]",
+         "646",
+         "-12,47"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "634",
+         "721",
+         "784",
+         "721",
+         "13,72"
+        ],
+        [
+         "Amérique du Nord",
+         "358",
+         "396",
+         "433",
+         "500",
+         "39,66"
+        ],
+        [
+         "Océanie",
+         "39",
+         "47",
+         "57",
+         "71",
+         "82,05"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Pays",
+        "Population totale (milliers)",
+        "Taux de natalité",
+        "Taux de mortalité",
+        "Espérance de vie",
+        "Taux de mortalité infantile",
+        "Enfants par femme",
+        "Taux de croissance",
+        "60 ans et plus (%)"
+       ],
+       "lignes": [
+        [
+         "Afrique",
+         "1 549 867",
+         "30,4",
+         "7,6",
+         "64,2",
+         "42,6",
+         "1,55",
+         "22,6",
+         "9,7"
+        ],
+        [
+         "Amériques latine et Caraïbes",
+         "667 889",
+         "13,8",
+         "6,7",
+         "76,0",
+         "12,6",
+         "1,78",
+         "6,5",
+         "10,2"
+        ],
+        [
+         "Amérique Septentrional",
+         "387 528",
+         "10,4",
+         "8,8",
+         "79,5",
+         "4,7",
+         "1,59",
+         "5,6",
+         "18,6"
+        ],
+        [
+         "Asie",
+         "4 835 320",
+         "13,5",
+         "7,2",
+         "75,0",
+         "20,3",
+         "1,87",
+         "5,8",
+         "10,3"
+        ],
+        [
+         "Europe",
+         "744 399",
+         "[illisible]",
+         "11,4",
+         "79,5",
+         "3,3",
+         "1,41",
+         "1,0",
+         "20,9"
+        ],
+        [
+         "Océanie",
+         "46 610",
+         "14,9",
+         "6,8",
+         "79,5",
+         "14,5",
+         "2,13",
+         "11,1",
+         "13,8"
+        ],
+        [
+         "Monde",
+         "8 231 615",
+         "16,1",
+         "7,7",
+         "73,5",
+         "26,4",
+         "2,24",
+         "8,4",
+         "10,4"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet 2",
+     "enonce": "Le marché du travail des Pays capitalistes développés (PCD) a connu beaucoup de transformations.\nDocument 1 : La détérioration de la situation de certaines catégories de travailleurs. Texte de Nadia Terfous, « Mondialisation et marché du travail dans les pays développés », DPAE n° 96, janvier 2006, à lire sur le document d’origine.\nDocument 2 : la montée des services. Source : Pôle emploi, 2010. Voir le premier tableau.\nDocument 3 : Une évolution des secteurs d’emploi. Texte de Michel Legros, « Pauvreté au travail et segmentation du marché du travail », École des hautes études en santé publique, mai 2010, à lire sur le document d’origine.\nDocument 4 : évolution de l’emploi par statut et par secteur d’activité de 2017 à 2022. Source : Insee, estimations d’emploi, prévision sur l’emploi non salarié en 2022. Voir le second tableau.\nDocument 5 : Un programme de transition vers un monde du travail qui profite à tous. Texte de l’OCDE, « Perspectives de l’emploi 2019 : l’avenir du travail », à lire sur le document d’origine.\nDocument 6 : Le développement de la formation des adultes est essentiel pour aider les travailleurs à s’adapter avec succès aux changements en cours sur le marché du travail. Texte de « Faire avancer la justice sociale, promouvoir le travail décent », OIT, Nations Unies, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "Après avoir évoqué la situation du marché du travail durant les « 30 glorieuses » tu feras ressortir les nouveaux défis auxquels il est confronté de nos jours.",
+       "corrige": [
+        "Analyse du sujet : le marché du travail est la rencontre de l’offre (les personnes qui veulent travailler) et de la demande (les employeurs). Les « Trente Glorieuses » désignent les années de forte croissance d’environ 1945 à 1973. Deux temps : la situation d’alors, puis les défis actuels.",
+        "Problématique : comment le marché du travail des pays développés est-il passé du quasi plein emploi à la précarité, et quels défis doit-il relever ?",
+        "Introduction rédigée : « De la fin de la Seconde Guerre mondiale au premier choc pétrolier de 1973, les pays capitalistes développés ont connu une croissance forte et régulière, appelée les Trente Glorieuses. Le travail y était abondant. Depuis, le chômage, la mondialisation et le progrès technique ont bouleversé le marché du travail. Nous rappellerons d’abord sa situation pendant les Trente Glorieuses, puis nous analyserons les défis d’aujourd’hui. »",
+        "I. Les Trente Glorieuses. A. Un chômage très faible et parfois un manque de bras, comblé par l’immigration et l’arrivée des femmes dans l’emploi salarié.",
+        "B. Des emplois surtout industriels et stables : contrats durables à temps plein, travail à la chaîne.",
+        "C. Des salaires qui augmentent avec la productivité, et une protection sociale qui s’étend.",
+        "II. Les défis actuels. A. La tertiarisation et la désindustrialisation : en France, les ouvriers passent de 37,4 % des emplois en 1975 à 22,6 % en 2008, les cadres de 7,2 à 16,2 % (document 2).",
+        "B. Le chômage et les inégalités : les peu qualifiés sont bien plus touchés (document 1).",
+        "C. La précarité : contrats courts, temps partiel subi, nouvelles formes de travail liées aux plateformes numériques.",
+        "D. La technique et la mondialisation : automatisation, numérique, délocalisations, externalisation.",
+        "E. Le vieillissement, le financement des retraites et l’égalité entre femmes et hommes.",
+        "Des réponses : formation tout au long de la vie, accompagnement des chômeurs, protection des travailleurs vulnérables, soutien aux secteurs d’avenir. Le document 4 montre qu’en France l’emploi total a presque stagné en 2020 (+6 000) puis a fortement rebondi en 2021 (+1 115 000).",
+        "Conclusion rédigée : « Le marché du travail des pays développés est passé d’un emploi industriel abondant et stable à un emploi surtout tertiaire, plus inégal et plus incertain. Le grand défi est de concilier l’adaptation des entreprises et la sécurité des travailleurs, notamment par la formation. Les progrès de l’intelligence artificielle rendent cette question encore plus actuelle. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Part des emplois (%)",
+        "1975",
+        "1999",
+        "2008"
+       ],
+       "lignes": [
+        [
+         "Agriculteurs exploitants",
+         "7,8",
+         "2,5",
+         "1,8"
+        ],
+        [
+         "Artisans, commerçants, chefs d’entreprise",
+         "8,1",
+         "6,4",
+         "6,1"
+        ],
+        [
+         "Cadres, professions intellectuelles",
+         "7,2",
+         "12,1",
+         "16,2"
+        ],
+        [
+         "Professions intermédiaires",
+         "16,0",
+         "22,1",
+         "24,0"
+        ],
+        [
+         "Employés",
+         "23,5",
+         "29,9",
+         "29,3"
+        ],
+        [
+         "Ouvriers",
+         "37,4",
+         "27,0",
+         "22,6"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Glissement annuel (milliers)",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "Effectif 2022 (milliers)",
+        "Part des femmes en 2022 (%)"
+       ],
+       "lignes": [
+        [
+         "Emploi salarié",
+         "+324",
+         "+147",
+         "+385",
+         "-54",
+         "+890",
+         "+343",
+         "26927",
+         "50"
+        ],
+        [
+         "Privé",
+         "+348",
+         "+173",
+         "+354",
+         "-86",
+         "+870",
+         "+339",
+         "20978",
+         "nd"
+        ],
+        [
+         "Public",
+         "-24",
+         "-26",
+         "+31",
+         "+33",
+         "+20",
+         "+4",
+         "5949",
+         "nd"
+        ],
+        [
+         "Emploi non salarié",
+         "+18",
+         "+65",
+         "+99",
+         "+60",
+         "+225",
+         "+100",
+         "3382",
+         "36"
+        ],
+        [
+         "Emploi total",
+         "+342",
+         "+212",
+         "+484",
+         "+6",
+         "+1115",
+         "+443",
+         "30309",
+         "48"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-economie--s-bac-2026",
+   "titre": "Bac 2026 : économie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/economie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-ECONOMIE-TSEco-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "L’analyse de document est obligatoire et commune aux deux sujets.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "I. Analyse de document (05 points)",
+     "enonce": "Production agricole et production vivrière pendant les années 1980 et 1990 dans les PMA et les autres PVD (en % annuel moyen d’augmentation). Les trois valeurs soulignées en gras sur le document sont : 3,7 (production agricole totale, tout PED, 1990-1999), 2,0 (production agricole par habitant, tout PED, 1990-1999) et -0,1 (production vivrière par habitant, PMA, 1990-1999).\nSource : calculs fondés sur ceux du calcul de la production (FAOSTAT 2000).",
+     "questions": [
+      {
+       "enonce": "1. Interprète les chiffres en gras soulignés (1,5 pt).",
+       "corrige": [
+        "Ce sont des taux annuels moyens : ils disent de combien la production a varié en moyenne chaque année sur la période.",
+        "3,7 : de 1990 à 1999, la production agricole totale de l’ensemble des pays en développement (PED) a augmenté en moyenne de 3,7 % par an.",
+        "2,0 : sur la même période, la production agricole par habitant de l’ensemble des PED a augmenté en moyenne de 2 % par an. Elle a donc progressé plus vite que la population.",
+        "-0,1 : de 1990 à 1999, la production vivrière par habitant des pays les moins avancés (PMA) a diminué en moyenne de 0,1 % par an. La production augmente, mais un peu moins vite que la population."
+       ]
+      },
+      {
+       "enonce": "2. Calcule le TAG du total de la production agricole des PMA sur la période 1980-1990 et le TAAM de la production vivrière par habitant de tout PED sur la période (2,5 pts).",
+       "corrige": [
+        "Le TAG est le taux d’accroissement global sur toute la période. Le TAAM est le taux d’accroissement annuel moyen.",
+        "TAG des PMA : le tableau donne un TAAM de 1,6 % de 1980 à 1990, soit 10 ans.",
+        "$TAG = (1{,}016^{10} - 1) \\times 100 \\approx 17{,}2$. La production agricole totale des PMA a augmenté d’environ 17,2 % entre 1980 et 1990.",
+        "TAAM de la production vivrière par habitant de tout PED : la question dit « sur la période », ce qui renvoie à 1980-1990. Le TAAM se lit alors directement dans le tableau : 1,5 % par an.",
+        "La formulation est imprécise. Si ton professeur attend toute la période 1980-1999, on combine les deux taux, avec 10 ans à 1,5 % puis 9 ans à 2,2 % : $TAAM = (1{,}015^{10} \\times 1{,}022^{9})^{\\frac{1}{19}} - 1 \\approx 1{,}8$ %. Précise toujours la période que tu utilises."
+       ]
+      },
+      {
+       "enonce": "3. Quelle est l’idée générale qui se dégage de la ligne Production vivrière par habitant dans les PMA et tout PED sur les périodes 1980-1990 et 1990-1999 ? (1 pt)",
+       "corrige": [
+        "Dans les PMA, la production vivrière par habitant recule : -0,8 % par an puis -0,1 % par an. Le recul ralentit, mais il continue.",
+        "Dans l’ensemble des PED, elle progresse : 1,5 % par an puis 2,2 % par an.",
+        "Idée générale : la situation alimentaire s’améliore dans l’ensemble des PED, alors que les PMA n’arrivent pas à produire assez pour suivre leur population. L’écart se maintient et leur sécurité alimentaire reste fragile."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Total",
+        "1980-1990",
+        "1990-1999"
+       ],
+       "lignes": [
+        [
+         "Agricole, PMA",
+         "1,6",
+         "2,5"
+        ],
+        [
+         "Agricole, tout PED",
+         "3,6",
+         "3,7"
+        ],
+        [
+         "Vivrière, PMA",
+         "1,7",
+         "2,5"
+        ],
+        [
+         "Vivrière, tout PED",
+         "3,7",
+         "3,9"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Par habitant",
+        "1980-1990",
+        "1990-1999"
+       ],
+       "lignes": [
+        [
+         "Agricole, PMA",
+         "-0,8",
+         "-0,1"
+        ],
+        [
+         "Agricole, tout PED",
+         "1,5",
+         "2,0"
+        ],
+        [
+         "Vivrière, PMA",
+         "-0,8",
+         "-0,1"
+        ],
+        [
+         "Vivrière, tout PED",
+         "1,5",
+         "2,2"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n°1",
+     "enonce": "De nos jours les PED semblent aussi être gagnés par le vieillissement démographique.\nDocument 1 : Le monde vieillit rapidement. Texte de un article intitulé « Une croissance plus lente et un changement de paradigme nécessaire. Vieillissement », mis à jour le 19 juin 2024, à lire sur le document d’origine.\nDocument 2 : Les effets du vieillissement de la population mondiale : conséquences économiques et sociétales. Texte de Jason Mandryk, Tom McCormick et Adriana Saldiba, « Le vieillissement de la population mondiale », à lire sur le document d’origine.\nDocument 3 : Vieillissement dans les PED. Texte de Le Monde, « Les pays en développement sont les plus touchés par le vieillissement de la population », 13 avril 2002, à lire sur le document d’origine.\nDocument 4 : La croissance démographique future essentiellement au Sud. Texte de John May, « Monde : les nouveaux défis démographiques », pages 17 à 19, à lire sur le document d’origine.\nDocument 5 : Vieillissement accéléré de la population dans les pays en développement. Texte de « Le développement durable dans un monde vieillissant. La situation économique et sociale dans le monde », 2007, à lire sur le document d’origine.\nDocument 6 : population âgée de 65 ans et plus par grande région et niveau de développement (2000-2050). Source : UNDESA (2019), World Population Prospects 2019. Voir les tableaux.",
+     "questions": [
+      {
+       "enonce": "Dans un premier temps tu montreras que cela est bien une réalité et dans un deuxième temps qu’est-ce qu’ils font pour y faire face.",
+       "corrige": [
+        "Analyse du sujet : le vieillissement démographique est la hausse de la part des personnes âgées (ici 65 ans et plus) dans la population. PED veut dire pays en développement. Le mot « aussi » rappelle que ce phénomène est d’abord connu dans les pays développés. Il faut le prouver avec des chiffres, puis présenter les réponses.",
+        "Problématique : les pays en développement, dont la population paraît jeune, vieillissent-ils réellement, et comment peuvent-ils s’y préparer ?",
+        "Introduction rédigée : « Pendant longtemps, le vieillissement de la population a été vu comme un problème des pays riches, les pays en développement étant connus pour leur jeunesse. Pourtant, la baisse de la fécondité et l’allongement de la vie transforment aujourd’hui leur population. Le vieillissement, c’est-à-dire l’augmentation de la part des personnes âgées, les gagne à leur tour. Est-ce une réalité, et comment y font-ils face ? Nous montrerons d’abord que ce vieillissement est bien réel, puis nous examinerons les réponses apportées. »",
+        "I. Une réalité. A. Les chiffres (document 6) : de 2000 à 2050, les 65 ans et plus passeraient en Afrique de 27,2 à 143,1 millions, soit environ 5 fois plus ; en Asie de 216,7 à 954,7 millions ; en Amérique latine et aux Caraïbes de 29,7 à 144,6 millions.",
+        "Leur part passerait de 3,4 à 5,7 % en Afrique, de 5,8 à 18 % en Asie et de 5,7 à 19 % en Amérique latine et aux Caraïbes. En Europe elle serait de 28,1 % : les PED restent plus jeunes, mais ils vieillissent vite.",
+        "B. Les causes : amélioration de l’espérance de vie (vaccination, hygiène, accès aux soins) et baisse de la fécondité (scolarisation des filles, urbanisation, planification familiale).",
+        "C. Des différences : l’Asie de l’Est et l’Amérique latine vieillissent plus vite que ne l’ont fait les pays développés ; la plupart des pays africains restent jeunes pour longtemps.",
+        "II. Les réponses. A. Économiques : épargner et investir pendant que les actifs sont nombreux (dividende démographique), créer des emplois, élargir les systèmes de retraite, garder en activité les personnes âgées qui le souhaitent et le peuvent.",
+        "B. Sanitaires et sociales : former du personnel pour les maladies liées à l’âge, développer l’assurance maladie, soutenir les familles qui prennent soin de leurs aînés.",
+        "C. Politiques et internationales : le Plan d’action de Madrid adopté en 2002 sous l’égide de l’ONU, les politiques nationales en faveur des personnes âgées, la coopération et l’aide.",
+        "D. Limites : beaucoup travaillent dans l’informel et n’ont pas de pension, les budgets sont faibles, et d’autres urgences (jeunesse, emploi, pauvreté) passent souvent avant.",
+        "Exemple malien et africain : la solidarité familiale reste le premier soutien des personnes âgées, mais l’exode rural et l’émigration des jeunes l’affaiblissent.",
+        "Conclusion rédigée : « Le vieillissement n’est donc plus réservé aux pays du Nord : il progresse rapidement en Asie et en Amérique latine, et commence plus lentement en Afrique. Les PED y répondent par des réformes des retraites, de la santé et par la solidarité familiale, mais leurs moyens restent limités. Leur défi est de s’enrichir avant de devenir vieux, ce qui pose la question de l’emploi des jeunes d’aujourd’hui. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "65 ans et plus (millions)",
+        "2000",
+        "2020",
+        "2050"
+       ],
+       "lignes": [
+        [
+         "Afrique",
+         "27,2",
+         "47,1",
+         "143,1"
+        ],
+        [
+         "Asie",
+         "216,7",
+         "411,6",
+         "954,7"
+        ],
+        [
+         "Europe",
+         "107,0",
+         "142,9",
+         "199,9"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "29,7",
+         "58,7",
+         "144,6"
+        ],
+        [
+         "Amérique du Nord",
+         "38,6",
+         "61,9",
+         "96,3"
+        ],
+        [
+         "Océanie",
+         "3,1",
+         "5,4",
+         "10,3"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Part des 65 ans et plus (%)",
+        "2000",
+        "2020",
+        "2050"
+       ],
+       "lignes": [
+        [
+         "Afrique",
+         "3,4",
+         "3,5",
+         "5,7"
+        ],
+        [
+         "Asie",
+         "5,8",
+         "8,9",
+         "18,0"
+        ],
+        [
+         "Europe",
+         "14,7",
+         "19,1",
+         "28,1"
+        ],
+        [
+         "Amérique latine et Caraïbes",
+         "5,7",
+         "9,0",
+         "19,0"
+        ],
+        [
+         "Amérique du Nord",
+         "12,4",
+         "16,8",
+         "22,6"
+        ],
+        [
+         "Océanie",
+         "9,8",
+         "12,8",
+         "17,9"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "II. Dissertation (15 points) : sujet n°2",
+     "enonce": "Contre toute attente les pays non ou moins pollueurs sont aussi confrontés aux dégradations de leur environnement.\nDocument 1 : Etats-Unis : entre scepticisme et responsabilité environnementale. Texte de l’article « Pollution. Classement 2023 des pays les plus pollueurs de la planète », 7 octobre 2023, à lire sur le document d’origine.\nDocument 2 : Des émissions qui continuent d’augmenter. Texte de l’article « Les COP servent-elles encore à quelque chose ? », publié le 19 décembre 2023, à lire sur le document d’origine.\nDocument 3 : Pourquoi les émissions de gaz à effet de serre peinent à diminuer malgré les conférences sur le climat ?. Texte de l’article « Les COP servent-elles encore à quelque chose ? », publié le 19 décembre 2023, à lire sur le document d’origine.\nDocument 4 : dépenses de luttes contre la pollution par secteur (en % des dépenses totales). Source : OCDE (1990). Voir le tableau. Note du document : les autres secteurs comprennent la lutte contre les nuisances sonores et les rayonnements dans le cas des Etats-Unis ; le signe négatif désigne que les coûts couverts par la récupération des ressources sont déduits des autres dépenses.\nDocument 5 : La pollution de l’air touche davantage les plus pauvres. Texte de le Programme des Nations Unies pour l’environnement, d’après le rapport « Measuring Progress », 2019, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "Dans une première partie tu diras comment lutter contre ce fléau qui ne cesse de se propager dans le monde et dans une deuxième partie tu évoqueras la situation particulière dans laquelle se trouvent les pays non pollueurs et les solutions envisagées pour leur cas.",
+       "corrige": [
+        "Analyse du sujet : la dégradation de l’environnement comprend la pollution de l’air et de l’eau, les déchets, la déforestation, la désertification et les effets du changement climatique. Les pays peu pollueurs, surtout des pays pauvres, subissent des dommages qu’ils ont peu causés.",
+        "Problématique : comment combattre une dégradation qui ignore les frontières, et quelle justice apporter aux pays qui la subissent sans en être les principaux responsables ?",
+        "Introduction rédigée : « La dégradation de l’environnement est devenue un problème mondial : l’air se réchauffe, les eaux sont polluées, les terres s’appauvrissent. On pourrait croire que seuls les grands pays industriels en souffrent. Or les pays qui polluent peu, notamment en Afrique, sont aussi touchés, parfois plus durement. Comment lutter contre ce fléau, et que faire pour ces pays ? Nous étudierons d’abord les moyens de lutte, puis la situation des pays peu pollueurs et les solutions envisagées. »",
+        "I. Comment lutter. A. Réduire les émissions : énergies renouvelables, économies d’énergie, transports collectifs, normes pour les véhicules et les usines.",
+        "B. Traiter l’eau et les déchets : assainissement, tri, recyclage, comme le montrent les dépenses des pays du document 4, surtout consacrées à l’eau, aux déchets et à l’air.",
+        "C. Agir par la loi et l’économie : taxes sur la pollution, principe du pollueur-payeur, interdictions, éducation à l’environnement.",
+        "D. Coopérer : Convention des Nations Unies sur les changements climatiques (1992), protocole de Kyoto (1997), accord de Paris (2015), conférences annuelles appelées COP. Obstacles : intérêts économiques, scepticisme d’une partie de l’opinion, engagements insuffisants.",
+        "II. Les pays peu pollueurs. A. Leur situation : sécheresses, inondations, avancée du désert au Sahel, montée de la mer pour les petites îles, pertes agricoles, insécurité alimentaire, maladies. Ils ont peu de moyens pour se protéger.",
+        "La pollution les frappe aussi directement : d’après le document 5, la plupart des décès liés à la pollution de l’air se produisent dans les pays en développement.",
+        "B. Les causes locales à ne pas oublier : coupe du bois pour la cuisine, feux de brousse, orpaillage qui pollue les cours d’eau, véhicules anciens, déchets mal gérés.",
+        "C. Solutions : financements des pays riches (Fonds vert pour le climat, fonds pour les pertes et préjudices), transfert de technologies, adaptation (semences résistantes, maîtrise de l’eau), reboisement comme la Grande Muraille verte, foyers améliorés, énergie solaire.",
+        "Attention : le document 2 dit que le taux de CO2 « a doublé », mais les chiffres qu’il donne (280 puis 410 parties par million) montrent une hausse d’environ 46 %. Ne recopie pas « doublé ». Dans le document 4, les colonnes des Etats-Unis et du Royaume-Uni font 94 % et non 100 %.",
+        "Conclusion rédigée : « La lutte contre la dégradation de l’environnement demande à la fois des actions nationales et une coopération mondiale. Les pays peu pollueurs en sont des victimes, même s’ils ont aussi leur part à faire chez eux. Ils ont besoin de financements et de techniques au nom de la justice climatique. Reste à savoir si les grands pollueurs tiendront leurs promesses. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Secteur",
+        "Etats-Unis",
+        "Allemagne",
+        "France",
+        "Royaume Uni",
+        "Pays Bas"
+       ],
+       "lignes": [
+        [
+         "Eau",
+         "50,5",
+         "52,2",
+         "52,2",
+         "31,6",
+         "45,6"
+        ],
+        [
+         "Déchets",
+         "23,2",
+         "20,1",
+         "33,6",
+         "33,9",
+         "26,2"
+        ],
+        [
+         "Air",
+         "21,4",
+         "20,8",
+         "11,5",
+         "25,4",
+         "12,6"
+        ],
+        [
+         "Autre",
+         "-1,1",
+         "6,3",
+         "2,1",
+         "3,1",
+         "15,6"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -29,5 +29,6 @@ export default function Espace() {
           <div className="rangee"><span className="petit second">{new Date(n.modifie).toLocaleDateString('fr-FR', { dateStyle: 'medium' })}</span>{aSupprimer === n.id ? <><button className="btn danger" onClick={() => void supprimerNote(n.id)}>Supprimer cette note</button><button className="btn" onClick={() => setASupprimer(null)}>Garder</button></> : <button className="btn discret" onClick={() => setASupprimer(n.id)}><Icone nom="trash" />Supprimer</button>}</div></div></li>
       })}</ul> : <Vide action={<Link className="btn" to="/cours">Ouvrir un chapitre</Link>}>Tu n’as pas encore de note. Tu peux en écrire dans chaque chapitre.</Vide>)}
       {o === 'favoris' && (favoris.length ? <div className="pile">{favoris.map((f) => { const r = ressource(f.ressource); return r && <CarteRessource key={r.id} r={r} /> })}</div> : <Vide action={<Link className="btn" to="/bibliotheque">Ouvrir la bibliothèque</Link>}>Aucun favori. Appuie sur le marque-page d’un document pour le retrouver ici.</Vide>)}
-    </Onglets></div></div></>
+    </Onglets></div>
+    <ul className="lignes"><li className="ligne"><Link to="/equipe"><Icone nom="users-three" /><span className="txt"><strong>Espace de l’équipe</strong><span>Administrateur et contributeurs : créer, relire, publier</span></span><Icone nom="caret-right" /></Link></li></ul></div></>
 }

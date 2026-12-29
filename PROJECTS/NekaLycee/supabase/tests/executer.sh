@@ -10,10 +10,10 @@ mkdir -p "$dossier"; if [ "$(id -u)" = 0 ]; then chown postgres "$dossier"; fi
 comme "$bin/pg_ctl -D $dossier/d -o '-p $port -k $dossier -h \"\"' -l $dossier/journal -w start >/dev/null"
 trap 'comme "$bin/pg_ctl -D $dossier/d stop -m fast >/dev/null"' EXIT
 psql() { command psql -X -q -At -v ON_ERROR_STOP=1 -h "$dossier" -p "$port" -U postgres "$@"; }
-base() { psql -d postgres -c "set client_min_messages=error" -c "drop database if exists $1" -c "create database $1"; psql -d "$1" -f "$ici/00_imitation_auth.sql" -f "$racine/migrations/20261229000000_socle.sql" -f "$ici/01_outils.sql"; }
+base() { psql -d postgres -c "set client_min_messages=error" -c "drop database if exists $1" -c "create database $1"; psql -d "$1" -f "$ici/00_imitation_auth.sql" -f "$racine/migrations/20261229000000_socle.sql" -f "$racine/migrations/20261230000000_roles.sql" -f "$ici/01_outils.sql"; }
 
 base regles
-psql -d regles -f "$ici/10_donnees_fictives.sql" -f "$ici/20_palmares_public.sql" -f "$ici/30_ressources.sql" -f "$ici/40_palmares_equipe.sql" -f "$ici/50_eleve_journal.sql" | grep . | tee "$dossier/resultat"
+psql -d regles -f "$ici/10_donnees_fictives.sql" -f "$ici/20_palmares_public.sql" -f "$ici/30_ressources.sql" -f "$ici/40_palmares_equipe.sql" -f "$ici/60_roles.sql" -f "$ici/50_eleve_journal.sql" | grep . | tee "$dossier/resultat"
 base referentiel
 psql -d referentiel -f "$racine/seed.sql" -f "$racine/seed.sql" -f "$ici/90_referentiel.sql" | tee -a "$dossier/resultat"
 echo "Tous les contrôles passent : $(grep -c '^OK' "$dossier/resultat") vérifications, $(grep -c '^REFUSÉ' "$dossier/resultat") opérations refusées."

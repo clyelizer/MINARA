@@ -4,7 +4,7 @@ import { epreuvesDe } from '@/data'
 import { useClasse } from '@/store/profil'
 import { Avis, Chargement, EnTete, Icone, Vide } from '@/ui'
 import { duree } from './chrono'
-import { Demo, etatOuverte } from './Liste'
+import { Demo, etatOuverte, Origine } from './Liste'
 import { chargerSujet, etapes, sujet } from './sujets.demo'
 import { commencer, useTentatives } from './tentatives'
 
@@ -37,14 +37,14 @@ export function FicheSujet() {
   return (<>
     <EnTete titre={s.titre} sous={`${s.type}, ${s.matiere.toLowerCase()}`} retour={{ vers: '/examens', texte: 'Examens' }} />
     <div className="exa-fiche">
-      <div className="pile"><Demo />
+      <div className="pile">{s.source ? <Origine s={s} /> : <Demo />}<div><Link className="btn" to={`/examens/${s.id}/lire`}><Icone nom="book-open" />Lire le sujet et le corrigé</Link></div>
         <dl className="exa-faits">
           <div><dt>Contenu</dt><dd>{s.exercices.length} exercices, {etapes(s).length} questions</dd></div>
           <div><dt>Durée</dt><dd>Au choix</dd></div>
           <div><dt>Coefficient au bac</dt><dd>{coef ? <>{coef} <Link to={`/examens/regles?classe=${laClasse}`}>selon le texte de 2014, à confirmer</Link></> : 'Sans objet'}</dd></div>
-          <div><dt>Corrigé</dt><dd>Après la remise de ta copie</dd></div>
+          <div><dt>Corrigé</dt><dd>Sous chaque question en lecture, ou après la remise de ta copie</dd></div>
         </dl>
-        <ol className="lignes">{s.exercices.map((e, i) => <li key={e.id} style={{ padding: '10px 14px' }}><span className="second">Exercice {i + 1}</span> <strong>{e.titre}</strong></li>)}</ol>
+        <ol className="lignes">{s.exercices.map((e, i) => <li key={e.id} style={{ padding: '10px 14px' }}>{!s.source && <span className="second">Exercice {i + 1} </span>}<strong>{e.titre}</strong></li>)}</ol>
       </div>
       {(echec || erreur !== undefined) && <Avis ton="erreur" icone="warning-circle">Le stockage de ce téléphone n’est pas accessible. Sans lui, tes réponses ne peuvent pas être conservées. Quitte la navigation privée ou libère de la place, puis réessaie.</Avis>}
       {!donnees && erreur === undefined ? <Chargement n={2} /> : ouverte ? <section className="pile" aria-labelledby="exa-rep"><h2 id="exa-rep">Copie en cours</h2>

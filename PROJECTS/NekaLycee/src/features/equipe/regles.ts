@@ -1,26 +1,26 @@
 // Règles de l'équipe, sans interface ni stockage. Les mêmes règles sont tenues côté serveur par supabase/migrations.
 import type { SourceClasse, TypeRessource } from '@/data'
 
-export const ROLES = {
-  contributor: 'Contributeur', reviewer_pedagogy: 'Relecteur du contenu', reviewer_rights: 'Relecteur des droits', ranking_editor: 'Éditeur du palmarès',
-  publisher: 'Responsable de publication', admin: 'Administrateur', super_admin: 'Super-administrateur',
-} as const
+/** Trois rôles. Un compte neuf est étudiant ; un contributeur n'a que les permissions données une par une par l'administrateur. */
+export const ROLES = { student: 'Étudiant', contributor: 'Contributeur', admin: 'Administrateur' } as const
 export type Role = keyof typeof ROLES
 export const PERMISSIONS = {
-  'resource.create': 'Créer un brouillon', 'resource.review_pedagogy': 'Relire le contenu', 'resource.review_rights': 'Relire les droits', 'resource.publish': 'Publier ou retirer une ressource',
-  'curriculum.edit': 'Modifier un référentiel', 'ranking.edit': 'Saisir et importer le palmarès', 'ranking.publish': 'Publier le palmarès', 'claim.handle': 'Traiter les signalements',
-  'user.manage': 'Gérer les comptes', 'role.assign': 'Attribuer les rôles', 'audit.read': 'Lire le journal',
+  'course.create': 'Créer des cours', 'exercise.create': 'Créer des exercices', 'exam.create': 'Créer des examens',
+  'resource.review_pedagogy': 'Relire le contenu', 'resource.review_rights': 'Relire les droits', 'resource.publish': 'Publier ou retirer un contenu',
+  'ranking.edit': 'Importer le palmarès', 'ranking.publish': 'Publier le palmarès', 'claim.handle': 'Traiter les signalements',
+  'user.manage': 'Voir les comptes', 'role.assign': 'Attribuer les rôles et les permissions', 'audit.read': 'Lire le journal',
 } as const
 export type Permission = keyof typeof PERMISSIONS
-const TOUTES = Object.keys(PERMISSIONS) as Permission[]
-export const PAR_ROLE: Record<Role, Permission[]> = {
-  contributor: ['resource.create'],
-  reviewer_pedagogy: ['resource.create', 'resource.review_pedagogy'],
-  reviewer_rights: ['resource.review_rights', 'claim.handle'],
-  ranking_editor: ['ranking.edit', 'claim.handle'],
-  publisher: ['resource.publish', 'ranking.publish'],
-  admin: TOUTES.filter((p) => p !== 'role.assign'),
-  super_admin: TOUTES,
+/** Ce qu'un contributeur peut recevoir. Le reste appartient à l'administrateur. */
+export const GROUPES: [string, Permission[]][] = [
+  ['Créer', ['course.create', 'exercise.create', 'exam.create']],
+  ['Relire et publier', ['resource.review_pedagogy', 'resource.review_rights', 'resource.publish']],
+  ['Palmarès et signalements', ['ranking.edit', 'ranking.publish', 'claim.handle']],
+]
+const DELEGABLES = GROUPES.flatMap(([, l]) => l)
+const POUR_TYPE: Record<TypeRessource, Permission> = {
+  programme: 'course.create', course: 'course.create', video: 'course.create', platform: 'course.create',
+  exercise: 'exercise.create', assignment: 'exercise.create', exam: 'exam.create', correction: 'exam.create',
 }
 
 export type EtatRessource = 'draft' | 'submitted' | 'review_pedagogy' | 'review_rights' | 'approved' | 'published' | 'rejected' | 'withdrawn'
@@ -34,7 +34,7 @@ export const DROITS = {
 export type Droits = keyof typeof DROITS
 const REDISTRIBUABLE: Droits[] = ['permission_granted', 'open_licence', 'public_domain', 'minara_owned']
 
-export interface Personne { id: string; nom: string; roles: Role[] }
+export interface Personne { id: string; nom: string; role: Role; permissions: Permission[] }
 export interface Saisie {
   titre: string; type: TypeRessource; classe: string; matiere: string; chapitre?: string
   sourceTitre: string; organisme: string; sourceClasse: SourceClasse; url: string
@@ -55,7 +55,8 @@ export interface Etat { personnes: Personne[]; ressources: RessourceEquipe[]; im
 export class Refus extends Error { name = 'Refus' }
 const refuser = (m: string): never => { throw new Refus(m) }
 
-export const peut = (p: Personne | undefined, perm: Permission) => !!p && p.roles.some((r) => PAR_ROLE[r].includes(perm))
+export const peut = (p: Personne | undefined, perm: Permission) => !!p && (p.role === 'admin' || (p.role === 'contributor' && p.permissions.includes(perm)))
+export const peutCreer = (p: Personne | undefined, type?: TypeRessource) => (type ? peut(p, POUR_TYPE[type]) : GROUPES[0][1].some((x) => peut(p, x)))
 const personne = (e: Etat, id: string): Personne => e.personnes.find((p) => p.id === id) ?? refuser('Compte inconnu.')
 const exiger = (e: Etat, qui: string, perm: Permission) => { if (!peut(personne(e, qui), perm)) refuser(`Permission manquante : ${PERMISSIONS[perm].toLowerCase()}.`) }
 const motifValide = (m: string) => (m.trim().length >= 10 ? m.trim() : refuser('Expliquez votre décision en 10 caractères au moins.'))
@@ -92,14 +93,14 @@ function remplacer(e: Etat, qui: string, le: number, r: RessourceEquipe, x: Part
 }
 
 export function creer(e: Etat, qui: string, id: string, s: Saisie, le: number): Etat {
-  exiger(e, qui, 'resource.create'); controler(s)
+  exiger(e, qui, POUR_TYPE[s.type]); controler(s)
   return journaliser({ ...e, ressources: [...e.ressources, { ...s, id, auteur: qui, etat: 'draft', relectures: [], cree: le }] }, { le, qui, action: 'Brouillon créé', objet: s.titre, apres: ETATS.draft })
 }
 export function modifier(e: Etat, qui: string, id: string, s: Saisie, le: number): Etat {
   const r = trouver(e, id)
   if (r.auteur !== qui) refuser('Seul l’auteur modifie sa ressource.')
   if (r.etat !== 'draft' && r.etat !== 'rejected') refuser('Une ressource envoyée ne se modifie plus.')
-  exiger(e, qui, 'resource.create'); controler(s)
+  exiger(e, qui, POUR_TYPE[r.type]); exiger(e, qui, POUR_TYPE[s.type]); controler(s)
   // Les champs sont repris un par un : ni l'auteur ni l'état ne peuvent être changés par cette voie.
   const { titre, type, classe, matiere, chapitre, sourceTitre, organisme, sourceClasse, url, diffusion, droits, preuve } = s
   return remplacer(e, qui, le, r, { titre, type, classe, matiere, chapitre, sourceTitre, organisme, sourceClasse, url, diffusion, droits, preuve }, 'Brouillon modifié')
@@ -119,7 +120,7 @@ export function agir(e: Etat, qui: string, id: string, action: Action, le: numbe
   const relire = (genre: Relecture['genre'], avis: Relecture['avis'], m?: string): Relecture[] => [...r.relectures, { genre, avis, par: qui, le, ...(m ? { motif: m } : {}) }]
   switch (action) {
     case 'envoyer':
-      depuis('draft', 'rejected'); exiger(e, qui, 'resource.create')
+      depuis('draft', 'rejected'); exiger(e, qui, POUR_TYPE[r.type])
       if (r.auteur !== qui) refuser('Seul l’auteur envoie sa ressource.')
       controler(r)
       // Une version corrigée repart avec deux relectures neuves ; le journal garde les anciennes décisions.
@@ -174,13 +175,24 @@ export function deciderImport(e: Etat, qui: string, id: string, d: { publier: bo
   return journaliser({ ...e, imports: e.imports.map((x) => (x.id === id ? n : x)) }, { le, qui, action: d.publier ? 'Résultats publiés' : `Import refusé : ${motif}`, objet: `Session ${i.session}, ${i.document}` })
 }
 
-export function changerRole(e: Etat, qui: string, cible: string, role: Role, donner: boolean, le: number): Etat {
+const changerCompte = (e: Etat, qui: string, c: Personne, x: Partial<Personne>, le: number, action: string, objet: string): Etat =>
+  journaliser({ ...e, personnes: e.personnes.map((p) => (p.id === c.id ? { ...p, ...x } : p)) }, { le, qui, action, objet: `${c.nom} : ${objet}` })
+const autreCompte = (e: Etat, qui: string, cible: string): Personne => {
   exiger(e, qui, 'role.assign')
-  if (qui === cible) refuser('Personne ne modifie ses propres rôles.')
-  const c = personne(e, cible)
-  if (c.roles.includes(role) === donner) return e
-  const roles = donner ? [...c.roles, role] : c.roles.filter((r) => r !== role)
-  return journaliser({ ...e, personnes: e.personnes.map((p) => (p.id === cible ? { ...p, roles } : p)) }, { le, qui, action: donner ? 'Rôle attribué' : 'Rôle retiré', objet: `${c.nom} : ${ROLES[role]}` })
+  if (qui === cible) refuser('Personne ne modifie son propre rôle ni ses permissions.')
+  return personne(e, cible)
+}
+/** Changer de rôle remet les permissions à zéro : elles sont ensuite données une par une. */
+export function changerRole(e: Etat, qui: string, cible: string, role: Role, le: number): Etat {
+  const c = autreCompte(e, qui, cible)
+  return c.role === role ? e : changerCompte(e, qui, c, { role, permissions: [] }, le, 'Rôle changé', `${ROLES[c.role]}, puis ${ROLES[role]}`)
+}
+export function changerPermission(e: Etat, qui: string, cible: string, perm: Permission, donner: boolean, le: number): Etat {
+  const c = autreCompte(e, qui, cible)
+  if (c.role !== 'contributor') refuser('Les permissions se donnent à un contributeur.')
+  if (!DELEGABLES.includes(perm)) refuser('Cette permission est réservée à l’administrateur.')
+  if (c.permissions.includes(perm) === donner) return e
+  return changerCompte(e, qui, c, { permissions: donner ? [...c.permissions, perm] : c.permissions.filter((x) => x !== perm) }, le, donner ? 'Permission donnée' : 'Permission retirée', PERMISSIONS[perm])
 }
 
 export type EtatSignalement = 'received' | 'under_review' | 'accepted' | 'rejected'
@@ -194,8 +206,14 @@ export function traiterSignalement(e: Etat, qui: string, s: { reference: string;
   return { decision, etat: journaliser(e, { le, qui, action: 'Signalement traité', objet: s.reference, avant: ETATS_SIGNALEMENT[s.etat], apres: ETATS_SIGNALEMENT[vers] }) }
 }
 
-const p = (id: string, nom: string, ...roles: Role[]): Personne => ({ id, nom, roles })
+const p = (id: string, nom: string, role: Role, ...permissions: Permission[]): Personne => ({ id, nom, role, permissions })
 export const etatInitial = (): Etat => ({
-  personnes: [p('contrib', 'Compte Contribution', 'contributor'), p('contenu', 'Compte Contenu', 'reviewer_pedagogy'), p('droits', 'Compte Droits', 'reviewer_rights'), p('palmares', 'Compte Palmarès', 'ranking_editor'), p('publication', 'Compte Publication', 'publisher'), p('admin', 'Compte Administration', 'admin'), p('super', 'Compte Super-administration', 'super_admin')],
+  personnes: [
+    p('admin', 'Compte Administrateur', 'admin'),
+    p('contrib', 'Compte Cours et exercices', 'contributor', 'course.create', 'exercise.create'), p('examens', 'Compte Examens', 'contributor', 'exam.create'),
+    p('contenu', 'Compte Relecture', 'contributor', 'resource.review_pedagogy'), p('droits', 'Compte Droits', 'contributor', 'resource.review_rights', 'claim.handle'),
+    p('publication', 'Compte Publication', 'contributor', 'resource.publish', 'ranking.publish'), p('palmares', 'Compte Palmarès', 'contributor', 'ranking.edit', 'claim.handle'),
+    p('eleve', 'Compte Étudiant', 'student'),
+  ],
   ressources: [], imports: [], journal: [],
 })

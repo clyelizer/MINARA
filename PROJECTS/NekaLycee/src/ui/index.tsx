@@ -54,7 +54,7 @@ export function Tiroir({ ouvert, fermer, titre, children, pied }: { ouvert: bool
 }
 
 /** Rail horizontal : flèches hors du contenu, désactivées aux extrémités sans perdre le focus. */
-export function Rail({ titre, sous, quoi, children }: { titre: string; sous?: string; quoi: string; children: ReactNode }) {
+export function Rail({ titre, sous, quoi, tout, filtre, children }: { titre: string; sous?: string; quoi: string; tout?: { vers: string; texte: string }; filtre?: ReactNode; children: ReactNode }) {
   const id = useId()
   const ref = useRef<HTMLUListElement>(null)
   const [bord, set] = useState({ debut: true, fin: true })
@@ -82,7 +82,9 @@ export function Rail({ titre, sous, quoi, children }: { titre: string; sous?: st
           <button type="button" className="fleche" aria-label={`${quoi} suivants`} aria-controls={`${id}r`} aria-disabled={bord.fin} onClick={() => aller(1)}><Icone nom="caret-right" /></button>
         </div>}
       </header>
+      {filtre && <div className="rail-filtre">{filtre}</div>}
       <ul className="rail" id={`${id}r`} ref={ref} tabIndex={0} aria-labelledby={id} onScroll={mesurer}>{children}</ul>
+      {tout && <Link className="btn rail-tout" to={tout.vers} aria-label={`${tout.texte} : ${titre}`}>{tout.texte}<Icone nom="caret-right" /></Link>}
     </section>
   )
 }

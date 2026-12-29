@@ -1,6 +1,6 @@
 // Range les chapitres rédigés un par un dans contenu/<matière>.json, dans l'ordre du référentiel.
 // Usage : node scripts/assembler.mjs <dossier des lots>. Un chapitre déjà présent est remplacé, le reste est gardé.
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 const lots = process.argv[2], lire = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const ref = lire('src/data/referentiel.json')
 // Mêmes chapitres dans deux séries : le cours est repris, seuls les identifiants changent.
@@ -45,6 +45,13 @@ for (const f of existsSync(`${lots}/sujets`) ? readdirSync(`${lots}/sujets`).sor
   const { matiere, sujets } = lire(`${lots}/sujets/${f}`)
   for (const v of [matiere, ...(SUJETS_REPRIS[matiere] ?? [])]) sujetsDe.set(v, [...(sujetsDe.get(v) ?? []), ...sujets.map((s) => ({ ...s, id: s.id.replace(`${matiere}--s-`, v === matiere ? `${v}--s-` : `${v}--s-${matiere.split('-').pop()}-`) }))])
 }
+// Sujets du bac recopiés : <lots>/bac/<n'importe quel nom>.json, avec « aussi » pour les autres séries qui ont eu la même épreuve.
+for (const f of existsSync(`${lots}/bac`) ? readdirSync(`${lots}/bac`).filter((x) => x.endsWith('.json')).sort() : []) {
+  const { matiere, aussi = [], sujets } = lire(`${lots}/bac/${f}`)
+  for (const v of [matiere, ...aussi]) sujetsDe.set(v, [...(sujetsDe.get(v) ?? []), ...sujets.map((s) => ({ ...s, id: s.id.replace(`${matiere}--s-`, `${v}--s-`) }))])
+}
+if (existsSync(`${lots}/bac/annales`)) cpSync(`${lots}/bac/annales`, 'public/annales', { recursive: true })
+for (const v of sujetsDe.keys()) if (!recus.has(v)) recus.set(v, [])
 mkdirSync('recherche/sources-des-cours', { recursive: true })
 for (const [id, l] of recus) {
   const m = ref.matieres.find((x) => x.id === id), rang = new Map(m.modules.flatMap((x) => x.chapitres).map((c, i) => [c.id, i]))

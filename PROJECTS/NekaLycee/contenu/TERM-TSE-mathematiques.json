@@ -12192,6 +12192,1830 @@
      "formule": "f(x) = (x-2)e^x + 2"
     }
    ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2020",
+   "titre": "Bac 2020 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-2020-Maths.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (5 points chacun) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "On désigne par $A$ et $B$ les points d’affixes respectives $z_A=2-i$ et $z_B=-2i$, et pour tout nombre complexe $z$ différent de $z_B$, on pose $Z=\\dfrac{z-z_A}{z-z_B}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Détermine l’ensemble des points $M(z)$ tel que $Z$ soit un réel.",
+       "corrige": [
+        "Pour $z=z_A$, $Z=0$ est réel. Sinon, $\\arg Z$ est l’angle $\\left(\\overrightarrow{MB},\\overrightarrow{MA}\\right)$.",
+        "$Z$ est réel quand $M$, $A$ et $B$ sont alignés.",
+        "L’ensemble est la droite $(AB)$, d’équation $y=\\frac12x-2$, privée du point $B$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine l’ensemble des points $M(z)$ tel que $Z$ soit un imaginaire pur (éventuellement nul).",
+       "corrige": [
+        "Il faut $\\overrightarrow{MA}\\perp\\overrightarrow{MB}$, ou $M=A$.",
+        "C’est le cercle de diamètre $[AB]$, privé de $B$ : centre $\\left(1\\,;-\\frac32\\right)$, rayon $\\frac{\\sqrt5}{2}$."
+       ]
+      },
+      {
+       "enonce": "1.c) Détermine l’ensemble des points $M(z)$ tel que $Z$ soit de module $1$.",
+       "corrige": [
+        "$|Z|=1$ équivaut à $MA=MB$.",
+        "C’est la médiatrice de $[AB]$, d’équation $y=-2x+\\frac12$."
+       ]
+      },
+      {
+       "enonce": "2. Calcule $|Z-1|\\times|z-z_B|$ et en déduis que, lorsque $M(z)$ parcourt le cercle de centre $B$ et de rayon $R$, les points d’affixes $Z$ sont tous situés sur un même cercle dont on précisera le centre et le rayon.",
+       "corrige": [
+        "$Z-1=\\dfrac{z_B-z_A}{z-z_B}$.",
+        "Donc $|Z-1|\\times|z-z_B|=|z_B-z_A|=|-2-i|=\\sqrt5$.",
+        "Si $|z-z_B|=R$, avec $R>0$, alors $|Z-1|=\\dfrac{\\sqrt5}{R}$.",
+        "Les points d’affixe $Z$ sont sur le cercle de centre le point d’affixe $1$ et de rayon $\\dfrac{\\sqrt5}{R}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Cet exercice porte sur les restes de la division par 7.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que pour tout entier naturel $n$, $2^{3n}-1$ est un multiple de $7$. En déduis que $2^{3n+1}-2$ et $3^{3n+2}-4$ sont des multiples de $7$.",
+       "corrige": [
+        "Erreur dans l’énoncé : $3^{3n+2}-4$ n’est pas un multiple de $7$ (pour $n=0$, il vaut $5$). Il faut lire $2^{3n+2}-4$.",
+        "$2^{3n}=8^n$ et $8\\equiv 1\\ [7]$. Donc $2^{3n}-1\\equiv 0\\ [7]$.",
+        "$2^{3n+1}-2=2\\left(2^{3n}-1\\right)$ est un multiple de $7$.",
+        "$2^{3n+2}-4=4\\left(2^{3n}-1\\right)$ est un multiple de $7$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine les restes de la division par $7$ des puissances de $2$.",
+       "corrige": [
+        "D’après la question 1, les restes se répètent tous les 3 rangs.",
+        "$2^{3n}\\equiv 1$, $2^{3n+1}\\equiv 2$ et $2^{3n+2}\\equiv 4\\ [7]$."
+       ]
+      },
+      {
+       "enonce": "3.a) Pour tout $p\\in\\mathbb{N}$, on considère le nombre $A_p=2^p+2^{2p}+2^{3p}$. Si $p=3n$, quel est le reste de la division de $A_p$ par $7$ ?",
+       "corrige": [
+        "$p$, $2p$ et $3p$ sont des multiples de $3$. Chaque terme est congru à $1$.",
+        "$A_p\\equiv 3\\ [7]$ : le reste est $3$."
+       ]
+      },
+      {
+       "enonce": "3.b) Démontre que si $p=3n+1$ alors $A_p$ est divisible par $7$.",
+       "corrige": [
+        "$2^p\\equiv 2$. $2p=6n+2$, donc $2^{2p}\\equiv 4$. $3p$ est multiple de $3$, donc $2^{3p}\\equiv 1$.",
+        "$A_p\\equiv 2+4+1=7\\equiv 0\\ [7]$."
+       ]
+      },
+      {
+       "enonce": "3.c) Étudie le cas où $p=3n+2$.",
+       "corrige": [
+        "$2^p\\equiv 4$. $2p=6n+4=3(2n+1)+1$, donc $2^{2p}\\equiv 2$. Enfin $2^{3p}\\equiv 1$.",
+        "$A_p\\equiv 4+2+1=7\\equiv 0\\ [7]$ : $A_p$ est divisible par $7$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie A",
+     "enonce": "Les parties A et B sont indépendantes.\nSoit $f$ la fonction définie sur $[0;+\\infty[$ par $f(x)=\\ln\\left(e^{2x}+2e^{-x}\\right)$. On désigne par $(C)$ la courbe représentative de la fonction $f$ dans un repère orthonormal $(O;\\vec i,\\vec j)$, unité graphique : 2 cm.",
+     "questions": [
+      {
+       "enonce": "1. Montre que pour tout réel $x$ positif : $f(x)=2x+\\ln\\left(1+2e^{-3x}\\right)$.",
+       "corrige": [
+        "$e^{2x}+2e^{-x}=e^{2x}\\left(1+2e^{-3x}\\right)$.",
+        "On prend le logarithme du produit : $f(x)=2x+\\ln\\left(1+2e^{-3x}\\right)$."
+       ]
+      },
+      {
+       "enonce": "2.a) Étudie la limite de $f$ en $+\\infty$.",
+       "corrige": [
+        "$e^{-3x}\\to 0$, donc $\\ln(1+2e^{-3x})\\to 0$. Ainsi $f(x)\\to+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.b) Montre que la droite $(D)$ d’équation $y=2x$ est asymptote à $(C)$, quand $x$ tend vers $+\\infty$.",
+       "corrige": [
+        "$f(x)-2x=\\ln\\left(1+2e^{-3x}\\right)\\to 0$."
+       ]
+      },
+      {
+       "enonce": "2.c) Étudie la position de $(C)$ et $(D)$.",
+       "corrige": [
+        "$1+2e^{-3x}>1$, donc $f(x)-2x>0$ : $(C)$ est au-dessus de $(D)$."
+       ]
+      },
+      {
+       "enonce": "3. Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x)=\\dfrac{2e^{2x}-2e^{-x}}{e^{2x}+2e^{-x}}$, qui a le signe de $e^{3x}-1$.",
+        "Pour $x\\ge 0$, $e^{3x}-1\\ge 0$ : $f$ est croissante, de $f(0)=\\ln 3$ à $+\\infty$, avec $f'(0)=0$."
+       ]
+      },
+      {
+       "enonce": "4. Trace $(C)$ et $(D)$.",
+       "corrige": [
+        "Points : $(0\\,;1{,}10)$, $(0{,}5\\,;1{,}37)$, $(1\\,;2{,}09)$, $(1{,}5\\,;3{,}02)$, $(2\\,;4{,}00)$.",
+        "Au point d’abscisse $0$, la tangente est horizontale. Puis la courbe se rapproche de $(D)$ par au-dessus."
+       ]
+      },
+      {
+       "enonce": "5. Montre que, pour tout réel $\\alpha$, $\\alpha>0$ : $\\displaystyle\\int_0^{\\alpha}e^{-3x}dx\\le\\dfrac13$.",
+       "corrige": [
+        "$\\displaystyle\\int_0^{\\alpha}e^{-3x}dx=\\dfrac{1-e^{-3\\alpha}}{3}$.",
+        "Comme $e^{-3\\alpha}>0$, ce nombre est inférieur à $\\frac13$."
+       ]
+      },
+      {
+       "enonce": "6. Établis que, pour tout réel $u$, $u\\ge 0$ : $\\ln(1+u)\\le u$.",
+       "corrige": [
+        "Posons $\\varphi(u)=\\ln(1+u)-u$. Alors $\\varphi'(u)=\\dfrac{1}{1+u}-1=\\dfrac{-u}{1+u}\\le 0$.",
+        "$\\varphi$ est décroissante et $\\varphi(0)=0$. Donc $\\varphi(u)\\le 0$."
+       ]
+      },
+      {
+       "enonce": "7. En déduis que, pour tout réel $\\alpha$, $\\alpha>0$ : $\\displaystyle\\int_0^{\\alpha}\\ln\\left(1+2e^{-3x}\\right)dx\\le\\dfrac23$.",
+       "corrige": [
+        "Avec $u=2e^{-3x}$ : $\\ln\\left(1+2e^{-3x}\\right)\\le 2e^{-3x}$.",
+        "On intègre et on utilise la question 5 : l’intégrale est au plus égale à $2\\times\\frac13=\\frac23$."
+       ]
+      },
+      {
+       "enonce": "8. Soit $A(\\alpha)$ l’aire, exprimée en $\\text{cm}^2$, du domaine limité par les droites d’équations $x=0$ ; $x=\\alpha$ ; $y=2x$ et la courbe $(C)$. En déduis des questions précédentes une majoration de $A(\\alpha)$ par un nombre indépendant de $\\alpha$.",
+       "corrige": [
+        "Une unité d’aire vaut $2\\times 2=4$ $\\text{cm}^2$.",
+        "$A(\\alpha)=4\\displaystyle\\int_0^{\\alpha}\\ln\\left(1+2e^{-3x}\\right)dx$.",
+        "Donc $A(\\alpha)\\le\\dfrac83$ $\\text{cm}^2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie B",
+     "enonce": "Cette partie est indépendante de la partie A. Elle étudie une équation et une suite.",
+     "questions": [
+      {
+       "enonce": "1. Étudie les variations de la fonction $h$ définie dans l’intervalle $[2;4]$ par : $h : x\\mapsto h(x)=2-x+\\ln x$ ; en déduis que l’équation $h(x)=0$ admet une solution unique $\\beta$.",
+       "corrige": [
+        "$h'(x)=-1+\\dfrac1x=\\dfrac{1-x}{x}<0$ sur $[2;4]$ : $h$ est strictement décroissante.",
+        "$h(2)=\\ln 2>0$ et $h(4)=\\ln 4-2<0$.",
+        "$h$ est continue : il existe une seule solution $\\beta$ dans $[2;4]$, avec $\\beta\\approx 3{,}15$."
+       ]
+      },
+      {
+       "enonce": "2. Soit $(u_n)$ la suite définie par $u_0=2$ et pour tout entier naturel $n$, $u_{n+1}=2+\\ln u_n$. Montre que l’image de l’intervalle $[2;4]$ par la fonction $g : x\\mapsto 2+\\ln x$ est incluse dans l’intervalle $[2;4]$.",
+       "corrige": [
+        "$g$ est croissante, donc $g([2;4])=[2+\\ln 2\\,;2+\\ln 4]$.",
+        "Cela fait environ $[2{,}69\\,;3{,}39]$, inclus dans $[2;4]$. Par récurrence, tous les $u_n$ sont alors dans $[2;4]$."
+       ]
+      },
+      {
+       "enonce": "3. Montre en utilisant l’inégalité des accroissements finis que pour tout entier naturel $n$ : $|u_{n+1}-\\beta|\\le\\dfrac12|u_n-\\beta|$.",
+       "corrige": [
+        "Sur $[2;4]$, $g'(x)=\\dfrac1x$, donc $0<g'(x)\\le\\dfrac12$.",
+        "On a $g(\\beta)=2+\\ln\\beta=\\beta$, car $h(\\beta)=0$.",
+        "L’inégalité donne $|g(u_n)-g(\\beta)|\\le\\dfrac12|u_n-\\beta|$, c’est le résultat."
+       ]
+      },
+      {
+       "enonce": "4. En utilisant un raisonnement par récurrence, prouve que pour tout entier naturel $n$ : $|u_n-\\beta|\\le 2\\times\\left(\\dfrac12\\right)^n$.",
+       "corrige": [
+        "Pour $n=0$ : $u_0$ et $\\beta$ sont dans $[2;4]$, donc $|u_0-\\beta|\\le 2$.",
+        "Si la propriété est vraie au rang $n$, alors $|u_{n+1}-\\beta|\\le\\dfrac12\\times 2\\left(\\dfrac12\\right)^n=2\\left(\\dfrac12\\right)^{n+1}$."
+       ]
+      },
+      {
+       "enonce": "5. En déduis que $(u_n)$ est convergente.",
+       "corrige": [
+        "$2\\left(\\frac12\\right)^n\\to 0$. Donc $u_n\\to\\beta$ : la suite converge vers $\\beta$."
+       ]
+      },
+      {
+       "enonce": "6. Détermine un entier $N$ tel que $|u_N-\\beta|\\le 10^{-4}$.",
+       "corrige": [
+        "Il suffit que $2\\left(\\frac12\\right)^N\\le 10^{-4}$, soit $2^{N-1}\\ge 10\\,000$.",
+        "$2^{13}=8192$ et $2^{14}=16\\,384$. On peut prendre $N=15$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2021",
+   "titre": "Bac 2021 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/stiba2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (6 points et 5 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Soit la fonction polynôme $p$ de l’ensemble $\\mathbb{C}$ des nombres complexes dans $\\mathbb{C}$ définie pour tout nombre complexe $z$ par : $p(z)=z^3-(7+9i)z^2+(-14+39i)z+50$.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que la fonction polynôme $p$ admet une racine imaginaire pure notée $z_0$.",
+       "corrige": [
+        "Avec $z=iy$, $y$ réel : la partie réelle donne $7y^2-39y+50=0$, la partie imaginaire $-y^3+9y^2-14y=0$.",
+        "La seconde s’écrit $-y(y-2)(y-7)=0$. Seul $y=2$ vérifie aussi la première.",
+        "Donc $z_0=2i$."
+       ]
+      },
+      {
+       "enonce": "2. Résous, dans $\\mathbb{C}$, l’équation $p(z)=0$. On note $z_1$ et $z_2$ les solutions non imaginaires pures avec $\\text{Re}(z_1)<\\text{Re}(z_2)$.",
+       "corrige": [
+        "$p(z)=(z-2i)\\left(z^2-(7+7i)z+25i\\right)$.",
+        "$\\Delta=(7+7i)^2-100i=-2i=(1-i)^2$.",
+        "Les racines sont $\\dfrac{7+7i+1-i}{2}=4+3i$ et $\\dfrac{7+7i-1+i}{2}=3+4i$.",
+        "Donc $z_1=3+4i$, $z_2=4+3i$, et $S=\\{2i\\,;3+4i\\,;4+3i\\}$."
+       ]
+      },
+      {
+       "enonce": "3.a) Dans le plan complexe muni du repère orthonormal direct $(O;\\vec u,\\vec v)$, on désigne par $A$, $B$ et $C$ les points d’affixes respectives $z_0$, $z_1$ et $z_2$. Détermine l’affixe $z_G$ du point $G$ barycentre du système $\\{(A,1)\\,;(B,-1)\\,;(C,1)\\}$ puis écris $z_G$ sous la forme exponentielle.",
+       "corrige": [
+        "La somme des coefficients vaut $1$. Donc $z_G=2i-(3+4i)+(4+3i)=1+i$.",
+        "$z_G=\\sqrt2\\,e^{i\\pi/4}$."
+       ]
+      },
+      {
+       "enonce": "3.b) Détermine puis construis l’ensemble $(E)$ des points $M$ du plan tels que : $MA^2-MB^2+MC^2=4$.",
+       "corrige": [
+        "En introduisant $G$ : $MA^2-MB^2+MC^2=MG^2+GA^2-GB^2+GC^2$.",
+        "$GA^2=2$, $GB^2=13$ et $GC^2=13$. La condition devient $MG^2+2=4$.",
+        "$(E)$ est le cercle de centre $G(1\\,;1)$ et de rayon $\\sqrt2$. Il passe par $A$ et par $O$."
+       ]
+      },
+      {
+       "enonce": "3.c) Quelle est la nature du quadrilatère $ABCG$ ?",
+       "corrige": [
+        "$z_G-z_A=1-i$ et $z_C-z_B=1-i$. Donc $\\overrightarrow{AG}=\\overrightarrow{BC}$.",
+        "$ABCG$ est un parallélogramme. Il n’a pas d’angle droit et ses côtés $AB=\\sqrt{13}$, $BC=\\sqrt2$ sont différents."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points), partie A",
+     "enonce": "On désigne par $x$ un entier naturel supérieur ou égal à $5$. Soient les entiers naturels $N$ et $N'$ qui s’écrivent respectivement $\\overline{100x}$ et $\\overline{x001}$ dans le système de base $x+1$.",
+     "questions": [
+      {
+       "enonce": "1. Écris $N$ et $N'$ dans le système de base $x$.",
+       "corrige": [
+        "$N=(x+1)^3+x=x^3+3x^2+4x+1$. Comme $x\\ge 5$, ces coefficients sont des chiffres : $N=\\overline{1341}$ en base $x$.",
+        "$N'=x(x+1)^3+1=x^4+3x^3+3x^2+x+1$, soit $N'=\\overline{13311}$ en base $x$."
+       ]
+      },
+      {
+       "enonce": "2. Écris $N+N'$ dans le système de base $x+1$. Déduis-en que $N+N'$ est un multiple de $x+1$.",
+       "corrige": [
+        "$N+N'=(x+1)^3+x(x+1)^3+x+1=(x+1)^4+(x+1)$.",
+        "En base $x+1$ : $N+N'=\\overline{10010}$.",
+        "Le dernier chiffre est $0$, donc $N+N'$ est un multiple de $x+1$."
+       ]
+      },
+      {
+       "enonce": "3. Donne, dans le système de base $x$, le quotient $q$ de la division euclidienne de $N+N'$ par $x+1$.",
+       "corrige": [
+        "$q=(x+1)^3+1=x^3+3x^2+3x+2$.",
+        "En base $x$ : $q=\\overline{1332}$."
+       ]
+      },
+      {
+       "enonce": "4. Montre qu’il existe deux entiers naturels $a$ et $b$ tels que : $\\overline{ab}^{\\,x}\\times\\overline{aaa}^{\\,x}=q$.",
+       "corrige": [
+        "On factorise : $q=(x+2)(x^2+x+1)$.",
+        "Or $x+2=\\overline{12}$ et $x^2+x+1=\\overline{111}$ en base $x$.",
+        "Il suffit de prendre $a=1$ et $b=2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points), partie B",
+     "enonce": "Cette partie porte sur le PGCD et le PPCM de deux entiers.",
+     "questions": [
+      {
+       "enonce": "Détermine tous les couples $(\\alpha,\\beta)$ d’entiers naturels non nuls vérifiant : $\\text{PGCD}(\\alpha,\\beta)+\\text{PPCM}(\\alpha,\\beta)=\\beta+9$.",
+       "corrige": [
+        "Soit $d$ le PGCD, $\\alpha=da$, $\\beta=db$ avec $a$ et $b$ premiers entre eux. Alors $\\text{PPCM}=dab$.",
+        "L’équation devient $d+dab=db+9$, soit $d\\left(1+b(a-1)\\right)=9$. Donc $d$ vaut $1$, $3$ ou $9$.",
+        "$d=1$ : $b(a-1)=8$, d’où $(a,b)=(9,1)$, $(5,2)$ ou $(3,4)$. Le couple $(2,8)$ est à rejeter.",
+        "$d=3$ : $b(a-1)=2$, d’où $(a,b)=(3,1)$. Le couple $(2,2)$ est à rejeter.",
+        "$d=9$ : $b(a-1)=0$, d’où $a=1$ et $b$ quelconque.",
+        "Les couples $(\\alpha,\\beta)$ sont $(9,1)$, $(5,2)$, $(3,4)$, $(9,3)$ et $(9,9k)$ avec $k\\ge 1$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "Soit la fonction $g$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par : $g(x)=x-1-x\\ln x$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine l’ensemble de définition $D_g$ de $g$ puis calcule les limites de $g$ aux bornes de $D_g$.",
+       "corrige": [
+        "Il faut $x>0$ : $D_g=\\left]0,+\\infty\\right[$.",
+        "En $0^+$ : $x\\ln x\\to 0$, donc $g(x)\\to -1$.",
+        "En $+\\infty$ : $g(x)=x\\left(1-\\dfrac1x-\\ln x\\right)\\to -\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.a) $g'$ désigne la fonction dérivée de la fonction $g$. Détermine $g'$ puis étudie le signe de $g'(x)$ suivant les valeurs de $x$.",
+       "corrige": [
+        "$g'(x)=1-\\ln x-1=-\\ln x$.",
+        "$g'(x)>0$ sur $\\left]0,1\\right[$, $g'(1)=0$ et $g'(x)<0$ sur $\\left]1,+\\infty\\right[$."
+       ]
+      },
+      {
+       "enonce": "2.b) Étudie les variations de $g$ puis dresse son tableau de variations.",
+       "corrige": [
+        "$g$ est croissante sur $\\left]0,1\\right]$ et décroissante sur $\\left[1,+\\infty\\right[$.",
+        "Elle monte de $-1$ à $g(1)=0$, puis descend vers $-\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.c) Déduis-en le signe de $g(x)$ suivant les valeurs de $x$.",
+       "corrige": [
+        "Le maximum de $g$ est $0$. Donc $g(x)<0$ pour $x\\ne 1$, et $g(1)=0$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "Le plan est muni d’un repère orthonormé $(O;I,J)$ d’unité graphique : 2 cm. $(C)$ désigne la représentation graphique de la fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par : $f(x)=|x^2-1|+\\ln|x-1|$ si $x\\le 0$ et $f(x)=\\dfrac{\\ln x}{x-1}$ si $x>0$.",
+     "questions": [
+      {
+       "enonce": "1.a) $D_f$ désigne l’ensemble de définition de la fonction $f$. Détermine $D_f$.",
+       "corrige": [
+        "Pour $x\\le 0$, $x-1\\ne 0$ : $f(x)$ existe toujours.",
+        "Pour $x>0$, il faut $x\\ne 1$. Donc $D_f=\\mathbb{R}-\\{1\\}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Calcule les limites de $f$ aux bornes de $D_f$.",
+       "corrige": [
+        "En $-\\infty$ : $f(x)=x^2-1+\\ln(1-x)\\to+\\infty$.",
+        "En $1$ : $\\dfrac{\\ln x}{x-1}\\to 1$, à gauche comme à droite (nombre dérivé de $\\ln$ en $1$).",
+        "En $+\\infty$ : $f(x)\\to 0$.",
+        "Au raccord, $\\displaystyle\\lim_{x\\to 0^+}f(x)=+\\infty$ alors que $f(0)=1$."
+       ]
+      },
+      {
+       "enonce": "2.a) Étudie la continuité et la dérivabilité de $f$ en $-1$.",
+       "corrige": [
+        "Près de $-1$ : $f(x)=x^2-1+\\ln(1-x)$ à gauche et $f(x)=1-x^2+\\ln(1-x)$ à droite.",
+        "Les deux limites valent $\\ln 2=f(-1)$ : $f$ est continue en $-1$.",
+        "Nombre dérivé à gauche : $2x+\\dfrac{1}{x-1}$ en $-1$, soit $-\\dfrac52$.",
+        "Nombre dérivé à droite : $-2x+\\dfrac{1}{x-1}$ en $-1$, soit $\\dfrac32$.",
+        "Ils sont différents : $f$ n’est pas dérivable en $-1$."
+       ]
+      },
+      {
+       "enonce": "2.b) Donne une interprétation graphique des résultats obtenus.",
+       "corrige": [
+        "La courbe ne se coupe pas en $-1$, mais elle a un point anguleux en $(-1\\,;\\ln 2)$.",
+        "Il y a deux demi-tangentes, de coefficients directeurs $-\\frac52$ à gauche et $\\frac32$ à droite."
+       ]
+      },
+      {
+       "enonce": "3.a) Calcule $f'(x)$, pour $x\\le 0$.",
+       "corrige": [
+        "Pour $x<-1$ : $f'(x)=2x+\\dfrac{1}{x-1}$.",
+        "Pour $-1<x\\le 0$ : $f'(x)=-2x+\\dfrac{1}{x-1}$ (en $0$, c’est la dérivée à gauche, $-1$).",
+        "En $-1$, $f$ n’est pas dérivable."
+       ]
+      },
+      {
+       "enonce": "3.b) Montre que : $\\forall x\\in D_f\\cap\\mathbb{R}_+^*$, $f'(x)=\\dfrac{g(x)}{x(x-1)^2}$.",
+       "corrige": [
+        "$f'(x)=\\dfrac{\\frac1x(x-1)-\\ln x}{(x-1)^2}$.",
+        "On met $\\frac1x$ en facteur : $f'(x)=\\dfrac{x-1-x\\ln x}{x(x-1)^2}=\\dfrac{g(x)}{x(x-1)^2}$."
+       ]
+      },
+      {
+       "enonce": "3.c) Donne le sens de variation de $f$ puis dresse son tableau de variations.",
+       "corrige": [
+        "Sur $\\left]-\\infty,-1\\right[$ : $f'(x)<0$.",
+        "Sur $\\left]-1,0\\right]$ : $f'(x)=\\dfrac{-2x^2+2x+1}{x-1}$ s’annule en $x_0=\\dfrac{1-\\sqrt3}{2}\\approx -0{,}37$.",
+        "$f$ croît sur $[-1,x_0]$ puis décroît sur $[x_0,0]$, avec $f(x_0)\\approx 1{,}18$.",
+        "Sur $\\left]0,1\\right[$ et $\\left]1,+\\infty\\right[$ : $g<0$, donc $f$ décroît.",
+        "Tableau : de $+\\infty$ à $\\ln 2$, puis jusqu’à $1{,}18$, puis $f(0)=1$ ; ensuite de $+\\infty$ à $1$, puis de $1$ à $0$."
+       ]
+      },
+      {
+       "enonce": "4.a) Construction de la représentation graphique de $f$ : précise les branches infinies de $(C)$.",
+       "corrige": [
+        "En $-\\infty$ : $\\dfrac{f(x)}{x}\\to-\\infty$, branche parabolique de direction l’axe des ordonnées.",
+        "En $+\\infty$ : la droite $y=0$ est asymptote.",
+        "En $0^+$ : la droite $x=0$ est asymptote verticale."
+       ]
+      },
+      {
+       "enonce": "4.b) Trace $(C)$.",
+       "corrige": [
+        "Points à gauche : $(-2\\,;4{,}10)$, $(-1{,}5\\,;2{,}17)$, $(-1\\,;0{,}69)$, $(-0{,}5\\,;1{,}16)$, $(0\\,;1)$.",
+        "Points à droite : $(0{,}25\\,;1{,}85)$, $(0{,}5\\,;1{,}39)$, $(2\\,;0{,}69)$, $(4\\,;0{,}46)$.",
+        "Au point d’abscisse $1$, la courbe a un trou en $(1\\,;1)$. Le point $(0\\,;1)$ appartient à la branche de gauche."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie C",
+     "enonce": "On utilise toujours la fonction $f$ de la partie B.",
+     "questions": [
+      {
+       "enonce": "1. Montre que la fonction $H : x\\mapsto -x+(x-1)\\ln|x-1|$ est une primitive sur $\\left]-\\infty,1\\right[$ de la fonction $h : x\\mapsto\\ln|x-1|$.",
+       "corrige": [
+        "$H'(x)=-1+\\ln|x-1|+(x-1)\\times\\dfrac{1}{x-1}=\\ln|x-1|$.",
+        "Donc $H'=h$ sur $\\left]-\\infty,1\\right[$."
+       ]
+      },
+      {
+       "enonce": "2. Calcule l’aire $A$, en $\\text{cm}^2$, de la partie du plan définie par : $-1\\le x\\le 0$ et $0\\le y\\le f(x)$.",
+       "corrige": [
+        "Sur $[-1,0]$ : $f(x)=1-x^2+\\ln|x-1|$, qui est positive.",
+        "$\\displaystyle\\int_{-1}^{0}(1-x^2)\\,dx=\\dfrac23$.",
+        "$\\displaystyle\\int_{-1}^{0}\\ln|x-1|\\,dx=H(0)-H(-1)=2\\ln 2-1$.",
+        "En unités d’aire : $2\\ln 2-\\dfrac13$. Une unité d’aire vaut $4$ $\\text{cm}^2$.",
+        "$A=8\\ln 2-\\dfrac43\\approx 4{,}21$ $\\text{cm}^2$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2022",
+   "titre": "Bac 2022 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/stiba2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (5 points chacun) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "Cet exercice porte sur l’arithmétique. Les questions 1, 2, 3 et 4 sont indépendantes.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que pour tout entier naturel $n$, $3^{6n+2}+3^{3n+1}+1$ est divisible par $13$.",
+       "corrige": [
+        "$3^3=27\\equiv 1\\ [13]$.",
+        "Donc $3^{6n+2}=(3^3)^{2n}\\times 3^2\\equiv 9$ et $3^{3n+1}=(3^3)^n\\times 3\\equiv 3\\ [13]$.",
+        "La somme est congrue à $9+3+1=13\\equiv 0\\ [13]$. Elle est divisible par $13$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine le chiffre des unités du nombre $17^{97}$ écrit dans le système décimal.",
+       "corrige": [
+        "On travaille modulo $10$ : $17\\equiv 7$.",
+        "Les puissances de $7$ se répètent tous les 4 rangs : $7, 9, 3, 1$.",
+        "$97=4\\times 24+1$, donc $17^{97}\\equiv 7$. Le chiffre des unités est $7$."
+       ]
+      },
+      {
+       "enonce": "3. Détermine les entiers naturels $a$ et $b$ ($a<b$) tels que : $a\\times b=1734$ et $a\\wedge b=17$.",
+       "corrige": [
+        "On pose $a=17a'$ et $b=17b'$ avec $a'$ et $b'$ premiers entre eux.",
+        "$289\\,a’b'=1734$, donc $a’b'=6$.",
+        "Avec $a'<b'$ : $(a',b')=(1,6)$ ou $(2,3)$.",
+        "Les solutions sont $(a,b)=(17\\,;102)$ et $(34\\,;51)$."
+       ]
+      },
+      {
+       "enonce": "4.a) Résous, dans $\\mathbb{Z}^2$, l’équation : $17x-13y=4$.",
+       "corrige": [
+        "Le couple $(1\\,;1)$ est une solution.",
+        "L’équation s’écrit $17(x-1)=13(y-1)$.",
+        "$13$ est premier avec $17$, donc (Gauss) $13$ divise $x-1$.",
+        "Solutions : $x=1+13k$ et $y=1+17k$, avec $k\\in\\mathbb{Z}$."
+       ]
+      },
+      {
+       "enonce": "4.b) La division euclidienne d’un entier naturel $N$ par $13$ donne pour reste $5$. Le même entier divisé par $17$ donne pour reste $1$. Quel sera son reste dans la division euclidienne par $221$ ?",
+       "corrige": [
+        "$N=13p+5=17q+1$, donc $17q-13p=4$.",
+        "D’après 4.a : $q=1+13k$. Alors $N=17(1+13k)+1=18+221k$.",
+        "Le reste de la division de $N$ par $221$ est $18$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Le plan complexe est rapporté au repère orthonormé $(O;\\vec u,\\vec v)$. On appelle $A$, $B$ et $C$ les points d’affixes respectives : $z_A=-1+3i$, $z_B=-2$ et $z_C=-\\dfrac{3-3i}{2}$.\nSoit $f$ l’application du plan privé de $A$ dans le plan qui, à tout point $M$ d’affixe $z$ distinct de $z_A$, associe le point $M'$ d’affixe $z'$ définie par : $z'=\\dfrac{z+2}{z+1-3i}$.",
+     "questions": [
+      {
+       "enonce": "1. Résous, dans $\\mathbb{C}$, l’équation $z^2-3iz-2=0$.",
+       "corrige": [
+        "$\\Delta=(-3i)^2+8=-1=i^2$.",
+        "Les solutions sont $\\dfrac{3i-i}{2}=i$ et $\\dfrac{3i+i}{2}=2i$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine les affixes des points invariants par $f$.",
+       "corrige": [
+        "$z'=z$ équivaut à $z(z+1-3i)=z+2$, soit $z^2-3iz-2=0$.",
+        "Les points invariants ont pour affixes $i$ et $2i$."
+       ]
+      },
+      {
+       "enonce": "3. Détermine l’ensemble des points $M$ tels que $M'$ appartienne au cercle de centre $O$ et de rayon $1$.",
+       "corrige": [
+        "$|z'|=1$ équivaut à $|z+2|=|z+1-3i|$, c’est-à-dire $MB=MA$.",
+        "C’est la médiatrice du segment $[AB]$, d’équation $x+3y-3=0$."
+       ]
+      },
+      {
+       "enonce": "4. En posant $z=x+iy$, détermine $\\text{Im}(z')$ en fonction de $x$ et $y$. Déduis-en l’ensemble des points $M$ tels que $M'$ appartienne à l’axe des abscisses.",
+       "corrige": [
+        "On multiplie par le conjugué du dénominateur : $z'=\\dfrac{(x+2+iy)(x+1-i(y-3))}{(x+1)^2+(y-3)^2}$.",
+        "$\\text{Im}(z')=\\dfrac{3x-y+6}{(x+1)^2+(y-3)^2}$.",
+        "$M'$ est sur l’axe des abscisses si et seulement si $3x-y+6=0$, avec $M\\ne A$.",
+        "C’est la droite $(AB)$, d’équation $y=3x+6$, privée du point $A$."
+       ]
+      },
+      {
+       "enonce": "5.a) Montre que pour tout $z\\ne -1+3i$, on a l’équivalence : $\\dfrac{z+2}{z+1-3i}=-\\dfrac{\\bar z+2}{\\bar z+1+3i}\\Leftrightarrow(z-z_C)\\left(\\overline{z-z_C}\\right)=\\dfrac52$.",
+       "corrige": [
+        "On fait le produit en croix : $(z+2)(\\bar z+1+3i)+(\\bar z+2)(z+1-3i)=0$.",
+        "En développant : $2z\\bar z+(3+3i)z+(3-3i)\\bar z+4=0$.",
+        "D’autre part, $(z-z_C)\\left(\\overline{z-z_C}\\right)=z\\bar z+\\dfrac{3+3i}{2}z+\\dfrac{3-3i}{2}\\bar z+\\dfrac92$.",
+        "L’égalité précédente s’écrit donc $(z-z_C)\\left(\\overline{z-z_C}\\right)-\\dfrac92+2=0$, soit $(z-z_C)\\left(\\overline{z-z_C}\\right)=\\dfrac52$."
+       ]
+      },
+      {
+       "enonce": "5.b) Déduis-en l’ensemble des points $M$ tels que $M'$ ait une affixe imaginaire pure.",
+       "corrige": [
+        "$z'$ est imaginaire pur si et seulement si $z'=-\\overline{z'}$, soit $CM^2=\\dfrac52$.",
+        "C’est le cercle de centre $C$ et de rayon $\\dfrac{\\sqrt{10}}{2}$, privé du point $A$ (qui est sur ce cercle)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie I",
+     "enonce": "Soit la fonction $f$ définie sur $[0;\\pi]$ par : $f(x)=\\dfrac{2+\\cos x}{2-\\cos x}$. On désigne par $(C)$ la courbe représentative de $f$ dans le plan muni d’un repère $(O;\\vec i,\\vec j)$.",
+     "questions": [
+      {
+       "enonce": "1. Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x)=\\dfrac{-\\sin x\\,(2-\\cos x)-(2+\\cos x)\\sin x}{(2-\\cos x)^2}=\\dfrac{-4\\sin x}{(2-\\cos x)^2}$.",
+        "Sur $[0;\\pi]$, $\\sin x\\ge 0$. Donc $f'(x)\\le 0$ et ne s’annule qu’en $0$ et $\\pi$.",
+        "$f$ est strictement décroissante, de $f(0)=3$ à $f(\\pi)=\\dfrac13$."
+       ]
+      },
+      {
+       "enonce": "1.b) Démontre que $f$ est une bijection de $[0;\\pi]$ sur un sous-ensemble $E$ de $\\mathbb{R}$ que l’on précisera.",
+       "corrige": [
+        "$f$ est continue et strictement décroissante sur $[0;\\pi]$.",
+        "C’est donc une bijection de $[0;\\pi]$ sur $E=\\left[\\dfrac13\\,;3\\right]$."
+       ]
+      },
+      {
+       "enonce": "1.c) Construis $(C)$.",
+       "corrige": [
+        "Valeurs pour $x=0, \\frac{\\pi}{6}, \\frac{\\pi}{3}, \\frac{\\pi}{2}$ : $3$ ; $2{,}53$ ; $1{,}67$ ; $1$.",
+        "Valeurs pour $x=\\frac{2\\pi}{3}, \\frac{5\\pi}{6}, \\pi$ : $0{,}6$ ; $0{,}40$ ; $0{,}33$.",
+        "Aux points d’abscisses $0$ et $\\pi$, la tangente est horizontale."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie II",
+     "enonce": "Soit $A$, $B$, $C$ trois points du plan $P$ tels que $AB=AC=5$ unités ; $BC=6$ unités.",
+     "questions": [
+      {
+       "enonce": "1. Construis le triangle $ABC$ puis calcule $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$.",
+       "corrige": [
+        "On trace $[BC]$ de longueur $6$, puis les arcs de centres $B$ et $C$ et de rayon $5$.",
+        "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\dfrac{AB^2+AC^2-BC^2}{2}=\\dfrac{25+25-36}{2}=7$."
+       ]
+      },
+      {
+       "enonce": "2. Construis le barycentre $G$ des points pondérés $(A,2)$ ; $(B,3)$ et $(C,3)$ puis calcule $GA$.",
+       "corrige": [
+        "Soit $I$ le milieu de $[BC]$. Alors $AI=\\sqrt{25-9}=4$.",
+        "$G$ est le barycentre de $(A,2)$ et $(I,6)$ : $\\overrightarrow{AG}=\\dfrac34\\overrightarrow{AI}$.",
+        "Donc $GA=3$."
+       ]
+      },
+      {
+       "enonce": "3.a) Soit $h$ l’application de $P$ dans $\\mathbb{R}$ : $M\\mapsto h(M)=2\\,\\overrightarrow{MB}\\cdot\\overrightarrow{MC}+\\overrightarrow{MC}\\cdot\\overrightarrow{MA}+\\overrightarrow{MA}\\cdot\\overrightarrow{MB}$. Exprime $f(M)$ en fonction de $f(G)$ et $MG$.",
+       "corrige": [
+        "Erreur dans l’énoncé : $f(M)$ et $f(G)$ désignent ici $h(M)$ et $h(G)$.",
+        "On écrit $\\overrightarrow{MB}=\\overrightarrow{MG}+\\overrightarrow{GB}$, et de même pour $A$ et $C$.",
+        "Les termes en $MG^2$ donnent $4MG^2$.",
+        "Les termes mixtes donnent $\\overrightarrow{MG}\\cdot\\left(2\\overrightarrow{GA}+3\\overrightarrow{GB}+3\\overrightarrow{GC}\\right)=0$.",
+        "Donc $h(M)=4MG^2+h(G)$."
+       ]
+      },
+      {
+       "enonce": "3.b) Calcule $f(A)$ et $f(G)$.",
+       "corrige": [
+        "$h(A)=2\\,\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=14$, les deux autres termes étant nuls.",
+        "$h(G)=h(A)-4GA^2=14-36=-22$."
+       ]
+      },
+      {
+       "enonce": "3.c) Détermine puis construis l’ensemble $(E)$ des points tels que $f(M)=f(A)$.",
+       "corrige": [
+        "$h(M)=h(A)$ équivaut à $4MG^2-22=14$, soit $MG^2=9$.",
+        "$(E)$ est le cercle de centre $G$ et de rayon $3$. Il passe par $A$."
+       ]
+      },
+      {
+       "enonce": "3.d) $E$ et $F$ sont deux points distincts du plan. Détermine puis construis l’ensemble $(\\Gamma)$ des points $M$ tels que $\\dfrac{ME}{MF}=\\dfrac32$.",
+       "corrige": [
+        "La condition équivaut à $4ME^2=9MF^2$, soit $\\left(2\\overrightarrow{ME}-3\\overrightarrow{MF}\\right)\\cdot\\left(2\\overrightarrow{ME}+3\\overrightarrow{MF}\\right)=0$.",
+        "Soit $I_1$ le barycentre de $(E,2)$, $(F,3)$ et $I_2$ le barycentre de $(E,2)$, $(F,-3)$.",
+        "La condition devient $\\overrightarrow{MI_1}\\cdot\\overrightarrow{MI_2}=0$.",
+        "$(\\Gamma)$ est le cercle de diamètre $[I_1I_2]$, avec $\\overrightarrow{EI_1}=\\dfrac35\\overrightarrow{EF}$ et $\\overrightarrow{EI_2}=3\\,\\overrightarrow{EF}$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2023",
+   "titre": "Bac 2023 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BAC-TSE-STI-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (5 points chacun) et un problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points), partie I",
+     "enonce": "Dans le plan muni d’un repère orthonormé $(O;\\vec u,\\vec v)$, on donne les points $A$ et $B$ d’affixes respectives : $z_A=2+2i$ et $z_B=\\left(1+\\sqrt3\\right)+i\\left(3+\\sqrt3\\right)$. Pour la construction de la figure, prends $\\sqrt3\\approx 1{,}7$.",
+     "questions": [
+      {
+       "enonce": "1. Écris le nombre complexe $\\dfrac{z_A}{z_B}$ sous sa forme algébrique.",
+       "corrige": [
+        "On multiplie par le conjugué de $z_B$. Le numérateur vaut $8+4\\sqrt3-4i$.",
+        "Le dénominateur vaut $|z_B|^2=16+8\\sqrt3$.",
+        "On simplifie : $\\dfrac{z_A}{z_B}=\\dfrac12-i\\,\\dfrac{2-\\sqrt3}{2}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Calcule les distances $OA$ et $AB$.",
+       "corrige": [
+        "$OA=|2+2i|=2\\sqrt2$.",
+        "$AB=|z_B-z_A|=\\left|(\\sqrt3-1)+i(\\sqrt3+1)\\right|=\\sqrt8=2\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "2.b) Compare $4+2\\sqrt3$ et $\\left(1+\\sqrt3\\right)^2$ puis calcule la distance $OB$.",
+       "corrige": [
+        "$(1+\\sqrt3)^2=1+2\\sqrt3+3=4+2\\sqrt3$ : les deux nombres sont égaux.",
+        "$OB^2=16+8\\sqrt3=4(1+\\sqrt3)^2$. Donc $OB=2+2\\sqrt3$."
+       ]
+      },
+      {
+       "enonce": "2.c) Détermine en radian la mesure principale de $\\left(\\vec u,\\overrightarrow{OA}\\right)$ puis celle de $\\left(\\vec u,\\overrightarrow{OB}\\right)$. Déduis-en une mesure en radians de l’angle $\\left(\\overrightarrow{OA},\\overrightarrow{OB}\\right)$.",
+       "corrige": [
+        "$z_A=2\\sqrt2\\,e^{i\\pi/4}$, donc la première mesure est $\\frac{\\pi}{4}$.",
+        "On remarque que $z_B=(1+\\sqrt3)(1+i\\sqrt3)$. Donc la seconde mesure est $\\frac{\\pi}{3}$.",
+        "$\\left(\\overrightarrow{OA},\\overrightarrow{OB}\\right)=\\frac{\\pi}{3}-\\frac{\\pi}{4}=\\frac{\\pi}{12}$."
+       ]
+      },
+      {
+       "enonce": "3. En utilisant les questions précédentes, donne les valeurs exactes de $\\cos\\dfrac{\\pi}{12}$ et de $\\sin\\dfrac{\\pi}{12}$.",
+       "corrige": [
+        "$\\dfrac{z_B}{z_A}=\\dfrac{OB}{OA}\\,e^{i\\pi/12}$, avec $\\dfrac{OB}{OA}=\\dfrac{1+\\sqrt3}{\\sqrt2}$.",
+        "Par le calcul algébrique : $\\dfrac{z_B}{z_A}=\\dfrac{2+\\sqrt3+i}{2}$.",
+        "On identifie : $\\cos\\dfrac{\\pi}{12}=\\dfrac{\\sqrt6+\\sqrt2}{4}$ et $\\sin\\dfrac{\\pi}{12}=\\dfrac{\\sqrt6-\\sqrt2}{4}$."
+       ]
+      },
+      {
+       "enonce": "4.a) Détermine l’affixe du point $D$ image de $A$ par la rotation de centre $O$ et d’angle $\\alpha=2\\left(\\overrightarrow{OA},\\overrightarrow{OB}\\right)$.",
+       "corrige": [
+        "$\\alpha=\\frac{\\pi}{6}$ et $z_D=e^{i\\pi/6}z_A=\\left(\\frac{\\sqrt3}{2}+\\frac i2\\right)(2+2i)$.",
+        "$z_D=(\\sqrt3-1)+i(\\sqrt3+1)$."
+       ]
+      },
+      {
+       "enonce": "4.b) Quelle est la nature du quadrilatère $OABD$ ? Justifie ta réponse.",
+       "corrige": [
+        "$z_B-z_D=2+2i=z_A$, donc $OABD$ est un parallélogramme.",
+        "De plus $OA=OD=2\\sqrt2$ (rotation). Deux côtés consécutifs sont égaux.",
+        "$OABD$ est un losange. Ce n’est pas un carré, car l’angle en $O$ vaut $\\frac{\\pi}{6}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 1 (5 points), partie II",
+     "enonce": "À l’occasion d’une fête, le gouvernement a renoncé à certaines taxes sur le bétail. Un marchand d’ovins, ayant bénéficié de la subvention, a vendu tous ses animaux (des moutons et des chèvres) faisant ainsi une recette de 1 000 000 de CFA.",
+     "questions": [
+      {
+       "enonce": "Chaque mouton coûtait 80 000 CFA tandis que la chèvre faisait 50 000 CFA. Sachant que le marchand avait plus de chèvres que de moutons, détermine le nombre de moutons et le nombre de chèvres qu’avait vendus ce marchand.",
+       "corrige": [
+        "Soit $m$ le nombre de moutons et $c$ le nombre de chèvres : $80\\,000m+50\\,000c=1\\,000\\,000$, soit $8m+5c=100$.",
+        "$5$ divise $8m$ et est premier avec $8$, donc $5$ divise $m$ : $m=5k$ et $c=20-8k$.",
+        "$c\\ge 0$ impose $k=0$, $1$ ou $2$, soit $(m,c)=(0,20)$, $(5,12)$ ou $(10,4)$.",
+        "Il a vendu des moutons et des chèvres, et $c>m$. La seule solution est 5 moutons et 12 chèvres."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "On considère dans le plan un triangle $ABC$ rectangle en $A$ tel que $AB=2a$ et $AC=a$ où $a$ est un réel strictement positif donné.",
+     "questions": [
+      {
+       "enonce": "1.a) Détermine et construis le barycentre $G$ des points pondérés $(A,1)$ ; $(B,-1)$ et $(C,1)$.",
+       "corrige": [
+        "La somme des coefficients vaut $1$. Donc $\\overrightarrow{AG}=-\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}$.",
+        "$G$ est le point tel que $ABCG$ est un parallélogramme : on le construit en reportant le vecteur $\\overrightarrow{BC}$ à partir de $A$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine et construis l’ensemble $(\\Gamma)$ des points $M$ du plan tels que : $\\left\\|\\overrightarrow{MA}-\\overrightarrow{MB}+\\overrightarrow{MC}\\right\\|=\\left\\|\\overrightarrow{MA}+\\overrightarrow{MB}-2\\overrightarrow{MC}\\right\\|$.",
+       "corrige": [
+        "$\\overrightarrow{MA}-\\overrightarrow{MB}+\\overrightarrow{MC}=\\overrightarrow{MG}$.",
+        "$\\overrightarrow{MA}+\\overrightarrow{MB}-2\\overrightarrow{MC}=\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{CI}$, avec $I$ milieu de $[AB]$.",
+        "$CI=\\sqrt{a^2+a^2}=a\\sqrt2$. La condition devient $MG=2a\\sqrt2$.",
+        "$(\\Gamma)$ est le cercle de centre $G$ et de rayon $2a\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit $H$ le point du plan défini par : $\\overrightarrow{AH}=\\dfrac12\\overrightarrow{AB}-\\overrightarrow{AC}$. Démontre que le point $H$ est le barycentre des points pondérés $(A,3)$ ; $(B,1)$ et $(C,-2)$.",
+       "corrige": [
+        "La somme des coefficients vaut $2$, non nulle.",
+        "Le barycentre $K$ vérifie $\\overrightarrow{AK}=\\dfrac{1\\,\\overrightarrow{AB}-2\\,\\overrightarrow{AC}}{2}=\\dfrac12\\overrightarrow{AB}-\\overrightarrow{AC}$. Donc $K=H$."
+       ]
+      },
+      {
+       "enonce": "2.b) Pour tout réel $k$, on désigne par $E_k$ l’ensemble des points $M$ du plan tels que : $3MA^2+MB^2-2MC^2=ka^2$. Pour quelle valeur de $k$, $E_k$ contient-il le point $C$ ?",
+       "corrige": [
+        "On remplace $M$ par $C$ : $3CA^2+CB^2=3a^2+5a^2=8a^2$.",
+        "Donc $k=8$."
+       ]
+      },
+      {
+       "enonce": "2.c) Détermine et construis l’ensemble $(\\Gamma')$ des points $M$ du plan tels que : $3MA^2+MB^2-2MC^2=8a^2$.",
+       "corrige": [
+        "En introduisant $H$ : $3MA^2+MB^2-2MC^2=2MH^2+3HA^2+HB^2-2HC^2$.",
+        "Dans le repère $\\left(A\\,;\\frac{1}{2a}\\overrightarrow{AB},\\frac1a\\overrightarrow{AC}\\right)$, avec des longueurs en $a$ : $HA^2=2a^2$, $HB^2=2a^2$ et $HC^2=5a^2$.",
+        "La somme des constantes vaut $6a^2+2a^2-10a^2=-2a^2$.",
+        "$2MH^2-2a^2=8a^2$ donne $MH=a\\sqrt5$.",
+        "$(\\Gamma')$ est le cercle de centre $H$ et de rayon $a\\sqrt5$. Il passe par $C$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie A",
+     "enonce": "La fonction numérique $f$ de la variable réelle $x$ est définie sur $\\mathbb{R}_+^*$ par $f(x)=x-2+\\dfrac12\\ln x$.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule les limites de $f$ aux bornes de son ensemble de définition.",
+       "corrige": [
+        "En $0^+$ : $\\ln x\\to-\\infty$, donc $f(x)\\to-\\infty$.",
+        "En $+\\infty$ : $f(x)\\to+\\infty$."
+       ]
+      },
+      {
+       "enonce": "1.b) Étudie le sens de variations de $f$ puis dresse son tableau de variations.",
+       "corrige": [
+        "$f'(x)=1+\\dfrac{1}{2x}>0$ sur $\\mathbb{R}_+^*$.",
+        "$f$ est strictement croissante, de $-\\infty$ à $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.a) Démontre que l’équation $f(x)=0$ admet dans $\\mathbb{R}_+^*$ une solution unique $l$ et $l\\in\\left]1,2\\right[$.",
+       "corrige": [
+        "$f$ est continue et strictement croissante de $\\mathbb{R}_+^*$ sur $\\mathbb{R}$ : l’équation a une seule solution $l$.",
+        "$f(1)=-1<0$ et $f(2)=\\dfrac{\\ln 2}{2}>0$. Donc $1<l<2$."
+       ]
+      },
+      {
+       "enonce": "2.b) Étudie le signe de $f(x)$ lorsque $x$ décrit $\\mathbb{R}_+^*$.",
+       "corrige": [
+        "Comme $f$ est croissante : $f(x)<0$ sur $\\left]0,l\\right[$, $f(l)=0$ et $f(x)>0$ sur $\\left]l,+\\infty\\right[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie B",
+     "enonce": "On se propose dans cette partie de calculer une valeur approchée de $l$ à $10^{-2}$ près.",
+     "questions": [
+      {
+       "enonce": "1.a) Soit $\\varphi$ la fonction définie sur $[1,2]$ par $\\varphi(x)=2-\\dfrac12\\ln x$. Étudie les variations de $\\varphi$. Prouve que l’image par $\\varphi$ de l’intervalle $[1,2]$ est un intervalle contenu dans $[1,2]$.",
+       "corrige": [
+        "$\\varphi'(x)=-\\dfrac{1}{2x}<0$ : $\\varphi$ est décroissante.",
+        "$\\varphi([1,2])=[\\varphi(2)\\,;\\varphi(1)]=\\left[2-\\frac{\\ln 2}{2}\\,;2\\right]$.",
+        "Comme $2-\\frac{\\ln 2}{2}\\approx 1{,}65$, cet intervalle est bien contenu dans $[1,2]$."
+       ]
+      },
+      {
+       "enonce": "1.b) Montre que $l$ est l’unique solution de l’équation $\\varphi(x)=x$.",
+       "corrige": [
+        "$\\varphi(x)=x$ équivaut à $x-2+\\frac12\\ln x=0$, soit $f(x)=0$.",
+        "D’après A.2.a, la seule solution est $l$."
+       ]
+      },
+      {
+       "enonce": "2.a) On considère la suite $u$ définie par $u_0=1$ et $u_{n+1}=\\varphi(u_n)$ pour tout $n\\in\\mathbb{N}$. Démontre que, pour tout entier naturel $n$, on a : $1\\le u_n\\le 2$.",
+       "corrige": [
+        "Récurrence. $u_0=1$ est dans $[1,2]$.",
+        "Si $u_n\\in[1,2]$, alors $u_{n+1}=\\varphi(u_n)$ est dans $\\varphi([1,2])$, donc dans $[1,2]$."
+       ]
+      },
+      {
+       "enonce": "2.b) Prouve que, pour tout nombre réel $x$ de $[1,2]$, on a : $\\left|\\varphi'(x)\\right|\\le\\dfrac12$.",
+       "corrige": [
+        "$|\\varphi'(x)|=\\dfrac{1}{2x}$. Comme $x\\ge 1$, on a $\\dfrac{1}{2x}\\le\\dfrac12$."
+       ]
+      },
+      {
+       "enonce": "2.c) Déduis-en que, pour tout entier naturel $n$, on a : $\\left|u_{n+1}-l\\right|\\le\\dfrac12\\left|u_n-l\\right|$.",
+       "corrige": [
+        "On applique l’inégalité des accroissements finis à $\\varphi$ entre $u_n$ et $l$, tous deux dans $[1,2]$.",
+        "$|\\varphi(u_n)-\\varphi(l)|\\le\\dfrac12|u_n-l|$. Or $\\varphi(u_n)=u_{n+1}$ et $\\varphi(l)=l$."
+       ]
+      },
+      {
+       "enonce": "2.d) Montre que la suite $u$ converge vers $l$.",
+       "corrige": [
+        "Par récurrence, $|u_n-l|\\le\\left(\\dfrac12\\right)^n|u_0-l|\\le\\left(\\dfrac12\\right)^n$.",
+        "Cette quantité tend vers $0$, donc $u_n\\to l$."
+       ]
+      },
+      {
+       "enonce": "2.e) Détermine un entier naturel $n_0$ tel que $u_{n_0}$ soit une valeur approchée à $10^{-2}$ près de $l$. Donne un encadrement de $u_{n_0}$ d’amplitude $10^{-2}$.",
+       "corrige": [
+        "Il suffit que $\\left(\\frac12\\right)^n\\le 10^{-2}$, soit $2^n\\ge 100$. On prend $n_0=7$, car $2^7=128$.",
+        "Calculs : $u_1=2$, $u_2\\approx 1{,}653$, $u_3\\approx 1{,}749$, $u_4\\approx 1{,}721$.",
+        "Puis $u_5\\approx 1{,}729$, $u_6\\approx 1{,}726$, $u_7\\approx 1{,}727$.",
+        "Encadrement : $1{,}72<u_7<1{,}73$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie C",
+     "enonce": "La fonction $g$ est définie sur $[0,1]$ par : $g(0)=0$ et $g(x)=-\\dfrac78x^2+x-\\dfrac14x^2\\ln x$ pour $0<x\\le 1$.",
+     "questions": [
+      {
+       "enonce": "a) Étudie la dérivabilité de $g$ en $0$.",
+       "corrige": [
+        "$\\dfrac{g(x)-g(0)}{x}=-\\dfrac78x+1-\\dfrac14x\\ln x$.",
+        "Comme $x\\ln x\\to 0$ en $0^+$, ce quotient tend vers $1$.",
+        "$g$ est dérivable en $0$ (à droite) et $g'(0)=1$."
+       ]
+      },
+      {
+       "enonce": "b) Calcule $g'(x)$ pour $x\\ne 0$ puis vérifie que $g'(x)=x\\,f\\left(\\dfrac1x\\right)$ pour $0<x\\le 1$.",
+       "corrige": [
+        "$g'(x)=-\\dfrac74x+1-\\dfrac12x\\ln x-\\dfrac14x=1-2x-\\dfrac12x\\ln x$.",
+        "$x\\,f\\left(\\dfrac1x\\right)=x\\left(\\dfrac1x-2-\\dfrac12\\ln x\\right)=1-2x-\\dfrac12x\\ln x$. Les deux sont égaux."
+       ]
+      },
+      {
+       "enonce": "c) Déduis-en le signe de $g'(x)$ lorsque $x$ décrit $\\left]0,1\\right]$. Dresse le tableau de variations de la fonction $g$.",
+       "corrige": [
+        "$g'(x)$ a le signe de $f\\left(\\frac1x\\right)$. Or $f\\left(\\frac1x\\right)>0$ si et seulement si $\\frac1x>l$, soit $x<\\frac1l$.",
+        "Avec $\\frac1l\\approx 0{,}58$ : $g'>0$ sur $\\left]0,\\frac1l\\right[$ et $g'<0$ sur $\\left]\\frac1l,1\\right]$.",
+        "Tableau : $g$ croît de $0$ à $g\\left(\\frac1l\\right)\\approx 0{,}33$, puis décroît jusqu’à $g(1)=\\frac18$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (10 points), partie D",
+     "enonce": "Dans cette partie l’objectif est le tracé de la courbe représentative $(C)$ de la fonction $g$ dans un plan muni d’un repère orthonormal $(O;\\vec i,\\vec j)$, unité graphique 10 cm.",
+     "questions": [
+      {
+       "enonce": "1.a) Montre qu’une équation de la tangente $(d)$ à la courbe $(C)$ de $g$ en son point d’abscisse nulle est $y=x$.",
+       "corrige": [
+        "La tangente a pour équation $y=g'(0)(x-0)+g(0)$, avec $g'(0)=1$ et $g(0)=0$. Donc $y=x$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine les coordonnées des points d’intersection de la courbe $(C)$ et de la droite $(d)$.",
+       "corrige": [
+        "Pour $x>0$ : $g(x)-x=-\\dfrac{x^2}{8}\\left(7+2\\ln x\\right)$.",
+        "Elle s’annule pour $\\ln x=-\\frac72$. Les points sont $O(0\\,;0)$ et $\\left(e^{-7/2}\\,;e^{-7/2}\\right)$, avec $e^{-7/2}\\approx 0{,}030$."
+       ]
+      },
+      {
+       "enonce": "1.c) Étudie la position relative de $(C)$ et $(d)$.",
+       "corrige": [
+        "$g(x)-x$ a le signe de $-(7+2\\ln x)$.",
+        "$(C)$ est au-dessus de $(d)$ sur $\\left]0,e^{-7/2}\\right[$ et au-dessous sur $\\left]e^{-7/2},1\\right]$."
+       ]
+      },
+      {
+       "enonce": "1.d) Soit $\\alpha$ la fonction définie sur $\\left[0,e^{-\\frac72}\\right]$ par $\\alpha(x)=g(x)-x$. Étudie le sens de variations de la fonction $\\alpha$ et déduis-en que pour tout réel $x$ de cet intervalle on a : $0\\le\\alpha(x)\\le 5\\times 10^{-5}$. Sachant que l’épaisseur d’un trait de crayon est de l’ordre du dixième de millimètre, est-il possible de distinguer, sur cet intervalle, la courbe $(C)$ et la droite $(d)$ ?",
+       "corrige": [
+        "Pour $x>0$ : $\\alpha'(x)=g'(x)-1=-\\dfrac x2\\left(4+\\ln x\\right)$.",
+        "$\\alpha$ croît sur $\\left[0,e^{-4}\\right]$, puis décroît sur $\\left[e^{-4},e^{-7/2}\\right]$.",
+        "$\\alpha(0)=\\alpha\\left(e^{-7/2}\\right)=0$ et le maximum est $\\alpha\\left(e^{-4}\\right)=\\dfrac{e^{-8}}{8}\\approx 4{,}2\\times 10^{-5}$.",
+        "Donc $0\\le\\alpha(x)\\le 5\\times 10^{-5}$.",
+        "Sur le dessin, l’écart vaut au plus $5\\times 10^{-5}\\times 10$ cm, soit $0{,}005$ mm. C’est bien plus petit que le trait : on ne peut pas les distinguer."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit $(\\Gamma)$ la courbe représentative de la fonction $\\beta$ définie sur $[0,1]$ par $\\beta(x)=-\\dfrac78x^2+x$. Montre que la droite $(d)$ est la tangente à la courbe $(\\Gamma)$ en son point d’abscisse nulle.",
+       "corrige": [
+        "$\\beta(0)=0$ et $\\beta'(x)=-\\dfrac74x+1$, donc $\\beta'(0)=1$. La tangente est $y=x$."
+       ]
+      },
+      {
+       "enonce": "2.b) Étudie la position relative de $(C)$ et de $(\\Gamma)$.",
+       "corrige": [
+        "Pour $x>0$ : $g(x)-\\beta(x)=-\\dfrac14x^2\\ln x$.",
+        "Sur $\\left]0,1\\right[$, $\\ln x<0$ : la différence est positive, $(C)$ est au-dessus de $(\\Gamma)$.",
+        "Les courbes se rencontrent en $x=0$ et en $x=1$."
+       ]
+      },
+      {
+       "enonce": "2.c) Trace, sur un même graphique, $(d)$, $(\\Gamma)$ et $(C)$.",
+       "corrige": [
+        "Avec 10 cm par unité, le dessin tient dans un carré de 10 cm.",
+        "Points de $(C)$ : $(0{,}1\\,;0{,}097)$, $(0{,}2\\,;0{,}181)$, $(0{,}4\\,;0{,}297)$, $(0{,}6\\,;0{,}331)$, $(0{,}8\\,;0{,}276)$, $(1\\,;0{,}125)$.",
+        "Points de $(\\Gamma)$ : $(0{,}1\\,;0{,}091)$, $(0{,}2\\,;0{,}165)$, $(0{,}4\\,;0{,}26)$, $(0{,}6\\,;0{,}285)$, $(0{,}8\\,;0{,}24)$, $(1\\,;0{,}125)$.",
+        "$(d)$ est la droite $y=x$, tangente aux deux courbes en $O$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2024",
+   "titre": "Bac 2024 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATH-TSE-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (6 points et 5 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points), partie I",
+     "enonce": "Une classe d’un lycée est constituée de 26 garçons et 14 filles. Dans cette classe 13 garçons et $n$ filles sont inscrits dans un centre d’apprentissage de langues. On choisit au hasard une personne parmi les élèves de cette classe. On note les évènements suivants :\n$G$ : « la personne choisie est un garçon » ;\n$F$ : « la personne choisie est une fille » ;\n$L$ : « la personne choisie est inscrite dans un centre d’apprentissage de langues ».",
+     "questions": [
+      {
+       "enonce": "1. Calcule les probabilités $p(G)$ et $p(F)$.",
+       "corrige": [
+        "Il y a $26+14=40$ élèves, avec la même chance d’être choisis.",
+        "$p(G)=\\dfrac{26}{40}=\\dfrac{13}{20}$ et $p(F)=\\dfrac{14}{40}=\\dfrac{7}{20}$."
+       ]
+      },
+      {
+       "enonce": "2. Construis un arbre de probabilité correspondant aux données de l’énoncé, sachant que $p_G(L)=\\dfrac12$ et $p_F(L)=\\dfrac{n}{14}$.",
+       "corrige": [
+        "Premier niveau : $G$ avec la probabilité $\\frac{13}{20}$ et $F$ avec la probabilité $\\frac{7}{20}$.",
+        "Depuis $G$ : $L$ avec $\\frac12$ et $\\bar L$ avec $\\frac12$.",
+        "Depuis $F$ : $L$ avec $\\frac{n}{14}$ et $\\bar L$ avec $1-\\frac{n}{14}$."
+       ]
+      },
+      {
+       "enonce": "3. Calcule, en fonction de $n$, $p(L)$.",
+       "corrige": [
+        "Formule des probabilités totales : $p(L)=\\dfrac{13}{20}\\times\\dfrac12+\\dfrac{7}{20}\\times\\dfrac{n}{14}$.",
+        "$p(L)=\\dfrac{13}{40}+\\dfrac{n}{40}=\\dfrac{13+n}{40}$."
+       ]
+      },
+      {
+       "enonce": "4. Détermine $n$ pour que les évènements $G$ et $L$ soient indépendants.",
+       "corrige": [
+        "$G$ et $L$ sont indépendants si et seulement si $p_G(L)=p(L)$.",
+        "Cela donne $\\dfrac{13+n}{40}=\\dfrac12$, donc $n=7$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 1 (6 points), partie II",
+     "enonce": "On considère un triangle $ABC$ isocèle du plan tel que $AB=AC$. On note $I$ le milieu de $[BC]$ et on donne $AI=4a$, $BC=2a$, avec $a\\in\\mathbb{R}_+^*$. Pour la figure on prendra $a=2$ cm.",
+     "questions": [
+      {
+       "enonce": "1.a) On note $G$ le barycentre du système $\\{(A,2)\\,;(B,1)\\,;(C,1)\\}$. Construis $G$.",
+       "corrige": [
+        "Comme $I$ est le milieu de $[BC]$, on remplace $(B,1)$ et $(C,1)$ par $(I,2)$.",
+        "$G$ est le barycentre de $(A,2)$ et $(I,2)$ : c’est le milieu de $[AI]$.",
+        "Sur la figure, $BC=4$ cm, $AI=8$ cm, et $G$ est à 4 cm de $I$ sur $[AI]$."
+       ]
+      },
+      {
+       "enonce": "1.b) Détermine et construis l’ensemble des points $M$ du plan tels que : $\\left\\|2\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}\\right\\|=\\left\\|2\\overrightarrow{MA}-\\overrightarrow{MB}-\\overrightarrow{MC}\\right\\|$.",
+       "corrige": [
+        "D’une part, $2\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}=4\\overrightarrow{MG}$.",
+        "D’autre part, $2\\overrightarrow{MA}-\\overrightarrow{MB}-\\overrightarrow{MC}=2\\overrightarrow{MA}-2\\overrightarrow{MI}=2\\overrightarrow{IA}$, de norme $8a$.",
+        "La condition devient $4MG=8a$, soit $MG=2a$.",
+        "C’est le cercle de centre $G$ et de rayon $2a$ : il passe par $A$ et par $I$."
+       ]
+      },
+      {
+       "enonce": "2. Étant donné un nombre réel $k$, détermine l’ensemble des points $M$ du plan tels que : $2MA^2+MB^2+MC^2=ka^2$ ; on discutera suivant les valeurs de $k$.",
+       "corrige": [
+        "On introduit $G$. Les termes en $\\overrightarrow{MG}$ simples disparaissent : $2MA^2+MB^2+MC^2=4MG^2+2GA^2+GB^2+GC^2$.",
+        "$GA=2a$ et $GB^2=GC^2=GI^2+IB^2=5a^2$. La somme des constantes vaut $18a^2$.",
+        "La condition devient $MG^2=\\dfrac{(k-18)a^2}{4}$.",
+        "Si $k<18$, l’ensemble est vide. Si $k=18$, c’est le point $G$.",
+        "Si $k>18$, c’est le cercle de centre $G$ et de rayon $\\dfrac{a\\sqrt{k-18}}{2}$."
+       ]
+      },
+      {
+       "enonce": "3. On prend $a=1$ et on construit un repère du plan de centre $I$, de sorte que les vecteurs de base soient $\\vec i=\\overrightarrow{IC}$ et $\\vec j=\\dfrac14\\overrightarrow{IA}$. Détermine les coordonnées de $A$, $B$, $C$ et $G$. Retrouve alors les réponses de 1.b et 2.",
+       "corrige": [
+        "Avec $a=1$ : $IC=1$ et $IA=4$. Le repère $(I\\,;\\vec i,\\vec j)$ est orthonormé.",
+        "$A(0\\,;4)$, $B(-1\\,;0)$, $C(1\\,;0)$ et $G(0\\,;2)$.",
+        "Pour 1.b : le premier vecteur est $(-4x\\,;8-4y)$ et le second $(0\\,;8)$. On obtient $x^2+(y-2)^2=4$ : cercle de centre $G$, rayon $2$.",
+        "Pour 2 : $2MA^2+MB^2+MC^2=4x^2+4y^2-16y+34$.",
+        "La condition s’écrit $x^2+(y-2)^2=\\dfrac{k-18}{4}$. On retrouve la même discussion."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Le plan complexe est muni d’un repère orthonormal direct $(O;\\vec e_1,\\vec e_2)$. $S$ est la similitude plane directe de centre $O$, d’angle $\\dfrac{\\pi}{2}$ et de rapport $\\dfrac{\\sqrt2}{2}$. Soit $M$ le point d’affixe $z$ et $M'$ le point d’affixe $z'$ avec $M'=S(M)$.",
+     "questions": [
+      {
+       "enonce": "1. Exprime $z'$ en fonction de $z$.",
+       "corrige": [
+        "$z'=\\dfrac{\\sqrt2}{2}e^{i\\pi/2}z=i\\dfrac{\\sqrt2}{2}z$."
+       ]
+      },
+      {
+       "enonce": "2.a) On définit la suite des points $(M_n)_{n\\in\\mathbb{N}}$ de la façon suivante : $M_0$ d’affixe $z_0=1+i$ et $M_n=S(M_{n-1})$ pour $n\\ge 1$. $z_n$ est l’affixe de $M_n$, pour tout entier naturel $n$. Détermine les affixes des points $M_1$, $M_2$ et $M_3$.",
+       "corrige": [
+        "$z_1=i\\dfrac{\\sqrt2}{2}(1+i)=\\dfrac{\\sqrt2}{2}(-1+i)$.",
+        "$z_2=i\\dfrac{\\sqrt2}{2}z_1=-\\dfrac12(1+i)$.",
+        "$z_3=i\\dfrac{\\sqrt2}{2}z_2=\\dfrac{\\sqrt2}{4}(1-i)$."
+       ]
+      },
+      {
+       "enonce": "2.b) Trouve une relation entre $z_n$ et $z_{n-1}$ pour $n\\ge 1$ puis exprime $z_n$ en fonction de $z_0$ et $n$.",
+       "corrige": [
+        "Pour $n\\ge 1$ : $z_n=i\\dfrac{\\sqrt2}{2}z_{n-1}$.",
+        "$(z_n)$ est géométrique de raison $i\\dfrac{\\sqrt2}{2}$, donc $z_n=\\left(i\\dfrac{\\sqrt2}{2}\\right)^n z_0$."
+       ]
+      },
+      {
+       "enonce": "2.c) Soit $a_n=|z_n|$. Prouve que $a_n$ est le terme général d’une suite arithmétique dont tu préciseras la raison et le premier terme.",
+       "corrige": [
+        "Erreur dans l’énoncé : la suite $(a_n)$ n’est pas arithmétique, elle est géométrique. On le prouve.",
+        "$a_n=\\left|i\\dfrac{\\sqrt2}{2}\\right|^n|z_0|=\\sqrt2\\left(\\dfrac{\\sqrt2}{2}\\right)^n$.",
+        "Donc $(a_n)$ est géométrique de raison $\\dfrac{\\sqrt2}{2}$ et de premier terme $a_0=\\sqrt2$.",
+        "Elle n’est pas arithmétique : $a_1-a_0$ est différent de $a_2-a_1$."
+       ]
+      },
+      {
+       "enonce": "2.d) Étudie la convergence de la suite $(a_n)_{n\\in\\mathbb{N}}$.",
+       "corrige": [
+        "La raison $\\dfrac{\\sqrt2}{2}$ est comprise entre $0$ et $1$.",
+        "La suite $(a_n)$ converge vers $0$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "Soit la fonction $g$ définie sur $\\left]-1,+\\infty\\right[$ par $g(x)=\\dfrac{x}{1+x}+\\ln(x+1)$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule $\\displaystyle\\lim_{x\\to-1^+}g(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}g(x)$.",
+       "corrige": [
+        "En $-1^+$ : $\\dfrac{x}{1+x}\\to-\\infty$ et $\\ln(x+1)\\to-\\infty$. Donc $g(x)\\to-\\infty$.",
+        "En $+\\infty$ : $\\dfrac{x}{1+x}\\to 1$ et $\\ln(x+1)\\to+\\infty$. Donc $g(x)\\to+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.a) Calcule $g'(x)$ pour tout $x\\in\\left]-1,+\\infty\\right[$.",
+       "corrige": [
+        "$g'(x)=\\dfrac{1}{(1+x)^2}+\\dfrac{1}{x+1}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Dresse le tableau de variations de $g$.",
+       "corrige": [
+        "$g'(x)>0$ : $g$ est strictement croissante sur $\\left]-1,+\\infty\\right[$, de $-\\infty$ à $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.c) Calcule $g(0)$ puis déduis-en le signe de $g(x)$ pour $x\\in\\left]-1,+\\infty\\right[$.",
+       "corrige": [
+        "$g(0)=0+\\ln 1=0$.",
+        "Comme $g$ est croissante : $g(x)<0$ sur $\\left]-1,0\\right[$ et $g(x)>0$ sur $\\left]0,+\\infty\\right[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "Soit $f$ la fonction définie sur $\\left]-1,+\\infty\\right[$ par $f(x)=x\\ln(x+1)$.\nSoit $(C_f)$ la courbe représentative de la fonction $f$ dans un repère $(O;\\vec i,\\vec j)$ tel que $\\|\\vec i\\|=\\|\\vec j\\|=1$ cm.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule $\\displaystyle\\lim_{x\\to-1^+}f(x)$ puis interprète le résultat.",
+       "corrige": [
+        "$x\\to-1$ et $\\ln(x+1)\\to-\\infty$, donc $f(x)\\to+\\infty$.",
+        "La droite d’équation $x=-1$ est asymptote verticale à $(C_f)$."
+       ]
+      },
+      {
+       "enonce": "1.b) Calcule $\\displaystyle\\lim_{x\\to+\\infty}f(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}$ puis interprète géométriquement le résultat.",
+       "corrige": [
+        "$\\displaystyle\\lim_{x\\to+\\infty}f(x)=+\\infty$.",
+        "$\\dfrac{f(x)}{x}=\\ln(x+1)\\to+\\infty$.",
+        "$(C_f)$ a une branche parabolique de direction l’axe des ordonnées."
+       ]
+      },
+      {
+       "enonce": "2.a) Pour tout $x\\in\\left]-1,+\\infty\\right[$, compare $f'(x)$ et $g(x)$.",
+       "corrige": [
+        "$f'(x)=\\ln(x+1)+\\dfrac{x}{x+1}$. Donc $f'(x)=g(x)$."
+       ]
+      },
+      {
+       "enonce": "2.b) Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "D’après le signe de $g$ : $f$ décroît sur $\\left]-1,0\\right]$ et croît sur $\\left[0,+\\infty\\right[$.",
+        "Elle descend de $+\\infty$ à $f(0)=0$, puis remonte vers $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "3.a) Résous, dans $\\left[0;+\\infty\\right[$, l’équation $f(x)=x$.",
+       "corrige": [
+        "$x\\ln(x+1)-x=0$ s’écrit $x\\left(\\ln(x+1)-1\\right)=0$.",
+        "Donc $x=0$ ou $x=e-1$."
+       ]
+      },
+      {
+       "enonce": "3.b) Étudie la position relative de $(C_f)$ et de la droite $(\\Delta): y=x$ sur $\\left[0;e-1\\right]$.",
+       "corrige": [
+        "$f(x)-x=x\\left(\\ln(x+1)-1\\right)$.",
+        "Sur $\\left]0,e-1\\right[$, $x>0$ et $\\ln(x+1)<1$ : la différence est négative.",
+        "$(C_f)$ est sous $(\\Delta)$ et la coupe aux points d’abscisses $0$ et $e-1$."
+       ]
+      },
+      {
+       "enonce": "4. Construis $(C_f)$ et $(\\Delta)$ dans le repère $(O;\\vec i,\\vec j)$.",
+       "corrige": [
+        "Asymptote $x=-1$, tangente horizontale en $O$.",
+        "Points : $(-0{,}9\\,;2{,}07)$, $(-0{,}5\\,;0{,}35)$, $(0\\,;0)$, $(1\\,;0{,}69)$, $(1{,}72\\,;1{,}72)$, $(3\\,;4{,}16)$, $(4\\,;6{,}44)$."
+       ]
+      },
+      {
+       "enonce": "5.a) Soit $h$ la restriction de $f$ sur $\\left[0;+\\infty\\right[$. Montre que la fonction $h$ admet une fonction réciproque notée $h^{-1}$ définie sur un intervalle $J$ à déterminer.",
+       "corrige": [
+        "$h$ est continue et strictement croissante sur $\\left[0,+\\infty\\right[$.",
+        "Elle réalise une bijection de $\\left[0,+\\infty\\right[$ sur $J=\\left[0,+\\infty\\right[$, car $h(0)=0$ et $h(x)\\to+\\infty$."
+       ]
+      },
+      {
+       "enonce": "5.b) Calcule $h^{-1}(e-1)$.",
+       "corrige": [
+        "$h(e-1)=(e-1)\\ln e=e-1$. Donc $h^{-1}(e-1)=e-1$."
+       ]
+      },
+      {
+       "enonce": "5.c) Construis $(C_{h^{-1}})$, la courbe de $h^{-1}$, dans le repère $(O;\\vec i,\\vec j)$.",
+       "corrige": [
+        "C’est la symétrique de la courbe de $h$ par rapport à la droite $y=x$.",
+        "Points : $(0\\,;0)$, $(0{,}69\\,;1)$, $(1{,}72\\,;1{,}72)$, $(4{,}16\\,;3)$, $(6{,}44\\,;4)$. La tangente en $O$ est verticale."
+       ]
+      },
+      {
+       "enonce": "5.d) Déduis-en que $h^{-1}$ n’est pas dérivable en $0$ et que $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{h^{-1}(x)}{x}=0$.",
+       "corrige": [
+        "$h'(0)=g(0)=0$ : la courbe de $h$ a une tangente horizontale en $O$.",
+        "Par symétrie, la courbe de $h^{-1}$ a une tangente verticale en $O$ : $h^{-1}$ n’est pas dérivable en $0$.",
+        "Posons $y=h^{-1}(x)$, donc $x=h(y)$. Quand $x\\to+\\infty$, $y\\to+\\infty$.",
+        "Alors $\\dfrac{h^{-1}(x)}{x}=\\dfrac{y}{y\\ln(y+1)}=\\dfrac{1}{\\ln(y+1)}\\to 0$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie C",
+     "enonce": "On garde la fonction $f(x)=x\\ln(x+1)$, sa courbe $(C_f)$ et la droite $(\\Delta): y=x$.",
+     "questions": [
+      {
+       "enonce": "1. Pour tout $x\\in\\mathbb{R}-\\{-1\\}$, compare $x\\mapsto\\dfrac{x^2}{x+1}$ et $x\\mapsto x-1+\\dfrac{1}{x+1}$.",
+       "corrige": [
+        "$x-1+\\dfrac{1}{x+1}=\\dfrac{(x-1)(x+1)+1}{x+1}=\\dfrac{x^2}{x+1}$.",
+        "Les deux fonctions sont égales."
+       ]
+      },
+      {
+       "enonce": "2. Calcule $\\displaystyle\\int_1^{e-1}\\dfrac{x^2}{x+1}\\,dx$ puis, en intégrant par parties, calcule $\\displaystyle\\int_1^{e-1}x\\ln(x+1)\\,dx$.",
+       "corrige": [
+        "$\\displaystyle\\int_1^{e-1}\\dfrac{x^2}{x+1}dx=\\left[\\dfrac{x^2}{2}-x+\\ln(x+1)\\right]_1^{e-1}=\\dfrac{e^2}{2}-2e+3-\\ln 2$.",
+        "Par parties avec $u=\\ln(x+1)$ et $v'=x$ : $\\displaystyle\\int_1^{e-1}x\\ln(x+1)dx=\\left[\\dfrac{x^2}{2}\\ln(x+1)\\right]_1^{e-1}-\\dfrac12\\int_1^{e-1}\\dfrac{x^2}{x+1}dx$.",
+        "Le crochet vaut $\\dfrac{(e-1)^2}{2}-\\dfrac{\\ln 2}{2}$.",
+        "Après simplification : $\\displaystyle\\int_1^{e-1}x\\ln(x+1)\\,dx=\\dfrac{e^2}{4}-1$."
+       ]
+      },
+      {
+       "enonce": "3. Calcule, en $\\text{cm}^2$, l’aire du domaine limité par la courbe $(C_f)$, la droite $(\\Delta)$ et les droites d’équations $x=1$ et $x=e-1$.",
+       "corrige": [
+        "Sur $[1\\,;e-1]$, $(\\Delta)$ est au-dessus de $(C_f)$.",
+        "$\\mathcal A=\\displaystyle\\int_1^{e-1}x\\,dx-\\int_1^{e-1}f(x)\\,dx=\\dfrac{(e-1)^2-1}{2}-\\dfrac{e^2}{4}+1$.",
+        "$\\mathcal A=\\dfrac{e^2}{4}-e+1=\\dfrac{(e-2)^2}{4}\\approx 0{,}13$ $\\text{cm}^2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie D",
+     "enonce": "On considère la suite $(u_n)_{n\\in\\mathbb{N}}$ définie par : $u_0=\\dfrac12$ et $u_{n+1}=f(u_n)$ pour tout $n\\in\\mathbb{N}$, avec $f(x)=x\\ln(x+1)$.",
+     "questions": [
+      {
+       "enonce": "1. Montre que $\\forall n\\in\\mathbb{N}$ : $0<u_n<e-1$.",
+       "corrige": [
+        "Récurrence. $u_0=\\frac12$ est bien entre $0$ et $e-1\\approx 1{,}72$.",
+        "Supposons $0<u_n<e-1$. La fonction $f$ est strictement croissante sur $[0\\,;e-1]$.",
+        "Donc $f(0)<f(u_n)<f(e-1)$, soit $0<u_{n+1}<e-1$."
+       ]
+      },
+      {
+       "enonce": "2. Montre que la suite $(u_n)_{n\\in\\mathbb{N}}$ est décroissante.",
+       "corrige": [
+        "$u_{n+1}-u_n=f(u_n)-u_n$.",
+        "Comme $0<u_n<e-1$, la question B.3.b donne $f(u_n)-u_n<0$. La suite est décroissante."
+       ]
+      },
+      {
+       "enonce": "3. Montre que la suite $(u_n)_{n\\in\\mathbb{N}}$ est convergente puis détermine sa limite.",
+       "corrige": [
+        "La suite est décroissante et minorée par $0$ : elle converge vers un réel $\\ell$.",
+        "On a $0\\le\\ell\\le u_0=\\frac12$. Comme $f$ est continue, $\\ell=f(\\ell)$.",
+        "Les solutions de $f(x)=x$ sont $0$ et $e-1$. Seule $0$ est dans $\\left[0\\,;\\frac12\\right]$. Donc $\\ell=0$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2025",
+   "titre": "Bac 2025 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-TSE-STI-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (4 points et 7 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (4 points)",
+     "enonce": "On considère l’équation $(E): z^3+(1-8i)z^2-(23+4i)z-3+24i=0$ dans $\\mathbb{C}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Démontre que $(E)$ admet une solution imaginaire pure que tu détermineras.",
+       "corrige": [
+        "On remplace $z$ par $iy$, avec $y$ réel. La partie réelle donne $-y^2+4y-3=0$, la partie imaginaire donne $-y^3+8y^2-23y+24=0$.",
+        "La première équation a pour solutions $y=1$ et $y=3$. Seul $y=3$ vérifie la seconde.",
+        "La solution imaginaire pure est $z_0=3i$."
+       ]
+      },
+      {
+       "enonce": "1.b) Résous, dans $\\mathbb{C}$, l’équation $(E)$.",
+       "corrige": [
+        "On factorise : $(z-3i)\\left(z^2+(1-5i)z-8-i\\right)=0$.",
+        "Pour le trinôme, $\\Delta=(1-5i)^2+4(8+i)=8-6i=(3-i)^2$.",
+        "Les racines sont $\\dfrac{-1+5i+3-i}{2}=1+2i$ et $\\dfrac{-1+5i-3+i}{2}=-2+3i$.",
+        "L’ensemble des solutions est $\\{3i\\,;1+2i\\,;-2+3i\\}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Dans le plan complexe muni d’un repère orthonormé direct, on considère les points $A$, $B$ et $C$ d’affixes respectives $1+2i$, $3i$ et $-2+3i$. Soit $G$ le barycentre des points $A$, $B$ et $C$ affectés des coefficients respectifs $2$, $-2$ et $1$. Détermine puis écris sous la forme trigonométrique les affixes des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$ et $\\overrightarrow{GC}$.",
+       "corrige": [
+        "La somme des coefficients vaut $1$. Donc $z_G=2(1+2i)-2(3i)+(-2+3i)=i$.",
+        "$z_{\\overrightarrow{GA}}=1+i=\\sqrt2\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)$.",
+        "$z_{\\overrightarrow{GB}}=2i=2\\left(\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}\\right)$.",
+        "$z_{\\overrightarrow{GC}}=-2+2i=2\\sqrt2\\left(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4}\\right)$."
+       ]
+      },
+      {
+       "enonce": "2.b) Démontre que les affixes des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$ et $\\overrightarrow{GC}$ sont les termes d’une suite géométrique dont on déterminera la raison.",
+       "corrige": [
+        "$\\dfrac{2i}{1+i}=1+i$ et $\\dfrac{-2+2i}{2i}=1+i$.",
+        "Les deux quotients sont égaux : les trois affixes sont des termes consécutifs d’une suite géométrique de raison $q=1+i$."
+       ]
+      },
+      {
+       "enonce": "2.c) Déduis-en qu’il existe une similitude directe qui transforme $A$ en $B$ et $B$ en $C$. Détermine les éléments caractéristiques de cette similitude.",
+       "corrige": [
+        "Soit $s$ la similitude directe d’écriture $z'-i=(1+i)(z-i)$, soit $z'=(1+i)z+1$.",
+        "D’après 2.b, $z_B-z_G=(1+i)(z_A-z_G)$ et $z_C-z_G=(1+i)(z_B-z_G)$. Donc $s(A)=B$ et $s(B)=C$.",
+        "Comme $1+i=\\sqrt2\\,e^{i\\pi/4}$ : $s$ a pour centre $G$ d’affixe $i$, pour rapport $\\sqrt2$ et pour angle $\\frac{\\pi}{4}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (7 points), partie I (3,5 points)",
+     "enonce": "Diaki et Zeini, deux fameux amateurs de football, s’amusent aux tirs au but. Diaki est décidément très fort : quand il tire au but face à Zeini, il marque toujours 4 fois sur 5.\nEn face, Zeini marque 3 fois sur 5 invariablement.\nLe jeu se déroule en deux phases : dans chaque phase, les deux joueurs tirent chacun à leur tour.",
+     "questions": [
+      {
+       "enonce": "1. Représente au moyen d’un arbre pondéré les différentes éventualités d’une phase. Calcule les probabilités des événements : a) les joueurs sont ex aequo (ils ont tous deux marqué ou tous deux manqué) ; b) Diaki gagne ; c) Zeini gagne.",
+       "corrige": [
+        "Arbre : premier niveau, Diaki marque ($0{,}8$) ou manque ($0{,}2$). Au second niveau, après chaque branche, Zeini marque ($0{,}6$) ou manque ($0{,}4$).",
+        "Les deux tirs sont indépendants : on multiplie les probabilités le long d’un chemin.",
+        "a) Ex aequo : $0{,}8\\times 0{,}6+0{,}2\\times 0{,}4=0{,}56$.",
+        "b) Diaki gagne : $0{,}8\\times 0{,}4=0{,}32$.",
+        "c) Zeini gagne : $0{,}2\\times 0{,}6=0{,}12$. Vérification : $0{,}56+0{,}32+0{,}12=1$."
+       ]
+      },
+      {
+       "enonce": "2. Au bout de deux phases, le perdant éventuel donne 10 francs au gagnant. En cas d’égalité, aucune somme d’argent n’est échangée. Quelle est l’espérance de gain de Zeini ?",
+       "corrige": [
+        "Zeini gagne la partie s’il gagne les deux phases, ou une phase avec l’autre nulle : $p_Z=0{,}12^2+2\\times 0{,}12\\times 0{,}56=0{,}1488$.",
+        "Diaki gagne la partie de la même façon : $p_D=0{,}32^2+2\\times 0{,}32\\times 0{,}56=0{,}4608$.",
+        "Il y a égalité sinon, avec la probabilité $0{,}3904$.",
+        "Le gain de Zeini vaut $10$, $-10$ ou $0$. Donc $E=10\\times 0{,}1488-10\\times 0{,}4608=-3{,}12$.",
+        "En moyenne, Zeini perd $3{,}12$ francs par partie."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (7 points), partie II (3,5 points)",
+     "enonce": "On se propose de résoudre dans $\\mathbb{Z}$ le système $(S)$ : $x\\equiv 10\\ [23]$ et $x\\equiv 4\\ [7]$.",
+     "questions": [
+      {
+       "enonce": "1. Détermine un couple $(\\alpha_0,\\beta_0)$ d’entiers relatifs, solution de l’équation $23\\alpha+7\\beta=1$.",
+       "corrige": [
+        "Algorithme d’Euclide : $23=3\\times 7+2$ et $7=3\\times 2+1$.",
+        "On remonte : $1=7-3\\times 2=7-3\\times(23-3\\times 7)=10\\times 7-3\\times 23$.",
+        "Un couple convient : $(\\alpha_0,\\beta_0)=(-3\\,;10)$."
+       ]
+      },
+      {
+       "enonce": "2. Trouve un couple $(u_0,v_0)$ solution de l’équation $(E): 23u-7v=-6$. Résous complètement l’équation $(E)$.",
+       "corrige": [
+        "En multipliant $23\\times(-3)+7\\times 10=1$ par $-6$ : $23\\times 18-7\\times 60=-6$. Le couple $(18\\,;60)$ convient, et aussi le couple plus simple $(4\\,;14)$.",
+        "Prenons $(u_0,v_0)=(4\\,;14)$. Alors $23(u-4)=7(v-14)$.",
+        "$7$ est premier avec $23$ et divise $23(u-4)$, donc il divise $u-4$ (théorème de Gauss) : $u=4+7k$.",
+        "En remplaçant, $v=14+23k$, avec $k\\in\\mathbb{Z}$."
+       ]
+      },
+      {
+       "enonce": "3. Démontre que $x$ est solution du système $(S)$ si et seulement s’il existe un couple $(u,v)$ d’entiers relatifs vérifiant : $23u-7v=-6$ et $x=10+23u$. Déduis-en l’ensemble des solutions de $(S)$.",
+       "corrige": [
+        "$x$ est solution de $(S)$ si et seulement s’il existe $u$ et $v$ tels que $x=10+23u$ et $x=4+7v$.",
+        "Cela équivaut à $x=10+23u$ et $10+23u=4+7v$, c’est-à-dire $23u-7v=-6$.",
+        "Avec $u=4+7k$ : $x=102+161k$, $k\\in\\mathbb{Z}$."
+       ]
+      },
+      {
+       "enonce": "4. Détermine la plus petite solution (entier naturel) de $(S)$ divisible par 16.",
+       "corrige": [
+        "On veut $102+161k\\equiv 0\\ [16]$. Or $102\\equiv 6$ et $161\\equiv 1\\ [16]$.",
+        "Il faut $k+6\\equiv 0\\ [16]$, soit $k\\equiv 10\\ [16]$.",
+        "Le plus petit entier naturel s’obtient avec $k=10$ : $x=1712$. On vérifie que $1712=16\\times 107$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "Dans tout le problème le plan est muni d’un repère orthonormé $(O;I,J)$, unité 2 cm.\nOn considère la fonction numérique $f$, de courbe représentative $(C_f)$, définie sur $\\mathbb{R}$ par $f(x)=x\\,e^{1-x}$. On considère ensuite la fonction $g$ définie sur $\\mathbb{R}$ par $g(x)=|x|\\,e^{|1-x|}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Calcule $\\displaystyle\\lim_{x\\to-\\infty}f(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}f(x)$.",
+       "corrige": [
+        "En $-\\infty$ : $x\\to-\\infty$ et $e^{1-x}\\to+\\infty$, donc $f(x)\\to-\\infty$.",
+        "En $+\\infty$ : $f(x)=e\\times\\dfrac{x}{e^{x}}$. Par croissances comparées, $f(x)\\to 0$."
+       ]
+      },
+      {
+       "enonce": "1.b) On admet que $f$ est dérivable sur $\\mathbb{R}$. Étudie le sens de variations de $f$ puis dresse son tableau de variations.",
+       "corrige": [
+        "$f'(x)=e^{1-x}-x\\,e^{1-x}=(1-x)e^{1-x}$, qui a le signe de $1-x$.",
+        "$f$ est croissante sur $\\left]-\\infty,1\\right]$ et décroissante sur $\\left[1,+\\infty\\right[$. Le maximum est $f(1)=1$.",
+        "Tableau : $f$ monte de $-\\infty$ à $1$ (en $x=1$), puis descend vers $0$."
+       ]
+      },
+      {
+       "enonce": "1.c) Trace la courbe $(C_f)$ et la tangente à l’origine.",
+       "corrige": [
+        "La tangente à l’origine a pour équation $y=f'(0)x=ex$, avec $e\\approx 2{,}72$.",
+        "Points : $(-0{,}5\\,;-2{,}24)$, $(0\\,;0)$, $(0{,}5\\,;0{,}82)$, $(1\\,;1)$, $(2\\,;0{,}74)$, $(3\\,;0{,}41)$, $(4\\,;0{,}20)$.",
+        "L’axe des abscisses est asymptote en $+\\infty$. Au point $(1\\,;1)$, la tangente est horizontale."
+       ]
+      },
+      {
+       "enonce": "2.a) Écris $g(x)$ sans le symbole de la valeur absolue.",
+       "corrige": [
+        "Si $x\\le 0$ : $g(x)=-x\\,e^{1-x}$.",
+        "Si $0\\le x\\le 1$ : $g(x)=x\\,e^{1-x}$.",
+        "Si $x\\ge 1$ : $g(x)=x\\,e^{x-1}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Déduis-en une méthode pour obtenir la courbe représentative $(C_g)$ de $g$ sur $\\left]-\\infty;1\\right]$ à partir de $(C_f)$.",
+       "corrige": [
+        "Sur $\\left]-\\infty;1\\right]$, $g(x)=|f(x)|$.",
+        "Sur $[0\\,;1]$, $(C_g)$ se confond avec $(C_f)$. Sur $\\left]-\\infty;0\\right]$, $(C_g)$ est la symétrique de $(C_f)$ par rapport à l’axe des abscisses."
+       ]
+      },
+      {
+       "enonce": "2.c) Déduis-en sur l’intervalle $\\left[1;+\\infty\\right[$ le sens de variations de la fonction $h : x\\mapsto x\\,e^{-1+x}$.",
+       "corrige": [
+        "Sur $\\left[1,+\\infty\\right[$, $h(x)=g(x)$.",
+        "$h'(x)=(1+x)e^{x-1}>0$ sur cet intervalle. Donc $h$ est strictement croissante, de $h(1)=1$ à $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.d) Étudie la dérivabilité de $g$ en $0$ et en $1$.",
+       "corrige": [
+        "En $0$ : $\\dfrac{g(x)-g(0)}{x}$ tend vers $e$ à droite et vers $-e$ à gauche. Les limites sont différentes : $g$ n’est pas dérivable en $0$.",
+        "En $1$ : à gauche, la dérivée vaut $f'(1)=0$. À droite, elle vaut $h'(1)=2$. Donc $g$ n’est pas dérivable en $1$.",
+        "La courbe a un point anguleux en chacun de ces deux points."
+       ]
+      },
+      {
+       "enonce": "2.e) Déduis-en des questions précédentes le tableau de variations de $g$.",
+       "corrige": [
+        "Sur $\\left]-\\infty,0\\right]$, $g=-f$ est décroissante de $+\\infty$ à $0$.",
+        "Sur $[0\\,;1]$, $g=f$ est croissante de $0$ à $1$.",
+        "Sur $\\left[1,+\\infty\\right[$, $g=h$ est croissante de $1$ à $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.f) Trace $(C_g)$ ainsi que les demi-tangentes à $(C_g)$ aux points d’abscisses $0$ et $1$.",
+       "corrige": [
+        "Au point $O$ : deux demi-tangentes de coefficients directeurs $e$ à droite et $-e$ à gauche.",
+        "Au point $(1\\,;1)$ : demi-tangente horizontale à gauche, demi-tangente de coefficient directeur $2$ à droite.",
+        "Points : $(-1\\,;7{,}39)$, $(-0{,}5\\,;2{,}24)$, $(0\\,;0)$, $(0{,}5\\,;0{,}82)$, $(1\\,;1)$, $(2\\,;5{,}44)$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "Soit $n$ un entier naturel non nul. On considère la famille de fonctions $f_n$ définies par $f_n(x)=x\\,e^{n(1-x)}$, on note $(C_n)$ la courbe représentative de $f_n$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule $\\displaystyle\\lim_{x\\to+\\infty}f_n(x)$ et $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f_n(x)}{x}$ puis donne une interprétation graphique.",
+       "corrige": [
+        "$f_n(x)=e^n\\times\\dfrac{x}{e^{nx}}\\to 0$ par croissances comparées.",
+        "$\\dfrac{f_n(x)}{x}=e^{n(1-x)}\\to 0$.",
+        "La droite d’équation $y=0$ est asymptote horizontale à $(C_n)$ en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2.a) On admet que, pour tout entier naturel non nul $n$, la fonction $f_n$ est dérivable sur $\\mathbb{R}$. Calcule la fonction dérivée $f_n'$ de $f_n$.",
+       "corrige": [
+        "$f_n'(x)=e^{n(1-x)}-nx\\,e^{n(1-x)}=(1-nx)e^{n(1-x)}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Étudie le signe de $f_n'(x)$ puis dresse le tableau de variations de $f_n$.",
+       "corrige": [
+        "$f_n'(x)$ a le signe de $1-nx$ : positif si $x<\\frac1n$, négatif si $x>\\frac1n$.",
+        "$\\lim_{x\\to-\\infty}f_n(x)=-\\infty$. Le maximum est $f_n\\left(\\frac1n\\right)=\\dfrac{e^{n-1}}{n}$.",
+        "Tableau : $f_n$ croît de $-\\infty$ à $\\frac{e^{n-1}}{n}$, puis décroît vers $0$."
+       ]
+      },
+      {
+       "enonce": "2.c) Résous dans $\\mathbb{R}$ l’équation $f_n(x)=0$.",
+       "corrige": [
+        "L’exponentielle n’est jamais nulle. Donc $f_n(x)=0$ si et seulement si $x=0$."
+       ]
+      },
+      {
+       "enonce": "2.d) Déduis-en que toutes les courbes $(C_n)$ passent par deux points fixes que l’on précisera.",
+       "corrige": [
+        "La question 2.c donne le premier point : $f_n(0)=0$ pour tout $n$, donc $O(0\\,;0)$.",
+        "Il faut aussi remarquer que $f_n(1)=e^0=1$ pour tout $n$ : le second point est $A(1\\,;1)$."
+       ]
+      },
+      {
+       "enonce": "3. Étudie la position de $(C_n)$ par rapport à $(C_{n+1})$.",
+       "corrige": [
+        "$f_{n+1}(x)-f_n(x)=x\\,e^{n(1-x)}\\left(e^{1-x}-1\\right)$.",
+        "$e^{1-x}-1$ est positif si $x<1$ et négatif si $x>1$.",
+        "Sur $\\left]0,1\\right[$, la différence est positive : $(C_n)$ est sous $(C_{n+1})$.",
+        "Sur $\\left]-\\infty,0\\right[$ et sur $\\left]1,+\\infty\\right[$, la différence est négative : $(C_n)$ est au-dessus de $(C_{n+1})$. Les courbes se coupent en $O$ et en $A$."
+       ]
+      },
+      {
+       "enonce": "4. Trace $(C_2)$ dans le repère $(O;I,J)$.",
+       "corrige": [
+        "$f_2(x)=x\\,e^{2(1-x)}$ a son maximum en $x=0{,}5$ : $f_2(0{,}5)=\\frac e2\\approx 1{,}36$.",
+        "Points : $(-0{,}2\\,;-2{,}20)$, $(0\\,;0)$, $(0{,}5\\,;1{,}36)$, $(1\\,;1)$, $(2\\,;0{,}27)$, $(3\\,;0{,}05)$.",
+        "La tangente en $O$ a pour équation $y=e^2x$, avec $e^2\\approx 7{,}39$. L’axe des abscisses est asymptote en $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "5.a) $\\alpha$ étant un nombre réel, on pose $I_n(\\alpha)=\\displaystyle\\int_0^{\\alpha}f_n(x)\\,dx$. Calcule $I_n(\\alpha)$.",
+       "corrige": [
+        "On intègre par parties avec $u(x)=x$ et $v'(x)=e^{n(1-x)}$, donc $v(x)=-\\frac1n e^{n(1-x)}$.",
+        "$I_n(\\alpha)=-\\dfrac{\\alpha}{n}e^{n(1-\\alpha)}+\\dfrac1n\\displaystyle\\int_0^{\\alpha}e^{n(1-x)}dx$.",
+        "On obtient $I_n(\\alpha)=\\dfrac{e^n}{n^2}-\\dfrac{(n\\alpha+1)e^{n(1-\\alpha)}}{n^2}$."
+       ]
+      },
+      {
+       "enonce": "5.b) Calcule la limite de $I_n(\\alpha)$ quand $\\alpha$ tend vers $+\\infty$.",
+       "corrige": [
+        "Par croissances comparées, $(n\\alpha+1)e^{-n\\alpha}\\to 0$.",
+        "Donc $\\displaystyle\\lim_{\\alpha\\to+\\infty}I_n(\\alpha)=\\dfrac{e^n}{n^2}$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-mathematiques--s-bac-2026",
+   "titre": "Bac 2026 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-STI-TSE/BAC/BK_BAC-MATHS-TSE-STI-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 4 heures, coefficient 4.",
+    "Le sujet comporte deux exercices (4 points et 7 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (4 points), partie A",
+     "enonce": "On considère les équations différentielles : $(E): y''+2y'+2y=4\\cos 2x-2\\sin 2x$ et $(E'): y''+2y'+2y=0$.",
+     "questions": [
+      {
+       "enonce": "1. Intègre l’équation $(E')$.",
+       "corrige": [
+        "L’équation caractéristique est $r^2+2r+2=0$. Son discriminant vaut $\\Delta=4-8=-4$.",
+        "Les racines sont $r=-1+i$ et $r=-1-i$.",
+        "Les solutions de $(E')$ sont donc les fonctions $y(x)=e^{-x}(C_1\\cos x+C_2\\sin x)$, où $C_1$ et $C_2$ sont des réels quelconques."
+       ]
+      },
+      {
+       "enonce": "2. Détermine les réels $a$ et $b$ pour que la fonction définie sur $\\mathbb{R}$ par $g(x)=a\\sin 2x+b\\cos 2x$ soit solution de $(E)$.",
+       "corrige": [
+        "On dérive : $g'(x)=2a\\cos 2x-2b\\sin 2x$ et $g''(x)=-4a\\sin 2x-4b\\cos 2x$.",
+        "On remplace dans le premier membre : $g''+2g'+2g=(-2a-4b)\\sin 2x+(4a-2b)\\cos 2x$.",
+        "On identifie avec $4\\cos 2x-2\\sin 2x$ : $4a-2b=4$ et $-2a-4b=-2$.",
+        "La première égalité donne $b=2a-2$. La seconde devient $-10a+8=-2$, donc $a=1$ puis $b=0$.",
+        "Ainsi $g(x)=\\sin 2x$."
+       ]
+      },
+      {
+       "enonce": "3. Démontre qu’une fonction $f$ est solution de $(E)$ si et seulement si $f-g$ est solution de $(E')$.",
+       "corrige": [
+        "La fonction $g$ est solution de $(E)$ : $g''+2g'+2g=4\\cos 2x-2\\sin 2x$.",
+        "Dire que $f$ est solution de $(E)$, c’est dire que $f''+2f'+2f=g''+2g'+2g$.",
+        "La dérivation est linéaire, donc cela équivaut à $(f-g)''+2(f-g)'+2(f-g)=0$.",
+        "C’est exactement dire que $f-g$ est solution de $(E')$. Toutes les étapes sont des équivalences."
+       ]
+      },
+      {
+       "enonce": "4. Déduis-en toutes les solutions de $(E)$.",
+       "corrige": [
+        "$f-g$ est solution de $(E')$, donc $f(x)-g(x)=e^{-x}(C_1\\cos x+C_2\\sin x)$.",
+        "Les solutions de $(E)$ sont : $f(x)=\\sin 2x+e^{-x}(C_1\\cos x+C_2\\sin x)$, avec $C_1$ et $C_2$ réels."
+       ]
+      },
+      {
+       "enonce": "5.a) Vérifie que $f(x)=\\sin 2x+e^{-x}\\cos\\left(x-\\dfrac{\\pi}{4}\\right)$ est l’unique solution de $(E)$ dont la courbe admet au point $B\\left(0\\,;\\dfrac{\\sqrt2}{2}\\right)$ une tangente de coefficient directeur $2$.",
+       "corrige": [
+        "On développe : $\\cos\\left(x-\\frac{\\pi}{4}\\right)=\\frac{\\sqrt2}{2}(\\cos x+\\sin x)$. La fonction $f$ a donc la forme trouvée à la question 4, avec $C_1=C_2=\\frac{\\sqrt2}{2}$. Elle est solution de $(E)$.",
+        "Cherchons les solutions qui vérifient $f(0)=\\frac{\\sqrt2}{2}$ et $f'(0)=2$.",
+        "Pour une solution quelconque, $f(0)=C_1$, donc $C_1=\\frac{\\sqrt2}{2}$.",
+        "De plus, $f'(x)=2\\cos 2x+e^{-x}\\left[(C_2-C_1)\\cos x-(C_1+C_2)\\sin x\\right]$. Donc $f'(0)=2+C_2-C_1$.",
+        "La condition $f'(0)=2$ donne $C_2=C_1=\\frac{\\sqrt2}{2}$. Il y a une seule solution, et c’est la fonction donnée."
+       ]
+      },
+      {
+       "enonce": "5.b) Retrouve l’ensemble des primitives $F$ de $f$ en fonction de $f$ et $f'$.",
+       "corrige": [
+        "Comme $f$ est solution de $(E)$, on peut isoler $f$ : $f=2\\cos 2x-\\sin 2x-\\frac12 f''-f'$.",
+        "On primitive chaque terme. Une primitive de $2\\cos 2x$ est $\\sin 2x$, une primitive de $-\\sin 2x$ est $\\frac12\\cos 2x$.",
+        "Les primitives de $f$ sont : $F(x)=-\\frac12 f'(x)-f(x)+\\sin 2x+\\frac12\\cos 2x+k$, avec $k$ réel.",
+        "Remarque : à cause du second membre de $(E)$, les termes en $\\sin 2x$ et $\\cos 2x$ restent dans le résultat, en plus de $f$ et $f'$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 1 (4 points), partie B",
+     "enonce": "Le plan complexe est muni du repère $(O;\\vec u,\\vec v)$. On considère l’équation $(H): z^2-2^{\\alpha+1}\\cos\\alpha\\, z+2^{2\\alpha}=0$ avec $\\alpha\\in\\left]-\\pi,\\pi\\right[$.",
+     "questions": [
+      {
+       "enonce": "1. Résous, dans $\\mathbb{C}$, l’équation $(H)$ puis écris les solutions sous forme exponentielle.",
+       "corrige": [
+        "Le discriminant vaut $\\Delta=2^{2\\alpha+2}\\cos^2\\alpha-4\\times 2^{2\\alpha}$.",
+        "On factorise : $\\Delta=4\\times 2^{2\\alpha}(\\cos^2\\alpha-1)=-4\\times 2^{2\\alpha}\\sin^2\\alpha$.",
+        "Donc $\\Delta=(2i\\times 2^{\\alpha}\\sin\\alpha)^2$.",
+        "Les solutions sont $z_1=2^{\\alpha}(\\cos\\alpha+i\\sin\\alpha)$ et $z_2=2^{\\alpha}(\\cos\\alpha-i\\sin\\alpha)$.",
+        "Comme $2^{\\alpha}>0$ : $z_1=2^{\\alpha}e^{i\\alpha}$ et $z_2=2^{\\alpha}e^{-i\\alpha}$. Si $\\alpha=0$, les deux solutions sont confondues et valent $1$."
+       ]
+      },
+      {
+       "enonce": "2. Soient $A$ et $B$ les points images des solutions de l’équation $(H)$ dans le plan complexe. Détermine $\\alpha$ pour que le triangle $AOB$ soit équilatéral.",
+       "corrige": [
+        "On a $OA=OB=2^{\\alpha}$ : le triangle est déjà isocèle en $O$.",
+        "Il est équilatéral si et seulement si l’angle en $O$ mesure $\\frac{\\pi}{3}$.",
+        "Or $\\dfrac{z_A}{z_B}=e^{2i\\alpha}$. Il faut donc $2\\alpha=\\pm\\frac{\\pi}{3}+2k\\pi$, avec $k$ entier.",
+        "Cela donne $\\alpha=\\pm\\frac{\\pi}{6}+k\\pi$.",
+        "Dans $\\left]-\\pi,\\pi\\right[$ : $\\alpha\\in\\left\\{-\\frac{5\\pi}{6}\\,;-\\frac{\\pi}{6}\\,;\\frac{\\pi}{6}\\,;\\frac{5\\pi}{6}\\right\\}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (7 points)",
+     "enonce": "Soit la somme $s_n=1+4+7+\\dots+(3n+1)$.\nEn 2012, un groupe de 1000 hommes se révolta contre les autorités légitimes. Les autorités ont engagé des négociations qui se sont soldées par une issue heureuse. Dès lors, chaque mois, 50 % de ces hommes sont insérés dans la vie professionnelle, et par ailleurs 120 autres hommes adhèrent au groupe des 1000 hommes.\nUne urne contient $n+3$ enveloppes avec $n\\in\\mathbb{N}$. Deux des enveloppes contiennent chacune 5000 F, une seule enveloppe contient 10000 F et les $n$ enveloppes sont vides. On tire simultanément deux enveloppes au hasard et on note $X$ la variable aléatoire associée et $E(X)=8000$ son espérance mathématique.",
+     "questions": [
+      {
+       "enonce": "1. Démontre par récurrence que $\\forall n\\in\\mathbb{N}$, $s_n=\\dfrac12\\left(3n^2+5n+2\\right)$.",
+       "corrige": [
+        "Initialisation : pour $n=0$, $s_0=1$ et $\\frac12(0+0+2)=1$. La propriété est vraie.",
+        "Hérédité : supposons $s_n=\\frac12(3n^2+5n+2)$ pour un entier $n$.",
+        "Le terme suivant est $3(n+1)+1=3n+4$. Donc $s_{n+1}=\\frac12(3n^2+5n+2)+3n+4$.",
+        "Ainsi $s_{n+1}=\\frac12(3n^2+11n+10)$.",
+        "Or $3(n+1)^2+5(n+1)+2=3n^2+11n+10$. La propriété est donc vraie au rang $n+1$.",
+        "Conclusion : la formule est vraie pour tout entier naturel $n$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine le nombre restant de ces hommes non insérés dans la vie professionnelle au bout de 30 ans.",
+       "corrige": [
+        "On note $u_k$ le nombre d’hommes du groupe après $k$ mois. Au départ, $u_0=1000$.",
+        "Chaque mois, la moitié est insérée et 120 hommes arrivent : $u_{k+1}=\\frac12 u_k+120$.",
+        "On cherche le nombre $\\ell$ tel que $\\ell=\\frac12\\ell+120$ : on trouve $\\ell=240$.",
+        "La suite $v_k=u_k-240$ vérifie $v_{k+1}=\\frac12 v_k$. Elle est géométrique de raison $\\frac12$ et de premier terme $v_0=760$.",
+        "Donc $u_k=240+760\\times\\left(\\frac12\\right)^k$.",
+        "30 ans font $30\\times 12=360$ mois. Le terme $760\\times\\left(\\frac12\\right)^{360}$ est quasiment nul.",
+        "Au bout de 30 ans, il reste environ 240 hommes non insérés."
+       ]
+      },
+      {
+       "enonce": "3. Détermine le nombre d’enveloppes.",
+       "corrige": [
+        "Précision : l’énoncé ne dit pas ce que désigne $X$. On comprend que $X$ est la somme contenue dans les deux enveloppes tirées.",
+        "Il y a $N=n+3$ enveloppes, avec au total $5000+5000+10000=20\\,000$ F.",
+        "Chaque enveloppe contient en moyenne $\\frac{20\\,000}{N}$ F. L’espérance d’une somme est la somme des espérances, donc $E(X)=\\frac{40\\,000}{N}$.",
+        "On résout $\\frac{40\\,000}{N}=8000$ : $N=5$. L’urne contient 5 enveloppes, donc $n=2$.",
+        "Vérification avec $n=2$ : il y a $C_5^2=10$ tirages. $X$ vaut $0$, $5000$, $10\\,000$ ou $15\\,000$ avec les probabilités $\\frac{1}{10}$, $\\frac{4}{10}$, $\\frac{3}{10}$ et $\\frac{2}{10}$.",
+        "On a bien $E(X)=2000+3000+3000=8000$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "Désignons par $f$ la fonction numérique définie sur $\\mathbb{R}$ par $f(x)=\\dfrac12x+1-\\dfrac{4x}{\\sqrt{1+x^2}}$ et par $(C_f)$ sa courbe représentative dans le plan muni du repère $(O;\\vec i,\\vec j)$.\nSoit la fonction numérique $g$ définie sur $\\mathbb{R}$ par $g(x)=\\dfrac12\\left(1+x^2\\right)^{\\frac32}-4$.",
+     "questions": [
+      {
+       "enonce": "1. Étudie les variations de $g$ et dresse son tableau de variations sur $\\mathbb{R}$.",
+       "corrige": [
+        "$g$ est dérivable sur $\\mathbb{R}$ et $g'(x)=\\frac12\\times\\frac32\\times 2x\\sqrt{1+x^2}=\\frac32x\\sqrt{1+x^2}$.",
+        "$g'(x)$ a le signe de $x$. Donc $g$ est décroissante sur $\\left]-\\infty,0\\right]$ et croissante sur $\\left[0,+\\infty\\right[$.",
+        "$\\lim_{x\\to-\\infty}g(x)=+\\infty$ et $\\lim_{x\\to+\\infty}g(x)=+\\infty$. Le minimum est $g(0)=-\\frac72$.",
+        "Tableau : $g$ descend de $+\\infty$ à $-\\frac72$ (en $x=0$), puis remonte vers $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2. Démontre que l’équation $g(x)=0$ admet deux solutions dans $\\mathbb{R}$.",
+       "corrige": [
+        "Sur $\\left]-\\infty,0\\right]$, $g$ est continue, strictement décroissante, et passe de $+\\infty$ à $-\\frac72$. Comme $0$ est entre ces valeurs, l’équation a une seule solution.",
+        "Sur $\\left[0,+\\infty\\right[$, $g$ est continue, strictement croissante, et passe de $-\\frac72$ à $+\\infty$. Il y a aussi une seule solution.",
+        "L’équation $g(x)=0$ a donc exactement deux solutions."
+       ]
+      },
+      {
+       "enonce": "3. Calcule $g(-\\sqrt3)$ et $g(\\sqrt3)$. Déduis-en le signe de $g(x)$ suivant les valeurs de $x$.",
+       "corrige": [
+        "Pour $x=\\pm\\sqrt3$, $1+x^2=4$ et $4^{\\frac32}=8$. Donc $g(-\\sqrt3)=g(\\sqrt3)=\\frac82-4=0$.",
+        "Les deux solutions sont $-\\sqrt3$ et $\\sqrt3$. Avec les variations :",
+        "$g(x)>0$ sur $\\left]-\\infty,-\\sqrt3\\right[\\cup\\left]\\sqrt3,+\\infty\\right[$ et $g(x)<0$ sur $\\left]-\\sqrt3,\\sqrt3\\right[$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "On reprend la fonction $f$ définie sur $\\mathbb{R}$ par $f(x)=\\dfrac12x+1-\\dfrac{4x}{\\sqrt{1+x^2}}$, de courbe $(C_f)$.",
+     "questions": [
+      {
+       "enonce": "1. Calcule les limites de $f$ aux bornes de son domaine de définition.",
+       "corrige": [
+        "On écrit $\\sqrt{1+x^2}=|x|\\sqrt{1+\\frac{1}{x^2}}$. Donc $\\frac{4x}{\\sqrt{1+x^2}}$ tend vers $4$ en $+\\infty$ et vers $-4$ en $-\\infty$.",
+        "Comme $\\frac12x+1$ tend vers l’infini : $\\lim_{x\\to-\\infty}f(x)=-\\infty$ et $\\lim_{x\\to+\\infty}f(x)=+\\infty$."
+       ]
+      },
+      {
+       "enonce": "2. Détermine les droites $(\\Delta)$ et $(\\Delta')$, asymptotes à la courbe $(C_f)$ aux voisinages respectifs de $-\\infty$ et $+\\infty$.",
+       "corrige": [
+        "En $-\\infty$ : $f(x)-\\left(\\frac12x+5\\right)=-4-\\frac{4x}{\\sqrt{1+x^2}}$, qui tend vers $0$. Donc $(\\Delta): y=\\frac12x+5$.",
+        "En $+\\infty$ : $f(x)-\\left(\\frac12x-3\\right)=4-\\frac{4x}{\\sqrt{1+x^2}}$, qui tend vers $0$. Donc $(\\Delta'): y=\\frac12x-3$.",
+        "Comme $-1<\\frac{x}{\\sqrt{1+x^2}}<1$, la courbe est toujours sous $(\\Delta)$ et au-dessus de $(\\Delta')$."
+       ]
+      },
+      {
+       "enonce": "3.a) Calcule la fonction dérivée de la fonction $f$.",
+       "corrige": [
+        "La dérivée de $\\frac{x}{\\sqrt{1+x^2}}$ est $\\frac{1}{(1+x^2)^{\\frac32}}$.",
+        "Donc $f'(x)=\\frac12-\\frac{4}{(1+x^2)^{\\frac32}}$.",
+        "En réduisant au même dénominateur : $f'(x)=\\dfrac{g(x)}{(1+x^2)^{\\frac32}}$."
+       ]
+      },
+      {
+       "enonce": "3.b) Étudie les variations de la fonction $f$.",
+       "corrige": [
+        "Le dénominateur est positif, donc $f'(x)$ a le signe de $g(x)$.",
+        "$f$ est croissante sur $\\left]-\\infty,-\\sqrt3\\right]$, décroissante sur $\\left[-\\sqrt3,\\sqrt3\\right]$ et croissante sur $\\left[\\sqrt3,+\\infty\\right[$.",
+        "Maximum local : $f(-\\sqrt3)=1+\\frac{3\\sqrt3}{2}\\approx 3{,}60$.",
+        "Minimum local : $f(\\sqrt3)=1-\\frac{3\\sqrt3}{2}\\approx -1{,}60$."
+       ]
+      },
+      {
+       "enonce": "4. Démontre que l’équation $f(x)=0$ admet 3 solutions dans $\\mathbb{R}$ dont l’une, notée $\\alpha$, dans $[0,1]$. Donne un encadrement de $\\alpha$ d’amplitude $0{,}1$.",
+       "corrige": [
+        "Sur $\\left]-\\infty,-\\sqrt3\\right]$, $f$ est continue, croissante, de $-\\infty$ à environ $3{,}60$ : une solution.",
+        "Sur $\\left[-\\sqrt3,\\sqrt3\\right]$, $f$ est continue, décroissante, d’environ $3{,}60$ à environ $-1{,}60$ : une solution.",
+        "Sur $\\left[\\sqrt3,+\\infty\\right[$, $f$ est continue, croissante, d’environ $-1{,}60$ à $+\\infty$ : une solution.",
+        "Il y a donc 3 solutions. De plus $f(0)=1>0$ et $f(1)=\\frac32-2\\sqrt2\\approx -1{,}33<0$, donc la solution du milieu $\\alpha$ est dans $[0,1]$.",
+        "On a $f(0{,}3)\\approx 0{,}0006>0$ et $f(0{,}4)\\approx -0{,}29<0$. Donc $0{,}3<\\alpha<0{,}4$."
+       ]
+      },
+      {
+       "enonce": "5. Construis $(C_f)$ et ses asymptotes.",
+       "corrige": [
+        "Trace d’abord les droites $(\\Delta): y=\\frac12x+5$ et $(\\Delta'): y=\\frac12x-3$.",
+        "Place le maximum $(-1{,}73\\,;3{,}60)$ et le minimum $(1{,}73\\,;-1{,}60)$, avec une tangente horizontale en chacun.",
+        "Le point $(0\\,;1)$ est un centre de symétrie, car $f(-x)+f(x)=2$. La tangente en ce point a pour coefficient directeur $f'(0)=-\\frac72$.",
+        "Points utiles : $(-4\\,;2{,}88)$, $(0{,}3\\,;0)$, $(3\\,;-1{,}29)$, $(6\\,;0{,}05)$ et $(8\\,;1{,}03)$.",
+        "La courbe coupe l’axe des abscisses vers $-9{,}96$, vers $0{,}30$ et vers $5{,}89$."
+       ]
+      },
+      {
+       "enonce": "6.a) On pose $A(\\lambda)=\\displaystyle\\int_0^{\\lambda}\\left(4-\\dfrac{4x}{\\sqrt{1+x^2}}\\right)dx$ avec $\\lambda\\in\\left]0,+\\infty\\right[$. Interprète géométriquement $A(\\lambda)$.",
+       "corrige": [
+        "On remarque que $4-\\frac{4x}{\\sqrt{1+x^2}}=f(x)-\\left(\\frac12x-3\\right)$, et cette quantité est positive.",
+        "$A(\\lambda)$ est donc l’aire, en unités d’aire, du domaine limité par $(C_f)$, la droite $(\\Delta')$ et les droites $x=0$ et $x=\\lambda$."
+       ]
+      },
+      {
+       "enonce": "6.b) Exprime $A(\\lambda)$ en fonction de $\\lambda$.",
+       "corrige": [
+        "Une primitive de $\\frac{x}{\\sqrt{1+x^2}}$ est $\\sqrt{1+x^2}$.",
+        "Donc $A(\\lambda)=\\left[4x-4\\sqrt{1+x^2}\\right]_0^{\\lambda}$.",
+        "On obtient $A(\\lambda)=4\\lambda-4\\sqrt{1+\\lambda^2}+4$."
+       ]
+      },
+      {
+       "enonce": "6.c) Calcule $\\displaystyle\\lim_{\\lambda\\to+\\infty}A(\\lambda)$.",
+       "corrige": [
+        "On utilise la quantité conjuguée : $\\lambda-\\sqrt{1+\\lambda^2}=\\dfrac{-1}{\\lambda+\\sqrt{1+\\lambda^2}}$.",
+        "Cette expression tend vers $0$. Donc $\\lim_{\\lambda\\to+\\infty}A(\\lambda)=4$ unités d’aire."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

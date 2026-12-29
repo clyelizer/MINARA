@@ -114,7 +114,7 @@ export function Resume({ l, portee, titre, children }: { l: Ligne; portee?: Port
 export function Carte({ l, c, portee, ouverte, basculer, dansRail }: { l: Ligne; c: Contexte; portee?: Portee; ouverte?: boolean; basculer: (b: HTMLButtonElement) => void; dansRail?: boolean }) {
   const id = useId()
   return <li className={`pal-carte${ouverte ? ' ouverte' : ''}`}><article>
-    <Resume l={l} portee={portee} titre={<h3 className="pal-nom" title={l.lycee.nom}>{l.lycee.nom}</h3>} />
+    <Resume l={l} portee={portee} titre={<h3 className="pal-nom" title={l.lycee.nom}><button type="button" className="pal-ouvre" {...(dansRail ? { 'aria-haspopup': 'dialog' as const } : { 'aria-expanded': !!ouverte, 'aria-controls': id })} onClick={(e) => basculer(e.currentTarget)}>{l.lycee.nom}</button></h3>} />
     <button type="button" className="pal-plus" data-slug={dansRail ? undefined : l.lycee.slug} aria-label={`${ouverte ? 'Réduire' : 'Détails'} : ${l.lycee.nom}`} {...(dansRail ? { 'aria-haspopup': 'dialog' as const } : { 'aria-expanded': !!ouverte, 'aria-controls': id })} onClick={(e) => basculer(e.currentTarget)}>
       <Icone nom={ouverte ? 'minus' : 'plus'} />{ouverte ? 'Réduire' : 'Détails'}</button>
   </article>{!dansRail && <div id={id} hidden={!ouverte}>{ouverte && <Details l={l} c={c} />}</div>}</li>

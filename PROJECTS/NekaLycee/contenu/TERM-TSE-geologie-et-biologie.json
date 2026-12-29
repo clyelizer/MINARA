@@ -8466,5 +8466,1466 @@
    "groupe": "Transmission de l'information génétique"
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2014-b",
+   "titre": "Bac 2014 : géologie et biologie (épreuve II)",
+   "type": "Sujet du bac",
+   "annee": 2014,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2014-Biologie-Geologie.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : ni l’un ni l’autre n’est indiqué.",
+    "Épreuve II du document. Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet n° 1, partie 1 : biologie (8 points)",
+     "enonce": "Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.\nOn croise une souris de race pure au pelage uni et persistant (phénotype normal) avec une souris de race pure au pelage tacheté et caduc. On obtient une première génération homogène de souris F1 : les mâles et les femelles ont tous un pelage uni et persistant.",
+     "questions": [
+      {
+       "enonce": "1) Analyse ce résultat.",
+       "corrige": [
+        "Deux caractères : la couleur (uni ou tacheté) et la tenue du pelage (persistant ou caduc).",
+        "La F1 est homogène (première loi de Mendel) et tous sont uni et persistant : « uni » ($U$) domine « tacheté » ($u$), « persistant » ($P$) domine « caduc » ($p$).",
+        "Mâles et femelles sont identiques : les gènes sont portés par des autosomes. F1 est hétérozygote pour les deux gènes."
+       ]
+      },
+      {
+       "enonce": "2.1) On croise alors une souris F1 avec une souris tachetée à pelage caduc. On obtient : 40 souris à pelage uni et persistant ; 44 souris à pelage tacheté et caduc ; 4 souris à pelage uni et caduc ; 5 souris à pelage tacheté et persistant. Justifie que ces résultats font exception à la 3e loi de Mendel.",
+       "corrige": [
+        "C’est un test-cross : la souris tachetée caduc est double récessive, les descendants révèlent les gamètes de F1.",
+        "Avec des gènes indépendants, on attendrait 4 phénotypes en proportions égales (un quart chacun).",
+        "Ici, les types parentaux sont très majoritaires (40 et 44) et les recombinés rares (4 et 5). Les deux gènes sont donc liés, sur le même chromosome : la loi d’indépendance ne s’applique pas."
+       ]
+      },
+      {
+       "enonce": "2.2) Calcule le pourcentage de recombinaison et établis la carte factorielle.",
+       "corrige": [
+        "Total : $40 + 44 + 4 + 5 = 93$. Recombinés : $4 + 5 = 9$.",
+        "Pourcentage de recombinaison $= \\dfrac{9}{93} \\times 100 \\approx 9{,}7\\ \\%$.",
+        "Carte : un segment de chromosome avec le gène de la couleur et le gène de la tenue du pelage séparés d’environ 9,7 centimorgans."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 1, partie 2 : géologie (12 points)",
+     "enonce": "Les documents ci-dessous sont une carte géologique (document 1) et des couches de terrain (document 2) d’une région. La carte est peu lisible sur le document d’origine.",
+     "figures": [
+      {
+       "src": "annales/svt-2014-4.webp",
+       "alt": "Carte peu nette : deux collines ovales à l’ouest et à l’est et une au centre, limites de couches nord-sud en tirets, flèches de pendage partant du centre vers l’ouest et vers l’est, trait AB, et à droite la colonne des couches a à e de bas en haut."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Calcule l’échelle de cette carte sachant que la distance AB sur le terrain est de 15 km. Tu expliqueras ta démarche.",
+       "corrige": [
+        "Échelle $= \\dfrac{\\text{distance sur la carte}}{\\text{distance sur le terrain}}$, dans la même unité.",
+        "Mesure AB sur ta feuille. Sur le document d’origine imprimé en A4, AB mesure environ 7,1 cm (mesure approchée).",
+        "$15$ km $= 1\\,500\\,000$ cm. Échelle $\\approx \\dfrac{7{,}1}{1\\,500\\,000} \\approx \\dfrac{1}{211\\,000}$, soit de l’ordre de 1/200 000. Sur ton écran, la longueur change."
+       ]
+      },
+      {
+       "enonce": "2) Réalise la coupe géologique de cette région en utilisant la carte (document 1) et les couches (document 2). Tu exposeras ta démarche.",
+       "corrige": [
+        "Les cotes sont difficiles à lire : on croit lire des courbes à 650, 700 et 750 m et des sommets vers 725 m à l’ouest et au centre, 825 m à l’est. Prends ces valeurs comme approchées.",
+        "Couches, de la plus ancienne à la plus récente, d’après le document 2 lu de bas en haut : $a$, $b$, $c$, $d$, $e$.",
+        "Démarche : 1. trace le profil topographique le long de AB (colline à l’ouest, creux, colline centrale, creux, colline à l’est) ; 2. reporte les limites de couches (tirets) ; 3. utilise les signes de pendage.",
+        "Les pendages partent du centre vers l’ouest à gauche et vers l’est à droite : les couches forment un anticlinal. Au cœur se trouve la couche la plus ancienne qui affleure (on lit $b$), puis de chaque côté $c$, $d$ et $e$.",
+        "Sur la coupe, dessine les couches en voûte, inclinées de part et d’autre du centre, à peu près symétriques. $a$ reste en profondeur sous $b$. La voûte érodée se referme en pointillés au-dessus du relief.",
+        "Termine avec le titre, l’orientation (ouest, est), l’échelle et la légende."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 2, partie 1 : biologie (8 points)",
+     "enonce": "Ce sujet 2 est l’autre choix possible.\nLe diabète sucré qui se présente sous deux formes est devenu un problème de santé publique. Il se caractérise par un taux de sucre trop élevé dans le sang : une hyperglycémie liée à un mauvais fonctionnement du pancréas. Selon l’OMS, le diabète est avéré lorsqu’à deux reprises le taux de sucre dans le sang est supérieur ou égal à 1,26 g/L. Les deux formes de diabète sucré sont : le diabète de type I ou diabète juvénile ou « diabète maigre » et le diabète de type II ou « diabète gras » encore appelé diabète de l’âge mûr.\nLe tableau suivant permet de comprendre les causes et le traitement des 2 formes de diabète.",
+     "tableaux": [
+      {
+       "entetes": [
+        "",
+        "Diabète juvénile (type I)",
+        "Diabète gras (type II)"
+       ],
+       "lignes": [
+        [
+         "Cellules bêta des îlots de Langerhans",
+         "détruites par le système immunitaire",
+         "normales"
+        ],
+        [
+         "Molécule d’insuline",
+         "sécrétion insuffisante",
+         "sécrétion normale"
+        ],
+        [
+         "Cellules cibles",
+         "normales",
+         "récepteurs d’insuline en nombre insuffisant"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Analyse le tableau.",
+       "corrige": [
+        "Type I : les cellules bêta sont détruites par le système immunitaire, donc l’insuline manque. Les cellules cibles sont normales.",
+        "Type II : les cellules bêta et la sécrétion d’insuline sont normales (d’après le tableau), mais les cellules cibles ont trop peu de récepteurs : elles répondent mal à l’insuline.",
+        "Dans les deux cas, le glucose entre mal dans les cellules et reste dans le sang : hyperglycémie."
+       ]
+      },
+      {
+       "enonce": "2) Explique pourquoi le diabète juvénile peut être traité par des injections d’insuline alors que ce traitement est inefficace dans le cas du diabète gras.",
+       "corrige": [
+        "Remarque : « inefficace » est une simplification. En réalité, certaines personnes atteintes de type II reçoivent aussi de l’insuline.",
+        "Type I : il manque l’insuline, et les cellules savent la reconnaître. L’apporter remplace l’hormone absente.",
+        "Type II : l’insuline est déjà là ; le problème vient des récepteurs trop peu nombreux. En ajouter ne corrige pas ce défaut.",
+        "Le traitement d’un diabète est décidé et suivi dans un centre de santé."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 2, partie 2 : géologie (12 points)",
+     "enonce": "Des géologues cherchent du pétrole dans une région. Le document 1 est une portion de la carte géologique de la région, établie sur la base des données de relevés géologiques et topographiques.\nLe document 2 a été obtenu par suite de « cutting » de forages faits dans la région : les argiles contiennent des fusulines et des clyménies ; les grès contiennent des bélemnites ; les calcaires contiennent des Nummulites.",
+     "figures": [
+      {
+       "src": "annales/svt-2014-5.webp",
+       "alt": "Document 1 : carte avec courbes de niveau de 100 à 600 m et un sommet à 685 m, limites de terrains en trait épais, coupe AB d’ouest en est. Légende : a roche métamorphique, b argile, c grès, d calcaire, e formation récente."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Réalise la coupe géologique de cette région. Tu exposeras ta démarche.",
+       "corrige": [
+        "Attention : la légende donne « échelle des hauteurs = 1/200 », ce qui ferait des collines de plusieurs mètres de papier. C’est sûrement une erreur ; prends par exemple 1 cm pour 100 m.",
+        "Démarche : reporte le long de AB les courbes de niveau et les limites de terrains avec une bande de papier, trace le profil, puis les limites.",
+        "Profil de A vers B : A vers 250 m ; montée par 300, 400, 500, 600 m jusqu’au sommet à 685 m ; descente par 600, 500, 400, 300, 200 m ; vallée un peu sous 200 m ; remontée jusqu’à environ 250 m en B.",
+        "Limites (altitudes approchées) : à l’ouest, $b$/$c$ vers 430 m, $c$/$d$ vers 580 m, $d$/$e$ vers 620 m ; à l’est, $d$/$e$ vers 610 m, $c$/$d$ vers 480 m, $b$/$c$ vers 230 m.",
+        "Relie les points de même limite : $b$/$c$ et $c$/$d$ descendent vers l’est. Les couches sont inclinées vers l’est. La formation récente $e$ coiffe le sommet, à peu près à plat. La roche métamorphique $a$, à l’ouest, passe sous $b$."
+       ]
+      },
+      {
+       "enonce": "2) En exploitant le document 2, donne des arguments en faveur de l’existence probable de pétrole dans cette région.",
+       "corrige": [
+        "Âges : fusulines et clyménies datent les argiles du Primaire (Paléozoïque) ; les bélemnites datent les grès du Secondaire ; les nummulites datent les calcaires du Tertiaire.",
+        "Ces fossiles sont marins : la mer a déposé des sédiments, favorables à la conservation de la matière organique.",
+        "Les argiles marines peuvent être la roche mère du pétrole.",
+        "Les grès, poreux, peuvent être la roche réservoir ; une roche peu perméable au-dessus peut servir de couverture.",
+        "Ce sont des indices, pas une preuve : il faut encore un piège (pli ou faille) et des forages qui trouvent le pétrole."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2014",
+   "titre": "Bac 2014 : géologie et biologie (épreuve I)",
+   "type": "Sujet du bac",
+   "annee": 2014,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2014-Biologie-Geologie.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : ni l’un ni l’autre n’est indiqué.",
+    "Épreuve I du document. Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet n° 1, partie 1 : biologie (10 points)",
+     "enonce": "Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.\nLa stérilité d’un couple est un problème social qui peut provoquer le divorce. Les femmes sont généralement accusées et peut-être à tort. Dans les cas suivants de couples stériles (le couple de Monsieur A et le couple de Monsieur B), des spermogrammes tels que ceux présentés dans le tableau suivant peuvent être réalisés.\nExtraits de résultats de spermogrammes de M. A et M. B.",
+     "tableaux": [
+      {
+       "entetes": [
+        "Examen (valeur normale)",
+        "M. A",
+        "M. B"
+       ],
+       "lignes": [
+        [
+         "Volume (au moins 2,0 mL)",
+         "4,5 mL",
+         "2,2 mL"
+        ],
+        [
+         "Mobilité après 3 heures (au moins 50 %)",
+         "40 %",
+         "80 %"
+        ],
+        [
+         "Vivants à l’heure (au moins 75 %)",
+         "50 %",
+         "78 %"
+        ],
+        [
+         "Millions par mL (au moins 20)",
+         "12,20",
+         "30,60"
+        ],
+        [
+         "Formes anormales (au plus 30 %)",
+         "34 %",
+         "25 %"
+        ],
+        [
+         "Anomalies de la tête",
+         "27 %",
+         "22 %"
+        ],
+        [
+         "Anomalies du flagelle",
+         "7 %",
+         "4 %"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Analyse ces résultats de spermogrammes et déduis-en les causes de stérilité des couples dont le spermogramme de l’homme est présenté ici.",
+       "corrige": [
+        "M. A : le volume est normal (4,5 mL). Mais la mobilité (40 %), la vitalité (50 %) et le nombre (12,20 millions par mL) sont trop faibles, et il y a trop de formes anormales (34 %).",
+        "Ses spermatozoïdes sont donc trop peu nombreux, peu mobiles, souvent morts ou mal formés : la stérilité du couple A vient très probablement de l’homme.",
+        "M. B : toutes les valeurs sont normales (2,2 mL ; 80 % ; 78 % ; 30,60 millions par mL ; 25 % de formes anormales, sous la limite de 30 %).",
+        "Il faut donc chercher la cause chez sa femme (trompes bouchées, absence d’ovulation, problème de l’utérus). Accuser les femmes sans examen est injuste."
+       ]
+      },
+      {
+       "enonce": "2) Indique, en argumentant à l’aide de tes connaissances sur le système reproducteur humain, si une fécondation in vitro et transfert d’embryon peut être envisagée pour ces deux couples.",
+       "corrige": [
+        "La fécondation in vitro (FIV) réunit l’ovocyte et les spermatozoïdes au laboratoire ; l’embryon est ensuite placé dans l’utérus. Elle évite le passage par les trompes.",
+        "Il faut des ovocytes, des spermatozoïdes utilisables et un utérus capable d’accueillir l’embryon.",
+        "Couple A : envisageable si la femme a des ovaires et un utérus fonctionnels. Comme les spermatozoïdes sont de mauvaise qualité, on peut injecter un spermatozoïde bien formé directement dans l’ovocyte.",
+        "Couple B : envisageable si le problème de la femme vient des trompes. Elle n’est pas possible telle quelle si la femme n’a pas d’ovocytes ou pas d’utérus fonctionnel.",
+        "La décision revient à un médecin après des examens."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 1, partie 2 : géologie (10 points)",
+     "enonce": "On a l’habitude de dire que « l’Homme descend du singe ». Ce n’est pas vrai. Les hommes et les singes sont deux espèces différentes. En réalité, les hommes et les singes actuels (chimpanzé par exemple) ont des ancêtres communs, alors on devrait plutôt dire que ce sont des cousins très éloignés ! L’homme et le singe ont chacun sa propre lignée.\nOn vous propose les documents 1 et 2.",
+     "figures": [
+      {
+       "src": "annales/svt-2014-1.webp",
+       "alt": "Document 1 : chimpanzé debout avec une colonne à une courbure et un bassin allongé ; Homme moderne avec une colonne à 4 courbures et un bassin court ; membres antérieurs et postérieurs indiqués."
+      },
+      {
+       "src": "annales/svt-2014-2.webp",
+       "alt": "Document 2 : crânes. Chimpanzé : moins de 300 cm3, front fuyant, bourrelet sur les orbites, dents vers l’avant, mandibule lourde, trou occipital en arrière. Homme : 1 550 cm3, front haut, menton, trou occipital sous le crâne."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Identifie, en exploitant les documents 1 et 2, des critères d’appartenance à la lignée humaine.",
+       "corrige": [
+        "Attention : le document 2 donne au chimpanzé moins de $300\\ \\text{cm}^3$ ; on admet en général environ 300 à 500. De même, le chimpanzé debout est une simplification.",
+        "Colonne vertébrale à 4 courbures.",
+        "Bassin court et large, adapté à la station debout ; membres postérieurs longs et membres antérieurs plus courts.",
+        "Trou occipital avancé sous le crâne.",
+        "Grande capacité crânienne ($1\\,550\\ \\text{cm}^3$ sur le document), front haut.",
+        "Face plate, pas de gros bourrelet au-dessus des yeux, menton, dents non projetées vers l’avant, mandibule légère."
+       ]
+      },
+      {
+       "enonce": "2) En utilisant tes connaissances, argumente d’autres faits démontrant que l’Homme et le chimpanzé n’appartiennent pas à la même lignée.",
+       "corrige": [
+        "Chromosomes : l’Homme en a 46, le chimpanzé 48.",
+        "Fossiles : la lignée humaine est jalonnée de fossiles bipèdes (australopithèques, Homo habilis, Homo erectus) que le chimpanzé n’a pas parmi ses ancêtres directs.",
+        "Pied : voûté, gros orteil non opposable chez l’Homme.",
+        "Culture : langage articulé, fabrication d’outils très élaborés, maîtrise du feu, art. (Le chimpanzé utilise des outils simples.)",
+        "Les deux lignées ont un ancêtre commun, séparé il y a plusieurs millions d’années."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : biologie",
+     "enonce": "Ce sujet 2 est l’autre choix possible.\nOn étudie le système de commande du fonctionnement testiculaire. Les expériences suivantes ont été réalisées chez des rats adultes.\nExpérience 1 : des rats adultes subissent l’ablation de l’hypophyse. Ils présentent une régression des testicules s’accompagnant d’une stérilité, ainsi que d’une régression des caractères sexuels secondaires.\nExpérience 2 : l’injection répétée d’extraits hypophysaires à des rats ayant subi l’ablation de l’hypophyse permet un retour à la normale.\nExpérience 3 : l’injection répétée à ces rats hypophysectomisés d’une hormone sécrétée par des cellules de l’hypophyse antérieure (la FSH) permet une augmentation de masse des testicules, mais la spermatogenèse ne va pas jusqu’au stade spermatozoïde. Le rétablissement des caractères sexuels secondaires n’a pas lieu.\nExpérience 4 : l’injection à ces mêmes rats hypophysectomisés de FSH associée à une autre hormone hypophysaire (la LH) permet un retour à la normale.\nExpérience 5 : la lésion de certaines zones de l’hypothalamus provoque les mêmes effets que l’hypophysectomie. L’injection d’une neurohormone (la GnRH) corrige les effets provoqués par la lésion.",
+     "questions": [
+      {
+       "enonce": "1) Analyse les résultats de chaque expérience.",
+       "corrige": [
+        "1 : sans hypophyse, les testicules régressent : l’hypophyse est nécessaire à leurs deux fonctions (spermatozoïdes et hormone).",
+        "2 : les extraits corrigent les effets : l’hypophyse agit par des substances transportées par le sang (hormones).",
+        "3 : la FSH seule agit sur la croissance du testicule et le début de la spermatogenèse, mais pas sur les caractères sexuels : elle ne suffit pas.",
+        "4 : FSH et LH ensemble rétablissent tout : la LH permet la sécrétion de testostérone, qui agit sur les caractères sexuels et achève la spermatogenèse.",
+        "5 : l’hypothalamus commande l’hypophyse par la GnRH."
+       ]
+      },
+      {
+       "enonce": "2) Établis un schéma fonctionnel expliquant le système de commande du fonctionnement testiculaire.",
+       "corrige": [
+        "Dessine des cases reliées par des flèches, de haut en bas, avec (+) pour stimulation et (-) pour freinage :",
+        "Hypothalamus, qui libère la GnRH.",
+        "La GnRH (+) agit sur l’hypophyse antérieure, qui libère la FSH et la LH.",
+        "La FSH (+) agit sur les tubes séminifères (cellules de Sertoli) et stimule la spermatogenèse.",
+        "La LH (+) agit sur les cellules de Leydig, qui sécrètent la testostérone.",
+        "La testostérone (+) entretient la spermatogenèse et les caractères sexuels secondaires ; elle exerce un rétrocontrôle négatif (-) sur l’hypothalamus et l’hypophyse."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : géologie",
+     "enonce": "Le document 1 ci-dessous permet la reconstitution de l’histoire géologique d’une région. On se propose de dater les terrains et les événements de cette région.\nLégende : 1 : granite ; 2 : auréole de métamorphisme (provoqué par l’intrusion du magma) ; 3, 4, 5, 6 : formation sédimentaire B : schistes et calcaires ; 7, 8, 9 : formation sédimentaire A : sédiments marins ; 10 : basalte ; F : faille.\nDocument 2 : l’âge des schistes 4 a été évalué à 380 MA et celui des calcaires à 8 ou 60 MA. MA = million d’années ; 380 MA : dévonien ; 60 MA : tertiaire ; orogenèse hercynienne au permien.\nSur le document d’origine, les numéros 4, 5, 6 et 7 ne sont pas visibles sur la coupe.",
+     "figures": [
+      {
+       "src": "annales/svt-2014-3.webp",
+       "alt": "Document 1 : coupe. En bas, couches plissées traversées par une faille oblique, et granite 1 bordé de l’auréole 2. Au-dessus, couches horizontales avec le calcaire 8 et la couche 9 à points. Un filon de basalte 10 traverse tout et forme un cône. La flèche F désigne la faille."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Donne une chronologie relative justifiée des terrains et des événements lisibles sur la coupe en te servant aussi du document 2.",
+       "corrige": [
+        "Remarques : « calcaires à 8 ou 60 MA » est mal écrit ; on comprend que les calcaires 8 datent d’environ 60 Ma. On suppose que 3 à 6 sont les couches plissées et que 7 est la couche sous le calcaire 8.",
+        "a) Dépôt de la formation B (3 à 6) : ce sont les plus anciennes (dessous).",
+        "b) Plissement de B : les couches sont inclinées et déformées.",
+        "c) Faille F dans les couches plissées : elle les décale, elle est donc plus récente qu’elles. Elle s’arrête au contact du granite, ce qui la fait placer avant lui.",
+        "d) Intrusion du granite 1, qui recoupe les couches de B et les métamorphise (auréole 2).",
+        "e) Érosion : une surface plane recoupe les couches, la faille et le granite.",
+        "f) Dépôt de A (7, puis 8, puis 9), horizontale, en discordance sur B et le granite (superposition).",
+        "g) Volcanisme : le basalte 10 traverse tout et s’étale sur 9 : c’est l’événement le plus récent."
+       ]
+      },
+      {
+       "enonce": "2) Fais une reconstitution sommaire de l’histoire de cette région en exploitant les données de l’échelle de temps géologiques ci-dessus et sachant que des fossiles marins ont été découverts en 4 et en 8.",
+       "corrige": [
+        "Vers 380 Ma (Dévonien), la région est sous la mer : dépôt des schistes et calcaires de B (fossiles marins en 4).",
+        "La mer se retire ; au Permien, l’orogenèse hercynienne plisse et faille ces couches, avec la montée du granite et le métamorphisme de contact.",
+        "La chaîne de montagnes est ensuite érodée pendant une longue période.",
+        "La mer revient : vers 60 Ma (Tertiaire), dépôt des calcaires 8 (fossiles marins), dans la formation A.",
+        "Après le retrait de la mer, un volcan met en place le basalte 10."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2016",
+   "titre": "Bac 2016 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2016,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2016-Biologie-Geologie.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : ni l’un ni l’autre n’est indiqué.",
+    "Le candidat traitera l’un des deux sujets au choix. Le document ne contient que le sujet n° 1.",
+    "Critères de correction écrits sur le document : pertinence de la production, utilisation des outils de SVT, cohérence de la production, présentation de la production."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet n° 1, partie 1 : biologie (6 points)",
+     "enonce": "Le pedigree ci-dessous représente la reconstitution partielle de l’arbre généalogique de la famille Samaké dont certains membres sont atteints de la surdi-mutité (individu sourd-muet).\nNB : l’allèle de la surdité-mutité est porté par un autosome.\nÀ partir de l’analyse du pedigree, réponds aux questions.",
+     "figures": [
+      {
+       "src": "annales/svt-2016-1.webp",
+       "alt": "Pedigree. I1 et I2 normaux ont II1 (homme) et II2 (femme) normaux. I3 et I4 normaux ont II3 (homme atteint) et II4 (femme atteinte). II2 et II3 ont III2 (femme) et III3 (homme) normaux. II4 et II5 (atteint) ont III4 atteint. III1 et III2 attendent un enfant."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Montre, par un raisonnement logique, que l’allèle responsable de la surdi-mutité est récessif ou dominant.",
+       "corrige": [
+        "Remarque : dans la légende, le carré noir est écrit « Femme sourd-muet » ; il s’agit d’un homme.",
+        "I3 et I4 sont normaux et ont deux enfants atteints (II3 et II4). Ils portaient donc l’allèle de la maladie sans l’exprimer.",
+        "L’allèle responsable est récessif. Notons-le $s$, et $S$ l’allèle normal."
+       ]
+      },
+      {
+       "enonce": "2) Madame Samaké (III$_2$) attend un enfant. Elle est inquiète car son père est sourd-muet. Explique à Madame Samaké que son enfant peut ne pas être un sourd-muet.",
+       "corrige": [
+        "Son père II3 est $s//s$ : il lui a forcément donné un allèle $s$. Elle entend : elle est donc $S//s$, porteuse saine.",
+        "Un enfant n’est sourd-muet que s’il reçoit un allèle $s$ de chacun de ses parents.",
+        "Elle peut transmettre $S$ (1 chance sur 2) : l’enfant entend alors. Et même si elle transmet $s$, l’enfant entend s’il reçoit $S$ de son père III1, qui est normal."
+       ]
+      },
+      {
+       "enonce": "3) Détermine la probabilité, pour Madame Samaké, d’avoir un enfant sourd-muet.",
+       "corrige": [
+        "Le document ne montre pas les parents de III1 : son génotype ($S//S$ ou $S//s$) n’est pas connu.",
+        "Si III1 est $S//S$ : tous les enfants reçoivent $S$ de lui. La probabilité est nulle.",
+        "Si III1 est $S//s$ : croisement $S//s \\times S//s$, la probabilité est $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$.",
+        "La probabilité est donc au plus de $\\frac{1}{4}$. Un conseil génétique dans un centre de santé permet de préciser la situation."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 1, partie 2 : géologie (12 points), 1. une région du Mali",
+     "enonce": "Le document 1 décrit une région géologique du Mali.\nDocument 1 : le socle affleure dans l’Adrar des Iforas et est constitué essentiellement de roches granitiques et métamorphiques. La couverture sédimentaire comprend des formations : du secondaire, constituées de grès-sable (faciès continental) ; de la fin du secondaire et du début du tertiaire : calcaire marneux, argile (faciès marin) et grès.",
+     "questions": [
+      {
+       "enonce": "1) Identifie cette région du Mali. Dis en quoi le Mali central et septentrional est-il différent de la région que tu as identifiée.",
+       "corrige": [
+        "Il s’agit du nord-est du Mali : l’Adrar des Iforas et les bassins qui le bordent (Mali oriental).",
+        "Dans cette région, le socle cristallin (granites, roches métamorphiques) affleure largement, et la couverture date surtout du secondaire et du début du tertiaire.",
+        "Au centre et au nord (Gourma, plateau central, bassin de Taoudéni), ce sont surtout des roches sédimentaires anciennes (Précambrien supérieur et Paléozoïque) : grès, calcaires, schistes, avec des intrusions de dolérite ; le Gourma est plissé.",
+        "Le socle cristallin y affleure peu, et de grandes surfaces sont couvertes de formations récentes : sables, dunes et alluvions du Niger."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet n° 1, partie 2 : géologie, 2. carte géologique",
+     "enonce": "Le document 2 est la carte géologique d’une région.",
+     "figures": [
+      {
+       "src": "annales/svt-2016-2.webp",
+       "alt": "Document 2 : deux collines allongées du sud-ouest au nord-est, sommets X et Y entourés par les courbes 300, 280 et 260, séparées par une vallée grisée. Cotes 220 et 240. Le trait de coupe AB traverse la carte d’ouest en est."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "2.1) Définis et calcule l’équidistance de cette carte géologique.",
+       "corrige": [
+        "L’équidistance est la différence d’altitude constante entre deux courbes de niveau consécutives.",
+        "Les cotes sont 220, 240, 260, 280 et 300 m : équidistance $= 260 - 240 = 20$ m."
+       ]
+      },
+      {
+       "enonce": "2.2) Trace le profil topographique suivant le trait de coupe AB. NB : 1 cm sur la carte représente 100 m sur le terrain.",
+       "corrige": [
+        "Place une bande de papier le long de AB et note chaque courbe coupée avec son altitude. Pour les hauteurs, choisis une échelle agrandie, par exemple 1 cm pour 20 m.",
+        "De A vers B, d’après la lecture approchée de la carte : départ entre 260 et 280 m, sur le flanc de la colline de X (sans atteindre 280 m).",
+        "Descente par 260 puis 240 m vers la vallée centrale, dont le fond est un peu sous 240 m (au-dessus de 220 m).",
+        "Remontée par 240 puis 260 m sur le flanc de la colline de Y (sans atteindre 280 m), puis légère descente jusqu’en B, vers 260 m.",
+        "Joins les points par une courbe lisse et ajoute le titre, l’orientation (A à l’ouest, B à l’est) et les deux échelles."
+       ]
+      },
+      {
+       "enonce": "2.3) Détermine approximativement l’altitude des points X et Y.",
+       "corrige": [
+        "X et Y sont à l’intérieur de la courbe 300, qui est la dernière.",
+        "Leur altitude est comprise entre 300 et 320 m : environ 310 m pour chacun."
+       ]
+      },
+      {
+       "enonce": "2.4) Soient 2 points distants sur le terrain de 80 m. Quelle sera la distance séparant ces 2 points sur une carte d’échelle 1/40 000 ?",
+       "corrige": [
+        "$80\\ \\text{m} = 80\\,000\\ \\text{mm}$.",
+        "Distance sur la carte : $\\dfrac{80\\,000}{40\\,000} = 2$ mm, soit $0{,}2$ cm."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2020",
+   "titre": "Bac 2020 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-TSE-2020-Biologie-Geologie.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2 (session de septembre).",
+    "2 points seront attribués à l’orthographe et à la présentation de la composition.",
+    "Le candidat traitera l’un des deux sujets au choix (sujet 1 ou sujet 2)."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1, partie I : biologie (8 points)",
+     "enonce": "Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.",
+     "questions": [
+      {
+       "enonce": "1) Précise le rôle du corps jaune.",
+       "corrige": [
+        "Le corps jaune se forme dans l’ovaire à partir du follicule qui a libéré l’ovocyte.",
+        "Il sécrète surtout la progestérone, et aussi des œstrogènes.",
+        "Ces hormones préparent et entretiennent la muqueuse de l’utérus pour la nidation, puis le début de la grossesse. Elles freinent aussi l’hypophyse, ce qui empêche une nouvelle ovulation.",
+        "Sans fécondation, il dégénère : la chute des hormones provoque les règles."
+       ]
+      },
+      {
+       "enonce": "2.a) On croise deux drosophiles à corps gris. On obtient 396 drosophiles à corps gris et 132 drosophiles à corps noir. Identifie le caractère et les phénotypes en présence.",
+       "corrige": [
+        "Caractère étudié : la couleur du corps.",
+        "Phénotypes : [gris] et [noir]."
+       ]
+      },
+      {
+       "enonce": "2.b) Interprète clairement ces résultats.",
+       "corrige": [
+        "Deux parents gris donnent des descendants noirs : ils portaient l’allèle noir sans l’exprimer. Gris est dominant ($G$), noir est récessif ($g$).",
+        "$\\dfrac{396}{132} = 3$ : on a $\\frac{3}{4}$ de gris et $\\frac{1}{4}$ de noirs sur 528 mouches. Ce sont les proportions d’un croisement entre deux hétérozygotes.",
+        "Parents : $G//g \\times G//g$. Gamètes de chacun : $\\frac{1}{2}$ $G$ et $\\frac{1}{2}$ $g$.",
+        "Descendants : $\\frac{1}{4}$ $G//G$, $\\frac{1}{2}$ $G//g$ (gris), $\\frac{1}{4}$ $g//g$ (noirs). On suppose un gène porté par un autosome."
+       ]
+      },
+      {
+       "enonce": "3) Compare brassage intrachromosomique et brassage interchromosomique.",
+       "corrige": [
+        "Points communs : les deux ont lieu pendant la méiose et produisent des gamètes avec de nouvelles combinaisons d’allèles (diversité génétique).",
+        "Brassage intrachromosomique : en prophase I, les chromosomes homologues appariés échangent des segments (enjambement ou crossing-over). Il concerne des gènes portés par le même chromosome. Les gamètes recombinés sont moins fréquents que les gamètes parentaux.",
+        "Brassage interchromosomique : en anaphase I, les chromosomes de chaque paire se séparent au hasard, indépendamment des autres paires. Il concerne des gènes portés par des chromosomes différents, et donne les différents types de gamètes en proportions égales."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie II : géologie (10 points), A",
+     "enonce": "Le document 1 représente des éléments d’une carte topographique.",
+     "figures": [
+      {
+       "src": "annales/svt-2020-1.webp",
+       "alt": "Document 1. a : petite courbe fermée ovale avec des traits vers l’intérieur. b : barre horizontale avec un petit trait et la mention 09 degrés. c : faisceau de courbes qui se replient ; zone d sur la partie droite et parallèle, zone e le long des coudes."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "A) Donne la signification des éléments a, b et des zones d et e.",
+       "corrige": [
+        "a : une courbe fermée avec de petits traits vers l’intérieur représente une dépression (cuvette) : l’altitude diminue vers le centre.",
+        "b : une barre avec un petit trait perpendiculaire et « 09° » est le signe du pendage : couche inclinée de $9^\\circ$ du côté du petit trait ; la barre donne la direction. C’est un signe des cartes géologiques.",
+        "Zone d : les courbes de niveau sont parallèles et serrées : c’est un versant à pente régulière et assez forte.",
+        "Zone e : elle passe par les points où les courbes tournent. C’est la ligne d’une crête ou d’un talweg (fond de vallée). Sans les altitudes, on ne peut pas trancher : talweg si la pointe des courbes est dirigée vers les hautes altitudes, crête si elle est dirigée vers les basses."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie II : géologie, B",
+     "enonce": "Le document ci-dessous représente la carte topographique d’une région. Échelle : 1/10 000.",
+     "figures": [
+      {
+       "src": "annales/svt-2020-2.webp",
+       "alt": "Carte topographique au 1/10 000 avec la ligne de coupe XY. On y voit deux collines allongées à sommets fermés, séparées par des vallées, des courbes en V, et les cotes 100, 500 et 600."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "B.1) Calcule l’équidistance des courbes de niveau.",
+       "corrige": [
+        "L’équidistance est la différence d’altitude entre deux courbes voisines.",
+        "Sur le bord gauche, on va de la courbe 500 (qui part de X) à la courbe 100 (en haut) en traversant 4 intervalles.",
+        "Équidistance $= \\dfrac{500 - 100}{4} = 100$ m."
+       ]
+      },
+      {
+       "enonce": "B.2) Trace le profil topographique selon la ligne de coupe XY.",
+       "corrige": [
+        "Sur une bande de papier posée le long de XY, marque chaque point où une courbe coupe la ligne, avec son altitude. Trace un axe vertical (1 cm pour 100 m, même échelle qu’en longueur), reporte les points et relie-les par une courbe lisse.",
+        "De X vers Y : X à 500 m ; descente par 400 et 300 m ; fond de vallée un peu sous 300 m, avec un petit ressaut vers 300 m.",
+        "Montée par 300, 400, 500, 600 m : sommet un peu au-dessus de 600 m (moins de 700 m).",
+        "Descente par 600, 500, 400, 300 m : deuxième vallée, fond un peu sous 300 m.",
+        "Remontée par 300, 400, 500 m jusqu’à environ 600 m, puis descente à 500 m et fin un peu sous 500 m en Y.",
+        "Ajoute le titre, l’orientation et l’échelle."
+       ]
+      },
+      {
+       "enonce": "B.3) Imaginons que sur cette carte topographique il y a deux localités « A » et « B » distantes de 12 cm. Calcule la distance réelle entre ces deux localités.",
+       "corrige": [
+        "Au 1/10 000, 1 cm sur la carte représente 10 000 cm, soit 100 m.",
+        "Distance réelle : $12 \\times 100 = 1\\,200$ m, soit $1{,}2$ km."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie I : biologie (8 points), 1. Des faits d’observations",
+     "enonce": "Ce sujet 2 est l’autre choix possible.\nObservation 1 : pendant la phase folliculaire, la concentration en œstrogènes augmente ; pendant la phase lutéale, celle en progestérone augmente.\nObservation 2 : à la puberté, la concentration en œstrogènes ne fait qu’augmenter alors que la progestérone, inexistante auparavant, apparaît.",
+     "questions": [
+      {
+       "enonce": "1) Explique chacune de ces observations.",
+       "corrige": [
+        "Observation 1 : en phase folliculaire, sous l’action de la FSH (et de la LH), des follicules grandissent ; leurs cellules sécrètent de plus en plus d’œstrogènes.",
+        "Après l’ovulation, le follicule devient le corps jaune, qui sécrète beaucoup de progestérone : c’est la phase lutéale.",
+        "Observation 2 : à la puberté, l’hypothalamus et l’hypophyse s’activent (GnRH puis FSH et LH). Les follicules se développent et les œstrogènes augmentent.",
+        "La progestérone n’apparaît qu’avec les premières ovulations, car elle vient du corps jaune, qui n’existe pas tant qu’il n’y a pas eu d’ovulation."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie I : biologie, 2. Le système ABO",
+     "enonce": "Les groupes sanguins sont déterminés par un gène existant sous trois allèles : A, B et O. A et B sont codominants entre eux mais dominent chacun l’allèle O.\nÀ la sortie de la maternité, les parents de la famille X se retrouvent en possession d’un enfant portant une médaille avec le nom de la famille Y. Les parents de la famille Y ont un enfant dont la médaille porte le nom de la famille X. Pour savoir s’il s’agit d’un échange d’enfants ou de médailles, les médecins ont examiné les groupes sanguins des familles :\nM. X : groupe AB\nMme X : groupe O\nM. et Mme Y : groupe O\nEnfant avec la médaille X : groupe A\nEnfant avec la médaille Y : groupe O",
+     "questions": [
+      {
+       "enonce": "2) Précise sur la base d’une argumentation à quelles conclusions ont abouti les médecins.",
+       "corrige": [
+        "Génotypes : M. X est $A//B$ ; Mme X, M. Y et Mme Y sont $O//O$.",
+        "La famille X peut avoir des enfants $A//O$ (groupe A) ou $B//O$ (groupe B), jamais de groupe O.",
+        "La famille Y ne peut avoir que des enfants $O//O$ (groupe O).",
+        "L’enfant de groupe A ne peut donc pas être aux Y : avec ces données, il est aux X. L’enfant de groupe O ne peut pas être aux X : il est aux Y.",
+        "Les médailles désignent donc les bons parents. Or chaque famille a l’enfant qui porte la médaille de l’autre : ce sont les enfants qui ont été échangés, pas les médailles. Il faut les rendre à leurs parents."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie II : géologie (10 points)",
+     "enonce": "En stratigraphie, la datation relative permet de donner une chronologie aux couches de terrains et aux phénomènes géologiques qui les affectent. On cherche à établir à partir des documents la datation relative.\nDocument 1 : coupe géologique d’une région. Document 2 : un des phénomènes géologiques observables sur le document 1.",
+     "figures": [
+      {
+       "src": "annales/svt-2020-3.webp",
+       "alt": "Document 1 : coupe. Socle plissé 1 et 2, couches 3 à 7 au-dessus, grand massif sombre a, filon surmonté du cône b, faille verticale F1, faille inclinée F2 à droite, alluvions 8 et 9 dans la vallée."
+      },
+      {
+       "src": "annales/svt-2020-4.webp",
+       "alt": "Document 2 : couches plissées en une bosse puis un creux. 1 montre le sommet courbe, 2 et 3 les lignes qui montent de ce sommet, 4 la surface du sol, 5 et 6 deux largeurs, 7 la place du titre."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) En exploitant les documents et tes connaissances, classe dans un ordre chronologique les différents phénomènes géologiques qui ont affecté cette région.",
+       "corrige": [
+        "Principes utilisés : superposition (une couche est plus récente que celle qu’elle recouvre) et recoupement (ce qui coupe est plus récent que ce qui est coupé).",
+        "1. Formation du socle (1 et 2), puis plissement de ce socle.",
+        "2. Érosion du socle, puis dépôt en discordance des couches 3, 4, 5, 6 et 7.",
+        "3. Montée du magma a (massif en profondeur) et déformation des couches, qui se bombent au-dessus de lui.",
+        "4. Failles F1 (qui coupe a et les couches) et F2 (qui coupe les couches et le socle). La coupe ne permet pas de les classer l’une par rapport à l’autre.",
+        "5. Érosion et creusement de la vallée, qui tronque F1 ; dépôt des alluvions 8, puis creusement et dépôt des alluvions 9.",
+        "6. Volcanisme b : le filon traverse toutes les couches et le cône repose sur la surface ; sur le dessin, il borde la terrasse 8, il est donc récent. Sa place exacte par rapport à 9 ne se voit pas."
+       ]
+      },
+      {
+       "enonce": "2) Identifie le type de faille représentée en F2.",
+       "corrige": [
+        "Le plan de F2 est incliné vers la droite. Le bloc situé au-dessus du plan (à droite) est le toit.",
+        "Les mêmes limites de couches sont plus basses à droite : le toit est descendu.",
+        "F2 est une faille normale, due à une extension."
+       ]
+      },
+      {
+       "enonce": "3) Identifie et annote le document 2 en reportant les numéros des flèches sur ta copie.",
+       "corrige": [
+        "Le document 2 montre un plissement : un anticlinal et un synclinal.",
+        "1 : charnière (zone de courbure maximale). 2 et 3 : la surface axiale du pli et sa trace jusqu’à la surface ; le dessin ne permet pas de les distinguer avec certitude.",
+        "4 : surface topographique (le relief actuel, façonné par l’érosion).",
+        "5 (flèche en tirets) : le synclinal. 6 (flèche pleine) : l’anticlinal.",
+        "7, titre proposé : les éléments d’un pli (anticlinal et synclinal)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2021",
+   "titre": "Bac 2021 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BAC-BIO-GEO-SE-compresse.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2 (session d’août).",
+    "2 points seront attribués à l’orthographe et à la présentation de la composition.",
+    "Le candidat traitera l’un des deux sujets au choix (sujet 1 ou sujet 2)."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1, première partie : biologie (10 points), exercice 1",
+     "enonce": "La reproduction chez l’Homme. Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.",
+     "figures": [
+      {
+       "src": "annales/svt-2021-1.webp",
+       "alt": "Document 1. Doc. 1a : cellule allongée en coupe, avec une tête ovale (a à son extrémité, b au centre), c entre la tête et la suite, e un petit corps rond, d des organites allongés. Doc. 1b : sphère creuse ; f au centre d’un amas en haut, g la couche interne, h la cavité, i les enveloppes."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Identifie et annote le document 1 (doc. 1a et 1b).",
+       "corrige": [
+        "Doc. 1a : un spermatozoïde (tête et début de la pièce intermédiaire) en coupe longitudinale.",
+        "a : acrosome ; b : noyau ; c : col (jonction entre la tête et la pièce intermédiaire) ; d : mitochondries ; e : centriole.",
+        "Doc. 1b : un follicule mûr de l’ovaire (follicule de De Graaf).",
+        "f : ovocyte II ; g : granulosa (cellules folliculaires) ; h : antrum (cavité pleine de liquide) ; i : thèques (interne et externe)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, première partie : biologie, exercice 2",
+     "enonce": "Les graphiques 1 et 2 du document 2 montrent des courbes traduisant la variation des taux sanguins des hormones hypophysaires et ovariennes au cours du cycle sexuel d’une femme. Mets en relation les graphiques 1 et 2.",
+     "figures": [
+      {
+       "src": "annales/svt-2021-2.webp",
+       "alt": "Graphique 1 : taux sanguins de a (trait plein) et b (pointillés) selon les jours du cycle. Valeurs basses, puis un pic bref vers le 17e jour, plus haut pour b ; a remonte après le 32e jour."
+      },
+      {
+       "src": "annales/svt-2021-3.webp",
+       "alt": "Graphique 2 : c (trait plein) monte jusqu’à un pic vers le 12e jour, redescend, puis fait une seconde bosse vers le 26e jour ; d (pointillés) apparaît après le 16e jour, culmine vers le 26e puis chute."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Identifie les hormones a, b, c et d et précise les organes sécréteurs.",
+       "corrige": [
+        "Graphique 1, deux hormones de l’hypophyse (partie antérieure) : a (trait plein) est la FSH ; b (pointillés), au pic le plus haut, est la LH.",
+        "Graphique 2, deux hormones de l’ovaire : c (trait plein), à deux bosses, est l’œstradiol, sécrété par les follicules puis par le corps jaune.",
+        "d (pointillés), présente seulement dans la seconde partie du cycle, est la progestérone, sécrétée par le corps jaune."
+       ]
+      },
+      {
+       "enonce": "2) Explique l’évolution de leurs taux dans le sang.",
+       "corrige": [
+        "Début du cycle : la FSH fait grandir des follicules, qui sécrètent de plus en plus d’œstradiol.",
+        "Quand l’œstradiol devient très élevé, il exerce un rétrocontrôle positif sur l’hypothalamus et l’hypophyse : on observe le pic de LH (et de FSH), qui déclenche l’ovulation, vers le 17e jour sur ce document.",
+        "Après l’ovulation, le follicule devient le corps jaune : la progestérone monte et l’œstradiol remonte. Ces deux hormones freinent l’hypophyse (rétrocontrôle négatif) : FSH et LH restent basses.",
+        "En fin de cycle, sans fécondation, le corps jaune dégénère : œstradiol et progestérone chutent. Le frein est levé, la FSH remonte et un nouveau cycle commence."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, deuxième partie : géologie (8 points), exercice 1 : géologie du Mali",
+     "enonce": "Document 1 : le barrage de Manantali est l’un des barrages les plus importants au Mali. Construit par une organisation sous-régionale, l’OMVS, à hauteur de 246 milliards de FCFA, il a été mis en service en 1988. Le lac de retenue de Manantali couvre une superficie de $477\\ \\text{km}^2$ et peut contenir un volume de 11 milliards de $\\text{m}^3$ d’eau à l’élévation maximale de 208 m. Les projets d’aménagement de l’ouvrage ont beaucoup insisté sur les nombreux avantages, dont la régulation des débits du fleuve. Le document d’origine montre aussi une photographie du barrage.",
+     "questions": [
+      {
+       "enonce": "En exploitant le document 1 mis en relation avec tes connaissances, nomme le fleuve sur lequel il est construit et explique les impacts environnementaux et sociaux de la construction de ce barrage.",
+       "corrige": [
+        "Le barrage est construit sur le Bafing, la principale branche du fleuve Sénégal. L’OMVS est l’Organisation pour la mise en valeur du fleuve Sénégal.",
+        "Impacts positifs : régulation du débit, électricité, irrigation, réserve d’eau, pêche dans le lac, soutien à la navigation.",
+        "Impacts négatifs sur l’environnement : forêts et terres noyées, faune déplacée, crues naturelles réduites en aval, poissons gênés dans leurs déplacements, plantes aquatiques envahissantes.",
+        "Impacts sociaux : villages déplacés, perte de champs et de lieux de vie, baisse des cultures de décrue en aval, développement de maladies liées à l’eau (paludisme, bilharziose).",
+        "Pour réduire ces effets : réinstaller correctement les populations, lâcher une crue artificielle, surveiller la santé et l’environnement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, deuxième partie : géologie, exercice 2 : profils topographiques et coupes géologiques",
+     "enonce": "Le document 2 représente la carte géologique d’une région. Échelle : 1/10 000.\nLégende : épaisseur de la couche J = 150 m ; épaisseur de la couche T = 200 m ; trait continu : limite de couche ; tirets : courbe de niveau.\nLa cote de la courbe de niveau en haut à gauche est [illisible sur le document].",
+     "figures": [
+      {
+       "src": "annales/svt-2021-4.webp",
+       "alt": "Document 2 : carte géologique. Du nord au sud : couche à traits verticaux, bande C sinueuse, couche J à chevrons, couche T à petits ronds. Courbes de niveau en tirets, cotées 800, 600 et 500. Le trait de coupe AB traverse la carte d’ouest en est."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Calcule la distance réelle AB.",
+       "corrige": [
+        "Mesure $AB$ sur ton document avec une règle, puis multiplie par 10 000 : 1 cm sur la carte représente 100 m.",
+        "Sur une impression au format A4 du sujet, $AB$ mesure environ 13 cm, soit $13 \\times 10\\,000 = 130\\,000$ cm, environ 1,3 km. Sur ton écran la longueur change : c’est la mesure sur le papier d’examen qui compte."
+       ]
+      },
+      {
+       "enonce": "2) Réalise le profil topographique et la coupe géologique suivant le trait de coupe.",
+       "corrige": [
+        "La cote illisible vaut probablement 700 m, entre les courbes 800 et 600, mais ce n’est pas sûr. Les altitudes ci-dessous sont des estimations.",
+        "Observation : les limites de couches suivent les courbes de niveau, donc les couches sont horizontales (structure tabulaire). De bas en haut : $T$, $J$, $C$, puis la couche à traits verticaux (la plus haute et la plus récente).",
+        "Profil de A vers B : A vers 600 m ; petite vallée à l’ouest vers 520 m ; colline vers 690 m ; replat vers 600 m ; vallée étroite à l’est vers 500 m ; remontée jusqu’à B vers 650 m.",
+        "Limites horizontales approchées : couche à traits / $C$ vers 650 m ; $C$ / $J$ vers 550 m. Comme $J$ a 150 m d’épaisseur, $J$ / $T$ est vers 400 m ; la base de $T$ est à 200 m environ.",
+        "Dessine les axes (1 cm pour 100 m en longueur et en hauteur), place les points, trace le profil, puis les limites horizontales. $J$ affleure au fond des vallées ; $T$ reste en profondeur sous la coupe.",
+        "Ajoute les figurés de la carte, le titre, l’orientation, l’échelle et la légende."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, première partie (8 points) : hérédité humaine",
+     "enonce": "Ce sujet 2 est l’autre choix possible.\nLa famille Doumbia est sujette à une anomalie héréditaire, l’hémophilie. Gorgui et Gnélé ont déjà une petite fille parfaitement saine dont tu es le (la) vigile. Ils hésitent à concevoir un nouveau bébé, se disant qu’il sera forcément porteur de l’hémophilie, comme Gorgui et son grand-père Zan.\nDocument 1 : l’hémophilie est une maladie dans laquelle un facteur de coagulation important pour la coagulation sanguine est déficient ou absent. Leur sang ne coagule donc pas normalement. Chez les personnes souffrant de cette maladie, les hémorragies sont donc fréquentes et peuvent s’avérer dangereuses. Le gène responsable de l’hémophilie est localisé sur le chromosome X uniquement, donc absent du chromosome Y. On distingue : l’allèle h responsable de l’hémophilie (récessif) ; l’allèle H normal (dominant).\nDocument 2 : extrait de l’arbre généalogique de la famille Doumbia.",
+     "figures": [
+      {
+       "src": "annales/svt-2021-5.webp",
+       "alt": "Document 2 : Zan (hémophile) et Penda ont deux enfants, Binta et Gorgui (hémophile). Gorgui et Gnélé ont un enfant à venir, marqué d’un point d’interrogation. Aucun cas d’hémophilie dans la famille de Gnélé."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "À partir de tes connaissances, explique à ces parents inquiets que leur enfant (garçon ou fille) ne sera pas hémophile.",
+       "corrige": [
+        "Gorgui est hémophile : il est $X_hY$. Aucun cas n’est connu dans la famille de Gnélé : on admet qu’elle est $X_HX_H$.",
+        "Gamètes de Gorgui : $X_h$ ou $Y$. Gamètes de Gnélé : $X_H$ seulement.",
+        "Filles : $X_HX_h$. Elles ont l’allèle $h$ mais ne sont pas malades, car $H$ domine : on les dit conductrices.",
+        "Garçons : $X_HY$. Ils reçoivent leur X de leur mère et le Y de leur père : ils ne sont ni malades ni porteurs.",
+        "Aucun enfant ne sera hémophile. Ils peuvent consulter un centre de santé pour un conseil génétique, car les filles pourront transmettre l’allèle à leurs propres enfants."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, deuxième partie (10 points) : la lignée humaine",
+     "enonce": "Les documents rassemblent les données paléontologiques sur les principaux représentants des Homininés.\nDocument 1 : évolution anatomique. Document 2 : évolution culturelle.\nSources écrites sous les documents : « Les origines de l’humanité », dossier Pour la Science, janvier 1999 ; de Lumley, « L’Homme premier », éditions Odile Jacob, 1999.",
+     "figures": [
+      {
+       "src": "annales/svt-2021-6.webp",
+       "alt": "Document 1. Australopithecus, habilis, erectus, sapiens : dates -5 à -1,2 ; -2,5 à -1,3 ; -1,8 à -0,2 ; -0,1 à actuel. Tailles 1,20 ; 1,30 ; 1,60 ; 1,70 m. Crânes 400 ; 600 à 700 ; 850 à 1 250 ; 1 400 cm3. Langage articulé probable seulement chez erectus et sapiens."
+      },
+      {
+       "src": "annales/svt-2021-7.webp",
+       "alt": "Document 2. Outils : inconnus chez Australopithecus ; galets taillés chez habilis ; bifaces chez erectus, qui utilise le feu ; lames fines chez sapiens, avec rites funéraires et art."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) À partir des données des documents, indique les caractéristiques qui définissent l’appartenance au genre Homo.",
+       "corrige": [
+        "Bipédie exclusive (l’australopithèque grimpait encore aux arbres).",
+        "Volume du crâne plus grand : au moins $600\\ \\text{cm}^3$, contre environ $400\\ \\text{cm}^3$ chez l’australopithèque.",
+        "Mâchoire en V sur le document (ce caractère existe déjà chez certains australopithèques).",
+        "Présence dans le cerveau d’une aire du langage articulé.",
+        "Fabrication d’outils de pierre taillée."
+       ]
+      },
+      {
+       "enonce": "2) Déduis des documents les grandes lignes de l’évolution du genre Homo.",
+       "corrige": [
+        "Anatomie : la taille moyenne augmente (1,30 m ; 1,60 m ; 1,70 m), le volume du crâne aussi (600 à 700, puis 850 à 1 250, puis $1\\,400\\ \\text{cm}^3$), la face devient moins avancée et le front plus haut.",
+        "Langage : l’aire cérébrale existe dès Homo habilis ; le larynx permet un langage articulé chez Homo erectus et Homo sapiens.",
+        "Culture : les outils se perfectionnent (galets taillés, puis bifaces, puis lames fines). Homo erectus utilise le feu vers 400 000 ans ; Homo sapiens a des rites funéraires et l’art.",
+        "Plusieurs espèces ont pu vivre en même temps : l’évolution n’est pas une simple ligne droite.",
+        "Remarque : le document date Homo sapiens de 0,1 million d’années. Des découvertes plus récentes au Maroc le font remonter à environ 300 000 ans."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2024",
+   "titre": "Bac 2024 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-SVT-TSE-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2.",
+    "Le candidat traitera l’un des deux sujets au choix (sujet 1 ou sujet 2).",
+    "Critères d’évaluation écrits sur le document : pertinence de la production, utilisation correcte des outils de SVT, cohérence de la production, présentation (propreté de la copie, orthographe)."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1, partie 1 : sciences de la vie (10 points), exercice 1 : la transmission des caractères héréditaires (5 points)",
+     "enonce": "Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.\nChez les végétaux, la fécondation, conséquence de la pollinisation croisée, produit des graines qui germent en donnant de nouveaux plants : ce sont des hybrides de première génération F1.\nMendel avait réalisé une hybridation entre pois à graines vertes et graines jaunes. Il obtient en F1 des pois à graines vertes.",
+     "questions": [
+      {
+       "enonce": "1.1) Présente une interprétation génétique des résultats. Ta production sera articulée en trois points : a) caractère étudié ; b) dominance et récessivité ; c) phénotypes, génotypes, gamètes. L’utilisation correcte du vocabulaire génétique et des représentations est demandée.",
+       "corrige": [
+        "Remarque : dans les expériences réelles de Mendel, c’est le jaune qui domine le vert. Ici, on suit les résultats de l’énoncé.",
+        "a) Caractère étudié : la couleur de la graine, avec deux formes (vert et jaune). C’est un monohybridisme.",
+        "b) La F1 est toute verte : l’allèle vert est dominant (noté $V$), l’allèle jaune est récessif (noté $v$). La F1 uniforme montre que les parents étaient de lignée pure.",
+        "c) Parents : [vert] $V//V$ $\\times$ [jaune] $v//v$.",
+        "Gamètes : le parent vert ne donne que $V$, le parent jaune que $v$.",
+        "F1 : 100 % $V//v$, phénotype [vert]. Ce sont des hybrides hétérozygotes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 1 : exercice 2 : la reproduction chez l’Homme (6 points)",
+     "enonce": "On cherche à comprendre les mécanismes à l’origine de la puberté. À partir de 10 ans, des transformations morphologiques et physiologiques apparaissent chez les filles comme chez les garçons. Cette période est appelée puberté. Si les parents évoquent à cette période les modifications comportementales de leurs enfants, ils expliquent rarement l’origine des changements affectant l’appareil reproducteur qui alors se développe et devient fonctionnel.\nDocument 1 : taux de gonadostimulines en fonction de l’âge, chez les filles et les garçons.\nDocument 2 : pour tester le rôle de ces gonadostimulines, des chercheurs ont réalisé des expériences sur des rats, mâles et femelles, n’ayant pas commencé leur puberté. Voici les résultats quelques semaines plus tard.",
+     "tableaux": [
+      {
+       "entetes": [
+        "Document 2 : expériences",
+        "Résultats"
+       ],
+       "lignes": [
+        [
+         "Lot 1 : injection de gonadostimulines",
+         "Développement et fonctionnement des testicules ou des ovaires"
+        ],
+        [
+         "Lot 2 : pas d’injection de gonadostimulines",
+         "Pas de développement des testicules ou des ovaires"
+        ]
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/svt-2024-1.webp",
+       "alt": "Document 1 : gonadostimulines (ng par mL) de 6 à 19 ans. Filles : hausse dès 10 ans, premières règles vers 12 ans, environ 7 à 18 ans. Garçons : hausse dès 11 ans, premières éjaculations vers 14 ans, près de 6 à 19 ans."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1.2) En exploitant les documents et tes connaissances, justifie que les gonades sont responsables du déclenchement du fonctionnement des organes reproducteurs au moment de la puberté par l’apparition des règles et de l’éjaculation et par conséquent le fonctionnement de ces gonades est sous contrôle du cerveau.",
+       "corrige": [
+        "Attention : l’énoncé compte 5 et 6 points pour une partie notée sur 10.",
+        "Document 1 : le taux de gonadostimulines, presque nul dans l’enfance, monte dès 10 ans chez la fille et 11 ans chez le garçon. Les ovaires puis les testicules se développent. Les premières règles apparaissent vers 12 ans et les premières éjaculations vers 14 ans.",
+        "Document 2 : des rats impubères qui reçoivent des gonadostimulines ont des gonades qui se développent et fonctionnent ; sans injection, rien ne se passe. Ces hormones déclenchent donc l’activité des gonades.",
+        "Les gonades actives produisent les gamètes et les hormones sexuelles (œstrogènes et progestérone, testostérone). Ces hormones font fonctionner les organes reproducteurs : règles chez la fille, éjaculation chez le garçon.",
+        "D’après le cours, les gonadostimulines (FSH et LH) sont fabriquées par l’hypophyse, commandée par l’hypothalamus (GnRH). Les deux font partie de l’encéphale : le fonctionnement des gonades est donc sous le contrôle du cerveau."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : sciences de la Terre (8 points), exercice 1 : géologie du Mali (4 points)",
+     "enonce": "Géologie du Mali.",
+     "questions": [
+      {
+       "enonce": "2.1) Décris les grands ensembles géologiques du Mali.",
+       "corrige": [
+        "Le socle ancien (Précambrien) : des roches cristallines et métamorphiques. Il affleure à l’ouest (Kéniéba), au sud (Bougouni, Sikasso) et au nord-est (Adrar des Ifoghas). Celui du sud et de l’ouest porte l’or (roches du Birimien).",
+        "Les couvertures sédimentaires anciennes (Néoprotérozoïque et Paléozoïque) : surtout des grès, des calcaires et des schistes. Elles forment les plateaux mandingues, les falaises de Bandiagara et le grand bassin de Taoudéni au nord. Des filons et des nappes de dolérite les recoupent.",
+        "La chaîne plissée du Gourma et de l’est, où les roches ont été déformées.",
+        "Les bassins du Mésozoïque et du Cénozoïque (Iullemmeden, fossé de Gao) : grès, argiles, calcaires et phosphates, déposés en partie par la mer.",
+        "Les formations récentes (Quaternaire) : alluvions du fleuve Niger et de son delta intérieur, sables et dunes du nord, cuirasses latéritiques."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : exercice 2 : carte et coupe géologique (4 points)",
+     "enonce": "On te présente le document 1 (carte géologique) en vue de réaliser une coupe géologique à main levée, et cela demande de représenter ce que tu as compris de l’analyse de la carte.\nNB : le papier millimétré n’est pas nécessaire. Prendre 1 cm sur la copie pour 100 m sur le terrain.",
+     "figures": [
+      {
+       "src": "annales/svt-2024-2.webp",
+       "alt": "Document 1 : carte géologique. Couches en bandes autour d’un sommet à 640 m : m4 au centre, puis m3 (petits ronds), m2-1, e5 (hachures) et e4 à l’extérieur. Courbes 300, 400 et 600 m. Un trait de coupe ouest-est traverse la colline."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "2.2) Présente les informations importantes sur la structure géomorphologique et le relief tirées de cet extrait de carte géologique (la justification des informations est attendue).",
+       "corrige": [
+        "Relief : une hauteur (butte ou colline) allongée du nord au sud, qui se prolonge vers le sud. Sommet à 640 m, pied vers 300 m à l’ouest et à l’est, soit environ 340 m de dénivelé. Les courbes de niveau espacées de 100 m le montrent. Les courbes en forme de V signalent de petits vallons sur les versants.",
+        "Couches, de la plus ancienne à la plus récente : $e_4$, $e_5$ (Éocène), $m_{2-1}$, $m_3$, $m_4$ (Miocène).",
+        "Structure : les limites des couches suivent à peu près les courbes de niveau, et la plus récente ($m_4$) est au sommet, les plus anciennes en bas. Les couches sont donc horizontales : c’est une structure tabulaire.",
+        "La couche $m_4$ du sommet est un reste d’une couche plus étendue, enlevée ailleurs par l’érosion (butte témoin)."
+       ]
+      },
+      {
+       "enonce": "2.3) Trace sur ta copie d’examen la coupe géologique de cette zone.",
+       "corrige": [
+        "Trace un axe des altitudes : 1 cm pour 100 m, de 200 à 700 m. En longueur, reporte avec une bande de papier les points du trait de coupe de la carte.",
+        "Profil d’ouest en est : départ vers 300 m, montée par 400, 500 puis 600 m, sommet arrondi un peu au-dessus de 600 m (au plus 640 m), descente par 600, 500, 400, 300 m, fin un peu sous 300 m.",
+        "Limites horizontales, altitudes approchées lues sur la carte : $e_4$ / $e_5$ vers 300 m ; $e_5$ / $m_{2-1}$ vers 500 m ; $m_{2-1}$ / $m_3$ vers 550 m ; $m_3$ / $m_4$ vers 590 m.",
+        "Trace ces limites par des traits horizontaux d’un versant à l’autre. Donne à chaque couche un figuré : hachures pour $e_5$, petits ronds pour $m_3$, comme sur la carte, et des figurés différents pour les autres.",
+        "Ajoute le titre, l’orientation (ouest, est), l’échelle et la légende dans l’ordre des âges."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : sciences de la vie (10 points), exercice 1 : la transmission des caractères héréditaires (5 points)",
+     "enonce": "Ce sujet 2 est l’autre choix possible.\nChez les végétaux, la fécondation, conséquence de la pollinisation croisée, produit des graines qui germent en donnant de nouveaux plants : ce sont des hybrides de première génération F1.\nMendel avait réalisé une hybridation entre pois à graines vertes et ridées et pois à graines jaunes et lisses. Il obtient en F1 des pois à graines vertes et ridées.",
+     "questions": [
+      {
+       "enonce": "1.1) Présente une interprétation génétique des résultats. Ta production sera articulée en trois points : a) caractères étudiés ; b) dominance et récessivité ; c) phénotypes, génotypes, gamètes. L’utilisation correcte du vocabulaire génétique et des représentations est demandée.",
+       "corrige": [
+        "Remarque : dans les expériences réelles de Mendel, le jaune et le lisse dominent. Ici, on suit les résultats de l’énoncé.",
+        "a) Deux caractères : la couleur de la graine (verte ou jaune) et son aspect (ridé ou lisse). C’est un dihybridisme.",
+        "b) La F1 est verte et ridée : vert ($V$) domine jaune ($v$) ; ridé ($R$) domine lisse ($r$). Les parents sont de lignée pure.",
+        "c) Parents : [vert, ridé] $V//V\\;R//R$ $\\times$ [jaune, lisse] $v//v\\;r//r$.",
+        "Gamètes : $V\\,R$ pour le premier parent, $v\\,r$ pour le second.",
+        "F1 : 100 % $V//v\\;R//r$, phénotype [vert, ridé] : des doubles hétérozygotes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : exercice 2 : quelques aspects de la génétique humaine (5 points)",
+     "enonce": "On cherche à comprendre la transmission du diabète insulinodépendant dans une famille. Le diabète est un trouble de l’assimilation, de l’utilisation et du stockage des sucres apportés par l’alimentation. Cela se traduit par un taux élevé de glucose dans le sang : on parle d’hyperglycémie. Le diabète de type 1, appelé autrefois diabète insulinodépendant (DID), est habituellement découvert chez les personnes jeunes : enfants, adolescents ou jeunes adultes.\nDocument 1 : arbre généalogique d’une famille anonyme touchée par le DID. Exploite ce document en relation avec tes connaissances.",
+     "figures": [
+      {
+       "src": "annales/svt-2024-3.webp",
+       "alt": "Document 1 : I1 et I2 sains. Leurs enfants II2 à II8 : II2 (femme), II6 et II7 (hommes) malades. II1 sain et II2 ont III1 et III2 saines. II5 et II6 ont III3, III4, III5 sains. III2 et III3 ont IV1 à IV5, dont IV1 et IV5 malades. III5 et III6 ont IV6 à IV9 sains."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1.2) Démontre que le DID est une affection autosomale récessive.",
+       "corrige": [
+        "Les parents I1 et I2 sont sains et ont des enfants malades (II2, II6, II7). Ils portaient donc l’allèle de la maladie sans l’exprimer : il est récessif ($m$), l’allèle normal est $N$.",
+        "Gène sur le chromosome X ? La fille malade II2 serait $X_mX_m$ et son père I1 serait $X_mY$, donc malade. Or il est sain.",
+        "Gène sur le chromosome Y ? Non, car une fille est malade.",
+        "La maladie est donc, dans cette famille, autosomale récessive.",
+        "Remarque : en réalité, le diabète de type 1 dépend de plusieurs gènes et de l’environnement. Le modèle à un seul gène est une simplification de l’exercice."
+       ]
+      },
+      {
+       "enonce": "1.3) Écris les génotypes des individus I1, I2 ; II2, III2, III3.",
+       "corrige": [
+        "Attention : le document dessine un couple entre II5 et II6, qui sont pourtant tous deux enfants de I1 et I2. On lit l’arbre tel qu’il est dessiné.",
+        "I1 et I2 : $N//m$ (sains avec des enfants malades).",
+        "II2 : $m//m$ (malade).",
+        "III2 : $N//m$ (saine, mais elle a reçu $m$ de sa mère II2).",
+        "III3 : $N//m$ (sain ; il a reçu $m$ de son père II6, malade, et il a des enfants malades)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : sciences de la Terre (8 points), exercice 1 : géologie du Mali (3 points)",
+     "enonce": "On veut informer les populations sur l’intérêt des ressources minières du Mali. En effet, le pays est potentiellement riche à cause de ses nombreuses ressources minières dont l’or et le calcaire qui sont présentement exploités.",
+     "questions": [
+      {
+       "enonce": "2.1) Explique l’importance du calcaire pour le Mali dont les grandes villes sont en pleine expansion.",
+       "corrige": [
+        "Le calcaire est la principale matière première du ciment (avec de l’argile) et de la chaux. Les villes qui grandissent ont besoin de beaucoup de ciment pour les maisons, les écoles, les ponts et les barrages.",
+        "Concassé, il sert de gravier pour le béton et les routes.",
+        "En agriculture, il corrige les sols trop acides.",
+        "L’exploiter sur place réduit les importations et les coûts de transport, crée des emplois et des recettes pour l’État et les communes.",
+        "Il faut l’exploiter en limitant les poussières et la destruction des paysages."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : exercice 2 : lignée humaine",
+     "enonce": "Un élève de TSS de ton lycée, curieux de comprendre les SVT, a vu dans un manuel les documents 1 et 2. Tu es appelé à lui expliquer les choses avec un raisonnement scientifique.\nDocument 1 : comparaison des squelettes du gorille et de l’Homme (posture générale au cours de la locomotion et position relative des os ; détail des os du crâne et du bassin).\nDocument 2 : le fossile A est découvert en 1974 en Éthiopie ; il se trouve que c’est le squelette d’un individu adulte qui a vécu entre -4 et -3 Ma.",
+     "figures": [
+      {
+       "src": "annales/svt-2024-4.webp",
+       "alt": "Document 1 : gorille penché appuyé sur ses mains, Homme debout. Gorille : crâne de 450 cm3 à face avancée, trou occipital en arrière, bassin haut. Homme : crâne de 1 550 cm3, trou occipital plus central, bassin court et large."
+      },
+      {
+       "src": "annales/svt-2024-5.webp",
+       "alt": "Document 2 : squelette incomplet du fossile A (crâne en fragments, côtes, bras, bassin, fémur), capacité crânienne d’environ 400 cm3, échelle 20 cm."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "2.2) En utilisant tes connaissances acquises en classe sur la lignée humaine et les documents, commente pour l’élève de la TSS les caractères morphologiques qui font la différence entre le gorille et l’Homme.",
+       "corrige": [
+        "Posture : le gorille avance penché, en s’appuyant sur les mains ; l’Homme marche debout sur deux pieds (bipédie permanente). Ses jambes sont longues par rapport aux bras.",
+        "Capacité crânienne : environ $450\\ \\text{cm}^3$ chez le gorille, $1\\,550\\ \\text{cm}^3$ sur le document chez l’Homme.",
+        "Face : le gorille a des mâchoires très avancées et un front fuyant ; l’Homme a une face plate, un front haut et un menton.",
+        "Trou occipital : vers l’arrière du crâne chez le gorille, plus au centre chez l’Homme, ce qui permet de tenir la tête en équilibre sur une colonne verticale.",
+        "Bassin : haut et étroit chez le gorille ; court, large, en forme de cuvette chez l’Homme."
+       ]
+      },
+      {
+       "enonce": "2.3) Précise le fossile A en justifiant ta réponse, puis la position du fossile A par rapport au gorille et à l’Homme (tu nommeras le genre de A).",
+       "corrige": [
+        "A est un Australopithèque (genre Australopithecus). Sa date, son lieu et son squelette correspondent à Lucy, de l’espèce Australopithecus afarensis.",
+        "Justification : capacité crânienne d’environ $400\\ \\text{cm}^3$, proche de celle d’un grand singe ; bassin large et court et fémur incliné, qui montrent qu’il pouvait marcher debout.",
+        "Position : il est intermédiaire par son anatomie, avec un petit cerveau et une bipédie. Il appartient à la lignée humaine et il est plus proche de l’Homme que le gorille. Il n’est pas pour autant à coup sûr notre ancêtre direct."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2025",
+   "titre": "Bac 2025 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2.",
+    "Le candidat traitera l’un des deux sujets au choix (sujet 1 ou sujet 2).",
+    "Critères de correction écrits sur le document : pertinence de la production, utilisation correcte des outils de SVT, cohérence de la production ; perfectionnement : présentation de la production (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1, partie 1 : biologie (10 points), 1.1 et 1.2",
+     "enonce": "Sciences de la Vie. Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.",
+     "questions": [
+      {
+       "enonce": "1.1) Régulation hormonale et nerveuse (3 points). Présente un texte montrant le rôle du pancréas dans la régulation de la glycémie.",
+       "corrige": [
+        "La glycémie est le taux de glucose dans le sang. Chez une personne en bonne santé, à jeun, elle reste proche de 1 g par litre.",
+        "Le pancréas est à la fois une glande digestive et une glande endocrine. Ses îlots de Langerhans contiennent des cellules qui mesurent la glycémie et libèrent des hormones dans le sang.",
+        "Après un repas, la glycémie monte. Les cellules bêta sécrètent l’insuline : le foie et les muscles stockent le glucose sous forme de glycogène, le tissu adipeux en fait des graisses, les cellules l’utilisent davantage. La glycémie baisse.",
+        "Pendant le jeûne ou un effort, la glycémie baisse. Les cellules alpha sécrètent le glucagon : le foie transforme son glycogène en glucose (glycogénolyse) et fabrique du glucose (néoglucogenèse). La glycémie remonte.",
+        "Conclusion : par ces deux hormones aux effets opposés, et grâce au rétrocontrôle exercé par la glycémie elle-même, le pancréas maintient la glycémie presque constante. Un défaut d’insuline ou de son action provoque le diabète."
+       ]
+      },
+      {
+       "enonce": "1.2) Brassage génétique (3 points). Énonce les trois lois de Mendel.",
+       "corrige": [
+        "Première loi, uniformité des hybrides de première génération : quand on croise deux lignées pures qui diffèrent par un caractère, tous les individus de la F1 sont identiques.",
+        "Deuxième loi, pureté des gamètes (ségrégation des allèles) : chaque gamète ne reçoit qu’un seul allèle de chaque gène. En F2 les caractères des parents réapparaissent (par exemple 3/4 et 1/4 avec dominance).",
+        "Troisième loi, indépendance des caractères : les couples d’allèles se répartissent indépendamment les uns des autres dans les gamètes (vrai pour des gènes situés sur des chromosomes différents)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 1 : biologie, 1.3 la reproduction chez l’homme (4 points)",
+     "enonce": "Deux couples A et B ayant des difficultés à avoir des enfants depuis des années consultent un médecin gynécologue qui leur propose de réaliser les examens suivants.\nExamen 1 : réalisation de spermogramme chez les hommes A et B. Le dénombrement des spermatozoïdes et la mesure du volume du sperme chez les hommes A et B ainsi que chez un homme fertile (sujet témoin) sont représentés dans le document 1.\nExamen 2 : radiographie de l’appareil reproducteur des femmes A et B. Les schémas d’interprétation simplifiés de la radiographie de l’appareil génital réalisée chez les femmes A et B ainsi que chez une femme fertile (sujet témoin) donnent les résultats indiqués dans le document 2.\nConsigne : en exploitant les documents et tes connaissances, réponds aux questions.",
+     "figures": [
+      {
+       "src": "annales/svt-2025-1.webp",
+       "alt": "Document 1 : spermogrammes. Homme A et homme témoin : environ 70 millions de spermatozoïdes par mL et près de 3 mL de sperme. Homme B : très peu de spermatozoïdes, moins de 10 millions par mL, et même volume."
+      },
+      {
+       "src": "annales/svt-2025-2.webp",
+       "alt": "Document 2 : appareils génitaux des femmes A, témoin et B. Trompes, utérus et vagin semblables. Les ovaires du témoin et de la femme B portent des follicules ; ceux de la femme A sont petits, sans follicules visibles."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "a) Indique, en justifiant ta réponse, si les hommes A et B de même que les femmes A et B sont fertiles ou stériles.",
+       "corrige": [
+        "Homme témoin : environ 70 millions de spermatozoïdes par mL et un peu moins de 3 mL de sperme.",
+        "Homme A : mêmes valeurs que le témoin. Il est fertile.",
+        "Homme B : volume normal mais très peu de spermatozoïdes (moins de 10 millions par mL). Il est stérile ou très peu fertile (oligospermie).",
+        "Femme A : trompes et utérus comme le témoin, mais ses ovaires sont petits et ne montrent pas de follicules en croissance. Sans ovulation, elle est stérile.",
+        "Femme B : ovaires avec des follicules, trompes et utérus comme le témoin. Elle est fertile.",
+        "Donc, dans le couple A la difficulté vient de la femme ; dans le couple B elle vient de l’homme."
+       ]
+      },
+      {
+       "enonce": "b) Formule des hypothèses pour remédier à la stérilité constatée chez les couples (AA) et (BB).",
+       "corrige": [
+        "Couple A : si les ovaires ne fonctionnent pas faute d’hormones hypophysaires, on peut supposer qu’une prise en charge hormonale relancerait l’ovulation. Si les ovaires n’ont pas de follicules, il faudrait envisager une procréation médicalement assistée avec un don d’ovocyte.",
+        "Couple B : on peut supposer qu’une procréation médicalement assistée aiderait : concentration des spermatozoïdes puis insémination artificielle, ou fécondation in vitro, avec au besoin injection d’un spermatozoïde dans l’ovocyte.",
+        "Dans les deux cas, seul un médecin dans un centre de santé peut chercher la cause et décider de ce qu’il faut faire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : géologie (8 points), 2.1 géologie du Mali (4 points)",
+     "enonce": "Notre pays est riche en ressources minières, dont l’or et le lithium.",
+     "questions": [
+      {
+       "enonce": "2.1) Après avoir expliqué les impacts de l’exploitation de ces ressources sur notre environnement, propose des mesures de sa restauration.",
+       "corrige": [
+        "Impacts : déforestation et destruction des sols ; puits, fosses et tas de déblais ; pollution des sols et de l’eau par le mercure et le cyanure (surtout pour l’or) ; poussières ; envasement des cours d’eau ; perte de terres agricoles et de pâturages ; grande consommation d’eau et roches stériles (en particulier pour le lithium).",
+        "Restauration : reboucher les fosses et les puits, remodeler le terrain, remettre la terre végétale conservée, reboiser avec des espèces locales.",
+        "Traiter les eaux et les déchets, isoler les résidus toxiques, contrôler régulièrement la qualité de l’eau et des sols.",
+        "Prévenir : interdire le rejet de mercure et de cyanure, faire une étude d’impact avant l’ouverture d’un site, obliger l’exploitant à financer la réhabilitation, sensibiliser les orpailleurs."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : géologie, 2.2 la lignée humaine (4 points)",
+     "enonce": "L’espèce humaine au cours des périodes a été l’objet d’un ensemble de processus évolutifs lui permettant d’acquérir les caractères qui le distinguent aujourd’hui des autres primates, à savoir la bipédie permanente.\nLe document 3 montre la comparaison du squelette de l’Homme actuel, celui de l’australopithèque et celui du chimpanzé.",
+     "figures": [
+      {
+       "src": "annales/svt-2025-3.webp",
+       "alt": "Document 3 : squelettes. Chimpanzé appuyé sur les mains, colonne droite vue de face, bassin haut et étroit, fémur vertical. Australopithèque : bassin court et large, fémur oblique. Homme debout, colonne à plusieurs courbures, bassin court et large, fémur oblique."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "2.2) En exploitant le document 3 et tes connaissances, explique l’évolution qui a abouti à la bipédie permanente chez l’Homme.",
+       "corrige": [
+        "Chimpanzé : il marche souvent à quatre pattes. Colonne vertébrale sans les courbures en S, bassin long et étroit, fémur presque droit.",
+        "Australopithèque : bassin court et large, fémur oblique vers le genou. Il pouvait marcher debout, tout en grimpant encore aux arbres.",
+        "Homme : colonne en S avec quatre courbures, bassin court et large en forme de cuvette qui porte les viscères, fémur oblique qui place les genoux sous le corps.",
+        "On sait aussi que le trou occipital, par où passe la moelle épinière, est placé sous le crâne chez l’Homme et plus en arrière chez le chimpanzé ; le pied humain est voûté avec un gros orteil non opposable.",
+        "Conclusion : la bipédie permanente s’est mise en place progressivement, par des modifications du crâne, de la colonne, du bassin, du fémur et du pied. L’Homme ne descend pas du chimpanzé : ils ont un ancêtre commun."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : biologie (10 points), 1.1 reproduction humaine (5 points)",
+     "enonce": "Sciences de la Vie. Ce sujet 2 est l’autre choix possible.",
+     "figures": [
+      {
+       "src": "annales/svt-2025-4.webp",
+       "alt": "Trois structures de l’ovaire. a : grand follicule creux avec l’ovocyte fixé sur un côté. b : masse pleine et plissée. c : follicule ouvert qui expulse l’ovocyte."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1.1) Décris le cycle biologique représenté par le document (la référence aux éléments (a), (b) et (c) est demandée).",
+       "corrige": [
+        "Le document montre le cycle ovarien, d’environ 28 jours. L’ordre dans le temps est a, puis c, puis b.",
+        "Phase folliculaire (environ du 1er au 14e jour) : sous l’action de la FSH, des follicules grandissent. En (a), le follicule mûr (de De Graaf) a une grande cavité pleine de liquide et contient l’ovocyte entouré de cellules. Il sécrète des œstrogènes.",
+        "Ovulation (vers le 14e jour), en (c) : après le pic de LH, le follicule se rompt et libère l’ovocyte, capté par le pavillon de la trompe.",
+        "Phase lutéale (du 15e au 28e jour), en (b) : le follicule vide devient le corps jaune, qui sécrète de la progestérone et des œstrogènes. Ils préparent l’utérus à la nidation.",
+        "Sans fécondation, le corps jaune régresse, les hormones chutent, les règles surviennent et un nouveau cycle commence. S’il y a grossesse, le corps jaune persiste au début."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : biologie, 1.2 génétique humaine (5 points)",
+     "enonce": "La phénylcétonurie est une maladie héréditaire grave. Le pedigree présente une famille dont certains individus sont affectés par cette maladie.",
+     "figures": [
+      {
+       "src": "annales/svt-2025-5.webp",
+       "alt": "Pedigree sur trois générations. I1 et I2 sains ont trois enfants : II2 sain, II3 fille atteinte, II4 sain. II1 et II2 ont trois enfants sains. II4 et II5, sains, ont six enfants : III4, III7, III9 sains ; III5 (fille), III6 et III8 (garçons) atteints."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1.2) À partir de l’analyse du pedigree, précise avec des preuves la nature de l’allèle responsable de cette maladie et le type de chromosome qui le porte.",
+       "corrige": [
+        "Les parents I1 et I2 sont sains et ont une fille atteinte (II3). L’allèle de la maladie était donc présent chez eux sans s’exprimer : il est récessif. Notons-le $m$, et $N$ l’allèle normal.",
+        "Est-il porté par le chromosome X ? La fille II3 serait $X_mX_m$ et son père I1 serait $X_mY$, donc malade. Or il est sain.",
+        "Est-il porté par le chromosome Y ? Non, puisque des filles sont atteintes.",
+        "L’allèle est donc porté par un autosome : la maladie est autosomale récessive.",
+        "I1, I2, II4 et II5 sont hétérozygotes $N//m$ ; les malades II3, III5, III6 et III8 sont $m//m$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : géologie (8 points), 2.1 géologie du Mali (4 points)",
+     "enonce": "Taoudénit, Bougouni, Bourem, Kéniéba sont reconnus par la richesse de leur sous-sol en minerais.",
+     "questions": [
+      {
+       "enonce": "2.1) Cite pour chacune de ces localités le minerai le plus important exploité et son utilisation.",
+       "corrige": [
+        "Taoudénit : le sel gemme, pour l’alimentation humaine et animale et la conservation des aliments.",
+        "Bougouni : le lithium (minéral appelé spodumène), pour les batteries des téléphones et des véhicules électriques.",
+        "Bourem : les phosphates (vallée du Tilemsi), pour fabriquer des engrais.",
+        "Kéniéba : l’or, pour la bijouterie, les réserves des banques et l’électronique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : géologie, 2.2 cartes et coupes géologiques (4 points)",
+     "enonce": "Couches présentes : $J^1$ : conglomérat ; $C^{1a}$ : grès ; $C^{1b}$ : marne ; $C^2$ : calcaire marneux. Échelle : 1/20 000.\nL’utilisation du papier millimétré n’est pas nécessaire.",
+     "figures": [
+      {
+       "src": "annales/svt-2025-6.webp",
+       "alt": "Carte géologique. À l’ouest, colline cotée 1125 coiffée par C2, entourée de C1b. Au centre, vallée nord-sud avec une rivière, dans C1a, avec J1 au nord. À l’est, C1b. Pendages : 20 degrés vers l’ouest à l’ouest de la vallée, 30 degrés vers l’est à l’est. A à l’ouest, B à l’est."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "2.2) À partir de la carte géologique, trace la coupe géologique suivant l’axe AB.",
+       "corrige": [
+        "Lecture : les traits fins sont les courbes de niveau, espacées de 50 m ; les traits épais séparent les couches. De la plus ancienne à la plus récente : $J^1$, $C^{1a}$, $C^{1b}$, $C^2$.",
+        "Échelles : 1 cm représente 200 m, la même en hauteur qu’en longueur. Donc 100 m font 0,5 cm. Trace un axe vertical gradué à partir de 500 m et reporte avec une bande de papier chaque point où AB coupe une courbe ou une limite.",
+        "Profil d’ouest en est : A vers 970 m ; montée par 1 000, 1 050, 1 100 m jusqu’au sommet (1 125 m) ; descente par 1 100, 1 050, 1 000, 950, 900, 850, 800, 750, 700 m ; fond de la vallée (rivière) un peu sous 700 m ; remontée par 700, 750, 800, 850, 900 m ; B vers 940 m.",
+        "Limites : $C^2$ coiffe la colline du sommet (sa base vers 1 010 m à l’ouest et 1 070 m à l’est). La limite $C^{1b}$ / $C^{1a}$ à l’ouest de la vallée est vers 850 m, avec un pendage de $20^\\circ$ vers l’ouest. La limite $C^{1a}$ / $C^{1b}$ à l’est est vers 750 m, avec un pendage de $30^\\circ$ vers l’est.",
+        "Tracé : à partir de ces points, dessine les limites avec leur pendage. $C^2$ est concordant sur $C^{1b}$, peu incliné vers l’ouest. Sous le grès $C^{1a}$, au cœur, place le conglomérat $J^1$ (il affleure au nord de AB, il est donc en profondeur sur la coupe).",
+        "Résultat : les couches penchent de part et d’autre de la vallée et les plus anciennes sont au centre : c’est un anticlinal dissymétrique, creusé par la rivière (vallée anticlinale, donc relief inversé).",
+        "Termine la coupe : titre, orientation (ouest à gauche, est à droite), échelle, figurés et légende dans l’ordre des âges (grès en pointillés, marne en tirets, calcaire marneux en briques avec tirets, conglomérat en petits ronds)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-geologie-et-biologie--s-bac-2026",
+   "titre": "Bac 2026 : géologie et biologie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/biologie-geologie/12-SCIENCES-EXACTES-TSE/BAC/BK_BAC-BIO-GEO-TSE-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2.",
+    "Le candidat traitera l’un des deux sujets au choix (sujet 1 ou sujet 2).",
+    "Critères de correction écrits sur le document : pertinence de la production, utilisation des outils de SVT, cohérence de la production ; critère de perfectionnement : présentation de la production (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1, partie 1 : biologie (9 points), situations 1 et 2",
+     "enonce": "Sciences de la Vie. Le candidat choisit ce sujet 1 ou le sujet 2 plus bas.",
+     "questions": [
+      {
+       "enonce": "1) Dans un centre de santé communautaire, un agent de santé sensibilise des élèves sur le fonctionnement de la reproduction humaine. Il explique que, lors d’un rapport sexuel, les spermatozoïdes (se déplaçant à une vitesse de 0,05 mm/s) doivent parcourir une certaine distance (20 cm) dans l’appareil reproducteur féminin pour rencontrer le gamète femelle. À partir des informations fournies, calcule le temps (en minutes) nécessaire aux spermatozoïdes pour atteindre le gamète femelle, puis interprète le résultat obtenu dans le contexte de la fécondation. NB : dans les conditions normales de fécondation, le temps de référence pour atteindre le lieu de fécondation varie de 30 à 120 min.",
+       "corrige": [
+        "Distance : $20\\ \\text{cm} = 200\\ \\text{mm}$.",
+        "Temps : $t = \\dfrac{d}{v} = \\dfrac{200}{0{,}05} = 4\\,000\\ \\text{s}$, soit $\\dfrac{4\\,000}{60} \\approx 67$ minutes.",
+        "Ce temps est compris entre 30 et 120 minutes : il est normal. Les spermatozoïdes peuvent atteindre l’ovocyte dans le tiers supérieur de la trompe, lieu de la fécondation.",
+        "La fécondation est possible si un ovocyte s’y trouve (autour de l’ovulation) et si les spermatozoïdes sont assez nombreux et mobiles."
+       ]
+      },
+      {
+       "enonce": "2) Dans un village situé dans la région de Ségou, la famille Niang est confrontée à une situation qui provoque des tensions. M. Niang a d’abord épousé Soumba, une femme atteinte d’albinisme (maladie autosomale récessive). De cette union sont nés trois enfants tous phénotypiquement normaux (non albinos). Après plusieurs années, il épouse une seconde femme, Jamila, de phénotype normal. Cette dernière met au monde un enfant albinos lors de sa première maternité. Désarroi total dans la famille Niang ! Cette situation crée des accusations et des incompréhensions au sein de la famille. À partir de tes connaissances en génétique, explique si les accusations portées contre la 1re épouse (Soumba) sont fondées ou non, et montre (avec des croisements à l’appui) que la naissance d’un enfant albinos dans la seconde union est génétiquement possible.",
+       "corrige": [
+        "Notons $A$ l’allèle normal (dominant) et $a$ l’allèle de l’albinisme (récessif). Un albinos est $a//a$.",
+        "Un enfant albinos reçoit un allèle $a$ de son père et un de sa mère. L’enfant de Jamila vient donc de M. Niang et de Jamila, qui portent chacun $a$. Comme ils sont normaux, ils sont hétérozygotes $A//a$.",
+        "M. Niang n’est pas albinos : sinon tous ses enfants avec Soumba ($a//a$) auraient été albinos.",
+        "Première union : $a//a \\times A//a$. Gamètes de Soumba : $a$. Gamètes de M. Niang : $A$ ou $a$. Enfants : $\\frac{1}{2}$ $A//a$ (normaux, porteurs) et $\\frac{1}{2}$ $a//a$ (albinos). Avoir trois enfants normaux de suite est possible (1 chance sur 8).",
+        "Seconde union : $A//a \\times A//a$. Enfants : $\\frac{1}{4}$ $A//A$, $\\frac{1}{2}$ $A//a$, $\\frac{1}{4}$ $a//a$. À chaque naissance, il y a 1 chance sur 4 d’avoir un enfant albinos.",
+        "Les accusations contre Soumba ne sont pas fondées : elle n’intervient pas dans la formation de l’enfant de Jamila. L’albinisme vient des allèles des deux parents, il n’est la faute de personne."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 1 : biologie, exercice",
+     "enonce": "Après plusieurs grossesses interrompues, une femme consulte un médecin dans un centre de santé. Après quelques examens réalisés, ce dernier lui a prescrit un comprimé à prendre durant un mois et lui promet qu’à l’issue de ce traitement, elle pourra contracter une grossesse qui ira à son terme.\nÀ la fin du traitement, le médecin suit alors l’évolution de son cycle sexuel à travers des dosages d’hormones ovariennes (estradiol et progestérone) afin de comprendre leurs variations. Les résultats obtenus sont présentés sous forme de courbe (figure 1) montrant l’évolution de ces deux hormones au cours d’un cycle.\nÀ partir de l’exploitation de cette figure et de tes connaissances, réponds aux questions.",
+     "figures": [
+      {
+       "src": "annales/svt-2026-1.webp",
+       "alt": "Figure 1 : progestérone (ng/ml, trait plein) et œstradiol (pg/ml, pointillés) sur un cycle de 28 jours. Œstradiol : pic d’environ 250 vers le 12e jour, puis bosse d’environ 130 vers le 21e. Progestérone : presque nulle jusqu’au 13e jour, environ 14 du 21e au 24e, puis chute."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Explique les variations du taux d’estradiol observées après le 14e jour ainsi que l’absence de progestérone (quantité négligeable) avant cette période.",
+       "corrige": [
+        "Lecture : l’estradiol monte jusqu’à un pic d’environ 250 pg/ml vers le 12e jour, puis chute. Après le 14e jour, il remonte un peu (maximum d’environ 130 pg/ml vers le 21e jour) puis diminue jusqu’à la fin du cycle. La progestérone est presque nulle avant le 13e jour, puis atteint environ 14 ng/ml entre le 21e et le 24e jour.",
+        "Vers le 14e jour, l’ovulation a lieu : le follicule mûr libère l’ovocyte, d’où la chute de l’estradiol.",
+        "Le reste du follicule se transforme en corps jaune, qui sécrète de la progestérone et de l’estradiol : l’estradiol remonte.",
+        "En fin de cycle, sans grossesse, le corps jaune régresse : les deux hormones chutent et les règles apparaissent.",
+        "Avant le 14e jour, il n’y a pas encore de corps jaune : les follicules en croissance sécrètent surtout de l’estradiol, d’où la quantité négligeable de progestérone."
+       ]
+      },
+      {
+       "enonce": "2) Dis (en justifiant) si le traitement du médecin a porté fruit.",
+       "corrige": [
+        "Oui, au vu de ces résultats. Le cycle montre un pic d’estradiol avant le milieu du cycle, puis une forte sécrétion de progestérone : il y a eu ovulation et le corps jaune fonctionne bien.",
+        "La progestérone entretient la muqueuse de l’utérus, nécessaire à la nidation et au début de la grossesse. Si les grossesses s’arrêtaient par manque de progestérone, ce problème paraît corrigé.",
+        "La courbe ne permet pas à elle seule de garantir qu’une grossesse ira à son terme : un suivi dans un centre de santé reste nécessaire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : géologie (9 points), situations 1 et 2",
+     "enonce": "Sciences de la Terre.",
+     "questions": [
+      {
+       "enonce": "1) À la suite du nouveau découpage administratif au Mali, des travaux d’aménagement du territoire (implantation de routes, barrages, périmètres agricoles, etc.) dans la région de Ménaka doivent être réalisés avec l’appui des partenaires techniques et financiers (PTF). L’ingénieur chargé de piloter ce projet d’aménagement propose aux PTF deux cartes topographiques pour guider les travaux : carte N° 1 à l’échelle 1/2 000 ; carte N° 2 à l’échelle 1/100 000. Les partenaires doivent choisir la carte la plus adaptée pour planifier efficacement les infrastructures (forages, routes rurales, parcelles agricoles), mais ils hésitent entre ces deux échelles. En te basant sur tes notions en topographie, aide les PTF à choisir la carte la plus appropriée pour ce projet d’aménagement, tout en justifiant clairement ton choix.",
+       "corrige": [
+        "Au 1/2 000, 1 cm sur la carte représente 20 m sur le terrain. Au 1/100 000, 1 cm représente 1 km.",
+        "La carte au 1/2 000 est très détaillée mais couvre une toute petite surface : il en faudrait énormément pour une région entière.",
+        "La carte au 1/100 000 montre de grandes distances : localités, cours d’eau, pistes et grands traits du relief. Elle permet de tracer les routes et de répartir les forages et les parcelles.",
+        "Choix : la carte N° 2 (1/100 000) pour planifier à l’échelle de la région. La carte N° 1 servira ensuite à la réalisation détaillée d’un ouvrage précis (un forage, un barrage, une parcelle)."
+       ]
+      },
+      {
+       "enonce": "2) Dans plusieurs localités du Mali, notamment dans les zones d’orpaillage autour de Gao, Sikasso, Bougouni, Kéniéba et Kangaba, l’exploitation minière constitue une activité économique importante pour les populations. Cependant, elle soulève de nombreuses préoccupations liées à la protection de l’environnement, à la santé et au développement durable. Parmi les conséquences directes de l’orpaillage, un élève énumère les propositions ci-après : a. la rareté des pluies ; b. la dégradation de la couche d’ozone ; c. les tremblements de terre ; d. la pollution des sols et des eaux (mercure, cyanure) ; e. la déforestation ; f. la dégradation des terres agricoles. À partir de tes connaissances, choisis les bonnes réponses parmi les propositions formulées par cet élève et justifie tes choix.",
+       "corrige": [
+        "Les bonnes réponses sont d, e et f.",
+        "d : le mercure et le cyanure, utilisés pour extraire l’or, se répandent dans les sols et les cours d’eau.",
+        "e : on coupe les arbres pour ouvrir les sites, creuser, bâtir des abris et se chauffer.",
+        "f : les trous, les déblais et la perte de la terre fertile rendent les champs inutilisables.",
+        "a, b et c ne sont pas des conséquences directes : la pluie dépend surtout du climat, la couche d’ozone est abîmée surtout par des gaz industriels, et les séismes viennent des mouvements des plaques."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 1, partie 2 : géologie, exercice sur une nouvelle espèce d’Homo",
+     "enonce": "En 2013, une équipe de scientifiques américains, dirigée par Lee Berger, a découvert dans une grotte d’Afrique du Sud plus de 1 500 ossements fossilisés appartenant à une quinzaine de grands Primates. Selon cette équipe, il s’agit d’une nouvelle espèce du genre Homo, baptisée Homo naledi. Mais tous les spécialistes n’approuvent pas cette classification. C’est le cas du paléontologue français Yves Coppens, qui déclarait en 2015 dans le journal Le Monde que cet être n’était pas un Homo mais un australopithèque de plus (citation exacte à lire sur le document d’origine).\nLes documents 1, 2 et 3 donnent quelques caractéristiques retrouvées chez cette nouvelle espèce. Document 1 : comparaison du diamètre de la première molaire d’Homo naledi avec d’autres espèces fossiles. Document 2 : comparaison du volume de l’encéphale d’Homo naledi avec d’autres espèces fossiles. Document 3 : comparaison de l’arcade dentaire de la mandibule inférieure d’Homo naledi avec celle de trois autres primates.",
+     "figures": [
+      {
+       "src": "annales/svt-2026-2.webp",
+       "alt": "Document 1 : diamètre de la première molaire en mm. Homo naledi, environ 11,4 à 12,2 ; heidelbergensis 11,1 à 12,6 ; erectus 12,2 à 13,9 ; habilis 12,5 à 13,7 ; australopithèques 12,7 à 14,7."
+      },
+      {
+       "src": "annales/svt-2026-3.webp",
+       "alt": "Document 2 : volume endocrânien en mL. Homo naledi, environ 450 à 550 ; australopithèques environ 400 à 560 ; Homo habilis environ 550 à 700 ; erectus 550 à 1 250 ; heidelbergensis 900 à 1 300."
+      },
+      {
+       "src": "annales/svt-2026-4.webp",
+       "alt": "Document 3 : mandibules inférieures. Les lignes le long des dents, de la canine à la dernière molaire, sont parallèles chez le chimpanzé et Australopithecus afarensis, obliques chez Homo sapiens et Homo naledi."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "À l’aide de l’exploitation des documents (1 à 3) mise en relation avec tes connaissances, montre que la place de cette nouvelle espèce (Homo naledi) est encore discutable dans le genre Homo. NB : si le volume crânien est supérieur à $600\\ \\text{cm}^3$, l’espèce peut être considérée comme faisant partie du genre Homo.",
+       "corrige": [
+        "Document 1 : la première molaire d’Homo naledi mesure environ 11,4 à 12,2 mm. Elle est petite, comme chez Homo heidelbergensis, et plus petite que chez les australopithèques (environ 12,7 à 14,7 mm). Ce caractère le rapproche du genre Homo.",
+        "Document 2 : son volume endocrânien est d’environ 450 à 550 mL, comme celui des australopithèques (environ 400 à 550 mL), et inférieur à la limite de 600. Ce caractère l’éloigne du genre Homo.",
+        "Document 3 : ses dents sont placées sur des droites obliques, comme chez Homo sapiens, et non parallèles comme chez le chimpanzé et Australopithecus afarensis. Ce caractère le rapproche du genre Homo.",
+        "Conclusion : Homo naledi réunit des caractères d’Homo (dents, arcade) et un caractère d’australopithèque (petit cerveau). C’est une mosaïque de caractères : sa place dans le genre Homo reste discutable."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : biologie (9 points), situations 1 et 2",
+     "enonce": "Sciences de la Vie. Ce sujet 2 est l’autre choix possible.",
+     "figures": [
+      {
+       "src": "annales/svt-2026-5.webp",
+       "alt": "Figure 1 : grille de mots à compléter. Nombre de cases : a) 10, b) 13, c) 12, d) 9, e) 7, f) 7, g) 9, h) 4. Une colonne grise, le mot spécial, traverse les huit lignes : 8e case de a), 10e de b), 6e de c), 3e de d) et e), 5e de f), 4e de g) et h)."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Paul et sa sœur sont tous deux du groupe sanguin [AB]. Paul est malade et a besoin du sang. Les tests ont montré qu’il ne peut pas recevoir du sang de sa sœur. La famille de Paul trouve cette situation très paradoxale. À partir de tes connaissances sur le système ABO, explique à la famille de Paul en quoi cette situation n’est pas paradoxale.",
+       "corrige": [
+        "Attention : avec le seul système ABO, un receveur AB peut recevoir des globules rouges de tous les groupes, et donc de sa sœur AB. L’explication vient d’un autre système.",
+        "Dans le système ABO, Paul porte les antigènes A et B et n’a ni anticorps anti-A ni anticorps anti-B : sa sœur est compatible pour ce système.",
+        "Mais le sang a d’autres groupes, surtout le système Rhésus. Si Paul est Rhésus négatif et sa sœur Rhésus positif, il ne doit pas recevoir son sang : il fabriquerait des anticorps anti-Rhésus, dangereux surtout en cas de nouvelle transfusion.",
+        "Deux frère et sœur peuvent avoir des Rhésus différents, car ils ne reçoivent pas forcément les mêmes allèles de leurs parents. La situation n’est donc pas paradoxale."
+       ]
+      },
+      {
+       "enonce": "2.1) Définitions proposées : a) hormone sécrétée par les reins (médullosurrénale) en cas d’hypotension sous l’influence du nerf orthosympathique et possédant un effet vasodilatateur et cardio-accélérateur ; b) nom du phénomène qui permet la différenciation des spermatides en spermatozoïdes ; c) hormone sexuelle sécrétée par les testicules ; d) libération de l’ovule ; e) différentes versions d’un même gène ; f) sujet issu du croisement de deux parents différents ; g) caractère visible ou apparent chez un individu ; h) organe régulateur de la glycémie et siège de la glycogénogenèse. À partir de tes connaissances, reproduis sur ta copie la grille de la figure 1 et complète-la en associant chaque définition au terme approprié.",
+       "corrige": [
+        "Attention, la définition a) contient deux erreurs : la médullosurrénale fait partie des glandes surrénales, placées au-dessus des reins, et non des reins ; l’adrénaline provoque surtout une vasoconstriction, qui fait remonter la pression.",
+        "a) ADRÉNALINE (10 lettres) ; b) SPERMIOGENÈSE (13) ; c) TESTOSTÉRONE (12) ; d) OVULATION (9).",
+        "e) ALLÈLES (7) ; f) HYBRIDE (7) ; g) PHÉNOTYPE (9) ; h) FOIE (4)."
+       ]
+      },
+      {
+       "enonce": "2.2) Identifie le « mot spécial » de la figure 1 et précise son origine (organe sécréteur), son organe cible et son rôle dans la régulation de la glycémie.",
+       "corrige": [
+        "La colonne grise donne, de haut en bas : I, N, S, U, L, I, N, E. Le mot spécial est INSULINE.",
+        "Origine : les cellules bêta des îlots de Langerhans du pancréas.",
+        "Organes cibles : surtout le foie, mais aussi les muscles et le tissu adipeux.",
+        "Rôle : c’est l’hormone hypoglycémiante. Elle fait entrer le glucose dans les cellules, favorise sa mise en réserve (glycogène, graisses) et freine sa libération par le foie."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 1 : biologie, exercice",
+     "enonce": "Dans une ville du Mali, deux élèves, Paul et Tedy, souhaitent débuter un élevage de lapins pour améliorer leurs revenus scolaires. Ils achètent chacun au marché chez un même éleveur un couple de lapins (un mâle et une femelle), tous deux à pelage blanc.\nAprès plusieurs reproductions : Paul obtient uniquement des lapereaux à pelage blanc ; Tedy obtient des lapereaux à pelage blanc et d’autres à pelage gris. Surpris, Tedy accuse l’éleveur de lui avoir vendu des lapins « peints en blanc » et donc malhonnêtes.",
+     "questions": [
+      {
+       "enonce": "Sachant que la couleur du pelage des lapins est codée par un gène autosomal, explique à Tedy que ces résultats obtenus sont génétiquement bien possibles. NB : tu justifieras ta réponse à l’aide de croisements génétiques expliquant les résultats obtenus chez chacun des deux élèves.",
+       "corrige": [
+        "Chez Tedy, deux parents blancs ont des petits gris : les parents portaient l’allèle gris sans le montrer. Le gris est donc récessif et le blanc dominant. Notons $B$ (blanc) et $b$ (gris).",
+        "Couple de Tedy : $B//b \\times B//b$. Chaque parent donne $B$ ou $b$. Petits : $\\frac{1}{4}$ $B//B$, $\\frac{1}{2}$ $B//b$, $\\frac{1}{4}$ $b//b$. On attend $\\frac{3}{4}$ de blancs et $\\frac{1}{4}$ de gris.",
+        "Couple de Paul : au moins un parent est homozygote $B//B$. Par exemple $B//B \\times B//b$ : petits $B//B$ ou $B//b$, tous blancs. Même résultat avec $B//B \\times B//B$.",
+        "Les lapins de Tedy n’étaient donc pas peints : ils sont blancs mais hétérozygotes. L’éleveur n’est pas forcément malhonnête."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : géologie (9 points), situation 1",
+     "enonce": "Sciences de la Terre.",
+     "questions": [
+      {
+       "enonce": "1) Dans le cadre du nouveau découpage administratif, des travaux d’aménagement (implantation de routes, barrages, périmètres agricoles, etc.) du territoire dans la région de Taoudéni au Mali doivent être réalisés. Pour cela, des techniciens doivent utiliser des cartes pour étudier le relief. Cependant, ils constatent que représenter fidèlement le relief sur une surface plane pose des difficultés. À partir de tes connaissances, identifie les deux modèles possibles de représentation du relief (avec schémas illustratifs à l’appui), puis précise celui qui est aujourd’hui abandonné en expliquant les raisons de cet abandon au profit de l’autre.",
+       "corrige": [
+        "Modèle 1 : les hachures. Ce sont de petits traits dessinés dans le sens de la pente, d’autant plus serrés et épais que la pente est forte. Schéma : dessine une colline vue de dessus, avec de courts traits qui partent du sommet vers le bas, comme des rayons.",
+        "Modèle 2 : les courbes de niveau. Une courbe de niveau relie les points de même altitude. Schéma : dessine pour la même colline des courbes fermées emboîtées, cotées par exemple 100, 120, 140 m (données fictives) ; elles sont serrées sur le versant raide et écartées sur le versant doux.",
+        "Les hachures sont aujourd’hui abandonnées : elles ne donnent pas l’altitude des points, permettent mal de mesurer les pentes et surchargent la carte.",
+        "Les courbes de niveau donnent les altitudes, permettent de calculer les pentes et de tracer des profils topographiques, tout en laissant la carte lisible."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2, partie 2 : géologie, exercice sur la place de l’Homme",
+     "enonce": "Lors d’un débat scientifique, certains élèves affirment que l’Homme est totalement différent des autres animaux, tandis que d’autres soutiennent qu’il partage des liens de parenté avec les grands primates comme le chimpanzé. Pour trancher cette discussion, le professeur propose l’étude de documents scientifiques (comparaison anatomique, génétique et fossile) afin de mieux comprendre la place de l’Homme dans le règne animal et les liens de parenté qu’il entretient avec les autres primates.\nDocument 1 : quelques données anatomiques et biologiques. Document 2 : chromosomes non homologues 2p et 2q chez les trois singes et chromosome 2 chez l’Homme. NB : le nombre total de chromosomes est de 48 chez les singes et 46 chez l’Homme.",
+     "figures": [
+      {
+       "src": "annales/svt-2026-6.webp",
+       "alt": "Document 1 : tableau comparant chimpanzé, orang-outang, gorille et Homme. Capacité crânienne : 380 à 440, 385 à 490, 450 à 625 et 1 100 à 1 700 cm3. Seul l’Homme se tient bien droit et n’a pas de gros orteil opposable. Vie en groupe, sauf l’orang-outang, variable."
+      },
+      {
+       "src": "annales/svt-2026-7.webp",
+       "alt": "Document 2 : les petits chromosomes 2p et les chromosomes 2q de l’orang-outang, du gorille et du chimpanzé, à côté du grand chromosome 2 de l’Homme, dont les deux parties ressemblent à 2p et 2q."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "À partir de l’exploitation des documents 1 et 2 et de tes connaissances, précise la place de l’Homme dans le règne animal puis dégage les caractéristiques du plus récent ancêtre commun entre l’Homme et son plus proche parent.",
+       "corrige": [
+        "Place : règne animal, embranchement des Cordés (vertébrés), classe des Mammifères, ordre des Primates, famille des Hominidés, genre Homo, espèce Homo sapiens.",
+        "Document 1 : comme les grands singes, l’Homme a des mains à cinq doigts avec un pouce opposable et vit en groupe. Il s’en distingue par la station bien droite et la bipédie, un crâne plus grand (1 100 à 1 700 cm3), une face peu avancée et un gros orteil non opposable.",
+        "Document 2 : le chromosome 2 humain correspond à la mise bout à bout des chromosomes 2p et 2q des singes. Cette fusion explique le passage de 48 à 46 chromosomes. Les bandes montrent une forte parenté.",
+        "Le plus proche parent de l’Homme est le chimpanzé (ce que confirment les comparaisons de l’ADN). L’Homme ne descend pas du chimpanzé : ils ont un ancêtre commun.",
+        "Cet ancêtre commun était un primate sans queue, à pouce opposable et ongles plats, vivant sans doute en groupe, avec 48 chromosomes (2p et 2q séparés). On peut supposer qu’il avait un cerveau de taille proche de celui du chimpanzé, un gros orteil opposable et une bipédie seulement occasionnelle."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

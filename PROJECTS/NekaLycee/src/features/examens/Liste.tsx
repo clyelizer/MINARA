@@ -1,35 +1,56 @@
 import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { CLASSES, classe as trouver, matiere, matieresDe, pluriel, ressourcesDeClasse, type Ressource } from '@/data'
+import { CLASSES, classe as trouver, pluriel } from '@/data'
 import { useClasse } from '@/store/profil'
 import type { Tentative } from '@/store/db'
-import { Avis, EnTete, Icone, ProvenanceRessource, Vide } from '@/ui'
+import { Avis, EnTete, Icone, Rail, Vide } from '@/ui'
 import { duree, ecoule, restant } from './chrono'
 import { aRepondu, useTentatives } from './tentatives'
-import { etapes, sujet, sujetsDe, type Sujet } from './sujets.demo'
+import { estBac, etapes, sujet, sujetsDe, type Sujet } from './sujets.demo'
 
 export const Demo = () => <span className="prov at"><Icone nom="warning-circle" />Brouillon, à relire par un enseignant</span>
 const jour = (ms: number) => new Date(ms).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+
+const hote = (u: string) => new URL(u).hostname.replace(/^www\./, '')
+export const Origine = ({ s }: { s: Sujet }) => s.source ? <span className="prov"><Icone nom="info" /><span>Énoncé recopié depuis <a href={s.source.url} target="_blank" rel="noopener noreferrer">{hote(s.source.url)}</a>. Corrigé NekaLycee, à relire par un enseignant.</span></span> : null
+
+export const CarteSujet = ({ s }: { s: Sujet }) => <li><article className="a-marge exa-carte">
+  <div className="marge">{s.annee ? <strong>{s.annee}</strong> : <><strong>{etapes(s).length}</strong>questions</>}</div>
+  <div className="corps"><p className="petit second">{s.matiere}</p><h3><Link to={`/examens/${s.id}`}>{s.titre}</Link></h3>
+    <p className="petit second exa-plan">{s.exercices.map((e) => e.titre).join(', ')}</p>
+    <p className="petit">{pluriel(etapes(s).length, 'question')}, corrigé compris</p>
+    <Link className="btn" to={`/examens/${s.id}`} aria-label={`Ouvrir le sujet : ${s.titre}`}>Ouvrir le sujet</Link></div>
+</article></li>
+
+/** Alterne les matières, pour que le début du carrousel montre un peu de tout. */
+export function alterner<T>(l: T[], cle: (x: T) => string): T[] {
+  const g = new Map<string, T[]>()
+  for (const x of l) g.set(cle(x), [...(g.get(cle(x)) ?? []), x])
+  const t = [...g.values()]
+  return Array.from({ length: Math.max(0, ...t.map((x) => x.length)) }, (_, i) => t.flatMap((x) => x[i] ?? [])).flat()
+}
+
+function RailSujets({ titre, sous, genre, liste, classe }: { titre: string; sous: string; genre: 'bac' | 'app'; liste: Sujet[]; classe: string }) {
+  const [mat, setMat] = useState('')
+  const matieres = [...new Set(liste.map((s) => s.matiere))].sort((a, b) => a.localeCompare(b, 'fr'))
+  const choix = matieres.includes(mat) ? mat : ''
+  const vus = choix ? liste.filter((s) => s.matiere === choix) : alterner(liste, (s) => s.matiere)
+  return <div className="exa-rail">
+    <Rail titre={titre} filtre={matieres.length > 1 && <label className="champ exa-selecteur"><span>Matière</span><select className="saisie" value={choix} onChange={(e) => setMat(e.target.value)}><option value="">Toutes</option>{matieres.map((m) => <option key={m}>{m}</option>)}</select></label>} sous={sous} quoi="Sujets" tout={{ vers: `/examens/tous?genre=${genre}&classe=${classe}${choix ? `&matiere=${encodeURIComponent(choix)}` : ''}`, texte: `Voir tout (${vus.length})` }}>{vus.slice(0, 12).map((s) => <CarteSujet key={s.id} s={s} />)}</Rail>
+  </div>
+}
 
 export function Liste() {
   const profil = useClasse()
   const [params, setParams] = useSearchParams()
   const vue = trouver(params.get('classe')) ?? profil ?? CLASSES[0]
   const terminale = vue.niveau === 'TERM'
-  const sujets = sujetsDe(vue.id)
-  const matieresNotres = [...new Set(sujets.map((x) => x.matiere))].sort((a, b) => a.localeCompare(b, 'fr'))
-  const [notre, setNotre] = useState(''), [n2, setN2] = useState(8)
-  const affiches = sujets.filter((x) => !matieresNotres.includes(notre) || x.matiere === notre)
-  const [choix, setChoix] = useState('')
-  const [n, setN] = useState(12)
-  const tous = terminale ? ressourcesDeClasse(vue.id).filter((r) => r.type === 'exam' && r.url) : []
-  const matieresSujets = matieresDe(vue.id).filter((m) => tous.some((r) => r.matieres.includes(m.id)))
-  const annales = tous.filter((r) => !matieresSujets.some((m) => m.id === choix) || r.matieres.includes(choix))
+  const tous = sujetsDe(vue.id), bac = tous.filter(estBac).sort((a, b) => (b.annee ?? 0) - (a.annee ?? 0)), notres = tous.filter((s) => !estBac(s))
   const { donnees: tentatives, erreur } = useTentatives()
   const ouvertes = (tentatives ?? []).filter((t) => !t.fin && sujet(t.examen))
   const rendues = (tentatives ?? []).filter((t) => t.fin && t.classe === vue.id && sujet(t.examen))
   return (<>
-    <EnTete titre="Examens" sous={terminale ? 'Entraînements et annales du bac' : 'Devoirs et compositions pour t’entraîner'}>
+    <EnTete titre="Examens" sous={terminale ? 'Sujets du bac et entraînements' : 'Devoirs et compositions pour t’entraîner'}>
       <label className="champ exa-selecteur"><span>Classe affichée</span>
         <select className="saisie" value={vue.id} onChange={(e) => setParams(e.target.value === profil?.id ? {} : { classe: e.target.value }, { replace: true })}>
           {CLASSES.map((c) => <option key={c.id} value={c.id}>{c.nom}</option>)}
@@ -41,22 +62,10 @@ export function Liste() {
       {ouvertes.length > 0 && <section className="exa-bloc" aria-labelledby="exa-cours"><h2 id="exa-cours">En cours</h2>
         <ul className="lignes">{ouvertes.map((t) => <LigneOuverte key={t.id} t={t} s={sujet(t.examen)!} />)}</ul></section>}
 
-      <section className="exa-bloc" aria-labelledby="exa-sujets"><h2 id="exa-sujets">{terminale ? 'Composer dans l’application' : 'Devoirs et compositions'}</h2>
-        {matieresNotres.length > 1 && <label className="champ exa-selecteur"><span>Matière</span><select className="saisie" value={notre} onChange={(e) => { setNotre(e.target.value); setN2(8) }}><option value="">Toutes</option>{matieresNotres.map((m) => <option key={m}>{m}</option>)}</select></label>}
-        {sujets.length ? <><ul className="exa-cartes">{affiches.slice(0, n2).map((s) => <li key={s.id}><article className="a-marge">
-          <div className="marge"><strong>{etapes(s).length}</strong>questions</div>
-          <div className="corps"><h3 className="titre-2l">{s.titre}</h3><p className="petit second">{s.type}, {s.matiere.toLowerCase()}</p><Demo />
-            <Link className="btn" to={`/examens/${s.id}`} aria-label={`Voir le sujet : ${s.titre}`}>Voir le sujet</Link></div>
-        </article></li>)}</ul>
-          {affiches.length > n2 && <button type="button" className="btn" onClick={() => setN2(n2 + 8)}>Voir la suite, {affiches.length - n2} de plus</button>}</> : <Vide>{terminale ? `Pas encore de sujet à composer dans l’application pour ${vue.nom}.${annales.length ? ' Entraîne-toi avec les sujets du bac ci-dessous.' : ''}` : `Aucun devoir disponible pour ${vue.nom}. Tu peux afficher une autre classe avec le menu ci-dessus.`}</Vide>}
-      </section>
-
-      {terminale && <section className="exa-bloc" aria-labelledby="exa-annales"><div><h2 id="exa-annales">Sujets du bac</h2><p className="second petit">De vrais sujets, hébergés par d’autres sites. Une connexion est nécessaire.</p></div>
-        {matieresSujets.length > 1 && <label className="champ exa-selecteur"><span>Matière</span><select className="saisie" value={choix} onChange={(e) => { setChoix(e.target.value); setN(12) }}><option value="">Toutes</option>{matieresSujets.map((m) => <option key={m.id} value={m.id}>{m.nom}</option>)}</select></label>}
-        {annales.length ? <><ul className="exa-cartes">{annales.slice(0, n).map((r) => <Annale key={r.id} r={r} classe={vue.id} />)}</ul>
-          {annales.length > n && <button type="button" className="btn" onClick={() => setN(n + 12)}>Voir la suite, {annales.length - n} de plus</button>}</> : <Vide>Aucun sujet recensé pour {vue.nom}.</Vide>}
-        <Link to={`/examens/regles?classe=${vue.id}`}>Coefficients, durées et règles d’admission</Link>
-      </section>}
+      {terminale && (bac.length ? <RailSujets titre="Sujets du bac" sous="Les vrais énoncés, à lire et à composer ici" genre="bac" liste={bac} classe={vue.id} />
+        : <section className="exa-bloc"><h2>Sujets du bac</h2><Vide action={<Link className="btn" to={`/examens/tous?genre=bac&classe=${vue.id}`}>Voir les sujets recensés</Link>}>Aucun sujet du bac n’est encore recopié pour {vue.nom}.</Vide></section>)}
+      {notres.length ? <RailSujets titre={terminale ? 'Composer dans l’application' : 'Devoirs et compositions'} sous="Sujets originaux de NekaLycee, avec corrigé" genre="app" liste={notres} classe={vue.id} /> : <Vide>Aucun sujet à composer pour {vue.nom}.</Vide>}
+      {terminale && <Link to={`/examens/regles?classe=${vue.id}`}>Coefficients, durées et règles d’admission</Link>}
 
       {rendues.length > 0 && <section className="exa-bloc" aria-labelledby="exa-hist"><h2 id="exa-hist">Copies rendues</h2>
         <ul className="lignes">{rendues.map((t) => { const s = sujet(t.examen)!; const revoir = Object.values(t.autoevaluation ?? {}).filter((v) => v === 'a_revoir').length; return (
@@ -75,17 +84,3 @@ export function etatOuverte(t: Tentative, s: Sujet) {
 const LigneOuverte = ({ t, s }: { t: Tentative; s: Sujet }) => (
   <li className="ligne"><Link to={`/examens/${s.id}/composer`}><Icone nom="note-pencil" /><span className="txt"><strong>Reprendre : {s.titre}</strong><span>{etatOuverte(t, s)}</span></span><Icone nom="caret-right" /></Link></li>
 )
-
-function Annale({ r, classe }: { r: Ressource; classe: string }) {
-  const site = new URL(r.url!).hostname.replace(/^www\./, '')
-  const mat = r.matieres.map(matiere).find((m) => m?.classe === classe)
-  return (
-    <li><article className="a-marge"><div className="marge">{r.annees ?? 'Années à vérifier'}</div>
-      <div className="corps"><h3 className="titre-2l">{r.titre}</h3><p className="petit second">{[mat?.nom, r.auteur, r.pays && `programme : ${r.pays}`].filter(Boolean).join(', ')}</p>
-        <p className="petit second">{{ oui: 'Corrigés proposés par le site', origine_non_verifiee: 'Corrigés d’origine non vérifiée', non: 'Corrigés non signalés' }[r.corrige]}</p>
-        <ProvenanceRessource r={r} />
-        <a className="btn" href={r.url} target="_blank" rel="noopener noreferrer" aria-label={`Ouvrir ${site} dans un nouvel onglet : ${r.titre}`}><Icone nom="arrow-square-out" />Ouvrir {site}</a>
-        {r.urlCorrige && <a className="btn discret" href={r.urlCorrige} target="_blank" rel="noopener noreferrer" aria-label={`Voir le corrigé dans un nouvel onglet : ${r.titre}`}>Voir le corrigé</a>}</div>
-    </article></li>
-  )
-}

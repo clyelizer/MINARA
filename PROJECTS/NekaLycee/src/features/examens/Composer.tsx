@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import type { Tentative } from '@/store/db'
 import { Avis, Chargement, EnTete, Icone, Tiroir } from '@/ui'
-import { FormuleBloc, Texte } from '@/ui/Texte'
+import { CorpsExercice, Paragraphes } from './Enonce'
 import { ecoule, horloge, palier, restant } from './chrono'
 import { AvecTexte } from './AvecTexte'
 import { etapes, type Sujet } from './sujets.demo'
@@ -114,8 +114,8 @@ function Epreuve({ s, t }: { s: Sujet; t: Tentative }) {
     <div className="exa-epreuve">
       <article className="a-marge exa-enonce">
         <div className="marge">Exercice<strong>{e.numeroExercice}</strong></div>
-        <div className="corps"><h2>{e.exercice.titre}</h2><p><Texte>{e.exercice.enonce}</Texte></p>{e.exercice.formule && <FormuleBloc tex={e.exercice.formule} />}
-          <h3 ref={titreQ} tabIndex={-1}>Question {e.numero}</h3><p className="question"><Texte>{q.enonce}</Texte></p></div>
+        <div className="corps"><h2>{e.exercice.titre}</h2><CorpsExercice e={e.exercice} />
+          <h3 ref={titreQ} tabIndex={-1}>Question {e.numero}</h3><Paragraphes className="question" t={q.enonce} /></div>
       </article>
       <div className="exa-reponse">
         <label className="champ"><span>Ta réponse</span><textarea className="saisie" value={reponses[q.id] ?? ''} readOnly={bloque} maxLength={10000} onChange={(x) => repondre(q.id, x.target.value)} /></label>

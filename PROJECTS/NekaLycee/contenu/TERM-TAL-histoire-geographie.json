@@ -16172,6 +16172,89 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TAL-histoire-geographie--s-bac-2025",
+   "titre": "Bac 2025 : histoire-géographie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/histoire-geographie/12-ARTS-LANGUES-LETTRES-TLL-TAL/BAC/BK_BAC-HIST-GEO-TAL-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 2 heures, coefficient 2. L’en-tête porte par erreur « Philosophie » alors que le sujet est bien l’épreuve d’histoire-géographie.",
+    "Le candidat traitera l’un des groupes de sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Premier groupe, A : Histoire (15 points)",
+     "enonce": "Contexte d’évaluation : les années 1930 marquent la détérioration des relations internationales. L’arrivée au pouvoir d’Adolf Hitler exacerbe les crises dans le monde.",
+     "questions": [
+      {
+       "enonce": "Montre que les crises qui ont éclaté de 1931 à 1937 à travers le monde sont les prémices de la Deuxième Guerre mondiale.",
+       "corrige": [
+        "Analyse du sujet : « prémices » veut dire premiers signes. Il faut présenter les crises de 1931 à 1937, pas la guerre elle-même, et montrer comment elles la préparent.",
+        "Problématique : en quoi les agressions et les tensions de 1931 à 1937 annoncent-elles la Deuxième Guerre mondiale ?",
+        "Introduction rédigée : « Après la Première Guerre mondiale, la Société des Nations devait garantir la paix. Mais la crise économique de 1929 a favorisé les régimes autoritaires et la volonté de revanche. De 1931 à 1937, les crises se multiplient en Asie, en Afrique et en Europe. Comment préparent-elles la Deuxième Guerre mondiale ? Nous verrons les premières agressions, puis le défi lancé par Hitler, enfin la formation des camps. »",
+        "I. Les premières agressions. En 1931, le Japon envahit la Mandchourie, en Chine ; condamné par la SDN, il la quitte. En 1935-1936, l’Italie de Mussolini conquiert l’Éthiopie, État membre de la SDN ; les sanctions restent faibles.",
+        "II. Hitler défie l’ordre de Versailles. Chancelier en 1933, il retire l’Allemagne de la SDN la même année, rétablit le service militaire obligatoire en 1935 et remilitarise la Rhénanie en 1936, sans réaction militaire de la France ni du Royaume-Uni.",
+        "III. La formation des camps. La guerre d’Espagne, commencée en 1936, voit l’Allemagne et l’Italie aider Franco, et l’URSS aider les républicains : elle sert de terrain d’essai. En 1936 naissent l’axe Rome-Berlin et le pacte anti-Komintern entre l’Allemagne et le Japon, que l’Italie rejoint en 1937. La même année, le Japon lance une grande guerre contre la Chine.",
+        "Bilan : la SDN est impuissante, les démocraties reculent, les agresseurs s’enhardissent et s’allient. La suite le confirme : annexion de l’Autriche et accords de Munich en 1938, puis invasion de la Pologne en septembre 1939.",
+        "Conclusion rédigée : « Les crises de 1931 à 1937 ne sont pas des événements isolés. Elles montrent la faiblesse de la sécurité collective et rapprochent l’Allemagne, l’Italie et le Japon. En laissant faire, les autres puissances ont encouragé de nouvelles agressions, qui ont mené à la guerre en 1939. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Premier groupe, B : Géographie (5 points)",
+     "enonce": "Question de géographie sur le Mali.",
+     "questions": [
+      {
+       "enonce": "Cite les formes de relief du Mali avec deux exemples pour chaque cas.",
+       "corrige": [
+        "Les plaines, étendues basses et plates : le delta intérieur du Niger et la plaine du Gondo.",
+        "Les plateaux, étendues assez plates mais élevées : les plateaux mandingues et le plateau de Bandiagara (on peut aussi citer le plateau de Sikasso).",
+        "Les massifs et monts : les monts Hombori, avec le Hombori Tondo (1 155 m, point le plus haut du pays), et l’Adrar des Ifoghas.",
+        "Les falaises, pentes très raides : la falaise de Bandiagara et la falaise de Tambaoura."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Deuxième groupe, A : Géographie (15 points)",
+     "enonce": "Contexte d’évaluation : aujourd’hui les industries de transformation se multiplient au Mali. Plusieurs zones dites « zones industrielles » sont dédiées à ces industries.",
+     "questions": [
+      {
+       "enonce": "Décris les différents types d’industries maliennes.",
+       "corrige": [
+        "Analyse du sujet : une industrie transforme des matières premières en produits, avec des machines. « Décrire les types » demande un classement avec des exemples et des lieux.",
+        "Problématique : quelles sont les grandes branches de l’industrie malienne, et quelles sont leurs limites ?",
+        "Introduction rédigée : « L’économie du Mali repose d’abord sur l’agriculture, l’élevage et l’or. L’industrie, qui transforme les matières premières, reste modeste mais se développe, surtout autour de Bamako. Nous présenterons ses principaux types, puis ses difficultés. »",
+        "I. Les industries agroalimentaires : sucreries de la zone de l’Office du Niger, huileries qui pressent la graine de coton (comme à Koutiala), minoteries, rizeries, laiteries, boissons.",
+        "II. Les industries textiles : usines d’égrenage du coton de la CMDT dans le sud et l’ouest, filature et tissage (comme la COMATEX à Ségou). Une petite partie seulement de la fibre est transformée sur place.",
+        "III. Les industries des matériaux de construction et chimiques : cimenteries (Diamou, Dio), savons, peintures, matières plastiques.",
+        "IV. Les industries extractives et l’énergie : mines d’or (Loulo, Sadiola, Fekola, Syama), lithium à Goulamina, production d’électricité par les barrages de Sélingué et Manantali et par des centrales.",
+        "Localisation : surtout Bamako et ses environs, puis des villes comme Ségou, Koutiala et Sikasso. Limites : énergie chère et coupures, enclavement, manque de capitaux et de techniciens, concurrence des produits importés, insécurité, arrêt ou difficultés de certaines usines.",
+        "Conclusion rédigée : « L’industrie malienne est variée mais encore faible et mal répartie. Avec une énergie fiable, des investissements et des travailleurs formés, elle pourrait transformer davantage les produits du pays et créer des emplois. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Deuxième groupe, B : Histoire (5 points)",
+     "enonce": "Question d’histoire sur l’Organisation des Nations Unies (O.N.U.).",
+     "questions": [
+      {
+       "enonce": "Cite les objectifs et les principes de l’O.N.U.",
+       "corrige": [
+        "Objectifs (article 1 de la Charte) : maintenir la paix et la sécurité internationales ; développer des relations amicales entre les nations, fondées sur l’égalité des droits et le droit des peuples à disposer d’eux-mêmes ; coopérer pour résoudre les problèmes économiques, sociaux, culturels et humanitaires et faire respecter les droits de l’homme ; être un centre où les nations harmonisent leurs efforts.",
+        "Principes (article 2) : l’égalité souveraine de tous les membres ; l’exécution de bonne foi des obligations ; le règlement pacifique des différends ; l’interdiction de la menace ou de l’emploi de la force ; l’aide apportée aux actions de l’ONU ; la non-intervention dans les affaires intérieures d’un État, sous réserve des mesures du chapitre VII."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

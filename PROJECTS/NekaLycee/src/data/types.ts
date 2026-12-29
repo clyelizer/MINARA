@@ -49,5 +49,9 @@ export type Bloc =
 export interface QuestionQuiz { q: string; choix: string[]; bonne: number; explication: string }
 export interface Quiz { id: string; titre: string; chapitre?: string; questions: QuestionQuiz[] }
 /** Un fichier de contenu/ : tout ce que l'équipe a rédigé pour une matière. */
-export interface Lot { matiere: string; fiches: Fiche[]; quiz: Quiz[]; sujets?: { id: string; exercices: { titre: string; enonce: string; formule?: string; questions: { enonce: string; corrige: string[] }[] }[] }[] }
+export interface Lot { matiere: string; fiches: Fiche[]; quiz: Quiz[]; sujets?: SujetRedige[] }
+export interface Figure { src: string; alt: string }
+export interface TableauSujet { entetes: string[]; lignes: string[][] }
+/** Sujet tel qu'écrit dans contenu/. Pour un sujet du bac : `source` dit d'où vient l'énoncé recopié. */
+export interface SujetRedige { id: string; consignes?: string[]; annee?: number; source?: { nom: string; url: string }; exercices: { titre: string; enonce: string; formule?: string; figures?: Figure[]; tableaux?: TableauSujet[]; questions: { enonce: string; corrige: string[] }[] }[] }
 export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[]; a_verifier?: string[] }

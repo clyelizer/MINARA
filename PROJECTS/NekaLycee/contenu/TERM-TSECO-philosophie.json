@@ -2925,5 +2925,709 @@
    "groupe": "L’homme et le monde"
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2018",
+   "titre": "Bac 2018 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2018,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2018.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Dans le contexte des pratiques sociales actuelles, peut-on opposer le loisir au travail ?",
+       "corrige": [
+        "Analyse du sujet : Le travail est une activité de transformation, souvent rémunérée et contrainte. Le loisir est le temps libre et les activités qu’on choisit : repos, sport, jeu, culture. Opposer : mettre en contradiction. La question demande s’ils sont vraiment contraires.",
+        "Problématique : Le loisir est-il le contraire du travail, ou les deux se complètent-ils ?",
+        "Première partie : l’opposition apparente. Le travail est nécessaire et fatigant, le loisir libre et plaisant. L’un est effort pour un résultat extérieur, l’autre a son but en lui-même. Les Grecs anciens réservaient le loisir, temps de l’étude, aux hommes libres.",
+        "Deuxième partie : les liens. Le loisir repose et prépare au travail ; le travail donne les moyens du loisir. Un même geste, cultiver un jardin ou jouer de la musique, est travail pour l’un et loisir pour l’autre. Certains aiment leur métier. Les travaux collectifs accompagnés de chants mêlent les deux.",
+        "Troisième partie : les conditions d’un juste rapport. Le chômage n’est pas un loisir. Le loisir peut devenir consommation passive, et le travail envahir le temps libre par le téléphone. Droit au repos, temps pour se former, travail digne : l’homme se réalise dans les deux.",
+        "Introduction rédigée : Au bureau ou au champ on travaille, le soir on se détend : loisir et travail paraissent contraires. Peut-on vraiment les opposer ? Nous verrons ce qui les distingue, puis ce qui les unit, enfin comment les équilibrer.",
+        "Conclusion rédigée : Le loisir se distingue du travail par la liberté, mais il n’en est pas l’ennemi. Chacun donne sens à l’autre. L’essentiel est qu’aucun des deux ne devienne une servitude."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Les sociétés évoluent et sont interdépendantes :",
+     "questions": [
+      {
+       "enonce": "Les échanges favorisent-ils la paix entre les hommes ?",
+       "corrige": [
+        "Analyse du sujet : Les échanges : de biens, de services, de paroles, de personnes. La paix : entente sans violence. Favoriser : aider, sans garantir. Interdépendantes : chacune a besoin des autres.",
+        "Problématique : Le besoin réciproque rapproche-t-il les hommes ou les met-il en rivalité ?",
+        "Première partie : les échanges favorisent la paix. On ménage un partenaire dont on a besoin ; le marché fait se rencontrer des peuples ; les idées échangées réduisent les préjugés. Montesquieu voit dans le commerce une cause de mœurs plus douces.",
+        "Deuxième partie : ils peuvent nourrir des conflits. Échange inégal, exploitation, lutte pour les marchés et les ressources, dettes. La traite des êtres humains a été appelée commerce et fut une violence. Rousseau lie la propriété aux rivalités.",
+        "Troisième partie : à quelles conditions. Équité, respect du droit, réciprocité, arbitrage des différends. Marcel Mauss montre que le don et le contre-don créent des alliances : tout échange n’est pas marchand. Au Mali, les liens entre éleveurs et agriculteurs montrent à la fois la complémentarité et le besoin de règles.",
+        "Introduction rédigée : Aucune société ne se suffit : chacune vend, achète, apprend des autres. Ces échanges favorisent-ils la paix ? Nous verrons comment ils rapprochent, pourquoi ils peuvent diviser, puis les conditions pour qu’ils pacifient.",
+        "Conclusion rédigée : Les échanges créent des occasions de paix, non une garantie. Équitables, ils lient les hommes ; injustes, ils les dressent les uns contre les autres. La paix vient de la justice qu’on met dans l’échange."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nFaites la lecture méthodique de ce texte :\nTexte d’Amadou Hampâté Ba, Colloque de Cotonou, 1970, Présence Africaine, pages 68 et 69, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est le progrès scientifique. Thèse : malgré ses services, la science moderne peut conduire l’homme au malheur par les dégâts qu’il cause à la nature. Étapes : 1. l’action sur la nature provoque des réactions dangereuses ; 2. exemples : pollution et bombe atomique ; 3. concession : les résultats sont impressionnants et utiles ; 4. mais la réflexion, qui compare pertes et gains, conduit le sage à l’inquiétude.",
+        "Problématique : Le progrès scientifique mène-t-il l’homme au bonheur ?",
+        "Première partie : situer et analyser. L’auteur, écrivain et sage malien, parle en 1970 lors d’un colloque. L’image d’un diable en cage pour la bombe dit la peur d’une force qu’on ne sait pas détruire. Le texte oppose l’admiration superficielle à la réflexion du sage.",
+        "Deuxième partie : répondre. La science sert la santé, les transports, l’agriculture. Mais sans sagesse, elle peut détruire les sols, l’eau, le climat et des vies. Le progrès technique n’est pas automatiquement un progrès humain.",
+        "Troisième partie : réflexion personnelle. L’avertissement est actuel : déforestation, pollution des fleuves. On peut pourtant répondre que la science permet aussi de mesurer et de réparer ces dégâts. Il faut une responsabilité des savants, des États et de chacun, comme le demande Jonas.",
+        "Introduction rédigée : La science nous soigne et nous déplace toujours plus vite. Amadou Hampâté Bâ, dans une intervention de 1970, se demande pourtant où elle nous mène. Le chemin du progrès est-il celui du bonheur ? Nous analyserons le texte, répondrons à la question et donnerons notre avis.",
+        "Conclusion rédigée : Le texte ne rejette pas la science : il refuse qu’on l’admire sans compter son prix. Le bonheur demande que la puissance soit guidée par la sagesse. La nature que nous abîmons est aussi celle dont nous vivons."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2019",
+   "titre": "Bac 2019 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2019,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2019.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dans le cadre du développement socio-économique de l’Afrique, réfléchis à cette interrogation :",
+     "questions": [
+      {
+       "enonce": "La véritable source de l’injustice est-elle dans l’injuste répartition des richesses ou dans l’usage injuste de ces richesses ?",
+       "corrige": [
+        "Analyse du sujet : L’injustice : ce qui viole le droit ou l’équité. Répartition : la manière dont les richesses sont partagées. Usage : ce qu’on en fait. « Véritable source » : la cause première. Le « ou » demande de comparer puis de dépasser l’alternative.",
+        "Problématique : L’injustice naît-elle de ce que chacun reçoit, ou de ce que ceux qui possèdent font de ce qu’ils ont ?",
+        "Première partie : la répartition. Quand quelques-uns ont presque tout et que d’autres manquent de nourriture, de soins ou d’école, l’égalité des chances disparaît. Marx situe la cause dans la propriété des moyens de production. Rousseau dénonce les inégalités nées de l’appropriation.",
+        "Deuxième partie : l’usage. Une richesse inégale peut servir à créer des emplois, des écoles. Elle devient injuste quand elle achète des juges et des votes, est détournée ou gaspillée pendant que d’autres souffrent. Une aide répartie mais détournée n’arrive pas.",
+        "Troisième partie : les deux, et les règles. Rawls admet des inégalités si elles profitent aux plus défavorisés et si les positions sont ouvertes à tous. Il faut des règles justes de partage (impôt, salaires, accès à la terre) et un contrôle de l’usage (comptes publics, justice indépendante).",
+        "Introduction rédigée : L’Afrique a des richesses, et beaucoup d’Africains vivent dans le besoin. D’où vient l’injustice : du partage ou de l’emploi des richesses ? Nous examinerons la répartition, puis l’usage, enfin les règles qui doivent porter sur les deux.",
+        "Conclusion rédigée : Un mauvais partage et un mauvais usage se nourrissent : celui qui accapare détourne plus facilement, celui qui détourne accapare. La justice exige de corriger l’un et l’autre. Le développement ne vaut que s’il profite à tous."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "La culture a tendance à être un élément déterminant dans la perception de l’homme.",
+     "questions": [
+      {
+       "enonce": "Celui-ci n’est-il qu’un être de culture ?",
+       "corrige": [
+        "Analyse du sujet : La culture est l’ensemble de ce qui s’acquiert et se transmet : langue, règles, techniques, croyances. La nature est ce qui est inné. « Ne... que » demande si la culture épuise la définition de l’homme.",
+        "Problématique : L’homme se réduit-il à ce que sa société lui transmet, ou garde-t-il une part de nature et de liberté ?",
+        "Première partie : l’homme est un être de culture. Il apprend à parler, manger, saluer, travailler selon sa société. Des enfants privés de contact humain ne développent pas normalement le langage. Les besoins naturels prennent des formes culturelles : on mange suivant des règles et des goûts.",
+        "Deuxième partie : il n’est pas que cela. Il a un corps, une hérédité, des besoins communs à toute l’espèce. La possibilité même d’apprendre une langue est naturelle. Claude Lévi-Strauss voit dans l’interdit de l’inceste le passage de la nature à la culture, ce qui montre leur articulation.",
+        "Troisième partie : la personne dépasse aussi ses conditionnements. Chacun peut critiquer sa culture, en apprendre une autre, inventer, choisir. Réduire l’homme à sa culture pourrait justifier le mépris des autres ou l’idée qu’on ne peut pas changer. Nature, culture et liberté se combinent.",
+        "Introduction rédigée : On reconnaît une personne à sa langue, à ses manières, à ses croyances. La culture semble faire l’homme. N’est-il pourtant qu’un être de culture ? Nous montrerons la place de la culture, puis la part de la nature, enfin celle de la liberté.",
+        "Conclusion rédigée : L’homme devient humain par la culture, mais il ne sort pas de la nature et peut juger ce qu’il a reçu. Il est un être de nature, formé par la culture et capable d’une part de choix."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nFaites la lecture méthodique de ce texte :\nHors de la société civile chacun jouit d’une liberté très entière, mais qui est infructueuse, parce que comme elle donne le privilège de faire tout ce que bon nous semble, aussi elle laisse aux autres la puissance de nous faire souffrir tout ce qu’il leur plaît. Mais dans le gouvernement d’un État bien établi, chaque particulier ne se réserve qu’autant de liberté qu’il lui en faut pour vivre commodément, et en une parfaite tranquillité, comme on n’en ôte aux autres que ce dont ils seraient à craindre.\nHors de la société, chacun a tellement droit sur toutes choses, qu’il ne peut s’en prévaloir et n’a la possession d’aucune ; mais dans la république, chacun jouit paisiblement de son droit particulier.\nHors de la société civile, ce n’est qu’un continuel brigandage et on est exposé à la violence de tous ceux qui voudront nous ôter les biens et la vie ; mais dans l’État, cette puissance n’appartient qu’à lui seul. Hors du commerce des hommes, nous n’avons que nos propres forces qui nous servent de protection, mais dans une ville, nous recevons le secours de tous nos concitoyens.\nThomas Hobbes, Du Citoyen\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la comparaison entre la vie hors de la société civile et la vie dans l’État. Thèse : en limitant sa liberté dans un État bien établi, chacun gagne la sécurité et la jouissance réelle de ses droits. Étapes par trois oppositions « hors de... mais dans... » : la liberté, le droit sur les choses, la violence et le secours. « République » veut dire ici l’État ; « commerce des hommes », les relations entre eux.",
+        "Problématique : Que gagne et que perd l’homme en entrant dans la société politique ?",
+        "Première partie : situer et analyser. Hobbes, philosophe anglais du dix-septième siècle, a connu la guerre civile. Hors de l’État, la liberté totale de chacun est aussi la menace totale de tous : elle ne porte aucun fruit. Le droit sur tout équivaut à ne rien posséder sûrement.",
+        "Deuxième partie : répondre. L’homme perd le droit de tout faire et gagne la tranquillité, la propriété et l’aide des autres. L’exemple du cultivateur est clair : il ne sème que s’il espère récolter sans qu’on le pille.",
+        "Troisième partie : réflexion personnelle. L’argument montre le prix de la paix. Mais l’État qui détient seul la force peut en abuser ; Hobbes laisse peu de recours contre le souverain. Locke et Rousseau exigent que le pouvoir respecte la liberté et les droits. Il y a aussi de l’entraide dans des sociétés sans État fort : l’état de nature décrit par Hobbes est surtout une hypothèse.",
+        "Introduction rédigée : Nous nous plaignons des lois qui nous limitent. Hobbes, dans cet extrait du Citoyen, nous invite à imaginer la vie sans elles : une liberté entière mais inutile. La société politique est-elle un gain ? Nous analyserons les trois oppositions, répondrons à la question et la discuterons.",
+        "Conclusion rédigée : Pour Hobbes, on échange une liberté illimitée et dangereuse contre une liberté limitée et assurée. L’argument est fort là où règne l’insécurité. Il faut toutefois garantir aussi les citoyens contre l’État qui les protège."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2020",
+   "titre": "Bac 2020 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-Philosophie-2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "Session de septembre 2020."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La loi garantit l’ordre social, condition du bonheur collectif et individuel.",
+     "questions": [
+      {
+       "enonce": "Est-il raisonnable de désobéir aux lois ?",
+       "corrige": [
+        "Analyse du sujet : La loi est une règle générale établie par l’autorité publique et accompagnée de sanctions. Désobéir : refuser de l’appliquer. Raisonnable : conforme à la raison, justifiable, et non seulement avantageux. La première phrase défend la loi ; la question demande s’il existe des exceptions.",
+        "Problématique : Faut-il toujours obéir à la loi pour préserver l’ordre, ou la raison peut-elle commander de désobéir à une loi injuste ?",
+        "Première partie : obéir est raisonnable. Sans loi, règnent la force et l’insécurité. Si chacun choisit ses lois, il n’y en a plus. Socrate, condamné, refuse de s’évader, car il ne veut pas détruire les lois de la cité qui l’a formé. Celui qui brûle un feu rouge met les autres en danger.",
+        "Deuxième partie : la désobéissance peut l’être. Une loi n’est pas juste parce qu’elle existe. Antigone enterre son frère malgré l’interdit du roi, au nom d’une loi plus haute. Des lois de ségrégation ont été combattues par des résistants. La Déclaration des droits de 1789 compte la résistance à l’oppression parmi les droits.",
+        "Troisième partie : à quelles conditions. La désobéissance civile est publique, non violente, vise l’intérêt commun, accepte la sanction et vient après l’échec des voies légales : Thoreau, Gandhi, Martin Luther King. Désobéir par commodité ou pour son seul profit n’est pas raisonnable. Une démocratie offre d’abord le débat, le vote et le juge.",
+        "Introduction rédigée : Les lois permettent de vivre en paix et de chercher le bonheur. Pourtant, certaines paraissent injustes. Est-il raisonnable de leur désobéir ? Nous verrons pourquoi la raison recommande l’obéissance, puis quand elle peut justifier le refus, enfin à quelles conditions.",
+        "Conclusion rédigée : Obéir aux lois est la règle raisonnable, car l’ordre protège chacun. Mais une loi qui viole la dignité ne peut exiger une soumission aveugle. La désobéissance n’est alors défendable que si elle vise plus de justice sans détruire la vie commune."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "La mondialisation rapproche les peuples, cela suppose des valeurs en partage.",
+     "questions": [
+      {
+       "enonce": "La paix mondiale est-elle la finalité ou la condition des échanges internationaux ?",
+       "corrige": [
+        "Analyse du sujet : La mondialisation intensifie les échanges à l’échelle du monde. La paix est l’absence de guerre et la coopération. Finalité : le but visé. Condition : ce sans quoi la chose n’est pas possible. Échanges internationaux : biens, services, personnes, idées. Le « ou » invite à montrer que les deux peuvent se renforcer.",
+        "Problématique : Échange-t-on pour obtenir la paix, ou faut-il déjà la paix pour échanger ?",
+        "Première partie : la paix comme condition. La guerre ferme les routes, détruit les ports, ruine la confiance et l’investissement. Sans sécurité ni règles respectées, pas de contrats durables.",
+        "Deuxième partie : la paix comme finalité. Montesquieu pense que l’effet naturel du commerce est de porter à la paix, car des nations qui ont besoin les unes des autres ont intérêt à s’entendre. Kant évoque un esprit de commerce incompatible avec la guerre. Des organisations économiques régionales visent aussi à rapprocher les États.",
+        "Troisième partie : la relation réciproque et ses limites. Le commerce n’empêche pas toujours la guerre et peut la provoquer : lutte pour les ressources, échanges inégaux, trafic d’armes. La paix naît d’échanges justes et de valeurs partagées : respect de la dignité, droit, dialogue. Et le but des échanges est aussi la prospérité.",
+        "Introduction rédigée : Les peuples échangent comme jamais, et l’on espère que ces liens éloignent la guerre. Mais on commerce mal quand les armes parlent. La paix est-elle le but ou la condition des échanges ? Nous l’examinerons comme condition, puis comme but, enfin nous montrerons leur dépendance mutuelle.",
+        "Conclusion rédigée : La paix est nécessaire aux échanges, et des échanges équitables la consolident. Elle est à la fois point de départ et horizon. Mais le commerce seul ne la garantit pas : il y faut la justice et des valeurs communes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nConsigne : Faites la lecture méthodique de ce texte :\nL’amour de la démocratie est celui de l’égalité. L’amour de la démocratie est encore l’amour de la frugalité. Chacun devant y avoir le même bonheur et les mêmes avantages, y doit goûter les mêmes plaisirs, et former les mêmes espérances ; chose qu’on ne peut attendre que de la frugalité générale. L’amour de l’égalité, dans une démocratie, borne l’ambition au seul désir, au seul bonheur de rendre à sa patrie de plus grands services que les autres citoyens. Ils ne peuvent pas lui rendre tous des services égaux ; mais ils doivent tous également lui en rendre. En naissant, on contracte envers elle une dette immense dont on ne peut jamais s’acquitter. Ainsi les distinctions y naissent du principe de l’égalité, alors même qu’elle paraît ôtée par des services heureux, ou par des talents supérieurs. L’amour de la frugalité borne le désir d’avoir à l’attention que demande le nécessaire pour sa famille et même le superflu pour sa patrie. Les richesses donnent une puissance dont un citoyen ne peut pas user pour lui ; car il ne serait pas égal. Elles procurent des délices dont il ne doit pas jouir non plus parce qu’elles choqueraient l’égalité tout de même (1).\nMontesquieu, De l’Esprit des Lois\n(1) « tout de même » : pareillement.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est l’esprit de la démocratie. Thèse : aimer la démocratie, c’est aimer l’égalité et la frugalité, c’est-à-dire la sobriété. Étapes : 1. les deux amours ; 2. la frugalité rend possible un bonheur égal ; 3. l’égalité réduit l’ambition au désir de mieux servir la patrie ; 4. les distinctions viennent des services ; 5. la frugalité limite le désir de posséder, car la richesse romprait l’égalité.",
+        "Problématique : Quelles qualités les citoyens doivent-ils avoir pour qu’une démocratie dure ?",
+        "Première partie : situer et analyser. Montesquieu cherche le principe de chaque gouvernement ; pour la démocratie, c’est la vertu, comprise comme amour de la patrie et de l’égalité. Frugalité ne veut pas dire misère : chacun a le nécessaire, et le superflu va à la patrie.",
+        "Deuxième partie : répondre. La démocratie ne tient pas seulement par des élections : il faut des citoyens qui veulent servir plutôt que dominer. Les écarts de richesse donnent à quelques-uns un pouvoir qui fausse l’égalité, par exemple par l’achat des votes. La dette envers la patrie justifie l’impôt et le service.",
+        "Troisième partie : réflexion personnelle. Le texte est très actuel contre la corruption et l’enrichissement par la politique. Mais exiger de tous la frugalité peut paraître trop sévère ou contraire à la liberté d’entreprendre. Les démocraties modernes préfèrent limiter l’influence de l’argent par la loi et réduire les inégalités par l’école et l’impôt.",
+        "Introduction rédigée : On définit souvent la démocratie par le vote. Dans cet extrait de De l’Esprit des lois, Montesquieu la définit par un amour : celui de l’égalité et de la frugalité. Ces vertus sont-elles nécessaires ? Nous analyserons le texte, répondrons à la question, puis donnerons notre avis.",
+        "Conclusion rédigée : Pour Montesquieu, la démocratie vit de citoyens sobres qui mettent leur talent au service de tous. Sans cette vertu, l’argent et l’ambition la défont. Les lois peuvent aider, mais elles ne remplacent pas l’honnêteté des citoyens."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2021-b",
+   "titre": "Bac 2021 : philosophie (deuxième série de sujets)",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "La deuxième page du document donne une autre série de trois sujets, sans en-tête. Son bas de page indique TSECO, juin 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Dans le contexte de la vie en société et des échanges entre les hommes, comment comprends-tu cette pensée : « La communication est commerce réciproque ».",
+       "corrige": [
+        "Analyse du sujet : La communication est la mise en commun d’idées ou d’informations. Commerce : échange de marchandises, mais aussi, en français ancien et soutenu, relations entre des personnes. Réciproque : dans les deux sens, chacun donne et reçoit. La pensée présente la parole comme un échange. Il faut expliquer la comparaison, puis en voir les limites.",
+        "Problématique : En quoi communiquer est-il un échange mutuel, et toute communication l’est-elle vraiment ?",
+        "Première partie : le sens de la pensée. Dans un dialogue, chacun parle et écoute, donne et reçoit des idées. Comme le commerce, la communication répond à un manque et tisse des liens. Exemple : au marché, les paroles de salutation accompagnent les achats ; dans la palabre, chacun apporte son avis.",
+        "Deuxième partie : la différence avec le commerce des choses. Celui qui donne une marchandise ne l’a plus ; celui qui donne un savoir le garde. L’échange d’idées enrichit les deux. La communication forme même les personnes : je découvre ce que je pense en le disant à un autre.",
+        "Troisième partie : les limites. Certaines communications sont à sens unique : ordre, propagande, publicité ; des monologues se croisent sans écoute ; on peut mentir et tromper comme on fraude au commerce. La réciprocité est donc un idéal qui demande égalité, écoute et sincérité.",
+        "Introduction rédigée : Parler, c’est donner quelque chose à quelqu’un et attendre une réponse. D’où l’idée que la communication est un commerce réciproque. Que faut-il comprendre par là ? Nous expliquerons la comparaison avec l’échange, puis ce qui la distingue du commerce des biens, enfin les cas où la réciprocité manque.",
+        "Conclusion rédigée : La communication est un commerce au sens plein quand chacun y donne et y reçoit. Elle enrichit sans appauvrir personne. Quand l’un impose et l’autre subit, ce n’est plus un échange : à nous de savoir écouter."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Dans la problématique du développement de l’Afrique, l’émergence des pays africains est-elle une question plus culturelle qu’économique ?",
+       "corrige": [
+        "Analyse du sujet : L’émergence désigne la transformation rapide d’un pays vers une économie plus productive et de meilleures conditions de vie. Culturel : mentalités, valeurs, éducation, rapport au travail et au temps. Économique : investissements, infrastructures, industrie, commerce. « Plus... que » demande de hiérarchiser, et permet de montrer le lien entre les deux.",
+        "Problématique : L’essor de l’Afrique dépend-il d’abord des mentalités, ou des moyens matériels ?",
+        "Première partie : le poids de la culture. L’éducation, le sens du bien commun, la confiance, l’attitude devant le travail et la corruption orientent l’usage des richesses. Un pays peut avoir des ressources et rester pauvre. Cheikh Anta Diop a insisté sur la confiance retrouvée dans sa propre histoire et ses langues.",
+        "Deuxième partie : le poids de l’économie. Sans électricité, routes, crédit et industries, la meilleure volonté ne produit pas assez. Exporter des matières brutes laisse la valeur ajoutée ailleurs. Les conditions internationales, les prix, la dette pèsent aussi. Accuser seulement la culture africaine serait un préjugé.",
+        "Troisième partie : les deux sont liées, avec la politique. Une économie transforme les mentalités et les mentalités orientent l’économie. Il faut de bonnes institutions, la paix, l’école et l’investissement. La culture peut être un atout : solidarité, créativité, esprit d’entreprise des femmes et des jeunes.",
+        "Introduction rédigée : Beaucoup de pays africains ont des ressources et une population jeune, mais cherchent encore leur essor. Les uns réclament des capitaux, les autres un changement de mentalités. L’émergence est-elle plus culturelle qu’économique ? Nous examinerons la part de la culture, celle de l’économie, puis leur lien.",
+        "Conclusion rédigée : Aucune des deux dimensions ne suffit. Les moyens économiques sont indispensables, et la manière de les utiliser dépend des valeurs, de l’éducation et du gouvernement. Plutôt que de classer, il faut avancer sur les deux fronts."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif à la morale, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\nLe bonheur est un état permanent qui ne semble pas fait ici-bas pour l’homme. Tout est sur la terre dans un flux continuel qui ne permet à rien d’y prendre une forme constante. Tout change autour de nous. Nous changeons nous-mêmes et nul ne peut s’assurer qu’il aimera demain ce qu’il aime aujourd’hui. Ainsi tous nos projets de félicité pour cette vie sont des chimères. Profitons du contentement d’esprit quand il vient ; gardons-nous de l’éloigner par notre faute, mais ne faisons pas des projets pour l’enchaîner, car ces projets-là sont de pures folies. J’ai peu vu d’hommes heureux, peut-être point ; mais j’ai souvent vu des cœurs contents, et de tous les objets qui m’ont frappé c’est celui qui m’a le plus contenté moi-même. Je crois que c’est une suite naturelle du pouvoir des sensations sur mes sentiments internes. Le bonheur n’a point d’enseigne extérieure (1) ; pour le connaître il faudrait lire dans le cœur de l’homme heureux ; mais le contentement se lit dans les yeux, dans le maintien, dans l’accent, dans la démarche et semble se communiquer à celui qui l’aperçoit.\nRousseau, Rêveries du promeneur solitaire\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : Le texte porte un renvoi (1) après « extérieure », mais la note n’est pas donnée ; on comprend qu’aucun signe visible ne montre le bonheur. L’objet est le bonheur. Thèse : le bonheur, état durable, ne semble pas possible ici-bas, mais le contentement passager l’est. Étapes : 1. définition du bonheur comme permanent ; 2. tout change, donc il est hors de portée ; 3. conseil : profiter du contentement sans vouloir l’enchaîner ; 4. opposition entre bonheur invisible et contentement visible et communicatif.",
+        "Problématique : L’homme peut-il être heureux dans un monde où tout change ?",
+        "Première partie : situer et analyser. Dans ses Rêveries, Rousseau, à la fin de sa vie, médite seul sur lui-même. « Félicité » veut dire bonheur complet. « Chimère » : illusion. L’argument est simple : un état permanent suppose des choses et un moi stables, or rien ne l’est.",
+        "Deuxième partie : répondre. Selon le texte, mieux vaut renoncer à maîtriser le bonheur et accueillir les moments de contentement : une réunion de famille, un travail achevé. La joie d’autrui se voit et nous gagne : le contentement a une dimension partagée.",
+        "Troisième partie : réflexion personnelle. Le texte libère d’une attente impossible et invite à vivre le présent. Mais renoncer à tout projet de bonheur serait excessif : Aristote voit le bonheur comme l’activité d’une vie entière conforme à la vertu, que l’on construit. Les stoïciens cherchent aussi une stabilité intérieure malgré les changements.",
+        "Introduction rédigée : Tous les hommes veulent être heureux et font des projets pour le devenir. Rousseau, dans cet extrait des Rêveries du promeneur solitaire, juge ces projets illusoires, car tout change. Faut-il renoncer au bonheur ? Nous analyserons son raisonnement, répondrons à la question, puis nous le discuterons.",
+        "Conclusion rédigée : Rousseau distingue un bonheur durable, inaccessible, et des contentements réels qu’il faut savoir goûter. La leçon est sage contre ceux qui sacrifient le présent. On peut pourtant penser qu’une vie bien conduite offre plus que des instants : une paix qui se cultive."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2021",
+   "titre": "Bac 2021 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "La première page porte l’en-tête TSECO, session de juin 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Le désir de s’exprimer sur tout est de plus en plus fort.",
+     "questions": [
+      {
+       "enonce": "La liberté d’expression vous semble-t-elle pouvoir menacer l’ordre public ?",
+       "corrige": [
+        "Analyse du sujet : La liberté d’expression est le droit de dire, d’écrire et de diffuser ses opinions. L’ordre public est la situation de sécurité et de tranquillité qui permet de vivre ensemble. « Pouvoir menacer » : est-ce possible, dans quels cas ? L’avis personnel est demandé, mais il doit être argumenté.",
+        "Problématique : La parole libre met-elle en danger la paix sociale, ou en est-elle au contraire une garantie ?",
+        "Première partie : elle peut menacer l’ordre. Des appels à la haine ou à la violence, des rumeurs, des diffamations, des insultes contre une communauté ou une croyance provoquent des troubles, d’autant plus vite avec les réseaux sociaux.",
+        "Deuxième partie : elle protège un ordre juste. Elle permet de dénoncer les abus, d’exprimer un mécontentement avant qu’il n’explose, de chercher la vérité. John Stuart Mill soutient qu’une opinion, même contestée, mérite d’être entendue, car elle peut contenir une part de vrai. Un ordre fondé sur la censure est fragile.",
+        "Troisième partie : la concilier avec des limites. Mill admet d’intervenir pour empêcher de nuire à autrui. Les limites doivent être fixées par la loi, claires, proportionnées et jugées par des juges indépendants ; « l’ordre public » ne doit pas servir à faire taire la critique. La responsabilité de celui qui parle : vérifier, respecter.",
+        "Introduction rédigée : Chacun veut aujourd’hui donner son avis, à la radio comme sur son téléphone. Cette liberté est un droit, mais certaines paroles enflamment les esprits. La liberté d’expression peut-elle menacer l’ordre public ? Nous verrons les dangers, puis ses bienfaits, enfin les limites qui permettent de la préserver.",
+        "Conclusion rédigée : Une parole sans responsabilité peut troubler l’ordre, mais le silence imposé ne fait pas la paix. La liberté d’expression doit être la règle et la limite l’exception, définie par la loi. À chacun aussi de se demander si ce qu’il répète est vrai."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "La violence est quasi permanente dans nos faits et gestes.",
+     "questions": [
+      {
+       "enonce": "Les actes violents ne déconsidèrent-ils pas leur auteur ?",
+       "corrige": [
+        "Analyse du sujet : Un acte violent blesse, contraint ou détruit. Déconsidérer : faire perdre l’estime, le respect. L’auteur est celui qui agit. La tournure négative suggère la réponse oui : il faut l’examiner, et chercher les cas où la violence est excusée ou admirée.",
+        "Problématique : La violence abaisse-t-elle toujours celui qui l’emploie, ou existe-t-il des violences qui ne lui font pas perdre sa dignité ?",
+        "Première partie : la violence dégrade son auteur. Il renonce à la parole et à la raison, propres à l’homme ; il montre qu’il ne se maîtrise pas. Celui qui frappe un plus faible, femme ou enfant, est méprisé à juste titre. Dans beaucoup de traditions maliennes, la maîtrise de soi est une marque de noblesse.",
+        "Deuxième partie : certaines violences sont jugées légitimes. La légitime défense, la protection d’autrui, la résistance à l’oppression, l’action des forces publiques dans le cadre de la loi ne déshonorent pas. Sartre ou Fanon ont vu dans la violence des colonisés une réponse à une violence première. On honore des combattants de la liberté.",
+        "Troisième partie : juger avec exigence. Une violence n’est excusable que si elle est le dernier recours, mesurée et au service du droit ; même alors elle reste un mal. Les exemples de Gandhi et de Martin Luther King montrent qu’on peut lutter avec force sans violence et y gagner en grandeur. La violence verbale déconsidère aussi.",
+        "Introduction rédigée : Disputes, coups, insultes : la violence semble partout. On devrait mépriser ceux qui la commettent, pourtant on admire parfois des guerriers. Les actes violents déconsidèrent-ils toujours leur auteur ? Nous montrerons ce qu’ils révèlent de lui, puis les cas de violence dite légitime, enfin la valeur de la non-violence.",
+        "Conclusion rédigée : La violence gratuite ou brutale déconsidère son auteur. Celle qui défend la vie ou la liberté peut être comprise, sans devenir un bien. La grandeur consiste d’abord à chercher une autre voie."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif aux relations humaines, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\n« Il doit donc y avoir pour tout, comme nous venons de le dire, une unité de mesure. Et cette commune mesure, c’est exactement le besoin que nous avons les uns des autres, et qui maintient la vie sociale. Car si les hommes n’avaient aucun besoin, ou s’ils n’avaient pas tous des besoins semblables, il n’y aurait point d’échange, ou il ne se ferait pas de la même manière. En vertu des conventions, la monnaie est devenue, pour ainsi dire, un moyen d’échange pour avoir ce qui nous manque. Voilà pourquoi on lui a donné le nom de nomisma parce qu’elle doit son existence à la loi (nomos), et non à la nature, et qu’il dépend de nous de la changer ou de décréter qu’elle n’aura plus cours.\nAinsi ces échanges réciproques auront lieu quand on aura rendu égaux les objets. Toutefois ce n’est pas au moment où se fera l’échange qu’il faut fixer ce rapport de proportion, sinon, l’un des termes extrêmes aurait doublement la supériorité dont nous avons parlé tout à l’heure ; c’est au moment où chacun est encore en possession de ses produits. À cette condition, les gens sont égaux et véritablement associés parce que l’égalité en question est en leur pouvoir (...).\nQue ce soit le besoin qui maintienne la société, comme une sorte de lien, en voici la preuve : que deux personnes n’aient pas besoin l’une de l’autre, ou qu’une seule n’ait pas besoin de l’autre, elles n’échangent rien. C’est le contraire si l’on a besoin de ce qui est la propriété d’une autre personne, par exemple du vin, et qu’on donne son blé à emporter. Voilà pourquoi ces produits doivent être évalués. Pour la transaction à venir, la monnaie nous sert, en quelque sorte, de garant et, en admettant qu’aucun échange n’ait lieu sur-le-champ, nous l’aurons à notre disposition en cas de besoin. Il faut donc que celui qui dispose d’argent ait la possibilité de recevoir en échange de la marchandise. »\nAristote\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est l’échange et la monnaie. Thèse : le besoin réciproque lie les hommes et sert de mesure commune ; la monnaie, établie par convention, le représente. Étapes : 1. nécessité d’une unité de mesure, le besoin ; 2. la monnaie vient de la loi, non de la nature ; 3. les objets doivent être rendus égaux, avant l’échange ; 4. preuve que le besoin fait la société ; 5. la monnaie garantit les échanges futurs. Le texte renvoie à des passages qui précèdent dans l’ouvrage.",
+        "Problématique : Qu’est-ce qui lie les hommes dans l’échange, et quel rôle la monnaie y joue-t-elle ?",
+        "Première partie : situer et analyser. Aristote traite de la justice dans les échanges. Un cordonnier et un paysan n’ont pas des produits comparables à l’œil : il faut une mesure. Fixer les valeurs avant la transaction évite que l’un profite de la situation de l’autre.",
+        "Deuxième partie : répondre. Le besoin fait le lien : sans manque, chacun resterait chez soi. La monnaie permet de comparer (tant de blé vaut tant d’argent) et de différer : je vends aujourd’hui, j’achèterai plus tard. Elle ne vaut que parce qu’on s’accorde à l’accepter ; une loi peut la remplacer.",
+        "Troisième partie : réflexion personnelle. L’analyse reste actuelle : un billet tient sa valeur de la confiance. Mais les hommes sont liés aussi par l’amitié, la parenté, le don, et pas seulement par le besoin. La monnaie peut être désirée pour elle-même et diviser au lieu d’unir, ce qu’Aristote critique ailleurs.",
+        "Introduction rédigée : Nous avons besoin les uns des autres, et nous réglons nos échanges avec de la monnaie. Dans ce texte, Aristote relie ces deux faits : le besoin maintient la société et la monnaie, née de la convention, le mesure. Que vaut cette explication du lien social ? Nous analyserons le texte, répondrons à la question et le discuterons.",
+        "Conclusion rédigée : Pour Aristote, l’échange juste repose sur une mesure acceptée qui rend les personnes égales et associées. La monnaie est un outil au service de ce lien. Il revient aux hommes, qui l’ont instituée, de veiller à ce qu’elle reste un moyen."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2022",
+   "titre": "Bac 2022 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "L’instabilité des régimes politiques africains est un constat amer à cause de la mauvaise gouvernance.",
+     "questions": [
+      {
+       "enonce": "Cette instabilité s’explique-t-elle par l’attitude des gouvernants ou par celle des citoyens ?",
+       "corrige": [
+        "Analyse du sujet : L’instabilité est la succession de crises, de coups d’État, de changements brusques. Les gouvernants exercent le pouvoir ; les citoyens sont les membres de la cité, avec des droits et des devoirs. La mauvaise gouvernance : gestion injuste ou inefficace. Le « ou » propose une alternative : il faut la discuter et peut-être la dépasser.",
+        "Problématique : Les crises politiques viennent-elles d’abord de ceux qui commandent, ou aussi de la conduite de ceux qui obéissent ?",
+        "Première partie : la responsabilité des gouvernants. Corruption, favoritisme, élections truquées, Constitution modifiée pour rester au pouvoir, services publics négligés : ces pratiques détruisent la confiance. Celui qui a le plus de pouvoir a la plus grande responsabilité.",
+        "Deuxième partie : celle des citoyens. Vente du vote, fraude fiscale, favoritisme demandé à un parent haut placé, indifférence, violences. Les gouvernants sortent de la société. La Boétie montre que le pouvoir d’un tyran repose sur l’obéissance de ceux qui le servent.",
+        "Troisième partie : une responsabilité partagée et d’autres facteurs. Les institutions faibles permettent les abus ; la pauvreté, l’insécurité et les pressions extérieures aggravent les crises. La solution : justice indépendante, contrôle des comptes, presse libre, éducation civique, citoyens qui votent, surveillent et paient l’impôt.",
+        "Introduction rédigée : Plusieurs pays africains ont connu des crises et des changements violents de pouvoir. On les lie à la mauvaise gouvernance. Faut-il accuser les dirigeants ou les citoyens ? Nous examinerons la part des gouvernants, puis celle des citoyens, avant de montrer que leurs responsabilités sont liées aux institutions.",
+        "Conclusion rédigée : Les gouvernants portent une lourde responsabilité, mais les citoyens ne sont pas de simples spectateurs. La stabilité naît d’une exigence réciproque, soutenue par des institutions solides. Changer les personnes ne suffit pas si les pratiques restent les mêmes."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Dans le contexte de la communication, la publicité ne vise-t-elle que la promotion des biens et services économiques ?",
+       "corrige": [
+        "Analyse du sujet : La publicité est la communication qui cherche à attirer l’attention et à faire adopter un produit, une marque ou une idée. La promotion vise à faire connaître et à faire vendre. « Ne... que » demande si ce but est le seul. Vise d’autres effets voulus ou produits : images de la réussite, causes d’intérêt général.",
+        "Problématique : La publicité est-elle un simple outil du commerce, ou agit-elle aussi sur les valeurs, les désirs et la vie publique ?",
+        "Première partie : son but premier est économique. Elle informe de l’existence, du prix, des qualités d’un produit, stimule la concurrence et la vente, et finance des radios, des journaux, des sites. Exemple : une annonce pour un réseau téléphonique.",
+        "Deuxième partie : elle vend plus que des produits. Elle associe un objet au bonheur, à la beauté, au prestige ; elle propose des modèles de vie et peut créer des besoins inutiles. Elle agit sur l’inconscient et les émotions. Elle peut diffuser des clichés sur les femmes ou faire croire que la valeur d’une personne tient à ce qu’elle possède.",
+        "Troisième partie : elle peut servir d’autres causes. Campagnes pour la vaccination, la sécurité routière, la scolarisation, la paix ; communication politique, qui peut informer ou tourner à la propagande. Il faut des règles contre la publicité mensongère et un consommateur critique.",
+        "Introduction rédigée : Affiches, radios, téléphones : la publicité nous accompagne partout. On la définit par la vente de biens et de services. N’a-t-elle que ce but ? Nous verrons d’abord sa fonction économique, puis son influence sur nos désirs et nos valeurs, enfin ses usages sociaux et politiques.",
+        "Conclusion rédigée : La publicité sert le commerce, mais elle ne s’arrête pas là : elle façonne des images du bonheur et peut défendre des causes. Parce qu’elle agit sur les esprits, elle demande des règles et du discernement. Informer n’est pas manipuler."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif à l’échange, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\nDe chaque objet que nous possédons, il y a deux usages différents, chacun de ces usages étant conforme à ce qu’est l’objet en lui-même, mais non de la même manière : l’un est l’usage propre de l’objet, l’autre ne l’est pas. Par exemple, il y a deux manières d’utiliser une chaussure : soit en la portant, soit en en faisant un objet d’échange. Il s’agit dans les deux cas d’un usage de la chaussure, car même celui qui échange une chaussure avec un acheteur qui en a besoin, contre de la monnaie ou de la nourriture, utilise la chaussure en tant que chaussure, quoiqu’il ne l’utilise pas selon son usage propre, car la chaussure n’a pas été faite pour être échangée. Il en va de même pour tous les autres objets en notre possession, car l’art d’échanger s’étend à tous. Cet art trouve sa première origine dans l’ordre naturel, en ce que les hommes ont les uns plus, les autres moins qu’il leur est nécessaire. En quoi il est évident que le commerce n’est pas, par nature, une partie de l’art d’acquérir des richesses, puisque c’est parce qu’ils ont été conduits par le besoin que les hommes ont pratiqué l’échange.\nAristote, Politique (360 et 343 av. J.C.)\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est l’échange. Thèse : à côté de son usage propre, chaque objet a un usage d’échange, né du besoin ; à l’origine, l’échange n’a pas pour but l’enrichissement. Étapes : 1. distinction des deux usages ; 2. exemple de la chaussure ; 3. généralisation ; 4. origine naturelle : certains ont trop, d’autres pas assez ; 5. conséquence sur le commerce. La distinction annonce celle que l’économie appelle valeur d’usage et valeur d’échange.",
+        "Problématique : L’échange est-il né pour satisfaire les besoins ou pour accumuler des richesses ?",
+        "Première partie : situer et analyser. Aristote étudie l’économie de la famille et de la cité. La chaussure reste utile comme chaussure quand on l’échange, puisque l’acheteur la veut pour la porter. Mais elle n’a pas été fabriquée dans ce but, du moins à l’origine.",
+        "Deuxième partie : répondre. L’échange naît de l’inégale répartition : l’éleveur a du lait, le cultivateur du mil. Le troc comble le manque et crée des liens. Il a une limite naturelle : le besoin satisfait. Quand on achète pour revendre plus cher, le but devient le gain, sans limite : Aristote s’en méfie et l’appelle mauvaise chrématistique.",
+        "Troisième partie : réflexion personnelle. La distinction aide à comprendre les dérives, comme le stockage de céréales pour les vendre plus cher en période de pénurie. Mais aujourd’hui on produit souvent directement pour vendre, et le commerçant rend un service réel : transporter, conserver, distribuer. Le profit peut être acceptable s’il reste honnête.",
+        "Introduction rédigée : Nous échangeons chaque jour sans nous demander pourquoi. Dans ce passage de la Politique, Aristote distingue l’usage propre d’un objet et son usage comme chose à échanger, puis cherche l’origine de cet échange. Vient-il du besoin ou du désir de s’enrichir ? Nous analyserons le texte, répondrons à la question et donnerons notre avis.",
+        "Conclusion rédigée : Pour Aristote, l’échange est d’abord un moyen de combler les manques, et non une machine à s’enrichir. Cette idée invite à juger le commerce à son but et à sa mesure. Elle reste utile, même si l’économie moderne est bien plus complexe."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2023",
+   "titre": "Bac 2023 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILOSOPHIE-TSEco-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "L’irrationalité occupe une place de choix dans l’existence humaine malgré l’avènement de connaissances rationnelles.",
+     "questions": [
+      {
+       "enonce": "L’essor des sciences et de la philosophie peut-il mettre fin à l’existence des mythes ?",
+       "corrige": [
+        "Analyse du sujet : Un mythe est un récit transmis qui explique l’origine du monde, des institutions ou des conduites en faisant intervenir des êtres extraordinaires ; au sens courant, c’est aussi une croyance illusoire. La science explique les faits par des lois vérifiables ; la philosophie examine les idées par la raison. « Essor » : développement rapide. « Mettre fin » : faire disparaître. La question suppose que la raison et le mythe sont rivaux : c’est ce qu’il faut examiner.",
+        "Problématique : Le progrès de la raison condamne-t-il les mythes à disparaître, ou répondent-ils à des besoins que ni la science ni la philosophie ne comblent entièrement ?",
+        "Première partie : la raison fait reculer les mythes. La science remplace une explication par des volontés invisibles par une explication vérifiable : l’éclipse s’explique par la position des astres. La philosophie est née en demandant des arguments au lieu de récits. Auguste Comte pense que l’esprit passe d’un état théologique à un état métaphysique puis à un état positif, scientifique.",
+        "Deuxième partie : les mythes résistent. La science dit comment les choses se produisent, non quel sens donner à la vie et à la mort. Le mythe unit un groupe, transmet des valeurs, règle des conduites. Platon, philosophe, se sert lui-même de mythes, comme celui de la caverne, qui est une allégorie. Nos sociétés savantes créent de nouveaux mythes : la machine toute-puissante, la réussite sans effort.",
+        "Troisième partie : distinguer au lieu d’opposer. Le mythe devient dangereux quand il se donne pour un savoir et interdit la question, par exemple s’il pousse à refuser un soin ou à accuser un voisin de sorcellerie. Lu comme récit porteur de sens, il peut nourrir la réflexion. La raison n’a pas à supprimer les mythes mais à les interpréter et à les critiquer.",
+        "Introduction rédigée : Les sciences progressent, et pourtant l’irrationnel reste présent : on consulte des devins, on raconte des mythes, on en invente de nouveaux. L’essor de la science et de la philosophie peut-il y mettre fin ? Nous verrons ce que la raison a fait reculer, puis pourquoi les mythes persistent, enfin quelle relation il faut établir entre eux.",
+        "Conclusion rédigée : La science et la philosophie peuvent détruire les fausses explications, mais non le besoin de récits qui donnent du sens. Les mythes changent de forme plus qu’ils ne disparaissent. La tâche n’est donc pas de les chasser, mais de ne jamais les laisser remplacer la preuve là où il en faut une."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Réfléchis à ce questionnement dans le cadre de la problématique du développement de l’Afrique :",
+     "questions": [
+      {
+       "enonce": "Pour se développer, notre pays le Mali peut-il vivre renfermé ?",
+       "corrige": [
+        "Analyse du sujet : Se développer, c’est améliorer durablement les conditions de vie : revenus, santé, instruction, liberté. Vivre renfermé, c’est refuser ou réduire les échanges avec l’extérieur : marchandises, idées, personnes. « Peut-il » interroge une possibilité et aussi son intérêt. Le Mali est un pays sans accès à la mer : il dépend de ses voisins pour atteindre les ports. Cet exemple est central.",
+        "Problématique : Le développement exige-t-il l’ouverture aux autres, et comment s’ouvrir sans perdre son autonomie ni son identité ?",
+        "Première partie : se renfermer est impossible et nuisible. Le pays vend du coton, de l’or et du bétail et achète du carburant, des machines, des médicaments. Les savoirs viennent aussi d’ailleurs. L’histoire le montre : les empires du Mali et du Songhay ont prospéré grâce au commerce à travers le Sahara, et Tombouctou fut un centre d’échanges et de savoir. Les Maliens de l’extérieur envoient des revenus.",
+        "Deuxième partie : mais l’ouverture sans maîtrise a des dangers. On peut dépendre de prix fixés ailleurs, exporter des matières brutes et importer cher des produits finis, voir des métiers disparaître, subir des modèles culturels qui font mépriser les siens. Une certaine protection et la recherche de la souveraineté, par exemple alimentaire, se comprennent.",
+        "Troisième partie : une ouverture choisie. Transformer sur place une partie des productions, investir dans l’école, diversifier les partenaires, renforcer la coopération entre pays africains. Joseph Ki-Zerbo a défendu l’idée d’un développement qui parte de l’intérieur, sans se couper du monde : être soi-même pour mieux échanger.",
+        "Introduction rédigée : Face à la dépendance et aux influences venues de l’extérieur, certains rêvent d’un pays qui ne compterait que sur lui. Mais le Mali peut-il se développer en vivant renfermé ? Nous montrerons qu’un tel isolement priverait le pays de ressources et de savoirs, puis que l’ouverture comporte des risques, enfin qu’il faut une ouverture maîtrisée.",
+        "Conclusion rédigée : Le Mali ne peut pas se développer en se fermant : il a besoin de débouchés, de savoirs et de voisins. Il ne doit pas pour autant tout subir. Compter d’abord sur ses forces et échanger avec les autres ne s’opposent pas : c’est leur équilibre qui fait un développement durable."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif au travail, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\n« Tu travailleras à la sueur de ton front ! » cette malédiction, Adam la reçut de la bouche de Jéhovah, et c’est bien ainsi qu’Adam Smith entend le travail ; quant au « repos » il serait identique à la « liberté » et au « bonheur ». C’est le moindre souci de Smith que, dans son état normal de santé, de force, d’activité, d’habileté, de dextérité » l’individu ait également besoin d’une quantité normale de travail qui mette fin à son repos. Il est vrai que la mesure du travail semble venir de l’extérieur, dictée par les obstacles à surmonter en vue du but à atteindre. Il ne soupçonne pas non plus que le renversement de ces obstacles constitue en soi une affirmation de liberté, ni que les fins extérieures perdent leur apparence de nécessité naturelle, posées et imposées comme elles sont par l’individu lui-même ; il ne voit aucunement la réalisation de soi, l’objectivation du sujet, donc sa liberté concrète qui s’actualise précisément dans le travail. Sans doute Smith a raison lorsqu’il dit que dans ses formes historiques : esclavage, corvée, salariat, le travail est toujours répulsif, qu’il apparaît toujours comme contrainte extérieure, et qu’en face de lui le non-travail est « liberté » et « bonheur ». Cela est doublement vrai pour un travail plein de contradictions, un travail qui n’a pas encore su créer les conditions objectives et subjectives (...) qui le rendaient « attractif », propice à l’autoréalisation de l’individu...\nPrincipes d’une critique de l’économie politique",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : Le document ne nomme pas l’auteur ; l’ouvrage cité est de Karl Marx. La connaissance de l’auteur n’est pas nécessaire pour répondre. Une coquille : un guillemet ouvrant manque avant l’expression sur l’état normal de santé. L’objet est le travail. Thèse : le travail n’est pas en lui-même une malédiction ; il peut être réalisation de soi et liberté, même s’il a été une contrainte dans ses formes historiques. Étapes : 1. la position de Smith : travail égale peine, repos égale bonheur ; 2. critique : l’individu a aussi besoin d’agir, et vaincre des obstacles est une liberté ; 3. concession : Smith a raison pour l’esclavage, la corvée et le salariat ; 4. condition d’un travail attractif. « Objectivation » : le fait de se réaliser dans un ouvrage extérieur.",
+        "Problématique : Le travail est-il par nature une peine qui s’oppose à la liberté, ou peut-il être le lieu où l’homme se réalise ?",
+        "Première partie : situer et analyser. Le texte discute l’économiste Adam Smith en rappelant le récit biblique du travail comme punition. Il distingue le travail en lui-même et les formes qu’il a prises dans l’histoire. Quand l’homme se donne un but et surmonte des obstacles, la contrainte devient son propre projet.",
+        "Deuxième partie : répondre. Le travail peut libérer si le travailleur en comprend le but, choisit ses moyens et se reconnaît dans le résultat : le forgeron devant l’outil qu’il a fait. Il opprime quand il est forcé, répétitif, mal payé ou dangereux. La liberté n’est donc pas seulement le repos : une oisiveté subie, comme le chômage, est aussi une souffrance.",
+        "Troisième partie : réflexion personnelle. Le texte a le mérite de refuser la résignation : on peut améliorer les conditions de travail. Mais tout travail peut-il devenir attractif ? Certaines tâches restent pénibles ; les Grecs anciens voyaient dans le loisir la condition de la liberté. On peut chercher à partager ces tâches, à les rémunérer dignement et à réduire le temps qu’elles prennent.",
+        "Introduction rédigée : On oppose souvent le travail, qui fatigue, au repos, qui rendrait libre et heureux. Ce texte, tiré des Principes d’une critique de l’économie politique, conteste cette opposition que l’auteur attribue à Adam Smith. Le travail est-il une malédiction ou une réalisation de soi ? Nous analyserons la critique, nous répondrons à la question, puis nous en mesurerons les limites.",
+        "Conclusion rédigée : Le travail n’est pas condamné à être une peine : en transformant le monde, l’homme peut se former et affirmer sa liberté. Mais cela dépend des conditions dans lesquelles il travaille. La question devient alors politique et morale : comment organiser le travail pour qu’il grandisse ceux qui le font ?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2024",
+   "titre": "Bac 2024 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La relation entre la mondialisation et le travail est devenue une matière à discussion intense durant les deux dernières décennies. Dans ce contexte, réfléchis à cette question :",
+     "questions": [
+      {
+       "enonce": "Sans les échanges entre les Nations, le travail aurait-il une valeur ?",
+       "corrige": [
+        "Analyse du sujet : La mondialisation est l’intensification des échanges de biens, de services, de capitaux, de personnes et d’informations à l’échelle du monde. Le travail est l’activité par laquelle l’homme transforme son milieu pour répondre à des besoins. La valeur peut être économique (ce qu’on obtient en échange) ou humaine (dignité, réalisation de soi). La distinction de ces deux sens est la clé. Le conditionnel invite à imaginer un pays fermé.",
+        "Problématique : La valeur du travail vient-elle des échanges internationaux, ou existe-t-elle avant eux et indépendamment d’eux ?",
+        "Première partie : les échanges augmentent la valeur économique du travail. Ils ouvrent des débouchés : le coton cultivé au Mali est surtout vendu à l’étranger. Ils permettent la spécialisation, qu’Adam Smith et Ricardo jugent source de richesse, et l’accès à des machines et à des savoirs. Sans acheteurs, une partie de la production perdrait sa valeur marchande.",
+        "Deuxième partie : le travail vaut même sans ces échanges. Celui qui cultive pour nourrir sa famille produit une valeur d’usage. Les échanges existent d’abord à l’intérieur du village et du pays. Par le travail, on développe ses capacités et l’on gagne l’estime : Hegel montre que le serviteur se forme en transformant les choses.",
+        "Troisième partie : les échanges peuvent aussi dévaloriser le travail. La concurrence mondiale fait pression sur les salaires ; les prix mondiaux peuvent ruiner un producteur ; des produits importés font disparaître des métiers. Il faut donc des règles : commerce plus équitable, transformation sur place des matières premières, protection des travailleurs.",
+        "Introduction rédigée : La mondialisation a multiplié les échanges et relancé les débats sur le travail : on produit ici ce qui sera consommé ailleurs. Faut-il en conclure que, sans les échanges entre les nations, le travail n’aurait aucune valeur ? Nous verrons ce que les échanges apportent au travail, puis ce qu’il vaut sans eux, enfin les risques qu’ils lui font courir.",
+        "Conclusion rédigée : Le travail ne tire pas toute sa valeur du commerce mondial : il nourrit, forme et relie les hommes avant toute exportation. Les échanges peuvent accroître sa valeur marchande, mais aussi l’écraser. L’enjeu est de les organiser pour que le travailleur en profite."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Les hommes s’associent en vue de la vie heureuse. Cette organisation repose sur la connaissance des droits par les citoyens en fonction de leurs intérêts.",
+     "questions": [
+      {
+       "enonce": "Dans ce contexte, analyse cette interrogation tout en montrant d’abord que tout homme est titulaire de droits subjectifs garantissant la préservation de ses intérêts ; puis que la vocation du droit est universelle, et ne saurait se réduire à la préservation des intérêts particuliers : Défendre ses droits, est-ce la même chose que défendre ses intérêts ?",
+       "corrige": [
+        "Analyse du sujet : Un droit est ce qu’on peut légitimement exiger, reconnu par une règle. Les droits subjectifs sont ceux qui appartiennent à une personne : propriété, liberté d’expression, salaire. Un intérêt est ce qui est avantageux pour quelqu’un. Universel : valable pour tous. « La même chose » demande de comparer : les deux se recoupent-ils entièrement ?",
+        "Problématique : Quand je défends mes droits, est-ce seulement mon avantage que je défends, ou aussi quelque chose qui vaut pour tous ?",
+        "Première partie : mes droits protègent mes intérêts. Le droit de propriété protège mon champ, le droit au salaire le fruit de mon travail. Le juriste Jhering définit d’ailleurs le droit comme un intérêt protégé. Exemple : un employé non payé qui saisit la justice défend à la fois son droit et son intérêt.",
+        "Deuxième partie : le droit dépasse l’intérêt particulier. Tous les intérêts ne sont pas des droits : le fraudeur a intérêt à ne pas payer l’impôt, il n’en a pas le droit. Un droit me lie aussi aux autres : si je le réclame pour moi, je dois le reconnaître à chacun. Rousseau oppose la volonté générale aux volontés particulières ; la Déclaration universelle des droits de l’homme proclame des droits valables pour tout être humain.",
+        "Troisième partie : les rapports entre les deux. Défendre un droit peut coûter : un témoin prend des risques, un citoyen défend la liberté d’un adversaire. Mais un droit formel reste vain pour celui qui ignore la loi ou n’a pas les moyens de saisir un juge. La connaissance des droits et l’égalité d’accès à la justice sont nécessaires à la vie heureuse en commun.",
+        "Introduction rédigée : On s’associe pour vivre mieux, et chacun attend de la société qu’elle protège ce qui lui importe. On parle alors de ses droits comme de ses intérêts. Défendre les uns, est-ce défendre les autres ? Nous montrerons que les droits de chacun protègent ses intérêts, puis que le droit vise l’universel, enfin comment les concilier.",
+        "Conclusion rédigée : Défendre ses droits sert souvent ses intérêts, mais ce n’est pas la même chose : l’intérêt ne regarde que moi, le droit engage l’égalité de tous. C’est pourquoi on peut défendre un droit contre son propre avantage. Une société heureuse a besoin de citoyens qui sachent faire cette différence."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif à la justice, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\n« L’homme est un animal qui, lorsqu’il vit parmi d’autres membres de son espèce, a besoin d’un maître. Car il abuse à coup sûr de sa liberté à l’égard de ses semblables ; et quoiqu’en tant que créature raisonnable il souhaite une loi qui pose les limites de la liberté de tous, son inclination animale égoïste l’entraîne cependant à faire exception pour lui-même quand il le peut. Il lui faut donc un maître pour briser sa volonté particulière, et le forcer à obéir à une volonté universellement valable ; par-là chacun peut être libre. Mais où prendra-t-il ce maître ? Nulle part ailleurs que dans l’espèce humaine. Or ce sera lui aussi un animal qui a besoin d’un maître. De quelque façon qu’il s’y prenne, on ne voit pas comment, pour établir la justice publique, il pourrait se trouver un chef qui soit lui-même juste, et cela qu’il le cherche dans une personne unique ou dans un groupe composé d’un certain nombre de personnes choisies à cet effet. Car chacune d’entre elles abusera toujours de sa liberté si elle n’a personne, au-dessus d’elle, qui exerce un pouvoir d’après les lois. »\nKant, Idée d’une histoire universelle au point de vue cosmopolitique\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la justice et le pouvoir. Thèse : l’homme a besoin d’un maître pour respecter la loi, mais ce maître est lui aussi un homme qui en a besoin : établir un chef parfaitement juste est donc un problème très difficile. Étapes : 1. le besoin d’un maître ; 2. sa raison : la raison veut la loi, le penchant égoïste veut une exception ; 3. sa fonction : imposer une volonté valable pour tous, condition de la liberté ; 4. la difficulté : où trouver ce maître ?",
+        "Problématique : Comment établir un pouvoir juste si ceux qui l’exercent sont des hommes portés à abuser de leur liberté ?",
+        "Première partie : situer et analyser. Kant, philosophe allemand des Lumières, réfléchit à la société civile que l’humanité doit parvenir à construire. « Animal » rappelle les penchants ; « raisonnable » la capacité de vouloir une loi commune. Le maître n’est pas un tyran : il force chacun à suivre une volonté universelle pour que tous soient libres.",
+        "Deuxième partie : répondre. La difficulté est un cercle : qui gardera le gardien ? Ni un seul chef ni une assemblée n’échappent au problème. La réponse pratique est de limiter les gouvernants par des institutions : lois au-dessus de tous, séparation des pouvoirs de Montesquieu, juges indépendants, élections, presse libre. On n’obtient pas des hommes parfaits, mais on réduit les abus.",
+        "Troisième partie : réflexion personnelle. Le texte est réaliste : la corruption montre que celui qui fait respecter la règle peut la violer. Mais on peut le juger pessimiste : l’éducation morale rend certains hommes capables d’intégrité, et Rousseau pense qu’un peuple peut obéir à la loi qu’il se donne. Kant lui-même ne désespère pas : il voit dans cette tâche la plus difficile de l’espèce humaine, dont on ne peut que s’approcher.",
+        "Introduction rédigée : Nous voulons des lois justes, mais chacun aimerait parfois y échapper. Dans ce texte, Kant en conclut que l’homme a besoin d’un maître, et découvre aussitôt que ce maître est lui-même un homme. Comment alors établir la justice ? Nous analyserons le besoin d’un maître, nous examinerons la difficulté et ses solutions, puis nous donnerons notre avis.",
+        "Conclusion rédigée : Kant montre que la justice ne peut reposer ni sur la seule bonne volonté des citoyens ni sur la seule vertu d’un chef. La meilleure réponse est de soumettre les gouvernants eux-mêmes aux lois et au contrôle. La justice reste une tâche jamais terminée, qui demande la vigilance de tous."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2025",
+   "titre": "Bac 2025 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "L’utilisation des langues nationales maliennes peut contribuer à préserver la culture et à façonner les pensées.",
+     "questions": [
+      {
+       "enonce": "À l’aide de ton expérience personnelle et de ta culture générale, explique cette affirmation en montrant comment les langues nationales peuvent favoriser la cohésion nationale et accélérer le développement de la nation.",
+       "corrige": [
+        "Analyse du sujet : Une langue est un système de signes commun à une communauté. Les langues nationales maliennes sont nombreuses : bamanankan, fulfulde, songhay, soninké, dogon, tamasheq et d’autres. Préserver la culture : garder et transmettre. Façonner les pensées : la langue donne des mots et des manières de découper le réel. Cohésion : unité d’un peuple qui accepte de vivre ensemble. La Constitution de 2023 donne aux langues nationales le statut de langues officielles. Traite les deux effets demandés, puis les difficultés.",
+        "Problématique : Comment plusieurs langues peuvent-elles unir une nation et la développer, au lieu de la diviser et de l’isoler ?",
+        "Première partie : langue, culture et pensée. Les proverbes, les contes, les noms des liens de parenté portent une vision du monde qui se perd en partie dans la traduction. On raisonne avec plus d’aisance dans la langue qu’on maîtrise : un enfant qui apprend à lire dans sa langue comprend mieux. Exemple : un proverbe cité en réunion règle parfois mieux une querelle qu’un long discours.",
+        "Deuxième partie : la cohésion nationale. Quand l’administration, la justice et les médias parlent les langues des citoyens, chacun se sent respecté et comprend ses droits. Le bamanankan sert souvent de langue commune entre personnes d’origines différentes. Apprendre la langue du voisin, c’est reconnaître le voisin. Condition : aucune communauté ne doit avoir le sentiment que sa langue est méprisée.",
+        "Troisième partie : le développement. Des conseils agricoles ou sanitaires donnés à la radio dans la langue des gens sont mieux suivis. L’alphabétisation permet à un commerçant ou à un producteur de tenir ses comptes. Limites : il faut des manuels, des maîtres formés et des mots techniques ; le français et d’autres langues restent utiles pour les études et les échanges extérieurs. La solution est le plurilinguisme.",
+        "Introduction rédigée : Le Mali est riche de nombreuses langues, parlées à la maison, au marché et à la radio. On soutient que leur usage peut préserver la culture et façonner la pensée. Peut-il aussi unir et développer le pays ? Nous montrerons le lien entre langue, culture et pensée, puis le rôle des langues dans la cohésion, enfin leur apport au développement et ses conditions.",
+        "Conclusion rédigée : Les langues nationales conservent un héritage, aident à penser, rapprochent l’État des citoyens et diffusent les savoirs utiles. Elles n’uniront le pays que si toutes sont respectées, et ne le développeront que si l’on investit dans leur enseignement. Défendre ces langues ne demande pas de se fermer aux autres."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "En toute logique, l’homme travaille pour assouvir ses besoins vitaux et utilise son argent pour développer ses échanges. Toutefois, certains s’évertuent à augmenter leur capital et à acquérir des biens dont ils n’ont nullement besoin.",
+     "questions": [
+      {
+       "enonce": "À l’aide de ton expérience personnelle et de la culture générale, commente cette affirmation : Toute chrématistique qui conduit à la perversion ne libère pas le travailleur.",
+       "corrige": [
+        "Analyse du sujet : Chrématistique : mot d’Aristote pour l’art d’acquérir des richesses. Il distingue l’acquisition naturelle, limitée par les besoins de la famille et de la cité, et celle qui vise l’argent pour l’argent, sans limite. Perversion : détournement d’une chose de son but ; ici, l’argent, moyen d’échange, devient la fin. Libérer : affranchir du besoin et de la contrainte, permettre de se réaliser. La thèse ne condamne pas tout gain, seulement celui qui pervertit.",
+        "Problématique : La recherche de la richesse libère-t-elle celui qui travaille, ou l’enchaîne-t-elle quand elle devient une fin en soi ?",
+        "Première partie : l’argent bien gagné peut libérer. Le travail assure nourriture, logement, soins et école ; il donne l’indépendance. L’échange permet à chacun d’obtenir ce qu’il ne produit pas. Épargner pour s’équiper, par exemple acheter une charrue, allège la peine et ouvre des projets.",
+        "Deuxième partie : la course sans limite pervertit. Le désir d’accumuler n’est jamais satisfait : on travaille toujours plus, on s’endette pour paraître, on achète l’inutile. Chez celui qui possède, il peut pousser à la fraude, à la spéculation sur les céréales en période de pénurie, à la corruption. Chez l’employé, Marx montre que le travail soumis au profit devient aliéné : le travailleur ne se reconnaît plus dans ce qu’il fait et ne vit qu’en dehors.",
+        "Troisième partie : à quelles conditions la richesse sert l’homme. Remettre l’argent à sa place de moyen : salaire juste, lois contre l’exploitation, coopératives, partage. Sur le plan moral, Épicure invite à distinguer les désirs nécessaires des désirs vains. La liberté suppose aussi du temps : un travailleur libéré est celui qui peut apprendre, se reposer et participer à la vie commune.",
+        "Introduction rédigée : On travaille d’abord pour vivre, et l’argent sert à échanger. Pourtant, certains accumulent bien au-delà de leurs besoins. On affirme alors qu’une chrématistique qui mène à la perversion ne libère pas le travailleur. La richesse affranchit-elle ou asservit-elle ? Nous verrons en quoi le gain peut libérer, puis comment sa démesure pervertit, enfin à quelles conditions il reste au service de l’homme.",
+        "Conclusion rédigée : L’acquisition de richesses libère tant qu’elle répond à des besoins et respecte les personnes. Quand l’argent devient le but, le travail tourne à la servitude, pour celui qui accumule comme pour celui qu’on exploite. La vraie question n’est pas de refuser l’argent, mais de savoir pourquoi et comment on le gagne."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nLis analytiquement ce texte relatif au rapport entre la philosophie et le développement, pour le situer, l’analyser pour apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle.\nTexte de Philippe Laburthe-Tolra et René Bureau, initiative africaine, Yaoundé, Clé, 1971, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : Le texte part d’une objection : dans les pays pauvres, qui ont des urgences économiques, la philosophie paraît un luxe inutile, et l’Afrique aurait besoin d’ingénieurs, de professeurs et de techniciens plutôt que de théoriciens. Les auteurs répondent qu’elle n’est pas facultative : la technique dépend d’un idéal de société (démocratie ou féodalité, simple confort ou épanouissement culturel), et on ne peut choisir cet idéal sans philosopher, qu’on le sache ou non. Deux temps : exposé de l’objection, puis réfutation.",
+        "Problématique : Un pays qui doit d’abord se développer peut-il se passer de philosophie ?",
+        "Première partie : situer et analyser l’objection. Elle a sa force : la philosophie ne construit ni route ni hôpital et ne donne pas un métier immédiat. Quand on manque de l’essentiel, former des ingénieurs paraît prioritaire. Les auteurs la présentent honnêtement avant de répondre.",
+        "Deuxième partie : répondre. Le développement technique dit comment faire, non pourquoi ni pour qui. Construire un barrage pose des questions de justice : qui sera déplacé, qui profitera de l’eau ? La philosophie interroge les fins. Même celui qui refuse de philosopher a une idée de la bonne société : mieux vaut l’examiner que la subir.",
+        "Troisième partie : réflexion personnelle. On peut approuver : la philosophie forme l’esprit critique et aide à ne pas copier des modèles étrangers sans les juger. Penser le développement du Mali, c’est aussi interroger ses valeurs. Limites : la réflexion ne remplace ni la compétence technique ni l’action, et elle doit partir des problèmes réels. Le pays a besoin de techniciens qui réfléchissent et de penseurs attentifs aux faits.",
+        "Introduction rédigée : Devant la pauvreté, l’urgence semble être de former des techniciens, et la philosophie passe pour un luxe. Le texte de Philippe Laburthe-Tolra et René Bureau examine ce reproche puis le rejette. Le développement peut-il se passer d’une réflexion sur ses buts ? Nous analyserons l’objection, nous verrons la réponse des auteurs, puis nous donnerons notre avis.",
+        "Conclusion rédigée : La technique fournit des moyens, mais il faut bien décider à quoi ils serviront. C’est là que la philosophie devient nécessaire au développement. Elle n’est utile que si elle reste liée à la vie du pays et travaille avec les autres savoirs."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-philosophie--s-bac-2026",
+   "titre": "Bac 2026 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-PHILO-TSEco-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dans le contexte de l’organisation sociale, la communication occupe une place de choix.",
+     "questions": [
+      {
+       "enonce": "À l’aide de ton expérience personnelle et de ta culture générale, explique cette affirmation en montrant l’impact négatif de la communication sur la vie humaine : « Toute forme de communication non seulement transporte, mais traduit et transforme à la fois le message, l’expéditeur et le destinataire. »",
+       "corrige": [
+        "Analyse du sujet : Communiquer, c’est mettre en commun une information, une idée ou un sentiment par des signes. Transporter : faire passer sans changer. Traduire : faire passer d’une forme dans une autre, avec des choix. Transformer : modifier. L’expéditeur envoie, le destinataire reçoit. La thèse refuse l’image d’un simple tuyau neutre. La consigne demande d’insister sur les effets négatifs ; une bonne copie montre aussi en une dernière partie que la transformation peut être féconde.",
+        "Problématique : La communication se contente-t-elle de transmettre fidèlement un message, ou déforme-t-elle le message et les personnes au point de nuire à la vie humaine ?",
+        "Première partie : la communication transforme le message. Les mots ne disent jamais toute la pensée, et chacun choisit, résume, oublie. Exemple : une nouvelle répétée de bouche en bouche dans un quartier change à chaque passage et devient une rumeur. Exemple : une phrase traduite d’une langue dans une autre perd des nuances. Le moyen compte aussi : un message écrit sans le ton de la voix peut être pris pour une insulte.",
+        "Deuxième partie : elle transforme les personnes, parfois en mal. L’expéditeur se met en scène : sur les réseaux sociaux, il embellit sa vie et cherche des approbations. Le destinataire est influencé : la publicité crée des désirs, la propagande fabrique des opinions. Les sophistes, critiqués par Platon, enseignaient à persuader sans chercher le vrai. Effets : manipulation, conflits, perte de la vie privée, isolement derrière les écrans.",
+        "Troisième partie : une transformation n’est pas toujours une dégradation. Dans le dialogue de Socrate, les deux interlocuteurs sortent changés parce qu’ils ont progressé vers la vérité. L’enseignement, la palabre, la réconciliation transforment en bien. Le danger vient donc moins de la communication que de son usage sans vérité ni respect. Il faut vérifier les informations, écouter, et garder son esprit critique.",
+        "Introduction rédigée : Aucune société ne vit sans communication : on échange des nouvelles, des ordres, des sentiments. On croit souvent qu’un message passe intact de celui qui parle à celui qui écoute. L’affirmation proposée soutient au contraire que la communication traduit et transforme le message et ceux qui l’échangent. En quoi cette transformation peut-elle nuire à la vie humaine ? Nous verrons la déformation du message, puis les effets sur les personnes, enfin les conditions d’une communication qui enrichit.",
+        "Conclusion rédigée : La communication n’est pas un simple transport : elle modifie ce qu’on dit, celui qui parle et celui qui écoute. De là des rumeurs, des manipulations et des ruptures. Mais cette puissance permet aussi d’instruire et de réconcilier. Tout dépend de l’exigence de vérité de chacun, plus nécessaire encore à l’heure des réseaux sociaux."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Il y a un rapport dialectique entre la société et sa culture qui sont toutes deux soumises aux lois de l’évolution.",
+     "questions": [
+      {
+       "enonce": "À l’aide de ton expérience personnelle et de ta culture générale, montre comment les valeurs culturelles maliennes peuvent résister aux conséquences de l’évolution, puis explique leur contribution au développement du pays.",
+       "corrige": [
+        "Analyse du sujet : Un rapport dialectique est une action réciproque : la société produit la culture, la culture forme la société, et chacune change sous l’effet de l’autre. Les valeurs culturelles maliennes : par exemple le respect des aînés, l’hospitalité, la solidarité, la dignité, le cousinage à plaisanterie, le dialogue. L’évolution : urbanisation, école, technologies, mondialisation. Le développement ne se réduit pas à la richesse : il comprend la santé, l’instruction, la paix et la liberté. Le sujet impose deux tâches : résister, puis contribuer.",
+        "Problématique : Comment les valeurs maliennes peuvent-elles rester vivantes dans un monde qui change, et servir le développement au lieu de le freiner ?",
+        "Première partie : la société et la culture changent ensemble. L’exode vers la ville réduit la vie en grande famille ; le téléphone et la télévision concurrencent la veillée ; l’argent modifie les rapports d’entraide. Certaines valeurs s’affaiblissent donc. Mais évoluer n’est pas disparaître : la solidarité passe aujourd’hui aussi par les envois d’argent des émigrés et par les tontines.",
+        "Deuxième partie : comment résister. Résister ne veut pas dire refuser tout changement. Argument 1 : transmettre, en famille et à l’école, les langues nationales, les contes, les règles de politesse. Argument 2 : utiliser les outils modernes pour diffuser la culture : radios en langues nationales, enregistrements, musique malienne écoutée dans le monde. Argument 3 : trier, garder ce qui élève la dignité et abandonner ce qui blesse ou exclut.",
+        "Troisième partie : leur contribution au développement. La solidarité soutient les projets communs, comme les travaux collectifs au champ. Le cousinage à plaisanterie et la médiation favorisent la paix, sans laquelle aucun développement n’est possible. Le sens de la parole donnée aide le commerce. L’artisanat, la musique et le patrimoine créent des emplois et attirent des visiteurs. Limite : l’entraide mal comprise peut décourager l’effort ou l’épargne, et le respect des aînés ne doit pas étouffer l’initiative des jeunes.",
+        "Introduction rédigée : Toute société se reconnaît à sa culture, mais ni l’une ni l’autre ne reste immobile. Au Mali, l’école, la ville et les technologies transforment les manières de vivre. Faut-il craindre la disparition des valeurs ? Nous montrerons d’abord que société et culture évoluent ensemble, puis comment les valeurs maliennes peuvent résister, enfin ce qu’elles apportent au développement.",
+        "Conclusion rédigée : Les valeurs maliennes ne survivront pas en restant enfermées dans le passé, mais en étant transmises, adaptées et discutées. Elles peuvent alors donner au développement la paix et la confiance dont il a besoin. Le véritable enjeu est de changer sans se perdre."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Lecture méthodique\nL’histoire met en scène une princesse qui finit par se marier avec un laid lépreux après avoir précédemment refusé tout prétendant n’ayant pas réussi à la faire parler.\nLis analytiquement ce texte relatif au conte, pour le situer, l’analyser afin d’apporter une réponse à la question soulevée par le texte, tout en faisant part de ta réflexion personnelle :\nTexte de Ousmane Diarra, conte de la princesse et du lépreux, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Fais la lecture méthodique du texte.",
+       "corrige": [
+        "Analyse du sujet : C’est un conte : un récit bref, imaginaire, qui instruit en divertissant. Résumé : une princesse très orgueilleuse méprise tous ses prétendants et cesse de parler. Le roi promet sa main à qui lui rendra la parole. Les plus puissants échouent. Un lépreux moqué fait chauffer son thé sur deux pierres seulement : la théière se renverse sans cesse, jusqu’à ce que la princesse, excédée, lui crie d’en ajouter une troisième. Il l’épouse. Étapes : la situation initiale, le défi, les échecs, la ruse, la chute. Thèse : l’intelligence et la patience valent mieux que la beauté, le rang et la richesse, et l’orgueil finit par être puni.",
+        "Problématique : Qu’est-ce qui fait la vraie valeur d’un homme : les apparences et le rang, ou l’intelligence et la sagesse ? Et un conte peut-il faire réfléchir comme le fait la philosophie ?",
+        "Première partie : situer et analyser. La princesse juge sur les apparences et se croit supérieure à tous. Les courtisans agissent par la force, les cadeaux, les prières : ils s’adressent à son orgueil et échouent. Le lépreux ne demande rien et ne répond pas aux moqueries. Il connaît le cœur humain : devant une maladresse évidente qui se répète, on ne peut s’empêcher de corriger. Sa méthode rappelle celle de Socrate, qui feint l’ignorance pour amener l’autre à parler.",
+        "Deuxième partie : répondre à la question. Le conte renverse les hiérarchies : le plus rejeté réussit là où les plus admirés échouent. La valeur d’une personne ne se lit ni sur son corps ni sur ses habits. Le silence de la princesse est brisé par une situation qui l’oblige à penser à autrui. La maladie n’enlève rien à la dignité ni à l’intelligence d’une personne : les insultes adressées au lépreux sont injustes, et le récit leur donne tort.",
+        "Troisième partie : réflexion personnelle. Intérêt : le conte instruit sans faire de leçon et parle à tous, dans la tradition orale du Mali comme chez Voltaire avec ses contes philosophiques. Limites : il procède par images et non par démonstration ; il faut l’interpréter. On peut aussi discuter la fin : la princesse est donnée en mariage par une promesse de son père, sans que son choix compte, ce qui est contraire au libre consentement.",
+        "Introduction rédigée : Le conte occupe une grande place dans la tradition africaine : il amuse et il enseigne. Celui d’Ousmane Diarra présente une princesse orgueilleuse qu’un lépreux parvient à faire parler là où les plus beaux et les plus riches ont échoué. Sur quoi faut-il donc juger un homme ? Nous situerons et analyserons le récit, nous répondrons à la question qu’il soulève, puis nous l’apprécierons.",
+        "Conclusion rédigée : Le conte montre que l’intelligence et la patience l’emportent sur les apparences, et que l’orgueil se piège lui-même. Il prouve qu’un récit simple peut ouvrir une vraie réflexion sur la dignité. À nous de ne pas mépriser ceux dont l’aspect ou la condition nous déplaît."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

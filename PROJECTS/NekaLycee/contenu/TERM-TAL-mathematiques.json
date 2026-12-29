@@ -4867,6 +4867,135 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TAL-mathematiques--s-bac-2017",
+   "titre": "Bac 2017 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2017,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-TAL/talba2017.pdf"
+   },
+   "consignes": [
+    "Le sujet comprend 2 exercices et un problème, tous obligatoires."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Cet exercice porte sur les nombres entiers : nombres premiers, décomposition, PGCD, PPCM et divisibilité.",
+     "questions": [
+      {
+       "enonce": "1. Les nombres $132$ ; $375$ ; $447$ et $617$ sont-ils des nombres premiers ?",
+       "corrige": [
+        "$132$ est pair : il n’est pas premier. $375$ se termine par $5$ : il n’est pas premier.",
+        "$4+4+7=15$ est divisible par $3$, donc $447=3\\times 149$ n’est pas premier.",
+        "$617$ n’est divisible par aucun des nombres premiers $2, 3, 5, 7, 11, 13, 17, 19, 23$. Comme $29^2>617$, il est premier."
+       ]
+      },
+      {
+       "enonce": "2. Décompose les nombres $680$ et $126$ en produit de facteurs premiers. En déduis la décomposition du produit $680\\times 126$.",
+       "corrige": [
+        "$680=2^3\\times 5\\times 17$.",
+        "$126=2\\times 3^2\\times 7$.",
+        "On additionne les exposants : $680\\times 126=2^4\\times 3^2\\times 5\\times 7\\times 17$."
+       ]
+      },
+      {
+       "enonce": "3. Calcule le PGCD et le PPCM des nombres $680$ et $126$.",
+       "corrige": [
+        "PGCD : facteurs communs avec le plus petit exposant. $\\text{PGCD}=2$.",
+        "PPCM : tous les facteurs avec le plus grand exposant. $\\text{PPCM}=2^3\\times 3^2\\times 5\\times 7\\times 17=42\\,840$."
+       ]
+      },
+      {
+       "enonce": "4. Un nombre s’écrit $378x$. Par quel chiffre faut-il remplacer $x$ pour que ce nombre soit divisible à la fois par 2, 3 et 5 ?",
+       "corrige": [
+        "Pour être divisible par $2$ et par $5$, le nombre doit se terminer par $0$. Donc $x=0$.",
+        "On vérifie pour $3$ : $3+7+8+0=18$, divisible par $3$. Le nombre est $3780$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "Un puisatier loue ses services dans les conditions suivantes :\nle premier mètre creusé coûte 5000 F, chaque mètre supplémentaire creusé coûte 400 F de plus que le précédent.",
+     "questions": [
+      {
+       "enonce": "1. Quel est le prix du troisième mètre creusé ?",
+       "corrige": [
+        "Le deuxième mètre coûte $5000+400=5400$ F.",
+        "Le troisième mètre coûte $5400+400=5800$ F."
+       ]
+      },
+      {
+       "enonce": "2.a) On définit la suite numérique $(U_n)_{n\\in\\mathbb{N}}$ où $U_n$ désigne le prix du $n$-ième mètre creusé par $U_1=5000$ et $U_{n+1}=U_n+400$. Quelle est la nature de la suite $(U_n)$ ?",
+       "corrige": [
+        "On passe d’un terme au suivant en ajoutant toujours $400$.",
+        "$(U_n)$, pour $n\\ge 1$, est une suite arithmétique de raison $400$ et de premier terme $U_1=5000$."
+       ]
+      },
+      {
+       "enonce": "2.b) Trouve l’expression de $U_n$ en fonction de $n$.",
+       "corrige": [
+        "$U_n=U_1+(n-1)\\times 400$.",
+        "$U_n=400n+4600$."
+       ]
+      },
+      {
+       "enonce": "2.c) Pour combien de mètres creusés le puisatier gagnera-t-il 40 100 F ?",
+       "corrige": [
+        "Erreur dans l’énoncé : aucun nombre entier de mètres ne donne exactement 40 100 F.",
+        "Le gain pour $n$ mètres est la somme $S_n=\\dfrac{n(U_1+U_n)}{2}=200n^2+4800n$.",
+        "$S_6=36\\,000$ F et $S_7=43\\,400$ F.",
+        "Il gagne 40 100 F entre le 6e et le 7e mètre. Il faut 7 mètres pour gagner au moins 40 100 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "Soit $f$ la fonction définie par $f(x)=x^3-3x+1$.",
+     "questions": [
+      {
+       "enonce": "1. Trouve l’ensemble de définition de $f$.",
+       "corrige": [
+        "$f$ est un polynôme : elle est définie pour tout réel. $D_f=\\mathbb{R}$."
+       ]
+      },
+      {
+       "enonce": "2. Calcule les limites de $f$ aux bornes de son ensemble de définition.",
+       "corrige": [
+        "À l’infini, un polynôme a la même limite que son terme de plus haut degré, ici $x^3$.",
+        "$\\displaystyle\\lim_{x\\to-\\infty}f(x)=-\\infty$ et $\\displaystyle\\lim_{x\\to+\\infty}f(x)=+\\infty$."
+       ]
+      },
+      {
+       "enonce": "3. Étudie les variations de $f$.",
+       "corrige": [
+        "$f'(x)=3x^2-3=3(x-1)(x+1)$.",
+        "$f'(x)>0$ si $x<-1$ ou $x>1$, et $f'(x)<0$ si $-1<x<1$.",
+        "$f$ est croissante sur $\\left]-\\infty,-1\\right]$, décroissante sur $[-1,1]$, croissante sur $\\left[1,+\\infty\\right[$."
+       ]
+      },
+      {
+       "enonce": "4. Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f(-1)=3$ (maximum local) et $f(1)=-1$ (minimum local).",
+        "Tableau : de $-\\infty$, $f$ monte à $3$ en $-1$, descend à $-1$ en $1$, puis monte vers $+\\infty$."
+       ]
+      },
+      {
+       "enonce": "5. Trace la courbe représentative de $f$ dans le plan muni d’un repère $(O,I,J)$.",
+       "corrige": [
+        "Points : $(-2\\,;-1)$, $(-1\\,;3)$, $(0\\,;1)$, $(1\\,;-1)$, $(2\\,;3)$.",
+        "Tangentes horizontales en $(-1\\,;3)$ et $(1\\,;-1)$. La courbe coupe trois fois l’axe des abscisses.",
+        "Le point $(0\\,;1)$ est un centre de symétrie de la courbe."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

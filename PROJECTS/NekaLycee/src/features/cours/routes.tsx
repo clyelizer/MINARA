@@ -9,7 +9,7 @@ import { Avis, EnTete, Icone, iconeSure, Onglets, Vide } from '@/ui'
 import { ChampNote } from '@/ui/Note'
 import { CarteRessource } from '@/ui/Ressource'
 import { Telecharger } from '@/ui/Telecharger'
-import { etapes, SUJETS } from '../examens/sujets.demo'
+import { etapes, pasRecopie, SUJETS } from '../examens/sujets.demo'
 import { ListeQuiz, PageQuiz } from './Quiz'
 import { useClasseVue, VoirClasse } from '@/ui/VoirClasse'
 
@@ -35,7 +35,7 @@ function Matieres() {
 
 const ONGLETS = [{ id: 'cours', nom: 'Cours', types: ['course', 'programme'] }, { id: 'exercices', nom: 'Exercices', types: ['exercise'] }, { id: 'sujets', nom: 'Sujets', types: ['exam', 'assignment', 'correction'] }, { id: 'videos', nom: 'Vidéos', types: ['video'] }] as const
 type IdOnglet = (typeof ONGLETS)[number]['id']
-const du = (ressources: Ressource[], o: (typeof ONGLETS)[number]) => ressources.filter((r) => (o.types as readonly string[]).includes(r.type))
+const du = (ressources: Ressource[], o: (typeof ONGLETS)[number]) => ressources.filter((r) => (o.types as readonly string[]).includes(r.type) && pasRecopie(r))
 
 /** Liste de cartes, vingt par vingt. */
 function Cartes({ liste, vide }: { liste: Ressource[]; vide?: string }) {

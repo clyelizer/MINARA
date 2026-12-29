@@ -5989,6 +5989,1378 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2020",
+   "titre": "Bac 2020 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-TSE-2020-Chimie.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session de septembre).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Le candidat traite les questions de cours (6 points), l’exercice (4 points) et le problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours. La question 3 porte sur la molécule A représentée sur la figure.",
+     "figures": [
+      {
+       "src": "annales/chimie-2020-1.webp",
+       "alt": "Projection de Newman de la molécule A. L’atome de carbone avant porte OH en haut, H en bas à gauche et CH3 en bas à droite ; l’atome de carbone arrière porte H en haut à gauche, H en haut à droite et CH3 en bas."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Écris les formules semi-développées des acides α-aminés suivants en notant le (ou les) carbone(s) asymétrique(s) par un astérisque ($C^*$) : acide 2-amino-3-hydroxybutanoïque ; acide 2-aminopropanoïque ; acide 2-amino-3-méthylpentanoïque. (1,5 point)",
+       "corrige": [
+        "Acide 2-amino-3-hydroxybutanoïque : $\\mathrm{CH_3-C^*H(OH)-C^*H(NH_2)-COOH}$ (deux carbones asymétriques).",
+        "Acide 2-aminopropanoïque : $\\mathrm{CH_3-C^*H(NH_2)-COOH}$ (un).",
+        "Acide 2-amino-3-méthylpentanoïque : $\\mathrm{CH_3-CH_2-C^*H(CH_3)-C^*H(NH_2)-COOH}$ (deux)."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit le composé $\\mathrm{(CH_3)_2CH-CHNH_2-COOH}$. Donne son nom, sa fonction et sa représentation de Fischer. (1 point)",
+       "corrige": [
+        "Nom : acide 2-amino-3-méthylbutanoïque (la valine).",
+        "C’est un acide α-aminé : il porte une fonction acide carboxylique et une fonction amine sur le carbone voisin.",
+        "Fischer (forme L) : $\\mathrm{COOH}$ en haut, $\\mathrm{CH(CH_3)_2}$ en bas, $\\mathrm{NH_2}$ à gauche et $\\mathrm{H}$ à droite. La forme D a $\\mathrm{NH_2}$ à droite."
+       ]
+      },
+      {
+       "enonce": "2.b) Donne la forme sous laquelle on le trouve en solution aqueuse et son nom. Explique son caractère amphotère. (1 point)",
+       "corrige": [
+        "En solution, il est surtout sous la forme $\\mathrm{(CH_3)_2CH-CH(NH_3^+)-COO^-}$ : c’est un ion dipolaire, appelé amphion ou zwitterion.",
+        "Il est amphotère : $\\mathrm{COO^-}$ peut capter un proton (il se comporte en base) et $\\mathrm{NH_3^+}$ peut en céder un (il se comporte en acide)."
+       ]
+      },
+      {
+       "enonce": "3.a) Sous quelle conformation A est-elle représentée ? Représente et nomme une autre conformation de A. Quelle est la conformation stable ? (1 point)",
+       "corrige": [
+        "A est représentée en conformation décalée (les liaisons de l’avant et de l’arrière alternent).",
+        "En tournant le carbone arrière de 60 degrés, chaque liaison arrière se place presque derrière une liaison avant : c’est la conformation éclipsée. Dessine la projection de Newman avec les liaisons arrière légèrement décalées des liaisons avant pour les voir.",
+        "Les conformations décalées sont stables, les éclipsées ne le sont pas. La plus stable est en général la décalée où les deux groupes $\\mathrm{CH_3}$ sont opposés (dite anti). Dans le dessin donné, ils sont voisins."
+       ]
+      },
+      {
+       "enonce": "3.b) Donne la formule semi-développée et le nom de A. (0,5 point)",
+       "corrige": [
+        "Le carbone avant porte $\\mathrm{OH}$, $\\mathrm{H}$ et $\\mathrm{CH_3}$ ; le carbone arrière porte $\\mathrm{H}$, $\\mathrm{H}$ et $\\mathrm{CH_3}$.",
+        "A : $\\mathrm{CH_3-CHOH-CH_2-CH_3}$, le butan-2-ol."
+       ]
+      },
+      {
+       "enonce": "3.c) Montre que la molécule A possède deux isomères de configuration. Représente-les. (1 point)",
+       "corrige": [
+        "Le carbone 2 est lié à quatre groupes différents ($\\mathrm{H}$, $\\mathrm{OH}$, $\\mathrm{CH_3}$, $\\mathrm{C_2H_5}$) : il est asymétrique. La molécule est chirale.",
+        "Elle existe sous deux énantiomères, images l’un de l’autre dans un miroir.",
+        "En Fischer, avec $\\mathrm{CH_3}$ en haut et $\\mathrm{C_2H_5}$ en bas : l’un a $\\mathrm{OH}$ à droite, l’autre $\\mathrm{OH}$ à gauche."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4 points) : acides carboxyliques",
+     "enonce": "On étudie la réaction entre l’acide méthanoïque et le méthanol. Dans plusieurs ampoules on mélange 2,3 g d’acide et 1,6 g d’alcool. On scelle ensuite les ampoules et on les place dans une étuve à $50\\ ^\\circ\\text{C}$.\nAu bout de 24 heures on constate que la masse d’acide que l’on peut doser reste constante et vaut 0,76 g.\nOn donne $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation de la réaction en utilisant les formules semi-développées. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{H-COOH + CH_3OH \\rightleftharpoons H-COO-CH_3 + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2) Quelles sont ses caractéristiques ? (0,75 point)",
+       "corrige": [
+        "C’est une estérification : elle est lente, limitée (réversible) et athermique."
+       ]
+      },
+      {
+       "enonce": "3) Quel est le pourcentage d’alcool estérifié ? (2 points)",
+       "corrige": [
+        "Au départ : $n(\\text{acide}) = \\dfrac{2{,}3}{46} = 0{,}050$ mol et $n(\\text{alcool}) = \\dfrac{1{,}6}{32} = 0{,}050$ mol.",
+        "Acide restant : $\\dfrac{0{,}76}{46} \\approx 0{,}0165$ mol.",
+        "Acide consommé : $0{,}050 - 0{,}0165 = 0{,}0335$ mol. Il a réagi la même quantité d’alcool.",
+        "Pourcentage d’alcool estérifié : $\\dfrac{0{,}0335}{0{,}050} \\approx 67\\ \\%$."
+       ]
+      },
+      {
+       "enonce": "4) Quels autres réactifs peut-on utiliser pour obtenir que tout l’alcool réagisse en formant le même ester ? On écrira l’équation de la réaction avec l’un d’eux. (0,75 point)",
+       "corrige": [
+        "On remplace l’acide par un dérivé plus réactif : le chlorure de méthanoyle $\\mathrm{HCOCl}$ ou l’anhydride méthanoïque $\\mathrm{(HCO)_2O}$. La réaction devient totale.",
+        "$\\mathrm{(HCO)_2O + CH_3OH \\rightarrow HCOOCH_3 + HCOOH}$.",
+        "Remarque : ces deux dérivés de l’acide méthanoïque sont très instables ; la réponse est surtout théorique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4,5 points) : hydratation d’un alcène",
+     "enonce": "Les parties I et II du problème sont indépendantes et l’usage des calculatrices non programmables est autorisé.\nL’hydratation d’un alcène A (addition d’une molécule d’eau à une molécule de cet alcène) conduit à un seul composé B.\nTout autre composé étant indécelable, même à l’état de traces, on admettra que la formule semi-développée de A est symétrique par rapport à la double liaison.\nCe composé B réagit avec le dichromate de potassium en milieu acide pour donner C.\nLe composé C donne un précipité orange avec la 2,4-dinitrophénylhydrazine mais ne réagit pas avec la liqueur de Fehling. L’analyse de B montre qu’il contient 64,9 % en masse de carbone.\nDonnées, masses atomiques molaires : $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Quelle est la fonction chimique du composé C ? (1 point)",
+       "corrige": [
+        "Précipité avec la DNPH : C a un groupe carbonyle. Pas de réaction avec la liqueur de Fehling : ce n’est pas un aldéhyde.",
+        "C est une cétone."
+       ]
+      },
+      {
+       "enonce": "2) Quelle est la fonction chimique de B ? (0,5 point)",
+       "corrige": [
+        "B vient de l’hydratation d’un alcène : c’est un alcool. Il donne une cétone par oxydation : c’est un alcool secondaire."
+       ]
+      },
+      {
+       "enonce": "3) Détermine la formule semi-développée de A et son nom. (0,5 point)",
+       "corrige": [
+        "B a pour formule $\\mathrm{C_nH_{2n+2}O}$ : $\\dfrac{12n}{14n+18} = 0{,}649$, d’où $n \\approx 4$.",
+        "A a 4 carbones et une formule symétrique : A est le but-2-ène $\\mathrm{CH_3-CH=CH-CH_3}$ (Z ou E)."
+       ]
+      },
+      {
+       "enonce": "4) Donne les formules développées et les noms de B et C. (1 point)",
+       "corrige": [
+        "B est le butan-2-ol ($\\mathrm{CH_3-CHOH-CH_2-CH_3}$). Sa formule développée :",
+        "$\\begin{array}{ccccccccc} & H & & H & & H & & H & \\\\ & | & & | & & | & & | & \\\\ H- & C & - & C & - & C & - & C & -H \\\\ & | & & | & & | & & | & \\\\ & H & & O & & H & & H & \\\\ & & & | & & & & & \\\\ & & & H & & & & & \\end{array}$",
+        "C est la butanone ($\\mathrm{CH_3-CO-CH_2-CH_3}$). Sa formule développée :",
+        "$\\begin{array}{ccccccccc} & H & & O & & H & & H & \\\\ & | & & \\Vert & & | & & | & \\\\ H- & C & - & C & - & C & - & C & -H \\\\ & | & & & & | & & | & \\\\ & H & & & & H & & H & \\end{array}$"
+       ]
+      },
+      {
+       "enonce": "5) Écris l’équation bilan de la réaction de B avec le dichromate de potassium en milieu acide. (1,5 point)",
+       "corrige": [
+        "Réduction : $\\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \\rightarrow 2Cr^{3+} + 7H_2O}$.",
+        "Oxydation (3 fois) : $\\mathrm{C_4H_{10}O \\rightarrow C_4H_8O + 2H^+ + 2e^-}$.",
+        "Bilan : $\\mathrm{3C_4H_{10}O + Cr_2O_7^{2-} + 8H^+ \\rightarrow 3C_4H_8O + 2Cr^{3+} + 7H_2O}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (5,5 points) : cinétique chimique",
+     "enonce": "Au cours d’une séance de travaux pratiques, les élèves réalisent l’étude cinétique de la réaction d’hydrolyse d’un ester.\nPour cela, le préparateur dissout $n = 0{,}5$ mole d’éthanoate d’éthyle dans la quantité d’eau nécessaire pour 1 L de solution.\nPour la question 2 : chaque groupe d’élèves prélève $100\\ \\text{cm}^3$ de cette solution qu’il répartit dans 10 tubes maintenus à température constante dans une enceinte thermostatée, à la date $t = 0$. À chaque instant de date $t$ précisé dans le tableau, on prélève un tube que l’on met dans la glace puis on dose l’acide faible formé à l’aide d’une solution d’hydroxyde de sodium de concentration molaire $C_b = 0{,}5\\ \\text{mol.L}^{-1}$, en présence d’un indicateur coloré. Pour obtenir le virage de cet indicateur coloré, il faut verser un volume $V_b$ de solution d’hydroxyde de sodium. Un groupe d’élèves obtient les résultats du tableau.",
+     "tableaux": [
+      {
+       "entetes": [
+        "t (min)",
+        "$V_b$ (en $\\text{cm}^3$)"
+       ],
+       "lignes": [
+        [
+         "0",
+         "0"
+        ],
+        [
+         "10",
+         "2,1"
+        ],
+        [
+         "20",
+         "3,7"
+        ],
+        [
+         "30",
+         "5,0"
+        ],
+        [
+         "40",
+         "6,1"
+        ],
+        [
+         "50",
+         "6,9"
+        ],
+        [
+         "60",
+         "7,5"
+        ],
+        [
+         "90",
+         "8,6"
+        ],
+        [
+         "120",
+         "9,4"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) En utilisant les formules semi-développées, écris l’équation bilan de la réaction entre l’éthanoate d’éthyle et l’eau. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{CH_3COOCH_2CH_3 + H_2O \\rightleftharpoons CH_3COOH + CH_3CH_2OH}$."
+       ]
+      },
+      {
+       "enonce": "Comment nomme-t-on cette réaction ? Précise les noms des produits. (0,5 point)",
+       "corrige": [
+        "C’est l’hydrolyse de l’ester. Les produits sont l’acide éthanoïque et l’éthanol."
+       ]
+      },
+      {
+       "enonce": "2.a) Pourquoi place-t-on le tube dans la glace avant chaque dosage ? (0,25 point)",
+       "corrige": [
+        "Le froid bloque pratiquement la réaction : la composition mesurée est celle de l’instant $t$ (c’est la trempe)."
+       ]
+      },
+      {
+       "enonce": "2.b) Calcule le nombre $n_0$ de moles d’ester présent dans chaque tube, à l’instant de date $t = 0$. (0,25 point)",
+       "corrige": [
+        "Chaque tube contient $\\dfrac{100}{10} = 10\\ \\text{cm}^3$, soit 0,010 L.",
+        "$n_0 = 0{,}5 \\times 0{,}010 = 5{,}0 \\times 10^{-3}$ mol."
+       ]
+      },
+      {
+       "enonce": "2.c) Exprime en fonction de $V_b$ le nombre $n_E$ de moles d’ester restant dans le tube, à la date $t$, $V_b$ étant exprimé en $\\text{cm}^3$. (0,5 point)",
+       "corrige": [
+        "Acide formé : $n = C_b V_b = 0{,}5 \\times V_b \\times 10^{-3}$ mol. C’est aussi la quantité d’ester disparu.",
+        "$n_E = (5{,}0 - 0{,}5\\,V_b) \\times 10^{-3}$ mol."
+       ]
+      },
+      {
+       "enonce": "Calcule $n_E$ à chaque date $t$, et donne les résultats sous forme de tableau. (1 point)",
+       "corrige": [
+        "Recopie ces résultats dans un tableau. Valeurs de $n_E$ en $10^{-3}$ mol :",
+        "à 0 min : 5,00 ; à 10 min : 3,95 ; à 20 min : 3,15 ;",
+        "à 30 min : 2,50 ; à 40 min : 1,95 ; à 50 min : 1,55 ;",
+        "à 60 min : 1,25 ; à 90 min : 0,70 ; à 120 min : 0,30."
+       ]
+      },
+      {
+       "enonce": "3.a) Trace sur un papier millimétré la courbe $n_E = f(t)$. Échelles : en abscisse 1 cm pour 10 min ; en ordonnée 1 cm pour $2 \\times 10^{-4}$ mol. (1,5 point)",
+       "corrige": [
+        "Gradue les abscisses jusqu’à 12 cm (120 min) et les ordonnées jusqu’à 25 cm ($5 \\times 10^{-3}$ mol).",
+        "Place les neuf points du tableau, puis trace une courbe lisse : elle descend vite au début, puis de plus en plus lentement."
+       ]
+      },
+      {
+       "enonce": "3.b) Définis la vitesse de disparition de l’ester à la date $t$. Comment l’obtenir à partir du graphique ? Calcule sa valeur $V_1$ en $\\text{mol.min}^{-1}$, à la date $t_1 = 50$ min. (0,5 point)",
+       "corrige": [
+        "$v = -\\dfrac{dn_E}{dt}$.",
+        "C’est l’opposé du coefficient directeur de la tangente à la courbe à la date $t$.",
+        "On estime la pente à 50 min avec les points voisins : $V_1 \\approx \\dfrac{(1{,}95 - 1{,}25) \\times 10^{-3}}{60 - 40} = 3{,}5 \\times 10^{-5}\\ \\text{mol.min}^{-1}$. Avec la tangente tracée, une valeur proche est attendue."
+       ]
+      },
+      {
+       "enonce": "3.c) En utilisant la courbe, explique qualitativement comment évolue cette vitesse au cours du temps. (0,25 point)",
+       "corrige": [
+        "Les tangentes sont de moins en moins inclinées : la vitesse diminue, car la quantité d’ester diminue."
+       ]
+      },
+      {
+       "enonce": "3.d) Cite deux méthodes utilisables pour augmenter la vitesse de cette réaction. (0,25 point)",
+       "corrige": [
+        "Augmenter la température.",
+        "Ajouter un catalyseur, par exemple des ions $\\mathrm{H^+}$ (acide sulfurique)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2021",
+   "titre": "Bac 2021 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-CH-SE.PDF"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session d’août).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Le candidat traite les questions de cours (6 points), l’exercice (4 points) et le problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours.",
+     "questions": [
+      {
+       "enonce": "1) Définis : un isomère de chaîne ; un isomère de fonction et un isomère de position. Illustre chaque définition en écrivant les formules semi-développées de deux isomères de chaque espèce répondant à la formule $\\mathrm{C_4H_{10}O}$. (3 points)",
+       "corrige": [
+        "Des isomères ont la même formule brute mais des structures différentes.",
+        "Isomères de chaîne : la chaîne carbonée est différente. Butan-1-ol $\\mathrm{CH_3CH_2CH_2CH_2OH}$ et 2-méthylpropan-1-ol $\\mathrm{(CH_3)_2CH-CH_2OH}$.",
+        "Isomères de position : la fonction est placée sur un autre carbone. Butan-1-ol et butan-2-ol $\\mathrm{CH_3CH_2CHOHCH_3}$.",
+        "Isomères de fonction : les groupes fonctionnels sont différents. Butan-1-ol (alcool) et éthoxyéthane $\\mathrm{CH_3CH_2-O-CH_2CH_3}$ (éther-oxyde)."
+       ]
+      },
+      {
+       "enonce": "2.a) Soit la réaction $\\mathrm{A + B \\rightarrow C + D}$, supposée d’ordre 2. Établis la loi de transformation en fonction de la concentration de cette réaction. (1 point)",
+       "corrige": [
+        "On suppose les deux réactifs à la même concentration initiale $c_0$. À la date $t$, $[A] = [B] = c$.",
+        "$v = -\\dfrac{dc}{dt} = k c^2$, soit $-\\dfrac{dc}{c^2} = k\\,dt$.",
+        "En intégrant entre 0 et $t$ : $\\dfrac{1}{c} - \\dfrac{1}{c_0} = kt$."
+       ]
+      },
+      {
+       "enonce": "2.b) Montre que le temps de demi-réaction est inversement proportionnel à la concentration initiale des réactifs. (1 point)",
+       "corrige": [
+        "Au temps $t_{1/2}$, $c = \\dfrac{c_0}{2}$.",
+        "$\\dfrac{2}{c_0} - \\dfrac{1}{c_0} = k t_{1/2}$, donc $t_{1/2} = \\dfrac{1}{k c_0}$.",
+        "$t_{1/2}$ est bien inversement proportionnel à $c_0$ : si $c_0$ double, $t_{1/2}$ est divisé par deux."
+       ]
+      },
+      {
+       "enonce": "3.a) Le chlorure d’éthanoyle permet de préparer l’éthanamide. Quelle substance fait-on agir sur ce chlorure ? (0,5 point)",
+       "corrige": [
+        "On fait agir l’ammoniac $\\mathrm{NH_3}$."
+       ]
+      },
+      {
+       "enonce": "3.b) Écris l’équation bilan de la réaction. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{CH_3COCl + 2NH_3 \\rightarrow CH_3CONH_2 + NH_4Cl}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4 points) : oxydation ménagée des alcools",
+     "enonce": "On introduit 2,22 g d’un alcool absolu, à chaîne carbonée saturée non cyclique, dans un tube à essais avec un excès de sodium pur.\nOn donne $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$ ; volume molaire normal 24 L.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation bilan de la réaction. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{2\\,R-OH + 2\\,Na \\rightarrow 2\\,R-O^-Na^+ + H_2}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Dans les conditions de l’expérience, on a recueilli 360 mL de gaz formé au cours de la réaction. Calcule la masse molaire de l’alcool et donne sa formule brute. (1 point)",
+       "corrige": [
+        "Remarque : 24 L n’est pas le volume molaire dans les conditions normales (22,4 L). On utilise la valeur donnée par l’énoncé.",
+        "$n(H_2) = \\dfrac{0{,}360}{24} = 0{,}015$ mol. D’après l’équation, $n(\\text{alcool}) = 2 n(H_2) = 0{,}030$ mol.",
+        "$M = \\dfrac{2{,}22}{0{,}030} = 74\\ \\text{g.mol}^{-1}$.",
+        "Pour $\\mathrm{C_nH_{2n+2}O}$ : $14n + 18 = 74$, donc $n = 4$ : $\\mathrm{C_4H_{10}O}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Donne les formules semi-développées des isomères possibles de cet alcool. (1 point)",
+       "corrige": [
+        "Butan-1-ol : $\\mathrm{CH_3CH_2CH_2CH_2OH}$.",
+        "Butan-2-ol : $\\mathrm{CH_3CH_2CHOHCH_3}$.",
+        "2-méthylpropan-1-ol : $\\mathrm{(CH_3)_2CHCH_2OH}$.",
+        "2-méthylpropan-2-ol : $\\mathrm{(CH_3)_3COH}$."
+       ]
+      },
+      {
+       "enonce": "2.c) Indique, en justifiant, les isomères qui présentent une activité optique. Donne pour les stéréo-isomères correspondants une représentation qui les différencie. (1 point)",
+       "corrige": [
+        "Une molécule est active si elle est chirale ; ici, il faut un carbone asymétrique.",
+        "Seul le butan-2-ol en possède un : son carbone 2 est lié à $\\mathrm{H}$, $\\mathrm{OH}$, $\\mathrm{CH_3}$ et $\\mathrm{C_2H_5}$.",
+        "Deux énantiomères, en projection de Fischer avec $\\mathrm{CH_3}$ en haut et $\\mathrm{C_2H_5}$ en bas : dans l’un, $\\mathrm{OH}$ est à droite ; dans l’autre, $\\mathrm{OH}$ est à gauche."
+       ]
+      },
+      {
+       "enonce": "3) L’oxydation ménagée de l’alcool A conduit à un composé B qui réagit avec la 2,4-DNPH et le nitrate d’argent ammoniacal. Sachant que l’alcool A a une chaîne carbonée ramifiée, précise sa formule semi-développée et donne son nom. (0,5 point)",
+       "corrige": [
+        "B réagit avec la DNPH et le nitrate d’argent ammoniacal : c’est un aldéhyde. A est donc un alcool primaire.",
+        "Alcool primaire ramifié : 2-méthylpropan-1-ol $\\mathrm{(CH_3)_2CH-CH_2OH}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4 points) : formule d’un ester et réactions des dérivés d’acides carboxyliques",
+     "enonce": "Les parties I et II du problème sont indépendantes.\nOn fait agir de l’acide carboxylique A, de formule brute $\\mathrm{C_nH_{2n}O_2}$, sur un composé D (propan-2-ol) en présence de catalyseurs adéquats. On obtient un composé dioxygéné E et de l’eau.\nOn donne : $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Donne le nom de la réaction produite entre l’acide carboxylique et l’alcool et ses caractéristiques. (1 point)",
+       "corrige": [
+        "C’est une estérification.",
+        "Elle est lente, limitée (réversible) et athermique."
+       ]
+      },
+      {
+       "enonce": "1.b) Écris la formule semi-développée du groupe fonctionnel de E. (0,5 point)",
+       "corrige": [
+        "E est un ester. Son groupe fonctionnel est $\\mathrm{-COO-C}$, c’est-à-dire un $\\mathrm{C=O}$ lié à un oxygène, lui-même lié à un carbone."
+       ]
+      },
+      {
+       "enonce": "2.a) La masse de 0,5 mole de cet acide carboxylique est de 30 g. Détermine la valeur de l’entier naturel $n$ (nombre d’atomes de carbone). (0,5 point)",
+       "corrige": [
+        "$M = \\dfrac{30}{0{,}5} = 60\\ \\text{g.mol}^{-1}$.",
+        "$14n + 32 = 60$, donc $n = 2$."
+       ]
+      },
+      {
+       "enonce": "2.b) Donne les formules semi-développées et les noms des produits A et E. (1 point)",
+       "corrige": [
+        "A : acide éthanoïque $\\mathrm{CH_3-COOH}$.",
+        "E : éthanoate de 1-méthyléthyle (éthanoate d’isopropyle) $\\mathrm{CH_3-COO-CH(CH_3)_2}$."
+       ]
+      },
+      {
+       "enonce": "3.a) On réalise la chaîne de réactions suivante avec les composés A et E définis ci-dessus ; les corps B et F sont des corps organiques. $\\mathrm{A + PCl_5 \\rightarrow F}$ ; $\\mathrm{A \\xrightarrow{P_4O_{10}} B}$ ; $\\mathrm{D + F \\rightarrow E}$ (réaction 1). Sans écrire les équations, donne les formules semi-développées et les noms des corps B et F. (0,5 point)",
+       "corrige": [
+        "F est le chlorure d’éthanoyle $\\mathrm{CH_3-COCl}$.",
+        "B est l’anhydride éthanoïque $\\mathrm{CH_3-CO-O-CO-CH_3}$."
+       ]
+      },
+      {
+       "enonce": "3.b) Donne le nom et les caractéristiques de la réaction (1). (0,5 point)",
+       "corrige": [
+        "C’est l’estérification d’un alcool par un chlorure d’acyle (il se forme aussi $\\mathrm{HCl}$).",
+        "Elle est rapide, totale et exothermique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (6 points) : acide et base en milieu aqueux",
+     "enonce": "On prépare une solution A en versant dans un récipient 9,2 g d’acide méthanoïque HCOOH et la quantité d’eau distillée nécessaire pour que le volume total de la solution soit égal à 2 litres. Le pH de A est 2,4.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation d’ionisation de l’acide méthanoïque dans l’eau. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{HCOOH + H_2O \\rightleftharpoons HCOO^- + H_3O^+}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Montre que la concentration molaire de la solution A vaut $C_A = 0{,}1$ mol/L. (0,5 point)",
+       "corrige": [
+        "$M(HCOOH) = 46\\ \\text{g.mol}^{-1}$, donc $n = \\dfrac{9{,}2}{46} = 0{,}2$ mol.",
+        "$C_A = \\dfrac{0{,}2}{2} = 0{,}1$ mol/L."
+       ]
+      },
+      {
+       "enonce": "2.b) L’acide méthanoïque est-il un acide fort ou un acide faible ? (0,5 point)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}] = 10^{-2{,}4} \\approx 4{,}0 \\times 10^{-3}$ mol/L, bien inférieur à 0,1 mol/L.",
+        "L’ionisation est partielle : c’est un acide faible."
+       ]
+      },
+      {
+       "enonce": "3) On dispose d’une solution B de soude de concentration molaire $C_B = 1$ mol/L. Calcule le volume $V_B$ de la solution B qu’il faut ajouter à $V_A = 0{,}5$ L de la solution A pour arriver à l’équivalence acido-basique. (1 point)",
+       "corrige": [
+        "$C_A V_A = C_B V_B$, donc $V_B = \\dfrac{0{,}1 \\times 0{,}5}{1} = 0{,}05$ L, soit 50 mL."
+       ]
+      },
+      {
+       "enonce": "4.a) On prépare une solution C en versant dans $V_1 = 500\\ \\text{cm}^3$ de la solution A un volume $V_2 = 25\\ \\text{cm}^3$ de la solution B. Le pH de C est égal à 3,8. Calcule les concentrations molaires des diverses espèces chimiques présentes dans la solution C. (2,5 points)",
+       "corrige": [
+        "Espèces : $\\mathrm{H_2O}$, $\\mathrm{HCOOH}$, $\\mathrm{HCOO^-}$, $\\mathrm{Na^+}$, $\\mathrm{H_3O^+}$, $\\mathrm{HO^-}$. Volume total : 525 mL.",
+        "$[\\mathrm{H_3O^+}] = 10^{-3{,}8} \\approx 1{,}6 \\times 10^{-4}$ mol/L et $[\\mathrm{HO^-}] \\approx 6{,}3 \\times 10^{-11}$ mol/L (à $25\\ ^\\circ\\text{C}$).",
+        "$[\\mathrm{Na^+}] = \\dfrac{1 \\times 0{,}025}{0{,}525} \\approx 4{,}76 \\times 10^{-2}$ mol/L.",
+        "Électroneutralité : $[\\mathrm{HCOO^-}] = [\\mathrm{Na^+}] + [\\mathrm{H_3O^+}] - [\\mathrm{HO^-}] \\approx 4{,}78 \\times 10^{-2}$ mol/L.",
+        "Conservation : $[\\mathrm{HCOOH}] = \\dfrac{0{,}05}{0{,}525} - [\\mathrm{HCOO^-}] \\approx 4{,}75 \\times 10^{-2}$ mol/L.",
+        "La concentration de l’eau reste proche de 55,6 mol/L."
+       ]
+      },
+      {
+       "enonce": "4.b) En déduis le pKa de l’acide méthanoïque. (0,5 point)",
+       "corrige": [
+        "$pKa = pH - \\log \\dfrac{[\\mathrm{HCOO^-}]}{[\\mathrm{HCOOH}]} = 3{,}8 - \\log \\dfrac{4{,}78}{4{,}75} \\approx 3{,}8$."
+       ]
+      },
+      {
+       "enonce": "4.c) Quelles sont les propriétés de ce mélange ? (0,5 point)",
+       "corrige": [
+        "C’est une solution tampon (on est à la demi-équivalence).",
+        "Son pH varie très peu quand on ajoute un peu d’acide ou de base, ou quand on la dilue modérément."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2022",
+   "titre": "Bac 2022 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-STI-TSE/BAC/BAC-Chimie-TSE-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session de juillet).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Le candidat traite les questions de cours (6 points), l’exercice (4 points) et le problème (10 points). L’annexe est à rendre avec la copie."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours.",
+     "questions": [
+      {
+       "enonce": "1.a) Réponds par Vrai ou Faux en justifiant : $\\mathrm{C_nH_{2n}}$ est forcément la formule brute d’un alcène. (0,5 point)",
+       "corrige": [
+        "Faux. Les cycloalcanes ont aussi la formule $\\mathrm{C_nH_{2n}}$. Exemple : le cyclohexane $\\mathrm{C_6H_{12}}$ n’est pas un alcène."
+       ]
+      },
+      {
+       "enonce": "1.b) Vrai ou Faux, justifie : le but-2-ène possède une isomérie Z/E. (0,5 point)",
+       "corrige": [
+        "Vrai. Dans $\\mathrm{CH_3-CH=CH-CH_3}$, chaque carbone de la double liaison porte deux groupes différents ($\\mathrm{H}$ et $\\mathrm{CH_3}$)."
+       ]
+      },
+      {
+       "enonce": "1.c) Vrai ou Faux, justifie : un acide carboxylique a sa fonction portée par le dernier carbone de la chaîne principale. (0,5 point)",
+       "corrige": [
+        "Vrai, au sens où le carbone du groupe $\\mathrm{COOH}$ est toujours à une extrémité de la chaîne : il n’a qu’une liaison libre pour un autre carbone.",
+        "Attention : en nomenclature, ce carbone porte le numéro 1."
+       ]
+      },
+      {
+       "enonce": "1.d) Vrai ou Faux, justifie : à l’équivalence, la quantité de matière introduite de réactif titrant est la même que celle de réactif à titrer. (0,5 point)",
+       "corrige": [
+        "Faux en général. À l’équivalence, les réactifs sont dans les proportions des coefficients de l’équation. Les quantités ne sont égales que si la réaction se fait mole à mole.",
+        "Exemple : un diacide $\\mathrm{H_2A}$ demande deux fois plus de soude."
+       ]
+      },
+      {
+       "enonce": "2.a) Définis : acide et base au sens de Brönsted. (0,5 point)",
+       "corrige": [
+        "Un acide est une espèce capable de céder un proton $\\mathrm{H^+}$. Une base est une espèce capable de capter un proton."
+       ]
+      },
+      {
+       "enonce": "2.b) Définis : pH d’une solution aqueuse. (0,5 point)",
+       "corrige": [
+        "C’est la grandeur définie, pour une solution diluée, par $pH = -\\log[\\mathrm{H_3O^+}]$, avec la concentration en $\\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2.c) Définis : isomérie de chaîne, isomérie de position, isomérie de fonction. Illustre chaque définition en écrivant les formules semi-développées de deux isomères de chaque espèce répondant à la formule brute $\\mathrm{C_4H_{10}O}$. (1,5 point)",
+       "corrige": [
+        "Isomérie de chaîne : la chaîne carbonée est différente. Butan-1-ol $\\mathrm{CH_3CH_2CH_2CH_2OH}$ et 2-méthylpropan-1-ol $\\mathrm{(CH_3)_2CH-CH_2OH}$.",
+        "Isomérie de position : la fonction n’est pas au même endroit. Butan-1-ol et butan-2-ol $\\mathrm{CH_3CH_2CHOHCH_3}$.",
+        "Isomérie de fonction : les fonctions sont différentes. Butan-1-ol (alcool) et éthoxyéthane $\\mathrm{CH_3CH_2-O-CH_2CH_3}$ (éther-oxyde)."
+       ]
+      },
+      {
+       "enonce": "3) En nomenclature systématique, nomme les trois molécules suivantes. Molécule (1) : $\\mathrm{CH_3-CH_2-CH(COCH_3)-CH_2-CH_3}$. Molécule (2) : $\\mathrm{CH_3-C(CH_3)(C_2H_5)-CH_2-CH(C_2H_5)-CH_2-CH_3}$. Molécule (3) : $\\mathrm{CH_2OH-CH(CH_3)-CH_2-CH_3}$. (1,5 point)",
+       "corrige": [
+        "(1) La chaîne la plus longue qui porte le $\\mathrm{C=O}$ a 5 carbones : 3-éthylpentan-2-one.",
+        "(2) La chaîne la plus longue a 7 carbones, en passant par l’éthyle du premier carbone ramifié : 5-éthyl-3,3-diméthylheptane.",
+        "(3) 4 carbones, $\\mathrm{OH}$ sur le carbone 1, méthyle sur le 2 : 2-méthylbutan-1-ol."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4 points) : les alcools",
+     "enonce": "1) Un composé organique A de masse molaire moléculaire 88 g contient en masse environ : 68,2 % de carbone ; 13,6 % d’hydrogène ; 18,2 % d’oxygène.\nOn donne $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Détermine les masses approximatives de carbone, hydrogène, oxygène contenues dans une mole du composé A. (1,5 point)",
+       "corrige": [
+        "$m_C = 0{,}682 \\times 88 \\approx 60$ g ; $m_H = 0{,}136 \\times 88 \\approx 12$ g ; $m_O = 0{,}182 \\times 88 \\approx 16$ g."
+       ]
+      },
+      {
+       "enonce": "1.b) En déduis la formule brute du composé A. (0,5 point)",
+       "corrige": [
+        "Nombre d’atomes : C : $\\dfrac{60}{12} = 5$ ; H : $\\dfrac{12}{1} = 12$ ; O : $\\dfrac{16}{16} = 1$.",
+        "A : $\\mathrm{C_5H_{12}O}$."
+       ]
+      },
+      {
+       "enonce": "2) Le composé A est un alcool à chaîne ramifiée. Trouve cinq (5) formules semi-développées possibles pour A. (1,25 point)",
+       "corrige": [
+        "2-méthylbutan-1-ol : $\\mathrm{CH_2OH-CH(CH_3)-CH_2-CH_3}$.",
+        "3-méthylbutan-1-ol : $\\mathrm{(CH_3)_2CH-CH_2-CH_2OH}$.",
+        "2-méthylbutan-2-ol : $\\mathrm{(CH_3)_2C(OH)-CH_2-CH_3}$.",
+        "3-méthylbutan-2-ol : $\\mathrm{(CH_3)_2CH-CHOH-CH_3}$.",
+        "2,2-diméthylpropan-1-ol : $\\mathrm{(CH_3)_3C-CH_2OH}$."
+       ]
+      },
+      {
+       "enonce": "3) On fait subir à A une oxydation ménagée qui conduit à un composé B. B réagit sur la 2,4-dinitrophénylhydrazine (D.N.P.H) pour donner un précipité jaune de 2,4-dinitrophénylhydrazone. Pourquoi cette seule expérience ne permet-elle pas de déterminer sans ambiguïté la nature de A ? (0,25 point)",
+       "corrige": [
+        "Le test à la DNPH est positif avec les aldéhydes comme avec les cétones.",
+        "B peut donc être un aldéhyde (A serait un alcool primaire) ou une cétone (A serait un alcool secondaire)."
+       ]
+      },
+      {
+       "enonce": "4) Le composé B ne réagit pas sur la liqueur de Fehling. Montre que cette constatation permet de lever l’ambiguïté précédente. Donne les formules semi-développées des corps A et B. (0,5 point)",
+       "corrige": [
+        "B ne réduit pas la liqueur de Fehling : ce n’est pas un aldéhyde, c’est une cétone. A est donc un alcool secondaire.",
+        "Le seul alcool secondaire ramifié de la liste est le 3-méthylbutan-2-ol : A est $\\mathrm{(CH_3)_2CH-CHOH-CH_3}$.",
+        "B est la 3-méthylbutan-2-one $\\mathrm{(CH_3)_2CH-CO-CH_3}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4,5 points) : cinétique chimique, temps de demi-réaction",
+     "enonce": "Les parties I et II du problème sont indépendantes.\nOn étudie la décomposition chimique au cours du temps, en présence d’un catalyseur, d’une solution aqueuse de peroxyde d’hydrogène ou eau oxygénée, de concentration molaire effective $[H_2O_2]_0 = 9{,}0 \\times 10^{-2}\\ \\text{mol.L}^{-1}$ à $t_0 = 0$ s, suivant la réaction : $\\mathrm{2\\,H_2O_2 \\rightleftharpoons O_2 + 2\\,H_2O}$.\nLe peroxyde d’hydrogène se décompose à température constante.\nLa courbe 1 de l’annexe (à rendre avec la copie) donne l’évolution de la concentration de la solution aqueuse d’eau oxygénée en fonction du temps. La courbe 2 donne la même évolution avec $[H_2O_2]_0 = 1{,}8 \\times 10^{-1}\\ \\text{mol.L}^{-1}$.",
+     "figures": [
+      {
+       "src": "annales/chimie-2022-1.webp",
+       "alt": "Annexe : concentration en eau oxygénée (en mol par litre) en fonction du temps (en minutes). Deux courbes décroissantes tendent vers zéro vers 50 minutes ; la courbe 1 part d’environ 0,09 et la courbe 2 de 0,18."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) L’eau oxygénée est le réducteur du couple redox $\\mathrm{O_2/H_2O_2}$. En utilisant l’équation associée à la réaction précédente, donne le second couple redox auquel appartient l’eau oxygénée, en précisant le rôle de celle-ci. (1 point)",
+       "corrige": [
+        "La réaction produit de l’eau : le second couple est $\\mathrm{H_2O_2/H_2O}$.",
+        "Dans ce couple, l’eau oxygénée est l’oxydant. Elle est donc à la fois oxydant et réducteur : c’est une dismutation."
+       ]
+      },
+      {
+       "enonce": "2) Justifie en exploitant la courbe, sans calcul, le fait que l’on peut considérer la décomposition du peroxyde d’hydrogène comme une transformation chimique lente et totale. (1 point)",
+       "corrige": [
+        "Remarque : puisque la transformation est totale, l’équation devrait s’écrire avec une flèche simple et non avec la double flèche de l’énoncé.",
+        "Lente : la concentration diminue progressivement, pendant plusieurs dizaines de minutes.",
+        "Totale : la courbe tend vers zéro, tout le peroxyde d’hydrogène finit par disparaître."
+       ]
+      },
+      {
+       "enonce": "3) Définis le temps de demi-réaction. Détermine sa valeur approximative à partir de la courbe 1 de l’annexe. (1 point)",
+       "corrige": [
+        "C’est la durée au bout de laquelle l’avancement atteint la moitié de sa valeur finale. Ici, la moitié de $\\mathrm{H_2O_2}$ a disparu.",
+        "On cherche sur la courbe 1 le temps où $[H_2O_2] = 4{,}5 \\times 10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "On lit $t_{1/2} \\approx 7$ min (une lecture entre 6 et 7 min est correcte)."
+       ]
+      },
+      {
+       "enonce": "4) Effet de la concentration initiale. À partir des courbes 1 et 2, quelle est l’influence de la concentration molaire initiale sur le temps de demi-réaction ? (0,5 point)",
+       "corrige": [
+        "Sur la courbe 2, la concentration est divisée par deux ($9 \\times 10^{-2}$) au bout d’environ 7 min aussi.",
+        "Le temps de demi-réaction ne dépend pratiquement pas de la concentration initiale. C’est la propriété d’une cinétique d’ordre 1."
+       ]
+      },
+      {
+       "enonce": "5) Effet de la température. Sur la figure de l’annexe, trace l’allure de la courbe (note courbe 3) donnant, pour une température plus faible, l’évolution de la concentration de la solution d’eau oxygénée en fonction du temps, avec $[H_2O_2]_0 = 9{,}0 \\times 10^{-2}\\ \\text{mol.L}^{-1}$. (1 point)",
+       "corrige": [
+        "À température plus basse, la réaction est plus lente.",
+        "La courbe 3 part du même point que la courbe 1, descend moins vite et reste au-dessus d’elle. Elle tend aussi vers zéro, mais plus tard."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (5,5 points) : caractéristiques de la monoéthylamine",
+     "enonce": "1) On considère une solution aqueuse de monoéthylamine.\n2) On réalise une solution aqueuse en dissolvant 0,24 L de monoéthylamine à l’état gazeux dans 1 L d’eau. Dans les conditions de l’expérience, le volume molaire est de 24 L. Le pH de la solution obtenue est pH = 11,4.",
+     "questions": [
+      {
+       "enonce": "1.1) Écris l’équation de la réaction de la monoéthylamine sur l’eau. (0,5 point)",
+       "corrige": [
+        "$\\mathrm{C_2H_5NH_2 + H_2O \\rightleftharpoons C_2H_5NH_3^+ + HO^-}$."
+       ]
+      },
+      {
+       "enonce": "1.2) Indique la nature acide, basique ou neutre que l’on peut prévoir pour cette solution. Justifie ta réponse. (1 point)",
+       "corrige": [
+        "La solution est basique : l’amine capte un proton à l’eau (le doublet de l’azote) et la réaction forme des ions $\\mathrm{HO^-}$."
+       ]
+      },
+      {
+       "enonce": "2.1) Détermine les différentes espèces chimiques présentes dans la solution. (1 point)",
+       "corrige": [
+        "Molécules : $\\mathrm{H_2O}$ et $\\mathrm{C_2H_5NH_2}$.",
+        "Ions : $\\mathrm{C_2H_5NH_3^+}$, $\\mathrm{HO^-}$ et $\\mathrm{H_3O^+}$."
+       ]
+      },
+      {
+       "enonce": "2.2) Calcule la concentration molaire volumique de chacune des espèces chimiques présentes dans la solution. (2 points)",
+       "corrige": [
+        "On suppose la température de $25\\ ^\\circ\\text{C}$ et un volume de 1 L. Concentration apportée : $C = \\dfrac{0{,}24}{24} = 0{,}010\\ \\text{mol.L}^{-1}$.",
+        "$[\\mathrm{H_3O^+}] = 10^{-11{,}4} \\approx 4{,}0 \\times 10^{-12}$ et $[\\mathrm{HO^-}] = 10^{-2{,}6} \\approx 2{,}5 \\times 10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "Électroneutralité : $[\\mathrm{C_2H_5NH_3^+}] = [\\mathrm{HO^-}] - [\\mathrm{H_3O^+}] \\approx 2{,}5 \\times 10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "Conservation : $[\\mathrm{C_2H_5NH_2}] = 0{,}010 - 2{,}5 \\times 10^{-3} = 7{,}5 \\times 10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "L’eau, solvant, a une concentration d’environ $55{,}6\\ \\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2.3) Calcule le pKa du couple acido-basique mis en jeu dans la solution. (1 point)",
+       "corrige": [
+        "Couple $\\mathrm{C_2H_5NH_3^+ / C_2H_5NH_2}$.",
+        "$pKa = pH - \\log \\dfrac{[\\mathrm{C_2H_5NH_2}]}{[\\mathrm{C_2H_5NH_3^+}]} = 11{,}4 - \\log \\dfrac{7{,}5}{2{,}5} \\approx 10{,}9$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2023",
+   "titre": "Bac 2023 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Le candidat traite les questions de cours (6 points), l’exercice (4 points) et le problème (10 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours. La question 1 porte sur l’équilibre suivant, entre le dioxyde de carbone et le carbone solide.",
+     "formule": "\\mathrm{CO_{2(g)} + C_{(s)}} \\ \\underset{2}{\\overset{1}{\\rightleftharpoons}} \\ \\mathrm{2\\,CO_{(g)}} + (-245\\ \\text{kJ})",
+     "questions": [
+      {
+       "enonce": "1.a) Indique l’influence d’une variation de la pression et de la température sur le système. Énonce les lois correspondantes. (1,5 point)",
+       "corrige": [
+        "Loi de modération (Le Chatelier) : quand on modifie un facteur d’un système en équilibre, celui-ci évolue dans le sens qui s’oppose à cette modification.",
+        "Pression (à température constante) : une augmentation favorise le sens qui diminue le nombre de moles de gaz. Ici il y a 1 mole de gaz à gauche et 2 à droite (le carbone solide ne compte pas) : le sens 2 est favorisé. Une diminution de pression favorise le sens 1.",
+        "Température (à pression constante, loi de Van’t Hoff) : une élévation favorise le sens endothermique. La notation $+(-245\\ \\text{kJ})$ indique que le sens 1 absorbe de la chaleur : une élévation de température favorise le sens 1, un refroidissement le sens 2.",
+        "Remarque : la valeur usuelle de l’énergie absorbée par cette réaction est d’environ $172\\ \\text{kJ}$. Cela ne change pas le raisonnement."
+       ]
+      },
+      {
+       "enonce": "1.b) Définis et calcule la variance de ce système. (1 point)",
+       "corrige": [
+        "La variance est le nombre de facteurs intensifs (pression, température, concentrations) que l’on peut fixer librement sans rompre l’équilibre.",
+        "$v = c + 2 - \\varphi$, où $c$ est le nombre de constituants indépendants et $\\varphi$ le nombre de phases.",
+        "Il y a 3 constituants liés par 1 équation : $c = 3 - 1 = 2$. Il y a 2 phases (solide et gaz).",
+        "$v = 2 + 2 - 2 = 2$."
+       ]
+      },
+      {
+       "enonce": "2) Donne la formule semi-développée de l’acide 2-aminobutanoïque. (0,75 point)",
+       "corrige": [
+        "$\\mathrm{CH_3-CH_2-CH(NH_2)-COOH}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Donne les représentations de deux énantiomères de cet acide. (0,75 point)",
+       "corrige": [
+        "Le carbone 2 porte quatre groupes différents ($\\mathrm{H}$, $\\mathrm{NH_2}$, $\\mathrm{COOH}$, $\\mathrm{C_2H_5}$) : il est asymétrique.",
+        "Représentation de Cram : place le carbone au centre, $\\mathrm{COOH}$ en haut et $\\mathrm{C_2H_5}$ en bas à gauche dans le plan de la feuille. Mets $\\mathrm{NH_2}$ vers l’avant (trait plein épais) et $\\mathrm{H}$ vers l’arrière (pointillés).",
+        "Le second énantiomère est l’image du premier dans un miroir plan : dessine-le en face, de l’autre côté d’un trait vertical. Les deux ne sont pas superposables."
+       ]
+      },
+      {
+       "enonce": "2.b) Fais les représentations de Fischer de cette molécule. (0,75 point)",
+       "corrige": [
+        "Chaîne carbonée verticale, $\\mathrm{COOH}$ en haut, $\\mathrm{C_2H_5}$ en bas, $\\mathrm{NH_2}$ et $\\mathrm{H}$ sur l’horizontale.",
+        "Énantiomère L : $\\mathrm{NH_2}$ à gauche et $\\mathrm{H}$ à droite.",
+        "Énantiomère D : $\\mathrm{NH_2}$ à droite et $\\mathrm{H}$ à gauche."
+       ]
+      },
+      {
+       "enonce": "3) Donne l’expression de la vitesse d’une réaction d’ordre 2 à partir d’un exemple. Calcule la constante de vitesse. (1,25 point)",
+       "corrige": [
+        "Le document ne donne aucune valeur numérique : voici un exemple avec des données fictives.",
+        "Exemple : la saponification de l’éthanoate d’éthyle par la soude, avec la même concentration initiale $c_0$ des deux réactifs. La vitesse est $v = -\\dfrac{dc}{dt} = k c^2$.",
+        "En intégrant : $\\dfrac{1}{c} - \\dfrac{1}{c_0} = kt$, donc $k = \\dfrac{1}{t}\\left(\\dfrac{1}{c} - \\dfrac{1}{c_0}\\right)$.",
+        "Données fictives : $c_0 = 0{,}10\\ \\text{mol.L}^{-1}$ et $c = 0{,}050\\ \\text{mol.L}^{-1}$ à $t = 100$ s.",
+        "$k = \\dfrac{20 - 10}{100} = 0{,}10\\ \\text{L.mol}^{-1}\\text{.s}^{-1}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4 points) : les acides α-aminés",
+     "enonce": "1) Une solution aqueuse d’alanine ou acide 2-aminopropanoïque a un pH = 2.\n2) « Tous les acides aminés entrant dans la composition des êtres vivants appartiennent à la série L. Après la mort de l’individu, une racémisation se produit et il est possible de dater un échantillon archéologique en comparant le taux de racémisation avec celui d’un échantillon d’âge connu ».",
+     "questions": [
+      {
+       "enonce": "1.1) Écris la forme ionisée prépondérante de l’alanine présente dans cette solution. (0,75 point)",
+       "corrige": [
+        "En milieu très acide, le groupe amine est protoné et le groupe acide ne l’est pas encore : c’est le cation $\\mathrm{CH_3-CH(NH_3^+)-COOH}$.",
+        "C’est bien la forme majoritaire à pH 2, car 2 est inférieur au premier pKa (2,3) donné à la question suivante."
+       ]
+      },
+      {
+       "enonce": "1.2) On fait varier le pH (en ajoutant de la soude par exemple). Écris la formule de la forme ionisée majoritaire de l’alanine présente dans la solution lorsque le pH = 6 et lorsque le pH = 11. On donne $pK_{a1} = 2{,}3$ ($K_{a1}$ est la constante d’acidité du couple : acide conjugué de l’amphion / amphion) et $pK_{a2} = 9{,}9$ ($K_{a2}$ est la constante d’acidité du couple : amphion / base conjuguée de l’amphion). (1 point)",
+       "corrige": [
+        "pH = 6 est entre 2,3 et 9,9 : la forme majoritaire est l’amphion $\\mathrm{CH_3-CH(NH_3^+)-COO^-}$.",
+        "pH = 11 est supérieur à 9,9 : la forme majoritaire est l’anion $\\mathrm{CH_3-CH(NH_2)-COO^-}$."
+       ]
+      },
+      {
+       "enonce": "2.1) Donne la représentation de Fischer de la L-alanine. (0,75 point)",
+       "corrige": [
+        "Sur la verticale : $\\mathrm{COOH}$ en haut et $\\mathrm{CH_3}$ en bas.",
+        "Sur l’horizontale : $\\mathrm{NH_2}$ à gauche et $\\mathrm{H}$ à droite."
+       ]
+      },
+      {
+       "enonce": "2.2) Explique le mot : « mélange racémique ». (0,75 point)",
+       "corrige": [
+        "C’est un mélange contenant autant de L que de D d’une molécule chirale (deux énantiomères en quantités égales). Il ne dévie pas la lumière polarisée."
+       ]
+      },
+      {
+       "enonce": "2.3) Donne la représentation de Fischer du composé énantiomère de la L-alanine. (0,75 point)",
+       "corrige": [
+        "C’est la D-alanine : $\\mathrm{COOH}$ en haut, $\\mathrm{CH_3}$ en bas, $\\mathrm{H}$ à gauche et $\\mathrm{NH_2}$ à droite."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4 points) : alcène, formules développées, estérification",
+     "enonce": "Les parties I et II du problème sont indépendantes.\nOn considère un alcène A. Il réagit avec l’eau en présence d’un catalyseur convenable, pour donner le composé B. Le composé B subit une oxydation ménagée et on obtient un composé C. Le composé C est sensible au réactif de Schiff ainsi qu’à la 2,4-dinitrophénylhydrazine (D.N.P.H). Le composé C subit à son tour une oxydation qui conduit au composé D qui a pour formule moléculaire $\\mathrm{C_2H_4O_2}$. On fait agir le composé D sur le composé B et on obtient le composé E.\nOn donne : $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Quels sont les noms, les formules semi-développées ainsi que les fonctions des corps A, B, C, D et E ? (2,5 points)",
+       "corrige": [
+        "C réagit avec la DNPH et le réactif de Schiff : c’est un aldéhyde. D, de formule $\\mathrm{C_2H_4O_2}$, est l’acide éthanoïque. On remonte la chaîne : tous ces corps ont 2 carbones.",
+        "A : éthène $\\mathrm{CH_2=CH_2}$ (alcène).",
+        "B : éthanol $\\mathrm{CH_3-CH_2OH}$ (alcool primaire).",
+        "C : éthanal $\\mathrm{CH_3-CHO}$ (aldéhyde).",
+        "D : acide éthanoïque $\\mathrm{CH_3-COOH}$ (acide carboxylique).",
+        "E : éthanoate d’éthyle $\\mathrm{CH_3-COO-C_2H_5}$ (ester)."
+       ]
+      },
+      {
+       "enonce": "2) Si l’on fait agir une mole de D avec une mole de B, obtient-on finalement 0,05 ; 0,60 ou 0,67 mole de E ? (0,75 point)",
+       "corrige": [
+        "L’estérification est limitée. Avec un alcool primaire et un mélange équimolaire, le rendement à l’équilibre est d’environ deux tiers.",
+        "On obtient 0,67 mole de E."
+       ]
+      },
+      {
+       "enonce": "Quelle masse de E obtient-on en faisant réagir 4,6 g de B avec 6 g de D ? (0,75 point)",
+       "corrige": [
+        "$n_B = \\dfrac{4{,}6}{46} = 0{,}10$ mol et $n_D = \\dfrac{6}{60} = 0{,}10$ mol : le mélange est équimolaire.",
+        "$n_E = \\dfrac{2}{3} \\times 0{,}10 \\approx 0{,}067$ mol.",
+        "$M_E = 88\\ \\text{g.mol}^{-1}$, donc $m_E \\approx 5{,}9$ g."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (6 points) : détermination de formules moléculaires",
+     "enonce": "On se propose de déterminer les formules moléculaires de deux composés A et B. Les analyses et les expériences ont donné les résultats suivants.\nComposé A : il est formé de carbone, d’hydrogène et d’oxygène. C% = 54,5 ; H% = 9,1 ; O% = 36,4. Sa densité de vapeur par rapport à l’air est voisine de 1,5.\nComposé B : il est formé de carbone, d’hydrogène et d’un atome d’oxygène. C% = 62,00 ; H% = 10,50.\nD’autre part, on soumet 2 g de vapeur de A à l’hydrogénation catalytique. On obtient 1,65 g d’alcool.\nOn donne : $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$ ; $M(H) = 1\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Détermine les formules moléculaires de A et B. (1,5 point)",
+       "corrige": [
+        "Pour A : $M \\approx 29 \\times 1{,}5 = 43{,}5\\ \\text{g.mol}^{-1}$, soit 44.",
+        "Nombre de C : $\\dfrac{54{,}5 \\times 44}{100 \\times 12} \\approx 2$ ; de H : $\\dfrac{9{,}1 \\times 44}{100} \\approx 4$ ; de O : $\\dfrac{36{,}4 \\times 44}{100 \\times 16} \\approx 1$. A : $\\mathrm{C_2H_4O}$.",
+        "Pour B : O% $= 100 - 62 - 10{,}5 = 27{,}5$. Il y a un seul atome d’oxygène : $M = \\dfrac{16 \\times 100}{27{,}5} \\approx 58\\ \\text{g.mol}^{-1}$.",
+        "Nombre de C : $\\dfrac{62 \\times 58}{1200} \\approx 3$ ; de H : $\\dfrac{10{,}5 \\times 58}{100} \\approx 6$. B : $\\mathrm{C_3H_6O}$."
+       ]
+      },
+      {
+       "enonce": "2) Écris les formules semi-développées de A et B sachant que A réduit la liqueur de Fehling et B est sans action sur le réactif de Schiff. (1,5 point)",
+       "corrige": [
+        "A réduit la liqueur de Fehling : c’est un aldéhyde, l’éthanal $\\mathrm{CH_3-CHO}$.",
+        "B ne réagit pas avec le réactif de Schiff : ce n’est pas un aldéhyde. On retient la cétone, la propanone $\\mathrm{CH_3-CO-CH_3}$."
+       ]
+      },
+      {
+       "enonce": "3.a) Donne le nom et la classe de l’alcool obtenu. (1 point)",
+       "corrige": [
+        "L’hydrogénation d’un aldéhyde donne un alcool primaire : $\\mathrm{CH_3CHO + H_2 \\rightarrow CH_3CH_2OH}$.",
+        "C’est l’éthanol, alcool primaire."
+       ]
+      },
+      {
+       "enonce": "3.b) Quel est le rendement de l’hydrogénation ? (1 point)",
+       "corrige": [
+        "$n_A = \\dfrac{2}{44} \\approx 0{,}0455$ mol. Si la réaction était totale, on aurait $0{,}0455 \\times 46 \\approx 2{,}09$ g d’éthanol.",
+        "Rendement $= \\dfrac{1{,}65}{2{,}09} \\approx 0{,}79$, soit environ 79 %."
+       ]
+      },
+      {
+       "enonce": "4) Écris l’équation bilan de l’hydrogénation catalytique de B. (1 point)",
+       "corrige": [
+        "$\\mathrm{CH_3-CO-CH_3 + H_2 \\rightarrow CH_3-CHOH-CH_3}$ (catalyseur : nickel par exemple).",
+        "On obtient le propan-2-ol, un alcool secondaire."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2024",
+   "titre": "Bac 2024 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté, la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies (2 points).",
+    "Le candidat traite les questions de cours (4,5 points), l’exercice (4,5 points) et le problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (4,5 points)",
+     "enonce": "Réponds aux questions de cours.",
+     "questions": [
+      {
+       "enonce": "1) Définis les mots et expressions suivants : carbone asymétrique ; polymérisation. (1,5 point)",
+       "corrige": [
+        "Carbone asymétrique : atome de carbone tétraédrique lié à quatre atomes ou groupes d’atomes différents.",
+        "Polymérisation : réaction au cours de laquelle un grand nombre de petites molécules identiques ou différentes (les monomères) s’unissent pour former une très grande molécule (le polymère)."
+       ]
+      },
+      {
+       "enonce": "2) Donne les isomères du 4-méthylpent-2-ène. Quel type d’isomérie présente-t-il ? (1,5 point)",
+       "corrige": [
+        "La formule est $\\mathrm{CH_3-CH=CH-CH(CH_3)_2}$. Chaque carbone de la double liaison porte deux groupes différents.",
+        "Il existe donc deux isomères : le (Z)-4-méthylpent-2-ène, où le méthyle et l’isopropyle sont du même côté de la double liaison, et le (E)-4-méthylpent-2-ène, où ils sont de part et d’autre.",
+        "C’est une stéréoisomérie Z/E (isomérie géométrique)."
+       ]
+      },
+      {
+       "enonce": "3.a) On considère la molécule $\\mathrm{CH_3-CHOH-CH=CHOH}$. Est-ce un diol ? Pourquoi ? (0,75 point)",
+       "corrige": [
+        "La molécule porte deux groupes hydroxyle $\\mathrm{OH}$ sur deux carbones différents : on la nomme comme un diol.",
+        "Remarque : un seul $\\mathrm{OH}$ est un vrai groupe alcool (sur un carbone lié seulement par des liaisons simples). L’autre est porté par un carbone doublement lié : c’est un énol, instable, qui se transforme en aldéhyde (3-hydroxybutanal)."
+       ]
+      },
+      {
+       "enonce": "3.b) Nomme cette molécule. (0,75 point)",
+       "corrige": [
+        "La chaîne a 4 carbones avec une double liaison. On numérote à partir du carbone le plus proche des groupes $\\mathrm{OH}$ prioritaires : le carbone de $\\mathrm{=CHOH}$ est le numéro 1.",
+        "Nom : but-1-ène-1,3-diol."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4,5 points) : équation de polymérisation",
+     "enonce": "Pour fabriquer une matière plastique très connue, on utilise un monomère dont la composition est %C = 38,4 ; %H = 4,8 ; %Cl = 56,8.\nLa masse molaire de ce composé vaut $62{,}5\\ \\text{g.mol}^{-1}$.\nOn donne : $M(C) = 12$ g/mol ; $M(H) = 1$ g/mol ; $M(Cl) = 35{,}5$ g/mol.",
+     "questions": [
+      {
+       "enonce": "1) Quelle est la formule semi-développée du monomère ? Donne son nom usuel. (1 point)",
+       "corrige": [
+        "Pour $\\mathrm{C_xH_yCl_z}$ : $x = \\dfrac{38{,}4 \\times 62{,}5}{100 \\times 12} = 2$ ; $y = \\dfrac{4{,}8 \\times 62{,}5}{100} = 3$ ; $z = \\dfrac{56{,}8 \\times 62{,}5}{100 \\times 35{,}5} = 1$.",
+        "La formule brute est $\\mathrm{C_2H_3Cl}$, donc la formule semi-développée est $\\mathrm{CH_2=CHCl}$.",
+        "Nom usuel : chlorure de vinyle (chloroéthène)."
+       ]
+      },
+      {
+       "enonce": "2) Écris l’équation de sa polymérisation ; donne le nom du polymère obtenu. (1 point)",
+       "corrige": [
+        "$n\\,\\mathrm{CH_2=CHCl} \\rightarrow \\mathrm{-(CH_2-CHCl)_n-}$.",
+        "Le polymère est le polychlorure de vinyle (PVC)."
+       ]
+      },
+      {
+       "enonce": "3) Calcule la masse molaire du polymère obtenu si son indice de polymérisation vaut 2000. (1 point)",
+       "corrige": [
+        "$M = n \\times M_{monomère} = 2000 \\times 62{,}5 = 125\\,000\\ \\text{g.mol}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "4) Calcule la composition centésimale massique en carbone, hydrogène et chlore du polymère. Conclus. (1,5 point)",
+       "corrige": [
+        "Un motif $\\mathrm{C_2H_3Cl}$ a pour masse 62,5. La molécule contient $2n$ carbones, $3n$ hydrogènes et $n$ chlores.",
+        "%C $= \\dfrac{24n}{62{,}5n} \\times 100 = 38{,}4$ ; %H $= \\dfrac{3n}{62{,}5n} \\times 100 = 4{,}8$ ; %Cl $= \\dfrac{35{,}5n}{62{,}5n} \\times 100 = 56{,}8$.",
+        "Conclusion : le polymère a la même composition que le monomère, car la polymérisation par addition n’élimine aucun atome."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4 points) : hydratation d’un alcène, oxydation ménagée et estérification",
+     "enonce": "Les parties I et II du problème sont indépendantes.\nSoit l’alcool de formule $\\mathrm{CH_3-CHOH-CH_3}$.\nOn l’oxyde par l’ion dichromate en milieu sulfurique ; on obtient un composé qui peut réagir avec le réactif de Schiff ou avec la 2,4-dinitrophénylhydrazine.\nEnsuite on effectue la réaction d’estérification entre cet alcool et l’acide éthanoïque.\nDonnées : $M(H) = 1\\ \\text{g.mol}^{-1}$ ; $M(C) = 12\\ \\text{g.mol}^{-1}$ ; $M(O) = 16\\ \\text{g.mol}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1.a) À partir de quel hydrocarbure peut-on le préparer ? Écris l’équation bilan correspondante. (1 point)",
+       "corrige": [
+        "L’alcool est le propan-2-ol. On le prépare par hydratation du propène, en présence d’un catalyseur acide.",
+        "$\\mathrm{CH_3-CH=CH_2 + H_2O \\rightarrow CH_3-CHOH-CH_3}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Quelle masse de cet hydrocarbure utilise-t-on pour obtenir 120 g d’alcool sachant que le rendement de la réaction est de 78 % et que cette dernière ne donne que l’isomère considéré ? (0,75 point)",
+       "corrige": [
+        "$M(\\mathrm{C_3H_8O}) = 60\\ \\text{g.mol}^{-1}$ : il faut obtenir $\\dfrac{120}{60} = 2$ mol d’alcool.",
+        "Avec un rendement de 78 %, il faut $n = \\dfrac{2}{0{,}78} \\approx 2{,}56$ mol de propène.",
+        "$m = 2{,}56 \\times 42 \\approx 108\\ \\text{g}$."
+       ]
+      },
+      {
+       "enonce": "2) Donne le nom et la formule du composé obtenu. Celui-ci réagit-il avec le réactif de Schiff, avec la 2,4-dinitrophénylhydrazine ? (0,75 point)",
+       "corrige": [
+        "Attention : la phrase de présentation laisse croire que le composé peut réagir avec le réactif de Schiff. C’est faux : le composé est une cétone.",
+        "Un alcool secondaire s’oxyde en cétone : on obtient la propanone $\\mathrm{CH_3-CO-CH_3}$.",
+        "Elle ne réagit pas avec le réactif de Schiff (test des aldéhydes), mais elle donne un précipité jaune orangé avec la 2,4-dinitrophénylhydrazine."
+       ]
+      },
+      {
+       "enonce": "3.a) Écris l’équation bilan de la réaction d’estérification. (0,75 point)",
+       "corrige": [
+        "$\\mathrm{CH_3COOH + CH_3-CHOH-CH_3 \\rightleftharpoons CH_3COOCH(CH_3)_2 + H_2O}$.",
+        "L’ester est l’éthanoate de 1-méthyléthyle (éthanoate d’isopropyle)."
+       ]
+      },
+      {
+       "enonce": "3.b) Cette réaction est-elle totale ? Pourquoi ? (0,75 point)",
+       "corrige": [
+        "Non. L’estérification est limitée par la réaction inverse, l’hydrolyse de l’ester.",
+        "Les deux réactions se font en même temps : on atteint un équilibre où restent de l’acide, de l’alcool, de l’ester et de l’eau. Avec un alcool secondaire et un mélange équimolaire, le rendement est d’environ 60 %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (5 points) : acide carboxylique et variation du pH",
+     "enonce": "1) L’acide lactique a pour formule $\\mathrm{CH_3-CHOH-COOH}$. Sa base conjuguée est l’ion lactate $\\mathrm{CH_3-CHOH-COO^-}$.\n2) L’acide lactique produit dans la cellule musculaire est en partie transféré dans le sang ; il réagit avec les ions hydrogénocarbonates selon l’équation :\n$\\mathrm{CH_3CHOHCOOH_{(aq)} + HCO^-_{3(aq)} \\rightleftharpoons CH_3CHOHCOO^-_{(aq)} + CO_2,H_2O_{(aq)}}$\nDonnées à $37\\ ^\\circ\\text{C}$, pour le sang avant effort :\n$[\\mathrm{HCO_3^-}]_i = 2{,}7 \\times 10^{-2}\\ \\text{mol.L}^{-1}$\n$[\\mathrm{CO_2,H_2O}]_i = 1{,}4 \\times 10^{-3}\\ \\text{mol.L}^{-1}$\n$pKa\\ (\\mathrm{CO_2,H_2O / HCO_3^-}) = pK_{a1} = 6{,}1$\n$pKa$ (acide lactique / ion lactate) $= pK_{a2} = 3{,}6$\nOn considère un volume $V = 100$ mL de sang « après » effort dans lequel apparaît $n_0 = 2{,}7 \\times 10^{-2}$ mol d’acide lactique.",
+     "questions": [
+      {
+       "enonce": "1.a) Donne la formule semi-développée de l’acide lactique. Entoure et nomme les différents groupes fonctionnels de la molécule. (2,25 points)",
+       "corrige": [
+        "$\\mathrm{CH_3-CH(OH)-COOH}$.",
+        "Sur ta copie, entoure le groupe $\\mathrm{OH}$ porté par le carbone central : c’est le groupe hydroxyle (fonction alcool secondaire).",
+        "Entoure aussi le groupe $\\mathrm{COOH}$ au bout de la chaîne : c’est le groupe carboxyle (fonction acide carboxylique)."
+       ]
+      },
+      {
+       "enonce": "1.b) Dans la cellule musculaire, l’acide lactique est formé à partir de l’acide pyruvique de formule $\\mathrm{CH_3-CO-COOH}$. La transformation produite est une oxydoréduction faisant intervenir le couple acide pyruvique/acide lactique. Écris la demi-équation électronique associée au couple. (0,75 point)",
+       "corrige": [
+        "L’acide pyruvique est l’oxydant et l’acide lactique le réducteur.",
+        "$\\mathrm{CH_3-CO-COOH + 2H^+ + 2e^- \\rightleftharpoons CH_3-CHOH-COOH}$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule la constante d’équilibre $K$ de la réaction écrite au point 2. (2 points)",
+       "corrige": [
+        "$K = \\dfrac{[\\text{lactate}][\\mathrm{CO_2,H_2O}]}{[\\text{acide lactique}][\\mathrm{HCO_3^-}]}$.",
+        "On reconnaît $K = \\dfrac{K_{a2}}{K_{a1}}$, avec $K_a = 10^{-pKa}$.",
+        "$K = 10^{pK_{a1} - pK_{a2}} = 10^{6{,}1 - 3{,}6} = 10^{2{,}5} \\approx 3{,}2 \\times 10^{2}$.",
+        "$K$ est grande devant 1 : la réaction est très avancée, les ions hydrogénocarbonate consomment presque tout l’acide lactique."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2025",
+   "titre": "Bac 2025 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté, la précision des raisonnements et la présentation seront prises en compte dans l’appréciation des copies (2 points).",
+    "Le candidat traite les questions de cours (5 points), l’exercice (4 points) et le problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (5 points)",
+     "enonce": "Réponds aux questions de cours.",
+     "questions": [
+      {
+       "enonce": "1) Définis les mots ou groupes de mots suivants : chiralité, mélange racémique, ester, acide α-aminé. (3 points)",
+       "corrige": [
+        "Chiralité : propriété d’un objet (ou d’une molécule) qui n’est pas superposable à son image dans un miroir plan.",
+        "Mélange racémique : mélange en quantités égales de deux énantiomères. Il n’a pas d’activité optique.",
+        "Ester : composé organique de formule générale $\\mathrm{R-COO-R'}$, où $\\mathrm{R'}$ est un groupe carboné. Il peut s’obtenir à partir d’un acide carboxylique et d’un alcool.",
+        "Acide α-aminé : molécule qui porte un groupe carboxyle $\\mathrm{COOH}$ et un groupe amine $\\mathrm{NH_2}$ sur le même carbone (le carbone α). Formule générale : $\\mathrm{R-CH(NH_2)-COOH}$."
+       ]
+      },
+      {
+       "enonce": "2.a) On fait réagir de l’éthanol dans un très large excès de permanganate de potassium en milieu acide. Écris l’équation bilan de la réaction. (1 point)",
+       "corrige": [
+        "Avec un large excès d’oxydant, l’alcool primaire est oxydé jusqu’à l’acide éthanoïque.",
+        "Réduction : $\\mathrm{MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O}$ (multipliée par 4).",
+        "Oxydation : $\\mathrm{C_2H_5OH + H_2O \\rightarrow CH_3COOH + 4H^+ + 4e^-}$ (multipliée par 5).",
+        "Bilan : $\\mathrm{5C_2H_5OH + 4MnO_4^- + 12H^+ \\rightarrow 5CH_3COOH + 4Mn^{2+} + 11H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2.b) Que donneraient le test de la DNPH et celui de la liqueur de Fehling ? (1 point)",
+       "corrige": [
+        "Le produit est un acide carboxylique, pas un aldéhyde ni une cétone.",
+        "Le test à la DNPH est négatif (pas de précipité jaune orangé) et le test à la liqueur de Fehling est négatif (pas de précipité rouge brique)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (4 points)",
+     "enonce": "Contexte : détermination de la constante d’équilibre relative aux pressions partielles.\n18,40 g de peroxyde d’azote se dissocie suivant la réaction : $\\mathrm{N_2O_{4(gaz)} \\rightleftharpoons 2NO_{2(gaz)}}$.\nÀ l’équilibre sous la pression totale $P = 1\\ \\text{atm}$ à la température de $27\\ ^\\circ\\text{C}$, le mélange occupe un volume de 5,90 L.\nOn donne : $R = 0{,}082\\ \\text{atm.L.mol}^{-1}\\text{.K}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Détermine le nombre de mole total à l’équilibre. (1 point)",
+       "corrige": [
+        "Loi des gaz parfaits : $n = \\dfrac{PV}{RT}$ avec $T = 27 + 273 = 300\\ \\text{K}$.",
+        "$n = \\dfrac{1 \\times 5{,}90}{0{,}082 \\times 300} \\approx 0{,}240\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule la constante d’équilibre $K_p$. (1,5 point)",
+       "corrige": [
+        "Le peroxyde d’azote est $\\mathrm{N_2O_4}$, de masse molaire $92\\ \\text{g.mol}^{-1}$ (avec $M(N)=14$ et $M(O)=16$). Au départ : $n_0 = \\dfrac{18{,}40}{92} = 0{,}20\\ \\text{mol}$.",
+        "Si $x$ mol de $\\mathrm{N_2O_4}$ se dissocient, il reste $0{,}20 - x$ mol et il se forme $2x$ mol de $\\mathrm{NO_2}$. Total : $0{,}20 + x = 0{,}24$, donc $x = 0{,}04\\ \\text{mol}$.",
+        "Il y a $0{,}16$ mol de $\\mathrm{N_2O_4}$ et $0{,}08$ mol de $\\mathrm{NO_2}$.",
+        "Pressions partielles : $P_{NO_2} = \\dfrac{0{,}08}{0{,}24} \\times 1 = \\dfrac{1}{3}\\ \\text{atm}$ et $P_{N_2O_4} = \\dfrac{2}{3}\\ \\text{atm}$.",
+        "$K_p = \\dfrac{P_{NO_2}^2}{P_{N_2O_4}} = \\dfrac{1/9}{2/3} = \\dfrac{1}{6} \\approx 0{,}17$."
+       ]
+      },
+      {
+       "enonce": "3) Détermine $K_p$ en fonction du coefficient de dissociation $\\alpha$. (1,5 point)",
+       "corrige": [
+        "Pour $n_0$ mol au départ : $\\mathrm{N_2O_4}$ : $n_0(1-\\alpha)$ ; $\\mathrm{NO_2}$ : $2n_0\\alpha$ ; total : $n_0(1+\\alpha)$.",
+        "$P_{N_2O_4} = \\dfrac{1-\\alpha}{1+\\alpha}P$ et $P_{NO_2} = \\dfrac{2\\alpha}{1+\\alpha}P$.",
+        "$K_p = \\dfrac{4\\alpha^2 P}{1-\\alpha^2}$.",
+        "Ici $\\alpha = \\dfrac{x}{n_0} = 0{,}20$, et avec $P = 1$ atm : $K_p = \\dfrac{0{,}16}{0{,}96} \\approx 0{,}17$, comme à la question 2."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I (4 points) : les amines",
+     "enonce": "Les parties I et II sont indépendantes ; l’usage de la calculatrice non programmable est autorisé.\nUn échantillon de 18 g d’une amine primaire est dissous dans 1 L d’eau.\nOn prélève 10 mL de la solution obtenue que l’on dose par une solution d’acide chlorhydrique de concentration molaire $C_a = 0{,}1\\ \\text{mol.L}^{-1}$ en présence du bleu de bromothymol (B.B.T).\nLa solution change de couleur lorsqu’on a versé 40 mL de la solution acide.\nOn donne, en $\\text{g.mol}^{-1}$ : $M(H) = 1$ ; $M(C) = 12$ ; $M(N) = 14$ ; $M(Cl) = 35{,}5$.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation bilan de la réaction. (1 point)",
+       "corrige": [
+        "Une amine primaire $\\mathrm{R-NH_2}$ est une base. L’acide chlorhydrique apporte des ions $\\mathrm{H_3O^+}$.",
+        "$\\mathrm{R-NH_2 + H_3O^+ \\rightarrow R-NH_3^+ + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule la concentration molaire de la solution d’amine. (0,75 point)",
+       "corrige": [
+        "À l’équivalence : $C_b V_b = C_a V_a$.",
+        "$C_b = \\dfrac{0{,}1 \\times 40}{10} = 0{,}4\\ \\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "3) Détermine sa formule brute et son nom. (1,5 point)",
+       "corrige": [
+        "Dans 1 L, il y a $0{,}4$ mol pour 18 g : $M = \\dfrac{18}{0{,}4} = 45\\ \\text{g.mol}^{-1}$.",
+        "Une amine saturée a pour formule $\\mathrm{C_nH_{2n+3}N}$, donc $M = 14n + 17$.",
+        "$14n + 17 = 45$ donne $n = 2$ : la formule est $\\mathrm{C_2H_7N}$.",
+        "L’amine est primaire : c’est l’éthanamine (éthylamine) $\\mathrm{CH_3-CH_2-NH_2}$."
+       ]
+      },
+      {
+       "enonce": "4) Calcule la masse du solide que l’on obtient en faisant évaporer la solution obtenue après changement de couleur. (0,75 point)",
+       "corrige": [
+        "À l’équivalence, la solution contient des ions éthylammonium et chlorure : le solide est le chlorure d’éthylammonium $\\mathrm{C_2H_5NH_3Cl}$, de masse molaire $81{,}5\\ \\text{g.mol}^{-1}$.",
+        "$n = 0{,}4 \\times 0{,}010 = 0{,}004\\ \\text{mol}$ (prélèvement de 10 mL).",
+        "$m = 0{,}004 \\times 81{,}5 \\approx 0{,}33\\ \\text{g}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II (5 points) : acides et bases en solution aqueuse",
+     "enonce": "1) On dispose d’une solution $S_0$ d’acide méthanoïque HCOOH de concentration $C_0 = 0{,}1\\ \\text{mol.L}^{-1}$ et de pH = 2,4.\n2) On mélange $10\\ \\text{cm}^3$ de la solution $S_0$ précédente avec un volume $V$ d’une solution de méthanoate de sodium de concentration $C_B = 0{,}1\\ \\text{mol.L}^{-1}$. Le pH du mélange obtenu est égal au pKa du couple précédent.\n3) On ajoute progressivement une solution aqueuse d’hydroxyde de sodium de concentration $C'_B = 0{,}25\\ \\text{mol.L}^{-1}$ à 20 mL de la solution $S_0$.",
+     "questions": [
+      {
+       "enonce": "1-1) Détermine la concentration de la solution en ions $\\mathrm{H_3O^+}$. (1 point)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}] = 10^{-pH} = 10^{-2{,}4} \\approx 4{,}0 \\times 10^{-3}\\ \\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "1-2) Calcule la valeur du pKa du couple $\\mathrm{(HCOOH/HCOO^-)}$. (1,5 point)",
+       "corrige": [
+        "On néglige les ions $\\mathrm{HO^-}$. L’électroneutralité donne $[\\mathrm{HCOO^-}] = [\\mathrm{H_3O^+}] \\approx 3{,}98 \\times 10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "Conservation de la matière : $[\\mathrm{HCOOH}] = C_0 - [\\mathrm{HCOO^-}] \\approx 9{,}60 \\times 10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "$pKa = pH - \\log \\dfrac{[\\mathrm{HCOO^-}]}{[\\mathrm{HCOOH}]} = 2{,}4 - \\log \\dfrac{3{,}98 \\times 10^{-3}}{9{,}60 \\times 10^{-2}} \\approx 3{,}8$."
+       ]
+      },
+      {
+       "enonce": "2-1) Détermine la valeur du volume $V$. (0,75 point)",
+       "corrige": [
+        "$pH = pKa$ signifie $[\\mathrm{HCOOH}] = [\\mathrm{HCOO^-}]$ : il faut autant d’acide que de base.",
+        "$C_0 \\times 10 = C_B \\times V$, avec les mêmes concentrations : $V = 10\\ \\text{cm}^3$."
+       ]
+      },
+      {
+       "enonce": "2-2) Comment appelle-t-on une telle solution ? (0,75 point)",
+       "corrige": [
+        "C’est une solution tampon : son pH varie très peu quand on ajoute un peu d’acide ou de base, ou quand on la dilue modérément."
+       ]
+      },
+      {
+       "enonce": "3) Calcule le volume de la solution d’hydroxyde de sodium à l’équivalence. (1 point)",
+       "corrige": [
+        "À l’équivalence : $C_0 V_0 = C'_B V_E$.",
+        "$V_E = \\dfrac{0{,}1 \\times 20}{0{,}25} = 8\\ \\text{mL}$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-chimie--s-bac-2026",
+   "titre": "Bac 2026 : chimie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-TSE/BAC/BK_BAC-CHIMIE-TSE-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies.",
+    "Le candidat traite les questions de cours (5 points) et les trois situations (13 points). La présentation de la copie (propreté, lisibilité) et la qualité de la langue comptent pour 2 points."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (5 points)",
+     "enonce": "Réponds aux quatre questions de cours.",
+     "questions": [
+      {
+       "enonce": "1) Définis : la stéréochimie, une réaction en chaîne. (1,5 point)",
+       "corrige": [
+        "La stéréochimie est la partie de la chimie qui étudie la disposition des atomes des molécules dans l’espace et l’effet de cette disposition sur les propriétés et les réactions.",
+        "Une réaction en chaîne est une réaction qui se fait par une suite d’étapes où chaque étape fabrique une espèce très réactive (souvent un radical) qui provoque l’étape suivante.",
+        "On y distingue l’amorçage (les premiers radicaux apparaissent), la propagation (ils se régénèrent) et la rupture (ils disparaissent)."
+       ]
+      },
+      {
+       "enonce": "2) Donne la différence entre amine aliphatique et amine aromatique. (1 point)",
+       "corrige": [
+        "Dans une amine aliphatique, l’atome d’azote est lié seulement à des groupes alkyle (chaînes carbonées saturées). Exemple : l’éthanamine $\\mathrm{CH_3-CH_2-NH_2}$.",
+        "Dans une amine aromatique, l’atome d’azote est lié directement à un noyau benzénique. Exemple : l’aniline $\\mathrm{C_6H_5-NH_2}$."
+       ]
+      },
+      {
+       "enonce": "3) Explique l’influence de la pression sur un équilibre chimique. (1 point)",
+       "corrige": [
+        "La pression agit sur un équilibre qui contient des gaz. À température constante, une augmentation de pression déplace l’équilibre dans le sens qui diminue le nombre de moles de gaz.",
+        "Une diminution de pression le déplace dans le sens qui augmente le nombre de moles de gaz.",
+        "Si le nombre de moles de gaz est le même des deux côtés, la pression ne déplace pas l’équilibre. Exemple : pour $\\mathrm{N_2+3H_2 \\rightleftharpoons 2NH_3}$, une forte pression favorise la formation de l’ammoniac."
+       ]
+      },
+      {
+       "enonce": "4) Cite deux usages des chlorures d’acyles en synthèse organique. (1,5 point)",
+       "corrige": [
+        "Fabriquer des esters par réaction avec un alcool : la réaction est rapide et totale.",
+        "Fabriquer des amides par réaction avec l’ammoniac ou une amine.",
+        "On peut aussi citer la fabrication d’anhydrides d’acide par réaction avec un ion carboxylate."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Situation 1 (4,5 points) : hydratation d’un alcène et oxydation des alcools",
+     "enonce": "Compétences visées : exploiter des résultats expérimentaux, identifier des fonctions chimiques, effectuer un dosage acido-basique.\nContexte : dans l’industrie chimique, le propène est une matière première importante utilisée pour produire des alcools, eux-mêmes utilisés comme solvants ou intermédiaires de synthèse. On souhaite réaliser la transformation du propène par hydratation, puis l’analyse des produits obtenus après oxydation. On dispose des informations suivantes :\nL’hydratation complète de 16,8 g de propène conduit à un mélange de deux alcools isomères A et B.\nLe mélange des alcools A et B est oxydé en milieu acide par un excès de dichromate de potassium ; on obtient deux produits organiques C et D.\nLa solution contenant D donne un précipité jaune avec la 2,4-D.N.P.H mais ne conduit pas le courant électrique.\nLa solution contenant C ne réagit pas avec la 2,4-D.N.P.H ; elle conduit le courant électrique et son pH est inférieur à 7.\nPar dosage de la solution C par l’hydroxyde de sodium de concentration $C_b = 0{,}25\\ \\text{mol.L}^{-1}$, l’équivalence acido-basique est atteinte pour un volume $V_b = 200\\ \\text{mL}$.\nDonnées : masses molaires atomiques en $\\text{g.mol}^{-1}$ : $M(C) = 12$ ; $M(H) = 1$.",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) On désigne par A l’alcool de classe la moins élevée, identifie les deux alcools A et B par leurs formules semi-développées. (1,5 point)",
+       "corrige": [
+        "L’eau s’additionne sur la double liaison du propène $\\mathrm{CH_3-CH=CH_2}$. Le groupe $\\mathrm{OH}$ peut se fixer sur le carbone 1 ou sur le carbone 2.",
+        "On obtient le propan-1-ol (alcool primaire) et le propan-2-ol (alcool secondaire).",
+        "A est de la classe la moins élevée : A est le propan-1-ol $\\mathrm{CH_3-CH_2-CH_2OH}$ et B est le propan-2-ol $\\mathrm{CH_3-CHOH-CH_3}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 1, 1-2) Trouve la formule semi-développée du produit D. (0,75 point)",
+       "corrige": [
+        "D réagit avec la 2,4-D.N.P.H : il possède un groupe carbonyle. Il ne conduit pas le courant : ce n’est pas un acide.",
+        "Avec un excès d’oxydant, l’alcool primaire donne un acide et l’alcool secondaire donne une cétone.",
+        "D vient du propan-2-ol : c’est la propanone $\\mathrm{CH_3-CO-CH_3}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 1, 1-3) Détermine la quantité de matière de C présente dans la solution. (0,75 point)",
+       "corrige": [
+        "C est acide : c’est l’acide propanoïque $\\mathrm{CH_3-CH_2-COOH}$, obtenu à partir de A.",
+        "Le dosage : $\\mathrm{C_2H_5COOH + HO^- \\rightarrow C_2H_5COO^- + H_2O}$.",
+        "À l’équivalence, $n_C = C_b V_b = 0{,}25 \\times 0{,}200 = 0{,}050\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) On désigne par $n_A$ la quantité de matière de l’alcool A et par $n_B$ celle de l’alcool B. Calcule la quantité de matière totale $(n_A+n_B)$ des alcools A et B formés par l’hydratation du propène. (0,75 point)",
+       "corrige": [
+        "La masse molaire du propène $\\mathrm{C_3H_6}$ est $M = 3 \\times 12 + 6 \\times 1 = 42\\ \\text{g.mol}^{-1}$.",
+        "$n(\\text{propène}) = \\dfrac{16{,}8}{42} = 0{,}40\\ \\text{mol}$.",
+        "L’hydratation est complète et une mole de propène donne une mole d’alcool : $n_A + n_B = 0{,}40\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-2) Détermine la quantité de matière de l’alcool B. (0,75 point)",
+       "corrige": [
+        "Chaque mole de A donne une mole d’acide C : $n_A = n_C = 0{,}050\\ \\text{mol}$.",
+        "$n_B = 0{,}40 - 0{,}050 = 0{,}35\\ \\text{mol}$.",
+        "Le propan-2-ol est très majoritaire, ce qui est conforme à la règle de Markovnikov."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Situation 2 (4 points) : structure des peptides, cas du glutathion",
+     "enonce": "Compétences visées : extraire et organiser des informations à partir de documents scientifiques, construire un raisonnement logique pour reconstituer une structure, écrire la formule semi-développée d’un peptide.\nContexte : dans les cellules animales, le glutathion joue un rôle essentiel dans la protection contre le stress oxydatif. Ce composé est impliqué dans les réactions d’oxydoréduction et contribue à maintenir l’équilibre chimique intracellulaire. On souhaite déterminer la structure exacte de ce peptide, afin de mieux comprendre son fonctionnement biologique. On dispose des résultats expérimentaux suivants :\nL’hydrolyse totale du glutathion donne : la glycine (acide C-terminal), la cystéine et l’acide glutamique (acide N-terminal) en quantité équimolaire.\nL’hydrolyse partielle du glutathion conduit à deux dipeptides notés $P_1$ et $P_2$.\nLa condensation de la cystéine et de la glycine conduit à $P_1$.\nLa condensation de la cystéine et de l’acide glutamique donne $P_2$.\nDonnées, formules semi-développées :\nGlycine (Gly) : $\\mathrm{NH_2-CH_2-COOH}$\nCystéine (Cys) : $\\mathrm{HS-CH_2-CHNH_2-COOH}$\nAcide glutamique (Glu) : $\\mathrm{HOOC-CH_2-CH_2-CHNH_2-COOH}$",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) Écris les équations de formation de $P_1$ et $P_2$. (1,5 point)",
+       "corrige": [
+        "Une liaison peptidique se forme entre le groupe $\\mathrm{COOH}$ d’un acide aminé et le groupe $\\mathrm{NH_2}$ d’un autre, avec élimination d’une molécule d’eau.",
+        "Comme la glycine est C-terminale, la cystéine est avant elle dans $P_1$ (Cys-Gly). Équation :",
+        "$\\mathrm{Cys + Gly \\rightarrow Cys\\text{-}Gly + H_2O}$, avec $P_1$ : $\\mathrm{NH_2-CH(CH_2SH)-CO-NH-CH_2-COOH}$.",
+        "Comme l’acide glutamique est N-terminal, il est avant la cystéine dans $P_2$ (Glu-Cys). Équation :",
+        "$\\mathrm{Glu + Cys \\rightarrow Glu\\text{-}Cys + H_2O}$, avec $P_2$ : $\\mathrm{HOOC-(CH_2)_2-CH(NH_2)-CO-NH-CH(CH_2SH)-COOH}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 1, 1-2) Précise la nature du glutathion. (0,75 point)",
+       "corrige": [
+        "Il est formé de trois acides aminés, un de chaque sorte, reliés par deux liaisons peptidiques.",
+        "Le glutathion est donc un tripeptide."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) Détermine la séquence complète du glutathion (ordre des acides aminés). (0,75 point)",
+       "corrige": [
+        "L’acide glutamique est N-terminal (au début) et la glycine est C-terminale (à la fin). La cystéine est au milieu.",
+        "La séquence est Glu-Cys-Gly. Elle contient bien les deux dipeptides Glu-Cys et Cys-Gly."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-2) Écris la formule semi-développée du glutathion. (1 point)",
+       "corrige": [
+        "$\\mathrm{HOOC-(CH_2)_2-CH(NH_2)-CO-}$ (reste de l’acide glutamique), puis $\\mathrm{-NH-CH(CH_2SH)-CO-}$ (cystéine), puis $\\mathrm{-NH-CH_2-COOH}$ (glycine).",
+        "Soit : $\\mathrm{HOOC-(CH_2)_2-CH(NH_2)-CO-NH-CH(CH_2SH)-CO-NH-CH_2-COOH}$.",
+        "Pour aller plus loin : dans le glutathion naturel, l’acide glutamique est lié à la cystéine par le groupe $\\mathrm{COOH}$ de sa chaîne latérale (liaison dite gamma). L’énoncé attend la liaison peptidique classique écrite ci-dessus."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Situation 3 (4,5 points) : solution commerciale d’hydroxyde de sodium",
+     "enonce": "Compétences visées : exploiter des données physico-chimiques, mettre en œuvre une dilution.\nContexte : l’hydroxyde de sodium, aussi appelé soude caustique, est un produit largement utilisé dans l’industrie chimique (fabrication de savon, traitement des eaux, industrie papetière, nettoyage industriel). Il est commercialisé sous forme de solutions aqueuses concentrées afin de faciliter son utilisation et son transport. Une usine reçoit une solution commerciale d’hydroxyde de sodium destinée à être diluée avant utilisation. Elle souhaite utiliser cette solution pour des applications nécessitant un contrôle précis de la concentration.\nCaractéristiques de la solution :\nConcentration massique en NaOH : $483\\ \\text{g.L}^{-1}$\nMasse molaire : $M(\\text{NaOH}) = 40\\ \\text{g.mol}^{-1}$",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) Détermine la concentration molaire de la solution. (1 point)",
+       "corrige": [
+        "$C = \\dfrac{C_m}{M} = \\dfrac{483}{40} \\approx 12{,}1\\ \\text{mol.L}^{-1}$ (valeur exacte : $12{,}075$)."
+       ]
+      },
+      {
+       "enonce": "Consigne 1, 1-2) Calcule la quantité de matière de NaOH contenue dans un volume $V = 500\\ \\text{mL}$ de la même solution. (1 point)",
+       "corrige": [
+        "$n = C V = 12{,}075 \\times 0{,}500 \\approx 6{,}04\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) Détermine le volume $V_1$ de la solution qu’il faut diluer par de l’eau pure pour obtenir 1 L de solution de pH égal à 12,5. (1,25 point)",
+       "corrige": [
+        "On suppose la température de $25\\ ^\\circ\\text{C}$. La soude est une base forte : $[\\mathrm{HO^-}] = C' = 10^{pH-14}$.",
+        "$C' = 10^{-1{,}5} \\approx 3{,}16 \\times 10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "La dilution conserve la quantité de soude : $C V_1 = C' V'$ avec $V' = 1\\ \\text{L}$.",
+        "$V_1 = \\dfrac{3{,}16 \\times 10^{-2} \\times 1}{12{,}075} \\approx 2{,}62 \\times 10^{-3}\\ \\text{L}$, soit environ $2{,}62\\ \\text{mL}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-2) On verse 5 mL de la solution commerciale dans 1 L d’eau. Détermine le pH de la solution obtenue. (1,25 point)",
+       "corrige": [
+        "Quantité de soude versée : $n = 12{,}075 \\times 0{,}005 \\approx 6{,}04 \\times 10^{-2}\\ \\text{mol}$.",
+        "Le volume final est $1{,}005\\ \\text{L}$ : $C'' = \\dfrac{6{,}04 \\times 10^{-2}}{1{,}005} \\approx 6{,}01 \\times 10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "$pH = 14 + \\log C'' \\approx 12{,}8$."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

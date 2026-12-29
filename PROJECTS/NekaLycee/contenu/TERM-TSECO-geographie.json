@@ -6151,6 +6151,1114 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2019",
+   "titre": "Bac 2019 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2019,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2019.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet I : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : pays sahélien enclavé au cœur de l’Afrique occidentale, le Mali tire l’essentiel de ses revenus de l’agriculture. Cette agriculture, bien que disposant d’atouts certains, est confrontée à d’énormes difficultés qui font d’elle une agriculture peu productive et peu compétitive.",
+     "questions": [
+      {
+       "enonce": "À partir de tes connaissances, analyse les atouts et les faiblesses de l’agriculture malienne et propose des pistes d’amélioration pour l’atteinte de l’autosuffisance et la souveraineté alimentaire. Complète le travail par une carte de la localisation des principales productions agricoles.",
+       "corrige": [
+        "Analyse du sujet : atouts, faiblesses, solutions, puis une carte. L’autosuffisance alimentaire, c’est produire assez pour nourrir sa population ; la souveraineté alimentaire, c’est pouvoir décider de sa politique agricole et alimentaire sans dépendre des autres.",
+        "Problématique : comment l’agriculture malienne, riche en atouts mais peu productive, peut-elle nourrir le pays ?",
+        "Introduction rédigée : « Pays sahélien enclavé, le Mali vit en grande partie de l’agriculture. Il dispose de terres et de fleuves, mais sa production reste peu productive et dépendante des pluies. Quels sont ses atouts et ses faiblesses, et comment atteindre l’autosuffisance et la souveraineté alimentaire ? »",
+        "I. Les atouts. Vastes terres cultivables ; fleuves Niger et Sénégal ; delta intérieur et Office du Niger ; climats variés du sud au nord permettant mil, sorgho, maïs, riz, coton, arachide ; main-d’œuvre nombreuse et jeune ; grand cheptel ; savoir-faire paysan.",
+        "II. Les faiblesses. Pluies irrégulières, sécheresses, désertification, sols appauvris, ravageurs ; faible irrigation et mécanisation ; intrants chers ; crédit difficile ; pistes, stockage et transformation insuffisants ; enclavement ; conflits fonciers et insécurité.",
+        "III. Les pistes. Maîtrise de l’eau, semences et fumure, matériel adapté, crédit et formation, stockage et transformation locale, routes, sécurité foncière, protection des sols, préférence pour les produits locaux, paix.",
+        "Carte, titre : les principales productions agricoles du Mali. Légende des cultures vivrières : mil et sorgho au centre (Ségou, Mopti, Koulikoro, Kayes), maïs au sud (Sikasso, Bougouni), riz (Office du Niger, delta intérieur, vallée du fleuve vers Tombouctou et Gao).",
+        "Légende des cultures de rente : coton au sud (Sikasso, Koutiala, Bougouni, Fana, Kita), arachide à l’ouest et au centre, canne à sucre à l’Office du Niger.",
+        "Étapes de la carte : contour, fleuves, couleurs par zone, villes repères, légende, orientation et titre. Ajoute des hachures pour l’élevage au centre et au nord si tu le souhaites.",
+        "Conclusion rédigée : « L’agriculture malienne a les moyens de nourrir le pays, mais ses faiblesses l’en empêchent souvent. En maîtrisant l’eau, en soutenant les paysans et en transformant les produits sur place, le Mali peut avancer vers l’autosuffisance et la souveraineté alimentaire. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet II : Commentaire de documents",
+     "enonce": "Contexte d’évaluation : l’industrie américaine entre déclin et réussite.\nFrappée par le déclin à partir du milieu des années 1970, l’industrie américaine subit une restructuration importante qui lui a permis de se redéployer au cours des deux dernières décennies au prix d’importantes mutations et délocalisations.\nCette restructuration permet aujourd’hui aux Etats-Unis de disposer de nouveau d’un secteur industriel puissant, compétitif et performant avec notamment des pôles d’excellence dans les industries de haute technologie.\nDocument n° 1 : le déclin de l’industrie automobile américaine. Texte d’Alexandre Lieberman, 25 novembre 2014, à lire sur le document d’origine.\nDocument n° 2 : la faillite de la ville de Détroit aux Etats-Unis : du triomphe au déclin. Texte de la revue L’Economiste, 30 avril 2014, à lire sur le document d’origine.\nDocument n° 3 : les espaces industriels américains. Voir la carte.\nNB : présentation de la copie (2 points).\nImage non reproduite, à voir sur le document d’origine. Description : Carte des espaces industriels américains : la Manufacturing Belt au nord-est autour des Grands Lacs, la Sun Belt au sud et à l’ouest, des métropoles, des technopoles, des flèches de délocalisation vers l’intérieur, le Mexique et l’Asie, et des maquiladoras le long de la frontière mexicaine.",
+     "questions": [
+      {
+       "enonce": "1. Identifie dans le document 1 les stratégies déployées pour maintenir la production automobile sur le territoire américain.",
+       "corrige": [
+        "Problématique du commentaire : comment l’industrie américaine a-t-elle répondu au déclin, et comment l’espace industriel s’est-il réorganisé ?",
+        "Introduction rédigée : « Longtemps première du monde, l’industrie américaine a connu une crise à partir des années 1970. Les documents, deux textes de presse et une carte, montrent le cas de l’automobile et de Détroit, puis la nouvelle répartition des industries. »",
+        "D’après le document 1, face à la hausse du prix du carburant et à la concurrence, les constructeurs américains ont d’abord tenté sans succès d’obtenir une protection (protectionnisme).",
+        "Ils ont ensuite noué des partenariats avec des constructeurs étrangers, comme General Motors avec Toyota, pour apprendre leurs méthodes de gestion dans les années 1980.",
+        "Les firmes japonaises ont aussi investi aux Etats-Unis, en y produisant des véhicules adaptés à la demande (Lexus de Toyota, Infiniti de Nissan d’après le document)."
+       ]
+      },
+      {
+       "enonce": "2. Rappelle les principales conséquences du déclin de l’industrie automobile sur la ville de Détroit.",
+       "corrige": [
+        "Chute de la population et départ des habitants.",
+        "Pertes d’emplois et d’activités, donc moins d’impôts pour la ville.",
+        "Difficultés financières, dette cumulée de 18,5 milliards de dollars d’après le document 2, et mise en faillite de la ville en 2013.",
+        "Dégradation du cadre de vie : quartiers abandonnés, services publics affaiblis."
+       ]
+      },
+      {
+       "enonce": "3. En t’inspirant du document n° 3 et de tes connaissances personnelles, présente les principales régions industrielles des Etats-Unis ainsi que les mutations actuelles en termes de relocalisation des activités industrielles.",
+       "corrige": [
+        "La Manufacturing Belt, au nord-est autour des Grands Lacs (Chicago, Détroit, Cleveland, New York, Boston) : ancien cœur industriel (sidérurgie, automobile), touché par la crise et en reconversion, avec des pôles de recherche comme la Route 128.",
+        "La Sun Belt, au sud et à l’ouest (Californie, Texas, Floride) : industries récentes et de haute technologie, pétrole, aéronautique, avec la Silicon Valley et la Silicon Prairie. Atouts : climat, universités, main-d’œuvre, littoraux et frontière.",
+        "Le Nord-Ouest, autour de Seattle : aéronautique et informatique.",
+        "Mutations : déplacement des activités du Nord-Est vers le Sud et l’Ouest ; délocalisations vers le Mexique (maquiladoras, usines d’assemblage à la frontière) et vers l’Asie ; développement des technopoles ; depuis les années 2010, politiques pour ramener certaines usines aux Etats-Unis (relocalisation).",
+        "Conclusion rédigée : « L’industrie américaine n’a pas disparu : elle s’est transformée et déplacée. Cette mutation a créé des pôles très performants, mais elle a aussi laissé des villes en difficulté comme Détroit. »"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2020",
+   "titre": "Bac 2020 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1 : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : la maîtrise de la croissance démographique et ses effets sur le développement économique et social constituent aujourd’hui un sujet de préoccupation. Le Mali se caractérise par le dynamisme démographique de sa population.\nDocument 1 : variables démographiques dans le monde, en Afrique, au Mali. Source : Banque mondiale (2018). Voir le premier tableau.\nDocument 2 : évolution de la population du Mali de 1961 à 2018. Source : Banque mondiale (2018). Voir le second tableau.",
+     "questions": [
+      {
+       "enonce": "À partir des documents et de tes connaissances, analyse les difficultés d’alimentation, de logement, de santé et d’éducation engendrés par la forte croissance démographique au Mali et propose une stratégie de maîtrise de cette croissance.",
+       "corrige": [
+        "Analyse du sujet : quatre difficultés à analyser (alimentation, logement, santé, éducation), puis une stratégie pour maîtriser la croissance. La croissance démographique est l’augmentation de la population.",
+        "Problématique : comment la forte croissance de la population pèse-t-elle sur la satisfaction des besoins au Mali, et comment la maîtriser ?",
+        "Introduction rédigée : « La population du Mali est passée d’environ 5,3 millions d’habitants en 1961 à plus de 19 millions en 2018. Avec une natalité très forte, elle augmente vite. Cette croissance complique l’alimentation, le logement, la santé et l’éducation. Nous analyserons ces difficultés avant de proposer une stratégie. »",
+        "Les chiffres : en 2016, natalité 50 ‰, mortalité 18 ‰, accroissement naturel 3,2 %, soit un doublement en 22 ans environ. La population a été multipliée par environ 3,6 de 1961 à 2018.",
+        "I. Les difficultés. Alimentation : plus de bouches à nourrir alors que la production dépend des pluies ; insécurité alimentaire et importations.",
+        "Logement : urbanisation rapide, quartiers précaires, manque d’eau potable et d’assainissement, loyers élevés.",
+        "Santé : centres et personnel insuffisants, mortalité maternelle et infantile encore élevée. Éducation : classes surchargées, manque d’écoles et d’enseignants, déscolarisation.",
+        "II. Une stratégie. Information et planification familiale librement choisie, santé de la mère et de l’enfant, scolarisation des filles et leur maintien à l’école, recul des mariages précoces, emploi des femmes, implication des familles et des leaders communautaires. En même temps, investir dans l’agriculture, les écoles, la santé et le logement.",
+        "Dans le document 1, la colonne des pays développés donne 15 ‰ de natalité et 10 ‰ de mortalité, soit 0,5 % et non 0,6 %.",
+        "Conclusion rédigée : « La croissance démographique du Mali augmente chaque année les besoins. Elle peut devenir une chance si la natalité baisse progressivement et si les jeunes sont formés et employés. La maîtrise de la croissance doit donc aller avec le développement. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Indices",
+        "Monde",
+        "Pays développés",
+        "Pays en voie de développement",
+        "Afrique",
+        "Mali 1987",
+        "Mali 2016"
+       ],
+       "lignes": [
+        [
+         "Natalité",
+         "27 ‰",
+         "15 ‰",
+         "31 ‰",
+         "45 ‰",
+         "49 ‰",
+         "50 ‰"
+        ],
+        [
+         "Mortalité",
+         "10 ‰",
+         "10 ‰",
+         "10 ‰",
+         "15 ‰",
+         "12 ‰",
+         "18 ‰"
+        ],
+        [
+         "Accroissement naturel",
+         "1,7 %",
+         "0,6 %",
+         "2,1 %",
+         "3 %",
+         "3,7 %",
+         "3,2 %"
+        ],
+        [
+         "Temps de doublement",
+         "39 ans",
+         "128 ans",
+         "33 ans",
+         "24 ans",
+         "19 ans",
+         "22 ans"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Année",
+        "Population"
+       ],
+       "lignes": [
+        [
+         "1961",
+         "5 322 266"
+        ],
+        [
+         "1965",
+         "5 568 484"
+        ],
+        [
+         "1968",
+         "5 780 815"
+        ],
+        [
+         "1972",
+         "6 147 458"
+        ],
+        [
+         "1976",
+         "6 596 728"
+        ],
+        [
+         "1990",
+         "8 449 913"
+        ],
+        [
+         "1998",
+         "9 810 911"
+        ],
+        [
+         "2009",
+         "14 528 662"
+        ],
+        [
+         "2016",
+         "17 965 429"
+        ],
+        [
+         "2018",
+         "19 077 690"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 : Commentaire de documents (20 points)",
+     "enonce": "Contexte d’évaluation : les paradoxes du Brésil sont évidents. La faim persiste aux côtés des fortes exportations agricoles.\nCi-dessous deux documents aide-mémoire.\nDocument 1 : la faim, une réalité. Texte de « Géographie seconde, les Hommes occupent et aménagent la terre », Hatier, 2006, à lire sur le document d’origine.\nDocument 2 : le Brésil, exportateur de produits agro-alimentaires. Source : ABAG (association brésilienne de l’agro-business), 2010. Voir le tableau.\nConsigne : à partir des documents et de tes connaissances, réponds aux trois questions.\nNB : présentation de la copie (2 points).",
+     "questions": [
+      {
+       "enonce": "1. Explique la persistance de la faim au Brésil. (6 points)",
+       "corrige": [
+        "Problématique du commentaire : pourquoi un grand exportateur agricole connaît-il la faim, et comment la combattre ?",
+        "Introduction rédigée : « Le Brésil est l’un des premiers exportateurs agricoles du monde. Pourtant, une partie de sa population, surtout dans le Nordeste, souffre de la faim. Nous expliquerons ce paradoxe, montrerons l’importance des exportations, puis proposerons des solutions. »",
+        "La faim vient surtout de la pauvreté et des inégalités : beaucoup n’ont pas les moyens d’acheter la nourriture produite.",
+        "La terre est très concentrée : de grandes exploitations cultivent pour l’exportation, alors que de nombreux paysans ont peu ou pas de terre.",
+        "Les meilleures terres et les investissements vont surtout aux cultures d’exportation, moins aux cultures vivrières.",
+        "Le Nordeste, « polygone des sécheresses », subit un climat difficile, qui pousse les hommes à partir travailler ailleurs, et les villes ont des favelas où la misère est forte. D’après le document 1, un Brésilien sur trois, soit 54 millions de personnes, était alors touché à des degrés divers."
+       ]
+      },
+      {
+       "enonce": "2. Dégage l’importance des exportations agricoles pour le Brésil (6 points)",
+       "corrige": [
+        "Le Brésil est au premier rang mondial pour le jus d’orange (82 % du total mondial), le sucre, le poulet et le café (29 % chacun), le tabac (23 %) et la viande (20 %) ; deuxième pour le soja (38 %).",
+        "Ces exportations apportent des devises pour payer les importations et la dette, soutiennent la croissance, font vivre des industries agro-alimentaires et des transports, et donnent au Brésil un poids dans le commerce mondial.",
+        "Limites : dépendance aux prix mondiaux, déforestation, et bénéfices mal partagés."
+       ]
+      },
+      {
+       "enonce": "3. Propose des solutions d’augmentation de la production vivrière afin de répondre aux problèmes de la faim. (6 points)",
+       "corrige": [
+        "Réforme agraire : donner des terres et des titres aux paysans sans terre.",
+        "Aider l’agriculture familiale : crédit, semences, conseil, prix garantis, achats publics pour les cantines.",
+        "Irriguer et stocker l’eau dans le Nordeste, choisir des cultures résistantes à la sécheresse.",
+        "Améliorer les routes et le stockage, protéger les sols et les forêts.",
+        "Compléter par des aides aux familles pauvres, car produire ne suffit pas si l’on ne peut pas acheter.",
+        "Conclusion rédigée : « Le paradoxe brésilien montre qu’un pays peut exporter beaucoup et laisser une partie des siens avoir faim. La solution passe par une agriculture familiale soutenue et une meilleure répartition des richesses et des terres. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Produits",
+        "En % du total mondial",
+        "Rang mondial"
+       ],
+       "lignes": [
+        [
+         "Jus d’orange",
+         "82",
+         "1"
+        ],
+        [
+         "Sucre",
+         "29",
+         "1"
+        ],
+        [
+         "Poulet",
+         "29",
+         "1"
+        ],
+        [
+         "Café",
+         "29",
+         "1"
+        ],
+        [
+         "Tabac",
+         "23",
+         "1"
+        ],
+        [
+         "Viande",
+         "20",
+         "1"
+        ],
+        [
+         "Soja",
+         "38",
+         "2"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2021",
+   "titre": "Bac 2021 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1 : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : avec 1,4 milliard d’habitants, la population chinoise constitue un atout, mais présente également un obstacle au développement. Au cours de ces dernières décennies, la Chine a réalisé des progrès considérables. Cependant son développement repose sur des bases fragiles.\nCi-dessous deux documents aide-mémoire.\nDocument 1 : évolution de la population chinoise de 1950 à 2020. Source : United Nations World Population Prospects, révision 2008. Voir le premier tableau.\nDocument 2 : l’augmentation des richesses produites en Chine. Source : Les richesses produites par la Chine depuis 1960. Voir le second tableau.",
+     "questions": [
+      {
+       "enonce": "En te référant aux documents et à tes connaissances personnelles, montre que la population peut être un frein au développement et dégage les problèmes socio-économiques auxquels la Chine est confrontée malgré d’énormes progrès réalisés.",
+       "corrige": [
+        "Analyse du sujet : deux demandes. Montrer qu’une population très nombreuse peut freiner le développement, puis dégager les problèmes qui restent en Chine malgré ses progrès.",
+        "Problématique : pourquoi le géant démographique chinois, malgré sa croissance, reste-t-il confronté à des fragilités ?",
+        "Introduction rédigée : « La Chine compte environ 1,4 milliard d’habitants. Depuis les réformes de la fin des années 1970, elle est devenue l’une des premières puissances économiques. Pourtant, son immense population peut freiner son développement et des problèmes importants demeurent. Nous montrerons d’abord le poids de la population, puis les progrès et les difficultés. »",
+        "I. La population, un frein possible. Document 1 : de 544,7 millions en 1950 à 1 431,2 millions en 2020, soit environ 2,6 fois plus. Il faut nourrir avec des terres cultivables limitées, scolariser, soigner, loger et employer ; la richesse se divise entre plus de personnes ; pression sur l’eau et l’énergie.",
+        "II. Des progrès énormes. Document 2 : le PIB passe de 59 milliards de dollars en 1960 à 13 608 en 2018 ; le PIB par habitant de 192 à 7 755 dollars. Industrie, exportations, technologie, recul massif de l’extrême pauvreté.",
+        "III. Des problèmes persistants. Inégalités entre le littoral riche et l’intérieur, entre villes et campagnes ; migrants ruraux aux droits limités ; chômage des jeunes ; vieillissement et déséquilibre entre garçons et filles, liés notamment à la politique de l’enfant unique ; pollution ; dépendance aux exportations et aux importations d’énergie ; endettement et crise de l’immobilier.",
+        "Remarque : dans le document 2, le taux de la dernière année est imprimé « +6,% » : le chiffre après la virgule manque.",
+        "Conclusion rédigée : « La population chinoise a été une force de travail et un vaste marché, mais aussi une lourde charge. La croissance a transformé le pays sans effacer les inégalités, les problèmes écologiques et le vieillissement. La Chine doit maintenant passer d’une croissance rapide à un développement plus équilibré et durable. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Années",
+        "1950",
+        "1960",
+        "1970",
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2020"
+       ],
+       "lignes": [
+        [
+         "Nombre de personnes en millions",
+         "544,7",
+         "645,9",
+         "816",
+         "980,9",
+         "1 142,1",
+         "1 266,9",
+         "1 354,1",
+         "1 431,2"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Années",
+        "1960",
+        "1980",
+        "2000",
+        "2010",
+        "2018"
+       ],
+       "lignes": [
+        [
+         "PIB en milliards de dollars",
+         "59",
+         "191",
+         "1 211",
+         "6 101",
+         "13 608"
+        ],
+        [
+         "Taux de croissance du PIB",
+         "-",
+         "+7,8 %",
+         "+8,5 %",
+         "+10,6 %",
+         "+6,[illisible] %"
+        ],
+        [
+         "PIB/habitant",
+         "192",
+         "347",
+         "1 768",
+         "4 530",
+         "7 755"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 : Commentaire de documents (20 points)",
+     "enonce": "Contexte d’évaluation : à l’instar des autres pays africains, le Mali célèbre le 20 novembre de chaque année la « journée de l’industrialisation de l’Afrique ». De nombreux problèmes handicapent l’industrialisation de notre pays.\nCi-dessous un document aide-mémoire.\nDocument : problèmes et solutions. Texte d’Info-Matin, article du 25 novembre 2013, à lire sur le document d’origine.\nConsigne : en te référant au document et à tes connaissances personnelles, réponds aux quatre questions.\nNB : présentation de la copie (2 points).",
+     "questions": [
+      {
+       "enonce": "1. Dégage l’idée générale du texte. (3 points)",
+       "corrige": [
+        "Problématique du commentaire : quels obstacles freinent l’industrie malienne et comment les lever ?",
+        "Introduction rédigée : « L’industrie pèse encore peu dans l’économie du Mali. Le document, un article de presse de 2013, présente ses difficultés et des remèdes. Nous en dégagerons l’idée générale, expliquerons les problèmes, proposerons des solutions et localiserons les ressources. »",
+        "Idée générale : l’industrie malienne souffre de nombreux problèmes, structurels (durables) et conjoncturels (liés à la situation du moment), et des mesures, surtout fiscales et douanières, sont proposées pour qu’elle crée davantage de richesses."
+       ]
+      },
+      {
+       "enonce": "2. Explique les problèmes de l’industrialisation du Mali. (5 points)",
+       "corrige": [
+        "Infrastructures insuffisantes (routes, électricité, eau) et énergie chère : les usines produisent à coût élevé.",
+        "Enclavement : matières et machines importées coûtent plus cher à transporter.",
+        "Équipements anciens, gestion parfois faible, peu de liens avec la recherche, formation mal adaptée aux emplois.",
+        "Financement difficile, impôts jugés lourds, contrebande, concurrence déloyale de produits importés, poids du secteur informel, textes mal appliqués.",
+        "Depuis, l’insécurité est aussi un obstacle à l’investissement."
+       ]
+      },
+      {
+       "enonce": "3. Propose des solutions relatives aux problèmes structurels évoqués dans le document. (5 points)",
+       "corrige": [
+        "Infrastructures : construire et entretenir les routes, aménager des zones industrielles équipées.",
+        "Énergie : développer l’hydroélectricité et le solaire, moderniser le réseau.",
+        "Équipements et coûts : aider au renouvellement des machines par le crédit à long terme.",
+        "Gouvernance : former les dirigeants, contrôler la gestion.",
+        "Recherche et formation : lier instituts de recherche et entreprises, développer l’enseignement technique.",
+        "Enclavement : diversifier les corridors vers les ports, relancer le rail, renforcer l’intégration régionale."
+       ]
+      },
+      {
+       "enonce": "4. Réalise le croquis des ressources naturelles industrielles du Mali (5 points).",
+       "corrige": [
+        "Titre : les principales ressources naturelles utiles à l’industrie au Mali.",
+        "Étapes : trace le contour du Mali et les pays voisins ; dessine le Niger et le Sénégal ; place quelques villes repères (Bamako, Kayes, Sikasso, Gao, Taoudéni) ; place les symboles ; écris la légende, l’orientation et le titre.",
+        "Légende, ressources minières : or (triangle jaune : Sadiola, Loulo, Fekola à l’ouest ; Syama, Morila au sud), lithium (Goulamina, près de Bougouni), sel (Taoudéni, au nord), calcaire (région de Kayes, vers Diamou), phosphate (vallée du Tilemsi, près de Bourem), manganèse (région d’Ansongo), fer et bauxite à l’ouest, peu ou pas exploités.",
+        "Légende, ressources en eau et énergie : fleuves en bleu ; barrages hydroélectriques (Manantali, Félou et Gouina sur le Sénégal, Sélingué sur le Sankarani) ; soleil abondant sur tout le pays.",
+        "Légende, matières premières végétales et animales : zone cotonnière au sud (vert) et zones d’élevage au centre (hachures).",
+        "Conclusion rédigée : « Le Mali dispose de ressources utiles à l’industrie, mais il les transforme peu. Lever les obstacles d’énergie, de transport et de financement permettrait à l’industrie de créer plus d’emplois et de richesses. »"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2022",
+   "titre": "Bac 2022 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1 : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : les villes des pays en développement sont remarquables par leurs paysages contrastés, leur croissance rapide et les problèmes qui en découlent.\nLes documents ci-dessous dégagent certaines caractéristiques de ces villes.\nDocument 1 : Bombay (Inde), ville de contrastes urbains où se côtoient opulence et pauvreté. Source : Géographie Terminales L, ES, S, collection Hatier, 1995, p. 301.\nDocument 2 : le tirage des ordures dans les décharges est le quotidien de très nombreux laissés-pour-compte, à Rio de Janeiro (Brésil). Source : Géographie Terminales L, ES, S, collection Hatier, 1995, p. 258.\nNB : présentation de la copie (2 points).\nImage non reproduite, à voir sur le document d’origine. Description : Photographie sombre de Bombay : au premier plan, une vaste étendue d’habitations basses et serrées ; à l’arrière-plan, de grands immeubles modernes.\nImage non reproduite, à voir sur le document d’origine. Description : Photographie d’une décharge : un jeune garçon torse nu porte un gros sac sur l’épaule au milieu des ordures, d’autres personnes fouillent derrière lui.",
+     "questions": [
+      {
+       "enonce": "En t’appuyant sur les documents et tes connaissances, décris les problèmes urbains des pays en développement.",
+       "corrige": [
+        "Analyse du sujet : une ville est un espace densément peuplé aux activités surtout non agricoles. Il faut décrire les problèmes des villes des PED, en utilisant les deux photographies.",
+        "Problématique : quels problèmes la croissance rapide des villes entraîne-t-elle dans les pays en développement ?",
+        "Introduction rédigée : « Dans les pays en développement, les villes grandissent très vite sous l’effet de l’exode rural et de la forte natalité. Cette croissance, souvent mal maîtrisée, produit des paysages où la richesse côtoie la misère. Quels sont les problèmes de ces villes ? Nous étudierons le logement et les services, puis l’emploi et la société, enfin l’environnement. »",
+        "I. Le logement et les équipements. Le document 1 montre des immeubles modernes à côté d’un vaste quartier d’habitations précaires. Bidonvilles, quartiers non lotis, manque d’eau potable, d’électricité, d’égouts, d’écoles et de centres de santé.",
+        "II. L’emploi et la société. Chômage, sous-emploi, secteur informel ; comme au document 2, des personnes, parfois très jeunes, vivent du tri des ordures. Pauvreté, travail des enfants, délinquance, fortes inégalités.",
+        "III. La circulation et l’environnement. Embouteillages, transports insuffisants, déchets non ramassés, pollution de l’air et de l’eau, inondations dans les zones basses, maladies liées à l’insalubrité.",
+        "Exemple africain : à Bamako, l’extension rapide pose des problèmes de déchets, d’inondations, de circulation et de lotissement.",
+        "Quelques réponses à évoquer en conclusion : planification, logements accessibles, assainissement, transports collectifs, développement des villes moyennes et des campagnes.",
+        "Conclusion rédigée : « Les villes des pays en développement sont des lieux d’espoir mais aussi de grandes difficultés : logement, emploi, services et environnement. Leur avenir dépend d’une meilleure planification et d’un développement qui profite aussi aux campagnes, afin que la ville cesse d’être un refuge de la pauvreté. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 (20 points)",
+     "enonce": "Contexte d’évaluation : « Pour Deng Xiaoping et son équipe, développer la Chine c’est combler le retard pris par rapport au monde occidental et aux voisins d’Asie Pacifique. Ils engagent une réforme de l’économie et son ouverture sur l’étranger, amorçant ainsi un développement rapide.\nLes documents ci-après aident à comprendre l’évolution économique de la Chine.\nDocument 1 : évolution des indicateurs socio-économiques des Etats-Unis d’Amérique et de la Chine entre 2011 et 2015. Source : Les années stratégiques 2014 et 2015. Voir le tableau.\nDocument 2 : l’investissement étranger direct en Chine. Texte du journal Le Monde, n° 123, 2021, à lire sur le document d’origine.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Présente l’évolution de l’économie chinoise à partir du document 1. (05 points)",
+       "corrige": [
+        "Problématique : comment la Chine est-elle devenue une grande puissance économique ?",
+        "Introduction rédigée : « Depuis les réformes lancées par Deng Xiaoping à la fin des années 1970, la Chine s’est ouverte au monde et a connu une croissance très rapide. Nous présenterons l’évolution de son économie, ses causes, puis son commerce extérieur. »",
+        "PIB : de 7 318,4 à 10 866,4 milliards de dollars entre 2011 et 2015, soit environ +48,5 %, contre +19,7 % pour les Etats-Unis.",
+        "Part dans le PIB mondial : de 10,9 à 14,9 %. Le PIB chinois représentait environ 49 % de celui des Etats-Unis en 2011 et 61 % en 2015.",
+        "PIB par habitant : de 5 657 à 7 924,65 dollars, soit environ +40 %. Il reste environ sept fois plus faible qu’aux Etats-Unis (55 836,79 dollars en 2015).",
+        "Conclusion partielle : la Chine rattrape les Etats-Unis en production totale, mais pas encore en niveau de vie."
+       ]
+      },
+      {
+       "enonce": "2. Dégage les causes de l’évolution économique de la Chine. (07 points)",
+       "corrige": [
+        "Les réformes depuis 1978 : fin des communes populaires et liberté plus grande aux paysans, développement des entreprises privées, place croissante du marché sous le contrôle du Parti communiste.",
+        "L’ouverture : zones économiques spéciales sur le littoral, accueil des investissements directs étrangers et des technologies, entrée à l’OMC en 2001.",
+        "Les atouts : main-d’œuvre très nombreuse, d’abord peu coûteuse et de mieux en mieux formée, immense marché intérieur, épargne et investissements élevés, infrastructures modernes, rôle planificateur de l’État.",
+        "Le document 2 signale encore de forts investissements étrangers en 2020 et 2021, dans les services et la technologie, et une reprise après la Covid-19.",
+        "Attention : le document 2 dit que 100 000 milliards de yuans valent 15,45 milliards de dollars ; c’est une erreur, il s’agit d’environ 15 000 milliards de dollars."
+       ]
+      },
+      {
+       "enonce": "3. Décris le commerce extérieur chinois. (06 points)",
+       "corrige": [
+        "La Chine est une très grande puissance commerciale : en 2015, 2 274,949 milliards de dollars d’exportations et 1 681,951 milliards d’importations.",
+        "Solde excédentaire : environ 101 milliards en 2011 et 593 milliards en 2015. Les Etats-Unis, eux, sont en déficit (environ 803 milliards en 2015).",
+        "Évolution de 2011 à 2015 : exportations en hausse d’environ 9 %, importations en baisse d’environ 15 %.",
+        "Produits : exportation surtout de biens manufacturés (électronique, machines, textile) ; importation d’énergie, de matières premières et de composants. Partenaires : Asie, Union européenne, Etats-Unis, Afrique ; le projet des nouvelles routes de la soie vise à renforcer ces liens.",
+        "Conclusion rédigée : « En quelques décennies, les réformes et l’ouverture ont fait de la Chine une grande puissance productrice et commerciale. Elle doit toutefois réduire ses inégalités, protéger son environnement et faire face au vieillissement et aux tensions commerciales. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Pays, année",
+        "PIB global (milliards de dollars)",
+        "Part dans le PIB mondial (%)",
+        "PIB par habitant (dollars)",
+        "Exportations (milliards de dollars)",
+        "Importations (milliards de dollars)"
+       ],
+       "lignes": [
+        [
+         "Etats-Unis, 2011",
+         "14 991,3",
+         "21,4",
+         "48 112",
+         "2 061,296",
+         "2 661,162"
+        ],
+        [
+         "Etats-Unis, 2015",
+         "17 944,9",
+         "24,6",
+         "55 836,79",
+         "1 504,914",
+         "2 307,946"
+        ],
+        [
+         "Chine, 2011",
+         "7 318,4",
+         "10,9",
+         "5 657",
+         "2 080,814",
+         "1 980,013"
+        ],
+        [
+         "Chine, 2015",
+         "10 866,4",
+         "14,9",
+         "7 924,65",
+         "2 274,949",
+         "1 681,951"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2023",
+   "titre": "Bac 2023 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet I : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : le développement des activités industrielles d’un pays dépend largement de ses productions agricoles et animales. La transformation des produits de l’Agriculture par l’Industrie est un facteur important du développement harmonieux du Mali.\nDocument 1 : statistiques agriculture et élevage. PD : pas de donnée. Source : INSTAT, Annuaire statistique du Mali, édition 2020. Voir le tableau.\nDocument 2 : « La touche des autorités maliennes ». Texte de Maliweb, article daté du 25 juin 2016, à lire sur le document d’origine.",
+     "questions": [
+      {
+       "enonce": "À partir des documents et de tes connaissances, montre qu’au Mali la transformation des produits de l’Agriculture contribue largement au développement industriel puis dégage les conséquences de cette industrialisation.",
+       "corrige": [
+        "Analyse du sujet : l’agro-industrie transforme les produits de l’agriculture et de l’élevage. Deux parties : montrer son rôle dans l’industrie, puis les conséquences de cette industrialisation.",
+        "Problématique : en quoi la transformation des produits agricoles fait-elle avancer l’industrie malienne, et avec quels effets ?",
+        "Introduction rédigée : « Le Mali produit des céréales, du coton, des oléagineux et possède un grand cheptel. L’industrie, encore modeste, trouve là ses principales matières premières. Comment la transformation de ces produits contribue-t-elle au développement industriel, et quelles en sont les conséquences ? Nous montrerons d’abord ce rôle, puis les effets de l’industrialisation. »",
+        "I. Une base de matières premières. Document 1 : de 2016 à 2020, les bovins passent d’environ 10,9 à 12,5 millions de têtes (+14 %), les caprins d’environ 22,1 à 27,8 millions (+26 %), les ovins d’environ 15,9 à 20,1 millions (+27 %). Les céréales, elles, baissent d’environ 25 %.",
+        "II. Des industries qui transforment. Égrenage du coton (CMDT), textile (COMATEX à Ségou), huileries (huile et savon à partir des graines de coton ou de l’arachide), sucreries de l’Office du Niger, minoteries, rizeries, laiteries, tanneries. Le document 2 annonce des usines d’huile à Koulikoro et à Kita, de concentré de tomate et de transformation du manioc dans la zone Office du Niger.",
+        "III. Conséquences positives : valeur ajoutée gardée au pays, emplois (le document 2 annonce 300 emplois directs pour les huileries de Koulikoro), revenus pour les paysans et les éleveurs, moins d’importations, recettes pour l’État, développement des villes et des routes.",
+        "Conséquences négatives possibles : pollution des eaux et de l’air, déchets, pression sur les terres et le bois, exode rural. Limites : énergie, financement, concurrence des importations ; des projets annoncés ne sont pas toujours réalisés.",
+        "Erreurs des documents à ne pas recopier : le tableau donne 5,5 puis 10,6 millions de tonnes de coton graine, des valeurs très exagérées pour le Mali, qui produit quelques centaines de milliers de tonnes. Le document 2 annonce 12 000 tonnes d’huile par an, puis 60 000 tonnes, ce qui est contradictoire.",
+        "Conclusion rédigée : « La transformation des produits agricoles est le moteur le plus naturel de l’industrie malienne : elle crée des emplois et de la valeur. Pour qu’elle tienne ses promesses, il faut une énergie fiable, des capitaux, une production agricole régulière et le respect de l’environnement. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Production agricole (tonnes)",
+        "2016",
+        "2020"
+       ],
+       "lignes": [
+        [
+         "Production de céréales",
+         "8 849 549",
+         "6 626 848"
+        ],
+        [
+         "Production maraîchère",
+         "80 908",
+         "PD"
+        ],
+        [
+         "Production des oléagineux",
+         "530 642",
+         "538 287"
+        ],
+        [
+         "Coton-graine",
+         "5 504 914",
+         "10 586 435"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Production animale (nombre)",
+        "2016",
+        "2020"
+       ],
+       "lignes": [
+        [
+         "Bovins",
+         "10 941 400",
+         "12 474 462"
+        ],
+        [
+         "Caprins",
+         "22 141 650",
+         "27 810 553"
+        ],
+        [
+         "Ovins",
+         "15 900 500",
+         "20 142 677"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 (20 points)",
+     "enonce": "Contexte d’évaluation : l’approvisionnement en énergie est une préoccupation majeure des Etats, en occurrence les pays africains. Le développement économique et les préoccupations environnementales constituent les grands enjeux énergétiques.\nDocument : un vaste potentiel énergétique... largement inexploité. Texte du Centre de Développement de l’OCDE et de la Banque Africaine de Développement, à lire sur le document d’origine.\nConsigne : à l’aide du document mis à ta disposition et de tes connaissances, réponds aux trois questions.\nNB : présentation de la copie (2 points).",
+     "questions": [
+      {
+       "enonce": "1. Montre que l’Afrique est une puissance énergétique en devenir. (5 points)",
+       "corrige": [
+        "Problématique : comment l’Afrique peut-elle mettre son énorme potentiel énergétique au service de son développement ?",
+        "Introduction rédigée : « L’énergie est indispensable à l’industrie, aux transports et à la vie quotidienne. L’Afrique en possède de grandes réserves, mais les exploite peu. Nous montrerons son potentiel, le lien entre énergie et développement, puis les problèmes de la consommation d’énergie. »",
+        "Énergies fossiles : pétrole et gaz en Afrique du Nord et dans les pays du golfe de Guinée ; charbon surtout en Afrique australe ; uranium au Niger et en Namibie.",
+        "Énergies renouvelables : fleuves d’Afrique centrale (bassin du Congo), géothermie (chaleur du sous-sol) dans la vallée du Rift en Afrique de l’Est, soleil très abondant, notamment au Sahel, et vent.",
+        "Potentiel peu utilisé : d’après le document, 7 % seulement des capacités hydrauliques et moins de 1 % des capacités géothermiques sont exploités. Avec des investissements, l’Afrique peut donc devenir une puissance énergétique."
+       ]
+      },
+      {
+       "enonce": "2. Explique, à l’aide d’exemples précis, la relation entre développement économique et accès à l’énergie. (7points)",
+       "corrige": [
+        "L’énergie fait tourner les usines : sans électricité régulière, une huilerie ou une cimenterie produit moins et plus cher.",
+        "Elle permet de pomper l’eau pour irriguer, de conserver au froid les aliments et les vaccins, de transporter les marchandises, d’étudier le soir et d’utiliser le numérique.",
+        "Exemples : les pays d’Afrique du Nord et l’Afrique du Sud, mieux équipés, sont plus industrialisés ; au Mali, les coupures d’électricité freinent les ateliers et les commerces.",
+        "Dans l’autre sens, la croissance fait augmenter la demande d’énergie et donne des moyens pour investir dans la production.",
+        "Paradoxe : environ les trois quarts du pétrole africain sont exportés bruts et les pays importent des produits raffinés, ce qui coûte cher (document)."
+       ]
+      },
+      {
+       "enonce": "3. Dégage les problèmes liés à la consommation énergétique humaine en proposant des pistes de solution y afférentes. (6points)",
+       "corrige": [
+        "Problèmes : épuisement des réserves fossiles ; émissions de gaz à effet de serre et changement climatique ; pollution de l’air ; marées noires ; déforestation due au bois de chauffe ; dépendance et hausses de prix ; inégalités d’accès ; risques et déchets du nucléaire.",
+        "Solutions : économiser l’énergie et améliorer l’efficacité des appareils ; développer le solaire, l’éolien et l’hydraulique ; foyers améliorés et reboisement ; transports collectifs ; capter le gaz au lieu de le gaspiller ; raffiner sur place ; coopérer entre États et interconnecter les réseaux ; financer la transition des pays pauvres.",
+        "Conclusion rédigée : « L’Afrique a les moyens de produire beaucoup d’énergie, surtout renouvelable. En investissant et en coopérant, elle peut éclairer ses villages, faire tourner ses usines et protéger son environnement. L’accès à l’énergie pour tous est l’une des clés de son développement. »"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2024",
+   "titre": "Bac 2024 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1 : Dissertation (20 points)",
+     "enonce": "Contexte d’évaluation : pays soudano-sahélien avec une superficie de 1 241 238 km2 et une population estimée à 23 millions en 2024, le Mali a une économie dépendante de l’extérieur pour ses importations et ses exportations. Toutefois, des leviers existent pour le développement économique harmonieux du pays.\nDocument 1 : la structure du commerce malien. Source : OMC, Organisation Mondiale du Commerce ; Banque Mondiale, dernières données disponibles. Voir le tableau.\nDocument 2 : le barrage hydroélectrique de Gouina, inauguré le 05 décembre 2022 à 45 km de Kayes. Voir la photographie. Source : Journal Afrique, TV5 Monde, décembre 2022.\nConsigne : à l’aide des documents et de tes connaissances personnelles, réponds aux trois questions.\nNB : présentation de la copie (02 points).\nImage non reproduite, à voir sur le document d’origine. Description : Photographie du barrage de Gouina : un plan d’eau retenu par un long ouvrage percé de vannes, surmonté d’un portique de manœuvre, avec des collines à l’arrière-plan.",
+     "questions": [
+      {
+       "enonce": "1. Explique les conséquences du déficit de la balance commerciale sur l’économie malienne (04 points).",
+       "corrige": [
+        "La balance commerciale est la différence entre les exportations et les importations de biens. Elle est déficitaire quand on achète plus qu’on ne vend.",
+        "Problématique : comment réduire la dépendance extérieure du Mali et développer harmonieusement son économie ?",
+        "Introduction rédigée : « Pays enclavé, le Mali exporte surtout des produits bruts et importe des carburants, des machines et des aliments. Sa balance commerciale est déficitaire. Nous verrons les conséquences de ce déficit, puis le rôle de l’énergie nationale et les solutions pour l’agriculture, l’industrie et le transport. »",
+        "Constat : déficit chaque année de 2018 à 2022, entre 313 et environ 1 459 millions de dollars. En 2022, les exportations couvrent environ 82 % des importations.",
+        "Erreur du document : en 2019, 3 675 moins 5 134 donne -1 459 et non -1 452.",
+        "Conséquences : sorties de devises, recours à l’emprunt et donc endettement, dépendance envers les fournisseurs et sensibilité aux prix mondiaux, concurrence pour les producteurs locaux, emplois créés à l’étranger plutôt qu’au Mali, moins de moyens pour investir."
+       ]
+      },
+      {
+       "enonce": "2. Dégage l’importance de la production nationale d’énergie dans l’atténuation du coût des importations de biens voire du développement du pays (06 points).",
+       "corrige": [
+        "Le Mali importe du carburant pour une partie de son électricité et pour les transports. Produire son énergie réduit cette facture et donc le déficit.",
+        "Sources nationales : barrages (Manantali, partagé avec les pays riverains du fleuve Sénégal, Sélingué, Sotuba, Félou et Gouina, visible au document 2), énergie solaire, biomasse.",
+        "Pour le développement : une électricité régulière et moins chère permet aux industries de fonctionner et de transformer le coton, la viande ou les fruits, facilite l’irrigation par pompage, soutient les petits métiers, les écoles et les centres de santé, et crée des emplois.",
+        "Limites : les barrages dépendent du débit des fleuves, les investissements sont coûteux et le réseau ne couvre pas tout le pays. Il faut donc combiner plusieurs sources."
+       ]
+      },
+      {
+       "enonce": "3. Propose des pistes de solutions pour le développement de l’agriculture, l’industrie et du transport au Mali (08 points).",
+       "corrige": [
+        "Agriculture : irrigation (Office du Niger), semences et engrais disponibles, mécanisation adaptée, crédit, stockage, protection des sols, sécurité des champs.",
+        "Industrie : transformer sur place le coton, les produits de l’élevage, les fruits et le sésame ; énergie fiable ; financement des entreprises ; formation technique ; consommation des produits locaux.",
+        "Transport : entretenir et bitumer les routes, désenclaver les zones de production, relancer le chemin de fer Dakar-Bamako, diversifier les ports utilisés, développer le transport fluvial et aérien, sécuriser les axes.",
+        "Lien entre les trois : l’agriculture fournit l’industrie, et le transport amène les produits aux marchés.",
+        "Conclusion rédigée : « Le déficit commercial montre la dépendance de l’économie malienne. Pour la réduire, le Mali doit produire plus d’énergie, transformer ses richesses et mieux relier son territoire. Ces efforts demandent des investissements et surtout la paix. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Années",
+        "Exportations de biens (millions USD)",
+        "Importation des biens (millions USD)",
+        "Balance commerciale"
+       ],
+       "lignes": [
+        [
+         "2018",
+         "3 584",
+         "4 722",
+         "-1138"
+        ],
+        [
+         "2019",
+         "3 675",
+         "5 134",
+         "-1452"
+        ],
+        [
+         "2020",
+         "4 794",
+         "5 107",
+         "-313"
+        ],
+        [
+         "2021",
+         "4 750",
+         "6 108",
+         "-1358"
+        ],
+        [
+         "2022",
+         "5 069",
+         "6 185",
+         "-1116"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 (20 points)",
+     "enonce": "Contexte d’évaluation : aujourd’hui, la croissance démographique, particulière celle très forte des pays en développement est l’un des facteurs aggravant les besoins de nourriture. Cependant, il existe des pistes de solutions pour accroître la production agricole et satisfaire les besoins alimentaires.\nLes documents ci-dessous sont des aide-mémoires.\nDocument 1 : la population mondiale, près de 10 milliards en 2050. Source : INED, 2013. Voir le tableau.\nDocument 2 : un bilan mondial. Texte de « Géographie 2de, les hommes occupent et aménagent la Terre », Hatier 2006, page 63, à lire sur le document d’origine. Les expressions soulignées dans ce document sont : sous-alimentation, l’accroissement démographique, pays en développement, la production alimentaire, pays sous-développés, pays riches.\nConsigne : à l’aide des documents et de tes connaissances personnelles, réponds aux trois questions.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Explique trois (03) conséquences majeures de l’accroissement démographique en Afrique et trois (03) effets notoires du fléchissement de la courbe de croissance de population en Europe (04 points).",
+       "corrige": [
+        "Problématique : comment nourrir une population qui augmente vite dans les pays en développement ?",
+        "Introduction rédigée : « La population mondiale pourrait approcher 10 milliards d’habitants en 2050. La croissance est très forte en Afrique, alors que l’Europe stagne. Nous verrons les conséquences de ces évolutions, définirons les notions utiles, puis proposerons des solutions pour produire davantage. »",
+        "Chiffres du document 1 : l’Afrique passerait de 1 101 à 2 435 millions (environ +121 %) ; l’Europe de 740 à 726 millions (environ -2 %).",
+        "Afrique : 1) hausse des besoins en nourriture, avec risque de faim et d’importations ; 2) besoins plus grands en écoles, santé, logements et emplois, d’où chômage et pauvreté ; 3) pression sur les terres, l’eau et les forêts, exode rural et émigration.",
+        "Europe : 1) vieillissement de la population ; 2) manque de main-d’œuvre et recours à l’immigration ; 3) poids croissant des retraites et des dépenses de santé, avec moins d’actifs pour les financer."
+       ]
+      },
+      {
+       "enonce": "2. Définis les expressions soulignées dans le document 2 (06 points).",
+       "corrige": [
+        "Sous-alimentation : consommation d’une quantité de nourriture insuffisante pour couvrir les besoins du corps en énergie.",
+        "Accroissement démographique : augmentation du nombre d’habitants d’un territoire, due à l’écart entre naissances et décès et aux migrations.",
+        "Pays en développement : pays dont le niveau de vie et l’économie sont encore inférieurs à ceux des pays industrialisés, mais qui cherchent à les rattraper.",
+        "Production alimentaire : ensemble des produits destinés à nourrir les personnes, issus de l’agriculture, de l’élevage et de la pêche.",
+        "Pays sous-développés : expression ancienne pour les pays où une grande partie de la population ne satisfait pas ses besoins essentiels (nourriture, santé, instruction).",
+        "Pays riches : pays développés, à revenu par habitant élevé, avec une économie diversifiée et de bonnes conditions de vie."
+       ]
+      },
+      {
+       "enonce": "3. Propose des pistes de solutions pour une augmentation de la production agricole dans les pays en développement (08 points).",
+       "corrige": [
+        "Eau : irrigation, petits barrages, récupération des eaux de pluie.",
+        "Intrants et techniques : semences améliorées, fumure organique et engrais utilisés avec mesure, matériel, lutte contre les ravageurs, rotation des cultures.",
+        "Paysans : formation, crédit, prix rémunérateurs, sécurité foncière, soutien aux femmes agricultrices, coopératives.",
+        "Infrastructures : pistes, stockage, transformation, accès aux marchés, pour réduire les pertes.",
+        "Environnement et politique : lutte contre l’érosion et la désertification, agroforesterie, investissement public, paix.",
+        "Conclusion rédigée : « La croissance démographique, surtout en Afrique, rend urgente l’augmentation de la production. Celle-ci est possible avec une meilleure maîtrise de l’eau, des techniques adaptées et un soutien aux paysans, à condition de préserver les sols pour les générations futures. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Continents (millions d’habitants)",
+        "2013",
+        "2050"
+       ],
+       "lignes": [
+        [
+         "Amérique du Nord",
+         "352",
+         "448"
+        ],
+        [
+         "Amérique Latine et Caraïbes",
+         "606",
+         "779"
+        ],
+        [
+         "Europe",
+         "740",
+         "726"
+        ],
+        [
+         "Afrique",
+         "1 101",
+         "2 435"
+        ],
+        [
+         "Asie",
+         "4 305",
+         "5 284"
+        ],
+        [
+         "Océanie",
+         "38",
+         "58"
+        ],
+        [
+         "Totaux",
+         "7 142",
+         "9 730"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2025",
+   "titre": "Bac 2025 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des deux sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1 (20 points)",
+     "enonce": "Contexte d’évaluation : avec une superficie de 1 241 238 km², le Mali est un pays soudano-sahélien sans accès à la mer. L’Agriculture y demeure l’activité prédominante. Elle est pratiquée dans diverses zones climatiques. Cette Agriculture connaît de nombreuses difficultés liées à plusieurs facteurs défavorables.\nCi-dessous deux documents aide-mémoires.\nDocument 1 : le développement durable au Mali dans la perspective de RIO+20. Texte de l’Agence de l’Environnement et du Développement Durable, Rapport sur les changements climatiques au Mali, juin 2012, à lire sur le document d’origine.\nDocument 2 : contexte socio-économique de la Politique Nationale sur les Changements climatiques. Texte de l’Agence de l’Environnement et du Développement Durable (AEDD), rapport final, 2011, à lire sur le document d’origine.\nConsigne : en te référant aux documents et à tes connaissances personnelles, réponds aux trois questions.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Décris les caractéristiques des régions climatiques du Mali (06 points).",
+       "corrige": [
+        "Problématique du sujet : comment l’agriculture malienne, soumise à des climats différents et à de nombreuses contraintes, peut-elle assurer l’autosuffisance alimentaire ?",
+        "Introduction rédigée : « Vaste pays enclavé d’environ 1 241 000 km², le Mali vit surtout de l’agriculture. Celle-ci dépend fortement du climat, qui change du sud au nord. Nous décrirons les régions climatiques, puis les difficultés de l’agriculture et les solutions possibles. »",
+        "Traits communs : une saison sèche, avec l’harmattan, un vent chaud et poussiéreux venu du Sahara, et une saison des pluies, avec la mousson venue de l’océan. Les pluies augmentent du nord vers le sud.",
+        "Zone saharienne, au nord : moins de 150 mm de pluie par an, très fortes chaleurs, grands écarts entre le jour et la nuit, végétation très rare. On y pratique l’élevage nomade et les cultures d’oasis ou de bord du fleuve.",
+        "Zone sahélienne, au centre : environ 150 à 600 mm, saison des pluies courte et irrégulière, herbes et arbustes épineux. Élevage, mil, et riz dans le delta intérieur du Niger.",
+        "Zone soudanienne, au sud : de 600 à plus de 1 200 mm, savane et forêts claires. C’est la zone du maïs, du sorgho, du coton et des fruits. L’extrême sud, le plus arrosé, est parfois appelé zone guinéenne."
+       ]
+      },
+      {
+       "enonce": "2. Explique les difficultés naturelles et anthropiques auxquelles fait face l’agriculture malienne (06 points).",
+       "corrige": [
+        "Anthropique veut dire causé par les êtres humains.",
+        "Difficultés naturelles : pluies faibles et irrégulières, sécheresses (surtout dans les années 1970 et 1980), désertification, ensablement du fleuve, sols pauvres ou érodés, inondations, criquets, oiseaux et autres ravageurs.",
+        "Difficultés humaines : déboisement et feux de brousse, surpâturage, surexploitation des sols, orpaillage qui abîme les terres et l’eau, outils rudimentaires, engrais chers, faible irrigation, pistes en mauvais état, pertes après récolte.",
+        "Difficultés sociales et sécuritaires : conflits entre agriculteurs et éleveurs, problèmes fonciers, insécurité qui empêche de cultiver certains champs, exode rural, changement climatique aggravé par les activités humaines à l’échelle mondiale."
+       ]
+      },
+      {
+       "enonce": "3. Propose des solutions idoines pour une agriculture malienne autosuffisante (06 points).",
+       "corrige": [
+        "Idoine veut dire bien adapté. L’autosuffisance alimentaire consiste à produire assez pour nourrir sa population.",
+        "Maîtriser l’eau : étendre l’irrigation (Office du Niger), petits barrages, bas-fonds aménagés, forages.",
+        "Moderniser : semences adaptées et précoces, fumure organique, engrais disponibles à temps, matériel agricole, crédit, formation et conseil aux paysans.",
+        "Protéger le milieu : reboisement, lutte contre les feux, cordons pierreux contre l’érosion, foyers améliorés.",
+        "Organiser : greniers et magasins de stockage, coopératives, pistes rurales, transformation locale, sécurisation des terres et dialogue entre éleveurs et agriculteurs, retour de la sécurité.",
+        "Conclusion rédigée : « Le Mali dispose de grandes potentialités, notamment de terres et de fleuves, mais son agriculture reste exposée au climat et aux mauvaises pratiques. L’autosuffisance est possible si l’eau est mieux maîtrisée, les sols protégés et les paysans soutenus, dans un pays en paix. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2 (20 points)",
+     "enonce": "Contexte d’évaluation : les PED, pays en développement, ont en commun un certain nombre d’handicaps qui les distinguent des pays développés. Par exemple, la dette extérieure des PED en général et celle du Mali en particulier évolue d’année en année. Son remboursement affecte lourdement la croissance économique de ces pays.\nDocument 1 : « 2024 restera une année très difficile pour les pays en développement. » Texte des Nations Unies, référence AG/EF 3003, 10 octobre, à lire sur le document d’origine.\nDocument 2 : « Aucune solution préfabriquée pour le développement ». Texte de Sylvie Brunel, « Le Sud dans la nouvelle économie mondiale », PUF, 1995, à lire sur le document d’origine.\nConsigne : en te référant aux documents et à tes connaissances personnelles, réponds aux trois questions.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Démontre que le fardeau de la dette extérieure entrave le développement des PED (06 points).",
+       "corrige": [
+        "La dette extérieure est l’ensemble de ce qu’un pays doit à des prêteurs étrangers. Le service de la dette est ce qu’il paie chaque année : le remboursement et les intérêts.",
+        "Problématique : comment la dette freine-t-elle le développement, et comment les PED peuvent-ils se développer par leurs propres forces ?",
+        "Introduction rédigée : « Pour financer leurs routes, leurs écoles ou leurs déficits, les pays en développement ont beaucoup emprunté à l’extérieur. Cette dette, au lieu d’être seulement un moyen de se développer, est devenue pour beaucoup un fardeau. Nous montrerons comment elle entrave le développement, puis les autres freins à la croissance du Mali, enfin des solutions venues de l’intérieur. »",
+        "Chiffres du document 1 : en 2023, la dette extérieure des PED a atteint 11 400 milliards de dollars, en hausse de 3,4 % ; dans 54 pays en développement, les intérêts prennent 10 % ou plus des recettes publiques, contre 29 pays en 2010.",
+        "L’argent qui rembourse la dette ne finance plus la santé, l’école ni les infrastructures : plus de 40 % de la population mondiale vit dans un pays qui dépense plus pour la dette que pour la santé ou l’éducation.",
+        "Autres effets : nouveaux emprunts pour payer les anciens, impôts plus lourds, coupes dans les dépenses, devises absorbées, perte d’autonomie face aux créanciers, investisseurs découragés.",
+        "Nuance : un emprunt bien utilisé, dans un investissement productif, peut soutenir la croissance.",
+        "Remarque : le document date la source du 10 octobre 2014 alors qu’il parle de 2023 et 2024. C’est une erreur de date : il ne faut pas la reprendre."
+       ]
+      },
+      {
+       "enonce": "2. Explique les autres facteurs qui affectent la croissance économique du Mali (06 points).",
+       "corrige": [
+        "Naturels : sécheresses, pluies irrégulières, désertification.",
+        "Géographiques : l’enclavement augmente le coût des transports et rend le pays dépendant des ports voisins.",
+        "Économiques : dépendance à l’or, au coton et à leurs prix mondiaux ; industrie faible ; importations de carburant et de biens fabriqués ; coupures d’électricité ; poids du secteur informel.",
+        "Politiques et sécuritaires : crise et insécurité depuis 2012, sanctions économiques de la CEDEAO en 2022, corruption.",
+        "Sociaux : croissance rapide de la population, scolarisation et formation insuffisantes, chômage des jeunes."
+       ]
+      },
+      {
+       "enonce": "3. Propose des pistes de solutions endogènes au développement durable des PED (06 points).",
+       "corrige": [
+        "Endogène veut dire qui vient de l’intérieur. Le développement durable répond aux besoins d’aujourd’hui sans compromettre ceux des générations futures.",
+        "Mobiliser ses propres ressources : épargne nationale, impôts mieux collectés, lutte contre la corruption et la fuite des capitaux.",
+        "Investir dans les personnes : école, formation professionnelle, santé, place des femmes.",
+        "Produire et transformer sur place : agriculture, élevage, agro-industrie, soutien aux petites entreprises.",
+        "Disposer d’énergie et protéger l’environnement : solaire, hydroélectricité, gestion de l’eau et des forêts.",
+        "Bonne gouvernance, paix, justice et intégration régionale pour élargir les marchés.",
+        "Conclusion rédigée : « La dette prive les PED d’une partie de leurs moyens, mais elle n’explique pas tout. Comme le suggère le titre du document 2, il n’existe pas de solution toute faite. Le développement durable se construit surtout de l’intérieur, avec des institutions fiables, des populations formées et des ressources mieux utilisées, sans refuser les appuis extérieurs utiles. »"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-geographie--s-bac-2026",
+   "titre": "Bac 2026 : géographie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/geographie/12-SCIENCES-ECONOMIQUES-TSECO-SCIENCES-SOCIALES/BAC/BK_BAC-GEO-TSS-TSEco-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’une des deux épreuves au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Epreuve 1 (20 points)",
+     "enonce": "Contexte d’évaluation : la filière coton de l’agriculture malienne fait vivre plus de quatre (04) millions de personnes. Le pays doit résoudre une difficile équation : assurer une souveraineté alimentaire grâce à ses cultures vivrières et se procurer des devises indispensables à son développement à travers la vente des produits de rente, comme le coton.\nLes documents ci-dessous sont des aide-mémoires.\nDocument 1 : Le coton célébré à Kita. Texte de la Primature du Mali, ouverture de la 5ème édition du Festival Panafricain de la Cotonnade, Kita, 29 janvier 2022, à lire sur le document d’origine.\nDocument 2 : Évolution de la production de coton au Mali. Source : données de la CMDT, 2025. Voir le tableau.\nConsignes : à l’aide des documents mis à ta disposition et de tes connaissances, réponds aux trois consignes.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Réalise le croquis des zones de production des principales cultures vivrières et de rente au Mali, en dégageant l’importance du coton dans le développement socio-économique du pays (06 points).",
+       "corrige": [
+        "Problématique de l’épreuve : comment le coton peut-il financer le développement du Mali sans affaiblir sa souveraineté alimentaire ?",
+        "Introduction rédigée : « Pays enclavé à dominante agricole, le Mali doit à la fois nourrir sa population et se procurer des devises. Ses cultures vivrières répondent au premier besoin, le coton, appelé l’or blanc, au second. Nous localiserons les principales cultures, nous expliquerons l’évolution du coton, puis ses difficultés et ses perspectives. »",
+        "Titre du croquis : les principales cultures vivrières et de rente au Mali.",
+        "Légende, partie 1, le cadre : frontières, pays voisins, fleuves Niger et Sénégal (lignes bleues), villes (Bamako, Sikasso, Koutiala, Ségou, Mopti, Kayes, Kita, Tombouctou, Gao).",
+        "Légende, partie 2, les cultures vivrières : mil et sorgho (couleur jaune sur le centre : régions de Ségou, Mopti, Koulikoro, Kayes) ; maïs (hachures au sud) ; riz (bleu clair : Office du Niger autour de Niono, delta intérieur du Niger vers Mopti, vallée du fleuve vers Tombouctou et Gao).",
+        "Légende, partie 3, les cultures de rente : coton (vert sur le sud : Sikasso, Koutiala, Bougouni, Fana, sud de Ségou et zone de Kita à l’ouest) ; arachide (points à l’ouest et au centre) ; canne à sucre (un symbole à l’Office du Niger).",
+        "Étapes : trace le contour et l’orientation ; dessine les fleuves ; colorie les zones du sud au nord ; place les villes ; rédige la légende organisée, le titre et une échelle approximative. Le nord désertique reste sans culture, sauf le long du fleuve et dans les oasis.",
+        "Importance du coton, à écrire à côté du croquis : il fait vivre plus de 4 millions de personnes, il apporte des devises et des recettes à l’État, il donne du travail dans les usines d’égrenage (le document 1 cite 18 usines). Ses revenus aident à financer des écoles, des centres de santé et des pistes, et les engrais utilisés pour le coton profitent aussi aux céréales de la même zone."
+       ]
+      },
+      {
+       "enonce": "2. Traduis en graphique l’évolution de la production cotonnière au Mali de 2016 à 2025 en expliquant les raisons de la fluctuation des données dans le tableau (06 points).",
+       "corrige": [
+        "Choisis un diagramme en bâtons (ou une courbe). Axe horizontal : les dix campagnes, de 2015/2016 à 2024/2025, dans l’ordre du temps (le tableau les donne à l’envers). Axe vertical : la production en milliers de tonnes, de 0 à 800, avec 1 cm pour 100 000 tonnes.",
+        "Hauteurs des bâtons, en centimètres : 5,13 ; 6,47 ; 7,25 ; 6,56 ; 7,00 ; 1,47 ; 7,66 ; 2,36 ; 6,90 ; 6,57. N’oublie pas le titre et la source (CMDT, 2025).",
+        "Lecture : hausse de 513 000 à 725 000 tonnes entre 2015/2016 et 2017/2018, puis un palier autour de 650 000 à 700 000 tonnes. Deux effondrements : 147 000 tonnes en 2020/2021, soit 79 % de moins que la campagne précédente, et 236 000 tonnes en 2022/2023, soit environ 69 % de moins. Record du tableau : 766 000 tonnes en 2021/2022. La moyenne des dix campagnes est d’environ 574 000 tonnes.",
+        "Raisons de la chute de 2020/2021 : pendant la crise du Covid-19, les cours mondiaux ont baissé et le prix proposé aux producteurs a été réduit ; beaucoup ont refusé de semer du coton.",
+        "Raisons de la chute de 2022/2023 : une forte invasion de jassides, des insectes ravageurs, à laquelle s’ajoutaient des engrais chers.",
+        "Raisons des bonnes campagnes et des variations ordinaires : la pluie, le prix payé au producteur, l’appui en intrants (engrais, semences, produits de traitement), les surfaces semées et la sécurité dans les zones de culture."
+       ]
+      },
+      {
+       "enonce": "3. Dégage les difficultés actuelles de la filière coton au Mali en proposant des pistes de solutions et des perspectives d’avenir du secteur (06 points).",
+       "corrige": [
+        "Difficultés naturelles : pluies irrégulières, sols appauvris, ravageurs comme les jassides.",
+        "Difficultés économiques : prix mondial instable, intrants chers ou livrés en retard, retards de paiement, endettement des producteurs, très faible transformation locale (près de 2 % d’après le document 1), coût du transport d’un pays enclavé.",
+        "Autres difficultés : insécurité dans certaines zones, désaccords entre producteurs et organisations de la filière.",
+        "Solutions : intrants disponibles à temps, fumure organique, recherche contre les ravageurs, prix annoncé avant les semis, paiement rapide, rotation avec les céréales, pistes entretenues, électricité pour les usines.",
+        "Perspectives : filer et tisser le coton sur place, produire de l’huile, du savon et des aliments pour le bétail à partir des graines, créer des emplois, développer le coton biologique.",
+        "Conclusion rédigée : « Le coton reste un pilier de l’économie malienne, mais sa production est fragile, comme le montrent les chutes de 2020 et de 2022. Pour en tirer un développement durable, le Mali doit protéger les producteurs et surtout transformer davantage sa fibre, sans négliger les céréales qui nourrissent sa population. »"
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Campagne agricole",
+        "Production (en tonnes)",
+        "Rang en Afrique"
+       ],
+       "lignes": [
+        [
+         "2024/2025",
+         "656 700",
+         "1er"
+        ],
+        [
+         "2023/2024",
+         "690 000",
+         "1er"
+        ],
+        [
+         "2022/2023",
+         "236 000",
+         "-"
+        ],
+        [
+         "2021/2022",
+         "766 000",
+         "1er"
+        ],
+        [
+         "2020/2021",
+         "147 000",
+         "-"
+        ],
+        [
+         "2019/2020",
+         "700 000",
+         "2ème"
+        ],
+        [
+         "2018/2019",
+         "656 000",
+         "2ème"
+        ],
+        [
+         "2017/2018",
+         "725 000",
+         "1er"
+        ],
+        [
+         "2016/2017",
+         "647 000",
+         "2ème"
+        ],
+        [
+         "2015/2016",
+         "513 000",
+         "2ème"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Epreuve 2 (20 points)",
+     "enonce": "Contexte d’évaluation : pays enclavé d’Afrique Occidentale, le Mali est un pays à fort courant migratoire vers l’extérieur. Cette migration comporte des avantages mais aussi des risques.\nLes documents ci-dessous sont des aide-mémoires.\nDocument 1 : les causes des migrations au Mali. Texte de A. Diop, rapport d’enquête sur les migrations du Mali, 2016, à lire sur le document d’origine.\nDocument 2 : la migration au Mali. Texte de Wikipédia, consulté le 11 mai 2026, à lire sur le document d’origine.\nConsignes : à l’aide des documents mis à ta disposition et de tes connaissances, réponds aux trois consignes.\nNB : présentation de la copie (02 points).",
+     "questions": [
+      {
+       "enonce": "1. Explique les principales causes de la migration des Maliens et particulièrement celles des habitants de la région de Kayes (06 points).",
+       "corrige": [
+        "Problématique : la migration, qui fait vivre beaucoup de familles, est-elle une chance ou un danger pour le Mali, et comment offrir aux jeunes une autre voie ?",
+        "Introduction rédigée : « Le Mali est depuis longtemps un pays de départ. Des milliers de Maliens vivent dans d’autres pays d’Afrique ou en Europe. Cette migration, c’est-à-dire le déplacement d’une région ou d’un pays vers un autre pour s’y installer, apporte de l’argent mais comporte des risques. Nous verrons ses causes, puis ses apports et ses dangers, avant de proposer des solutions. »",
+        "Causes économiques : pauvreté, manque d’emplois pour les jeunes, faibles revenus agricoles.",
+        "Causes naturelles : sécheresses (notamment celles des années 1970 et 1980), pluies irrégulières, dégradation des sols.",
+        "Causes politiques et sécuritaires : conflits et insécurité depuis 2012.",
+        "Causes sociales : la pression démographique, l’envie de réussir et d’aider sa famille, l’exemple de ceux qui sont partis.",
+        "Cas de Kayes : une longue tradition de départ, ancienne chez les Soninkés ; la proximité du Sénégal et de ses ports ; des réseaux familiaux et des associations installés en France qui accueillent les nouveaux venus ; un milieu sahélien où l’agriculture de pluie est fragile."
+       ]
+      },
+      {
+       "enonce": "2. Dégage l’importance de l’apport financier des Maliens de la diaspora dans le développement socio-économique du pays en mettant en évidence les risques et les dangers liés à l’émigration irrégulière (06 points).",
+       "corrige": [
+        "La diaspora est l’ensemble des personnes d’un pays installées à l’étranger.",
+        "Apports : les transferts d’argent nourrissent les familles, paient la scolarité et les soins, financent des maisons et des commerces. Les associations de migrants construisent des écoles, des dispensaires, des forages. D’après le document 2, la diaspora de Kayes finance plus de 90 % des infrastructures sociales de la région.",
+        "Pour le pays : ces transferts apportent des devises et soutiennent la consommation.",
+        "Dangers de l’émigration irrégulière : traversée du désert, naufrages sur des embarcations en mauvais état, passeurs et trafiquants, violences, travail forcé, détention, expulsion, endettement de la famille.",
+        "Effets sur le pays : villages privés de bras, dépendance à l’argent envoyé, familles séparées."
+       ]
+      },
+      {
+       "enonce": "3. Propose des solutions alternatives viables pour maintenir les jeunes maliens sur place (06 points).",
+       "corrige": [
+        "Emploi agricole : irrigation, maraîchage, élevage amélioré, transformation des produits (mangue, karité, coton, lait).",
+        "Formation : écoles techniques et centres de formation aux métiers utiles localement (bâtiment, mécanique, solaire, numérique).",
+        "Financement : crédits accessibles aux jeunes, accompagnement des petites entreprises, orientation d’une partie de l’épargne des migrants vers des activités productives.",
+        "Cadre de vie : routes, électricité, eau, santé, sécurité dans les villages.",
+        "Information et droit : informer sur les risques, ouvrir des voies de migration légale.",
+        "Conclusion rédigée : « La migration malienne a des causes profondes, économiques, naturelles et sécuritaires. Elle soutient des régions entières comme Kayes, mais la voie irrégulière coûte des vies. La réponse n’est pas seulement de retenir les jeunes par des interdictions : il faut leur donner de vraies raisons de rester, grâce à l’emploi, à la formation et à la paix. »"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

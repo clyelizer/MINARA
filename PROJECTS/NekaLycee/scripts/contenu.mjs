@@ -1,6 +1,6 @@
 // Contrôle contenu/*.json et produit les deux index lus par l'application. Usage : node scripts/contenu.mjs
 // S'arrête à la première série d'erreurs : un contenu mal formé n'entre pas dans l'application.
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import katex from 'katex'
 const lire = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const ref = lire('src/data/referentiel.json')
@@ -69,16 +69,20 @@ for (const f of lots ?? readdirSync('contenu').filter((x) => x.endsWith('.json')
   for (const x of l.sujets ?? []) {
     const ou = `${f} > ${x.id}`
     id(ou, x.id, `${m.id}--s-`); texte(ou, x.titre, 4)
-    const attendu = m.classe.startsWith('TERM') ? ['Sujet d’entraînement'] : ['Devoir', 'Composition']
+    const attendu = m.classe.startsWith('TERM') ? ['Sujet d’entraînement', 'Sujet du bac'] : ['Devoir', 'Composition']
+    if (x.type === 'Sujet du bac') { if (!(x.annee >= 1980 && x.annee <= 2026)) non(ou, 'année absente'); if (!/^https:\/\//.test(x.source?.url ?? '') || !x.source?.nom) non(ou, 'source absente') }
+    if (x.consignes) plusieurs(`${ou} consignes`, x.consignes, 3)
     if (!attendu.includes(x.type)) non(ou, `type attendu : ${attendu.join(' ou ')}`)
     if (!(x.exercices?.length >= 1)) { non(ou, 'au moins un exercice'); continue }
     x.exercices.forEach((e, i) => {
       const o = `${ou} exercice ${i + 1}`
       texte(o, e.titre, 3); texte(o, e.enonce, 5); if (e.formule !== undefined) formule(o, e.formule)
+      for (const g of e.figures ?? []) { texte(`${o} figure`, g.alt, 15); if (!/^annales\/[a-z0-9-]+\.webp$/.test(g.src) || !existsSync(`${process.env.FIGURES ?? 'public'}/${g.src}`)) non(o, `figure introuvable ${g.src}`) }
+      for (const g of e.tableaux ?? []) { if (!(g.entetes?.length >= 2 && g.lignes?.length && g.lignes.every((r) => r.length === g.entetes.length))) non(o, 'tableau : même nombre de cases partout'); else [...g.entetes, ...g.lignes.flat()].forEach((t) => t && texte(o, t)) }
       if (!(e.questions?.length >= 1)) return non(o, 'au moins une question')
       e.questions.forEach((q, j) => { texte(`${o} question ${j + 1}`, q.enonce, 5); if (!(q.corrige?.length >= 1)) return non(`${o} question ${j + 1}`, 'corrigé absent'); q.corrige.forEach((t) => texte(`${o} question ${j + 1}`, t)) })
     })
-    sujets.push([x.id, x.titre, x.type, x.exercices.map((e) => [e.titre, e.questions.length])])
+    sujets.push([x.id, x.titre, x.type, x.exercices.map((e) => [e.titre, e.questions.length]), ...(x.annee ? [x.annee, x.source.url] : [])])
   }
 }
 if (erreurs.length) { console.error(`${erreurs.length} erreur(s) :\n${erreurs.map((e) => `  ${e}`).join('\n')}`); process.exit(1) }

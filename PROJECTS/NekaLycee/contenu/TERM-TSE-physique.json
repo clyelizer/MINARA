@@ -5768,6 +5768,1375 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2020",
+   "titre": "Bac 2020 : physique",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-TSE-2020-Physique.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session de septembre 2020).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Problème : les parties I et II sont indépendantes et l’usage des calculatrices non programmables est autorisé."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1.a) Explique le principe de fonctionnement d’un transformateur. (1 point)",
+       "corrige": [
+        "Un transformateur est formé de deux bobines, le primaire et le secondaire, enroulées sur un même noyau de fer.",
+        "La tension alternative appliquée au primaire crée dans le noyau un champ magnétique variable. Le flux variable à travers le secondaire y fait apparaître une tension induite de même fréquence : c’est l’induction électromagnétique.",
+        "Pour un transformateur idéal : $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Définis les termes ou expressions suivants : la chaleur massique, l’alternateur, le son, la longueur d’onde. (2 points)",
+       "corrige": [
+        "Chaleur massique : quantité de chaleur nécessaire pour élever de 1 K la température de 1 kg d’un corps, sans changement d’état.",
+        "Alternateur : machine qui transforme de l’énergie mécanique en énergie électrique sous forme de courant alternatif.",
+        "Son : onde mécanique longitudinale qui se propage dans un milieu matériel et que l’oreille peut percevoir (environ de 20 Hz à 20 000 Hz).",
+        "Longueur d’onde : distance parcourue par l’onde pendant une période : $\\lambda = vT$."
+       ]
+      },
+      {
+       "enonce": "2.a) Établis l’équation cartésienne de la trajectoire du mouvement d’un projectile lancé avec une vitesse $\\vec v_0$ faisant un angle $\\alpha$ avec l’horizontale dans un champ de pesanteur uniforme. Donne la nature de la trajectoire. (2 points)",
+       "corrige": [
+        "On néglige les frottements. La relation fondamentale donne $\\vec a = \\vec g$ : $a_x = 0$ et $a_y = -g$.",
+        "En prenant le point de lancement pour origine : $x = v_0\\cos\\alpha\\; t$ et $y = -\\dfrac12 gt^2 + v_0\\sin\\alpha\\; t$.",
+        "On élimine $t = \\dfrac{x}{v_0\\cos\\alpha}$ : $y = -\\dfrac{g}{2v_0^2\\cos^2\\alpha}x^2 + x\\tan\\alpha$.",
+        "La trajectoire est une parabole (pour un tir non vertical)."
+       ]
+      },
+      {
+       "enonce": "2.b) Établis les expressions de la flèche et de la portée. (1 point)",
+       "corrige": [
+        "Flèche : au sommet, $v_y = 0$, soit $t = \\dfrac{v_0\\sin\\alpha}{g}$. D’où $h = \\dfrac{v_0^2\\sin^2\\alpha}{2g}$.",
+        "Portée : on cherche $x \\neq 0$ tel que $y = 0$. On trouve $d = \\dfrac{v_0^2\\sin 2\\alpha}{g}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice : f.é.m. d’auto-induction (6 points)",
+     "enonce": "Une bobine est constituée de 3000 spires enroulées sur un cylindre de 5 cm de diamètre et 50 cm de longueur. Lorsqu’on applique une tension de 4 V à ses extrémités, il y passe un courant de 2 A.",
+     "questions": [
+      {
+       "enonce": "1) Calcule sa résistance $R$ et son inductance $L$. On donne $\\mu_0 = 4\\pi\\cdot10^{-7}$ S.I. (2 points)",
+       "corrige": [
+        "En courant continu, la bobine se comporte comme une résistance : $R = \\dfrac UI = \\dfrac42 = 2\\ \\Omega$.",
+        "La bobine est assimilée à un solénoïde long : $L = \\mu_0\\dfrac{N^2S}{l}$ avec $S = \\pi \\times 0{,}025^2 \\approx 1{,}96\\cdot10^{-3}\\ \\text{m}^2$.",
+        "$L = 4\\pi\\cdot10^{-7} \\times \\dfrac{3000^2 \\times 1{,}96\\cdot10^{-3}}{0{,}5} \\approx 4{,}44\\cdot10^{-2}\\ \\text{H}$."
+       ]
+      },
+      {
+       "enonce": "2) On annule le courant en 0,02 s suivant une fonction affine du temps. Quelle est l’expression de la f.é.m. d’auto-induction $e$ ? Représente $e$ en fonction du temps. Échelle : abscisse 1 cm = 0,01 s ; ordonnée 1 cm = 1 volt. (2 points)",
+       "corrige": [
+        "Le courant passe de 2 A à 0 en 0,02 s : $i(t) = 2 - 100t$ (en A, pour $0 \\le t \\le 0{,}02$ s).",
+        "$e = -L\\dfrac{di}{dt} = 100L \\approx 4{,}44\\ \\text{V}$.",
+        "Représentation : un segment horizontal à la hauteur 4,44 cm entre les abscisses 0 et 2 cm. Avant et après, $e = 0$."
+       ]
+      },
+      {
+       "enonce": "3) Quelle est l’expression de la tension $u$ aux bornes de la bobine ? Représente $u$ en fonction du temps. Échelle : abscisse 1 cm = 0,01 s ; ordonnée 1 cm = 1 volt. (2 points)",
+       "corrige": [
+        "En convention récepteur : $u = Ri + L\\dfrac{di}{dt} = Ri - e$.",
+        "$u(t) = 2(2 - 100t) - 4{,}44 = -0{,}44 - 200t$ (en volts).",
+        "$u(0) \\approx -0{,}44\\ \\text{V}$ et $u(0{,}02) \\approx -4{,}44\\ \\text{V}$.",
+        "Représentation : un segment de droite joignant les points (0 cm ; -0,44 cm) et (2 cm ; -4,44 cm). Avant la coupure $u = 4$ V, après $u = 0$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I : mouvement d’un satellite géostationnaire (4 points)",
+     "enonce": "Dans un repère géocentrique, un satellite artificiel S est animé d’un mouvement circulaire dont le centre est le centre de la Terre.\nDonnées : $R = 6{,}4\\cdot10^3\\ \\text{km}$ ; $g = 9{,}8\\ \\text{m}\\cdot\\text{s}^{-2}$ ; 1 jour sidéral $= 8{,}6\\cdot10^4\\ \\text{s}$.",
+     "questions": [
+      {
+       "enonce": "1.a) Montre que ce mouvement est uniforme. (0,5 point)",
+       "corrige": [
+        "La seule force est l’attraction de la Terre, dirigée vers le centre : elle est perpendiculaire à la vitesse.",
+        "L’accélération tangentielle $\\dfrac{dv}{dt}$ est donc nulle : la vitesse a une valeur constante, le mouvement est uniforme."
+       ]
+      },
+      {
+       "enonce": "1.b) Trouve l’expression de sa vitesse $v$ en fonction de l’altitude $z$ de S, du rayon terrestre $R$, de l’accélération de la pesanteur au niveau de la mer $g$. (0,5 point)",
+       "corrige": [
+        "$\\dfrac{GMm}{(R+z)^2} = m\\dfrac{v^2}{R+z}$ et $g = \\dfrac{GM}{R^2}$.",
+        "Donc $v = R\\sqrt{\\dfrac{g}{R+z}}$."
+       ]
+      },
+      {
+       "enonce": "2) Exprime la durée d’une révolution du satellite en fonction de $z$, $R$ et $g$. (1 point)",
+       "corrige": [
+        "$T = \\dfrac{2\\pi(R+z)}{v} = \\dfrac{2\\pi}{R}\\sqrt{\\dfrac{(R+z)^3}{g}}$."
+       ]
+      },
+      {
+       "enonce": "3) L’orbite circulaire du satellite est dans le plan de l’Équateur terrestre. Le satellite reste constamment au-dessus d’un point M de l’Équateur. On dit qu’il est géostationnaire. Calcule son altitude $z$. (1 point)",
+       "corrige": [
+        "La période du satellite est alors égale à un jour sidéral : $T = 8{,}6\\cdot10^4$ s.",
+        "$(R+z)^3 = \\dfrac{gR^2T^2}{4\\pi^2}$, ce qui donne $R + z \\approx 4{,}22\\cdot10^7\\ \\text{m}$.",
+        "$z \\approx 4{,}22\\cdot10^7 - 0{,}64\\cdot10^7 = 3{,}58\\cdot10^7\\ \\text{m}$, soit environ 35 800 km."
+       ]
+      },
+      {
+       "enonce": "4) Une fusée met sur orbite un satellite géostationnaire de masse $m = 1$ tonne. On assimile le satellite à un point M et on néglige la résistance de l’air. Quel travail $W$ (variation d’énergie mécanique) faut-il fournir au satellite parti du point M de l’Équateur, où il était immobile par rapport à la Terre, pour réaliser cette opération ? L’énergie potentielle du système (satellite, Terre) due à la gravitation est $E_p = -\\dfrac{mgR^2}{R+z}$ ($E_p = 0$ lorsque $z = 0$). (1 point)",
+       "corrige": [
+        "Erreur de l’énoncé : avec cette formule, $E_p$ n’est pas nulle en $z = 0$ (elle vaut $-mgR$), elle est nulle à l’infini. Cela ne change pas $W$, qui est une différence.",
+        "Au départ, dans le repère géocentrique, le satellite tourne avec la Terre : $v_i = \\dfrac{2\\pi R}{T} \\approx 468\\ \\text{m/s}$.",
+        "$E_i = \\dfrac12 mv_i^2 - mgR$. Sur l’orbite : $E_f = \\dfrac12 mv^2 - \\dfrac{mgR^2}{R+z} = -\\dfrac{mgR^2}{2(R+z)}$.",
+        "$W = E_f - E_i = mgR - \\dfrac{mgR^2}{2(R+z)} - \\dfrac12 mv_i^2$.",
+        "$W \\approx 6{,}27\\cdot10^{10} - 0{,}48\\cdot10^{10} - 0{,}01\\cdot10^{10} \\approx 5{,}79\\cdot10^{10}\\ \\text{J}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II : mouvement d’une particule dans un champ électrostatique (4 points)",
+     "enonce": "Un noyau d’hélium ${}^{4}_{2}He$, ou $He^{2+}$, sort d’une source S pratiquement sans vitesse initiale par l’ouverture A (figure 1). Il est soumis à l’action d’une tension accélératrice $U_0$, passe par l’ouverture B, puis arrive en O entre les armatures C et D d’un condensateur plan (figure 2). On suppose $v \\ll c$ (célérité de la lumière).",
+     "questions": [
+      {
+       "enonce": "1) Quelle est la vitesse $v_0$ du noyau lorsqu’il passe dans l’ouverture B ? Application numérique : masse de $He^{2+} = 6{,}65\\cdot10^{-27}\\ \\text{kg}$ ; $e = 1{,}6\\cdot10^{-19}\\ \\text{C}$ ; $U_0 = 1{,}04\\cdot10^4\\ \\text{V}$. (1 point)",
+       "corrige": [
+        "Théorème de l’énergie cinétique entre A et B : $\\dfrac12 mv_0^2 = qU_0$ avec $q = 2e$.",
+        "$v_0 = \\sqrt{\\dfrac{4eU_0}{m}} \\approx 1{,}0\\cdot10^6\\ \\text{m/s}$."
+       ]
+      },
+      {
+       "enonce": "2) La distance séparant les deux électrodes en A et B est $d = 2\\ \\text{cm}$. Quel est le temps mis par le noyau d’hélium pour aller de A à B ? On supposera que le champ électrique entre A et B est uniforme. (1 point)",
+       "corrige": [
+        "Le champ est uniforme : le mouvement est uniformément accéléré, sans vitesse initiale.",
+        "La vitesse moyenne vaut $\\dfrac{v_0}{2}$, donc $t = \\dfrac{2d}{v_0} = \\dfrac{0{,}04}{10^6} = 4\\cdot10^{-8}\\ \\text{s}$."
+       ]
+      },
+      {
+       "enonce": "3) Sortant de B, le noyau d’hélium arrive en O entre les armatures C et D d’un condensateur plan parallèles à Ax. Ces armatures ont la longueur $l$, suivant Ox, et elles sont distantes de $d'$. $V_D - V_C = U$, cette différence de potentiel est positive et constante. Établis l’équation de la trajectoire du noyau d’hélium entre C et D, dans le repère Ox, Oy. (1 point)",
+       "corrige": [
+        "D est au potentiel le plus élevé : le champ va de D vers C, donc vers les $y$ positifs, avec $E = \\dfrac{U}{d'}$. La charge étant positive, la force est vers C. Le poids est négligeable.",
+        "$x = v_0t$ et $y = \\dfrac12\\,\\dfrac{2eU}{md'}t^2$.",
+        "Donc $y = \\dfrac{eU}{md'v_0^2}x^2$ : c’est un arc de parabole."
+       ]
+      },
+      {
+       "enonce": "4) Un écran luminescent E est placé perpendiculairement à l’axe Ox, à la distance $D$ du milieu I du condensateur CD. Détermine l’ordonnée $Y$, sur l’axe HY, du point d’impact du noyau d’hélium sur l’écran. Application numérique : $v_0 = 10^6\\ \\text{m}\\cdot\\text{s}^{-1}$ ; $U = 5000\\ \\text{V}$ ; $l = d' = 10\\ \\text{cm}$ ; $D = 20\\ \\text{cm}$. (1 point)",
+       "corrige": [
+        "H est le point de l’écran situé sur l’axe Ox.",
+        "À la sortie du condensateur, la pente de la trajectoire est $\\tan\\alpha = \\dfrac{2eUl}{md'v_0^2}$. Ensuite le mouvement est rectiligne uniforme, et la droite semble venir du milieu I.",
+        "Donc $Y = D\\tan\\alpha = \\dfrac{2eUlD}{md'v_0^2}$.",
+        "$Y = \\dfrac{2 \\times 1{,}6\\cdot10^{-19} \\times 5000 \\times 0{,}1 \\times 0{,}2}{6{,}65\\cdot10^{-27} \\times 0{,}1 \\times 10^{12}} \\approx 4{,}8\\cdot10^{-2}\\ \\text{m}$, soit environ 4,8 cm."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy20-1.webp",
+       "alt": "Figure 1 : dans une enceinte vide, la source S, puis deux plaques percées A et B reliées à un générateur de tension U0 ; le noyau va de A vers B."
+      },
+      {
+       "src": "annales/phy20-2.webp",
+       "alt": "Figure 2 : après les plaques A et B, le noyau sort avec la vitesse v0 le long de l’axe Ox et entre en O entre deux armatures horizontales de longueur l, C en haut et D en bas ; l’axe Oy est dirigé vers C."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2021",
+   "titre": "Bac 2021 : physique",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-PH-SE.PDF"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session d’août 2021).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Problème : les parties I et II sont indépendantes et l’usage des calculatrices non programmables est autorisé."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1.a) Énonce le principe des échanges de chaleur. (1 point)",
+       "corrige": [
+        "Dans un système isolé (un calorimètre par exemple), la chaleur cédée par les corps chauds est entièrement reçue par les corps froids : la somme des quantités de chaleur échangées est nulle, $\\sum Q_i = 0$."
+       ]
+      },
+      {
+       "enonce": "1.b) Réponds par vrai ou faux en justifiant ta réponse : l’amplitude des oscillations amorties est constante. (0,5 point)",
+       "corrige": [
+        "Faux. Les frottements (ou la résistance) font perdre de l’énergie au système : l’amplitude diminue au cours du temps."
+       ]
+      },
+      {
+       "enonce": "1.b) Réponds par vrai ou faux en justifiant ta réponse : la superposition des ondes d’amplitudes opposées conduit à une interférence destructive. (0,5 point)",
+       "corrige": [
+        "Vrai. Si deux ondes de même fréquence et de même amplitude arrivent en un point en opposition de phase, leurs élongations sont à chaque instant opposées : leur somme est nulle."
+       ]
+      },
+      {
+       "enonce": "1.c) Définis les termes ou expressions suivants : ondes progressives, milieu de propagation, diffraction, oscillations forcées. (2 points)",
+       "corrige": [
+        "Onde progressive : propagation d’une perturbation de proche en proche, avec transport d’énergie sans transport de matière.",
+        "Milieu de propagation : milieu dans lequel l’onde se propage (corde, eau, air, ou le vide pour les ondes électromagnétiques).",
+        "Diffraction : étalement d’une onde qui rencontre une ouverture ou un obstacle de dimension comparable à sa longueur d’onde (ou plus petite).",
+        "Oscillations forcées : oscillations d’un système entretenues par un excitateur extérieur qui lui impose sa fréquence."
+       ]
+      },
+      {
+       "enonce": "2.a) Établis l’équation différentielle du mouvement d’un pendule de torsion et en déduis l’équation horaire. (2 points)",
+       "corrige": [
+        "Un solide de moment d’inertie $J$ est suspendu à un fil de constante de torsion $C$. On néglige les frottements.",
+        "Le fil exerce le couple de rappel $-C\\theta$. La relation fondamentale de la dynamique en rotation donne $J\\ddot\\theta = -C\\theta$, soit $\\ddot\\theta + \\dfrac CJ\\theta = 0$.",
+        "La solution est $\\theta(t) = \\theta_m\\cos(\\omega_0t + \\varphi)$, où $\\theta_m$ et $\\varphi$ sont fixés par les conditions initiales."
+       ]
+      },
+      {
+       "enonce": "2.b) Trouve les expressions de la pulsation et de la période propres. (1 point)",
+       "corrige": [
+        "En reportant la solution dans l’équation : $-\\omega_0^2 + \\dfrac CJ = 0$, donc $\\omega_0 = \\sqrt{\\dfrac CJ}$.",
+        "$T_0 = \\dfrac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{\\dfrac JC}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice : étude d’un oscillateur mécanique, déplacement d’un mobile sur un banc à coussin d’air (6 points)",
+     "enonce": "Lors d’une séance de travaux pratiques dont l’objectif est de déterminer la nature et les caractéristiques du mouvement d’un mobile, des élèves d’une classe de terminale S réalisent le dispositif ci-dessous.\nCe dispositif comprend un oscillateur mécanique linéaire constitué par un mobile autoporteur de masse $m = 50{,}5\\ \\text{g}$, de centre d’inertie G, lié à un ressort hélicoïdal de masse négligeable, à spires non jointives. Les frottements sont supposés négligeables (figure 1).\nL’allongement du ressort étant nul à l’équilibre ($x = 0$), on tire le mobile parallèlement à l’axe x’x dans le sens des $x$ positifs d’une longueur $X_m = 27\\ \\text{mm}$, puis on le lâche sans vitesse initiale.\nLes élèves aboutissent aux résultats suivants qui leur permettent de tracer la courbe $x = f(t)$ ($x$ l’élongation en mm et $t$ le temps en s) : figure 2.",
+     "questions": [
+      {
+       "enonce": "1) Détermine l’expression littérale de l’équation horaire du centre d’inertie G. (2 points)",
+       "corrige": [
+        "Forces : le poids et la force du coussin d’air se compensent ; reste la tension du ressort $\\vec T = -kx\\vec i$, où $k$ est la raideur.",
+        "Relation fondamentale : $m\\ddot x = -kx$, soit $\\ddot x + \\dfrac km x = 0$.",
+        "La solution est $x(t) = X_m\\cos(\\omega_0t + \\varphi)$, avec $\\omega_0 = \\sqrt{\\dfrac km} = \\dfrac{2\\pi}{T_0}$. Le mouvement est rectiligne sinusoïdal."
+       ]
+      },
+      {
+       "enonce": "2) Détermine à partir de la figure 2 la valeur de la période propre $T_0$ ainsi que la valeur numérique de chaque paramètre de l’expression de $x = f_1(t)$. (2 points)",
+       "corrige": [
+        "Sur la courbe, le minimum est à $t = 0{,}40\\ \\text{s}$ et le maximum suivant à $t = 0{,}80\\ \\text{s}$. La demi-période vaut $0{,}40\\ \\text{s}$, donc $T_0 = 0{,}80\\ \\text{s}$.",
+        "$\\omega_0 = \\dfrac{2\\pi}{0{,}80} = 2{,}5\\pi \\approx 7{,}85\\ \\text{rad/s}$.",
+        "$X_m = 27\\ \\text{mm}$. À $t = 0$, $x = X_m$ et la vitesse est nulle, donc $\\varphi = 0$.",
+        "$x(t) = 27\\cos(2{,}5\\pi t)$, avec $x$ en mm et $t$ en s."
+       ]
+      },
+      {
+       "enonce": "3) De la loi horaire $x = f(t)$, déduis la loi de la vitesse $v = f_2(t)$. (2 points)",
+       "corrige": [
+        "$v = \\dfrac{dx}{dt} = -X_m\\omega_0\\sin(\\omega_0t)$.",
+        "$X_m\\omega_0 = 0{,}027 \\times 7{,}85 \\approx 0{,}212\\ \\text{m/s}$.",
+        "$v(t) = -0{,}212\\sin(2{,}5\\pi t)$ en m/s."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy21-1.webp",
+       "alt": "Figure 1, vue de dessus : un mobile attaché à un ressort horizontal fixé à gauche, dessiné à l’équilibre (abscisse O), en position initiale (abscisse Xm) et à une date t (abscisse x(t)), sur l’axe x’x."
+      },
+      {
+       "src": "annales/phy21-2.webp",
+       "alt": "Figure 2 : élongation x en mm en fonction du temps t en s. La courbe en points est sinusoïdale : environ 27 mm au départ, nulle vers 0,2 s, minimale vers 0,4 s, nulle vers 0,6 s, maximale vers 0,8 s, nulle vers 1,0 s."
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I : accord de la fréquence du circuit d’un récepteur radio sur celle d’un émetteur (4 points)",
+     "enonce": "Pour recevoir les émissions d’une chaîne radio, un auditeur doit régler la fréquence de son poste récepteur sur la fréquence de l’émetteur. À cet effet, les postes radio comportent un circuit RLC qui permet de modifier la fréquence. Le tuner de radio de l’auditeur comporte donc un circuit RLC constitué d’une bobine d’auto-inductance $L = 0{,}001\\ \\text{mH}$ et d’une résistance $R = 1{,}05\\ \\Omega$. L’auditeur veut accorder le circuit de son récepteur sur la fréquence de Radio Bamankan qui émet sur les 100 MHz.",
+     "questions": [
+      {
+       "enonce": "1) Trouve la valeur de la capacité à utiliser. (1 point)",
+       "corrige": [
+        "L’accord correspond à la résonance : $N_0 = \\dfrac{1}{2\\pi\\sqrt{LC}}$, donc $C = \\dfrac{1}{4\\pi^2N_0^2L}$.",
+        "Avec $L = 10^{-6}\\ \\text{H}$ et $N_0 = 10^8\\ \\text{Hz}$ : $C \\approx 2{,}53\\cdot10^{-12}\\ \\text{F}$, soit 2,53 pF."
+       ]
+      },
+      {
+       "enonce": "2) Détermine le facteur de qualité et la bande passante. (2 points)",
+       "corrige": [
+        "$Q = \\dfrac{L\\omega_0}{R} = \\dfrac{10^{-6} \\times 2\\pi \\times 10^8}{1{,}05} \\approx 598$.",
+        "Bande passante : $\\Delta N = \\dfrac{N_0}{Q} = \\dfrac{R}{2\\pi L} \\approx 1{,}67\\cdot10^{5}\\ \\text{Hz}$, soit environ 167 kHz."
+       ]
+      },
+      {
+       "enonce": "3) Que penses-tu de ce récepteur-radio du point de vue sélectivité ? Justifie ta réponse. (1 point)",
+       "corrige": [
+        "Le facteur de qualité est très grand et la bande passante (167 kHz) est très petite devant 100 MHz.",
+        "Le récepteur est donc très sélectif : il favorise la station à 100 MHz et affaiblit les stations de fréquences éloignées."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II : identification de la nature de particules (4 points)",
+     "enonce": "Dans un laboratoire de physique, on décide de déterminer la masse de particules. À cette fin, on utilise un faisceau de particules de charge $q$ et de masse $m$ émis d’un point O avec une vitesse $\\vec v_0$ d’intensité $v_0 = 2{,}4\\cdot10^5\\ \\text{m/s}$ (constante de O à S) (figure 3). Il pénètre dans une zone de largeur $l = 4\\ \\text{cm}$ où règne un champ magnétique uniforme $\\vec B$ d’intensité $B = 0{,}1\\ \\text{T}$.",
+     "questions": [
+      {
+       "enonce": "1) Montre que dans la zone magnétique la trajectoire des particules est circulaire plane et en déduis l’expression du rayon $R$ de cette trajectoire en fonction de $m$, $v_0$, $q$ et $B$. (1 point)",
+       "corrige": [
+        "La seule force retenue est la force de Lorentz $\\vec F = q\\vec v \\wedge \\vec B$, perpendiculaire à $\\vec v$ : la vitesse garde la valeur $v_0$.",
+        "$\\vec F$ est perpendiculaire à $\\vec B$ et la vitesse initiale aussi : le mouvement reste dans le plan perpendiculaire à $\\vec B$.",
+        "Dans le repère de Frenet : $qv_0B = m\\dfrac{v_0^2}{R}$ (avec $q > 0$), donc $R = \\dfrac{mv_0}{qB}$. Le rayon est constant : la trajectoire est un arc de cercle."
+       ]
+      },
+      {
+       "enonce": "2) L’angle $\\theta = 53{,}1^\\circ$. En déduis la valeur du rayon de courbure du cercle. (1 point)",
+       "corrige": [
+        "Dans le triangle formé par le centre du cercle et le point S : $\\sin\\theta = \\dfrac lR$.",
+        "$R = \\dfrac{l}{\\sin\\theta} = \\dfrac{0{,}04}{\\sin 53{,}1^\\circ} \\approx 0{,}050\\ \\text{m}$, soit 5 cm."
+       ]
+      },
+      {
+       "enonce": "3) En admettant qu’en O une particule possède une énergie cinétique de $1{,}92\\cdot10^{-16}\\ \\text{J}$, détermine des résultats précédents la masse $m$ et la charge $q$ des particules du faisceau. (1,5 point)",
+       "corrige": [
+        "$E_c = \\dfrac12 mv_0^2$, donc $m = \\dfrac{2E_c}{v_0^2} = \\dfrac{3{,}84\\cdot10^{-16}}{(2{,}4\\cdot10^5)^2} \\approx 6{,}67\\cdot10^{-27}\\ \\text{kg}$.",
+        "$q = \\dfrac{mv_0}{RB} = \\dfrac{6{,}67\\cdot10^{-27} \\times 2{,}4\\cdot10^5}{0{,}05 \\times 0{,}1} \\approx 3{,}2\\cdot10^{-19}\\ \\text{C}$."
+       ]
+      },
+      {
+       "enonce": "4) Identifie la nature des particules. On donne la masse de certaines particules : particule $\\alpha$ : $m = 6{,}67\\cdot10^{-27}\\ \\text{kg}$ ; proton : $m = 1{,}67\\cdot10^{-27}\\ \\text{kg}$. (0,5 point)",
+       "corrige": [
+        "La masse est celle de la particule $\\alpha$, et la charge vaut $2e$ : ce sont des particules $\\alpha$ (noyaux d’hélium)."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy21-3.webp",
+       "alt": "Figure 3 : une source à gauche émet en O des particules de vitesse v0 horizontale ; entre deux droites verticales écartées de l règne un champ B sortant de la feuille ; la trajectoire se courbe vers le bas jusqu’au point de sortie S, avec une déviation d’angle thêta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2022",
+   "titre": "Bac 2022 : physique",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-STI-TSE/BAC/BAC-Physique-TSE-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3 (session de juillet 2022).",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Problème : les parties I et II sont indépendantes et l’usage des calculatrices non programmables est autorisé."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours : définitions, énoncés de lois, établissement d’expressions (6 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1.1) L’effet photoélectrique : définition. (1 point)",
+       "corrige": [
+        "C’est l’émission d’électrons par un métal lorsqu’il est éclairé par un rayonnement de fréquence suffisante."
+       ]
+      },
+      {
+       "enonce": "1.2) Énonce les lois de l’effet photoélectrique. (2,25 points)",
+       "corrige": [
+        "Loi du seuil : pour un métal donné, l’émission n’a lieu que si la fréquence $\\nu$ de la lumière est au moins égale à une fréquence seuil $\\nu_0$, quelle que soit l’intensité lumineuse.",
+        "Loi de l’intensité : pour $\\nu \\geq \\nu_0$ donnée, l’intensité du courant de saturation (nombre d’électrons émis par seconde) est proportionnelle à la puissance lumineuse reçue.",
+        "Loi de l’énergie cinétique : l’énergie cinétique maximale des électrons émis dépend de la fréquence et du métal, pas de l’intensité lumineuse : $E_{c\\,max} = h(\\nu - \\nu_0)$."
+       ]
+      },
+      {
+       "enonce": "2.1) Mouvement des satellites. Établis la relation donnant la vitesse linéaire d’un satellite en orbite circulaire en fonction de $K$ (la constante de gravitation), $M$ (la masse de la Terre), $R$ (le rayon de la Terre) et $h$ (l’altitude du satellite par rapport à la surface de la Terre) ; puis en fonction de $R$, $h$ et $g_0$ (accélération de la pesanteur). (2 points)",
+       "corrige": [
+        "Le satellite de masse $m$ subit la force $F = \\dfrac{KMm}{(R+h)^2}$, dirigée vers le centre de la Terre.",
+        "Dans le repère de Frenet : $\\dfrac{KMm}{(R+h)^2} = m\\dfrac{V^2}{R+h}$, donc $V = \\sqrt{\\dfrac{KM}{R+h}}$.",
+        "Au sol, $g_0 = \\dfrac{KM}{R^2}$, donc $KM = g_0R^2$ et $V = R\\sqrt{\\dfrac{g_0}{R+h}}$."
+       ]
+      },
+      {
+       "enonce": "2.2) Définis un satellite géostationnaire. (0,75 point)",
+       "corrige": [
+        "C’est un satellite qui reste immobile par rapport à la Terre, toujours au-dessus du même point de l’équateur.",
+        "Son orbite circulaire est dans le plan équatorial, il tourne dans le même sens que la Terre et sa période est celle de la rotation de la Terre (environ 24 heures)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice (6 points)",
+     "enonce": "1.1) Un conducteur ohmique de résistance $R$ est parcouru par un courant alternatif sinusoïdal de fréquence $N$, d’intensité efficace $I$ et d’intensité instantanée $i(t) = I\\sqrt2\\cos\\omega t$.\n1.2) Le conducteur ohmique précédent est maintenant monté en série avec un condensateur de capacité $C$. Ce dipôle est parcouru par le courant alternatif précédent.\n1.3) On pose $u_2(t) = U\\sqrt2\\cos(\\omega t + \\varphi)$ pour l’ensemble formé par le conducteur et la capacité $C$.\nOn donne $I = 1{,}5\\ \\text{A}$ ; $N = 50\\ \\text{Hz}$ ; $C = 2\\cdot10^{-6}\\ \\text{F}$ ; $R = 20\\ \\Omega$.\n2) On met en série avec la capacité $C$ précédente une self pure de valeur $L = 2\\ \\text{mH}$ ; le circuit est alimenté par une tension alternative $u_4(t) = U\\sqrt2\\cos(\\omega t + \\varphi_2)$, l’intensité $i(t)$ étant la même et $\\varphi_2$ le déphasage entre $u_4(t)$ et $i(t)$.",
+     "questions": [
+      {
+       "enonce": "1.1) Donne l’expression de la tension $u_1(t)$ aux bornes du conducteur ohmique. (1 point)",
+       "corrige": [
+        "Aux bornes d’une résistance, la tension est en phase avec l’intensité : $u_1 = Ri = RI\\sqrt2\\cos\\omega t$.",
+        "$\\omega = 2\\pi N = 100\\pi \\approx 314\\ \\text{rad/s}$ et $RI = 30\\ \\text{V}$.",
+        "$u_1(t) = 30\\sqrt2\\cos(100\\pi t)$, soit environ $42{,}4\\cos(314t)$ en volts."
+       ]
+      },
+      {
+       "enonce": "1.2.1) Calcule l’impédance $Z_1$ du dipôle ainsi constitué. (1 point)",
+       "corrige": [
+        "$\\dfrac{1}{C\\omega} = \\dfrac{1}{2\\cdot10^{-6} \\times 100\\pi} \\approx 1\\,592\\ \\Omega$.",
+        "$Z_1 = \\sqrt{R^2 + \\dfrac{1}{C^2\\omega^2}} \\approx 1\\,592\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "1.2.2) Calcule le déphasage de la tension $u_2(t)$ par rapport à l’intensité $i(t)$. (1 point)",
+       "corrige": [
+        "$\\tan\\varphi = -\\dfrac{1}{RC\\omega} \\approx -\\dfrac{1\\,592}{20} \\approx -79{,}6$.",
+        "$\\varphi \\approx -1{,}56\\ \\text{rad}$, soit environ $-89{,}3^\\circ$. La tension est en retard sur l’intensité."
+       ]
+      },
+      {
+       "enonce": "1.3) Établis l’expression de $u_2(t)$. (1 point)",
+       "corrige": [
+        "$U = Z_1I \\approx 1\\,592 \\times 1{,}5 \\approx 2\\,388\\ \\text{V}$.",
+        "$u_2(t) = 2\\,388\\sqrt2\\cos(100\\pi t - 1{,}56)$, en volts."
+       ]
+      },
+      {
+       "enonce": "2.1) Détermine la période du circuit oscillant correspondant. (1 point)",
+       "corrige": [
+        "Le circuit oscillant est formé de la bobine $L$ et du condensateur $C$.",
+        "$T_0 = 2\\pi\\sqrt{LC} = 2\\pi\\sqrt{2\\cdot10^{-3} \\times 2\\cdot10^{-6}} \\approx 3{,}97\\cdot10^{-4}\\ \\text{s}$."
+       ]
+      },
+      {
+       "enonce": "2.2) En déduis sa fréquence. (1 point)",
+       "corrige": [
+        "$N_0 = \\dfrac{1}{T_0} \\approx 2\\,516\\ \\text{Hz}$, soit environ 2,5 kHz."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I : fusion d’un glaçon (4 points)",
+     "enonce": "Objectifs : calcul de la quantité de chaleur pour la fusion d’un glaçon ; calcul de la quantité de chaleur pour élever la température à 20 °C.\n1.1) Considérons un glaçon de masse 50 g, à la température de $-20\\ ^\\circ\\text{C}$ sous la pression atmosphérique.\n1.2) On fournit une quantité de chaleur de 5,4 kJ.\nOn donne $c_{glace} = 2{,}1\\ \\text{kJ}\\cdot\\text{kg}^{-1}\\cdot\\text{K}^{-1}$ ; $L_{f\\,glace} = 335\\ \\text{kJ}\\cdot\\text{kg}^{-1}$ ; $c_{eau} = 4{,}180\\ \\text{kJ}\\cdot\\text{kg}^{-1}\\cdot\\text{K}^{-1}$. On négligera l’équivalent en eau du récipient utilisé pour réaliser l’expérience.",
+     "questions": [
+      {
+       "enonce": "1.1) Calcule la quantité de chaleur qu’on doit fournir au glaçon pour obtenir 50 g d’eau à 0 °C. (0,5 point)",
+       "corrige": [
+        "Réchauffement de la glace : $Q_1 = mc_{glace}\\Delta T = 0{,}05 \\times 2{,}1 \\times 20 = 2{,}1\\ \\text{kJ}$.",
+        "Fusion : $Q_2 = mL_f = 0{,}05 \\times 335 = 16{,}75\\ \\text{kJ}$.",
+        "Total : $Q = Q_1 + Q_2 = 18{,}85\\ \\text{kJ}$."
+       ]
+      },
+      {
+       "enonce": "1.2) Trouve la masse d’eau liquide obtenue en admettant que la température initiale est de -20 °C. (1 point)",
+       "corrige": [
+        "Avec 5,4 kJ, on utilise d’abord 2,1 kJ pour amener la glace à 0 °C.",
+        "Il reste $5{,}4 - 2{,}1 = 3{,}3\\ \\text{kJ}$ pour la fusion : $m' = \\dfrac{3{,}3}{335} \\approx 9{,}85\\cdot10^{-3}\\ \\text{kg}$, soit environ 9,9 g d’eau."
+       ]
+      },
+      {
+       "enonce": "1.3) Calcule la quantité de chaleur que l’on doit fournir pour obtenir 50 g d’eau à 20 °C à partir de 50 g de glace à -20 °C. (1 point)",
+       "corrige": [
+        "Il faut 18,85 kJ pour avoir de l’eau à 0 °C, puis chauffer cette eau : $Q_3 = 0{,}05 \\times 4{,}18 \\times 20 = 4{,}18\\ \\text{kJ}$.",
+        "Total : $18{,}85 + 4{,}18 \\approx 23{,}0\\ \\text{kJ}$."
+       ]
+      },
+      {
+       "enonce": "2.1) Trouve la quantité d’eau, à la température de 25 °C, qu’il faut verser sur un glaçon de 20 g pris à la température de -20 °C pour obtenir uniquement de l’eau liquide à 0 °C. (1 point)",
+       "corrige": [
+        "Chaleur reçue par le glaçon : $0{,}02 \\times 2{,}1 \\times 20 + 0{,}02 \\times 335 = 7{,}54\\ \\text{kJ}$.",
+        "Chaleur cédée par une masse $m$ d’eau qui passe de 25 °C à 0 °C : $m \\times 4{,}18 \\times 25 = 104{,}5\\,m$ (en kJ).",
+        "$m = \\dfrac{7{,}54}{104{,}5} \\approx 0{,}072\\ \\text{kg}$, soit environ 72 g d’eau."
+       ]
+      },
+      {
+       "enonce": "2.2) Dis ce qui se passe si on verse un peu moins d’eau. (0,5 point)",
+       "corrige": [
+        "La chaleur cédée ne suffit pas à faire fondre toute la glace. Il reste un peu de glace, et le mélange eau et glace est à 0 °C."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II : étude des fentes de Young (4 points)",
+     "enonce": "1) On réalise l’expérience des fentes de Young, à l’aide d’une fente très fine S, éclairée, équidistante de deux autres fentes fines $S_1$ et $S_2$ parallèles à S et percées dans un écran E’ situé à $d = 20\\ \\text{cm}$ de S (figure 2).\nLa distance des deux fentes $S_1$ et $S_2$ est $a = 1\\ \\text{mm}$. Un écran E parallèle à E’ est placé à la distance $IO = D = 1\\ \\text{m}$ de E’. Dans tout l’exercice, les applications numériques seront obligatoirement précédées des expressions littérales.\n2.1) Le point M est le milieu de la 10e frange brillante (la frange centrale est numérotée 0).\n2.2) On éclaire la fente S simultanément avec la radiation de longueur d’onde précédemment utilisée et avec une autre radiation monochromatique de longueur d’onde $\\lambda'$. On observe que la 9e frange brillante due à la radiation $\\lambda'$ à droite de la frange centrale coïncide avec la 8e frange brillante due à la radiation $\\lambda$, à droite de la frange centrale.",
+     "questions": [
+      {
+       "enonce": "1.1) Qu’observe-t-on sur l’écran E ? (0,5 point)",
+       "corrige": [
+        "On observe des franges d’interférences : des bandes rectilignes alternativement brillantes et sombres, parallèles aux fentes et régulièrement espacées, avec une frange centrale brillante en O."
+       ]
+      },
+      {
+       "enonce": "1.2) Établis l’expression et calcule la valeur de la différence de marche $\\delta$ des vibrations lumineuses au point M tel que $OM = 6{,}3\\ \\text{mm}$. (2 points)",
+       "corrige": [
+        "On pose $x = OM$. On a $\\delta = S_2M - S_1M$, avec $S_2M^2 = D^2 + \\left(x + \\dfrac a2\\right)^2$ et $S_1M^2 = D^2 + \\left(x - \\dfrac a2\\right)^2$.",
+        "Par différence : $S_2M^2 - S_1M^2 = 2ax$, soit $\\delta\\,(S_2M + S_1M) = 2ax$.",
+        "Comme $a$ et $x$ sont très petits devant $D$, $S_2M + S_1M \\approx 2D$. Donc $\\delta = \\dfrac{ax}{D}$.",
+        "$\\delta = \\dfrac{10^{-3} \\times 6{,}3\\cdot10^{-3}}{1} = 6{,}3\\cdot10^{-6}\\ \\text{m}$."
+       ]
+      },
+      {
+       "enonce": "2.1) En déduis la longueur d’onde $\\lambda$ de la lumière utilisée. (1 point)",
+       "corrige": [
+        "M est au milieu de la 10e frange brillante : $\\delta = 10\\lambda$.",
+        "$\\lambda = \\dfrac{\\delta}{10} = 6{,}3\\cdot10^{-7}\\ \\text{m} = 630\\ \\text{nm}$."
+       ]
+      },
+      {
+       "enonce": "2.2) Calcule la longueur d’onde $\\lambda'$. (0,5 point)",
+       "corrige": [
+        "Coïncidence : $9\\lambda'\\dfrac{D}{a} = 8\\lambda\\dfrac{D}{a}$, donc $\\lambda' = \\dfrac{8\\lambda}{9}$.",
+        "$\\lambda' = \\dfrac{8 \\times 630}{9} = 560\\ \\text{nm}$."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy22-1.webp",
+       "alt": "Figure 2 : la fente source S à gauche, puis à la distance d l’écran E’ percé des fentes S1 et S2 écartées de a, de milieu I ; à la distance D, l’écran E avec le point central O et un point M au-dessus de O."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2023",
+   "titre": "Bac 2023 : physique",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Problème : les parties I et II sont indépendantes et l’usage des calculatrices non programmables est autorisé."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (6 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1.a) Établis la loi de décroissance radioactive d’un nucléide. (1 point)",
+       "corrige": [
+        "Soit $N$ le nombre de noyaux non désintégrés à la date $t$. Pendant une durée très petite $dt$, le nombre de désintégrations est proportionnel à $N$ et à $dt$ : $dN = -\\lambda N\\,dt$, où $\\lambda$ est la constante radioactive.",
+        "Soit $\\dfrac{dN}{N} = -\\lambda\\,dt$. En intégrant entre $0$ (où $N = N_0$) et $t$ : $\\ln\\dfrac{N}{N_0} = -\\lambda t$.",
+        "D’où $N(t) = N_0e^{-\\lambda t}$."
+       ]
+      },
+      {
+       "enonce": "1.b) Définis la période radioactive, l’activité radioactive et établis leurs expressions. (2 points)",
+       "corrige": [
+        "Période radioactive $T$ : durée au bout de laquelle la moitié des noyaux présents s’est désintégrée.",
+        "$N(T) = \\dfrac{N_0}{2}$ donne $e^{-\\lambda T} = \\dfrac12$, donc $T = \\dfrac{\\ln 2}{\\lambda}$.",
+        "Activité $A$ : nombre de désintégrations par seconde. Elle s’exprime en becquerels (Bq).",
+        "$A = -\\dfrac{dN}{dt} = \\lambda N_0e^{-\\lambda t}$, soit $A(t) = A_0e^{-\\lambda t}$ avec $A = \\lambda N$ et $A_0 = \\lambda N_0$."
+       ]
+      },
+      {
+       "enonce": "1.c) Cite trois conséquences négatives pour l’humanité liées à des catastrophes nucléaires. (1,5 point)",
+       "corrige": [
+        "Des maladies graves chez les personnes irradiées, par exemple des cancers.",
+        "Une contamination durable de l’air, de l’eau et des sols, donc des aliments.",
+        "L’évacuation des populations et l’abandon de vastes zones, avec de lourdes pertes économiques."
+       ]
+      },
+      {
+       "enonce": "2) Définis les termes ou expressions suivants : un pendule de torsion, l’effet thermoélectronique, l’effet photoélectrique. (1,5 point)",
+       "corrige": [
+        "Pendule de torsion : solide suspendu à un fil (ou une tige) élastique, qui oscille en tournant autour de l’axe du fil sous l’action du couple de rappel de torsion.",
+        "Effet thermoélectronique : émission d’électrons par un métal chauffé à haute température.",
+        "Effet photoélectrique : émission d’électrons par un métal éclairé par une lumière de fréquence suffisante."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice : détermination des caractéristiques d’un oscillateur élastique mécanique (6 points)",
+     "enonce": "Un solide de masse $m = 1\\ \\text{kg}$ évolue sur une surface horizontale. Il est relié à un ressort de raideur $K = 100\\ \\text{N/m}$ (figure 1). Le point O correspond à la position d’équilibre. On écarte le solide de sa position d’équilibre jusqu’à la position A tel que $OA = a = 1\\ \\text{cm}$ et on le laisse sans vitesse initiale. On néglige tous les frottements.",
+     "questions": [
+      {
+       "enonce": "1) Établis les lois horaires $X(t)$ et $\\dot X(t)$ du mouvement du solide. On prendra l’origine des dates au point A. (2 points)",
+       "corrige": [
+        "Forces : le poids et la réaction du support, qui se compensent, et la tension du ressort $\\vec T = -KX\\vec i$.",
+        "Relation fondamentale sur l’axe : $m\\ddot X = -KX$, soit $\\ddot X + \\dfrac{K}{m}X = 0$.",
+        "La solution est $X = X_m\\cos(\\omega t + \\varphi)$ avec $\\omega = \\sqrt{\\dfrac{K}{m}} = 10\\ \\text{rad/s}$.",
+        "À $t = 0$ : $X = a$ et $\\dot X = 0$. Donc $X_m = a = 0{,}01\\ \\text{m}$ et $\\varphi = 0$.",
+        "$X(t) = 0{,}01\\cos(10t)$ en mètres et $\\dot X(t) = -0{,}1\\sin(10t)$ en m/s."
+       ]
+      },
+      {
+       "enonce": "2) Donne l’expression de l’énergie mécanique totale en fonction de $X(t)$ et $\\dot X(t)$. (1 point)",
+       "corrige": [
+        "$E_m = E_c + E_p = \\dfrac12 m\\dot X^2 + \\dfrac12 KX^2$."
+       ]
+      },
+      {
+       "enonce": "3) Montre que l’énergie mécanique totale est constante. (1 point)",
+       "corrige": [
+        "$\\dfrac{dE_m}{dt} = m\\dot X\\ddot X + KX\\dot X = \\dot X(m\\ddot X + KX) = 0$, d’après l’équation du mouvement.",
+        "Donc $E_m$ est constante : $E_m = \\dfrac12 Ka^2 = \\dfrac12 \\times 100 \\times 0{,}01^2 = 5\\cdot10^{-3}\\ \\text{J}$."
+       ]
+      },
+      {
+       "enonce": "4) Calcule la vitesse du solide lorsqu’il repasse pour la première fois en O. (1 point)",
+       "corrige": [
+        "En O, $X = 0$, donc $\\dfrac12 mV^2 = 5\\cdot10^{-3}$ et $V = 0{,}1\\ \\text{m/s}$.",
+        "Le solide va alors de A vers O, dans le sens contraire de l’axe : $\\dot X = -0{,}1\\ \\text{m/s}$."
+       ]
+      },
+      {
+       "enonce": "5) Calcule le travail effectué par la tension du ressort entre les points A et O. (1 point)",
+       "corrige": [
+        "$W_{AO}(\\vec T) = \\dfrac12 Ka^2 - 0 = 5\\cdot10^{-3}\\ \\text{J}$.",
+        "Le travail est positif : la tension est moteur sur ce trajet."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy23-1.webp",
+       "alt": "Figure 1 : solide relié par un ressort horizontal à un mur à gauche, posé sur un support ; axe horizontal de vecteur unitaire i, d’origine O (position d’équilibre), avec le point A à la distance a à droite de O."
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I : mouvement d’astres et de satellite (3 points)",
+     "enonce": "1) La Terre tourne autour du Soleil avec une période $T_T = 365{,}25$ jours, sur une orbite de rayon $r_T = 1{,}496\\cdot10^{8}\\ \\text{km}$.\nDans un repère (P) galiléen, on considère deux astres A (masse $M$) et B (masse $m$) avec $M \\gg m$. A est immobile et B décrit autour de A un mouvement circulaire uniforme de rayon $r$ et de période $T$.\n2) Dans un référentiel géocentrique, un satellite (S) de masse $m$ gravite autour de la Terre de masse $M_T$ et de rayon $R_T$, d’un mouvement circulaire uniforme de rayon $r$ dans le plan équatorial.\nDonnées : $R_T = 6{,}4\\cdot10^{6}\\ \\text{m}$ (rayon de la Terre) ; $g_0 = 9{,}81\\ \\text{N/kg}$ ; $r = 3{,}85\\cdot10^{8}\\ \\text{m}$ ; $G$ : constante de gravitation universelle.",
+     "questions": [
+      {
+       "enonce": "1.1) Établis la relation entre la vitesse $V$ du centre de B en fonction de $r$, $M$ et $G$. (0,75 point)",
+       "corrige": [
+        "B subit l’attraction de A, dirigée vers A. Dans le repère de Frenet : $\\dfrac{GMm}{r^2} = m\\dfrac{V^2}{r}$.",
+        "D’où $V = \\sqrt{\\dfrac{GM}{r}}$."
+       ]
+      },
+      {
+       "enonce": "1.2) Exprime $V$ en fonction de $T$ et en déduis la 3e loi de Kepler. (0,75 point)",
+       "corrige": [
+        "Le mouvement est uniforme : $V = \\dfrac{2\\pi r}{T}$.",
+        "Donc $\\dfrac{4\\pi^2r^2}{T^2} = \\dfrac{GM}{r}$, soit $\\dfrac{T^2}{r^3} = \\dfrac{4\\pi^2}{GM}$.",
+        "Le rapport $\\dfrac{T^2}{r^3}$ ne dépend que de l’astre attracteur : c’est la 3e loi de Kepler."
+       ]
+      },
+      {
+       "enonce": "2.1) Exprime la vitesse angulaire $\\omega_S$ du satellite (S) en fonction de $r$, $g_0$ et $R_T$. (0,75 point)",
+       "corrige": [
+        "On a $V = r\\omega_S = \\sqrt{\\dfrac{GM_T}{r}}$, donc $\\omega_S = \\sqrt{\\dfrac{GM_T}{r^3}}$.",
+        "Au sol, $g_0 = \\dfrac{GM_T}{R_T^2}$, donc $GM_T = g_0R_T^2$.",
+        "$\\omega_S = R_T\\sqrt{\\dfrac{g_0}{r^3}}$."
+       ]
+      },
+      {
+       "enonce": "2.2) Calcule $\\omega_S$ et la période $T_S$ du satellite (S). (0,75 point)",
+       "corrige": [
+        "$\\omega_S = 6{,}4\\cdot10^6 \\times \\sqrt{\\dfrac{9{,}81}{(3{,}85\\cdot10^8)^3}} \\approx 2{,}65\\cdot10^{-6}\\ \\text{rad/s}$.",
+        "$T_S = \\dfrac{2\\pi}{\\omega_S} \\approx 2{,}37\\cdot10^{6}\\ \\text{s}$, soit environ 27,4 jours. C’est l’ordre de grandeur du mouvement de la Lune."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II : étude d’un circuit RLC (5 points)",
+     "enonce": "Un groupe d’élèves de terminale TSE étudie un dipôle $(R, C)$ série. Ce dipôle est constitué d’une bobine d’inductance $L = 0{,}4\\ \\text{H}$ et de résistance négligeable, d’un conducteur ohmique de résistance $R = 60\\ \\Omega$ et d’un condensateur de capacité $C$ réglable. Il est alimenté par un GBF (figure 2).\nPour une valeur $C_1$ de la capacité du condensateur et pour les réglages : 2 ms/division, 1 V/division sur la voie A, 2 V/division sur la voie B, les élèves observent sur l’écran de l’oscilloscope les courbes de la seconde figure.",
+     "questions": [
+      {
+       "enonce": "1) Détermine les valeurs efficaces de la tension aux bornes du GBF et de l’intensité du courant. (1,5 point)",
+       "corrige": [
+        "L’énoncé écrit « dipôle (R, C) » : il s’agit en réalité d’un dipôle (R, L, C), comme le montre le montage.",
+        "La voie B donne la tension du GBF. Son amplitude est d’environ 2,2 divisions : $U_m = 2{,}2 \\times 2 = 4{,}4\\ \\text{V}$, donc $U = \\dfrac{U_m}{\\sqrt2} \\approx 3{,}1\\ \\text{V}$.",
+        "La voie A donne la tension $u_R$, image de l’intensité. Son amplitude est d’environ 3,5 divisions : $U_{Rm} = 3{,}5\\ \\text{V}$.",
+        "$I_m = \\dfrac{U_{Rm}}{R} = \\dfrac{3{,}5}{60} \\approx 0{,}058\\ \\text{A}$, donc $I = \\dfrac{I_m}{\\sqrt2} \\approx 4{,}1\\cdot10^{-2}\\ \\text{A}$."
+       ]
+      },
+      {
+       "enonce": "2) Détermine la fréquence N de la tension délivrée par le GBF. (0,75 point)",
+       "corrige": [
+        "Une période occupe 10 divisions : $T = 10 \\times 2 = 20\\ \\text{ms}$.",
+        "$N = \\dfrac1T = 50\\ \\text{Hz}$."
+       ]
+      },
+      {
+       "enonce": "3) Calcule l’impédance du dipôle étudié. (0,75 point)",
+       "corrige": [
+        "$Z = \\dfrac{U}{I} = \\dfrac{U_m}{I_m} = \\dfrac{4{,}4 \\times 60}{3{,}5} \\approx 75\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "4) Détermine la différence de phase $\\varphi$ entre la tension délivrée par le GBF et le courant traversant le circuit. (1 point)",
+       "corrige": [
+        "Le décalage entre les deux courbes est d’environ 1 division, soit $\\tau = 2\\ \\text{ms}$.",
+        "$\\varphi = 2\\pi\\dfrac{\\tau}{T} = 2\\pi \\times \\dfrac{2}{20} = \\dfrac{\\pi}{5}\\ \\text{rad} = 36^\\circ$.",
+        "La voie B atteint son maximum avant la voie A : la tension est en avance sur l’intensité. Le circuit est inductif."
+       ]
+      },
+      {
+       "enonce": "5) Calcule la valeur $C_1$ de la capacité du condensateur. (1 point)",
+       "corrige": [
+        "$\\tan\\varphi = \\dfrac{L\\omega - \\dfrac{1}{C_1\\omega}}{R}$ avec $\\omega = 100\\pi \\approx 314\\ \\text{rad/s}$.",
+        "Donc $\\dfrac{1}{C_1\\omega} = L\\omega - R\\tan\\varphi = 125{,}7 - 60 \\times \\tan 36^\\circ \\approx 82{,}1\\ \\Omega$.",
+        "$C_1 = \\dfrac{1}{82{,}1 \\times 314} \\approx 3{,}9\\cdot10^{-5}\\ \\text{F}$, soit environ $39\\ \\mu\\text{F}$."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy23-2.webp",
+       "alt": "Figure 2 : circuit série avec un condensateur réglable C, une bobine L et un conducteur ohmique R, fermé par un GBF. La voie A de l’oscilloscope est branchée entre L et R, la voie B à l’autre borne du GBF, et la masse à la borne commune à R et au GBF."
+      },
+      {
+       "src": "annales/phy23-3.webp",
+       "alt": "Oscillogramme sur un écran de 10 divisions horizontales et 8 verticales. Les deux courbes sont des sinusoïdes de période 10 divisions. La voie A a une amplitude d’environ 3,5 divisions ; la voie B d’environ 2,2 divisions, et elle est en avance d’environ 1 division sur la voie A."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2024",
+   "titre": "Bac 2024 : physique",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Question de cours (5,5 points)",
+     "enonce": "Réponds aux questions suivantes.",
+     "questions": [
+      {
+       "enonce": "1) Définis : l’effet photoélectrique, l’interférence mécanique. (1,5 point)",
+       "corrige": [
+        "Effet photoélectrique : émission d’électrons par un métal éclairé par une lumière de fréquence suffisante.",
+        "Interférence mécanique : phénomène qui résulte de la superposition, en un point d’un milieu, de deux ondes mécaniques de même fréquence issues de sources cohérentes."
+       ]
+      },
+      {
+       "enonce": "2) Établis l’équation différentielle d’un pendule élastique en utilisant la conservation de l’énergie mécanique. (1 point)",
+       "corrige": [
+        "Pour un solide de masse $m$ au bout d’un ressort horizontal de raideur $k$, sans frottement : $E_m = \\dfrac12 m\\dot x^2 + \\dfrac12 kx^2 = \\text{constante}$.",
+        "On dérive par rapport au temps : $m\\dot x\\ddot x + kx\\dot x = 0$, soit $\\dot x(m\\ddot x + kx) = 0$.",
+        "Comme $\\dot x$ n’est pas toujours nulle : $\\ddot x + \\dfrac{k}{m}x = 0$."
+       ]
+      },
+      {
+       "enonce": "3.a) Pour pallier la crise énergétique du Mali, les autorités ont décidé d’explorer la piste de l’énergie nucléaire. Tu es contacté pour donner plus d’informations sur l’uranium, qui est l’un des éléments radioactifs naturels beaucoup utilisés dans les centrales nucléaires. Définis un noyau radioactif. (1 point)",
+       "corrige": [
+        "Un noyau radioactif est un noyau instable qui se désintègre spontanément en un autre noyau, en émettant des particules et souvent un rayonnement."
+       ]
+      },
+      {
+       "enonce": "3.b) Cite les types de radioactivités. (1 point)",
+       "corrige": [
+        "La radioactivité alpha (émission d’un noyau d’hélium), la radioactivité bêta moins (émission d’un électron) et la radioactivité bêta plus (émission d’un positon). L’émission gamma, un rayonnement, les accompagne souvent."
+       ]
+      },
+      {
+       "enonce": "3.c) Dans une centrale nucléaire, la radioactivité utilisée est-elle naturelle ou artificielle ? (1 point)",
+       "corrige": [
+        "Elle est artificielle, c’est-à-dire provoquée : on bombarde des noyaux d’uranium 235 avec des neutrons pour les casser (fission)."
+       ]
+      },
+      {
+       "enonce": "3.d) Donne l’équation bilan de l’uranium, lorsque celui-ci est bombardé par un neutron $({}^{1}_{0}n)$. Les noyaux fils résultants sont ${}^{a}_{54}Xe$ et ${}^{94}_{b}Sr$ avec dégagement de deux nouveaux neutrons. Détermine les valeurs de a et b. On donne le symbole de l’uranium : ${}^{235}_{92}U$. (les points de cette question sont barrés sur le document)",
+       "corrige": [
+        "${}^{235}_{92}U + {}^{1}_{0}n \\to {}^{a}_{54}Xe + {}^{94}_{b}Sr + 2\\,{}^{1}_{0}n$",
+        "Conservation du nombre de masse : $235 + 1 = a + 94 + 2$, donc $a = 140$.",
+        "Conservation du nombre de charge : $92 = 54 + b$, donc $b = 38$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice : interférences lumineuses (5,5 points)",
+     "enonce": "Un de tes camarades de la classe TSE te pose la question suivante : « pourquoi la lumière issue d’une même source passant par deux chemins différents donne-t-elle des zones sombres et des zones éclairées ? »\n1) Deux fentes $F_1$ et $F_2$ sont éclairées par une lumière monochromatique rouge de longueur d’onde $\\lambda_1$. Un écran est placé à une distance $D = 2\\ \\text{m}$ et la distance entre les fentes est $a = 1\\ \\text{mm}$. La largeur de 10 interfranges mesure $\\ell = 12{,}8\\ \\text{mm}$.\n2) On remplace la source monochromatique par une source qui émet deux radiations de longueur d’onde $\\lambda_1$ et $\\lambda_2$. On observe une superposition entre la 7e frange brillante de la lumière rouge de longueur d’onde $\\lambda_1$ et la 8e frange brillante de la lumière de longueur d’onde $\\lambda_2$ inconnue.\n3) Pour créer de l’électricité avec son panneau (cellule photoélectrique), Moussa utilise ces deux lumières. Il éclaire sa cellule photoélectrique dont le travail d’extraction est $W_0 = 2{,}06\\ \\text{eV}$.\n$m_e = 9{,}1\\cdot10^{-31}\\ \\text{kg}$ ; $e = 1{,}6\\cdot10^{-19}\\ \\text{C}$ ; $h = 6{,}62\\cdot10^{-34}\\ \\text{J}\\cdot\\text{s}$ ; $c = 3\\cdot10^{8}\\ \\text{m}\\cdot\\text{s}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la longueur d’onde $\\lambda_1$. (1 point)",
+       "corrige": [
+        "L’interfrange vaut $i = \\dfrac{\\ell}{10} = 1{,}28\\ \\text{mm}$.",
+        "$i = \\dfrac{\\lambda D}{a}$, donc $\\lambda_1 = \\dfrac{ia}{D} = \\dfrac{1{,}28\\cdot10^{-3} \\times 10^{-3}}{2} = 6{,}4\\cdot10^{-7}\\ \\text{m} = 640\\ \\text{nm}$."
+       ]
+      },
+      {
+       "enonce": "2.a) Détermine $\\lambda_2$. (1,5 point)",
+       "corrige": [
+        "La position de la frange brillante d’ordre $k$ est $x_k = k\\dfrac{\\lambda D}{a}$.",
+        "Coïncidence : $7\\lambda_1 = 8\\lambda_2$, donc $\\lambda_2 = \\dfrac{7 \\times 640}{8} = 560\\ \\text{nm}$."
+       ]
+      },
+      {
+       "enonce": "2.b) À quelle distance de la frange centrale la coïncidence a lieu ? (1,5 point)",
+       "corrige": [
+        "$x = 7i_1 = 7 \\times 1{,}28 = 8{,}96\\ \\text{mm}$."
+       ]
+      },
+      {
+       "enonce": "3.a) Laquelle de ces radiations permet-elle d’avoir l’effet photoélectrique ? (0,75 point)",
+       "corrige": [
+        "L’effet a lieu si l’énergie du photon $E = \\dfrac{hc}{\\lambda}$ dépasse $W_0$.",
+        "$E_1 = \\dfrac{6{,}62\\cdot10^{-34} \\times 3\\cdot10^8}{640\\cdot10^{-9}} \\approx 3{,}10\\cdot10^{-19}\\ \\text{J} \\approx 1{,}94\\ \\text{eV}$, inférieur à $W_0$.",
+        "$E_2 \\approx 3{,}55\\cdot10^{-19}\\ \\text{J} \\approx 2{,}22\\ \\text{eV}$, supérieur à $W_0$.",
+        "Seule la radiation $\\lambda_2 = 560\\ \\text{nm}$ produit l’effet photoélectrique."
+       ]
+      },
+      {
+       "enonce": "3.b) Calcule la vitesse d’extraction des électrons. (0,75 point)",
+       "corrige": [
+        "$\\dfrac12 m_ev^2 = E_2 - W_0$, avec $W_0 = 2{,}06 \\times 1{,}6\\cdot10^{-19} \\approx 3{,}30\\cdot10^{-19}\\ \\text{J}$.",
+        "$E_2 - W_0 \\approx 2{,}5\\cdot10^{-20}\\ \\text{J}$.",
+        "$v = \\sqrt{\\dfrac{2(E_2 - W_0)}{m_e}} \\approx 2{,}35\\cdot10^{5}\\ \\text{m}\\cdot\\text{s}^{-1}$. C’est la vitesse maximale des électrons extraits."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème, partie I : échange de chaleur (2,5 points)",
+     "enonce": "Au CSCOM de Lafiabougou Bamako, Dr Coulibaly, le pédiatre, donne régulièrement des conseils aux mamans sur l’entretien du bébé : les bébés les plus petits ont un système cardiovasculaire plus fragile que le nôtre. Si vous mettez un bébé dans un bain plus frais, il risque de faire un malaise (hypothermie), de même une eau trop chaude peut provoquer de graves brûlures chez un nourrisson. La température du bain de bébé doit se situer aux alentours de 37 °C (une eau tiède) pour son confort maximal.\nMadame Keita désire préparer un bain pour son bébé. Pour cela, elle dispose de 5 L d’eau chaude prise à la température $t_1 = 95\\ ^\\circ\\text{C}$ et de 3 L d’eau froide à la température $t_2 = 20\\ ^\\circ\\text{C}$, dans un récipient de capacité thermique négligeable.\nOn donne : masse volumique de l’eau $1\\ \\text{kg/L}$ ; capacité thermique massique de l’eau $c_e = 4180\\ \\text{J}\\cdot\\text{kg}^{-1}\\cdot\\text{K}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la température d’équilibre $t_e$ du mélange. (1,25 point)",
+       "corrige": [
+        "La chaleur cédée par l’eau chaude est reçue par l’eau froide : $m_1c_e(t_e - t_1) + m_2c_e(t_e - t_2) = 0$.",
+        "$t_e = \\dfrac{m_1t_1 + m_2t_2}{m_1 + m_2} = \\dfrac{5 \\times 95 + 3 \\times 20}{8} \\approx 66{,}9\\ ^\\circ\\text{C}$."
+       ]
+      },
+      {
+       "enonce": "2) En réalité, elle veut obtenir une eau tiède à 38 °C. Quelle quantité d’eau prise à 20 °C faut-il ajouter pour avoir un bain de 38 °C ? (1,25 point)",
+       "corrige": [
+        "Soit $m$ la masse d’eau à 20 °C ajoutée aux 8 kg à $66{,}875\\ ^\\circ\\text{C}$.",
+        "$8 \\times (66{,}875 - 38) = m \\times (38 - 20)$.",
+        "$m = \\dfrac{231}{18} \\approx 12{,}8\\ \\text{kg}$. Il faut ajouter environ 12,8 L d’eau froide."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème, partie II : importance du facteur de puissance dans une installation électrique (4,5 points)",
+     "enonce": "L’industriel Mamadou Diallo détient une savonnerie : « Savonnerie Diallo », dans laquelle fonctionnent des appareils à consommation minimale (appareils économiques). L’usine tourne en plein temps pendant un semestre. Mamadou Diallo constate que malgré les dispositions prises (l’installation des appareils économiques), la facture de l’huilerie est toujours très élevée. Il te contacte pour comprendre le problème.\nL’usine est alimentée en courant alternatif sinusoïdal par un réseau de distribution d’énergie électrique équivalente à un dipôle de résistance $R$. Elle est connectée au générateur électrique par une ligne équivalente à un dipôle de résistance $r$. La force électromotrice sinusoïdale du générateur est ajustée de façon que la valeur de la tension efficace aux bornes de l’usine soit $U$. L’intensité du courant qui traverse le dipôle a une valeur efficace $I$.\n$u = U\\sqrt2\\cos(\\omega t + \\varphi)$ et $i = I\\sqrt2\\cos\\omega t$.",
+     "questions": [
+      {
+       "enonce": "1) Établis l’expression de la puissance électrique moyenne $P$ consommée par l’usine. (0,75 point)",
+       "corrige": [
+        "L’énoncé parle de savonnerie puis d’huilerie : il s’agit de la même usine.",
+        "La puissance instantanée est $p = ui = 2UI\\cos(\\omega t + \\varphi)\\cos\\omega t$.",
+        "Avec $2\\cos a\\cos b = \\cos(a-b) + \\cos(a+b)$ : $p = UI\\cos\\varphi + UI\\cos(2\\omega t + \\varphi)$.",
+        "La moyenne du second terme sur une période est nulle, donc $P = UI\\cos\\varphi$."
+       ]
+      },
+      {
+       "enonce": "2) Trouve l’expression de la puissance perdue par effet Joule en fonction de $r$, $P$, $U$ et $\\cos\\varphi$. (1,25 point)",
+       "corrige": [
+        "La puissance perdue dans la ligne est $P_J = rI^2$.",
+        "Or $I = \\dfrac{P}{U\\cos\\varphi}$, donc $P_J = \\dfrac{rP^2}{U^2\\cos^2\\varphi}$."
+       ]
+      },
+      {
+       "enonce": "3) Dis ce que désigne $\\cos\\varphi$ et donne son importance pour une société distributrice du courant électrique. (1,5 point)",
+       "corrige": [
+        "$\\cos\\varphi$ est le facteur de puissance de l’installation.",
+        "Pour une même puissance $P$ sous la même tension $U$, plus $\\cos\\varphi$ est petit, plus l’intensité $I$ est grande, et plus les pertes $P_J$ dans la ligne sont grandes.",
+        "La société distributrice a donc intérêt à ce que $\\cos\\varphi$ soit proche de 1 : moins de pertes, et des câbles et des générateurs moins sollicités."
+       ]
+      },
+      {
+       "enonce": "4) Explique à Mamadou Diallo pourquoi le fournisseur lui fait payer cher l’énergie consommée. (1 point)",
+       "corrige": [
+        "Des appareils qui consomment peu peuvent avoir un mauvais facteur de puissance (c’est souvent le cas des moteurs). L’usine appelle alors une forte intensité.",
+        "Cette intensité augmente les pertes en ligne, que le fournisseur doit supporter : il les fait payer à l’usine.",
+        "Solution : relever le facteur de puissance, par exemple en branchant des condensateurs en parallèle sur l’installation, avec l’aide d’un électricien."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2025",
+   "titre": "Bac 2025 : physique",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté, la précision des raisonnements et la présentation seront prises en compte dans l’appréciation des copies (2 points).",
+    "Problème : les parties I et II sont indépendantes et l’usage de la calculatrice non programmable est autorisé."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (4 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1) Définis : la portée, l’interférence mécanique. (1,5 point)",
+       "corrige": [
+        "Portée : distance horizontale entre le point de lancement d’un projectile et le point où il revient au niveau horizontal de départ.",
+        "Interférence mécanique : phénomène qui résulte de la superposition, en un point d’un milieu, de deux ondes mécaniques de même fréquence issues de sources cohérentes. L’amplitude y est maximale ou minimale selon le point."
+       ]
+      },
+      {
+       "enonce": "2-1) Choisis la bonne réponse. La source qui produit le champ magnétique dans le phénomène d’induction électromagnétique est appelée : a) l’induction, b) l’induit, c) l’inducteur, d) l’inductance. (0,75 point)",
+       "corrige": [
+        "Réponse c) : l’inducteur. Le circuit où apparaît le courant est l’induit."
+       ]
+      },
+      {
+       "enonce": "2-2) Choisis la bonne réponse. L’énergie d’un photon de lumière monochromatique de fréquence $\\nu$ est donnée par la relation : a) $E = \\dfrac{h\\lambda}{C}$ ; b) $E = \\dfrac{hC}{\\lambda}$ ; c) $E = \\dfrac{\\lambda}{hC}$ ; d) $E = \\dfrac{C}{h\\lambda}$. (0,75 point)",
+       "corrige": [
+        "Réponse b). On a $E = h\\nu$ et $\\nu = \\dfrac{C}{\\lambda}$, donc $E = \\dfrac{hC}{\\lambda}$."
+       ]
+      },
+      {
+       "enonce": "3) Cite les propriétés d’une onde électromagnétique. (1 point)",
+       "corrige": [
+        "Elle se propage dans le vide, à la célérité $c \\approx 3\\cdot10^8\\ \\text{m/s}$, et aussi dans certains milieux matériels.",
+        "Elle est formée d’un champ électrique et d’un champ magnétique variables, perpendiculaires entre eux et à la direction de propagation : c’est une onde transversale.",
+        "Elle transporte de l’énergie sans transporter de matière.",
+        "Elle peut être réfléchie, réfractée, diffractée et donner des interférences."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Exercice : oscillation électrique forcée (5 points)",
+     "enonce": "Lors d’une séance de travaux pratiques, des élèves de TSE se proposent de déterminer la capacité d’un condensateur, l’inductance et la résistance r d’une bobine sans étiquette trouvée dans le laboratoire.\nPour cela, ils disposent du matériel suivant :\nun générateur de basse fréquence (GBF) ; un conducteur ohmique de résistance $R = 80\\ \\Omega$ ; une bobine d’inductance $L$ et de résistance $r$ ; un condensateur de capacité $C$ ; un ampèremètre de résistance négligeable, un voltmètre et des fils de connexion.\n1) Les élèves réalisent un montage en série avec la bobine, le conducteur ohmique, le condensateur, l’ampèremètre et le générateur basse fréquence (GBF) qui délivre une tension sinusoïdale. Le voltmètre branché aux bornes A et B du GBF permet de vérifier que la tension efficace à ses bornes est maintenue constante et égale à $U = 1{,}00\\ \\text{V}$.\n2) Les élèves font varier la fréquence $N$ de la tension délivrée par le GBF, ils relèvent l’intensité efficace $I$ correspondante et obtiennent le tableau ci-dessous.\n3) Ces élèves admettent que la largeur de la bande passante est $\\beta = \\dfrac{1}{2\\pi}\\times\\dfrac{R_T}{L}$, où $R_T$ désigne la résistance totale du circuit oscillant.",
+     "questions": [
+      {
+       "enonce": "1) Représente le schéma du circuit électrique ainsi réalisé. (0,75 point)",
+       "corrige": [
+        "On dessine une seule boucle : entre la borne A et la borne B du GBF, on place à la suite l’ampèremètre, la bobine $(L, r)$, le conducteur ohmique $R$ et le condensateur $C$.",
+        "Le voltmètre est branché en dérivation entre A et B, aux bornes du GBF."
+       ]
+      },
+      {
+       "enonce": "2-1) Trace la courbe de l’intensité efficace $I$ en fonction de la fréquence $N$. Échelles : en abscisse 1 cm pour 100 Hz ; en ordonnée 1 cm pour 1 mA. (1 point)",
+       "corrige": [
+        "On place les douze points du tableau : l’axe des abscisses va jusqu’à 10 cm (1000 Hz), l’axe des ordonnées jusqu’à 10 cm (10 mA).",
+        "On relie les points par une courbe lisse, sans segments de droite. On obtient une courbe en cloche : elle monte lentement, passe par un maximum aigu puis redescend. C’est la courbe de résonance d’intensité."
+       ]
+      },
+      {
+       "enonce": "2-2) Détermine graphiquement la fréquence $N_0$ à la résonance. (0,75 point)",
+       "corrige": [
+        "$N_0$ est l’abscisse du sommet de la courbe. Avec le tableau, le point le plus haut est $N_0 \\approx 755\\ \\text{Hz}$, avec $I_0 = 9{,}35\\ \\text{mA}$.",
+        "Attention, le tableau contient une incohérence : les points $(677\\ ;\\ 6{,}61)$ et $(796\\ ;\\ 6{,}61)$ et le reste de la courbe placent le sommet vers $\\sqrt{677 \\times 796} \\approx 734\\ \\text{Hz}$. La fréquence 755 Hz du point le plus haut est sans doute une erreur. Une lecture entre 735 et 755 Hz se justifie sur le graphique."
+       ]
+      },
+      {
+       "enonce": "2-3) Calcule la résistance $r$ de la bobine pour $N = N_0$. (1,5 point)",
+       "corrige": [
+        "À la résonance, l’impédance du circuit est minimale et égale à la résistance totale : $Z = R + r$.",
+        "Donc $R + r = \\dfrac{U}{I_0} = \\dfrac{1{,}00}{9{,}35\\cdot10^{-3}} \\approx 107\\ \\Omega$.",
+        "$r = 107 - 80 \\approx 27\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "3) Détermine la valeur de l’inductance $L$ de la bobine. (1 point)",
+       "corrige": [
+        "La bande passante est l’ensemble des fréquences où $I \\geq \\dfrac{I_0}{\\sqrt2} = \\dfrac{9{,}35}{\\sqrt2} \\approx 6{,}61\\ \\text{mA}$.",
+        "D’après le tableau, $I = 6{,}61\\ \\text{mA}$ pour $N_1 = 677\\ \\text{Hz}$ et $N_2 = 796\\ \\text{Hz}$. Donc $\\beta = N_2 - N_1 = 119\\ \\text{Hz}$.",
+        "$L = \\dfrac{R_T}{2\\pi\\beta} = \\dfrac{107}{2\\pi \\times 119} \\approx 0{,}143\\ \\text{H}$."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "N (Hz)",
+        "I (mA)"
+       ],
+       "lignes": [
+        [
+         "300",
+         "0,74"
+        ],
+        [
+         "500",
+         "1,90"
+        ],
+        [
+         "600",
+         "3,47"
+        ],
+        [
+         "650",
+         "5,20"
+        ],
+        [
+         "677",
+         "6,61"
+        ],
+        [
+         "700",
+         "8,05"
+        ],
+        [
+         "755",
+         "9,35"
+        ],
+        [
+         "780",
+         "7,48"
+        ],
+        [
+         "796",
+         "6,61"
+        ],
+        [
+         "850",
+         "4,50"
+        ],
+        [
+         "900",
+         "3,44"
+        ],
+        [
+         "1000",
+         "2,40"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie I : charge d’une petite sphère (5 points)",
+     "enonce": "Deux élèves de la TSE veulent déterminer la charge d’une petite sphère. Ils utilisent le dispositif de la figure pour y parvenir.\nLa petite sphère chargée a une masse $m = 10\\ \\text{g}$ et une charge positive $q$.\n1) Ils l’abandonnent sans vitesse initiale au point I du circuit isolant IABO (voir figure). La partie IAB est circulaire de rayon $r$ et de centre C. Le tronçon BO est rectiligne, incliné d’un angle $\\alpha$ par rapport à l’horizontale.\n2) En réalité, la sphère quitte la piste en O avec la vitesse $V_0 = 10\\ \\text{m}\\cdot\\text{s}^{-1}$ et pénètre dans un champ électrique $\\vec E$ de valeur $E = 10^5\\ \\text{V}\\cdot\\text{m}^{-1}$ créé par deux plaques parallèles P et P’ distantes de $d = 4\\ \\text{cm}$, de longueur $\\ell = 5\\ \\text{cm}$, situées à égale distance de O. On négligera le poids devant la force électrostatique, les forces de frottement sont négligeables.\nDonnées : $\\theta = 60^\\circ$ ; $g = 10\\ \\text{m}\\cdot\\text{s}^{-2}$ ; $\\alpha = 30^\\circ$ ; $r = 0{,}5\\ \\text{m}$. La durée du mouvement de B à O est $\\Delta t = 1{,}5\\ \\text{s}$ et $V_B = 3\\ \\text{m}\\cdot\\text{s}^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1-1) Détermine l’expression de la réaction $R$ de la piste sur la sphère en A en fonction de $\\theta$, $g$ et la masse $m$. (1,5 point)",
+       "corrige": [
+        "Sur la figure, $\\theta$ est l’angle entre le rayon CA et la verticale CB.",
+        "Entre I et A, la sphère descend de $h = r\\cos\\theta$. La réaction ne travaille pas, donc $\\dfrac12 mv_A^2 = mgr\\cos\\theta$, soit $v_A^2 = 2gr\\cos\\theta$.",
+        "En A, on projette la relation fondamentale sur la normale dirigée vers C : $R - mg\\cos\\theta = m\\dfrac{v_A^2}{r}$.",
+        "Donc $R = mg\\cos\\theta + 2mg\\cos\\theta = 3mg\\cos\\theta$.",
+        "Pour $\\theta = 60^\\circ$ : $R = 3 \\times 0{,}01 \\times 10 \\times 0{,}5 = 0{,}15\\ \\text{N}$."
+       ]
+      },
+      {
+       "enonce": "1-2) Détermine l’accélération de la sphère entre B et O. (0,75 point)",
+       "corrige": [
+        "Sur le plan incliné, sans frottement, on projette la relation fondamentale sur la direction BO : $mg\\sin\\alpha = ma$.",
+        "$a = g\\sin\\alpha = 10 \\times 0{,}5 = 5\\ \\text{m}\\cdot\\text{s}^{-2}$. Le mouvement est uniformément accéléré."
+       ]
+      },
+      {
+       "enonce": "1-3) Calcule la vitesse de passage de la sphère en O. (0,75 point)",
+       "corrige": [
+        "$V_O = V_B + a\\,\\Delta t = 3 + 5 \\times 1{,}5 = 10{,}5\\ \\text{m}\\cdot\\text{s}^{-1}$.",
+        "L’énoncé prend ensuite $V_0 = 10\\ \\text{m}\\cdot\\text{s}^{-1}$ : c’est la valeur à utiliser dans la suite."
+       ]
+      },
+      {
+       "enonce": "2-1) Établis l’équation cartésienne de la trajectoire. (0,75 point)",
+       "corrige": [
+        "La seule force retenue est $\\vec F = q\\vec E$, dirigée vers le haut : $a_x = 0$ et $a_y = \\dfrac{qE}{m}$.",
+        "En O, la vitesse fait l’angle $\\alpha$ sous l’horizontale : $x = V_0\\cos\\alpha\\; t$ et $y = -V_0\\sin\\alpha\\; t + \\dfrac{qE}{2m}t^2$.",
+        "On remplace $t = \\dfrac{x}{V_0\\cos\\alpha}$ : $y = \\dfrac{qE}{2mV_0^2\\cos^2\\alpha}x^2 - x\\tan\\alpha$."
+       ]
+      },
+      {
+       "enonce": "2-2) Détermine l’expression de la charge $q$ pour que la sphère sorte du champ au point O’. Calcule sa valeur numérique. (1,25 point)",
+       "corrige": [
+        "O’ a pour coordonnées $x = \\ell$ et $y = 0$. Donc $\\dfrac{qE\\ell^2}{2mV_0^2\\cos^2\\alpha} = \\ell\\tan\\alpha$.",
+        "$q = \\dfrac{2mV_0^2\\sin\\alpha\\cos\\alpha}{E\\ell} = \\dfrac{mV_0^2\\sin 2\\alpha}{E\\ell}$.",
+        "$q = \\dfrac{0{,}01 \\times 10^2 \\times \\sin 60^\\circ}{10^5 \\times 0{,}05} \\approx 1{,}73\\cdot10^{-4}\\ \\text{C}$."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy25-1.webp",
+       "alt": "Une sphère glisse sur une piste : un quart de cercle IAB de centre C et de rayon r, puis une droite BO inclinée d’un angle alpha sur l’horizontale. En O, avec la vitesse V0 dirigée vers le bas, elle entre entre deux plaques horizontales P en haut et P’ en bas, de longueur l, écartées de d, où le champ E est dirigé vers le haut. O’ est sur l’axe horizontal Ox à la sortie des plaques."
+      }
+     ]
+    },
+    {
+     "titre": "C. Problème, partie II : étude des transformateurs (4 points)",
+     "enonce": "Un transformateur électrique est une machine permettant de modifier la tension électrique alternative. On se propose d’étudier les caractéristiques de quelques transformateurs.\n1) Un transformateur idéal possède un rapport de transformation de $\\dfrac{1}{10}$ (c’est-à-dire $\\dfrac{N_P}{N_S} = \\dfrac{1}{10}$). La tension appliquée au primaire est de 230 V.\n2) On dispose d’un transformateur idéal dont le rapport de transformation est $\\dfrac15$. Le primaire alimenté sous une tension de 240 V est traversé par un courant de 2 A.\n3) Un transformateur réel présente une perte par effet Joule dans les enroulements équivalente à 8 %. Le primaire est alimenté par une machine de puissance 1000 W.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la tension aux bornes du secondaire. (1 point)",
+       "corrige": [
+        "Pour un transformateur idéal, $\\dfrac{U_S}{U_P} = \\dfrac{N_S}{N_P} = 10$.",
+        "$U_S = 10 \\times 230 = 2\\,300\\ \\text{V}$. C’est un élévateur de tension."
+       ]
+      },
+      {
+       "enonce": "2) Détermine l’intensité du courant électrique au secondaire. (1 point)",
+       "corrige": [
+        "On garde la même définition : $\\dfrac{N_P}{N_S} = \\dfrac15$.",
+        "Transformateur idéal : $U_PI_P = U_SI_S$, donc $\\dfrac{I_S}{I_P} = \\dfrac{N_P}{N_S} = \\dfrac15$.",
+        "$I_S = \\dfrac{2}{5} = 0{,}4\\ \\text{A}$ (avec $U_S = 1\\,200\\ \\text{V}$)."
+       ]
+      },
+      {
+       "enonce": "3-1) Calcule le rendement global du transformateur. (1 point)",
+       "corrige": [
+        "Les seules pertes indiquées sont les pertes Joule : 8 % de la puissance reçue.",
+        "$\\eta = \\dfrac{P_{utile}}{P_{reçue}} = 1 - 0{,}08 = 0{,}92$, soit 92 %."
+       ]
+      },
+      {
+       "enonce": "3-2) Calcule la puissance utile au secondaire. (1 point)",
+       "corrige": [
+        "$P_u = \\eta P_{reçue} = 0{,}92 \\times 1000 = 920\\ \\text{W}$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--s-bac-2026",
+   "titre": "Bac 2026 : physique",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique/12-TSE/BAC/BK_BAC-PHYSIQUE-TSE-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies.",
+    "Critère de perfectionnement : la présentation de la copie (propreté, lisibilité), la qualité de la langue (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours (4,5 points)",
+     "enonce": "Réponds aux questions de cours suivantes.",
+     "questions": [
+      {
+       "enonce": "1) Définis : une force extérieure, la chaleur latente de changement d’état, la période propre d’un circuit LC. (2,25 points)",
+       "corrige": [
+        "Force extérieure : force exercée sur un système par un corps qui n’appartient pas à ce système.",
+        "Chaleur latente de changement d’état : énergie thermique à fournir à (ou cédée par) 1 kg d’un corps pur pour le faire changer d’état, à température et pression constantes. Elle s’exprime en $\\text{J}\\cdot\\text{kg}^{-1}$ et on a $Q = mL$.",
+        "Période propre d’un circuit LC : durée d’une oscillation électrique libre et non amortie du circuit. Elle vaut $T_0 = 2\\pi\\sqrt{LC}$."
+       ]
+      },
+      {
+       "enonce": "2) Précise la nature de la trajectoire d’une particule chargée dans un champ électrique uniforme dans le cas où la vitesse initiale est perpendiculaire au champ. (0,75 point)",
+       "corrige": [
+        "La force électrique $\\vec F = q\\vec E$ est constante. Perpendiculairement au champ, le mouvement est uniforme. Parallèlement au champ, il est uniformément accéléré.",
+        "La trajectoire est donc un arc de parabole (on néglige le poids)."
+       ]
+      },
+      {
+       "enonce": "3) Énonce la loi de Lenz. (0,75 point)",
+       "corrige": [
+        "Le courant induit a un sens tel que, par ses effets, il s’oppose à la cause qui lui a donné naissance."
+       ]
+      },
+      {
+       "enonce": "4) Donne l’expression de la puissance moyenne d’un circuit (R, L, C) en régime sinusoïdal forcé. (0,75 point)",
+       "corrige": [
+        "$P = UI\\cos\\varphi$, où $U$ et $I$ sont les valeurs efficaces et $\\varphi$ le déphasage entre la tension et l’intensité.",
+        "Comme $\\cos\\varphi = \\dfrac{R}{Z}$ et $U = ZI$, on a aussi $P = RI^2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 1 : étude d’un pendule simple (4,5 points)",
+     "enonce": "Compétences visées : modéliser un système oscillant ; interpréter un mouvement périodique ; analyser une modification de système (changement de pivot).\nContexte : Naminata, au cours d’une recherche documentaire, a lu un extrait portant sur les oscillations mécaniques libres. Elle s’intéresse particulièrement au cas du pendule simple afin d’approfondir ses connaissances.\nSupport : un pendule simple est constitué d’un fil inextensible, de masse négligeable et de longueur $\\ell$ ; à une de ses extrémités est attaché un solide ponctuel (S) de masse $m$, l’autre extrémité est fixée en O (voir figure 1). On néglige les frottements.\nDonnées : $\\ell = 0{,}5\\ \\text{m}$ ; $m = 100\\ \\text{g}$ ; $g = 9{,}8\\ \\text{m/s}^2$ ; $\\theta_0 = 15^\\circ$ ; $J_\\Delta = m\\ell^2$.\nConsigne 1, étude des petites oscillations : le pendule est écarté de $\\theta_0$ puis lâché sans vitesse initiale (figure 1).\nConsigne 2, étude énergétique : à la distance $OC = \\dfrac{1}{4}\\ell$, on place un clou C sur lequel vient buter le fil (figure 2). On reprend l’expérience avec une amplitude $\\theta_A = 45^\\circ$, le solide est lâché sans vitesse au point A. Le fil vient buter sur le clou et le solide s’élève jusqu’à un point B, le fil forme alors un angle $\\theta_B$ avec la verticale.",
+     "questions": [
+      {
+       "enonce": "1-1) Établis l’équation différentielle des oscillations du solide S. (0,75 point)",
+       "corrige": [
+        "Système : le solide S. Forces : le poids $\\vec P$ et la tension $\\vec T$ du fil.",
+        "On applique la relation fondamentale de la dynamique en rotation autour de l’axe $(\\Delta)$ passant par O : $J_\\Delta\\,\\ddot\\theta = \\mathcal{M}(\\vec P) + \\mathcal{M}(\\vec T)$.",
+        "La tension passe par l’axe : son moment est nul. Le moment du poids vaut $-mg\\ell\\sin\\theta$.",
+        "Donc $m\\ell^2\\ddot\\theta = -mg\\ell\\sin\\theta$. Pour les petits angles, $\\sin\\theta \\approx \\theta$ (en radians), d’où $\\ddot\\theta + \\dfrac{g}{\\ell}\\theta = 0$."
+       ]
+      },
+      {
+       "enonce": "1-2) Montre que l’expression de la période est $T = 2\\pi\\sqrt{\\dfrac{\\ell}{g}}$. (0,75 point)",
+       "corrige": [
+        "L’équation $\\ddot\\theta + \\omega_0^2\\theta = 0$ est celle d’un oscillateur harmonique, avec $\\omega_0 = \\sqrt{\\dfrac{g}{\\ell}}$.",
+        "Sa période est $T = \\dfrac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{\\dfrac{\\ell}{g}}$.",
+        "Application numérique : $T = 2\\pi\\sqrt{\\dfrac{0{,}5}{9{,}8}} \\approx 1{,}42\\ \\text{s}$."
+       ]
+      },
+      {
+       "enonce": "1-3) En appliquant le théorème de l’énergie cinétique, détermine la valeur de la vitesse $V_E$ avec laquelle la masse passe par la verticale de O. (0,75 point)",
+       "corrige": [
+        "Entre le point de départ (vitesse nulle) et E, seul le poids travaille (la tension est perpendiculaire au déplacement).",
+        "La dénivellation est $h = \\ell(1-\\cos\\theta_0)$. Donc $\\dfrac12 mV_E^2 = mg\\ell(1-\\cos\\theta_0)$.",
+        "$V_E = \\sqrt{2g\\ell(1-\\cos\\theta_0)} = \\sqrt{2 \\times 9{,}8 \\times 0{,}5 \\times (1-\\cos 15^\\circ)}$",
+        "$V_E \\approx 0{,}58\\ \\text{m/s}$."
+       ]
+      },
+      {
+       "enonce": "2-1) Exprime l’énergie mécanique $E_A$ du système (pendule-terre) en A. (0,75 point)",
+       "corrige": [
+        "On prend l’énergie potentielle de pesanteur nulle au niveau du point E, le plus bas.",
+        "En A, la vitesse est nulle : $E_A = mg\\ell(1-\\cos\\theta_A)$.",
+        "$E_A = 0{,}1 \\times 9{,}8 \\times 0{,}5 \\times (1-\\cos 45^\\circ) \\approx 0{,}14\\ \\text{J}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Exprime l’énergie mécanique $E_B$ du système (pendule-terre) en B. (0,75 point)",
+       "corrige": [
+        "Après le choc sur le clou, le pendule tourne autour de C avec la longueur $\\ell - \\dfrac{\\ell}{4} = \\dfrac{3\\ell}{4}$.",
+        "En B, la vitesse est nulle et la hauteur par rapport à E est $\\dfrac{3\\ell}{4}(1-\\cos\\theta_B)$.",
+        "Donc $E_B = mg\\,\\dfrac{3\\ell}{4}(1-\\cos\\theta_B)$."
+       ]
+      },
+      {
+       "enonce": "2-3) En considérant le système conservatif, calcule la valeur de l’angle $\\theta_B$. (0,75 point)",
+       "corrige": [
+        "Système conservatif : $E_A = E_B$, soit $mg\\ell(1-\\cos\\theta_A) = mg\\,\\dfrac{3\\ell}{4}(1-\\cos\\theta_B)$.",
+        "D’où $\\cos\\theta_B = 1 - \\dfrac{4}{3}(1-\\cos\\theta_A) = 1 - \\dfrac43 (1 - 0{,}7071) \\approx 0{,}6095$.",
+        "Donc $\\theta_B \\approx 52{,}4^\\circ$. Le solide remonte à la même hauteur, avec un angle plus grand car le fil libre est plus court."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy26-1.webp",
+       "alt": "Figure 1 : pendule accroché en O, de longueur l, écarté d’un angle thêta zéro, la masse S pouvant redescendre vers le point E à la verticale de O ; le sens positif est indiqué. Figure 2 : un clou C sous O sur la verticale ; d’un côté le pendule en A fait l’angle thêta A avec la verticale en O, de l’autre il est en B et fait l’angle thêta B avec la verticale en C."
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 2 : le spectrographe de masse en recherche BTP (4,5 points)",
+     "enonce": "Compétences visées : analyser et caractériser le mouvement d’une particule chargée dans un champ magnétique uniforme ; établir et exploiter l’expression du rayon de la trajectoire d’un ion ; identifier un élément chimique.\nContexte : un laboratoire de recherche en BTP vient de recevoir un échantillon métallique non étiqueté provenant d’un site de recyclage. Pour optimiser la résistance d’un nouveau béton expérimental, les ingénieurs ont besoin de connaître la nature exacte de cet élément chimique X : est-ce le nickel, le fer ou le cuivre ?\nEn tant qu’assistant technique, vous disposez d’un spectrographe de masse pour identifier l’échantillon. L’appareil ionise l’élément X en ions $X^{n+}$, les accélère entre deux plaques $P_1$ et $P_2$, puis les dévie grâce à un champ magnétique $\\vec B$. Un détecteur placé au point C (voir figure) permet d’identifier l’élément chimique à utiliser dans le béton expérimental.\nSupport : X peut être l’isotope de masse atomique 59 du nickel qui conduit à l’ion $Ni^{2+}$, ou le fer (isotope de masse atomique 56) qui conduit à $Fe^{3+}$, ou le cuivre (isotope de masse atomique 64) qui conduit à $Cu^{+}$. La masse des ions est notée $m$.\nOn donne : $e = 1{,}6\\cdot10^{-19}\\ \\text{C}$ ; $B = 1\\ \\text{T}$ ; $U_{P_1P_2} = U = 1000\\ \\text{V}$ ; $m_P = 1{,}67\\cdot10^{-27}\\ \\text{kg}$.\nConsigne 1 : analyse du mouvement. Consigne 2 : identification de l’élément X.",
+     "questions": [
+      {
+       "enonce": "1-1) Exprime la vitesse $V_0$ des ions au trou O’ de la plaque $P_2$ en fonction de $n$, $e$, $m$ et $U$. (0,75 point)",
+       "corrige": [
+        "La vitesse des ions en O est supposée négligeable. La charge de l’ion est $q = ne$.",
+        "Théorème de l’énergie cinétique entre O et O’ (le poids est négligeable) : $\\dfrac12 mV_0^2 = neU$.",
+        "Donc $V_0 = \\sqrt{\\dfrac{2neU}{m}}$."
+       ]
+      },
+      {
+       "enonce": "1-2) Détermine la nature du mouvement dans le champ magnétique. (1,5 point)",
+       "corrige": [
+        "L’ion subit la force de Lorentz $\\vec F = q\\vec V \\wedge \\vec B$. Le poids est négligeable.",
+        "$\\vec F$ est toujours perpendiculaire à la vitesse : elle ne travaille pas, donc la vitesse garde la valeur $V_0$. Le mouvement est uniforme.",
+        "Le mouvement a lieu dans le plan perpendiculaire à $\\vec B$. Dans le repère de Frenet, $neV_0B = m\\dfrac{V_0^2}{R}$, d’où $R = \\dfrac{mV_0}{neB}$.",
+        "Le rayon est constant : le mouvement est circulaire uniforme (ici un demi-cercle jusqu’à C)."
+       ]
+      },
+      {
+       "enonce": "2-1) Exprime la distance O’C en fonction de $m$, $n$, $e$, $U$ et $B$. (0,75 point)",
+       "corrige": [
+        "O’C est le diamètre du demi-cercle : $O'C = 2R = \\dfrac{2mV_0}{neB}$.",
+        "En remplaçant $V_0$ : $O'C = \\dfrac{2}{B}\\sqrt{\\dfrac{2mU}{ne}}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Identifie l’élément X sachant que la distance O’C est approximativement 39,5 mm. (1,5 point)",
+       "corrige": [
+        "La masse d’un ion est environ $m = A\\,m_P$, où $A$ est le nombre de masse. On calcule O’C pour les trois ions.",
+        "Nickel ($A = 59$, $n = 2$) : $O'C = 2\\sqrt{\\dfrac{2 \\times 59 \\times 1{,}67\\cdot10^{-27} \\times 1000}{2 \\times 1{,}6\\cdot10^{-19}}} \\approx 49{,}6\\ \\text{mm}$.",
+        "Fer ($A = 56$, $n = 3$) : le même calcul donne $O'C \\approx 39{,}5\\ \\text{mm}$.",
+        "Cuivre ($A = 64$, $n = 1$) : $O'C \\approx 73{,}1\\ \\text{mm}$.",
+        "La valeur mesurée correspond au fer : l’élément X est le fer."
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "src": "annales/phy26-2.webp",
+       "alt": "Spectrographe de masse : à gauche la chambre d’ionisation, puis la chambre d’accélération entre les plaques P1 (trou O) et P2 (trou O’) avec la tension U ; à droite la chambre de déviation où règne un champ magnétique B sortant de la feuille. Les ions décrivent un demi-cercle vers le bas depuis O’ jusqu’au détecteur C."
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 3 : identification expérimentale de dipôles inconnus (4,5 points)",
+     "enonce": "Compétences visées : exploiter des résultats expérimentaux ; mobiliser les lois en électricité ; argumenter une démarche scientifique ; effectuer des calculs et interpréter des résultats.\nContexte : Monsieur Doumbia, professeur de physique, organise régulièrement des évaluations expérimentales pour développer l’esprit scientifique de ses apprenants. Lors d’une séance, il met à leur disposition trois dipôles inconnus $D_1$, $D_2$ et $D_3$.\nCes dipôles peuvent être :\nun conducteur ohmique de résistance $R$ ;\nune bobine de résistance $r$ et d’inductance $L$ ;\nun condensateur de capacité $C$.\nExpérience n° 1 réalisée par les apprenants : ils appliquent aux bornes de chaque dipôle une tension continue $U = 9\\ \\text{V}$ et mesurent l’intensité $I$ du courant qui le traverse (premier tableau).\nExpérience n° 2 réalisée par les apprenants : ils appliquent aux bornes de chaque dipôle une tension alternative sinusoïdale de valeur efficace $U = 12\\ \\text{V}$ et de fréquence $N = 50\\ \\text{Hz}$ et ils relèvent l’intensité efficace $I$ correspondante (second tableau).\nConsigne 1 : étude théorique. Consigne 2 : exploitation des résultats expérimentaux.",
+     "questions": [
+      {
+       "enonce": "1-1) Donne l’expression de l’impédance $Z_b$ de la bobine. (0,75 point)",
+       "corrige": [
+        "$Z_b = \\sqrt{r^2 + (L\\omega)^2}$ avec $\\omega = 2\\pi N$."
+       ]
+      },
+      {
+       "enonce": "1-2) Donne l’expression de l’impédance $Z_c$ du condensateur. (0,75 point)",
+       "corrige": [
+        "$Z_c = \\dfrac{1}{C\\omega} = \\dfrac{1}{2\\pi NC}$."
+       ]
+      },
+      {
+       "enonce": "2-1) Identifie avec justification la nature de chaque dipôle. (2,25 points)",
+       "corrige": [
+        "En continu : un condensateur ne laisse passer aucun courant en régime permanent. $D_2$ donne $I = 0$ : $D_2$ est le condensateur.",
+        "En continu, la résistance de $D_1$ est $\\dfrac{9}{3{,}6} = 2{,}5\\ \\Omega$ et celle de $D_3$ est $\\dfrac{9}{1{,}875} = 4{,}8\\ \\Omega$.",
+        "En alternatif, $Z_1 = \\dfrac{12}{3{,}2} = 3{,}75\\ \\Omega$ et $Z_3 = \\dfrac{12}{2{,}5} = 4{,}8\\ \\Omega$.",
+        "$D_3$ a la même opposition en continu et en alternatif : c’est le conducteur ohmique, $R = 4{,}8\\ \\Omega$.",
+        "$D_1$ a une impédance en alternatif plus grande que sa résistance en continu : c’est la bobine, avec $r = 2{,}5\\ \\Omega$.",
+        "On peut en déduire $L = \\dfrac{\\sqrt{3{,}75^2 - 2{,}5^2}}{2\\pi \\times 50} \\approx 8{,}9\\cdot10^{-3}\\ \\text{H}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Détermine la valeur de la capacité $C$ du condensateur. (0,75 point)",
+       "corrige": [
+        "$Z_c = \\dfrac{U}{I} = \\dfrac{12}{0{,}005} = 2400\\ \\Omega$.",
+        "$C = \\dfrac{1}{2\\pi N Z_c} = \\dfrac{1}{2\\pi \\times 50 \\times 2400} \\approx 1{,}33\\cdot10^{-6}\\ \\text{F}$, soit environ $1{,}33\\ \\mu\\text{F}$."
+       ]
+      }
+     ],
+     "tableaux": [
+      {
+       "entetes": [
+        "Dipôle",
+        "I (A), tension continue de 9 V"
+       ],
+       "lignes": [
+        [
+         "$D_1$",
+         "3,6"
+        ],
+        [
+         "$D_2$",
+         "0"
+        ],
+        [
+         "$D_3$",
+         "1,875"
+        ]
+       ]
+      },
+      {
+       "entetes": [
+        "Dipôle",
+        "I (A), tension alternative de 12 V"
+       ],
+       "lignes": [
+        [
+         "$D_1$",
+         "3,2"
+        ],
+        [
+         "$D_2$",
+         "0,005"
+        ],
+        [
+         "$D_3$",
+         "2,5"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

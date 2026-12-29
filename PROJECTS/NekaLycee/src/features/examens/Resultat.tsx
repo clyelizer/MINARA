@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Avis, Chargement, EnTete, Icone, Vide } from '@/ui'
-import { FormuleBloc, Texte } from '@/ui/Texte'
+import { Texte } from '@/ui/Texte'
+import { CorpsExercice, Paragraphes } from './Enonce'
 import { AvecTexte } from './AvecTexte'
 import { etapes, type Sujet } from './sujets.demo'
 import { cleFeuille, evaluer, useTentative } from './tentatives'
@@ -30,10 +31,10 @@ function Corrige({ s }: { s: Sujet }) {
         {echec && <Avis ton="erreur" icone="warning-circle">Ton choix n’a pas pu être enregistré. Réessaie.</Avis>}
       </div>
       {s.exercices.map((x, i) => <section key={x.id} className="exa-copie" aria-labelledby={`r${x.id}`}>
-        <h2 id={`r${x.id}`}>Exercice {i + 1} : {x.titre}</h2><p><Texte>{x.enonce}</Texte></p>{x.formule && <FormuleBloc tex={x.formule} />}
+        <h2 id={`r${x.id}`}>{s.source ? x.titre : `Exercice ${i + 1} : ${x.titre}`}</h2><CorpsExercice e={x} />
         {x.questions.map((q, j) => { const nom = `exercice ${i + 1}, question ${j + 1}`; return (
           <article key={q.id} className="a-marge"><div className="marge">Question<strong>{j + 1}</strong></div><div className="corps">
-            <h3 className="sr">Question {j + 1}</h3><p><Texte>{q.enonce}</Texte></p>
+            <h3 className="sr">Question {j + 1}</h3><Paragraphes t={q.enonce} />
             <div><h4>Ta réponse</h4>{t.reponses[q.id]?.trim() ? <p className="texte-eleve">{t.reponses[q.id]}</p> : !t.reponses[cleFeuille(q.id)] && <p>Aucune réponse saisie.</p>}{t.reponses[cleFeuille(q.id)] && <p className="second">Répondu sur ta feuille.</p>}</div>
             <div><h4>Corrigé</h4><div className="exa-corrige">{q.corrige.map((c, k) => <p key={k}><Texte>{c}</Texte></p>)}</div></div>
             <div className="exa-eval" role="group" aria-label={`Autoévaluation, ${nom}`}>

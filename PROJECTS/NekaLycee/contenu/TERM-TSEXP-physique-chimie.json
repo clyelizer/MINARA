@@ -11753,6 +11753,2440 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2017",
+   "titre": "Bac 2017 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2017,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2017.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Session de juin 2017."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux trois questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) a) Décris une expérience mettant en évidence le phénomène d’auto-induction. (1 pt)",
+       "corrige": [
+        "On branche sur un générateur continu, en parallèle, deux branches : une lampe en série avec une bobine, et une lampe identique en série avec une résistance égale à celle de la bobine. On ajoute un interrupteur.",
+        "À la fermeture, la lampe en série avec la résistance s’allume tout de suite. Celle en série avec la bobine s’allume avec un retard.",
+        "La bobine s’oppose à l’établissement du courant : sa propre variation de courant y induit une f.é.m. C’est l’auto-induction."
+       ]
+      },
+      {
+       "enonce": "1) b) Énonce la loi de Lenz. (0,25 pt)",
+       "corrige": [
+        "Le courant induit a un sens tel que ses effets s’opposent à la cause qui le produit."
+       ]
+      },
+      {
+       "enonce": "2) a) Définis une onde électromagnétique. (0,25 pt)",
+       "corrige": [
+        "C’est la propagation d’un champ électrique et d’un champ magnétique variables."
+       ]
+      },
+      {
+       "enonce": "2) b) Donne ses propriétés. (0,5 pt)",
+       "corrige": [
+        "Elle se propage dans le vide à $c\\approx3\\times10^8$ m/s ; elle est transversale.",
+        "Elle transporte de l’énergie et peut se réfléchir, se réfracter, diffracter et interférer."
+       ]
+      },
+      {
+       "enonce": "3) Établis l’équation différentielle puis l’équation horaire du pendule élastique horizontal. Donne l’expression de sa période. (1 pt)",
+       "corrige": [
+        "Forces : poids et réaction (qui se compensent), tension $-kx$. Loi de Newton : $m\\ddot x=-kx$, donc $\\ddot x+\\dfrac km x=0$.",
+        "Équation horaire : $x(t)=X_m\\cos(\\omega_0t+\\varphi)$ avec $\\omega_0=\\sqrt{\\dfrac km}$. $X_m$ et $\\varphi$ dépendent des conditions initiales.",
+        "Période : $T_0=2\\pi\\sqrt{\\dfrac mk}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Mouvement de particules chargées dans un champ électrique, ou dans un champ magnétique uniforme.\nDans la partie (1) du dispositif (figure), des atomes de lithium sont ionisés en ions $\\mathrm{Li^+}$, ils pénètrent par l’orifice O’ avec une vitesse négligeable dans une chambre (2). Une tension $U_0$ établie entre l’anode A et la cathode C les accélère. Ils ressortent par l’orifice O et pénètrent alors dans une enceinte (3) où règne un champ électrique uniforme $\\vec E$.\nLes ions lithium sont constitués des isotopes $^6\\mathrm{Li^+}$ et $^7\\mathrm{Li^+}$ de masse $m_1$ et $m_2$.",
+     "figures": [
+      {
+       "src": "annales/pc2017-1.webp",
+       "alt": "Schéma : à gauche la partie (1) avec l’orifice O’, puis la chambre (2), puis à partir de O une enceinte de longueur L. L’axe x est horizontal, l’axe y vertical, la vitesse V est selon x et le champ E est dirigé vers le haut."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Exprime les vitesses $V_1$ et $V_2$ des ions respectifs $^6\\mathrm{Li^+}$ et $^7\\mathrm{Li^+}$ en O. (1 pt)",
+       "corrige": [
+        "Chaque ion porte la charge $q=e$ et part avec une vitesse négligeable.",
+        "Théorème de l’énergie cinétique entre O’ et O : $\\dfrac12mV^2=eU_0$.",
+        "$V_1=\\sqrt{\\dfrac{2eU_0}{m_1}}$ et $V_2=\\sqrt{\\dfrac{2eU_0}{m_2}}$, avec $V_1>V_2$."
+       ]
+      },
+      {
+       "enonce": "2) a) Détermine dans le repère $(O,\\vec i,\\vec j)$ l’équation cartésienne de la trajectoire des ions dans la chambre (3). (1,25 pt)",
+       "corrige": [
+        "Poids négligé. $\\vec F=e\\vec E$ est dirigée selon $+y$, donc $a_x=0$ et $a_y=\\dfrac{eE}{m}$.",
+        "$x=Vt$ et $y=\\dfrac{eE}{2m}t^2$, donc $y=\\dfrac{eE}{2mV^2}x^2$.",
+        "Comme $mV^2=2eU_0$ : $y=\\dfrac{E}{4U_0}x^2$. C’est une parabole."
+       ]
+      },
+      {
+       "enonce": "2) b) Soit S le point de sortie d’un ion dans la chambre (3). Montre que l’ordonnée $y_S$ peut s’exprimer en fonction de $U_0$, E, L. (0,50 pt)",
+       "corrige": [
+        "En S, $x=L$ : $y_S=\\dfrac{EL^2}{4U_0}$."
+       ]
+      },
+      {
+       "enonce": "2) c) Ce dispositif permet-il de séparer les isotopes ? Justifie. (0,25 pt)",
+       "corrige": [
+        "Non : $y_S$ ne dépend ni de la masse ni de la charge. Les deux ions suivent la même trajectoire."
+       ]
+      },
+      {
+       "enonce": "3) a) On supprime le champ $\\vec E$ dans la chambre (3) et on y établit un champ magnétique uniforme $\\vec B$ dirigé vers l’avant du plan de la figure et perpendiculaire à $\\vec V$ (vitesse en O). Montre que chacun des ions $^6\\mathrm{Li^+}$ et $^7\\mathrm{Li^+}$ est animé d’un mouvement circulaire uniforme, dont on déterminera le rayon en fonction de B, q, $U_0$ et m. (1,50 pt)",
+       "corrige": [
+        "La force de Lorentz $\\vec F=q\\vec V\\wedge\\vec B$ est perpendiculaire à $\\vec V$ : elle ne travaille pas, donc $V$ est constante.",
+        "Le mouvement reste dans le plan de la figure. L’accélération est normale : $qVB=m\\dfrac{V^2}{R}$, donc $R=\\dfrac{mV}{qB}$ est constant : c’est un cercle.",
+        "À l’entrée, la force est dirigée vers le bas (vers les $y$ négatifs).",
+        "Avec $V=\\sqrt{\\dfrac{2qU_0}{m}}$ : $R=\\dfrac1B\\sqrt{\\dfrac{2mU_0}{q}}$."
+       ]
+      },
+      {
+       "enonce": "3) b) Ce dispositif permet-il de séparer les isotopes ? Justifie. (0,50 pt)",
+       "corrige": [
+        "Oui : $R$ dépend de la masse. $\\dfrac{R_2}{R_1}=\\sqrt{\\dfrac{m_2}{m_1}}\\approx\\sqrt{\\dfrac76}\\approx1{,}08$. Les deux isotopes arrivent en des endroits différents."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (4 points)",
+     "enonce": "La question 2 porte sur l’équilibre donné ci-dessous.",
+     "formule": "\\mathrm{CO_{2(g)} + C_{(s)}} \\underset{2}{\\overset{1}{\\rightleftharpoons}} \\mathrm{2\\,CO_{(g)}} + (-245\\ \\text{kJ})",
+     "questions": [
+      {
+       "enonce": "1) Définis les termes suivants : conformation, carbone asymétrique ; polymérisation ; cinétique chimique. (1 pt)",
+       "corrige": [
+        "Conformation : l’une des dispositions dans l’espace qu’une molécule prend par rotation autour de liaisons simples.",
+        "Carbone asymétrique : carbone tétraédrique lié à quatre atomes ou groupes tous différents.",
+        "Polymérisation : réaction qui unit un grand nombre de petites molécules (monomères) en une macromolécule.",
+        "Cinétique chimique : étude de la vitesse des réactions et des facteurs qui la modifient."
+       ]
+      },
+      {
+       "enonce": "2) a) Soit la réaction entre le dioxyde de carbone et le carbone solide. Indique l’influence d’une variation de la pression et de la température sur le système. Énonce les lois correspondantes. (1 pt)",
+       "corrige": [
+        "Le terme $-245$ kJ à droite indique que le sens 1 absorbe de la chaleur : il est endothermique. La valeur des tables est plutôt d’environ 172 kJ, mais le sens de l’effet est le même.",
+        "Pression (loi de Le Chatelier) : une hausse favorise le sens qui diminue le nombre de moles de gaz. Ici 1 mole à gauche, 2 à droite : une hausse favorise le sens 2, une baisse le sens 1.",
+        "Température (loi de Van’t Hoff) : une hausse favorise le sens endothermique, ici le sens 1 ; une baisse favorise le sens 2."
+       ]
+      },
+      {
+       "enonce": "2) b) Définis et calcule la variance de ce système. (0,5 pt)",
+       "corrige": [
+        "La variance est le nombre de paramètres intensifs indépendants que l’on peut fixer sans rompre l’équilibre : $v=C+2-\\varphi$.",
+        "$C=3-1=2$ constituants indépendants ; $\\varphi=2$ phases (un solide et un gaz). Donc $v=2+2-2=2$."
+       ]
+      },
+      {
+       "enonce": "3) Donne la formule semi-développée de l’acide 2-aminobutanoïque. Indique le carbone asymétrique par un astérisque. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{CH_3{-}CH_2{-}C^*H(NH_2){-}COOH}$."
+       ]
+      },
+      {
+       "enonce": "3) a) Donne les représentations de deux énantiomères de cet acide. (0,5 pt)",
+       "corrige": [
+        "Représentation en perspective (Cram) : le carbone 2 au centre, $\\mathrm{COOH}$ et $\\mathrm{C_2H_5}$ dans le plan de la feuille.",
+        "Premier : $\\mathrm{NH_2}$ en trait plein épais (vers l’avant), H en pointillés (vers l’arrière).",
+        "Second, son image dans un miroir : on peut l’obtenir avec H vers l’avant et $\\mathrm{NH_2}$ vers l’arrière."
+       ]
+      },
+      {
+       "enonce": "3) b) Fais les représentations de Fischer de cette molécule. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{COOH}$ en haut, $\\mathrm{C_2H_5}$ en bas. Forme L, avec $\\mathrm{NH_2}$ à gauche :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{NH_2}- & \\mathrm{C} & -\\mathrm{H} \\\\ & \\vert & \\\\ & \\mathrm{C_2H_5} & \\end{array}$",
+        "Forme D, avec $\\mathrm{NH_2}$ à droite :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{H}- & \\mathrm{C} & -\\mathrm{NH_2} \\\\ & \\vert & \\\\ & \\mathrm{C_2H_5} & \\end{array}$"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3 points)",
+     "enonce": "Détermination de la formule brute d’une amine.\nOn donne : M(H) = 1 g.mol$^{-1}$ ; M(C) = 12 g.mol$^{-1}$ ; M(N) = 14 g.mol$^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Une amine contient 15,06 % d’atomes d’hydrogène. Détermine sa formule brute. (1 pt)",
+       "corrige": [
+        "Il s’agit du pourcentage en masse d’hydrogène. Pour une amine saturée $\\mathrm{C_nH_{2n+3}N}$ :",
+        "$\\dfrac{2n+3}{14n+17}=0{,}1506$, ce qui donne $n\\approx4$.",
+        "Formule brute : $\\mathrm{C_4H_{11}N}$. Vérification : $\\dfrac{11}{73}\\approx15{,}07$ %."
+       ]
+      },
+      {
+       "enonce": "2) Donne les différentes formules semi-développées de cette amine et leurs noms. (1,50 pt)",
+       "corrige": [
+        "Primaire : $\\mathrm{CH_3CH_2CH_2CH_2NH_2}$, butan-1-amine.",
+        "Primaire : $\\mathrm{CH_3CH_2CH(NH_2)CH_3}$, butan-2-amine.",
+        "Primaire : $\\mathrm{(CH_3)_2CHCH_2NH_2}$, 2-méthylpropan-1-amine.",
+        "Primaire : $\\mathrm{(CH_3)_3CNH_2}$, 2-méthylpropan-2-amine.",
+        "Secondaire : $\\mathrm{CH_3NHCH_2CH_2CH_3}$, N-méthylpropan-1-amine.",
+        "Secondaire : $\\mathrm{CH_3NHCH(CH_3)_2}$, N-méthylpropan-2-amine.",
+        "Secondaire : $\\mathrm{C_2H_5NHC_2H_5}$, N-éthyléthanamine.",
+        "Tertiaire : $\\mathrm{(CH_3)_2NC_2H_5}$, N,N-diméthyléthanamine."
+       ]
+      },
+      {
+       "enonce": "3) L’amine tertiaire réagit avec le chlorure de méthyle en donnant un corps A. Donne l’équation bilan de la réaction et précise le nom du corps A obtenu. (0,50 pt)",
+       "corrige": [
+        "$\\mathrm{(CH_3)_2NC_2H_5 + CH_3Cl}$ donne $\\mathrm{(CH_3)_3N^+C_2H_5 + Cl^-}$.",
+        "A est le chlorure d’éthyltriméthylammonium, un sel d’ammonium quaternaire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5 points)",
+     "enonce": "Étude de la vitamine C : équilibres chimiques et réactions acido-basiques.\nL’acide ascorbique, couramment dénommé vitamine C, est un réducteur naturel que l’on qualifie usuellement d’antioxydant. On le trouve dans de nombreux fruits et légumes. Une carence prolongée en vitamine C favorise le scorbut. En pharmacie il est possible de trouver l’acide ascorbique, par exemple sous forme de comprimés « de vitamine C 500 ».\nÉtude de la réaction entre une solution aqueuse d’acide ascorbique et une solution aqueuse d’hydroxyde de sodium (ou soude).\nPour simplifier, l’acide ascorbique, de formule brute $\\mathrm{C_6H_8O_6}$, sera désigné par HA dans la suite de l’exercice.\nDans cette étude, on envisage la réaction entre une solution aqueuse d’acide ascorbique de concentration molaire $C_A=1{,}00\\times10^{-2}$ mol.L$^{-1}$ et une solution aqueuse d’hydroxyde de sodium de concentration molaire $C_B=2{,}00\\times10^{-2}$ mol.L$^{-1}$.\nLe volume initial de la solution aqueuse d’acide ascorbique est $V_A=20{,}0$ mL et on note $V_B$ le volume de la solution aqueuse d’hydroxyde de sodium versée.\nOn donne le produit ionique de l’eau à 25 °C : $K_e=1{,}0\\times10^{-14}$.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation traduisant cette réaction. (1 pt)",
+       "corrige": [
+        "$\\mathrm{HA + HO^-}$ donne $\\mathrm{A^- + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2) a) On étudie le mélange, à 25 °C, lorsqu’on a versé $V_B=5{,}0$ mL de solution aqueuse d’hydroxyde de sodium. Le pH du mélange est alors égal à 4,0. En déduis la concentration en ion oxonium $\\mathrm{H_3O^+}$ dans ce mélange. (1 pt)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-pH}=1{,}0\\times10^{-4}\\ \\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2) b) Calcule la concentration en ions hydroxyde dans ce mélange. En déduis la quantité $n_f(\\mathrm{HO^-})$ d’ions hydroxyde présents à l’état final dans ce mélange. (2 pts)",
+       "corrige": [
+        "$[\\mathrm{HO^-}]=\\dfrac{K_e}{[\\mathrm{H_3O^+}]}=1{,}0\\times10^{-10}\\ \\text{mol.L}^{-1}$.",
+        "Volume total : $20{,}0+5{,}0=25{,}0$ mL.",
+        "$n_f(\\mathrm{HO^-})=1{,}0\\times10^{-10}\\times25{,}0\\times10^{-3}=2{,}5\\times10^{-12}\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "2) c) Détermine la composition du mélange lors du nouvel état d’équilibre. Que peut-on dire d’une telle transformation ? (1 pt)",
+       "corrige": [
+        "Au départ : $n(\\mathrm{HA})=C_AV_A=2{,}0\\times10^{-4}$ mol et $n(\\mathrm{HO^-})=C_BV_B=1{,}0\\times10^{-4}$ mol.",
+        "$n(\\mathrm{Na^+})=1{,}0\\times10^{-4}$ mol et $n(\\mathrm{H_3O^+})=2{,}5\\times10^{-6}$ mol.",
+        "Électroneutralité : $n(\\mathrm{A^-})=n(\\mathrm{Na^+})+n(\\mathrm{H_3O^+})-n(\\mathrm{HO^-})\\approx1{,}03\\times10^{-4}$ mol.",
+        "$n(\\mathrm{HA})=2{,}0\\times10^{-4}-1{,}03\\times10^{-4}\\approx9{,}8\\times10^{-5}$ mol.",
+        "Il ne reste presque pas d’ions $\\mathrm{HO^-}$ sur les $10^{-4}$ mol versés : la transformation est totale."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2018",
+   "titre": "Bac 2018 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2018,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2018.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Session de juin 2018."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) a) Décris avec schéma à l’appui une expérience de mise en évidence du phénomène d’interférences lumineuses. (1 pt)",
+       "corrige": [
+        "C’est l’expérience des fentes de Young. Schéma à reproduire, de gauche à droite : une source monochromatique, une fente source $S$, une plaque percée de deux fentes fines et parallèles $S_1$ et $S_2$ (distantes de $a$), puis un écran à la distance $D$. $S$ est sur la médiatrice de $S_1S_2$.",
+        "Les deux fentes se comportent comme deux sources synchrones et cohérentes. Leurs faisceaux se superposent.",
+        "On observe sur l’écran une alternance de franges brillantes et de franges sombres, parallèles aux fentes. Cela montre le caractère ondulatoire de la lumière."
+       ]
+      },
+      {
+       "enonce": "1) b) Définis l’interfrange et établis son expression. (0,5 pt)",
+       "corrige": [
+        "L’interfrange $i$ est la distance entre deux franges consécutives de même nature.",
+        "La différence de marche en un point d’abscisse $x$ est $\\delta=\\dfrac{ax}{D}$. Frange brillante : $\\delta=k\\lambda$, donc $x_k=\\dfrac{k\\lambda D}{a}$.",
+        "$i=x_{k+1}-x_k=\\dfrac{\\lambda D}{a}$."
+       ]
+      },
+      {
+       "enonce": "2) a) Donne l’expression de la puissance moyenne en courant alternatif et précise l’importance du facteur de puissance. (0,5 pt)",
+       "corrige": [
+        "$P=UI\\cos\\varphi$, avec $U$ et $I$ les valeurs efficaces.",
+        "Pour une même puissance et une même tension, $I=\\dfrac{P}{U\\cos\\varphi}$ : plus $\\cos\\varphi$ est petit, plus le courant est grand et plus les pertes par effet Joule dans les lignes sont importantes."
+       ]
+      },
+      {
+       "enonce": "2) b) Quel préjudice un client peut-il faire subir à la société Énergie du Mali (E.D.M. S.A) en modifiant ce facteur ? (0,5 pt)",
+       "corrige": [
+        "En abaissant son facteur de puissance, le client oblige la société à fournir un courant plus fort pour la même puissance.",
+        "Les pertes dans les lignes augmentent, à la charge de la société, alors que le compteur d’énergie active n’enregistre pas ces pertes."
+       ]
+      },
+      {
+       "enonce": "3) a) Un satellite de masse (m) évolue sur une orbite circulaire à une altitude (h) de la Terre de rayon (R). Définis un satellite géostationnaire. (0,25 pt)",
+       "corrige": [
+        "C’est un satellite qui reste immobile par rapport à la Terre : orbite circulaire dans le plan équatorial, même sens et même période que la rotation de la Terre."
+       ]
+      },
+      {
+       "enonce": "3) b) Quelle est l’utilité d’un tel satellite ? (0,25 pt)",
+       "corrige": [
+        "Les télécommunications, la diffusion de la télévision et l’observation météorologique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "La surface plane d’une table soufflante fait un angle de 30° avec le plan horizontal P. Un palet est lancé sur une table du point A à la vitesse $V_A$. Il parcourt sur la table un segment AO = 1 m. Sa vitesse à l’arrivée en O est $V_0=4$ m/s.\nÀ partir de la question 2, on ne s’intéresse qu’au mouvement du centre d’inertie du palet.",
+     "figures": [
+      {
+       "src": "annales/pc2018-1.webp",
+       "alt": "Schéma : un plan incliné de 30° monte du point A, sur le plan horizontal P, jusqu’au point O, avec un palet dessus. En O partent l’axe x horizontal et l’axe y vertical."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Les frottements sont négligés. On prend g = 10 m/s$^2$. Calcule la valeur de $V_A$. (1 pt)",
+       "corrige": [
+        "De A à O, seul le poids travaille. La hauteur gagnée est $h=AO\\sin30°=0{,}5\\ \\text{m}$.",
+        "$\\dfrac12mV_0^2-\\dfrac12mV_A^2=-mgh$, donc $V_A=\\sqrt{V_0^2+2gh}=\\sqrt{16+10}=\\sqrt{26}\\approx 5{,}1\\ \\text{m/s}$."
+       ]
+      },
+      {
+       "enonce": "2) a) Arrivé au point O, le palet quitte la table et n’est plus soumis qu’à l’action de la pesanteur. L’instant de son passage en O est choisi comme origine des temps. Écris les équations du mouvement du centre d’inertie dans le repère (Ox, Oy). (1 pt)",
+       "corrige": [
+        "$\\vec a=\\vec g$ : $a_x=0$ et $a_y=-g$. La vitesse en O fait 30° avec l’horizontale.",
+        "$x=V_0\\cos30°\\,t=2\\sqrt3\\,t\\approx 3{,}46\\,t$.",
+        "$y=-\\dfrac12gt^2+V_0\\sin30°\\,t=-5t^2+2t$."
+       ]
+      },
+      {
+       "enonce": "2) b) Détermine la trajectoire du centre d’inertie. (1 pt)",
+       "corrige": [
+        "$t=\\dfrac{x}{2\\sqrt3}$. En remplaçant : $y=-\\dfrac{5}{12}x^2+\\dfrac{x}{\\sqrt3}$.",
+        "Soit $y\\approx -0{,}417x^2+0{,}577x$ : c’est une parabole."
+       ]
+      },
+      {
+       "enonce": "2) c) Détermine les coordonnées du point culminant, c’est-à-dire le point d’altitude maximale atteint par le centre d’inertie. (1 pt)",
+       "corrige": [
+        "Au sommet, $v_y=-10t+2=0$, donc $t=0{,}2\\ \\text{s}$.",
+        "$x=2\\sqrt3\\times0{,}2\\approx 0{,}69\\ \\text{m}$ et $y=-5\\times0{,}04+2\\times0{,}2=0{,}20\\ \\text{m}$."
+       ]
+      },
+      {
+       "enonce": "2) d) Détermine la date et le lieu de l’arrivée du palet sur le plan P. (1 pt)",
+       "corrige": [
+        "Le plan P passe par A, donc 0,5 m sous O : $y=-0{,}5\\ \\text{m}$.",
+        "$-5t^2+2t=-0{,}5$, soit $5t^2-2t-0{,}5=0$. La racine positive est $t=\\dfrac{2+\\sqrt{14}}{10}\\approx 0{,}57\\ \\text{s}$.",
+        "$x=2\\sqrt3\\,t\\approx 1{,}99\\ \\text{m}$ : le palet touche P à environ 2 m de l’axe (Oy), au point $(1{,}99\\,;-0{,}5)$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (3,5 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Définis les termes suivants : la stéréochimie ; la cinétique chimique ; la catalyse. Quels sont les différents types de catalyse ? (1 pt)",
+       "corrige": [
+        "Stéréochimie : étude de la disposition des atomes dans l’espace et de ses effets.",
+        "Cinétique chimique : étude de la vitesse des réactions et des facteurs qui la modifient.",
+        "Catalyse : accélération d’une réaction par un catalyseur.",
+        "Types : homogène (même phase que les réactifs), hétérogène (phases différentes), enzymatique."
+       ]
+      },
+      {
+       "enonce": "2) a) En utilisant la projection de Newman et en considérant la liaison entre les atomes de carbone N°1 et N°2, représente les 2 conformations remarquables du butan-2-ol. (0,5 pt)",
+       "corrige": [
+        "On regarde selon l’axe C1 C2. L’avant (C1, un point) porte 3 H. L’arrière (C2, un cercle) porte $\\mathrm{OH}$, $\\mathrm{H}$ et $\\mathrm{C_2H_5}$. On repère les liaisons comme des heures sur un cadran.",
+        "Décalée (la plus stable) : devant, H à 12 h, 4 h et 8 h ; derrière, $\\mathrm{OH}$ à 6 h, H à 10 h et $\\mathrm{C_2H_5}$ à 2 h.",
+        "Éclipsée (la moins stable) : devant, H à 12 h, 4 h et 8 h ; derrière, $\\mathrm{OH}$, H et $\\mathrm{C_2H_5}$ juste derrière, aux mêmes heures."
+       ]
+      },
+      {
+       "enonce": "2) b) En utilisant les conventions de CRAM (perspective), représente les deux énantiomères du butan-2-ol. (0,5 pt)",
+       "corrige": [
+        "Le carbone 2 est au centre. Dessine $\\mathrm{CH_3}$ et $\\mathrm{C_2H_5}$ avec des traits simples, dans le plan de la feuille.",
+        "Premier énantiomère : $\\mathrm{OH}$ en trait plein épais (vers l’avant), H en pointillés (vers l’arrière).",
+        "Second : son image dans un miroir. On peut l’obtenir en échangeant $\\mathrm{OH}$ (vers l’arrière) et H (vers l’avant)."
+       ]
+      },
+      {
+       "enonce": "3) a) L’alanine est un acide $\\alpha$ aminé de formule $\\mathrm{CH_3{-}CH(NH_2){-}COOH}$. Écris la formule semi-développée du chlorure d’acyle de l’alanine. (0,5 pt)",
+       "corrige": [
+        "On remplace $\\mathrm{OH}$ du groupe carboxyle par $\\mathrm{Cl}$ : $\\mathrm{CH_3{-}CH(NH_2){-}COCl}$."
+       ]
+      },
+      {
+       "enonce": "3) b) Écris l’équation bilan de la réaction entre la glycine et le chlorure d’acyle de l’alanine. Comment s’appelle ce type de corps obtenu ? (1 pt)",
+       "corrige": [
+        "$\\mathrm{CH_3{-}CH(NH_2){-}COCl + H_2N{-}CH_2{-}COOH}$ donne le produit ci-dessous et $\\mathrm{HCl}$.",
+        "$\\mathrm{CH_3{-}CH(NH_2){-}CO{-}NH{-}CH_2{-}COOH}$",
+        "C’est un dipeptide (alanyl-glycine)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3,5 points)",
+     "enonce": "Détermination de la formule brute d’un alcool.\nLa combustion complète de 0,74 g d’un composé constitué de carbone, d’hydrogène et d’oxygène a donné 1,76 g de dioxyde de carbone et 0,90 g d’eau.\nOn donne : M(H) = 1 g.mol$^{-1}$ ; M(C) = 12 g.mol$^{-1}$ ; M(O) = 16 g.mol$^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Quelle est la composition centésimale du composé ? (0,75 pt)",
+       "corrige": [
+        "Masse de carbone : $1{,}76\\times\\dfrac{12}{44}=0{,}48$ g. Masse d’hydrogène : $0{,}90\\times\\dfrac{2}{18}=0{,}10$ g.",
+        "Masse d’oxygène : $0{,}74-0{,}48-0{,}10=0{,}16$ g.",
+        "C : 64,86 % ; H : 13,51 % ; O : 21,62 %."
+       ]
+      },
+      {
+       "enonce": "2) a) Calcule la masse molaire du composé sachant que sa densité de vapeur par rapport à l’air est d = 2,55. En déduis sa formule brute. (0,75 pt)",
+       "corrige": [
+        "$M=29d=29\\times2{,}55\\approx 74\\ \\text{g.mol}^{-1}$.",
+        "C : $\\dfrac{74\\times0{,}6486}{12}=4$ ; H : $\\dfrac{74\\times0{,}1351}{1}=10$ ; O : $\\dfrac{74\\times0{,}2162}{16}=1$.",
+        "Formule brute : $\\mathrm{C_4H_{10}O}$."
+       ]
+      },
+      {
+       "enonce": "2) b) Sachant qu’il existe un groupe OH dans la molécule, donne le nom et la classe de chaque isomère. (1 pt)",
+       "corrige": [
+        "Butan-1-ol $\\mathrm{CH_3CH_2CH_2CH_2OH}$ : primaire.",
+        "Butan-2-ol $\\mathrm{CH_3CHOHCH_2CH_3}$ : secondaire.",
+        "2-méthylpropan-1-ol $\\mathrm{(CH_3)_2CHCH_2OH}$ : primaire.",
+        "2-méthylpropan-2-ol $\\mathrm{(CH_3)_3COH}$ : tertiaire."
+       ]
+      },
+      {
+       "enonce": "3) a) La molécule de cet alcool est chirale. Quel est cet alcool ? Représente les énantiomères. (0,75 pt)",
+       "corrige": [
+        "Seul le butan-2-ol a un carbone asymétrique (le carbone 2).",
+        "Les énantiomères sont deux images dans un miroir : autour du carbone 2, garde $\\mathrm{CH_3}$ et $\\mathrm{C_2H_5}$ dans le plan.",
+        "Dans l’un, $\\mathrm{OH}$ pointe vers l’avant et H vers l’arrière ; dans l’autre, c’est l’inverse."
+       ]
+      },
+      {
+       "enonce": "3) b) Son oxydation ménagée donne un corps qui réagit avec la D.N.P.H. mais pas avec le réactif de Schiff. Écris la formule semi-développée du corps obtenu à l’issue de cette oxydation. (0,25 pt)",
+       "corrige": [
+        "C’est une cétone, la butanone : $\\mathrm{CH_3{-}CO{-}CH_2{-}CH_3}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5 points)",
+     "enonce": "Couple acide/base. Détermination de la constante d’acidité.\nÀ 25 °C, le pH d’une solution aqueuse d’ammoniac de concentration molaire $C=10^{-2}$ mol.L$^{-1}$ est 10,6.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation bilan de la réaction ayant lieu entre l’eau et l’ammoniac. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{NH_3 + H_2O \\rightleftharpoons NH_4^+ + HO^-}$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule les concentrations molaires des différentes espèces chimiques présentes dans la solution. En déduis la valeur de la constante d’acidité $K_{a1}$ du couple acide/base mis en jeu. (2 pts)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-10{,}6}\\approx 2{,}5\\times10^{-11}$ et $[\\mathrm{HO^-}]=10^{-3{,}4}\\approx 4{,}0\\times10^{-4}\\ \\text{mol.L}^{-1}$.",
+        "Électroneutralité : $[\\mathrm{NH_4^+}]=[\\mathrm{HO^-}]-[\\mathrm{H_3O^+}]\\approx 4{,}0\\times10^{-4}\\ \\text{mol.L}^{-1}$.",
+        "Conservation : $[\\mathrm{NH_3}]=10^{-2}-4{,}0\\times10^{-4}\\approx 9{,}6\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "$K_{a1}=\\dfrac{[\\mathrm{H_3O^+}][\\mathrm{NH_3}]}{[\\mathrm{NH_4^+}]}\\approx 6{,}1\\times10^{-10}$, soit $pK_{a1}\\approx 9{,}2$."
+       ]
+      },
+      {
+       "enonce": "3) a) Le pH d’une solution aqueuse de monoéthylamine $\\mathrm{C_2H_5NH_2}$ de concentration $C=10^{-2}$ mol.L$^{-1}$ est 11,4. Écris l’équation de la réaction ayant lieu entre la monoéthylamine et l’eau. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{C_2H_5NH_2 + H_2O \\rightleftharpoons C_2H_5NH_3^+ + HO^-}$."
+       ]
+      },
+      {
+       "enonce": "3) b) Calcule les concentrations des différentes espèces chimiques présentes dans la solution, en déduis la valeur de la constante d’acidité $K_{a2}$ du couple acide/base. (1,5 pt)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-11{,}4}\\approx 4{,}0\\times10^{-12}$ et $[\\mathrm{HO^-}]=10^{-2{,}6}\\approx 2{,}5\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "$[\\mathrm{C_2H_5NH_3^+}]\\approx 2{,}5\\times10^{-3}$ et $[\\mathrm{C_2H_5NH_2}]\\approx 10^{-2}-2{,}5\\times10^{-3}=7{,}5\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "$K_{a2}=\\dfrac{[\\mathrm{H_3O^+}][\\mathrm{C_2H_5NH_2}]}{[\\mathrm{C_2H_5NH_3^+}]}\\approx 1{,}2\\times10^{-11}$, soit $pK_{a2}\\approx 10{,}9$."
+       ]
+      },
+      {
+       "enonce": "4) Dans les deux couples acide/base cités, entre l’ammoniac et la monoéthylamine, quelle est la base la plus forte ? Justifie. (0,5 pt)",
+       "corrige": [
+        "La monoéthylamine : $pK_{a2}>pK_{a1}$ (10,9 contre 9,2).",
+        "On le voit aussi au pH : à même concentration, sa solution est plus basique (11,4 contre 10,6)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2019",
+   "titre": "Bac 2019 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2019,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2019.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Session d’août 2019."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux trois questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) Explique le phénomène de l’induction magnétique à partir d’une expérience. (1 pt)",
+       "corrige": [
+        "Expérience : on relie une bobine à un galvanomètre, sans générateur, puis on approche un aimant.",
+        "Tant que l’aimant bouge, l’aiguille dévie. Elle dévie dans l’autre sens quand on éloigne l’aimant, et revient à zéro quand il s’arrête.",
+        "La variation du flux magnétique à travers la bobine y fait naître une f.é.m. induite $e=-\\dfrac{d\\Phi}{dt}$, donc un courant induit."
+       ]
+      },
+      {
+       "enonce": "2) Définis les termes ou expressions suivants : oscillateur mécanique ; pendule élastique ; onde électromagnétique ; facteur de puissance. (1 pt)",
+       "corrige": [
+        "Oscillateur mécanique : système qui effectue un mouvement périodique de va-et-vient autour d’une position d’équilibre.",
+        "Pendule élastique : solide accroché à un ressort, qui oscille autour de sa position d’équilibre.",
+        "Onde électromagnétique : propagation d’un champ électrique et d’un champ magnétique variables, possible même dans le vide.",
+        "Facteur de puissance : $\\cos\\varphi=\\dfrac{P}{UI}$, rapport de la puissance moyenne à la puissance apparente."
+       ]
+      },
+      {
+       "enonce": "3) Établis l’expression de la déviation d’un faisceau d’électrons par un champ électrique uniforme perpendiculaire à la vitesse initiale des électrons. (1 pt)",
+       "corrige": [
+        "Entre deux plaques de longueur $\\ell$, la force sur l’électron est $\\vec F=-e\\vec E$ (poids négligé). Axe $x$ selon $\\vec V_0$, axe $y$ dans le sens de $\\vec F$.",
+        "$x=V_0t$ et $y=\\dfrac12\\dfrac{eE}{m}t^2$, donc $y=\\dfrac{eE}{2mV_0^2}x^2$ (parabole).",
+        "À la sortie, $\\tan\\alpha=\\dfrac{eE\\ell}{mV_0^2}$. Ensuite le mouvement est rectiligne uniforme.",
+        "Sur un écran à la distance $D$ du milieu des plaques, la déviation est $Y=D\\tan\\alpha=\\dfrac{eE\\ell D}{mV_0^2}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Théorème de l’énergie cinétique. Théorème du centre d’inertie. Freinage d’un véhicule.\nOn réalise un essai de freinage sur piste horizontale rectiligne d’un véhicule de masse $m=1\\,300$ kg. Lors d’un parcours $AB=68{,}75$ m, on enregistre en A une vitesse $V_A=108$ km.h$^{-1}$ et en B une vitesse $V_B=90$ km.h$^{-1}$.\nL’ensemble des forces résistantes est équivalent à une force de freinage unique $\\vec f$ de valeur f constante, de sens opposé à la vitesse.",
+     "questions": [
+      {
+       "enonce": "1) a) Énonce le théorème de l’énergie cinétique. (0,5 pt)",
+       "corrige": [
+        "Dans un référentiel galiléen, la variation de l’énergie cinétique d’un solide entre deux instants est égale à la somme des travaux de toutes les forces extérieures entre ces instants."
+       ]
+      },
+      {
+       "enonce": "1) b) En déduis la valeur f de la force de freinage et la distance AC nécessaire pour obtenir l’arrêt du véhicule. (1,5 pt)",
+       "corrige": [
+        "$V_A=108\\ \\text{km/h}=30\\ \\text{m/s}$ et $V_B=90\\ \\text{km/h}=25\\ \\text{m/s}$. Le poids et la réaction normale ne travaillent pas.",
+        "De A à B : $\\dfrac12mV_B^2-\\dfrac12mV_A^2=-f\\times AB$.",
+        "$f=\\dfrac{1\\,300\\times(30^2-25^2)}{2\\times68{,}75}=2\\,600\\ \\text{N}$.",
+        "En C la vitesse est nulle : $\\dfrac12mV_A^2=f\\times AC$, donc $AC=\\dfrac{1\\,300\\times30^2}{2\\times2\\,600}=225\\ \\text{m}$."
+       ]
+      },
+      {
+       "enonce": "2) a) En utilisant le théorème du centre d’inertie, montre que l’accélération du véhicule a pour valeur $a=-2{,}0$ m.s$^{-2}$. (1 pt)",
+       "corrige": [
+        "$m\\vec a=\\vec P+\\vec R+\\vec f$, avec $\\vec P+\\vec R=\\vec0$.",
+        "Sur l’axe du mouvement : $ma=-f$, donc $a=-\\dfrac{2\\,600}{1\\,300}=-2{,}0\\ \\text{m.s}^{-2}$."
+       ]
+      },
+      {
+       "enonce": "2) b) Quelle est la nature du mouvement du véhicule ? (0,5 pt)",
+       "corrige": [
+        "Trajectoire rectiligne et accélération constante opposée à la vitesse : mouvement rectiligne uniformément retardé."
+       ]
+      },
+      {
+       "enonce": "3) a) On choisit comme origine des espaces le point A et comme origine des dates l’instant de passage en A. Donne les expressions littérales et numériques de la vitesse du véhicule et de son équation horaire. (1 pt)",
+       "corrige": [
+        "$v=at+V_A$ et $x=\\dfrac12at^2+V_At$.",
+        "$v=-2t+30$ et $x=-t^2+30t$ (unités SI)."
+       ]
+      },
+      {
+       "enonce": "3) b) Déduis de ces expressions la date de passage en B et la durée nécessaire pour obtenir l’arrêt du véhicule. (0,5 pt)",
+       "corrige": [
+        "En B : $-t^2+30t=68{,}75$. La première racine est $t_B=2{,}5\\ \\text{s}$. Vérification : $v=-5+30=25\\ \\text{m/s}$.",
+        "Arrêt : $-2t+30=0$, donc $t=15\\ \\text{s}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (3,75 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Définis un alcool et cite les trois classes d’alcools. Cite un moyen permettant de les différencier. (1,25 pt)",
+       "corrige": [
+        "Un alcool est un composé dont un groupe hydroxyle $\\mathrm{OH}$ est porté par un carbone saturé (tétraédrique).",
+        "Classes : primaire, secondaire, tertiaire.",
+        "Moyen : l’oxydation ménagée. Le primaire donne un aldéhyde puis un acide, le secondaire une cétone, le tertiaire ne s’oxyde pas."
+       ]
+      },
+      {
+       "enonce": "2) Cite trois (3) facteurs et énonce la loi de déplacement de l’équilibre relative à chacun de ces facteurs. (1,5 pt)",
+       "corrige": [
+        "Température : une hausse déplace l’équilibre dans le sens endothermique ; une baisse, dans le sens exothermique.",
+        "Pression : une hausse déplace l’équilibre dans le sens qui diminue le nombre de moles de gaz.",
+        "Concentration : ajouter un constituant déplace l’équilibre dans le sens qui le consomme."
+       ]
+      },
+      {
+       "enonce": "3) Définis un stéréo-isomère de conformation et un stéréo-isomère de configuration. Dégage la différence qui existe entre eux à partir d’exemples. (1 pt)",
+       "corrige": [
+        "Stéréo-isomères de conformation : on passe de l’un à l’autre par rotation autour d’une liaison simple, sans rien casser. Exemple : les formes éclipsée et décalée de l’éthane.",
+        "Stéréo-isomères de configuration : on ne peut passer de l’un à l’autre qu’en cassant des liaisons. Exemples : le but-2-ène Z et E, les deux énantiomères du butan-2-ol."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3 points)",
+     "enonce": "Soit l’équilibre suivant, où tous les corps sont gazeux et où Q désigne la chaleur dégagée.",
+     "formule": "\\mathrm{CO_{(g)} + H_2O_{(g)}} \\underset{2}{\\overset{1}{\\rightleftharpoons}} \\mathrm{CO_{2(g)} + H_{2(g)}} + Q",
+     "questions": [
+      {
+       "enonce": "1°) a°) Comment évolue l’équilibre précédent lors d’une diminution de pression ? (0,5 pt)",
+       "corrige": [
+        "Il y a 2 moles de gaz de chaque côté. La pression ne déplace pas cet équilibre."
+       ]
+      },
+      {
+       "enonce": "1°) b°) Comment évolue-t-il lors d’une diminution de température, sachant que la réaction est exothermique dans le sens 1 ? (0,5 pt)",
+       "corrige": [
+        "Une baisse de température favorise le sens exothermique : l’équilibre se déplace dans le sens 1."
+       ]
+      },
+      {
+       "enonce": "2°) Calcule la variance de ce système dans le cas général. (0,5 pt)",
+       "corrige": [
+        "$C=4-1=3$ constituants indépendants et $\\varphi=1$ phase gazeuse.",
+        "$v=C+2-\\varphi=3+2-1=4$."
+       ]
+      },
+      {
+       "enonce": "3°) Sachant qu’à 750 °C le mélange gazeux renferme 8,4 g de monoxyde de carbone, 1,62 g d’eau, 21,12 g de dioxyde de carbone et 0,26 g de dihydrogène, calcule la constante d’équilibre $K_C$ relative aux concentrations à cette température. (1,5 pt)",
+       "corrige": [
+        "$n(\\mathrm{CO})=\\dfrac{8{,}4}{28}=0{,}30$ ; $n(\\mathrm{H_2O})=\\dfrac{1{,}62}{18}=0{,}09$ (mol).",
+        "$n(\\mathrm{CO_2})=\\dfrac{21{,}12}{44}=0{,}48$ ; $n(\\mathrm{H_2})=\\dfrac{0{,}26}{2}=0{,}13$ (mol).",
+        "Le volume se simplifie : $K_C=\\dfrac{n(\\mathrm{CO_2})\\,n(\\mathrm{H_2})}{n(\\mathrm{CO})\\,n(\\mathrm{H_2O})}$.",
+        "$K_C=\\dfrac{0{,}48\\times0{,}13}{0{,}30\\times0{,}09}\\approx 2{,}31$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5,25 points)",
+     "enonce": "Estérification.\nOn se propose de préparer l’éthanoate de 3-méthylbutyle par estérification directe d’un alcool par un acide carboxylique. Sa formule semi-développée est donnée ci-dessous.\nOn donne les valeurs du tableau.\nOn donne aussi : M(C) = 12 g/mol, M(H) = 1 g/mol, M(O) = 16 g/mol.",
+     "formule": "\\mathrm{CH_3{-}COO{-}CH_2{-}CH_2{-}}\\underset{\\mathrm{CH_3}}{\\underset{\\vert}{\\mathrm{CH}}}\\mathrm{{-}CH_3}",
+     "tableaux": [
+      {
+       "entetes": [
+        "Réactifs",
+        "Masse volumique (kg/L)",
+        "Masse molaire (g/mol)"
+       ],
+       "lignes": [
+        [
+         "Acide carboxylique",
+         "1,0",
+         "60"
+        ],
+        [
+         "Alcool",
+         "0,80",
+         "88"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) a) Écris les formules et nomme les réactifs qui ont permis d’obtenir cette réaction d’estérification. (1 pt)",
+       "corrige": [
+        "Acide éthanoïque : $\\mathrm{CH_3{-}COOH}$.",
+        "3-méthylbutan-1-ol : $\\mathrm{HO{-}CH_2{-}CH_2{-}CH(CH_3){-}CH_3}$."
+       ]
+      },
+      {
+       "enonce": "1) b) Écris l’équation bilan de la réaction et nomme ses caractéristiques. (1,25 pt)",
+       "corrige": [
+        "$\\mathrm{CH_3COOH} + \\mathrm{HO{-}CH_2{-}CH_2{-}CH(CH_3){-}CH_3}$",
+        "$\\rightleftharpoons \\mathrm{CH_3COO{-}(CH_2)_2{-}CH(CH_3)_2 + H_2O}$.",
+        "La réaction est lente, limitée (réversible) et pratiquement athermique."
+       ]
+      },
+      {
+       "enonce": "2) On prépare un mélange stœchiométrique contenant 0,2 mole de chaque réactif. Calcule le volume d’acide carboxylique ainsi que le volume d’alcool qu’il faut utiliser. (1 pt)",
+       "corrige": [
+        "$V=\\dfrac{nM}{\\rho}$, avec $1\\ \\text{kg/L}=1\\ \\text{g/mL}$.",
+        "Acide : $V=\\dfrac{0{,}2\\times60}{1{,}0}=12\\ \\text{mL}$.",
+        "Alcool : $V=\\dfrac{0{,}2\\times88}{0{,}80}=22\\ \\text{mL}$."
+       ]
+      },
+      {
+       "enonce": "3) a) La réaction étant terminée, on dose le monoacide restant. Il faut verser un volume $V_b=33{,}5$ mL de soude de concentration $C_b=2{,}0$ mol/L pour atteindre l’équivalence. Calcule la quantité d’acide qui restait dans le milieu réactionnel. (0,5 pt)",
+       "corrige": [
+        "$n=C_bV_b=2{,}0\\times33{,}5\\times10^{-3}=0{,}067\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "3) b) Calcule la quantité d’acide ayant réagi. (0,5 pt)",
+       "corrige": [
+        "$0{,}2-0{,}067=0{,}133\\ \\text{mol}$."
+       ]
+      },
+      {
+       "enonce": "3) c) Calcule le rendement de la réaction. (0,5 pt)",
+       "corrige": [
+        "$r=\\dfrac{0{,}133}{0{,}2}\\approx 0{,}67$, soit environ 67 %."
+       ]
+      },
+      {
+       "enonce": "4) La modification des proportions initiales des réactifs influence le rendement de la réaction. En partant d’un mélange initial contenant 0,20 mol d’alcool et 1,0 mol d’acide, on obtient à l’équilibre 0,19 mol d’ester. Calcule le pourcentage d’alcool estérifié. (0,5 pt)",
+       "corrige": [
+        "$\\dfrac{0{,}19}{0{,}20}=0{,}95$, soit 95 %. L’excès d’acide augmente le rendement."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2020",
+   "titre": "Bac 2020 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Session de septembre 2020."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) a) On accroche à un ressort R de raideur K un solide de masse m. L’ensemble peut glisser sur une table à coussin d’air empêchant les frottements. Établis l’équation différentielle régissant le mouvement. (0,75 pt)",
+       "corrige": [
+        "Système : le solide. Forces : son poids et la réaction de la table (qui se compensent) et la tension du ressort $-Kx$, avec $x$ compté depuis la position d’équilibre.",
+        "Loi de Newton sur l’axe horizontal : $m\\ddot x=-Kx$, donc $\\ddot x+\\dfrac Km x=0$."
+       ]
+      },
+      {
+       "enonce": "1) b) Établis l’expression de sa période, puis de sa fréquence. (0,5 pt)",
+       "corrige": [
+        "La solution est $x=X_m\\cos(\\omega_0t+\\varphi)$ avec $\\omega_0=\\sqrt{\\dfrac Km}$.",
+        "$T_0=\\dfrac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\dfrac mK}$ et $f_0=\\dfrac1{T_0}=\\dfrac1{2\\pi}\\sqrt{\\dfrac Km}$."
+       ]
+      },
+      {
+       "enonce": "2) Cite les propriétés des ondes électromagnétiques. (0,75 pt)",
+       "corrige": [
+        "Elles se propagent dans le vide, à la vitesse $c\\approx3\\times10^8$ m/s.",
+        "Elles sont transversales : $\\vec E$ et $\\vec B$ sont perpendiculaires entre eux et à la direction de propagation.",
+        "Elles transportent de l’énergie et peuvent se réfléchir, se réfracter, diffracter et interférer."
+       ]
+      },
+      {
+       "enonce": "3) a) Définis : le laser, un satellite géostationnaire. (0,5 pt)",
+       "corrige": [
+        "Laser : source qui émet, par émission stimulée, une lumière monochromatique, cohérente, très directive et intense.",
+        "Satellite géostationnaire : satellite qui paraît immobile pour un observateur sur la Terre. Son orbite est circulaire dans le plan de l’équateur, il tourne dans le sens de la Terre avec la même période (environ 24 h), vers 36 000 km d’altitude."
+       ]
+      },
+      {
+       "enonce": "3) b) Donne l’énoncé de la loi de Lenz. (0,5 pt)",
+       "corrige": [
+        "Le sens du courant induit est tel que ses effets s’opposent à la cause qui lui a donné naissance."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Circuit R.L.C : phénomène de résonance.\n1) Une bobine est montée en série avec un ampèremètre de résistance négligeable. Cet ensemble est alimenté :\nen courant continu sous une ddp de 24 V, l’ampèremètre indique alors une intensité de 4,8 A ;\nen courant alternatif de fréquence 50 Hz sous une ddp efficace de 110 V, l’ampèremètre indique dans ce cas une intensité efficace de 11 A.\n2) Dans une seconde expérience, la même bobine est alimentée en courant alternatif de fréquence 400 Hz sous une ddp efficace de 220 V.",
+     "questions": [
+      {
+       "enonce": "1) a) En déduis la résistance de cette bobine. (0,5 pt)",
+       "corrige": [
+        "En courant continu, seule la résistance intervient : $R=\\dfrac{U}{I}=\\dfrac{24}{4{,}8}=5\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "1) b) Calcule son inductance. (1 pt)",
+       "corrige": [
+        "En alternatif : $Z=\\dfrac{U}{I}=\\dfrac{110}{11}=10\\ \\Omega$ et $Z=\\sqrt{R^2+(L\\omega)^2}$.",
+        "$L\\omega=\\sqrt{10^2-5^2}\\approx 8{,}66\\ \\Omega$, avec $\\omega=2\\pi\\times50$.",
+        "$L=\\dfrac{8{,}66}{100\\pi}\\approx 2{,}76\\times10^{-2}\\ \\text{H}$."
+       ]
+      },
+      {
+       "enonce": "1) c) Combien de spires comporte cette bobine (sans noyau de fer doux), sachant qu’elle a une longueur de 50 cm et un diamètre de 10 cm ? (1,25 pt)",
+       "corrige": [
+        "On la traite comme un solénoïde : $L=\\dfrac{\\mu_0N^2S}{\\ell}$, avec $\\mu_0=4\\pi\\times10^{-7}$ SI.",
+        "$S=\\pi\\times0{,}05^2\\approx7{,}85\\times10^{-3}\\ \\text{m}^2$.",
+        "$N=\\sqrt{\\dfrac{L\\ell}{\\mu_0S}}=\\sqrt{\\dfrac{2{,}76\\times10^{-2}\\times0{,}5}{4\\pi\\times10^{-7}\\times7{,}85\\times10^{-3}}}$.",
+        "$N\\approx 1\\,180$ spires."
+       ]
+      },
+      {
+       "enonce": "2) a) La même bobine est alimentée en courant alternatif de fréquence 400 Hz sous une ddp efficace de 220 V. Quelle est l’intensité efficace qui la parcourt alors ? (0,75 pt)",
+       "corrige": [
+        "$L\\omega=8{,}66\\times\\dfrac{400}{50}\\approx 69{,}3\\ \\Omega$.",
+        "$Z=\\sqrt{5^2+69{,}3^2}\\approx 69{,}5\\ \\Omega$.",
+        "$I=\\dfrac{220}{69{,}5}\\approx 3{,}17\\ \\text{A}$."
+       ]
+      },
+      {
+       "enonce": "2) b) Quelle capacité un condensateur ajouté en série devrait-il avoir pour le phénomène de résonance ? (0,5 pt)",
+       "corrige": [
+        "$LC\\omega^2=1$ avec $\\omega=800\\pi\\ \\text{rad.s}^{-1}$.",
+        "$C=\\dfrac{1}{L\\omega^2}\\approx 5{,}74\\times10^{-6}\\ \\text{F}$, soit environ $5{,}7\\ \\mu\\text{F}$."
+       ]
+      },
+      {
+       "enonce": "2) c) Calcule la ddp efficace qui serait alors obtenue aux bornes du condensateur. Que se passe-t-il aux bornes du condensateur ? (1 pt)",
+       "corrige": [
+        "À la résonance : $I_0=\\dfrac{U}{R}=\\dfrac{220}{5}=44\\ \\text{A}$.",
+        "$U_C=\\dfrac{I_0}{C\\omega}=I_0L\\omega=44\\times69{,}3\\approx 3\\,050\\ \\text{V}$.",
+        "C’est la surtension : $U_C$ est environ 14 fois plus grande que la tension d’alimentation. Le condensateur risque de claquer."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (3,5 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Définis l’isomérie. Donne la formule semi-développée de tous les alcanes en $\\mathrm{C_5}$ et nomme-les. (1 pt)",
+       "corrige": [
+        "Des isomères sont des composés qui ont la même formule brute mais des structures différentes.",
+        "Pentane : $\\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_2{-}CH_3}$.",
+        "2-méthylbutane : $\\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_3}$.",
+        "2,2-diméthylpropane : $\\mathrm{C(CH_3)_4}$."
+       ]
+      },
+      {
+       "enonce": "2) Le craquage du 2-méthylpentane peut conduire à la formation du propane et d’un alcène. Cet alcène fait-il l’objet d’une isomérie Z/E ? Justifie ta réponse. (1 pt)",
+       "corrige": [
+        "$\\mathrm{C_6H_{14}}$ donne $\\mathrm{C_3H_8 + C_3H_6}$ : l’alcène est le propène $\\mathrm{CH_2{=}CH{-}CH_3}$.",
+        "Non : un des carbones de la double liaison porte deux atomes identiques (deux $\\mathrm{H}$)."
+       ]
+      },
+      {
+       "enonce": "3) Définis la vitesse d’une réaction chimique. Quels sont les facteurs cinétiques ? Comment peut-on déterminer graphiquement l’ordre d’une réaction ? (1,5 pt)",
+       "corrige": [
+        "La vitesse est la variation, par unité de temps, de la concentration d’un réactif qui disparaît ou d’un produit qui se forme.",
+        "Facteurs cinétiques : la concentration des réactifs, la température, le catalyseur.",
+        "On trace des courbes en fonction de $t$ et on cherche la droite : $C$ pour l’ordre 0, $\\ln C$ pour l’ordre 1, $\\dfrac1C$ pour l’ordre 2."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3,5 points)",
+     "enonce": "Cinétique chimique.\nLors de l’étude de la réaction : $\\mathrm{CH_3COOC_2H_5 + NaOH \\to CH_3COONa + C_2H_5OH}$, à 15 °C on a obtenu les résultats du tableau (les concentrations initiales de $\\mathrm{CH_3COOC_2H_5}$ et NaOH étant de 0,05 mol/L).",
+     "tableaux": [
+      {
+       "entetes": [
+        "t (min)",
+        "% d’ester restant"
+       ],
+       "lignes": [
+        [
+         "2",
+         "67,1"
+        ],
+        [
+         "3",
+         "58,3"
+        ],
+        [
+         "4",
+         "52,2"
+        ],
+        [
+         "8",
+         "31,4"
+        ],
+        [
+         "10",
+         "29,7"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Montre que la réaction est d’ordre 2. (2,5 pts)",
+       "corrige": [
+        "Les deux réactifs ont la même concentration $C$. Pour l’ordre 2 : $\\dfrac1C-\\dfrac1{C_0}=kt$.",
+        "Avec $C=C_0\\dfrac{p}{100}$ : $k=\\dfrac{1}{C_0t}\\left(\\dfrac{100}{p}-1\\right)$.",
+        "$t=2$ ; 3 ; 4 min donnent $k\\approx4{,}90$ ; 4,77 ; 4,58.",
+        "$t=8$ ; 10 min donnent $k\\approx5{,}46$ ; 4,73.",
+        "$k$ reste à peu près constant, aux erreurs de mesure près : la réaction est d’ordre 2. La mesure à 8 min s’écarte un peu des autres.",
+        "Au contraire, $\\dfrac1t\\ln\\dfrac{100}{p}$ diminue régulièrement de 0,20 à 0,12 : ce n’est pas l’ordre 1."
+       ]
+      },
+      {
+       "enonce": "2) Évalue la constante de vitesse. (0,5 pt)",
+       "corrige": [
+        "On prend la moyenne des cinq valeurs : $k\\approx 4{,}9\\ \\text{L.mol}^{-1}\\text{.min}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "3) Évalue le temps de demi-réaction. (0,5 pt)",
+       "corrige": [
+        "Pour l’ordre 2 : $t_{1/2}=\\dfrac{1}{kC_0}=\\dfrac{1}{4{,}9\\times0{,}05}\\approx 4{,}1\\ \\text{min}$.",
+        "C’est cohérent avec le tableau : à 4 min, il reste 52,2 % d’ester."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5 points)",
+     "enonce": "Aldéhydes, acides carboxyliques, estérification, chlorure d’acyle, amide.\nOn donne : $M(H)=1$ g.mol$^{-1}$ ; $M(C)=12$ g.mol$^{-1}$ ; $M(O)=16$ g.mol$^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) On dispose d’un corps (A) de formule brute $\\mathrm{C_3H_6O}$. Il donne un précipité avec la D.N.P.H (2,4-dinitrophénylhydrazine) et rosit le réactif de Schiff. Quelle est la formule semi-développée de (A) ? Quel est son nom ? (0,5 pt)",
+       "corrige": [
+        "La D.N.P.H montre un groupe carbonyle ; le réactif de Schiff montre que c’est un aldéhyde.",
+        "A : $\\mathrm{CH_3{-}CH_2{-}CHO}$, le propanal."
+       ]
+      },
+      {
+       "enonce": "2) a) L’oxydation catalytique de (A) par le dioxygène ou par une solution acidulée de dichromate de potassium produit un corps (B). Écris l’équation de la réaction. (0,5 pt)",
+       "corrige": [
+        "Avec le dioxygène : $\\mathrm{2\\,C_2H_5CHO + O_2}$ donne $\\mathrm{2\\,C_2H_5COOH}$.",
+        "Avec le dichromate : $\\mathrm{3\\,C_2H_5CHO + Cr_2O_7^{2-} + 8\\,H^+}$ donne $\\mathrm{3\\,C_2H_5COOH + 2\\,Cr^{3+} + 4\\,H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2) b) Quelle est la formule semi-développée de (B) ? Quel est son nom ? (0,5 pt)",
+       "corrige": [
+        "B : $\\mathrm{CH_3{-}CH_2{-}COOH}$, l’acide propanoïque."
+       ]
+      },
+      {
+       "enonce": "3) a) (B) réagit avec un alcool (C) pour donner un corps odorant (D) de masse molaire $M=102$ g.mol$^{-1}$ et de l’eau. Écris l’équation bilan de cette réaction. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{C_2H_5COOH + R{-}OH \\rightleftharpoons C_2H_5COOR + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "3) b) Quels sont les noms et les formules semi-développées de (C) et (D) ? (1 pt)",
+       "corrige": [
+        "D est un ester $\\mathrm{C_nH_{2n}O_2}$ : $14n+32=102$, donc $n=5$. L’alcool a donc $5-3=2$ carbones.",
+        "C : éthanol $\\mathrm{CH_3{-}CH_2{-}OH}$.",
+        "D : propanoate d’éthyle $\\mathrm{C_2H_5{-}COO{-}C_2H_5}$."
+       ]
+      },
+      {
+       "enonce": "4) a) On fait agir (B) sur le pentachlorure de phosphore $\\mathrm{PCl_5}$ ou sur le chlorure de thionyle (SOCl) ; on obtient un dérivé (E). Quelle est sa formule semi-développée ? Quel est son nom ? (0,5 pt)",
+       "corrige": [
+        "Erreur dans l’énoncé : le chlorure de thionyle s’écrit $\\mathrm{SOCl_2}$.",
+        "E : $\\mathrm{CH_3{-}CH_2{-}COCl}$, le chlorure de propanoyle."
+       ]
+      },
+      {
+       "enonce": "4) b) Écris l’équation bilan de la réaction entre (E) et (C) au cours de laquelle se forme (D) et un autre corps. Compare cette réaction avec celle étudiée au 3). (1 pt)",
+       "corrige": [
+        "$\\mathrm{C_2H_5COCl + C_2H_5OH}$ donne $\\mathrm{C_2H_5COOC_2H_5 + HCl}$.",
+        "Cette réaction est rapide et totale. Celle du 3) est lente et limitée."
+       ]
+      },
+      {
+       "enonce": "c) Parmi les corps (A), (B), (C), (D) et (E), quels sont ceux qui sont susceptibles de former une amide en réagissant avec l’ammoniac ? Donne le nom et la formule semi-développée de cette amide. (0,5 pt)",
+       "corrige": [
+        "B (l’acide, en chauffant le carboxylate d’ammonium formé) et E (le chlorure d’acyle, directement). L’ester D réagit aussi, mais lentement.",
+        "L’amide est le propanamide $\\mathrm{CH_3{-}CH_2{-}CONH_2}$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2021-b",
+   "titre": "Bac 2021 : physique-chimie (sujet B)",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-Physique_Chimie_TSExp_2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Sujet B, session de juin 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1°) En utilisant la méthode énergétique, établis l’équation différentielle d’un circuit oscillant (L, C) en fonction de la charge q(t). Donne l’expression de sa période propre et celle de sa fréquence propre. (1 pt)",
+       "corrige": [
+        "La résistance est négligeable : l’énergie totale $E=\\dfrac{q^2}{2C}+\\dfrac12Li^2$ est constante.",
+        "On dérive : $\\dfrac{q}{C}\\dfrac{dq}{dt}+Li\\dfrac{di}{dt}=0$. Avec $i=\\dfrac{dq}{dt}$ et $\\dfrac{di}{dt}=\\ddot q$ :",
+        "$\\ddot q+\\dfrac{1}{LC}q=0$.",
+        "$T_0=2\\pi\\sqrt{LC}$ et $f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}$."
+       ]
+      },
+      {
+       "enonce": "2°) Cite trois (3) applications du rayonnement laser. (0,75 pt)",
+       "corrige": [
+        "La lecture des disques CD et DVD ou des codes-barres.",
+        "Les télécommunications par fibre optique.",
+        "La découpe et la soudure des métaux (on peut aussi citer la chirurgie et la mesure des distances)."
+       ]
+      },
+      {
+       "enonce": "3°) Réponds par vraie ou fausse et corrige les affirmations fausses. a) La vitesse d’une particule chargée dans un champ électrique uniforme est indépendante de la tension accélératrice. (0,5 pt)",
+       "corrige": [
+        "Fausse. Pour une particule partant du repos, $\\dfrac12mv^2=|q|U$, donc $v=\\sqrt{\\dfrac{2|q|U}{m}}$ : la vitesse dépend de la tension accélératrice."
+       ]
+      },
+      {
+       "enonce": "3°) b) La déflexion électrique entre deux plaques parallèles de potentiels différents est proportionnelle à la tension accélératrice entre les plaques. (0,25 pt)",
+       "corrige": [
+        "Fausse. La déflexion est proportionnelle à la tension $U$ entre les plaques de déviation. Elle est inversement proportionnelle à la tension accélératrice $U_0$ qui a donné la vitesse initiale."
+       ]
+      },
+      {
+       "enonce": "3°) c) Dans un champ magnétique uniforme $\\vec B$, la trajectoire d’une particule chargée est circulaire si $\\vec V_0$ et $\\vec B$ sont parallèles. (0,5 pt)",
+       "corrige": [
+        "Fausse. Elle est circulaire si $\\vec V_0$ est perpendiculaire à $\\vec B$. Si $\\vec V_0$ est parallèle à $\\vec B$, la force est nulle et le mouvement est rectiligne uniforme."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Mouvement d’une particule chargée dans $\\vec E$ et $\\vec B$.\n1°) Une particule $\\alpha$ ($^4_2\\mathrm{He}^{2+}$) pénètre dans le vide, avec la vitesse $\\vec V_0$, entre les armatures d’un condensateur plan et parallèlement à celles-ci.\nOn supposera que le champ électrique $\\vec E$ est uniforme et on négligera le poids de la particule $\\alpha$ devant la force électrique qu’elle subit.\nOn donne : $V_0=15\\times10^{3}$ km.s$^{-1}$, $E=10^{4}$ V.m$^{-1}$, $1\\,u=1{,}66\\times10^{-27}$ kg.",
+     "figures": [
+      {
+       "src": "annales/pc2021-2.webp",
+       "alt": "Schéma : deux plaques horizontales, axe x horizontal et axe y vertical d’origine O à l’entrée. La vitesse V0 est selon x et le champ E est dirigé vers le haut."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1°) Établis l’équation littérale et numérique de la trajectoire de la particule $\\alpha$ à l’intérieur du condensateur.",
+       "corrige": [
+        "La particule a une charge $q=+2e=3{,}2\\times10^{-19}\\ \\text{C}$ (avec $e=1{,}6\\times10^{-19}$ C) et une masse $m=4u=6{,}64\\times10^{-27}\\ \\text{kg}$.",
+        "Force $\\vec F=q\\vec E$, vers le haut. Loi de Newton : $a_x=0$ et $a_y=\\dfrac{qE}{m}$.",
+        "Avec les conditions initiales : $x=V_0t$ et $y=\\dfrac12\\dfrac{qE}{m}t^2$.",
+        "On élimine $t=\\dfrac{x}{V_0}$ : $y=\\dfrac{qE}{2mV_0^2}x^2$. C’est une parabole.",
+        "$V_0=15\\times10^3\\ \\text{km.s}^{-1}=1{,}5\\times10^7\\ \\text{m.s}^{-1}$, d’où $y\\approx 1{,}07\\times10^{-3}\\,x^2$ ($x$ et $y$ en mètres)."
+       ]
+      },
+      {
+       "enonce": "2°) On superpose au champ électrique $\\vec E$ précédent un champ magnétique uniforme $\\vec B$. Détermine la valeur et le sens de $\\vec B$ pour que la particule $\\alpha$ ne subisse aucune déviation entre les plaques.",
+       "corrige": [
+        "Il faut $q\\vec E+q\\vec V_0\\wedge\\vec B=\\vec 0$ : la force magnétique est opposée à la force électrique, donc vers le bas.",
+        "Avec $\\vec B$ perpendiculaire à $\\vec V_0$ : $E=V_0B$, donc $B=\\dfrac{E}{V_0}=\\dfrac{10^4}{1{,}5\\times10^7}\\approx 6{,}7\\times10^{-4}\\ \\text{T}$.",
+        "La règle des trois doigts, pour une charge positive, montre que $\\vec B$ est perpendiculaire au plan de la figure et sort vers toi."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (3 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1°) Définis : un catalyseur, une réaction de saponification, un acide $\\alpha$ aminé, une liaison peptidique. (1 pt)",
+       "corrige": [
+        "Catalyseur : substance qui accélère une réaction sans figurer dans son bilan.",
+        "Saponification : réaction d’un ester avec une base forte, qui donne un ion carboxylate et un alcool.",
+        "Acide $\\alpha$-aminé : composé qui porte le groupe amine $\\mathrm{NH_2}$ et le groupe carboxyle $\\mathrm{COOH}$ sur le même carbone.",
+        "Liaison peptidique : liaison amide $\\mathrm{-CO{-}NH-}$ qui unit deux acides $\\alpha$-aminés."
+       ]
+      },
+      {
+       "enonce": "2°) Donne la formule semi-développée du glucose et cite les fonctions chimiques présentes dans la formule. (1 pt)",
+       "corrige": [
+        "$\\mathrm{CH_2OH{-}(CHOH)_4{-}CHO}$.",
+        "On y trouve une fonction aldéhyde et cinq fonctions alcool (une primaire et quatre secondaires)."
+       ]
+      },
+      {
+       "enonce": "3°) Définis une réaction en chaîne et donne les différentes phases de la réaction du dichlore sur le dihydrogène. (1 pt)",
+       "corrige": [
+        "C’est une réaction faite d’une suite d’étapes où des espèces très réactives (des radicaux) sont consommées puis reformées.",
+        "Initiation, sous l’action de la lumière : $\\mathrm{Cl_2}$ donne $\\mathrm{2\\,Cl^\\bullet}$.",
+        "Propagation : $\\mathrm{Cl^\\bullet + H_2}$ donne $\\mathrm{HCl + H^\\bullet}$, puis $\\mathrm{H^\\bullet + Cl_2}$ donne $\\mathrm{HCl + Cl^\\bullet}$.",
+        "Terminaison : deux radicaux s’unissent, par exemple $\\mathrm{Cl^\\bullet + Cl^\\bullet}$ donne $\\mathrm{Cl_2}$, ou $\\mathrm{H^\\bullet + Cl^\\bullet}$ donne $\\mathrm{HCl}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (4 points)",
+     "enonce": "La valeur de la constante d’équilibre de la réaction $\\mathrm{CO_2 + H_2 \\rightleftharpoons CO + H_2O}$ à 900 °C est : $K_c=1{,}3$.",
+     "questions": [
+      {
+       "enonce": "1°) Calcule la variance du système à l’équilibre. (1 pt)",
+       "corrige": [
+        "$v=C+2-\\varphi$. Il y a 4 espèces liées par 1 réaction, donc $C=3$. Tout est gazeux à 900 °C, donc $\\varphi=1$.",
+        "$v=3+2-1=4$."
+       ]
+      },
+      {
+       "enonce": "2°) Dans un récipient de 10 L maintenu à 900 °C, on introduit 88 g de $\\mathrm{CO_2}$ et 10 g de $\\mathrm{H_2}$. Calcule les nombres de moles de $\\mathrm{CO_2}$, $\\mathrm{H_2}$, $\\mathrm{CO}$ et $\\mathrm{H_2O}$ dans le récipient à la même température une fois l’équilibre rétabli. (1 pt)",
+       "corrige": [
+        "Au départ : $n(\\mathrm{CO_2})=\\dfrac{88}{44}=2$ mol et $n(\\mathrm{H_2})=\\dfrac{10}{2}=5$ mol.",
+        "À l’équilibre : $2-x$, $5-x$, $x$, $x$. Le volume se simplifie : $K_c=\\dfrac{x^2}{(2-x)(5-x)}=1{,}3$.",
+        "$0{,}3x^2-9{,}1x+13=0$. La racine comprise entre 0 et 2 est $x\\approx 1{,}50$.",
+        "$n(\\mathrm{CO})=n(\\mathrm{H_2O})\\approx1{,}50$ mol ; $n(\\mathrm{CO_2})\\approx0{,}50$ mol ; $n(\\mathrm{H_2})\\approx3{,}50$ mol."
+       ]
+      },
+      {
+       "enonce": "3°) Sans calcul, donne la valeur de $K_p$ et justifie ton résultat.",
+       "corrige": [
+        "$K_p=K_c(RT)^{\\Delta n}$, où $\\Delta n$ est la variation du nombre de moles de gaz.",
+        "Ici $\\Delta n=(1+1)-(1+1)=0$, donc $K_p=K_c=1{,}3$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5 points)",
+     "enonce": "L’usage des calculatrices non programmables est autorisé. Détermination de la formule d’un ester par hydrolyse.\n$M(C)=12$ g.mol$^{-1}$ ; $M(O)=16$ g.mol$^{-1}$ ; $M(H)=1$ g.mol$^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1°) Un ester a pour formule moléculaire $\\mathrm{C_4H_8O_2}$. Écris les formules semi-développées qu’on peut lui attribuer. Pour chaque formule, précise les formules semi-développées et les noms de l’acide carboxylique et de l’alcool correspondants.",
+       "corrige": [
+        "Il y a quatre esters.",
+        "$\\mathrm{HCOO{-}CH_2CH_2CH_3}$ : acide méthanoïque $\\mathrm{HCOOH}$ et propan-1-ol $\\mathrm{CH_3CH_2CH_2OH}$.",
+        "$\\mathrm{HCOO{-}CH(CH_3)_2}$ : acide méthanoïque $\\mathrm{HCOOH}$ et propan-2-ol $\\mathrm{CH_3CHOHCH_3}$.",
+        "$\\mathrm{CH_3COO{-}C_2H_5}$ : acide éthanoïque $\\mathrm{CH_3COOH}$ et éthanol $\\mathrm{C_2H_5OH}$.",
+        "$\\mathrm{C_2H_5COO{-}CH_3}$ : acide propanoïque $\\mathrm{C_2H_5COOH}$ et méthanol $\\mathrm{CH_3OH}$."
+       ]
+      },
+      {
+       "enonce": "2°) a) Sur 8,8 g de cet ester on fait agir 1,8 g d’eau ; à l’équilibre, 5,28 g d’ester n’ont pas été hydrolysés. Quelle est, parmi les formules écrites au 1°, celle qui correspond à l’ester utilisé (formule et nom) ?",
+       "corrige": [
+        "$M=88\\ \\text{g.mol}^{-1}$. Ester initial : $0{,}1$ mol ; eau : $0{,}1$ mol (mélange équimolaire).",
+        "Ester restant : $\\dfrac{5{,}28}{88}=0{,}06$ mol. Ester hydrolysé : $0{,}04$ mol, soit 40 %.",
+        "Pour un mélange équimolaire, l’hydrolyse atteint environ 33 % avec un alcool primaire et 40 % avec un alcool secondaire. L’alcool est donc secondaire.",
+        "L’ester est le méthanoate de 1-méthyléthyle : $\\mathrm{HCOO{-}CH(CH_3)_2}$."
+       ]
+      },
+      {
+       "enonce": "2°) b) Quels sont les corps en présence à l’équilibre ? Précise leur formule semi-développée et calcule leur masse.",
+       "corrige": [
+        "Équation : $\\mathrm{HCOOCH(CH_3)_2 + H_2O \\rightleftharpoons HCOOH + CH_3CHOHCH_3}$.",
+        "Ester $\\mathrm{HCOOCH(CH_3)_2}$ : $5{,}28$ g.",
+        "Eau : $0{,}06$ mol, soit $1{,}08$ g.",
+        "Acide méthanoïque $\\mathrm{HCOOH}$ : $0{,}04\\times46=1{,}84$ g.",
+        "Propan-2-ol $\\mathrm{CH_3CHOHCH_3}$ : $0{,}04\\times60=2{,}4$ g.",
+        "Vérification : la masse totale reste $8{,}8+1{,}8=10{,}6$ g."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2021",
+   "titre": "Bac 2021 : physique-chimie (sujet A)",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BAC-Physique_Chimie_TSExp_2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Sujet A, session d’août 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Réponds aux questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1°) Établis l’équation différentielle d’un pendule de torsion, donne l’expression de sa période propre. (1,5 pt)",
+       "corrige": [
+        "Système : un solide de moment d’inertie $J$ suspendu à un fil de torsion de constante $C$. Frottements négligés, $\\theta$ est l’angle de torsion.",
+        "Le poids et la tension du fil ont un moment nul par rapport à l’axe. Il reste le couple de rappel $-C\\theta$.",
+        "Théorème de la rotation : $J\\ddot\\theta=-C\\theta$, donc $\\ddot\\theta+\\dfrac CJ\\theta=0$.",
+        "$\\omega_0=\\sqrt{\\dfrac CJ}$ et la période propre est $T_0=2\\pi\\sqrt{\\dfrac JC}$."
+       ]
+      },
+      {
+       "enonce": "2°) Définis : l’auto-induction, le flux magnétique. (1 pt)",
+       "corrige": [
+        "Auto-induction : phénomène d’induction produit dans un circuit par la variation de son propre courant. Il apparaît une f.é.m. $e=-L\\dfrac{di}{dt}$.",
+        "Flux magnétique : grandeur qui mesure la quantité de champ magnétique traversant une surface. Pour un champ uniforme, $\\Phi=BS\\cos\\theta$, avec $\\theta$ l’angle entre $\\vec B$ et la normale à la surface. Il s’exprime en webers (Wb)."
+       ]
+      },
+      {
+       "enonce": "3°) Réponds par vrai (V) ou faux (F) aux affirmations et corrige celles qui sont fausses. a) La vitesse d’un satellite est inversement proportionnelle à la racine carrée de $g_0$. (0,25 pt)",
+       "corrige": [
+        "Pour une orbite circulaire de rayon $r$ : $v=\\sqrt{\\dfrac{GM}{r}}=\\sqrt{\\dfrac{g_0R^2}{r}}$.",
+        "Faux. La vitesse est proportionnelle à la racine carrée de $g_0$ (et inversement proportionnelle à la racine carrée de $r$)."
+       ]
+      },
+      {
+       "enonce": "3°) b) La période d’un circuit oscillant (L, C) est $T_0=2\\pi\\sqrt{LC}$. (0,25 pt)",
+       "corrige": [
+        "Vrai : c’est la période propre d’un circuit (L, C) de résistance négligeable."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Interférences lumineuses : détermination de la couleur d’une frange.\nOn réalise une expérience d’interférences lumineuses à l’aide de deux fentes étroites $S_1$ et $S_2$ parallèles, distantes de $a=1$ mm, éclairées par une fente source $S_A$ qui leur est parallèle et qui se trouve dans le plan médiateur de $S_1$ et $S_2$ (voir figure). $S_A$ émet une lumière monochromatique de longueur d’onde $\\lambda_A=0{,}5\\ \\mu\\text{m}$.\nL’écran d’observation est disposé parallèlement au plan des fentes $S_1$ et $S_2$, perpendiculairement à la droite $S_AO$, O étant le milieu de $S_1S_2$, à la distance $D=2$ m de O.",
+     "figures": [
+      {
+       "src": "annales/pc2021-1.webp",
+       "alt": "Schéma : la source SA à gauche, puis les fentes S1 et S2 de part et d’autre du point O, puis à la distance D l’écran vertical. L’axe horizontal passant par O coupe l’écran au point M."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1°) a) Établis l’expression de la différence de marche. (1 pt)",
+       "corrige": [
+        "On prend un point $P$ de l’écran, d’abscisse $x$ comptée à partir de $M$. La différence de marche est $\\delta=S_2P-S_1P$.",
+        "$S_1P^2=D^2+\\left(x-\\dfrac a2\\right)^2$ et $S_2P^2=D^2+\\left(x+\\dfrac a2\\right)^2$.",
+        "Par différence : $S_2P^2-S_1P^2=2ax$, soit $(S_2P-S_1P)(S_2P+S_1P)=2ax$.",
+        "$x$ et $a$ sont très petits devant $D$, donc $S_2P+S_1P\\approx 2D$. D’où $\\delta=\\dfrac{ax}{D}$.",
+        "$S_A$ étant sur le plan médiateur, elle n’ajoute aucune différence de marche."
+       ]
+      },
+      {
+       "enonce": "1°) b) Définis l’interfrange et donne son expression. (1 pt)",
+       "corrige": [
+        "L’interfrange $i$ est la distance entre les milieux de deux franges consécutives de même nature (brillantes ou sombres).",
+        "Les franges brillantes sont en $x=k\\dfrac{\\lambda D}{a}$, donc $i=\\dfrac{\\lambda D}{a}$."
+       ]
+      },
+      {
+       "enonce": "2°) La source $S_A$ émet maintenant une lumière de deux couleurs : $\\lambda_A=0{,}5\\ \\mu\\text{m}$ (bleue) et $\\lambda_B=0{,}6\\ \\mu\\text{m}$ (jaune). a) Quelle est la couleur de la frange centrale située en M ? (0,5 pt)",
+       "corrige": [
+        "En $M$, $\\delta=0$ pour les deux radiations : chacune donne une frange brillante.",
+        "On voit donc la superposition des deux lumières, bleue et jaune. C’est un mélange de lumières, différent d’un mélange de peintures."
+       ]
+      },
+      {
+       "enonce": "2°) b) À quelle distance x de M a lieu la première coïncidence des franges brillantes correspondant aux deux longueurs d’onde $\\lambda_A$ et $\\lambda_B$ ? (1 pt)",
+       "corrige": [
+        "$i_A=\\dfrac{0{,}5\\times10^{-6}\\times2}{10^{-3}}=1\\ \\text{mm}$ et $i_B=1{,}2\\ \\text{mm}$.",
+        "Coïncidence : $k_Ai_A=k_Bi_B$, donc $5k_A=6k_B$. Les plus petits entiers sont $k_A=6$ et $k_B=5$.",
+        "$x=6\\times1=6\\ \\text{mm}$."
+       ]
+      },
+      {
+       "enonce": "2°) c) Pour chacune des radiations utilisées, qu’observe-t-on sur l’écran à 3 mm de la frange centrale M ? (1,5 pt)",
+       "corrige": [
+        "On calcule $\\dfrac{x}{i}$ : un entier donne une frange brillante, un entier plus un demi une frange sombre.",
+        "Bleue : $\\dfrac{3}{1}=3$. C’est la 3e frange brillante.",
+        "Jaune : $\\dfrac{3}{1{,}2}=2{,}5$. C’est une frange sombre (la 3e).",
+        "À 3 mm de $M$, on voit donc seulement la lumière bleue."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (3 points)",
+     "enonce": "Équilibres de la question 2 :\nÉquilibre 1 : $\\mathrm{2\\,NH_3 \\rightleftharpoons N_2 + 3\\,H_2}$\nÉquilibre 2 : $\\mathrm{3\\,Fe\\,(s) + 4\\,H_2O \\rightleftharpoons Fe_3O_4\\,(s) + 4\\,H_2}$ à 800 °C.",
+     "questions": [
+      {
+       "enonce": "1°) Définis la cinétique chimique et établis la loi de transformation d’une réaction d’ordre 2, déduis le temps de demi-réaction. (1 pt)",
+       "corrige": [
+        "La cinétique chimique est l’étude de la vitesse des réactions et des facteurs qui la modifient.",
+        "Ordre 2, concentration $C$ d’un réactif : $-\\dfrac{dC}{dt}=kC^2$.",
+        "En séparant les variables puis en intégrant : $\\dfrac1C-\\dfrac1{C_0}=kt$.",
+        "À $t_{1/2}$, $C=\\dfrac{C_0}{2}$, donc $\\dfrac{2}{C_0}-\\dfrac{1}{C_0}=kt_{1/2}$ et $t_{1/2}=\\dfrac{1}{kC_0}$."
+       ]
+      },
+      {
+       "enonce": "2°) On considère les équilibres 1 et 2. a) Étudie l’influence de la pression sur le déplacement de ces équilibres. (1 pt)",
+       "corrige": [
+        "Une augmentation de pression déplace l’équilibre dans le sens qui diminue le nombre de moles de gaz.",
+        "Équilibre 1 : 2 moles de gaz à gauche, 4 à droite. Une hausse de pression le déplace vers la gauche (formation de $\\mathrm{NH_3}$).",
+        "Équilibre 2 : $\\mathrm{Fe}$ et $\\mathrm{Fe_3O_4}$ sont solides ; 4 moles de gaz de chaque côté. La pression n’a pas d’effet."
+       ]
+      },
+      {
+       "enonce": "2°) b) Calcule la variance de chaque équilibre. (1 pt)",
+       "corrige": [
+        "$v=C+2-\\varphi$, où $C$ est le nombre de constituants indépendants (espèces moins réactions) et $\\varphi$ le nombre de phases.",
+        "Équilibre 1 : $C=3-1=2$, une phase gazeuse : $v=2+2-1=3$.",
+        "Équilibre 2 : $C=4-1=3$, trois phases (deux solides et un gaz) : $v=3+2-3=2$.",
+        "Quand la température est fixée à 800 °C, il reste un paramètre de moins pour l’équilibre 2 : $v=1$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (4 points)",
+     "enonce": "Équation bilan d’une réaction de polymérisation, nom du polymère.\nLe ricin, arbuste tropical, fournit une huile à partir de laquelle on peut fabriquer le composé de formule $\\mathrm{H_2N{-}(CH_2)_{10}{-}COOH}$. Ce composé réagit sur lui-même pour donner un polymère.",
+     "questions": [
+      {
+       "enonce": "1°) Donne le nom du composé dans la nomenclature officielle. (0,5 pt)",
+       "corrige": [
+        "La chaîne compte 11 carbones ($10\\ \\mathrm{CH_2}$ et $\\mathrm{COOH}$), avec $\\mathrm{NH_2}$ sur le carbone 11.",
+        "C’est l’acide 11-aminoundécanoïque."
+       ]
+      },
+      {
+       "enonce": "2°) Écris l’équation bilan de la réaction de polymérisation et donne son motif. (1,5 pt)",
+       "corrige": [
+        "$n\\,\\mathrm{H_2N{-}(CH_2)_{10}{-}COOH}$ donne le polymère et $n\\,\\mathrm{H_2O}$ :",
+        "$\\left[\\mathrm{NH{-}(CH_2)_{10}{-}CO}\\right]_n+n\\,\\mathrm{H_2O}$",
+        "Motif : $\\mathrm{-NH{-}(CH_2)_{10}{-}CO-}$."
+       ]
+      },
+      {
+       "enonce": "3°) Donne la formule et le nom du polymère. (1 pt)",
+       "corrige": [
+        "$\\left[\\mathrm{NH{-}(CH_2)_{10}{-}CO}\\right]_n$ : c’est le polyamide 11 (Rilsan), un nylon."
+       ]
+      },
+      {
+       "enonce": "4°) a) La réaction est-elle une polyaddition ou une polycondensation ? (0,5 pt)",
+       "corrige": [
+        "C’est une polycondensation."
+       ]
+      },
+      {
+       "enonce": "4°) b) Justifie ton choix. (0,5 pt)",
+       "corrige": [
+        "Chaque fois que deux molécules s’attachent, une petite molécule (l’eau) est éliminée. Le monomère porte deux fonctions différentes qui réagissent entre elles."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème (5 points)",
+     "enonce": "Détermination de la formule et du nom d’une amine.\nSoit une amine primaire de formule $\\mathrm{R{-}NH_2}$ dans laquelle R est un groupe alkyle.\nOn prépare une solution S de cette amine en dissolvant $m=2{,}19$ g dans l’eau, de façon à obtenir 1 L de solution. On prélève un volume $V=20$ mL de cette solution que l’on introduit dans un bécher et on y ajoute progressivement une solution d’acide chlorhydrique de concentration $C_a=2\\times10^{-2}$ mol.L$^{-1}$.\nOn constate qu’on a versé à l’équivalence un volume $V_a=30$ mL de solution d’acide.\nOn donne en g.mol$^{-1}$ : C = 12, H = 1, O = 16 et N = 14.",
+     "questions": [
+      {
+       "enonce": "1°) Écris l’équation bilan de la réaction de l’amine avec l’eau. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{R{-}NH_2 + H_2O \\rightleftharpoons R{-}NH_3^+ + HO^-}$ : l’amine est une base faible."
+       ]
+      },
+      {
+       "enonce": "2°) a) Écris l’équation de la réaction de l’amine avec la solution d’acide chlorhydrique. (0,5 pt)",
+       "corrige": [
+        "$\\mathrm{R{-}NH_2 + H_3O^+}$ donne $\\mathrm{R{-}NH_3^+ + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2°) b) Détermine la masse molaire de l’amine et en déduis sa formule brute. (2 pts)",
+       "corrige": [
+        "À l’équivalence, $CV=C_aV_a$, donc $C=\\dfrac{2\\times10^{-2}\\times30}{20}=3\\times10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "1 L contient 2,19 g d’amine : $M=\\dfrac{2{,}19}{3\\times10^{-2}}=73\\ \\text{g.mol}^{-1}$.",
+        "Amine saturée $\\mathrm{C_nH_{2n+3}N}$ : $14n+17=73$, donc $n=4$. Formule brute : $\\mathrm{C_4H_{11}N}$."
+       ]
+      },
+      {
+       "enonce": "3°) Quelle est sa formule semi-développée et son nom sachant que sa molécule possède un atome de carbone asymétrique ? Indique le carbone asymétrique par un astérisque. (1 pt)",
+       "corrige": [
+        "C’est la butan-2-amine : $\\mathrm{CH_3{-}C^*H(NH_2){-}CH_2{-}CH_3}$.",
+        "Le carbone marqué porte $\\mathrm{H}$, $\\mathrm{NH_2}$, $\\mathrm{CH_3}$ et $\\mathrm{C_2H_5}$."
+       ]
+      },
+      {
+       "enonce": "4°) Donne la classe, la formule semi-développée et le nom de l’amine isomère qui ne réagit pas avec un chlorure d’acyle. (1 pt)",
+       "corrige": [
+        "Il faut une amine sans hydrogène sur l’azote : une amine tertiaire.",
+        "$\\mathrm{(CH_3)_2N{-}CH_2{-}CH_3}$ : la N,N-diméthyléthanamine."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2022",
+   "titre": "Bac 2022 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies.",
+    "Session de juillet 2022."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Questions de cours (3 points)",
+     "enonce": "Réponds aux trois questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) Définis : la déflexion électrique, un spectrographe de masse, un transformateur, un oscillateur mécanique. (1 point)",
+       "corrige": [
+        "Déflexion électrique : déviation de la trajectoire de particules chargées par un champ électrique.",
+        "Spectrographe de masse : appareil qui sépare des ions selon leur masse (plus exactement selon leur rapport $q/m$) à l’aide d’un champ électrique et d’un champ magnétique.",
+        "Transformateur : appareil statique qui modifie la tension efficace d’un courant alternatif sans changer sa fréquence.",
+        "Oscillateur mécanique : système qui effectue un mouvement de va-et-vient périodique autour d’une position d’équilibre."
+       ]
+      },
+      {
+       "enonce": "2) Définis l’effet photoélectrique et cite deux de ses applications. (1 point)",
+       "corrige": [
+        "C’est l’émission d’électrons par un métal éclairé par un rayonnement de fréquence assez grande.",
+        "Applications : les cellules photoélectriques (portes automatiques, alarmes, compteurs d’objets) et les panneaux photovoltaïques."
+       ]
+      },
+      {
+       "enonce": "3) Définis l’auto-inductance L d’un solénoïde de longueur $\\ell$ et établis sa formule en fonction de $\\ell$ et du rayon r du solénoïde. (1 point)",
+       "corrige": [
+        "Il manque dans l’énoncé le nombre de spires $N$, qui intervient forcément dans la formule. On le note $N$.",
+        "L’inductance $L$ est le coefficient qui relie le flux propre $\\Phi$ à travers la bobine au courant : $\\Phi=Li$. Elle s’exprime en henrys (H).",
+        "Pour un solénoïde long, $B=\\mu_0\\dfrac{N}{\\ell}i$.",
+        "Le flux à travers les $N$ spires de section $S=\\pi r^2$ est $\\Phi=NBS=\\mu_0\\dfrac{N^2\\pi r^2}{\\ell}i$.",
+        "Donc $L=\\dfrac{\\mu_0N^2\\pi r^2}{\\ell}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Oscillation électrique forcée.\n1-1) Une bobine de résistance R et d’auto-inductance $L=0{,}1$ H, alimentée sous une tension continue de 5 V, est traversée par un courant de 0,5 A.\n1-2) La bobine est ensuite placée en série avec un condensateur de capacité $C=0{,}1\\ \\mu\\text{F}$. L’ensemble est alimenté sous une tension variable : $u(t)=10\\cos(500t)$.\n2) La tension appliquée est maintenant $u(t)=10\\cos(\\omega_0t)$.",
+     "questions": [
+      {
+       "enonce": "1-1) Calcule la valeur de la résistance R de la bobine. (1 point)",
+       "corrige": [
+        "En courant continu établi, la bobine se comporte comme une simple résistance : $U=RI$.",
+        "$R=\\dfrac{5}{0{,}5}=10\\ \\Omega$."
+       ]
+      },
+      {
+       "enonce": "1-2) Détermine l’expression de l’intensité instantanée. (2 points)",
+       "corrige": [
+        "$\\omega=500\\ \\text{rad.s}^{-1}$. $L\\omega=0{,}1\\times500=50\\ \\Omega$ et $\\dfrac1{C\\omega}=\\dfrac{1}{10^{-7}\\times500}=20\\,000\\ \\Omega$.",
+        "$Z=\\sqrt{R^2+\\left(L\\omega-\\dfrac1{C\\omega}\\right)^2}=\\sqrt{10^2+19\\,950^2}\\approx 19\\,950\\ \\Omega$.",
+        "$I_m=\\dfrac{U_m}{Z}=\\dfrac{10}{19\\,950}\\approx 5{,}0\\times10^{-4}\\ \\text{A}$.",
+        "Déphasage de $u$ par rapport à $i$ : $\\tan\\varphi=\\dfrac{L\\omega-1/(C\\omega)}{R}=-1\\,995$, donc $\\varphi\\approx-\\dfrac\\pi2$. Le circuit est capacitif : $i$ est en avance sur $u$.",
+        "$i(t)\\approx 5{,}0\\times10^{-4}\\cos\\left(500t+\\dfrac\\pi2\\right)$, en ampères."
+       ]
+      },
+      {
+       "enonce": "2-1) Quelle pulsation $\\omega_0$ conduirait à la résonance d’intensité ? (0,5 pt)",
+       "corrige": [
+        "À la résonance, $LC\\omega_0^2=1$, donc $\\omega_0=\\dfrac1{\\sqrt{LC}}=\\dfrac{1}{\\sqrt{0{,}1\\times10^{-7}}}=10^4\\ \\text{rad.s}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Déduis-en les tensions maximales aux bornes de la bobine et du condensateur. (1,5 pt)",
+       "corrige": [
+        "À la résonance, $Z=R$, donc $I_m=\\dfrac{10}{10}=1\\ \\text{A}$.",
+        "Condensateur : $U_{Cm}=\\dfrac{I_m}{C\\omega_0}=\\dfrac{1}{10^{-7}\\times10^4}=1\\,000\\ \\text{V}$.",
+        "Bobine : $U_{Bm}=I_m\\sqrt{R^2+(L\\omega_0)^2}=\\sqrt{10^2+1\\,000^2}\\approx 1\\,000\\ \\text{V}$.",
+        "Ces tensions sont 100 fois plus grandes que celle du générateur : c’est la surtension."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Questions de cours (3 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Les amines sont des composés nucléophiles. Explique ce que signifie ce terme, quelle est son origine et quelles en sont les manifestations. (1 pt)",
+       "corrige": [
+        "Un nucléophile est une espèce qui attaque un site pauvre en électrons en lui apportant un doublet d’électrons.",
+        "Origine : l’atome d’azote porte un doublet non liant.",
+        "Manifestations : réaction avec les halogénoalcanes (alkylation, on obtient une amine plus substituée ou un ion ammonium) ; réaction avec les chlorures d’acyle et les anhydrides (on obtient un amide). Ce doublet explique aussi la basicité des amines."
+       ]
+      },
+      {
+       "enonce": "2) Cite trois méthodes différentes de préparation d’un amide, donne un exemple de réaction pour chaque cas. (1,5 pt)",
+       "corrige": [
+        "Chlorure d’acyle et ammoniac : $\\mathrm{CH_3COCl + 2\\,NH_3}$ donne $\\mathrm{CH_3CONH_2 + NH_4Cl}$.",
+        "Anhydride d’acide et amine : $\\mathrm{(CH_3CO)_2O + CH_3NH_2}$ donne $\\mathrm{CH_3CONHCH_3 + CH_3COOH}$.",
+        "Acide carboxylique et ammoniac, puis chauffage : $\\mathrm{CH_3COOH + NH_3}$ donne $\\mathrm{CH_3COONH_4}$, puis $\\mathrm{CH_3CONH_2 + H_2O}$."
+       ]
+      },
+      {
+       "enonce": "3) Définis : l’équilibre chimique, la variance. (0,5 pt)",
+       "corrige": [
+        "Équilibre chimique : état d’un système où une réaction et sa réaction inverse se font à la même vitesse. La composition ne change plus.",
+        "Variance : nombre de paramètres intensifs indépendants que l’on peut fixer librement sans rompre l’équilibre."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3 points)",
+     "enonce": "Acide carboxylique et fonctions dérivées.",
+     "questions": [
+      {
+       "enonce": "1) Cite les composés organiques (de fonctions différentes) que l’on peut faire réagir avec un alcool pour obtenir un ester. (0,75 pt)",
+       "corrige": [
+        "Un acide carboxylique, un chlorure d’acyle, un anhydride d’acide."
+       ]
+      },
+      {
+       "enonce": "2-1) Par action de deux composés organiques A et B, on obtient l’acide propanoïque et le propanoate d’éthyle. Quelles sont les fonctions chimiques des composés A et B ? (0,5 pt)",
+       "corrige": [
+        "On obtient un ester et un acide : c’est la réaction d’un anhydride d’acide avec un alcool.",
+        "A est un anhydride d’acide et B un alcool."
+       ]
+      },
+      {
+       "enonce": "2-2) Donne les formules semi-développées et les noms des composés A et B. (1 pt)",
+       "corrige": [
+        "A : $\\mathrm{(CH_3{-}CH_2{-}CO)_2O}$, l’anhydride propanoïque.",
+        "B : $\\mathrm{CH_3{-}CH_2{-}OH}$, l’éthanol."
+       ]
+      },
+      {
+       "enonce": "2-3) Écris l’équation bilan de la réaction et donne ses caractéristiques. (0,75 pt)",
+       "corrige": [
+        "$\\mathrm{(C_2H_5CO)_2O + C_2H_5OH}$ donne $\\mathrm{C_2H_5COOC_2H_5 + C_2H_5COOH}$.",
+        "La réaction est rapide, totale et exothermique."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie 1 : solution aqueuse (3 points)",
+     "enonce": "Les parties 1 et 2 sont indépendantes et l’usage des calculatrices non programmables est autorisé.\nLa mesure de pH de trois solutions aqueuses de même concentration molaire $C=0{,}1$ mol.L$^{-1}$ a donné à 25 °C les valeurs suivantes : 5,9 ; 7 et 13.\nCes trois solutions prises dans un ordre quelconque sont :\nA : solution aqueuse de chlorure de sodium $\\mathrm{NaCl}$ ;\nB : solution aqueuse de chlorure d’éthylammonium $\\mathrm{C_2H_5NH_3Cl}$ ;\nC : solution aqueuse d’hydroxyde de sodium $\\mathrm{NaOH}$.",
+     "questions": [
+      {
+       "enonce": "1) Attribue à chacune des solutions A, B, C la valeur de son pH. (0,75 pt)",
+       "corrige": [
+        "A, $\\mathrm{NaCl}$ : ions sans caractère acide ni basique, $pH=7$.",
+        "B, $\\mathrm{C_2H_5NH_3Cl}$ : l’ion éthylammonium est un acide faible, $pH=5{,}9$.",
+        "C, $\\mathrm{NaOH}$ : base forte à 0,1 mol/L, $pH=14+\\log 0{,}1=13$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule les concentrations molaires des espèces chimiques présentes dans la solution de $\\mathrm{C_2H_5NH_3Cl}$. (2,25 points)",
+       "corrige": [
+        "Espèces : $\\mathrm{H_3O^+}$, $\\mathrm{HO^-}$, $\\mathrm{Cl^-}$, $\\mathrm{C_2H_5NH_3^+}$, $\\mathrm{C_2H_5NH_2}$ (et l’eau).",
+        "$[\\mathrm{H_3O^+}]=10^{-5{,}9}\\approx 1{,}26\\times10^{-6}\\ \\text{mol.L}^{-1}$ et $[\\mathrm{HO^-}]=\\dfrac{10^{-14}}{[\\mathrm{H_3O^+}]}\\approx 7{,}9\\times10^{-9}\\ \\text{mol.L}^{-1}$.",
+        "$[\\mathrm{Cl^-}]=0{,}1\\ \\text{mol.L}^{-1}$.",
+        "Électroneutralité : $[\\mathrm{C_2H_5NH_3^+}]=[\\mathrm{Cl^-}]+[\\mathrm{HO^-}]-[\\mathrm{H_3O^+}]\\approx 0{,}1\\ \\text{mol.L}^{-1}$.",
+        "Conservation de la matière : $[\\mathrm{C_2H_5NH_2}]=0{,}1-[\\mathrm{C_2H_5NH_3^+}]=[\\mathrm{H_3O^+}]-[\\mathrm{HO^-}]\\approx 1{,}25\\times10^{-6}\\ \\text{mol.L}^{-1}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie 2 : cinétique chimique (3 points)",
+     "enonce": "1) On étudie la cinétique de la réaction ayant lieu entre l’acide éthanoïque et l’alcool primaire de formule $\\mathrm{C_3H_8O}$.\n2) La réaction a lieu à température constante et le mélange est formé de 0,5 mole d’acide éthanoïque et de 0,5 mole d’alcool.\nLes résultats de la mesure sont consignés dans le tableau (on a dosé à la date t le nombre de moles n d’acide restant).",
+     "tableaux": [
+      {
+       "entetes": [
+        "t (h)",
+        "n (mol)"
+       ],
+       "lignes": [
+        [
+         "0",
+         "0,500"
+        ],
+        [
+         "1",
+         "0,285"
+        ],
+        [
+         "2",
+         "0,210"
+        ],
+        [
+         "3",
+         "0,185"
+        ],
+        [
+         "4",
+         "0,170"
+        ],
+        [
+         "5",
+         "0,168"
+        ],
+        [
+         "6",
+         "0,167"
+        ],
+        [
+         "7",
+         "0,167"
+        ],
+        [
+         "8",
+         "0,167"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation-bilan de la réaction et donne le nom du composé formé. (0,5 point)",
+       "corrige": [
+        "L’alcool primaire en $\\mathrm{C_3}$ est le propan-1-ol.",
+        "$\\mathrm{CH_3COOH + CH_3CH_2CH_2OH \\rightleftharpoons CH_3COOC_3H_7 + H_2O}$.",
+        "L’ester formé est l’éthanoate de propyle."
+       ]
+      },
+      {
+       "enonce": "2-1) Trace sur papier millimétrique la courbe $n'(t)$ donnant le nombre de moles $n'$ d’ester formé à la date t. Échelles : 2 cm pour 1 h et 5 cm pour 0,1 mol. (1,75 point)",
+       "corrige": [
+        "Une mole d’acide disparue donne une mole d’ester : $n'=0{,}500-n$.",
+        "$t$ en heures : 0 ; 1 ; 2 ; 3 ; 4.",
+        "$n'$ en mol : 0 ; 0,215 ; 0,290 ; 0,315 ; 0,330.",
+        "$t$ en heures : 5 ; 6 ; 7 ; 8.",
+        "$n'$ en mol : 0,332 ; 0,333 ; 0,333 ; 0,333.",
+        "Place $t$ en abscisse et $n'$ en ordonnée, puis trace une courbe lisse. Elle part de l’origine, monte vite, puis s’aplatit vers $0{,}333$ mol : la réaction est limitée."
+       ]
+      },
+      {
+       "enonce": "2-2) Détermine la vitesse instantanée en mol.h$^{-1}$ de formation de l’ester à la date t = 2 h. (0,5 point)",
+       "corrige": [
+        "La vitesse est $v=\\dfrac{dn'}{dt}$, c’est le coefficient directeur de la tangente à la courbe au point d’abscisse 2 h.",
+        "On peut l’estimer avec les points voisins : $v\\approx\\dfrac{0{,}315-0{,}215}{3-1}=0{,}05\\ \\text{mol.h}^{-1}$.",
+        "Une lecture sur ta tangente donne une valeur proche, autour de $0{,}04$ à $0{,}05\\ \\text{mol.h}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2-3) Donne la date à laquelle la vitesse de formation de l’ester est maximale. (0,25 pt)",
+       "corrige": [
+        "À $t=0$ : les réactifs sont alors les plus concentrés et la pente de la courbe est la plus forte."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2023",
+   "titre": "Bac 2023 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHIMIE-TSExp-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules seront prises en compte dans l’appréciation des copies."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Cours (3 points)",
+     "enonce": "Définitions et établissements de relations.",
+     "questions": [
+      {
+       "enonce": "1°) Établis, en fonction de r et L, l’expression de la tension aux bornes d’une bobine inductive de résistance r et d’inductance L. (0,75 pt)",
+       "corrige": [
+        "En convention récepteur, la bobine équivaut à une résistance $r$ en série avec une inductance pure $L$.",
+        "La force électromotrice d’auto-induction est $e=-L\\dfrac{di}{dt}$. La loi d’Ohm donne $u=ri-e$.",
+        "Donc $u=ri+L\\dfrac{di}{dt}$."
+       ]
+      },
+      {
+       "enonce": "2°) Le polonium $^{210}_{84}\\mathrm{Po}$, noyau instable, subit une désintégration $\\alpha$ en donnant un noyau de plomb dans son état fondamental. Écris l’équation bilan de la désintégration. (0,75 pt)",
+       "corrige": [
+        "La particule $\\alpha$ est un noyau d’hélium $^4_2\\mathrm{He}$. Le nombre de masse et le nombre de charge se conservent.",
+        "$^{210}_{84}\\mathrm{Po}\\to{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}$."
+       ]
+      },
+      {
+       "enonce": "3°) Établis l’équation différentielle du mouvement d’un pendule de torsion. En déduis l’expression de sa période propre. (0,75 pt)",
+       "corrige": [
+        "Système : un solide de moment d’inertie $J$ suspendu à un fil de constante de torsion $C$, sans frottements. $\\theta$ est l’angle de torsion.",
+        "Seul le couple de rappel $-C\\theta$ a un moment non nul par rapport à l’axe. Donc $J\\ddot\\theta=-C\\theta$, soit $\\ddot\\theta+\\dfrac CJ\\theta=0$.",
+        "La pulsation propre est $\\omega_0=\\sqrt{\\dfrac CJ}$, donc $T_0=\\dfrac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\dfrac JC}$."
+       ]
+      },
+      {
+       "enonce": "4°) Définis : un oscillateur mécanique, un panneau solaire. (0,75 pt)",
+       "corrige": [
+        "Oscillateur mécanique : système qui effectue un mouvement de va-et-vient périodique autour d’une position d’équilibre.",
+        "Panneau solaire : assemblage de cellules photovoltaïques qui transforme l’énergie de la lumière du Soleil en énergie électrique. Il existe aussi des panneaux thermiques qui chauffent de l’eau."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (5 points)",
+     "enonce": "Oscillateur électrique libre : circuit oscillant (L, C).\nLa figure représente l’oscillogramme de la tension du condensateur d’un circuit oscillant (L, C) de résistance négligeable.\nSensibilité verticale : 2 V/div ; durée de balayage : 1 ms/div.\nDonnées : $C=8\\ \\mu\\text{F}$ ; $\\pi^2=10$.",
+     "figures": [
+      {
+       "src": "annales/pc2023-1.webp",
+       "alt": "Oscillogramme quadrillé : une sinusoïde. Deux maximums voisins sont séparés de 4 divisions horizontales. La courbe monte à 3 divisions au-dessus de son axe et descend à 3 divisions au-dessous."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1°) Détermine la période des oscillations. (1 pt)",
+       "corrige": [
+        "Sur l’oscillogramme, deux maximums voisins sont séparés par 4 divisions.",
+        "$T=4\\ \\text{div}\\times1\\ \\text{ms/div}=4\\ \\text{ms}=4\\times10^{-3}\\ \\text{s}$."
+       ]
+      },
+      {
+       "enonce": "2°) Calcule la valeur de l’inductance L. (1,5 pt)",
+       "corrige": [
+        "$T=2\\pi\\sqrt{LC}$, donc $L=\\dfrac{T^2}{4\\pi^2C}$.",
+        "$L=\\dfrac{(4\\times10^{-3})^2}{4\\times10\\times8\\times10^{-6}}=5\\times10^{-2}\\ \\text{H}$, soit $50\\ \\text{mH}$."
+       ]
+      },
+      {
+       "enonce": "3°) Calcule l’énergie que possède le circuit oscillant. (1,5 pt)",
+       "corrige": [
+        "L’amplitude vaut 3 divisions, donc $U_m=3\\times2=6\\ \\text{V}$.",
+        "La résistance est négligeable : l’énergie est constante et vaut $E=\\dfrac12CU_m^2$.",
+        "$E=\\dfrac12\\times8\\times10^{-6}\\times6^2=1{,}44\\times10^{-4}\\ \\text{J}$."
+       ]
+      },
+      {
+       "enonce": "4°) Calcule la valeur maximale de l’intensité du courant dans le circuit. (1 pt)",
+       "corrige": [
+        "Quand l’intensité est maximale, toute l’énergie est dans la bobine : $E=\\dfrac12LI_m^2$.",
+        "$I_m=\\sqrt{\\dfrac{2E}{L}}=\\sqrt{\\dfrac{2\\times1{,}44\\times10^{-4}}{5\\times10^{-2}}}\\approx 7{,}6\\times10^{-2}\\ \\text{A}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (4 points)",
+     "enonce": "Réponds aux quatre questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1°) Écris la formule du motif du polyamide obtenu à partir de l’hexane-1,6-diamine et l’acide hexanedioïque. Encadre le groupe caractéristique commun aux polyamides. (1 pt)",
+       "corrige": [
+        "Les deux monomères s’enchaînent en éliminant de l’eau. Le motif est, avec le groupe amide encadré :",
+        "$\\mathrm{-NH{-}(CH_2)_6{-}\\boxed{NH{-}CO}{-}(CH_2)_4{-}CO-}$",
+        "Le groupe amide $\\mathrm{-CO{-}NH-}$ est commun aux polyamides. Ce polymère est le nylon 6,6."
+       ]
+      },
+      {
+       "enonce": "2°) Définis : un indicateur coloré, la zone de virage. (1 pt)",
+       "corrige": [
+        "Indicateur coloré : couple acide faible / base faible dont les deux formes, $\\mathrm{HIn}$ et $\\mathrm{In^-}$, ont des couleurs différentes.",
+        "Zone de virage : intervalle de pH dans lequel l’indicateur prend sa teinte sensible, mélange des deux couleurs. Elle vaut environ $pK_{In}-1$ à $pK_{In}+1$."
+       ]
+      },
+      {
+       "enonce": "3°) Définis une réaction de saponification. (0,75 pt)",
+       "corrige": [
+        "C’est la réaction d’un ester avec une base forte (ions $\\mathrm{HO^-}$). Elle donne un ion carboxylate et un alcool.",
+        "$\\mathrm{R{-}COOR' + HO^-}$ donne $\\mathrm{R{-}COO^- + R'{-}OH}$. Elle est totale et lente à froid."
+       ]
+      },
+      {
+       "enonce": "4°) Donne les représentations de Fischer des énantiomères de la molécule d’acide 2-amino-3-hydroxybutanoïque. (1,25 pt)",
+       "corrige": [
+        "La molécule $\\mathrm{CH_3{-}CHOH{-}CH(NH_2){-}COOH}$ a deux carbones asymétriques (C2 et C3). Elle a donc 4 stéréoisomères, soit deux couples d’énantiomères. La chaîne carbonée est verticale, $\\mathrm{COOH}$ en haut.",
+        "Couple 1, première molécule :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{NH_2}- & \\mathrm{C} & -\\mathrm{H} \\\\ & \\vert & \\\\ \\mathrm{H}- & \\mathrm{C} & -\\mathrm{OH} \\\\ & \\vert & \\\\ & \\mathrm{CH_3} & \\end{array}$",
+        "Son image dans un miroir :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{H}- & \\mathrm{C} & -\\mathrm{NH_2} \\\\ & \\vert & \\\\ \\mathrm{OH}- & \\mathrm{C} & -\\mathrm{H} \\\\ & \\vert & \\\\ & \\mathrm{CH_3} & \\end{array}$",
+        "Couple 2, première molécule :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{NH_2}- & \\mathrm{C} & -\\mathrm{H} \\\\ & \\vert & \\\\ \\mathrm{OH}- & \\mathrm{C} & -\\mathrm{H} \\\\ & \\vert & \\\\ & \\mathrm{CH_3} & \\end{array}$",
+        "Son image dans un miroir :",
+        "$\\begin{array}{rcl} & \\mathrm{COOH} & \\\\ & \\vert & \\\\ \\mathrm{H}- & \\mathrm{C} & -\\mathrm{NH_2} \\\\ & \\vert & \\\\ \\mathrm{H}- & \\mathrm{C} & -\\mathrm{OH} \\\\ & \\vert & \\\\ & \\mathrm{CH_3} & \\end{array}$"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3 points)",
+     "enonce": "Réaction de combustion complète d’un alcool.\n1°) La combustion complète par le dioxygène de 0,1 mole d’un monoalcool saturé A donne 8,96 L de dioxyde de carbone et de l’eau. Dans les conditions de l’expérience, le volume molaire d’un gaz est 22,4 L.mol$^{-1}$.\n2°) On fait réagir le composé A avec le dichromate de potassium en milieu acide.",
+     "questions": [
+      {
+       "enonce": "1-1°) Écris l’équation bilan de la réaction de combustion de A. (0,75 pt)",
+       "corrige": [
+        "Un monoalcool saturé a pour formule $\\mathrm{C_nH_{2n+2}O}$.",
+        "$\\mathrm{C_nH_{2n+2}O}+\\dfrac{3n}{2}\\,\\mathrm{O_2}$ donne $n\\,\\mathrm{CO_2}+(n+1)\\,\\mathrm{H_2O}$.",
+        "Avec $n=4$ (question suivante) : $\\mathrm{C_4H_{10}O + 6\\,O_2}$ donne $\\mathrm{4\\,CO_2 + 5\\,H_2O}$."
+       ]
+      },
+      {
+       "enonce": "1-2°) Trouve la formule brute de l’alcool A. (0,75 pt)",
+       "corrige": [
+        "$n(\\mathrm{CO_2})=\\dfrac{8{,}96}{22{,}4}=0{,}4\\ \\text{mol}$.",
+        "1 mole de A donne $n$ moles de $\\mathrm{CO_2}$, donc $0{,}1\\,n=0{,}4$ et $n=4$.",
+        "A est $\\mathrm{C_4H_{10}O}$."
+       ]
+      },
+      {
+       "enonce": "1-3°) Donne la formule semi-développée de A sachant que sa molécule est chirale. (0,75 pt)",
+       "corrige": [
+        "Il faut un carbone asymétrique. Seul le butan-2-ol convient : $\\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$."
+       ]
+      },
+      {
+       "enonce": "2°) Écris l’équation bilan de la réaction de A avec le dichromate de potassium. (0,75 pt)",
+       "corrige": [
+        "A est un alcool secondaire : son oxydation donne la butanone $\\mathrm{CH_3{-}CO{-}C_2H_5}$.",
+        "Oxydation : $\\mathrm{C_4H_{10}O}$ donne $\\mathrm{C_4H_8O + 2\\,H^+ + 2\\,e^-}$.",
+        "Réduction : $\\mathrm{Cr_2O_7^{2-} + 14\\,H^+ + 6\\,e^-}$ donne $\\mathrm{2\\,Cr^{3+} + 7\\,H_2O}$.",
+        "Bilan : $\\mathrm{3\\,C_4H_{10}O + Cr_2O_7^{2-} + 8\\,H^+}$ donne $\\mathrm{3\\,C_4H_8O + 2\\,Cr^{3+} + 7\\,H_2O}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (5 points)",
+     "enonce": "L’usage des calculatrices non programmables est autorisé. Synthèse de l’aspirine.\nL’aspirine ou acide acétylsalicylique est un acide faible. Il est solide à la température ordinaire, peu soluble dans l’eau (3,3 g.L$^{-1}$ à 20 °C), soluble dans l’éthanol. On se propose de faire la synthèse de l’aspirine notée AH.\nAH peut être obtenue en faisant réagir l’acide salicylique avec l’anhydride éthanoïque. La formule de l’acide salicylique est donnée sur la figure.\nOn introduit dans un erlenmeyer 10 g d’acide salicylique et une quantité suffisante d’anhydride éthanoïque. On ajoute 5 gouttes d’acide sulfurique concentré et on chauffe. À la fin de la réaction, on refroidit jusqu’à cristallisation de AH, on filtre et on sèche le précipité. La masse de AH obtenue est 1,1 g.",
+     "figures": [
+      {
+       "src": "annales/pc2023-2.webp",
+       "alt": "Formule de l’acide salicylique : un cycle benzénique portant un groupe COOH et un groupe OH sur deux carbones voisins."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1°) Écris l’équation bilan de la synthèse de l’aspirine. (1,75 pt)",
+       "corrige": [
+        "C’est le groupe $\\mathrm{OH}$ de l’acide salicylique qui est estérifié par l’anhydride éthanoïque.",
+        "$\\mathrm{HOOC{-}C_6H_4{-}OH + (CH_3CO)_2O}$ donne le produit ci-dessous.",
+        "$\\mathrm{HOOC{-}C_6H_4{-}O{-}CO{-}CH_3 + CH_3COOH}$",
+        "Les deux groupes sont portés par des carbones voisins du cycle."
+       ]
+      },
+      {
+       "enonce": "2°) Pourquoi utilise-t-on l’anhydride éthanoïque au lieu de l’acide éthanoïque ? (1,25 pt)",
+       "corrige": [
+        "Avec l’acide éthanoïque, l’estérification est lente et limitée.",
+        "Avec l’anhydride éthanoïque, la réaction est rapide et totale : on obtient plus d’aspirine."
+       ]
+      },
+      {
+       "enonce": "3°) Quel est le rôle de l’acide sulfurique ? (0,75 pt)",
+       "corrige": [
+        "C’est un catalyseur : il accélère la réaction sans être consommé et sans changer l’état final."
+       ]
+      },
+      {
+       "enonce": "4°) Quel est, par rapport à l’acide acétylsalicylique, le rendement de la réaction ? (1,25 pt)",
+       "corrige": [
+        "Attention : la masse $1{,}1$ g écrite dans l’énoncé donne un rendement très faible. C’est sans doute une erreur (11 g donnerait environ 84 %). On calcule avec la valeur du document.",
+        "Acide salicylique $\\mathrm{C_7H_6O_3}$ : $M=138\\ \\text{g.mol}^{-1}$, donc $n=\\dfrac{10}{138}\\approx 7{,}25\\times10^{-2}\\ \\text{mol}$.",
+        "Aspirine $\\mathrm{C_9H_8O_4}$ : $M=180\\ \\text{g.mol}^{-1}$. L’anhydride est en excès, donc la masse maximale est $7{,}25\\times10^{-2}\\times180\\approx 13{,}0\\ \\text{g}$.",
+        "Rendement : $r=\\dfrac{1{,}1}{13{,}0}\\approx 0{,}084$, soit environ $8{,}4$ %."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2024",
+   "titre": "Bac 2024 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHYSIQUE-CHIMIE-TSExp-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Questions de cours (3 points)",
+     "enonce": "Établissement de formule et définitions.",
+     "questions": [
+      {
+       "enonce": "1) Établis l’équation différentielle du mouvement d’un pendule élastique vertical, en déduis l’expression de sa fréquence propre. (1,5 pt)",
+       "corrige": [
+        "Système : le solide de masse $m$ accroché au ressort de raideur $k$. Frottements négligés. L’axe $x'x$ est vertical, orienté vers le bas, d’origine la position d’équilibre.",
+        "À l’équilibre, le ressort est allongé de $\\Delta l_0$ et $mg-k\\,\\Delta l_0=0$.",
+        "En mouvement, à l’abscisse $x$ : $m\\ddot x=mg-k(\\Delta l_0+x)$. Avec la relation d’équilibre, $m\\ddot x=-kx$.",
+        "Équation différentielle : $\\ddot x+\\dfrac{k}{m}x=0$.",
+        "C’est l’équation d’un oscillateur harmonique avec $\\omega_0=\\sqrt{\\dfrac{k}{m}}$. La fréquence propre est $f_0=\\dfrac{\\omega_0}{2\\pi}=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$."
+       ]
+      },
+      {
+       "enonce": "2) Définis la radioactivité. (0,75 pt)",
+       "corrige": [
+        "C’est la transformation spontanée d’un noyau instable en un autre noyau, avec émission de particules (alpha ou bêta) et souvent d’un rayonnement gamma."
+       ]
+      },
+      {
+       "enonce": "3) Définis le potentiel d’arrêt d’une cellule photoélectrique. (0,75 pt)",
+       "corrige": [
+        "C’est la tension minimale $U_0$, appliquée en sens inverse entre l’anode et la cathode, qui annule le courant photoélectrique.",
+        "Aucun électron n’atteint alors l’anode et on a $eU_0=E_{c\\,max}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (4 points)",
+     "enonce": "Pendule élastique : calcul de la constante de raideur et équation horaire.\nSupport : un solide S de masse $m=0{,}8$ kg et de centre d’inertie G effectue des oscillations libres d’amplitude $a=2$ cm, à l’extrémité d’un ressort horizontal à spires non jointives de constante de raideur K.\n1) La durée de 10 oscillations complètes est 5 s.\n2) À l’instant $t=0$, le solide passe par le point d’élongation nulle en allant dans le sens des élongations positives.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la valeur de la constante de raideur K. (1 pt)",
+       "corrige": [
+        "La période est $T=\\dfrac{5}{10}=0{,}5\\ \\text{s}$.",
+        "$T=2\\pi\\sqrt{\\dfrac{m}{K}}$, donc $K=\\dfrac{4\\pi^2m}{T^2}$.",
+        "$K=\\dfrac{4\\pi^2\\times0{,}8}{0{,}5^2}\\approx 126\\ \\text{N.m}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "2) Établis l’équation horaire du mouvement de G. (1,5 pt)",
+       "corrige": [
+        "La solution de $\\ddot x+\\dfrac{K}{m}x=0$ est $x(t)=a\\cos(\\omega t+\\varphi)$ avec $a=2\\times10^{-2}\\ \\text{m}$.",
+        "$\\omega=\\dfrac{2\\pi}{T}=4\\pi\\ \\text{rad.s}^{-1}$.",
+        "À $t=0$, $x=0$, donc $\\cos\\varphi=0$. La vitesse est $-a\\omega\\sin\\varphi>0$, donc $\\sin\\varphi<0$ : $\\varphi=-\\dfrac{\\pi}{2}$.",
+        "$x(t)=2\\times10^{-2}\\cos\\left(4\\pi t-\\dfrac{\\pi}{2}\\right)$, avec $x$ en mètres et $t$ en secondes."
+       ]
+      },
+      {
+       "enonce": "3) Calcule l’énergie totale du système (ressort, masse). (0,75 pt)",
+       "corrige": [
+        "Sans frottements, l’énergie mécanique se conserve : $E=\\dfrac12Ka^2$.",
+        "$E=\\dfrac12\\times126{,}3\\times(2\\times10^{-2})^2\\approx 2{,}5\\times10^{-2}\\ \\text{J}$."
+       ]
+      },
+      {
+       "enonce": "4) Déduis-en la norme de la vitesse de G au passage par la position d’équilibre. (0,75 pt)",
+       "corrige": [
+        "À l’équilibre, l’énergie potentielle élastique est nulle : $E=\\dfrac12mv_{max}^2$.",
+        "$v_{max}=\\sqrt{\\dfrac{2E}{m}}=\\sqrt{\\dfrac{2\\times2{,}53\\times10^{-2}}{0{,}8}}\\approx 0{,}25\\ \\text{m.s}^{-1}$.",
+        "Vérification : $v_{max}=a\\omega=0{,}02\\times4\\pi\\approx0{,}25\\ \\text{m.s}^{-1}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Cours (2,5 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Définis un mélange racémique. (0,75 pt)",
+       "corrige": [
+        "C’est un mélange contenant des quantités égales des deux énantiomères d’une molécule chirale. Il est sans effet sur la lumière polarisée."
+       ]
+      },
+      {
+       "enonce": "2) Donne le processus de formation d’une liaison peptidique. (0,75 pt)",
+       "corrige": [
+        "La liaison peptidique se forme entre le groupe carboxyle $\\mathrm{COOH}$ d’un acide $\\alpha$-aminé et le groupe amine $\\mathrm{NH_2}$ d’un autre, avec élimination d’une molécule d’eau.",
+        "$\\mathrm{R{-}COOH + H_2N{-}R'}$ donne $\\mathrm{R{-}CO{-}NH{-}R' + H_2O}$.",
+        "Pour n’obtenir qu’un seul dipeptide, on bloque les groupes qui ne doivent pas réagir et on active le groupe carboxyle qui doit réagir."
+       ]
+      },
+      {
+       "enonce": "3) Le motif du nylon 6,10 est : $\\mathrm{-HN{-}(CH_2)_6{-}NH{-}CO{-}(CH_2)_8{-}CO-}$. Donne la formule semi-développée et le nom des réactifs donnant le nylon 6,10. (1 pt)",
+       "corrige": [
+        "On coupe les deux liaisons amide et on rend $\\mathrm{H}$ à l’azote et $\\mathrm{OH}$ au carbone.",
+        "Diamine à 6 carbones : $\\mathrm{H_2N{-}(CH_2)_6{-}NH_2}$, l’hexane-1,6-diamine.",
+        "Diacide à 10 carbones : $\\mathrm{HOOC{-}(CH_2)_8{-}COOH}$, l’acide décanedioïque."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (2,5 points)",
+     "enonce": "Formule semi-développée et nom d’un composé organique.\nSupport :\n1) Une solution aqueuse d’un acide carboxylique, comportant n atomes de carbone, a été obtenue par dissolution d’une masse $m=2{,}3$ g par litre de solution. On en prélève un volume $V=20$ mL, que l’on dose par une solution aqueuse d’hydroxyde de sodium de concentration $C=0{,}1$ mol.L$^{-1}$.\n2) On a versé, au point d’équivalence, un volume $V=10$ mL de la solution basique.\n3) Un composé organique C est obtenu par chauffage du produit de la réaction de l’acide carboxylique précédent sur une amine secondaire B de formule brute $\\mathrm{C_3H_9N}$.\nM(C) = 12 g/mol ; M(H) = 1 g/mol ; M(O) = 16 g/mol.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation-bilan de la réaction de dosage. (0,75 pt)",
+       "corrige": [
+        "$\\mathrm{R{-}COOH + HO^-}$ donne $\\mathrm{R{-}COO^- + H_2O}$.",
+        "La réaction est totale et rapide."
+       ]
+      },
+      {
+       "enonce": "2) Donne la formule semi-développée de l’acide carboxylique. (1 pt)",
+       "corrige": [
+        "À l’équivalence, $C_aV_a=CV_b$, donc $C_a=\\dfrac{0{,}1\\times10}{20}=0{,}05\\ \\text{mol.L}^{-1}$.",
+        "$M=\\dfrac{2{,}3}{0{,}05}=46\\ \\text{g.mol}^{-1}$.",
+        "$\\mathrm{C_nH_{2n}O_2}$ : $14n+32=46$, donc $n=1$. C’est l’acide méthanoïque $\\mathrm{H{-}COOH}$."
+       ]
+      },
+      {
+       "enonce": "3) Précise la formule semi-développée du composé C. (0,75 pt)",
+       "corrige": [
+        "La seule amine secondaire de formule $\\mathrm{C_3H_9N}$ est $\\mathrm{CH_3{-}NH{-}C_2H_5}$ (N-méthyléthanamine).",
+        "L’acide et l’amine donnent un sel, que le chauffage déshydrate en amide.",
+        "C : $\\mathrm{H{-}CO{-}N(CH_3){-}CH_2{-}CH_3}$, le N-éthyl-N-méthylméthanamide."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie 1 : solution aqueuse (4 points)",
+     "enonce": "Les parties 1 et 2 sont indépendantes et l’usage des calculatrices non programmables est autorisé.\nSupport : on mélange un volume $V_1=30$ cm$^3$ d’acide chlorhydrique de concentration $C_1=10^{-2}$ mol.L$^{-1}$ et un volume $V_2$ d’une solution d’hydroxyde de sodium de concentration $C_2=1{,}5\\times10^{-2}$ mol.L$^{-1}$. La solution obtenue a un pH très inférieur à 7.",
+     "questions": [
+      {
+       "enonce": "1) Écris les équations des réactions de dissociation dans l’eau. (1 pt)",
+       "corrige": [
+        "$\\mathrm{HCl + H_2O}$ donne $\\mathrm{H_3O^+ + Cl^-}$ (acide fort).",
+        "$\\mathrm{NaOH}$ donne $\\mathrm{Na^+ + HO^-}$ (base forte).",
+        "Autoprotolyse de l’eau : $\\mathrm{2\\,H_2O \\rightleftharpoons H_3O^+ + HO^-}$."
+       ]
+      },
+      {
+       "enonce": "2) Exprime les concentrations des différentes espèces chimiques en fonction du volume $V_2$ d’hydroxyde de sodium. (2 pts)",
+       "corrige": [
+        "On exprime $V_2$ en $\\text{cm}^3$. Le volume total est $30+V_2$.",
+        "$[\\mathrm{Cl^-}]=\\dfrac{C_1V_1}{V_1+V_2}=\\dfrac{0{,}3}{30+V_2}$ (en mol/L).",
+        "$[\\mathrm{Na^+}]=\\dfrac{C_2V_2}{V_1+V_2}=\\dfrac{0{,}015\\,V_2}{30+V_2}$.",
+        "Le pH est très inférieur à 7 : $[\\mathrm{HO^-}]$ est négligeable. L’électroneutralité donne $[\\mathrm{H_3O^+}]=[\\mathrm{Cl^-}]-[\\mathrm{Na^+}]$.",
+        "$[\\mathrm{H_3O^+}]=\\dfrac{0{,}3-0{,}015\\,V_2}{30+V_2}$.",
+        "$[\\mathrm{HO^-}]=\\dfrac{10^{-14}}{[\\mathrm{H_3O^+}]}$ (à 25 °C)."
+       ]
+      },
+      {
+       "enonce": "3) Détermine le volume $V_2$ lorsque pH = 2,5. (1 pt)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-2{,}5}\\approx 3{,}16\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "$3{,}16\\times10^{-3}(30+V_2)=0{,}3-0{,}015\\,V_2$.",
+        "$V_2=\\dfrac{0{,}3-0{,}0949}{0{,}01816}\\approx 11{,}3\\ \\text{cm}^3$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie 2 : ordre d’une réaction (2 points)",
+     "enonce": "Détermination de l’ordre d’une réaction.\nSupport : le chlorure d’éthyle réagit avec l’iodure de potassium en solution pour donner de l’iodure d’éthyle et le chlorure de potassium suivant l’équation bilan :\n$\\mathrm{C_2H_5Cl + KI \\to C_2H_5I + KCl}$\nLa vitesse initiale de la réaction est $V_0=5{,}44\\times10^{-7}$ mol.L$^{-1}$.s$^{-1}$, la constante de vitesse est $K=326{,}4\\times10^{-5}$ L.mol$^{-1}$.min$^{-1}$.\nLa concentration initiale de chacun des réactifs est $C_0=0{,}1$ mol.L$^{-1}$.",
+     "questions": [
+      {
+       "enonce": "1) Détermine l’ordre de la réaction. (1 pt)",
+       "corrige": [
+        "On écrit $v_0=kC_0^{\\,n}$, où $n$ est l’ordre global.",
+        "Même unité de temps : $k=\\dfrac{326{,}4\\times10^{-5}}{60}=5{,}44\\times10^{-5}\\ \\text{L.mol}^{-1}\\text{.s}^{-1}$.",
+        "$C_0^{\\,n}=\\dfrac{v_0}{k}=\\dfrac{5{,}44\\times10^{-7}}{5{,}44\\times10^{-5}}=10^{-2}$. Avec $C_0=0{,}1$, on trouve $n=2$.",
+        "La réaction est d’ordre 2 (ce que confirme l’unité de $k$)."
+       ]
+      },
+      {
+       "enonce": "2) Combien de temps faudrait-il pour que 60 % de la quantité initiale de chlorure d’éthyle soit transformée ? (1 pt)",
+       "corrige": [
+        "Les deux réactifs ont la même concentration $C$ à chaque instant : $-\\dfrac{dC}{dt}=kC^2$, donc $\\dfrac1C-\\dfrac1{C_0}=kt$.",
+        "Après 60 % de transformation, il reste $C=0{,}4\\times0{,}1=0{,}04\\ \\text{mol.L}^{-1}$.",
+        "$t=\\dfrac{25-10}{3{,}264\\times10^{-3}}\\approx 4{,}6\\times10^{3}\\ \\text{min}$, soit environ 76 h 36 min."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2025",
+   "titre": "Bac 2025 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté, la précision des raisonnements et la présentation seront prises en compte dans l’appréciation des copies (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Physique, I. Questions de cours (3,5 points)",
+     "enonce": "Réponds aux trois questions de cours de physique.",
+     "questions": [
+      {
+       "enonce": "1) Définis une cellule photoélectrique. (0,75 pt)",
+       "corrige": [
+        "Une cellule photoélectrique est un dispositif qui utilise l’effet photoélectrique pour transformer un signal lumineux en courant électrique.",
+        "Elle comporte une ampoule vide d’air avec deux électrodes : une cathode recouverte d’un métal photosensible, qui émet des électrons quand on l’éclaire, et une anode qui les recueille."
+       ]
+      },
+      {
+       "enonce": "2) Établis l’expression de la 3e loi de Kepler en fonction de $M_T$ (masse de la Terre) et $G$ (constante de gravitation universelle), puis en fonction de $R_T$ (rayon de la Terre) et $g_0$. (1,5 pt)",
+       "corrige": [
+        "On considère un satellite de masse $m$ en orbite circulaire de rayon $r$ autour de la Terre, étudié dans le référentiel géocentrique.",
+        "La seule force est l’attraction de la Terre, dirigée vers le centre : $\\dfrac{GM_Tm}{r^2}=m\\dfrac{v^2}{r}$, donc $v^2=\\dfrac{GM_T}{r}$.",
+        "La période est $T=\\dfrac{2\\pi r}{v}$, donc $T^2=\\dfrac{4\\pi^2r^2}{v^2}=\\dfrac{4\\pi^2r^3}{GM_T}$.",
+        "D’où la 3e loi : $\\dfrac{T^2}{r^3}=\\dfrac{4\\pi^2}{GM_T}$.",
+        "Au sol, $g_0=\\dfrac{GM_T}{R_T^2}$, donc $GM_T=g_0R_T^2$. Ainsi $\\dfrac{T^2}{r^3}=\\dfrac{4\\pi^2}{g_0R_T^2}$."
+       ]
+      },
+      {
+       "enonce": "3) Montre que la période de révolution d’une particule chargée en mouvement dans un champ magnétique uniforme est indépendante de sa vitesse. (1,25 pt)",
+       "corrige": [
+        "On suppose la vitesse initiale perpendiculaire à $\\vec B$ : la trajectoire est alors un cercle de rayon $R$ et le mouvement est uniforme.",
+        "La force de Lorentz est centripète : $|q|vB=m\\dfrac{v^2}{R}$, donc $R=\\dfrac{mv}{|q|B}$.",
+        "$T=\\dfrac{2\\pi R}{v}=\\dfrac{2\\pi m}{|q|B}$.",
+        "La vitesse $v$ n’apparaît plus : la période ne dépend que de $m$, $q$ et $B$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Physique, II. Exercice (3,5 points)",
+     "enonce": "Contexte : puissance et intensité d’un transformateur.\nSupport : les facteurs de puissance des circuits primaire et secondaire d’un transformateur en fonctionnement sont très voisins de l’unité. La tension efficace aux bornes du secondaire de ce transformateur, supposé parfait (idéal), est $U_2=120$ V, l’intensité efficace du courant qui y circule est $I_2=20$ A. La tension efficace aux bornes du primaire est $2\\times10^{4}$ V.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la puissance à la sortie du transformateur. (1 pt)",
+       "corrige": [
+        "$P_2=U_2I_2\\cos\\varphi_2$ avec $\\cos\\varphi_2\\approx1$.",
+        "$P_2=120\\times20=2\\,400\\ \\text{W}$."
+       ]
+      },
+      {
+       "enonce": "2) Trouve l’intensité du courant dans le primaire. (1 pt)",
+       "corrige": [
+        "Le transformateur est parfait : il n’y a pas de pertes, donc $P_1=P_2$. Avec $\\cos\\varphi_1\\approx1$, $P_1=U_1I_1$.",
+        "$I_1=\\dfrac{P_2}{U_1}=\\dfrac{2\\,400}{2\\times10^4}=0{,}12\\ \\text{A}$."
+       ]
+      },
+      {
+       "enonce": "3) Le transformateur est-il éleveur ou abaisseur de tension ? Justifie ta réponse. (1,5 pt)",
+       "corrige": [
+        "Le rapport de transformation est $m=\\dfrac{U_2}{U_1}=\\dfrac{120}{2\\times10^4}=6\\times10^{-3}$.",
+        "Comme $m<1$, c’est-à-dire $U_2<U_1$, le transformateur est abaisseur de tension."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, I. Questions de cours (2,5 points)",
+     "enonce": "Réponds aux trois questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Définis une oxydation ménagée. (0,75 pt)",
+       "corrige": [
+        "C’est une oxydation douce d’un composé organique qui conserve sa chaîne carbonée. Seul le groupe fonctionnel est transformé.",
+        "Exemple : l’oxydation ménagée d’un alcool primaire donne un aldéhyde, puis un acide carboxylique."
+       ]
+      },
+      {
+       "enonce": "2) Définis un facteur d’équilibre chimique puis cite deux facteurs d’équilibre ayant une influence sur un système en équilibre chimique. (1 pt)",
+       "corrige": [
+        "Un facteur d’équilibre est une grandeur dont la modification peut rompre l’équilibre et le déplacer vers un nouvel état.",
+        "Exemples : la température et la pression (pour un système avec des gaz). La concentration d’un constituant en est un autre."
+       ]
+      },
+      {
+       "enonce": "3) Cite deux inconvénients de l’utilisation des engrais. (0,75 pt)",
+       "corrige": [
+        "Utilisés en excès, les engrais polluent les eaux : les nitrates passent dans les nappes d’eau potable.",
+        "Ils provoquent la prolifération des algues dans les mares et les rivières (eutrophisation), ce qui prive les poissons de dioxygène."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, II. Exercice (3,5 points)",
+     "enonce": "Contexte : acides $\\alpha$-aminés et protéines.\nSupport :\n1) L’acide $\\alpha$-aminé A, de formule semi-développée $\\mathrm{CH_3{-}CH(CH_3){-}CH(NH_2){-}COOH}$, fait partie des vingt principaux acides $\\alpha$-aminés des organismes vivants.\n2) On réalise la réaction de condensation d’un acide $\\alpha$-aminé B de formule semi-développée $\\mathrm{R{-}CH(NH_2){-}COOH}$ sur l’acide $\\alpha$-aminé A (R est un groupe alkyle ou un atome d’hydrogène). On ne tiendra pas compte dans cette partie de l’isomérie optique et on ne considérera que les réactions possibles entre A et B. La masse molaire de chaque dipeptide obtenu est $M=174$ g.mol$^{-1}$.\n3) La décarboxylation de l’acide $\\alpha$-aminé A conduit à un composé C.",
+     "questions": [
+      {
+       "enonce": "1) Donne dans la nomenclature officielle le nom de l’acide $\\alpha$-aminé A. (0,75 pt)",
+       "corrige": [
+        "La chaîne principale compte 4 carbones à partir du groupe $\\mathrm{COOH}$ (carbone 1). $\\mathrm{NH_2}$ est sur le carbone 2, $\\mathrm{CH_3}$ sur le carbone 3.",
+        "A est l’acide 2-amino-3-méthylbutanoïque (la valine)."
+       ]
+      },
+      {
+       "enonce": "2-1) Écris les équations des réactions mises en jeu et encadre la liaison peptidique pour chaque dipeptide. (1,25 pt)",
+       "corrige": [
+        "Il faut d’abord trouver B (voir 2-2) : c’est la glycine $\\mathrm{H_2N{-}CH_2{-}COOH}$. Notons $\\mathrm{Z=(CH_3)_2CH}$ le groupe porté par A.",
+        "Premier cas, le $\\mathrm{COOH}$ de A réagit avec le $\\mathrm{NH_2}$ de B :",
+        "$\\mathrm{H_2N{-}CH(Z){-}COOH + H_2N{-}CH_2{-}COOH}$ donne $\\mathrm{H_2O}$ et le dipeptide ci-dessous.",
+        "$\\mathrm{H_2N{-}CH(Z){-}\\boxed{CO{-}NH}{-}CH_2{-}COOH}$",
+        "Second cas, le $\\mathrm{COOH}$ de B réagit avec le $\\mathrm{NH_2}$ de A :",
+        "$\\mathrm{H_2N{-}CH_2{-}COOH + H_2N{-}CH(Z){-}COOH}$ donne $\\mathrm{H_2O}$ et le dipeptide ci-dessous.",
+        "$\\mathrm{H_2N{-}CH_2{-}\\boxed{CO{-}NH}{-}CH(Z){-}COOH}$"
+       ]
+      },
+      {
+       "enonce": "2-2) Donne le nom de l’acide $\\alpha$-aminé B dans la nomenclature officielle. (0,75 pt)",
+       "corrige": [
+        "La condensation s’écrit : A + B donne dipeptide + eau. Donc $M=M_A+M_B-18$.",
+        "$A$ est $\\mathrm{C_5H_{11}NO_2}$ : $M_A=117\\ \\text{g.mol}^{-1}$. Donc $M_B=174+18-117=75\\ \\text{g.mol}^{-1}$.",
+        "Pour $\\mathrm{R{-}CH(NH_2){-}COOH}$, $M_B=M_R+74$, donc $M_R=1$ : R est un atome d’hydrogène.",
+        "B est l’acide 2-aminoéthanoïque (la glycine)."
+       ]
+      },
+      {
+       "enonce": "3) Donne la formule semi-développée du composé C. (0,75 pt)",
+       "corrige": [
+        "La décarboxylation enlève une molécule de $\\mathrm{CO_2}$ au groupe carboxyle.",
+        "C est l’amine $\\mathrm{(CH_3)_2CH{-}CH_2{-}NH_2}$ (2-méthylpropan-1-amine)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie I (2,5 points)",
+     "enonce": "Les parties I et II sont indépendantes et l’usage de la calculatrice non programmable est autorisé.\nContexte : détermination de la formule d’un acide carboxylique.\nSupport :\n1) On dispose de 123,2 g d’une solution d’acide carboxylique ramifié. Elle absorbe à l’aide d’un dispositif approprié un volume de 33,6 L d’ammoniac gazeux à l’équivalence. Par évaporation à sec, on obtient une solution A. Le volume molaire dans les conditions de l’expérience est $V_m=24$ L.\n2) On chauffe fortement et suffisamment longtemps la solution A, on observe un dégagement de vapeur d’eau et formation d’un composé organique B.\n3) Le composé B peut être obtenu à partir d’un chlorure d’acyle.",
+     "questions": [
+      {
+       "enonce": "1) Trouve la formule semi-développée de l’acide carboxylique. (0,75 pt)",
+       "corrige": [
+        "Les 123,2 g sont traités comme de l’acide pur. À l’équivalence, une mole d’acide réagit avec une mole de $\\mathrm{NH_3}$ : $n=\\dfrac{33{,}6}{24}=1{,}4\\ \\text{mol}$.",
+        "$M=\\dfrac{123{,}2}{1{,}4}=88\\ \\text{g.mol}^{-1}$.",
+        "Acide saturé $\\mathrm{C_nH_{2n}O_2}$ : $14n+32=88$, donc $n=4$.",
+        "L’acide est ramifié : c’est l’acide 2-méthylpropanoïque $\\mathrm{(CH_3)_2CH{-}COOH}$."
+       ]
+      },
+      {
+       "enonce": "2) Trouve la fonction chimique de B. (0,75 pt)",
+       "corrige": [
+        "L’acide et l’ammoniac donnent un carboxylate d’ammonium : $\\mathrm{(CH_3)_2CH{-}COO^- + NH_4^+}$.",
+        "Chauffé fortement, ce sel perd une molécule d’eau : $\\mathrm{(CH_3)_2CH{-}COONH_4}$ donne $\\mathrm{(CH_3)_2CH{-}CONH_2 + H_2O}$.",
+        "B est un amide : le 2-méthylpropanamide."
+       ]
+      },
+      {
+       "enonce": "3) Donne la formule semi-développée et le nom du chlorure d’acyle. (1 pt)",
+       "corrige": [
+        "Le chlorure d’acyle doit avoir la même chaîne carbonée que B. Avec l’ammoniac, il donne directement l’amide.",
+        "C’est le chlorure de 2-méthylpropanoyle : $\\mathrm{(CH_3)_2CH{-}COCl}$.",
+        "$\\mathrm{(CH_3)_2CH{-}COCl + 2\\,NH_3}$ donne $\\mathrm{(CH_3)_2CH{-}CONH_2 + NH_4Cl}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Chimie, III. Problème, partie II (2,5 points)",
+     "enonce": "Contexte : calcul de la constante d’acidité et de la quantité de matière.\nSupport :\n1) L’acide méthanoïque est un acide organique de formule $\\mathrm{HCOOH}$ ; sa base conjuguée est l’ion méthanoate.\n2) Le $pK_a$ du couple acide-base correspondant à l’acide méthanoïque est 3,8.\n3) On désire préparer une solution d’acide méthanoïque de pH = 2,6.",
+     "questions": [
+      {
+       "enonce": "1) Écris l’équation de la réaction correspondant à sa mise en solution dans l’eau. (0,75 pt)",
+       "corrige": [
+        "$\\mathrm{HCOOH + H_2O \\rightleftharpoons HCOO^- + H_3O^+}$.",
+        "C’est un acide faible : la réaction est limitée."
+       ]
+      },
+      {
+       "enonce": "2) Calcule la valeur de la constante d’acidité $K_a$ du couple acide/base. (0,75 pt)",
+       "corrige": [
+        "$K_a=10^{-pK_a}=10^{-3{,}8}\\approx 1{,}58\\times10^{-4}$."
+       ]
+      },
+      {
+       "enonce": "3) Calcule la quantité de matière d’acide qui a été dissoute par litre de solution. (1 pt)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-2{,}6}\\approx 2{,}51\\times10^{-3}\\ \\text{mol.L}^{-1}$. On néglige $[\\mathrm{OH^-}]$, donc $[\\mathrm{HCOO^-}]\\approx[\\mathrm{H_3O^+}]$.",
+        "$K_a=\\dfrac{[\\mathrm{H_3O^+}][\\mathrm{HCOO^-}]}{[\\mathrm{HCOOH}]}$, donc $[\\mathrm{HCOOH}]=\\dfrac{(2{,}51\\times10^{-3})^2}{1{,}58\\times10^{-4}}\\approx 3{,}98\\times10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "Conservation : $C=[\\mathrm{HCOOH}]+[\\mathrm{HCOO^-}]\\approx 3{,}98\\times10^{-2}+0{,}25\\times10^{-2}=4{,}23\\times10^{-2}\\ \\text{mol.L}^{-1}$.",
+        "Il faut donc dissoudre environ $4{,}2\\times10^{-2}$ mol d’acide par litre de solution."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSEXP-physique-chimie--s-bac-2026",
+   "titre": "Bac 2026 : physique-chimie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/physique-chimie/12-SCIENCES-EXPERIMENTALES-TSEXP/BAC/BK_BAC-PHY-CHI-TSExp-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "La qualité de la rédaction, la clarté et la précision des raisonnements, l’utilisation correcte des formules et la présentation seront prises en compte dans l’appréciation des copies.",
+    "Critère de perfectionnement : la présentation de la copie (propreté, lisibilité, précision) et la qualité de la langue (2 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "A. Questions de cours : physique (3 points)",
+     "enonce": "1) Un électron de masse m en mouvement rectiligne uniforme pénètre avec la vitesse $\\vec V_0$ dans un domaine de l’espace où règne un champ électrique $\\vec E$ ou un champ magnétique $\\vec B$, tous deux uniformes. On admettra que l’électron est soumis aux lois de la mécanique non relativiste.\nLes deux situations a) et b) sont schématisées sur la figure.",
+     "figures": [
+      {
+       "src": "annales/pc2026-1.webp",
+       "alt": "Deux schémas. a) Champ E vertical dirigé vers le bas, vitesse V0 horizontale vers la droite. b) Champ B perpendiculaire à la feuille et rentrant, vitesse V0 horizontale vers la droite."
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1) Pour les situations schématisées a) et b), donne l’expression de l’accélération $\\vec a$ en fonction de $\\vec E$ ou de $\\vec B$. (1,5 pt)",
+       "corrige": [
+        "On étudie l’électron, de masse $m$ et de charge $q=-e$, dans un référentiel supposé galiléen. Son poids est négligeable devant la force électrique ou magnétique.",
+        "a) Champ électrique : la force est $\\vec F=q\\vec E=-e\\vec E$. La deuxième loi de Newton donne $m\\vec a=-e\\vec E$, donc $\\vec a=-\\dfrac{e}{m}\\vec E$.",
+        "$\\vec a$ a le sens contraire de $\\vec E$ : ici, $\\vec E$ est dirigé vers le bas, donc l’électron est dévié vers le haut. Le vecteur $\\vec a$ est constant et la trajectoire est une parabole.",
+        "b) Champ magnétique : la force de Lorentz est $\\vec F=q\\vec V\\wedge\\vec B=-e\\vec V\\wedge\\vec B$, donc $\\vec a=-\\dfrac{e}{m}\\vec V\\wedge\\vec B$.",
+        "À l’entrée, $\\vec V=\\vec V_0$. Avec $\\vec B$ qui rentre dans la feuille et $\\vec V_0$ vers la droite, l’accélération est d’abord dirigée vers le bas. Sa valeur est $a=\\dfrac{eV_0B}{m}$, car $\\vec V_0$ est perpendiculaire à $\\vec B$. Le mouvement est circulaire uniforme."
+       ]
+      },
+      {
+       "enonce": "2) Définis : un courant alternatif, un spectre lumineux. (1,5 pt)",
+       "corrige": [
+        "Courant alternatif : courant électrique dont le sens change périodiquement et dont la valeur moyenne est nulle. Le plus courant est le courant sinusoïdal $i=I_m\\cos(\\omega t+\\varphi)$.",
+        "Spectre lumineux : ensemble des radiations (chacune repérée par sa longueur d’onde) obtenues quand on décompose une lumière avec un prisme ou un réseau."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "A. Questions de cours : chimie (3 points)",
+     "enonce": "Réponds aux deux questions de cours de chimie.",
+     "questions": [
+      {
+       "enonce": "1) Décris l’action de la liqueur de Fehling sur le glucose. (0,75 pt)",
+       "corrige": [
+        "Le glucose possède une fonction aldéhyde, qui est réductrice. La liqueur de Fehling contient des ions cuivre II $\\mathrm{Cu^{2+}}$ (bleus) en milieu basique.",
+        "À chaud, on observe un précipité rouge brique d’oxyde de cuivre I $\\mathrm{Cu_2O}$. Le glucose est oxydé en ion gluconate.",
+        "$\\mathrm{CH_2OH{-}(CHOH)_4{-}CHO + 2\\,Cu^{2+} + 5\\,OH^-}$ donne $\\mathrm{CH_2OH{-}(CHOH)_4{-}COO^- + Cu_2O + 3\\,H_2O}$."
+       ]
+      },
+      {
+       "enonce": "2) Définis : la variance d’un équilibre chimique, la polycondensation, une réaction infiniment lente. (2,25 pts)",
+       "corrige": [
+        "Variance d’un équilibre : nombre de paramètres intensifs indépendants (température, pression, concentrations) que l’on peut fixer librement sans rompre l’équilibre.",
+        "Polycondensation : réaction qui forme une macromolécule par une suite de condensations entre des molécules portant au moins deux groupes fonctionnels, avec élimination de petites molécules, souvent de l’eau.",
+        "Réaction infiniment lente : réaction si lente qu’on n’observe aucune évolution du système pendant la durée de l’observation, même après des jours ou des mois."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 1 (4 points)",
+     "enonce": "Étude d’un capteur photoélectrique.\nCompétences visées : identifier et mobiliser des connaissances scientifiques ; exploiter des relations mathématiques en physique ; analyser une situation physique (vérifier si une condition est remplie ou non).\nContexte : dans un laboratoire de recherche en énergie solaire, une équipe travaille sur un capteur capable de détecter les rayonnements ultraviolets afin d’optimiser le rendement de certains dispositifs photovoltaïques.\nSupport : pour tester leur prototype, les chercheurs utilisent une source de lumière ultraviolette de longueur d’onde $\\lambda=300$ nm dirigée vers la surface d’un matériau métallique spécialement choisi. Ce métal possède un travail d’extraction $W_S=3{,}2\\times10^{-19}$ J.\nLors de l’expérience, on observe que des électrons sont éjectés de la surface du métal sous l’effet du rayonnement incident.\nDonnées : constante de Planck $h=6{,}62\\times10^{-34}$ J.s ; masse de l’électron $m_e=9{,}1\\times10^{-31}$ kg ; célérité de la lumière dans le vide $c=3\\times10^{8}$ m.s$^{-1}$.\nConsigne 1 : analyse énergétique du photon et condition d’émission.\nConsigne 2 : énergie cinétique et vitesse d’émission des électrons.",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) Calcule l’énergie du rayonnement ultraviolet utilisé dans l’expérience. (1 pt)",
+       "corrige": [
+        "L’énergie d’un photon est $E=h\\nu=\\dfrac{hc}{\\lambda}$, avec $\\lambda=300\\ \\text{nm}=3{,}00\\times10^{-7}\\ \\text{m}$.",
+        "$E=\\dfrac{6{,}62\\times10^{-34}\\times3\\times10^{8}}{3{,}00\\times10^{-7}}=6{,}62\\times10^{-19}\\ \\text{J}$, soit environ $4{,}14\\ \\text{eV}$."
+       ]
+      },
+      {
+       "enonce": "1-2) Justifie si les électrons sont effectivement arrachés du métal. (1 pt)",
+       "corrige": [
+        "L’effet photoélectrique a lieu si l’énergie d’un photon est au moins égale au travail d’extraction : $E\\ge W_S$.",
+        "Ici $E=6{,}62\\times10^{-19}\\ \\text{J}$ et $W_S=3{,}2\\times10^{-19}\\ \\text{J}$. Comme $E>W_S$, les électrons sont bien arrachés du métal."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) Détermine l’énergie cinétique maximale des électrons. (1 pt)",
+       "corrige": [
+        "Le photon cède son énergie à un électron : une partie sert à l’extraire, le reste devient de l’énergie cinétique.",
+        "$E_{c\\,max}=E-W_S=6{,}62\\times10^{-19}-3{,}2\\times10^{-19}=3{,}42\\times10^{-19}\\ \\text{J}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Calcule la vitesse avec laquelle les électrons quittent la surface du métal. (1 pt)",
+       "corrige": [
+        "Il s’agit de la vitesse maximale : $E_{c\\,max}=\\dfrac12 m_e v^2$, donc $v=\\sqrt{\\dfrac{2E_{c\\,max}}{m_e}}$.",
+        "$v=\\sqrt{\\dfrac{2\\times3{,}42\\times10^{-19}}{9{,}1\\times10^{-31}}}\\approx 8{,}67\\times10^{5}\\ \\text{m.s}^{-1}$.",
+        "Cette vitesse est très petite devant $c$ : la mécanique classique convient."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 2 (4 points)",
+     "enonce": "Analyse d’un arôme naturel.\nCompétences visées : exploiter un dosage acido-basique ; identifier une structure moléculaire à partir de données expérimentales ; comprendre et utiliser la notion de chiralité.\nContexte : une parfumerie cherche à identifier un composé responsable d’une odeur agréable présente dans un extrait naturel utilisé en cosmétique.\nSupport : ce composé, noté A, est supposé être un ester de formule générale $\\mathrm{R{-}COOR'}$ où R et R’ sont des groupes alkyles.\nInformations utiles :\nLa masse molaire de l’ester A est 116 g/mol.\nPar hydrolyse, cet ester se décompose en deux composés B et C.\nLe composé B est un acide carboxylique.\nLe composé C présente une particularité : il existe sous deux configurations énantiomères.\nOn prélève 1,5 g de B que l’on dissout dans l’eau. On dose cette solution avec une solution d’hydroxyde de sodium de concentration $C_b=2$ mol.L$^{-1}$. L’équivalence est atteinte pour un volume versé $V=12{,}5$ mL de la solution d’hydroxyde de sodium.\nEn vous appuyant sur vos connaissances en chimie organique et sur les données expérimentales, vous devez aider la parfumerie à identifier le composé A.\nDonnées en g.mol$^{-1}$ : M(C) = 12 ; M(O) = 16 ; M(H) = 1.\nConsigne 1 : identification du composé B.\nConsigne 2 : identification de l’ester A.",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) Écris l’équation bilan de la réaction d’hydrolyse d’un ester. (0,75 pt)",
+       "corrige": [
+        "L’hydrolyse d’un ester donne un acide carboxylique et un alcool :",
+        "$\\mathrm{R{-}COOR' + H_2O \\rightleftharpoons R{-}COOH + R'{-}OH}$.",
+        "La réaction est lente et limitée. Ici, B est l’acide et C est l’alcool."
+       ]
+      },
+      {
+       "enonce": "1-2) Trouve la formule semi-développée de B. (1 pt)",
+       "corrige": [
+        "À l’équivalence du dosage, $n_B=n_{NaOH}=C_bV=2\\times12{,}5\\times10^{-3}=2{,}5\\times10^{-2}\\ \\text{mol}$.",
+        "$M_B=\\dfrac{m}{n_B}=\\dfrac{1{,}5}{2{,}5\\times10^{-2}}=60\\ \\text{g.mol}^{-1}$.",
+        "Un acide carboxylique saturé a pour formule $\\mathrm{C_nH_{2n}O_2}$, donc $14n+32=60$ et $n=2$.",
+        "B est l’acide éthanoïque : $\\mathrm{CH_3{-}COOH}$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) Détermine la formule semi-développée de C. (0,75 pt)",
+       "corrige": [
+        "L’ester est saturé : $\\mathrm{C_nH_{2n}O_2}$ avec $14n+32=116$, donc $n=6$. L’ester A est $\\mathrm{C_6H_{12}O_2}$.",
+        "B possède 2 carbones, donc C est un alcool à $6-2=4$ carbones : $\\mathrm{C_4H_{10}O}$.",
+        "C a deux énantiomères : sa molécule possède un carbone asymétrique, lié à quatre groupes différents. Parmi les alcools en $\\mathrm{C_4}$, seul le butan-2-ol convient.",
+        "C : $\\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$. Le carbone 2 porte $\\mathrm{H}$, $\\mathrm{OH}$, $\\mathrm{CH_3}$ et $\\mathrm{C_2H_5}$."
+       ]
+      },
+      {
+       "enonce": "2-2) Donne la formule semi-développée et le nom de l’ester A. (1,5 pt)",
+       "corrige": [
+        "A vient de l’acide éthanoïque et du butan-2-ol :",
+        "$\\mathrm{CH_3{-}COO{-}CH(CH_3){-}CH_2{-}CH_3}$.",
+        "A est l’éthanoate de 1-méthylpropyle (appelé aussi éthanoate de butan-2-yle).",
+        "Vérification : $M(\\mathrm{C_6H_{12}O_2})=72+12+32=116\\ \\text{g.mol}^{-1}$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "B. Situation 3 (4 points)",
+     "enonce": "Préparation d’une solution tampon.\nCompétences visées : utiliser une valeur de pH pour déterminer la concentration des ions ; appliquer la définition du $pK_a$ ; écrire l’équilibre acido-basique en solution aqueuse ; utiliser les lois générales des solutions aqueuses (électroneutralité, conservation de la matière) ; ajuster les proportions acide/base pour atteindre un pH donné.\nContexte : dans un laboratoire pharmaceutique, une équipe travaille sur la mise au point d’un collyre (solution ophtalmique) dont le pH doit être maintenu stable afin d’éviter toute irritation oculaire. Pour cela, on souhaite préparer une solution tampon à base d’acide méthanoïque et de son ion conjugué.\nSupport : un technicien prépare d’abord une solution aqueuse S en dissolvant de l’acide méthanoïque pur dans de l’eau distillée. La concentration molaire de la solution obtenue est de 0,1 mol.L$^{-1}$. Une mesure au pH-mètre indique que le pH de cette solution est 2,4.\nLe technicien souhaite ensuite transformer cette solution en une solution tampon efficace sans modifier le volume total (maintenu à 1 L), en ajoutant une quantité précise de méthanoate de sodium solide.\nOn donne en g.mol$^{-1}$ : M(Na) = 23 ; M(C) = 12 ; M(O) = 16 ; M(H) = 1.\nConsigne 1 : analyse de la solution initiale et validation d’un paramètre clé.\nConsigne 2 : obtention de la solution tampon.",
+     "questions": [
+      {
+       "enonce": "Consigne 1, 1-1) Calcule la concentration molaire volumique de $\\mathrm{H_3O^+}$ et de $\\mathrm{HCOOH}$ dans la solution aqueuse d’acide méthanoïque. (1,5 pt)",
+       "corrige": [
+        "$[\\mathrm{H_3O^+}]=10^{-pH}=10^{-2{,}4}\\approx 3{,}98\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "$[\\mathrm{OH^-}]=\\dfrac{10^{-14}}{[\\mathrm{H_3O^+}]}\\approx 2{,}5\\times10^{-12}\\ \\text{mol.L}^{-1}$ : on le néglige.",
+        "Électroneutralité : $[\\mathrm{H_3O^+}]=[\\mathrm{HCOO^-}]+[\\mathrm{OH^-}]$, donc $[\\mathrm{HCOO^-}]\\approx 3{,}98\\times10^{-3}\\ \\text{mol.L}^{-1}$.",
+        "Conservation de la matière : $[\\mathrm{HCOOH}]+[\\mathrm{HCOO^-}]=0{,}1$, donc $[\\mathrm{HCOOH}]\\approx 0{,}1-0{,}004=9{,}6\\times10^{-2}\\ \\text{mol.L}^{-1}$."
+       ]
+      },
+      {
+       "enonce": "1-2) Vérifie, à partir des résultats précédents, que le $pK_a$ du couple acide méthanoïque / ion méthanoate est bien égal à 3,8. (0,75 pt)",
+       "corrige": [
+        "$pK_a=pH-\\log\\dfrac{[\\mathrm{HCOO^-}]}{[\\mathrm{HCOOH}]}$.",
+        "$pK_a=2{,}4-\\log\\dfrac{3{,}98\\times10^{-3}}{9{,}60\\times10^{-2}}\\approx 2{,}4+1{,}38=3{,}78$, soit $3{,}8$."
+       ]
+      },
+      {
+       "enonce": "Consigne 2, 2-1) Cite les propriétés d’une solution tampon. (1 pt)",
+       "corrige": [
+        "Le pH d’une solution tampon varie très peu quand on ajoute une petite quantité d’acide fort.",
+        "Il varie très peu quand on ajoute une petite quantité de base forte.",
+        "Il varie très peu quand on la dilue modérément."
+       ]
+      },
+      {
+       "enonce": "2-2) Détermine la masse de méthanoate de sodium à ajouter à la solution S pour obtenir un litre de solution tampon S’. (0,75 pt)",
+       "corrige": [
+        "L’énoncé ne donne pas le pH voulu pour S’. On choisit le tampon le plus efficace : $[\\mathrm{HCOO^-}]=[\\mathrm{HCOOH}]$, c’est-à-dire $pH=pK_a=3{,}8$.",
+        "On ajoute $n$ mol de $\\mathrm{HCOONa}$ dans $1$ L. Avec l’électroneutralité $[\\mathrm{Na^+}]+[\\mathrm{H_3O^+}]=[\\mathrm{HCOO^-}]$ et la conservation $[\\mathrm{HCOOH}]+[\\mathrm{HCOO^-}]=0{,}1+n$, on trouve $n=0{,}1-2[\\mathrm{H_3O^+}]$.",
+        "$[\\mathrm{H_3O^+}]=10^{-3{,}8}\\approx 1{,}6\\times10^{-4}\\ \\text{mol.L}^{-1}$, donc $n\\approx 9{,}97\\times10^{-2}\\ \\text{mol}$.",
+        "$M(\\mathrm{HCOONa})=1+12+2\\times16+23=68\\ \\text{g.mol}^{-1}$, donc $m=nM\\approx 6{,}8\\ \\text{g}$."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -2925,5 +2925,709 @@
    "groupe": "L’homme et le monde"
   }
  ],
- "sujets": []
+ "sujets": [
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2017",
+   "titre": "Bac 2017 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2017,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2017.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "De plus en plus des tâches humaines sont conférées à la machine.",
+     "questions": [
+      {
+       "enonce": "L’homme doit-il craindre que les machines travaillent pour lui ?",
+       "corrige": [
+        "Analyse du sujet : Une machine exécute des opérations à la place de l’homme ; certaines le font aujourd’hui avec une part d’autonomie. Craindre : redouter un mal. « Doit-il » : a-t-il de bonnes raisons ? « Pour lui » : à son service, mais aussi à sa place.",
+        "Problématique : La machine libère-t-elle l’homme du travail pénible, ou le menace-t-elle dans son emploi, ses capacités et sa liberté ?",
+        "Première partie : des raisons d’espérer. Le moulin épargne aux femmes de longues heures de pilage ; les machines réduisent la peine et les accidents et augmentent la production. Aristote imaginait que, si les navettes tissaient seules, les maîtres n’auraient plus besoin d’esclaves.",
+        "Deuxième partie : des raisons de craindre. Chômage, métiers qui disparaissent, travail répétitif au rythme de la machine, perte de savoir-faire, dépendance. Marx note que la machine, sous la loi du profit, peut asservir l’ouvrier qu’elle devait soulager.",
+        "Troisième partie : la question est celle de l’organisation. La crainte porte moins sur la machine que sur ceux qui la possèdent et la dirigent. Former les travailleurs, partager les gains, garder à l’homme les décisions graves. Libéré de certaines tâches, l’homme peut créer, soigner, enseigner.",
+        "Introduction rédigée : Moulins, tracteurs, ordinateurs : les machines font de plus en plus de travaux à notre place. Faut-il s’en réjouir ou le craindre ? Nous verrons ce qu’elles apportent, puis les dangers, enfin ce qui dépend de nos choix.",
+        "Conclusion rédigée : L’homme n’a pas à craindre la machine en elle-même, mais un usage qui l’écarterait ou le soumettrait. Bien organisée, elle peut le libérer. Il lui reste à décider à quoi il emploiera cette liberté."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "La modernité est souvent récusée au profit de l’état de nature, d’où une certaine préférence pour le bio dans l’alimentation.",
+     "questions": [
+      {
+       "enonce": "Tout ce qui est naturel est-il normal ?",
+       "corrige": [
+        "Analyse du sujet : Naturel : qui existe sans intervention humaine, ou qui est inné. Normal : conforme à une règle, soit la plus fréquente, soit celle qui doit être. La modernité : le monde transformé par la science et la technique. « Tout » : cherche des contre-exemples.",
+        "Problématique : La nature fournit-elle la règle de ce qui est bon et acceptable ?",
+        "Première partie : pourquoi on le croit. La nature semble ordonnée ; des produits sans traitements chimiques paraissent plus sûrs ; les stoïciens invitent à vivre selon la nature. La pollution nourrit cette confiance.",
+        "Deuxième partie : le naturel n’est pas toujours normal. La maladie, des poisons de plantes, les catastrophes sont naturels. Si normal veut dire bon, la violence instinctive ne l’est pas pour autant. Et le non naturel peut être normal : se vêtir, lire, se vacciner.",
+        "Troisième partie : la norme vient du jugement humain. Canguilhem montre que la vie elle-même a des normes, mais distinguer santé et maladie ne se réduit pas à une moyenne. En morale, les règles se discutent. Préférer le bio peut être sensé si l’on a des raisons vérifiées, non parce que le mot naturel suffit.",
+        "Introduction rédigée : Beaucoup se méfient de la vie moderne et préfèrent ce qui est naturel, surtout dans leur assiette. Comme si le naturel était la règle. Tout ce qui est naturel est-il normal ? Nous examinerons les raisons de le penser, puis des objections, enfin l’origine des normes.",
+        "Conclusion rédigée : Le naturel n’est pas automatiquement normal ni bon, et l’artificiel n’est pas forcément mauvais. C’est la raison, informée par les faits, qui doit juger. Respecter la nature ne dispense pas de réfléchir."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nExplique ce texte sur cette forme spécifique au sujet du chef juste, pour d’abord éclairer son objet, ensuite argumenter sa thèse et enfin en mesurer les limites éventuelles en fonction du problème philosophique auquel il tente de répondre :\nL’homme est un animal qui du moment où il vit parmi d’autres individus de son espèce, a besoin d’un maître. Car il abuse à coup sûr de sa liberté à l’égard de ses semblables ; et, quiconque, en tant que créature raisonnable, il souhaite une loi qui limite la liberté de tous, son penchant animal à l’égoïsme l’incite toutefois à se réserver, dans toute la mesure du possible, un régime d’exception pour lui-même. Il lui faut donc un maître qui batte en brèche sa volonté particulière et le force à obéir à une volonté universellement valable, grâce à laquelle chacun puisse être libre.\nMais où va-t-il trouver ce maître ? Nulle part ailleurs que dans l’espèce humaine. Or, ce maître, à son tour, est, tout comme lui un animal qui a besoin d’un maître. De quelque façon qu’il s’y prenne, on ne conçoit vraiment pas comment il pourrait se procurer, pour établir la justice publique, un chef juste lui-même : soit qu’il choisisse à cet effet une personne unique, soit qu’il s’adresse à une élite de personnes triées au sein d’une société. Car chacune d’elles abusera toujours de la liberté si elle n’a personne au-dessus d’elle pour imposer vis-à-vis d’elle-même l’autorité des lois.\nKant, Idée d’une histoire universelle du point de vue cosmopolitique, dans Philosophie de l’histoire, page 67, Aubier\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : Une erreur figure dans le document : « quiconque, en tant que créature raisonnable » doit se comprendre comme « quoique, en tant que créature raisonnable ». L’objet est le chef juste. Thèse : l’homme a besoin d’un maître, mais il est presque impossible de trouver un maître lui-même juste, puisque c’est un homme. Étapes : 1. besoin d’un maître à cause de l’abus de liberté ; 2. conflit entre raison et égoïsme ; 3. rôle du maître : faire obéir à une volonté universelle qui rend libre ; 4. impasse : le maître a besoin d’un maître, qu’il soit seul ou membre d’une élite.",
+        "Problématique : Peut-il exister un chef juste parmi des hommes tous portés à l’abus ?",
+        "Première partie : éclairer l’objet. Le maître est le pouvoir qui fait respecter la loi. La liberté dont il s’agit n’est pas le caprice : c’est celle de tous sous une même règle. Exemple : sans arbitre, chaque joueur jugerait en sa faveur.",
+        "Deuxième partie : argumenter la thèse. L’expérience montre que celui qui souhaite la règle pour les autres cherche l’exception pour lui. Celui qui gouverne n’a pas une autre nature ; le pouvoir lui donne même plus d’occasions. Ni le choix d’un seul ni celui d’un petit groupe ne supprime la difficulté.",
+        "Troisième partie : mesurer les limites. La thèse peut décourager ou sembler oublier les chefs intègres. Une solution n’est pas un maître parfait mais un contrôle mutuel : séparation des pouvoirs, lois au-dessus des gouvernants, élections, presse. L’éducation morale peut aussi former à la justice. Kant présente lui-même la tâche comme très difficile, dont on approche seulement.",
+        "Introduction rédigée : Nous voulons un chef juste, qui fasse respecter la loi sans la violer. Kant, dans ce passage, montre que l’homme a besoin d’un maître, puis que ce maître est un homme. Un chef juste est-il possible ? Nous éclairerons l’objet du texte, argumenterons sa thèse, puis en mesurerons les limites.",
+        "Conclusion rédigée : Selon le texte, la justice ne peut attendre un chef naturellement parfait. Elle exige que nul ne soit au-dessus des lois, pas même celui qui les applique. Cet idéal reste à construire, avec des institutions et des citoyens vigilants."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2018",
+   "titre": "Bac 2018 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2018,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2018.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "En te référant aux réalités politico-économiques de l’Afrique actuelle, discute cette problématique :",
+     "questions": [
+      {
+       "enonce": "La démocratie échappe-t-elle à la corruption ?",
+       "corrige": [
+        "Analyse du sujet : La démocratie est le régime où le pouvoir vient du peuple, avec élections libres et droits garantis. La corruption est l’usage d’un pouvoir pour un avantage personnel illégitime, par exemple contre de l’argent. « Échappe-t-elle » : est-elle à l’abri ?",
+        "Problématique : La démocratie protège-t-elle de la corruption, ou peut-elle elle-même être corrompue ?",
+        "Première partie : elle n’y échappe pas. Achat de votes, financement caché des partis, favoritisme dans les marchés publics, pressions sur les juges. La pauvreté rend des électeurs sensibles aux cadeaux. Platon craignait déjà la flatterie du peuple.",
+        "Deuxième partie : elle offre des remèdes. Presse libre, opposition, élections, justice indépendante, contrôle des comptes permettent de dénoncer et de sanctionner. Dans un régime sans liberté, la corruption existe aussi mais on ne peut la dire. Montesquieu veut que le pouvoir arrête le pouvoir.",
+        "Troisième partie : les conditions. Les institutions ne valent que par les citoyens : éducation civique, refus de vendre sa voix, protection de ceux qui alertent, salaires corrects, transparence. Montesquieu fait de la vertu le principe de la démocratie.",
+        "Introduction rédigée : La démocratie promet que le pouvoir sert le peuple. Pourtant des scandales de corruption touchent aussi des pays démocratiques, en Afrique comme ailleurs. La démocratie y échappe-t-elle ? Nous constaterons qu’elle est exposée, puis qu’elle dispose de remèdes, enfin à quelles conditions ils agissent.",
+        "Conclusion rédigée : La démocratie n’est pas immunisée contre la corruption, mais elle permet de la combattre au grand jour. Elle y réussit si les institutions fonctionnent et si les citoyens restent exigeants. La démocratie est un travail permanent."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Avec le développement de la génétique, l’homme d’aujourd’hui n’a-t-il pas la prétention de se substituer à Dieu ?",
+       "corrige": [
+        "Analyse du sujet : La génétique étudie l’hérédité et permet de modifier des êtres vivants. Prétention : ambition jugée excessive. Se substituer à Dieu : prendre la place du créateur, pour ceux qui croient ; plus largement, vouloir maîtriser la vie et la mort. Reste neutre et respectueux envers les croyances.",
+        "Problématique : Modifier le vivant, est-ce usurper un pouvoir de création, ou exercer la responsabilité d’un être intelligent ?",
+        "Première partie : les raisons de parler de prétention. Clonage d’animaux, organismes modifiés, projets d’intervention sur l’embryon : l’homme agit sur les bases de la vie. Le mythe de Prométhée, le roman Frankenstein de Mary Shelley avertissent contre la démesure.",
+        "Deuxième partie : les raisons de nuancer. L’homme ne crée pas la vie à partir de rien : il transforme ce qui existe. Il soigne et sélectionne depuis longtemps. La génétique aide à diagnostiquer des maladies et à produire des médicaments. Des croyants voient dans le savoir un don à employer pour le bien.",
+        "Troisième partie : poser des limites. La question n’est pas seulement de pouvoir mais de devoir. Dignité de la personne, consentement, prudence, débat entre scientifiques, juristes, religieux et citoyens. Rabelais rappelle que la science sans conscience ruine l’âme ; Jonas demande de penser aux générations futures.",
+        "Introduction rédigée : La génétique permet d’agir sur ce qui paraissait intouchable. Certains y voient un espoir, d’autres un orgueil : l’homme voudrait prendre la place de Dieu. A-t-il cette prétention ? Nous verrons ce qui justifie la crainte, puis ce qui la nuance, enfin les limites nécessaires.",
+        "Conclusion rédigée : La génétique donne un grand pouvoir, non la toute-puissance. La prétention commence quand on oublie la prudence et la dignité. La science éclaire ce qu’on peut faire ; la conscience et le débat doivent dire ce qu’on doit faire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nExplique ce texte selon les règles requises :\nTexte de Paulin J. Hountondji, Sur la « philosophie africaine », à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la nature de la philosophie. Thèse : la philosophie n’est pas un système fermé de vérités définitives mais un débat permanent où chacun répond de ce qu’il affirme. Étapes : 1. refus de la philosophie comme système clos ; 2. elle n’existe que dans la discussion ; 3. c’est une histoire transmise entre générations ; 4. responsabilité de chaque penseur, qui doit justifier ses thèses ; 5. la vérité se dévoile par une recherche collective et sans fin.",
+        "Problématique : La philosophie est-elle un ensemble de réponses ou une discussion toujours ouverte ?",
+        "Première partie : expliquer. Un système clos prétendrait avoir dit le dernier mot. Ici, au contraire, une thèse n’est philosophique que si son auteur la signe et la défend. Une croyance anonyme partagée par tout un peuple ne suffit pas : c’est la critique de l’ethnophilosophie.",
+        "Deuxième partie : montrer l’argumentation. L’auteur définit par négation, puis affirme : débat, histoire, responsabilité au sens de pouvoir répondre, et enfin vérité commune construite par la confrontation.",
+        "Troisième partie : apprécier. Le texte encourage les Africains à produire leurs propres arguments et à les discuter, comme tous les autres. Socrate en donne un modèle. On peut objecter que la sagesse orale, les proverbes et les palabres comportent aussi des débats, même sans auteur écrit, et que certaines philosophies ont voulu former des systèmes.",
+        "Introduction rédigée : On attend souvent de la philosophie des réponses définitives, et l’on s’étonne de voir les philosophes se contredire. Dans ce passage, Hountondji fait de cette discussion la vie même de la philosophie. Pourquoi ? Nous expliquerons la thèse, suivrons son argumentation, puis l’apprécierons.",
+        "Conclusion rédigée : Pour l’auteur, philosopher, c’est entrer dans un débat, avancer des thèses et en répondre. La vérité n’appartient à personne : elle se cherche ensemble. Cette exigence vaut pour toutes les cultures."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2019",
+   "titre": "Bac 2019 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2019,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2019.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dans nos sociétés, on valorise l’esprit de tolérance et de pardon.",
+     "questions": [
+      {
+       "enonce": "La violence est-elle toujours condamnable dans la vie humaine ?",
+       "corrige": [
+        "Analyse du sujet : La violence est l’usage de la force qui blesse ou contraint. Condamnable : qu’on doit désapprouver moralement. « Toujours » : le mot à discuter. La tolérance accepte la différence ; le pardon renonce à la vengeance.",
+        "Problématique : Faut-il rejeter toute violence, ou certaines violences peuvent-elles être justifiées ?",
+        "Première partie : la violence est condamnable. Elle porte atteinte à la dignité et au corps, appelle la vengeance et remplace la discussion. La tolérance et le pardon brisent ce cercle. Kant demande de ne jamais traiter une personne comme un simple moyen.",
+        "Deuxième partie : des cas où elle se discute. La légitime défense, la protection d’un enfant, la résistance à l’oppression, l’usage de la force par l’État dans la loi. Weber dit que l’État revendique le monopole de la violence légitime. Refuser toute force pourrait laisser l’agresseur triompher.",
+        "Troisième partie : les limites à poser. Une violence excusable reste un dernier recours, proportionné et contrôlé. Il faut aussi voir les violences cachées : humiliation, injustice, misère. La non-violence de Gandhi montre une autre voie. Pardonner n’est pas oublier ni supprimer la justice.",
+        "Introduction rédigée : Nos sociétés enseignent à tolérer et à pardonner, et condamnent la violence. Pourtant on admet qu’une victime se défende. La violence est-elle toujours condamnable ? Nous verrons les raisons de la condamner, puis les cas discutés, enfin les limites de toute violence dite légitime.",
+        "Conclusion rédigée : La violence est toujours un mal, mais elle n’est pas toujours également coupable : se défendre n’est pas agresser. La règle reste de la prévenir par la justice, le dialogue et le pardon."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dans la société traditionnelle, le conte servait à éduquer les citoyens.",
+     "questions": [
+      {
+       "enonce": "De nos jours, le conte philosophique est-il une forme argumentative efficace pour instruire les hommes ?",
+       "corrige": [
+        "Analyse du sujet : Le conte philosophique est un récit imaginaire qui met en scène des idées pour les faire discuter, comme Candide ou Zadig de Voltaire. Une forme argumentative défend une thèse. Efficace : qui atteint son but. Instruire : transmettre un savoir et former le jugement.",
+        "Problématique : Une histoire inventée peut-elle convaincre et instruire autant qu’un raisonnement ?",
+        "Première partie : son efficacité. Le récit plaît, se retient et touche tous les âges. Les personnages font sentir les conséquences d’une idée. Candide ridiculise l’optimisme naïf à travers des malheurs répétés. L’ironie critique sans attaquer de front.",
+        "Deuxième partie : ses limites. Une histoire montre, elle ne démontre pas : un exemple inventé ne prouve rien. Le lecteur peut ne retenir que l’aventure ou comprendre de travers. Aujourd’hui l’image et la science concurrencent le conte.",
+        "Troisième partie : comment le rendre efficace. Associer le récit à la discussion : qu’a voulu dire l’auteur, es-tu d’accord ? Le conte ouvre la question, l’argumentation la traite. Platon mêle mythes et dialogue. La radio, la bande dessinée et la vidéo peuvent porter les contes d’aujourd’hui.",
+        "Introduction rédigée : Autrefois, le conte formait la conduite des jeunes. Des philosophes s’en sont servis pour défendre des idées. Le conte philosophique instruit-il encore efficacement ? Nous verrons sa force, puis ses limites, enfin les conditions de son efficacité.",
+        "Conclusion rédigée : Le conte philosophique reste un bon moyen d’instruire parce qu’il rend les idées vivantes. Il ne remplace pas la démonstration. Il est pleinement efficace quand le lecteur ne s’arrête pas à l’histoire et la discute."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nExplique ce texte selon les règles requises :\nTexte de Bertrand Russell, Science et Religion, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la nature de la vérité scientifique, comparée à la croyance religieuse. Thèse : contrairement à un credo, qui se dit éternel et certain, la science est provisoire et vise une vérité « technique », mesurée par sa capacité à permettre inventions et prévisions. Étapes : 1. opposition entre credo et théorie ; 2. les changements d’une science avancée affinent plus qu’ils ne renversent ; 3. les anciennes théories gardent une valeur pratique ; 4. il faut renoncer à la vérité absolue : la connaissance devient un instrument d’action. Le texte d’origine porte un renvoi (1) après « credo » sans donner la note : un credo est un ensemble de croyances.",
+        "Problématique : La science atteint-elle la vérité, ou seulement des outils de plus en plus précis ?",
+        "Première partie : expliquer. Provisoire ne veut pas dire faux : la mécanique de Newton sert toujours à construire des ponts, mais la physique d’Einstein est plus précise à très grande vitesse. La vérité devient affaire de degré.",
+        "Deuxième partie : montrer l’argumentation. L’auteur part d’un contraste, corrige l’idée que la science changerait totalement, en donne pour signe les inventions, puis tire la conséquence : remplacer la vérité absolue par la vérité technique.",
+        "Troisième partie : apprécier. Le texte enseigne la modestie et l’ouverture à la correction, proche de Popper pour qui une théorie reste exposée à la réfutation. Mais réduire la connaissance à un instrument est discutable : la science veut aussi comprendre, et une idée utile peut être fausse. La religion, de son côté, répond à des questions de sens que la technique ne tranche pas.",
+        "Introduction rédigée : On oppose souvent la certitude de la foi aux changements de la science, et l’on en conclut parfois que la science ne vaut rien. Dans ce passage de Science et Religion, Russell défend au contraire la valeur d’un savoir provisoire. Qu’est-ce alors que la vérité scientifique ? Nous expliquerons la thèse, suivrons son argumentation et l’apprécierons.",
+        "Conclusion rédigée : Selon le texte, la science ne possède pas la vérité absolue mais progresse vers des théories plus exactes et plus fécondes. Cette modestie fait sa force. Il ne faut pas pour autant oublier qu’elle cherche aussi à comprendre le monde et que la technique doit être guidée."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2020",
+   "titre": "Bac 2020 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BAC-TSE-TSexp-Philosophie-2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "Session de septembre 2020."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Pour le commun des hommes le philosophe est en marge des affaires publiques, c’est un simple spéculateur.",
+     "questions": [
+      {
+       "enonce": "Faire la philosophie, est-ce renoncer à changer l’ordre du monde ?",
+       "corrige": [
+        "Analyse du sujet : Le « commun des hommes » désigne l’opinion courante. Spéculer, c’est ici réfléchir de façon théorique, loin de l’action. L’ordre du monde : l’organisation des sociétés et des choses. Renoncer : abandonner. La question oppose penser et agir ; vérifie si l’opposition est juste.",
+        "Problématique : Le philosophe se contente-t-il de contempler le monde, ou la réflexion est-elle une manière d’agir sur lui ?",
+        "Première partie : l’apparence d’un retrait. La philosophie cherche à comprendre avant d’agir. On raconte que Thalès, regardant les astres, tomba dans un puits. Pour les stoïciens, il faut changer ses désirs plutôt que l’ordre du monde. Aristote place très haut la vie de contemplation.",
+        "Deuxième partie : penser, c’est déjà transformer. La critique ébranle les préjugés et les injustices. Les philosophes des Lumières ont préparé des changements politiques. Marx reproche aux philosophes de s’être bornés à interpréter le monde alors qu’il s’agit de le transformer. Socrate a payé de sa vie une réflexion qui dérangeait la cité.",
+        "Troisième partie : comment agir en philosophe. La philosophie ne remplace ni le métier politique ni la technique : elle éclaire les fins, pose la question de la justice, forme des citoyens. Une action sans réflexion peut aggraver le mal ; une réflexion sans action reste incomplète. Platon voulait même que les dirigeants soient philosophes.",
+        "Introduction rédigée : Le philosophe passe souvent pour un rêveur, occupé de grandes questions pendant que d’autres agissent. Philosopher, est-ce alors renoncer à changer l’ordre du monde ? Nous verrons ce qui justifie cette image, puis en quoi la pensée transforme, enfin comment réflexion et action se complètent.",
+        "Conclusion rédigée : Philosopher demande un recul, mais ce recul n’est pas une fuite. En changeant les idées, la réflexion prépare le changement des institutions et des conduites. Il reste au philosophe, comme à tout citoyen, à mettre sa pensée à l’épreuve des faits."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dans la vie courante, les hommes sont préoccupés par leurs intérêts.",
+     "questions": [
+      {
+       "enonce": "Peut-on concilier justice et intérêt personnel ?",
+       "corrige": [
+        "Analyse du sujet : La justice consiste à respecter le droit de chacun et à traiter équitablement. L’intérêt personnel est ce qui m’est avantageux. Concilier : accorder deux choses qui semblent s’opposer. « Peut-on » interroge la possibilité et les conditions.",
+        "Problématique : La justice exige-t-elle de sacrifier son intérêt, ou peut-elle au contraire le servir ?",
+        "Première partie : le conflit. L’intérêt pousse à prendre plus que sa part, à frauder, à favoriser ses proches. Dans le récit de l’anneau de Gygès rapporté par Platon, un homme qui peut se rendre invisible est tenté par toutes les injustices. Être juste coûte parfois.",
+        "Deuxième partie : l’accord possible. À long terme, chacun a intérêt à vivre sous des règles justes qui le protègent. Le commerçant honnête garde ses clients. Pour les penseurs du contrat, on accepte des limites pour jouir en sécurité de ses biens. John Stuart Mill lie la justice à l’utilité de tous.",
+        "Troisième partie : au-delà de l’intérêt. Si je ne suis juste que parce que cela me rapporte, je cesserai de l’être quand l’injustice paiera. Kant demande d’agir par devoir, selon une règle que l’on peut vouloir pour tous. La conciliation suppose un intérêt éclairé, des lois appliquées à tous et une éducation morale.",
+        "Introduction rédigée : Chacun cherche son avantage, et chacun réclame la justice. Les deux s’opposent souvent, comme dans un partage d’héritage. Peut-on les concilier ? Nous montrerons leur conflit, puis les raisons de leur accord, enfin ce qui doit guider quand l’accord manque.",
+        "Conclusion rédigée : Justice et intérêt personnel se rejoignent quand on voit loin et que la loi vaut pour tous. Ils ne coïncident pas toujours. La justice demande alors de préférer le droit à l’avantage immédiat."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nConsigne : Explique ce texte selon les règles requises :\nTout animal a des idées puisqu’il a des sens, il combine même ses idées jusqu’à un certain point, et l’homme ne diffère à cet égard de la bête que du plus au moins. Quelques philosophes ont même avancé qu’il y a plus de différence de tel homme à tel homme que de tel homme à telle bête ; ce n’est donc pas tant l’entendement qui fait parmi les animaux la distinction spécifique de l’homme que sa qualité d’agent libre. La nature commande à tout animal, et la bête obéit. L’homme éprouve la même impression, mais il se reconnaît libre d’acquiescer, ou de résister ; et c’est surtout dans la conscience de cette liberté que se montre la spiritualité de son âme : car la physique explique en quelque manière le mécanisme des sens et la formation des idées ; mais dans la puissance de vouloir ou plutôt de choisir, et dans le sentiment de cette puissance on ne trouve que des actes spirituels, dont on n’explique rien par les lois de la mécanique.\nRousseau, Discours sur l’origine et les fondements de l’inégalité parmi les hommes",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la différence entre l’homme et l’animal. Thèse : ce qui distingue l’homme n’est pas d’abord l’intelligence mais la liberté. Étapes : 1. l’animal a aussi des idées, la différence est de degré ; 2. la vraie distinction est la qualité d’agent libre ; 3. l’animal obéit à la nature, l’homme peut consentir ou résister ; 4. la conscience de cette liberté montre la spiritualité de l’âme, que la mécanique n’explique pas. « Entendement » : faculté de comprendre.",
+        "Problématique : Qu’est-ce qui sépare l’homme de l’animal : l’intelligence ou la liberté ?",
+        "Première partie : expliquer. Un chat guette, se souvient, adapte sa ruse : il combine des idées. Mais il suit son instinct. L’homme qui a faim peut jeûner, l’homme qui a peur peut faire face. Il éprouve la même impulsion, mais il peut dire non.",
+        "Deuxième partie : montrer l’argumentation. Rousseau concède d’abord beaucoup à la bête pour écarter le critère de l’entendement. Il pose ensuite la liberté comme différence spécifique, puis l’illustre par l’opposition entre commandement de la nature et choix. Il conclut par une distinction entre ce que la physique explique et ce qu’elle n’explique pas.",
+        "Troisième partie : apprécier. Le texte fonde la responsabilité morale : sans liberté, ni mérite ni faute. On peut objecter, avec Spinoza, que nous nous croyons libres parce que nous ignorons les causes qui nous déterminent ; les sciences montrent aussi des capacités de choix chez certains animaux. La frontière est peut-être moins nette, mais notre pouvoir de délibérer et de répondre de nos actes reste remarquable.",
+        "Introduction rédigée : L’animal sent, apprend, parfois ruse. En quoi l’homme est-il donc différent ? Dans cet extrait du Discours sur l’inégalité, Rousseau répond : moins par l’entendement que par la liberté. Cette réponse tient-elle ? Nous expliquerons la thèse, suivrons son argumentation, puis l’apprécierons.",
+        "Conclusion rédigée : Pour Rousseau, l’homme n’est pas seulement un animal plus intelligent : il peut résister à la nature et il le sait. Cette liberté fait sa dignité et sa responsabilité. Elle reste discutée, ce qui invite à la prouver par nos actes autant que par nos raisons."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2021-b",
+   "titre": "Bac 2021 : philosophie (deuxième série de sujets)",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "La deuxième page du document donne une autre série de trois sujets, sans en-tête. Son bas de page indique TSE et TSExp, juin 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La paix et la guerre se disent avec des mots.",
+     "questions": [
+      {
+       "enonce": "La diversité des langues est-elle un obstacle à la paix mondiale ?",
+       "corrige": [
+        "Analyse du sujet : Une langue est un système de signes propre à une communauté. La diversité est l’existence de milliers de langues. La paix mondiale est l’absence de guerre et la coopération entre les peuples. Un obstacle est ce qui empêche ou gêne. Demande-toi si la guerre vient des langues ou des intérêts.",
+        "Problématique : L’absence de langue commune empêche-t-elle les peuples de s’entendre, ou la paix dépend-elle d’autre chose que la langue ?",
+        "Première partie : la diversité peut gêner. On se comprend mal, les traductions trahissent parfois, et la méfiance naît de ce qu’on n’entend pas. Une langue imposée aux autres peut être vécue comme une domination et nourrir des conflits. Le récit de la tour de Babel associe la confusion des langues à la dispersion.",
+        "Deuxième partie : elle n’est pas la cause des guerres. Des peuples qui parlent la même langue se sont combattus lors de guerres civiles. Les conflits viennent surtout du pouvoir, des richesses, des territoires, des idéologies. Des sociétés à plusieurs langues vivent en paix ; au Mali, beaucoup de gens en parlent plusieurs.",
+        "Troisième partie : elle peut servir la paix. Apprendre la langue de l’autre, c’est le reconnaître. La traduction et les interprètes permettent la négociation. La diversité est une richesse de cultures. La paix demande un effort de compréhension, des langues de communication et le respect égal de toutes.",
+        "Introduction rédigée : C’est avec des mots qu’on déclare la guerre et qu’on négocie la paix. Or les hommes ne parlent pas les mêmes mots. La diversité des langues empêche-t-elle la paix mondiale ? Nous verrons en quoi elle peut gêner l’entente, pourquoi les guerres viennent d’ailleurs, enfin comment elle peut devenir une chance.",
+        "Conclusion rédigée : La diversité des langues rend l’entente plus exigeante, mais ne condamne pas à la guerre. Ce qui menace la paix, c’est le refus de comprendre et le mépris. Traduire et apprendre sont des actes de paix."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "On impute le désordre à un État faible.",
+     "questions": [
+      {
+       "enonce": "La puissance de l’État est-elle la condition suffisante de l’harmonie sociale ?",
+       "corrige": [
+        "Analyse du sujet : L’État est l’ensemble des institutions qui exercent le pouvoir sur un territoire et une population. Sa puissance : capacité de faire appliquer ses décisions, notamment par la force légitime, dont Weber dit qu’il a le monopole. L’harmonie sociale : entente et coopération. Une condition nécessaire est indispensable ; une condition suffisante assure à elle seule le résultat. Le sujet demande la seconde.",
+        "Problématique : Un État fort suffit-il à faire vivre les hommes en bonne entente, ou faut-il encore la justice et l’adhésion des citoyens ?",
+        "Première partie : la puissance est nécessaire. Sans État capable de faire respecter la loi, chacun se défend seul et les plus forts dominent. Hobbes confie pour cela un grand pouvoir au souverain. Là où l’administration et les tribunaux sont absents, des groupes armés prennent leur place.",
+        "Deuxième partie : elle ne suffit pas. Un État très fort peut être injuste et opprimer : on obtient le silence, non l’harmonie. Pascal remarque que la justice sans la force est impuissante, et la force sans la justice tyrannique. Rousseau montre que la force ne crée pas le droit ; la révolte attend son heure.",
+        "Troisième partie : ce qu’il faut en plus. Des lois justes, des libertés, la participation des citoyens, des services de qualité, une solidarité sociale et des valeurs partagées : dialogue, respect, civisme. La vraie puissance d’un État tient aussi à la confiance qu’il inspire.",
+        "Introduction rédigée : Quand le désordre s’installe, on accuse souvent la faiblesse de l’État et l’on réclame un pouvoir fort. Cette force suffit-elle à produire l’harmonie sociale ? Nous montrerons qu’elle est nécessaire, puis qu’elle est insuffisante, enfin ce qui doit la compléter.",
+        "Conclusion rédigée : Un État trop faible laisse régner la violence, mais un État seulement fort peut l’exercer lui-même. La puissance est une condition nécessaire, non suffisante. L’harmonie demande aussi la justice et l’adhésion des citoyens."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nExplique ce texte relatif à l’intersubjectivité, pour d’abord éclairer son objet, ensuite montrer les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécier le texte en fonction du problème philosophique auquel il tente de répondre :\nTexte de Jean-Paul Sartre, L’Être et le néant, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet est la relation amoureuse. Thèse : celui qui aime veut posséder l’autre, mais non comme une chose : il veut posséder une liberté en tant que liberté. Étapes : 1. la simple idée de propriété n’explique pas l’amour ; 2. on veut s’approprier autrui parce qu’il me fait exister sous son regard ; 3. le tyran se contente de la peur, l’amant non ; 4. l’amant ne veut pas d’une passion mécanique, comme celle qu’un philtre produirait ; 5. un être aimé devenu automate laisse l’amant seul. L’intersubjectivité est la relation entre des consciences.",
+        "Problématique : Peut-on posséder une personne qu’on aime sans détruire la liberté qui fait qu’on veut en être aimé ?",
+        "Première partie : expliquer. Être aimé n’a de prix que si l’autre pourrait ne pas aimer. Un amour obtenu par la force ou par un philtre, comme dans l’histoire de Tristan et Iseut, ne me reconnaît pas. L’amant voudrait à la fois que l’autre soit libre et qu’il le choisisse toujours : c’est une exigence contradictoire.",
+        "Deuxième partie : montrer l’argumentation. L’auteur critique l’explication par la propriété, puis procède par opposition entre le tyran et l’amant, et par un cas limite, l’asservissement total, pour prouver que le but serait manqué. Il conclut à un type spécial d’appropriation.",
+        "Troisième partie : apprécier. Le texte condamne la jalousie possessive et la contrainte : forcer quelqu’un à aimer ou à se marier n’obtient pas l’amour. Mais il voit l’amour comme un conflit où chacun veut capter la liberté de l’autre. On peut lui opposer l’amitié et l’amour comme don réciproque, reconnaissance et confiance, sans désir de posséder.",
+        "Introduction rédigée : Aimer, dit-on, c’est vouloir avoir l’autre à soi. Mais peut-on avoir une personne ? Dans ce passage de L’Être et le néant, Sartre soutient que l’amant ne veut pas d’une chose, mais d’une liberté. Ce désir est-il réalisable ? Nous expliquerons la thèse, suivrons son argumentation et l’apprécierons.",
+        "Conclusion rédigée : Le texte montre que l’amour meurt quand l’aimé cesse d’être libre. Il met au jour une tension entre le désir de posséder et le besoin d’être choisi. La sortir du conflit demande peut-être de remplacer la possession par le respect."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2021",
+   "titre": "Bac 2021 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix.",
+    "La première page porte l’en-tête TSE et TSExp, session de juin 2021."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Réfléchis à ce questionnement relevant de la connaissance humaine :",
+     "questions": [
+      {
+       "enonce": "À quoi reconnaît-on un jugement vrai ?",
+       "corrige": [
+        "Analyse du sujet : Un jugement est un acte de l’esprit qui affirme ou nie quelque chose : « la Terre tourne ». Vrai : conforme à ce qui est. « À quoi reconnaît-on » demande un critère, un signe qui permet de distinguer le vrai du faux. La vérité n’est pas la certitude : on peut être sûr et se tromper.",
+        "Problématique : Existe-t-il un critère sûr de la vérité : l’évidence, l’accord avec les faits, la cohérence, ou l’accord des esprits ?",
+        "Première partie : l’évidence et la cohérence. Descartes propose de ne tenir pour vrai que ce qui se présente clairement et distinctement à l’esprit. En mathématiques, un jugement est vrai s’il se démontre à partir de principes admis, sans contradiction. Limite : une évidence peut tromper (le Soleil semble tourner autour de nous), et un récit cohérent peut être faux.",
+        "Deuxième partie : l’accord avec l’expérience. Un jugement sur le monde doit correspondre aux faits, par observation et expérimentation. Pour juger qu’une eau bout à une certaine température, on mesure. Popper ajoute qu’une théorie scientifique doit pouvoir être mise à l’épreuve et qu’aucun nombre de succès ne la rend définitive. Certains jugent par l’efficacité : ce qui réussit ; mais une idée fausse peut réussir par hasard.",
+        "Troisième partie : le débat et la prudence. Le vrai doit pouvoir être reconnu par tous ceux qui examinent les raisons : d’où la discussion, la vérification par d’autres. L’opinion majoritaire ne suffit pas, comme l’a montré le cas de Galilée. Selon le domaine, on combine les critères : preuve, faits, critique.",
+        "Introduction rédigée : Chacun tient ses opinions pour vraies, et pourtant elles se contredisent. Il faut donc un moyen de distinguer le jugement vrai du faux. À quoi le reconnaît-on ? Nous examinerons l’évidence et la cohérence, puis l’accord avec les faits, enfin le rôle de la discussion et ses limites.",
+        "Conclusion rédigée : Aucun signe unique ne garantit la vérité dans tous les domaines. Un jugement vrai résiste à l’examen : il est cohérent, accordé aux faits et ouvert à la critique. Chercher le vrai, c’est accepter de pouvoir se tromper, sans conclure pour autant que tout se vaut."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "On entend dire que la philosophie est facteur de libération.",
+     "questions": [
+      {
+       "enonce": "En quoi peut-elle être alors un frein à l’intégrisme ?",
+       "corrige": [
+        "Analyse du sujet : La philosophie est la recherche de la vérité et de la sagesse par la raison et la discussion. La libération est le fait de se délivrer de l’ignorance, des préjugés, de la peur. L’intégrisme est l’attitude qui prétend détenir une vérité totale, refuse la discussion et veut l’imposer aux autres ; il peut être religieux, politique ou culturel. Il ne se confond pas avec la foi. « Un frein » : elle ralentit, sans forcément arrêter.",
+        "Problématique : Comment l’exercice de la raison peut-il s’opposer à la fermeture de l’esprit, et ce frein est-il suffisant ?",
+        "Première partie : la philosophie libère. Elle commence par le doute et la question. Socrate interroge ceux qui croient savoir. Platon décrit des prisonniers qui prennent des ombres pour la réalité et la peine qu’il faut pour sortir de la caverne. Kant invite à oser se servir de son propre entendement.",
+        "Deuxième partie : elle freine l’intégrisme. L’intégrisme vit de certitudes sans examen ; la philosophie demande des raisons. Il refuse l’autre ; elle vit du dialogue. Elle apprend la tolérance, que Voltaire a défendue, et distingue ce que l’on croit de ce que l’on peut prouver. Averroès, philosophe et juriste musulman, a soutenu que l’usage de la raison s’accorde avec la foi bien comprise.",
+        "Troisième partie : les limites. Des doctrines philosophiques peuvent elles-mêmes devenir des dogmes. La raison touche peu celui qui ne veut pas écouter. L’intégrisme a aussi des causes sociales : misère, injustice, manque d’instruction. Il faut donc ajouter l’école, la justice et le dialogue entre croyants et non-croyants.",
+        "Introduction rédigée : Partout, des groupes prétendent posséder seuls la vérité et veulent l’imposer. Face à eux, on présente la philosophie comme une force de libération. En quoi peut-elle freiner l’intégrisme ? Nous verrons comment elle libère l’esprit, comment elle s’oppose au fanatisme, puis ce qu’elle ne peut pas faire seule.",
+        "Conclusion rédigée : La philosophie freine l’intégrisme parce qu’elle apprend à douter, à argumenter et à entendre l’autre. Elle n’y suffit pas si la société abandonne ses membres à l’ignorance et à l’injustice. Son efficacité suppose qu’elle soit enseignée et pratiquée avec humilité."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nExplique ce texte relatif à la conscience sociale, pour d’abord éclairer son objet, ensuite montrer les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécier le texte en fonction du problème philosophique auquel il tente de répondre :\nTexte de Mamoussé Diagne, De la philosophie et des philosophes en Afrique noire, pages 74 et 75, à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet est le rapport entre mythe et philosophie. Thèse : une explication de l’origine du monde par le récit, une cosmogonie, n’est pas encore une philosophie, surtout quand elle s’enferme dans le sacré. Étapes : 1. distinction entre cosmogonie et philosophie ; 2. le savoir sacré se transmet par initiation et rituel au lieu de susciter la remise en cause ; 3. les récits fondateurs sont ainsi protégés de la critique ; 4. le mythe ne met pas en place un débat contradictoire ; 5. le passage aux concepts est difficile dans cet univers. Le document annonce une note sur le mot cosmogonie mais ne la donne pas : il s’agit d’un récit ou d’une doctrine sur la formation de l’univers.",
+        "Problématique : Un mythe qui explique le monde est-il déjà une philosophie ?",
+        "Première partie : expliquer. La cosmogonie répond à la question de l’origine. L’initiation transmet un savoir par degrés à des personnes choisies. Un discours discursif avance par raisons enchaînées ; le mythe raconte et demande l’adhésion. Le « décollage conceptuel » désigne le passage à des idées abstraites discutées.",
+        "Deuxième partie : montrer l’argumentation. L’auteur oppose deux logiques : la clôture (sacré, rituel, protection des récits) et l’ouverture (contestation, libre examen). Il ne dit pas que ceux qui racontent des mythes ne pensent pas, mais que l’institution qui les entoure n’encourage pas la discussion.",
+        "Troisième partie : apprécier. La distinction est utile et vaut pour toutes les cultures, la Grèce comprise, où la philosophie s’est détachée peu à peu des récits. On peut objecter que la tradition orale africaine connaît la palabre, les proverbes discutés, des sages qui critiquent ; et que le mythe donne à penser. Le débat sur la philosophie africaine porte précisément sur ce point, avec Tempels d’un côté et Hountondji de l’autre.",
+        "Introduction rédigée : Toutes les sociétés racontent comment le monde a commencé. Faut-il voir dans ces récits une philosophie ? Dans ce passage, Mamoussé Diagne répond qu’une cosmogonie enfermée dans le sacré n’en est pas une, faute de libre discussion. Nous expliquerons cette distinction, suivrons l’argumentation, puis l’apprécierons.",
+        "Conclusion rédigée : Selon le texte, il n’y a de philosophie que là où les idées peuvent être contestées et défendues par des arguments. Cette exigence est juste. Elle n’autorise pas à mépriser les traditions orales, qui offrent à la raison une riche matière et, parfois, de vrais débats."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2022",
+   "titre": "Bac 2022 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "Dissertation",
+     "questions": [
+      {
+       "enonce": "Dans le contexte de la gestion du pouvoir en démocratie, les institutions politiques peuvent-elles contribuer à la paix civile ?",
+       "corrige": [
+        "Analyse du sujet : Les institutions politiques sont les organes et les règles stables qui organisent le pouvoir : Constitution, gouvernement, parlement, justice, élections. La démocratie est le régime où le pouvoir vient du peuple. La paix civile est la concorde entre les membres d’une même société, sans violence entre eux. « Peuvent-elles » : en ont-elles la capacité, et à quelles conditions ?",
+        "Problématique : Les institutions suffisent-elles à pacifier la société, ou peuvent-elles aussi devenir une source de conflit ?",
+        "Première partie : les institutions favorisent la paix. Elles remplacent la vengeance par la justice, la force par la loi. Pour Hobbes, sans pouvoir commun, les hommes vivent dans la crainte mutuelle. En démocratie, les désaccords se règlent par le débat et le vote ; l’opposition espère gouverner un jour sans prendre les armes.",
+        "Deuxième partie : elles ne suffisent pas. Des élections contestées, une justice partiale, des lois faites pour un groupe, la corruption provoquent des révoltes. Une paix obtenue par la seule répression n’est qu’un silence. Des institutions copiées sans lien avec la société restent sur le papier.",
+        "Troisième partie : les conditions d’une paix durable. Séparation des pouvoirs, contrôle des gouvernants, respect des droits, alternance, justice accessible. Il faut aussi des citoyens formés au respect des règles. Les médiations traditionnelles et les associations peuvent compléter les institutions de l’État.",
+        "Introduction rédigée : Toute société connaît des désaccords, qui peuvent tourner à la violence. La démocratie confie à des institutions le soin de les régler. Ces institutions peuvent-elles réellement contribuer à la paix civile ? Nous verrons leur rôle pacificateur, puis leurs défaillances, enfin les conditions de leur efficacité.",
+        "Conclusion rédigée : Les institutions contribuent à la paix quand elles sont justes, respectées et ouvertes à tous. Elles la menacent quand elles sont confisquées. La paix civile n’est donc pas donnée par les textes seuls : elle dépend aussi de ceux qui les appliquent et de la vigilance des citoyens."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Depuis la révolution industrielle, et même avant, l’émergence de nouvelles technologies a toujours eu ses détracteurs et entraîné des réactions parfois violentes.",
+     "questions": [
+      {
+       "enonce": "Les nouvelles technologies sont-elles nécessairement une menace pour les libertés ?",
+       "corrige": [
+        "Analyse du sujet : Les nouvelles technologies : Internet, téléphone mobile, intelligence artificielle, biotechnologies. Une menace est un danger possible. Les libertés, au pluriel : d’expression, de déplacement, vie privée, choix. « Nécessairement » est le mot décisif : il demande si le danger est inévitable. Les détracteurs sont ceux qui critiquent ; au début de l’industrie, des ouvriers ont brisé des machines.",
+        "Problématique : La technique porte-t-elle en elle-même la perte des libertés, ou tout dépend-il de l’usage et du contrôle qu’on en fait ?",
+        "Première partie : des menaces réelles. Surveillance par les caméras et les téléphones, collecte des données, manipulation des opinions par de fausses informations, dépendance aux écrans, emplois supprimés par l’automatisation. La technique peut donner à un petit nombre un grand pouvoir sur tous.",
+        "Deuxième partie : des libertés nouvelles. S’informer, s’exprimer, apprendre à distance, envoyer de l’argent par téléphone, alerter en cas d’abus. Les machines peuvent libérer des travaux pénibles. Descartes espérait que la science nous rende comme maîtres et possesseurs de la nature, pour le bien des hommes, notamment la santé.",
+        "Troisième partie : le danger n’est pas fatal mais demande une action. La technique n’est pas tout à fait neutre, car elle change nos habitudes ; mais les sociétés peuvent fixer des règles : protection des données, contrôle des pouvoirs, éducation au numérique, accès pour tous. Rester libre, c’est savoir choisir quand et comment s’en servir.",
+        "Introduction rédigée : Chaque grande invention suscite des espoirs et des peurs. Aujourd’hui, les technologies numériques inquiètent : elles nous suivent et nous influencent. Sont-elles nécessairement une menace pour les libertés ? Nous examinerons les dangers, puis les libertés qu’elles apportent, avant de montrer que leur effet dépend aussi de nos règles.",
+        "Conclusion rédigée : Les nouvelles technologies peuvent menacer les libertés comme les élargir. Rien n’oblige à choisir entre les refuser et les subir. Il revient aux citoyens et aux lois de les orienter, ce qui suppose de comprendre comment elles fonctionnent."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explique ce texte relatif à la vie en société, pour d’abord éclairer son objet, ensuite montrer les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécier le texte en fonction du problème philosophique auquel il tente de répondre :\n« Vous devez définir d’abord l’Humanité comme l’ensemble des êtres humains passés, futurs et présents. Ce mot ensemble vous indique assez qu’il n’y faut pas comprendre tous les hommes, mais ceux-là seulement qui sont réellement assimilables, d’après une vraie coopération à l’existence commune. Quoique tous naissent nécessairement enfants de l’Humanité, tous ne deviennent pas ses serviteurs, et beaucoup restent à l’état parasite qui ne fut excusable que pendant leur éducation. On n’hésite point alors à regarder tels chevaux, chiens, bœufs, etc. comme plus estimables que certains hommes...\nDans cette première conception du concours humain, l’attention concerne naturellement la solidarité, de préférence à la continuité. Mais, quoique celle-ci soit d’abord moins sentie parce qu’elle exige un examen plus profond, sa notion doit finalement prévaloir. Car l’essor social ne tarde guère à dépendre davantage du temps que de l’espace. Ce n’est pas seulement aujourd’hui que chaque homme, en s’efforçant d’apprécier ce qu’il doit aux autres reconnaît une participation beaucoup plus grande chez l’ensemble de ses prédécesseurs que chez celui de ses contemporains...\nAinsi la vraie sociabilité consiste davantage dans la continuité successive que dans la solidarité actuelle. »\nComte\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet est l’Humanité et le lien social. Thèse : la vraie vie sociale tient plus à la continuité entre les générations qu’à la solidarité entre les contemporains. Étapes : 1. définition de l’Humanité : les êtres passés, futurs et présents qui coopèrent à la vie commune ; 2. conséquence : naître homme ne suffit pas, il faut servir ; 3. la solidarité est plus visible, mais la continuité est plus importante ; 4. preuve : nous devons plus aux prédécesseurs qu’aux contemporains. « Concours » veut dire coopération.",
+        "Problématique : Qu’est-ce qui fait l’unité d’une société : l’entraide entre les vivants ou l’héritage transmis d’une génération à l’autre ?",
+        "Première partie : expliquer. La solidarité lie ceux qui vivent en même temps, comme le paysan et le commerçant. La continuité lie ceux qui se succèdent : la langue, les techniques, les champs défrichés viennent des anciens. Les parasites sont ceux qui reçoivent sans rien apporter après le temps de l’éducation.",
+        "Deuxième partie : montrer l’argumentation. Comte commence par une définition, puis la restreint par le critère de la coopération. Il oppose ensuite ce qu’on voit d’abord (la solidarité) à ce qui demande réflexion (la continuité). Il justifie la primauté du temps sur l’espace par la dette envers le passé, et conclut.",
+        "Troisième partie : apprécier. Le texte combat l’égoïsme et l’illusion de ne rien devoir à personne ; il rappelle aussi nos devoirs envers ceux qui viendront. Mais exclure de l’Humanité ceux qui ne servent pas, et leur préférer des animaux, est dangereux : malades, personnes âgées ou handicapées gardent leur dignité. Kant fonde le respect sur la personne et non sur son utilité. Une société qui ne regarderait que le passé risquerait aussi de refuser le changement.",
+        "Introduction rédigée : Nous pensons d’ordinaire la société comme un ensemble de personnes vivant au même moment. Dans ce passage, Comte élargit le regard : l’Humanité comprend les morts et ceux qui naîtront. La sociabilité repose-t-elle d’abord sur la succession des générations ? Nous éclairerons la thèse, suivrons son argumentation et l’apprécierons.",
+        "Conclusion rédigée : Comte montre que chacun est un héritier avant d’être un producteur, et que la société dure par ce qui se transmet. Cette leçon invite à la reconnaissance et à la responsabilité. Elle doit être complétée par le respect de toute personne, même de celle qui ne peut rien donner."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2024",
+   "titre": "Bac 2024 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La question de la violence est toujours d’actualité en Afrique en général et au Mali en particulier. C’est dans ce contexte que la recherche des solutions est un devoir pour les autorités politiques partant d’une étude sur l’origine du phénomène.",
+     "questions": [
+      {
+       "enonce": "À partir de tes connaissances sur la situation politique du Mali, commente cette affirmation tout en montrant d’abord l’origine du phénomène, puis propose des solutions : « La violence est provoquée par la pauvreté, le chômage et surtout la mauvaise gouvernance. »",
+       "corrige": [
+        "Analyse du sujet : La violence est l’usage de la force pour blesser, contraindre ou détruire ; elle peut aussi être verbale. La pauvreté est le manque de ce qui est nécessaire, le chômage l’absence d’emploi pour qui en cherche, la mauvaise gouvernance une gestion injuste, corrompue ou inefficace des affaires publiques. « Surtout » fait de la gouvernance la cause principale. Trois tâches : commenter les causes, les discuter, proposer des solutions.",
+        "Problématique : La violence vient-elle avant tout des conditions économiques et politiques, ou a-t-elle aussi d’autres racines, et comment y remédier ?",
+        "Première partie : les causes avancées. La pauvreté engendre la frustration et les disputes pour la terre ou l’eau. Le chômage laisse des jeunes sans avenir, faciles à recruter par des bandes ou des groupes armés. La mauvaise gouvernance ajoute l’injustice : corruption, impunité, services absents dans certaines zones. Quand on ne peut pas obtenir justice par le droit, on est tenté de se la faire soi-même.",
+        "Deuxième partie : d’autres causes. Beaucoup de pauvres ne sont pas violents, et des riches le sont. Il faut ajouter les rivalités identitaires, l’intolérance, les idéologies extrémistes, la circulation des armes, les ambitions de pouvoir et les interventions extérieures. Pour Hobbes, l’homme est porté au conflit par la concurrence, la méfiance et le désir de gloire ; René Girard insiste sur l’imitation des désirs, qui fait naître la rivalité.",
+        "Troisième partie : les solutions. Rendre la justice accessible et égale, combattre la corruption, rapprocher les services publics des populations. Former les jeunes et soutenir l’agriculture, l’élevage et l’artisanat. Protéger les habitants par des forces respectueuses du droit. Encourager le dialogue et la médiation : autorités traditionnelles, religieux, associations de femmes et de jeunes. Éduquer à la citoyenneté et à la paix.",
+        "Introduction rédigée : La violence touche de nombreux pays d’Afrique, dont le Mali, et les autorités ont le devoir d’y répondre. Pour soigner un mal, il faut en connaître l’origine. On l’attribue à la pauvreté, au chômage et surtout à la mauvaise gouvernance. Cette explication suffit-elle ? Nous examinerons ces causes, puis d’autres facteurs, avant de proposer des solutions.",
+        "Conclusion rédigée : La pauvreté, le chômage et la mauvaise gouvernance nourrissent bien la violence, mais ne l’expliquent pas seuls : les identités blessées, les idéologies et les armes comptent aussi. La paix demande donc à la fois du travail, de la justice et du dialogue. Elle n’est pas seulement l’affaire de l’État : chaque citoyen y contribue."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "La question de la modification génétique est plus actuelle que jamais. Pour preuve, sa contribution pour éliminer les maladies génétiques, mais également pour faire disparaître certaines espèces.",
+     "questions": [
+      {
+       "enonce": "Dans ce contexte, argumente cette affirmation à l’aide d’exemples concrets : « Les biotechnologies répondent aux peurs ou angoisses de notre époque qui ne sont que les conséquences d’une idéologie, d’une normalité acceptable et du refus des écarts ou de l’originalité. »",
+       "corrige": [
+        "Analyse du sujet : Les biotechnologies sont les techniques qui utilisent ou modifient le vivant. La modification génétique change l’information héréditaire d’un organisme. Une idéologie est un ensemble d’idées qu’un groupe tient pour évidentes et qui oriente ses choix. La normalité est ce qu’une société considère comme normal ; un écart est ce qui s’en éloigne. La thèse : la technique ne répond pas à des besoins neutres, mais à la peur de la différence. On demande d’argumenter, puis on peut nuancer.",
+        "Problématique : Les biotechnologies servent-elles à soulager de vraies souffrances, ou à imposer une image de l’homme et du vivant normal ?",
+        "Première partie : la thèse. La peur de la maladie, du handicap ou de la mort pousse à vouloir tout contrôler. Le tri d’embryons peut glisser de l’évitement d’une maladie grave au choix de qualités jugées désirables. La chirurgie et certains produits cherchent à conformer les corps à un modèle. L’agriculture uniformisée privilégie quelques variétés et réduit la diversité. L’eugénisme du siècle dernier rappelle où mène le refus de la différence.",
+        "Deuxième partie : les limites de la thèse. Une maladie génétique grave cause une souffrance réelle, qui n’est pas une simple idée sociale. Les biotechnologies permettent de produire des médicaments, comme l’insuline fabriquée par des bactéries modifiées, et de chercher à corriger des gènes en cause. Des plantes peuvent être rendues plus résistantes. On a aussi envisagé de réduire des moustiques qui transmettent le paludisme, ce qui pose la question du risque de faire disparaître une espèce.",
+        "Troisième partie : encadrer. Il faut distinguer soigner et « améliorer » selon une mode, respecter le consentement et la dignité des personnes, protéger la diversité, débattre publiquement et appliquer la prudence devant les effets irréversibles, comme le demande Hans Jonas. La différence n’est pas une erreur : une société juste accueille aussi les personnes malades ou handicapées.",
+        "Introduction rédigée : On sait aujourd’hui agir sur les gènes : l’espoir de vaincre des maladies s’accompagne de la crainte de bouleverser le vivant. Selon l’affirmation proposée, les biotechnologies répondent surtout à des peurs nées d’une idéologie de la normalité. Est-ce toujours le cas ? Nous montrerons la part de vérité de cette thèse, puis ses limites, avant de chercher les règles d’un usage responsable.",
+        "Conclusion rédigée : Les biotechnologies peuvent obéir à la peur de la différence et menacer la diversité. Elles répondent pourtant aussi à des souffrances réelles. Le problème n’est donc pas la technique seule, mais les buts qu’on lui donne et les limites qu’on lui fixe. C’est à la société entière, et non aux seuls savants, d’en décider."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explique ce texte relatif aux rapports entre l’homme, la culture et l’éducation, pour d’abord éclairer son objet, ensuite montre les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécie le texte en fonction du problème philosophique auquel il tente de répondre :\nOn façonne les plantes par la culture, et les hommes par l’éducation. Si l’homme naissait grand et fort, sa taille et sa force lui seraient inutiles jusqu’à ce qu’il eût appris à s’en servir ; elles lui seraient préjudiciables, en empêchant les autres de songer à l’assister ; et, abandonné à lui-même, il mourrait de misère avant d’avoir connu ses besoins. On se plaint de l’état de l’enfance ; on ne voit pas que la race humaine eût péri, si l’homme n’eût commencé par être enfant. Nous naissons faibles, nous avons besoin de force ; nous naissons dépourvus de tout, nous avons besoin d’assistance ; nous naissons stupides, nous avons besoin de jugement. Tout ce que nous n’avons pas à notre naissance et dont nous avons besoin étant grands, nous est donné par l’éducation. Cette éducation nous vient de la nature, ou des hommes ou des choses. Le développement interne de nos facultés et de nos organes est l’éducation de la nature ; l’usage qu’on nous apprend à faire de ce développement est l’éducation des hommes ; et l’acquis de notre propre expérience sur les objets qui nous affectent est l’éducation des choses. Chacun de nous est donc formé par trois sortes de maîtres. Le disciple dans lequel leurs diverses leçons se contrarient est mal élevé, et ne sera jamais d’accord avec lui-même ; celui dans lequel elles tombent toutes sur les mêmes points, et tendent aux mêmes fins, va seul à son but et vit conséquemment. Celui-là seul est bien élevé.\nRousseau, Émile ou De l’éducation\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet est l’éducation. Thèse : l’homme naît démuni et reçoit par l’éducation ce qui lui manque ; une bonne éducation accorde ses trois maîtres, la nature, les hommes et les choses. Étapes : 1. comparaison avec la culture des plantes ; 2. l’enfance, loin d’être un malheur, est la condition de notre formation ; 3. liste de ce qui manque à la naissance ; 4. les trois éducations ; 5. critère de l’éducation réussie : l’accord.",
+        "Problématique : Ce que l’homme devient lui vient-il de la nature ou de l’éducation, et comment les accorder ?",
+        "Première partie : expliquer. « Stupides » signifie ici sans jugement encore formé. L’éducation de la nature est la croissance : marcher devient possible à un certain âge. Celle des hommes apprend à quoi employer ses forces. Celle des choses vient de l’expérience : se brûler apprend à se méfier du feu. « Vivre conséquemment », c’est agir en accord avec soi-même.",
+        "Deuxième partie : montrer l’argumentation. L’image des plantes pose que l’homme doit être cultivé. Une hypothèse, celle d’un homme né adulte, montre que la force sans apprentissage serait inutile et même nuisible : la faiblesse de l’enfant attire les soins. Puis Rousseau oppose ce que nous n’avons pas à ce dont nous avons besoin. Enfin il distingue les trois maîtres et conclut qu’ils doivent viser le même but.",
+        "Troisième partie : apprécier. Le texte valorise l’enfance et fait de l’éducation la voie de l’humanité, comme Kant pour qui l’homme ne devient homme que par elle. On le voit dans les cas d’enfants privés de société, qui ne développent pas normalement le langage. Limites : l’accord des trois maîtres est difficile, car famille, école, rue et écrans donnent des leçons opposées ; et l’on peut discuter ce que la « nature » veut au juste. L’éducation traditionnelle malienne, qui associe les aînés, le travail et les contes, cherche elle aussi cette cohérence.",
+        "Introduction rédigée : Un enfant ne sait ni parler ni se nourrir seul : tout semble lui manquer. Dans cet extrait de l’Émile, Rousseau montre que cette faiblesse ouvre la porte à l’éducation, donnée par la nature, les hommes et les choses. Comment ces influences peuvent-elles former un être en accord avec lui-même ? Nous expliquerons la thèse, nous suivrons les étapes du raisonnement, puis nous l’apprécierons.",
+        "Conclusion rédigée : Pour Rousseau, on ne naît pas accompli : on le devient, et l’on n’est bien élevé que si les leçons reçues vont dans le même sens. Cet idéal garde sa valeur à une époque où les sources d’influence se multiplient. Il invite les éducateurs à la cohérence entre ce qu’ils disent et ce qu’ils font."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2025",
+   "titre": "Bac 2025 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILO-TSE-TSexp-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "À l’ère de la technologie (l’Internet, robotique), l’intelligence artificielle et la réalité virtuelle ont des effets significatifs et profonds sur la société, y compris dans le domaine de la protection des droits de l’homme en général et le respect de la vie privée en particulier.",
+     "questions": [
+      {
+       "enonce": "À l’aide d’exemples tirés de la vie quotidienne, explique comment la technologie peut constituer une menace pour la vie privée.",
+       "corrige": [
+        "Analyse du sujet : La technologie regroupe les outils et les savoir-faire issus des sciences : Internet, robots, intelligence artificielle (des programmes qui accomplissent des tâches demandant d’ordinaire de l’intelligence), réalité virtuelle. La vie privée est la part de l’existence que chacun a le droit de soustraire au regard des autres : famille, santé, correspondance, opinions. « Peut constituer » indique une possibilité, non une fatalité : explique la menace, puis montre qu’elle dépend des usages.",
+        "Problématique : En quoi les technologies menacent-elles la vie privée, et cette menace vient-elle des outils eux-mêmes ou de ceux qui les utilisent ?",
+        "Première partie : la technologie collecte et conserve. Un téléphone enregistre des contacts, des photos, des lieux visités. Une application gratuite est souvent payée par les données de l’utilisateur, qui servent à cibler la publicité. Des programmes d’intelligence artificielle croisent ces traces et devinent des goûts ou des opinions. Ce que l’on a publié une fois est difficile à effacer.",
+        "Deuxième partie : elle expose et surveille. Une photo prise sans accord circule en quelques minutes dans des groupes. Des comptes sont piratés et des messages utilisés pour faire chanter. De fausses images ou de fausses voix fabriquées par l’intelligence artificielle attribuent à une personne ce qu’elle n’a pas fait. Des caméras ou des programmes espions permettent à un État ou à une entreprise de surveiller. Michel Foucault a montré, à partir d’un modèle de prison, que celui qui se croit observé finit par se censurer lui-même.",
+        "Troisième partie : la menace n’est pas une fatalité. La technologie protège aussi : mots de passe, messages chiffrés, preuves contre des violences, information sur ses droits. La Déclaration universelle des droits de l’homme protège chacun contre les immixtions arbitraires dans sa vie privée. Il faut des lois, des autorités de contrôle, et une éducation : ne pas tout publier, demander l’accord avant de diffuser une image. Hans Jonas demande que notre responsabilité grandisse avec notre puissance technique.",
+        "Introduction rédigée : Le téléphone et Internet accompagnent désormais nos journées : on y parle, on y achète, on y montre sa vie. L’intelligence artificielle et la réalité virtuelle accroissent encore cette présence. Or chacun a droit à une part de secret. Comment la technologie peut-elle menacer ce droit, et peut-on le défendre ? Nous verrons la collecte des données, puis l’exposition et la surveillance, enfin les moyens de se protéger.",
+        "Conclusion rédigée : La technologie menace la vie privée parce qu’elle garde, croise et diffuse des informations plus vite que nous ne pouvons les maîtriser. Elle n’est pourtant pas mauvaise en elle-même : tout dépend des lois et des conduites. Protéger la vie privée, c’est protéger la liberté. Reste à savoir si nous sommes prêts à renoncer à un peu de confort pour la garder."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Les contes occupaient une place primordiale dans l’éducation des enfants au Mali. Mais avec le développement, ils sont soumis aux exigences du temps contemporain.",
+     "questions": [
+      {
+       "enonce": "À l’aide d’exemples tirés de la vie quotidienne, montre comment les contes peuvent-ils surmonter l’épreuve du temps et de la modernité ?",
+       "corrige": [
+        "Analyse du sujet : Le conte est un récit imaginaire, transmis surtout oralement, qui divertit et enseigne. L’éducation est la formation de l’esprit et de la conduite. La modernité désigne les transformations actuelles : école, ville, écrans, nouveaux modes de vie. « Surmonter l’épreuve du temps » : survivre tout en restant utile. Le mot « comment » demande des moyens concrets, après avoir rappelé pourquoi les contes comptent et ce qui les menace.",
+        "Problématique : Par quels moyens le conte, né d’une culture orale, peut-il continuer à éduquer dans un monde d’écrans et de sciences ?",
+        "Première partie : la valeur éducative du conte. Le soir, un aîné raconte ; les enfants apprennent à écouter, à mémoriser, à prendre la parole. Les animaux rusés ou orgueilleux, comme le lièvre et l’hyène, font comprendre la prudence, la solidarité, le danger de l’égoïsme. La morale est vécue à travers une histoire au lieu d’être imposée.",
+        "Deuxième partie : ce qui le menace. La télévision et le téléphone remplacent la veillée. La famille se disperse, les parents travaillent tard. Les anciens disparaissent avec leurs récits : Amadou Hampâté Bâ a défendu avec force l’urgence de recueillir ce savoir oral. Certains jugent aussi les contes dépassés face à la science.",
+        "Troisième partie : comment il peut durer. Écrire et publier les contes, dans les langues nationales et en français. Les enregistrer et les diffuser à la radio, à la télévision, en dessins animés ou en vidéos courtes. Les étudier à l’école, organiser des soirées de contes et des concours. Les adapter aux questions actuelles : environnement, égalité, usage des écrans. Montrer qu’ils ne concurrencent pas la science : ils parlent de la conduite et du sens, que la science seule ne fixe pas.",
+        "Introduction rédigée : Longtemps, les enfants maliens ont appris la vie autour du conteur. Aujourd’hui, l’école et les écrans occupent les soirées, et le conte semble appartenir au passé. Peut-il pourtant continuer à éduquer ? Nous rappellerons sa valeur, nous examinerons ce qui le menace, puis nous proposerons des moyens de le faire vivre.",
+        "Conclusion rédigée : Le conte peut traverser le temps s’il accepte de changer de support sans perdre sa leçon : le livre, la radio et l’image peuvent prolonger la voix du conteur. Cela suppose que les familles et l’école le veuillent. Une tradition ne vit que si quelqu’un la raconte encore."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explique ce texte relatif à la philosophie, pour d’abord éclairer son objet, ensuite montrer les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécier le texte en fonction du problème philosophique auquel il tente de répondre :\nC’est, en effet, l’étonnement qui poussa, comme aujourd’hui, les premiers penseurs aux spéculations philosophiques. Au début, leur étonnement porta sur les difficultés qui se présentaient les premières à l’esprit ; puis, s’avançant ainsi peu à peu, ils étendirent leur exploration à des problèmes plus importants, tels que les phénomènes de la Lune, ceux du Soleil et des Étoiles, enfin la genèse de l’Univers. Or apercevoir une difficulté et s’étonner, c’est reconnaître sa propre ignorance (c’est pourquoi même l’amour des mythes est, en quelque manière amour de la Sagesse, car le mythe est un assemblage de merveilleux). Ainsi donc, si ce fut bien pour échapper à l’ignorance que les premiers philosophes se livrèrent à la philosophie, c’est qu’évidemment ils poursuivaient le savoir en vue de la seule connaissance et non pour une fin utilitaire. Et ce qui s’est passé en réalité en fournit la preuve : presque toutes les nécessités de la vie, et les choses qui intéressent son bien-être et son agrément avaient reçu satisfaction, quand on commença à rechercher une discipline de ce genre. Je conclus que, manifestement, nous n’avons en vue, dans notre recherche, aucun intérêt étranger. Mais, de même que nous appelons libre celui qui est à lui-même sa fin et n’existe pas pour un autre, ainsi cette science est aussi la seule de toutes les sciences qui soit une discipline libérale, puisque seule elle est à elle-même sa propre fin.\nAristote, Métaphysique\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet du texte est l’origine et la nature de la philosophie. Thèse : la philosophie naît de l’étonnement et recherche le savoir pour lui-même ; c’est pourquoi elle est libre. Étapes : 1. l’étonnement est à l’origine, des difficultés proches jusqu’à l’origine de l’Univers ; 2. s’étonner, c’est reconnaître son ignorance, et l’on philosophe pour en sortir, non pour en tirer profit ; 3. preuve historique : on a philosophé une fois les besoins satisfaits ; 4. conclusion par comparaison avec l’homme libre. « Libérale » signifie ici digne d’un homme libre.",
+        "Problématique : Pourquoi les hommes philosophent-ils : pour satisfaire des besoins ou pour savoir ? Et un savoir sans utilité a-t-il de la valeur ?",
+        "Première partie : expliquer. S’étonner, c’est ne plus trouver évident ce qu’on voyait chaque jour : pourquoi la Lune change-t-elle de forme ? Celui qui s’étonne avoue qu’il ne sait pas, comme Socrate. L’amateur de mythes est déjà proche du philosophe parce que le mythe éveille l’émerveillement, même s’il ne démontre pas.",
+        "Deuxième partie : montrer l’argumentation. Aristote part d’un constat sur les premiers penseurs, qu’il étend au présent (« comme aujourd’hui »). Il en tire que leur but était de connaître. Il le confirme par un fait : la recherche désintéressée suppose du loisir, donc des nécessités déjà assurées. Enfin il raisonne par analogie : l’homme libre ne sert pas de moyen à un autre ; de même la philosophie ne sert pas de moyen à autre chose.",
+        "Troisième partie : apprécier. Le texte défend la dignité d’une pensée qui ne se vend pas et rappelle que tout questionnement commence par l’aveu d’ignorance. On peut objecter que des sciences sont nées de besoins pratiques, comme la mesure des terres, et que Marx demande à la philosophie de transformer le monde et non seulement de l’interpréter. On peut répondre qu’un savoir cherché pour lui-même finit souvent par être utile, et qu’il faut savoir juger à quoi sert l’utile.",
+        "Introduction rédigée : On demande souvent à quoi sert la philosophie. Dans ce passage de la Métaphysique, Aristote répond qu’elle ne sert pas à autre chose qu’à savoir : née de l’étonnement, elle est la seule science libre. Faut-il mesurer la valeur d’un savoir à son utilité ? Nous expliquerons le rôle de l’étonnement, nous suivrons l’argumentation, puis nous apprécierons la thèse.",
+        "Conclusion rédigée : Pour Aristote, philosopher, c’est vouloir sortir de l’ignorance sans attendre de récompense, et c’est ce qui fait la liberté de la philosophie. L’argument reste fort contre ceux qui n’estiment que le rendement. Il ne faut pourtant pas en conclure que la philosophie est sans effet : en apprenant à juger, elle change la manière de vivre."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-philosophie--s-bac-2026",
+   "titre": "Bac 2026 : philosophie",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/philosophie/12-SCIENCES-EXACTES-ET-EXPERIMENTAL-TSE-TSEXP/BAC/BK_BAC-PHILOSOPHIE-TSE-TSEXP-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 2.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La question du rapport entre la culture et la politique est d’actualité au Mali. C’est dans ce contexte que les autorités ont considéré le socle culturel comme la colonne vertébrale de la société.",
+     "questions": [
+      {
+       "enonce": "À partir de tes connaissances sur la situation politique du Mali, commente cette affirmation en montrant la place de la culture dans l’action politique : « La culture est le fondement et l’objectif de toute politique. »",
+       "corrige": [
+        "Analyse du sujet : La culture désigne tout ce qu’une société acquiert et transmet : langues, croyances, valeurs, savoir-faire, arts, manières de régler les conflits. La politique désigne l’organisation de la vie commune et l’exercice du pouvoir. « Fondement » veut dire ce sur quoi on construit, la base qui donne sa légitimité. « Objectif » veut dire le but poursuivi. « Toute » donne à la thèse une portée générale : c’est le mot à discuter. Le sujet demande de commenter : explique la thèse, justifie-la, puis montre ses limites.",
+        "Problématique : La politique doit-elle partir de la culture d’un peuple et viser son épanouissement, ou a-t-elle aussi des fondements et des buts qui dépassent la culture, comme la sécurité, la justice ou la liberté ?",
+        "Première partie : la culture est le fondement de la politique. Argument 1 : un pouvoir est mieux obéi quand ses règles rejoignent les valeurs du peuple. Exemple : au Mali, la tradition rapporte que la Charte du Mandé a fixé des règles de vie commune au temps de Soundiata Keïta. Argument 2 : les institutions culturelles aident à gouverner et à apaiser. Exemple : la palabre, la médiation des griots et des chefs coutumiers, le cousinage à plaisanterie. Argument 3 : Montesquieu montre que les lois doivent convenir aux mœurs et à la situation du peuple pour lequel elles sont faites.",
+        "Deuxième partie : la culture est aussi un but de la politique. Argument 1 : un État protège ce qui permet à un peuple de rester lui-même : langues nationales, patrimoine, école. Exemple : la protection des manuscrits et des mausolées de Tombouctou. Argument 2 : cultiver les citoyens, c’est les rendre capables de juger et de participer à la vie publique. Argument 3 : la culture renforce l’unité nationale dans un pays où vivent plusieurs communautés. Exemple : les rencontres artistiques et sportives nationales font se connaître des jeunes de toutes les régions.",
+        "Troisième partie : les limites de la thèse. La politique doit aussi assurer la sécurité, la santé, le travail et la justice : sans paix ni pain, la culture elle-même s’affaiblit. Ensuite, toute coutume n’est pas bonne : une politique doit pouvoir corriger des pratiques qui blessent la dignité ou excluent les femmes ou certains groupes. Enfin, un pouvoir peut se servir de la culture pour diviser ou pour interdire la critique. La culture est donc un fondement nécessaire, à condition d’être ouverte et soumise à la raison et au droit.",
+        "Introduction rédigée : Au Mali, on appelle de plus en plus à gouverner en s’appuyant sur le socle culturel. La politique, qui organise la vie commune, ne peut en effet ignorer les langues, les valeurs et les traditions d’un peuple. De là l’affirmation selon laquelle la culture est le fondement et l’objectif de toute politique. Mais la politique se réduit-elle à la culture ? Ne doit-elle pas parfois la juger et la transformer ? Nous verrons en quoi la culture fonde l’action politique, puis en quoi elle en est un but, avant d’examiner les limites de cette thèse.",
+        "Conclusion rédigée : La culture donne à la politique des repères, des moyens de dialogue et une raison d’agir : un pouvoir qui la méprise devient étranger à son peuple. Elle n’est pourtant ni le seul fondement ni le seul but : la justice, la sécurité et le bien-être comptent aussi. Une bonne politique s’enracine dans la culture sans s’y enfermer. Reste à savoir qui, dans une société diverse, a le droit de dire quelles valeurs forment ce socle."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Dans le cadre de l’organisation sociale, la question du contrat social est un débat central de la philosophie politique.",
+     "questions": [
+      {
+       "enonce": "À l’aide de ton expérience personnelle et de ta culture générale, explique cette affirmation en montrant le rapport entre la sécurité et la liberté dans la gestion du pouvoir politique : « Le but du contrat social est de garantir aux citoyens une sécurité qui rend la liberté possible. »",
+       "corrige": [
+        "Analyse du sujet : Le contrat social est l’accord, réel ou supposé, par lequel des individus forment une société et acceptent une autorité commune. La sécurité est la protection des personnes et des biens. La liberté est le pouvoir d’agir et de penser sans être soumis à la volonté arbitraire d’un autre. « Rend possible » indique que la sécurité est ici un moyen et la liberté une fin. La difficulté : pour protéger, l’État limite ; où s’arrête la limite ?",
+        "Problématique : Le pouvoir politique protège-t-il la liberté en assurant la sécurité, ou la recherche de la sécurité risque-t-elle au contraire de détruire la liberté ?",
+        "Première partie : sans sécurité, la liberté n’est qu’une illusion. Hobbes imagine un état de nature sans autorité où chacun menace chacun : on y a le droit de tout faire, mais on ne jouit de rien, à cause de la peur. Les hommes s’accordent donc pour confier la force à un souverain. Exemple : là où règne l’insécurité, on hésite à aller au champ, au marché ou à l’école. Ces libertés supposent la paix.",
+        "Deuxième partie : le contrat n’a de sens que s’il conserve la liberté. Pour Locke, on entre en société pour mieux protéger sa vie, sa liberté et ses biens ; un pouvoir qui les attaque perd sa légitimité. Pour Rousseau, chacun se soumet à la volonté générale, et non à un homme : obéir à la loi qu’on s’est donnée, c’est être libre. Exemple : le code de la route limite chacun, mais il permet à tous de circuler.",
+        "Troisième partie : le risque et la solution. Au nom de la sécurité, un pouvoir peut surveiller tout le monde, interdire de parler, arrêter sans jugement. La sécurité devient alors une prison. Il faut des garanties : des lois égales pour tous, des juges indépendants, la séparation des pouvoirs défendue par Montesquieu, une presse libre et des élections. En temps de crise, des restrictions peuvent se justifier si elles sont nécessaires, limitées dans le temps et contrôlées.",
+        "Introduction rédigée : Vivre ensemble suppose des règles et une autorité. La philosophie politique explique souvent leur origine par un contrat social : les individus renoncent à faire tout ce qu’ils veulent pour obtenir une protection. On affirme ainsi que le but de ce contrat est de garantir une sécurité qui rend la liberté possible. Mais un pouvoir assez fort pour protéger n’est-il pas assez fort pour opprimer ? Nous verrons pourquoi la liberté a besoin de sécurité, puis à quelles conditions le contrat la préserve, enfin les dangers d’une sécurité sans limite.",
+        "Conclusion rédigée : La sécurité est bien une condition de la liberté : on n’est pas libre quand on a peur. Mais elle n’en est qu’une condition, non le but dernier. Un contrat juste protège à la fois contre la violence des autres et contre les abus du pouvoir. La vigilance des citoyens reste donc nécessaire."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3",
+     "enonce": "Explication de texte\nDans ce passage, Nietzsche développe l’une de ses thèses les plus radicales : la critique de la morale comme négation de la vie. Il soutient que si la retenue et le respect mutuel sont de « bonnes manières » entre individus égaux au sein d’un groupe, vouloir ériger ce principe en loi fondamentale de la société est une volonté de négation de la vie.\nS’abstenir mutuellement de s’offenser, de se violenter, de s’exploiter, reconnaître à la volonté d’autrui autant de droits qu’à la sienne, voilà des principes qui, en un sens grossier, peuvent engendrer de bonnes mœurs entre les individus, une fois certaines conditions remplies (à savoir la similitude des énergies et des critères chez les individus et l’appartenance de ceux-ci à un même corps social). Mais si on songeait à étendre ce principe, voire à en faire le principe fondamental de la société, celui-ci se révélerait bien vite pour ce qu’il est : la négation de la vie, un principe de dissolution et de déchéance. Sur ce point, il faut penser en allant jusqu’au fond des choses et se défendre de toute faiblesse sentimentale ; vivre, c’est essentiellement dépouiller, blesser, dominer ce qui est étranger et plus faible, l’opprimer, lui imposer durement sa propre forme, l’englober et, au moins, au mieux, l’exploiter (...).\nExplique ce texte relatif à la morale, pour d’abord éclairer son objet, ensuite montrer les différentes étapes de l’argumentation par laquelle la thèse est défendue, et enfin apprécier le texte en fonction du problème philosophique auquel il tente de répondre :\nL’« exploitation » n’est pas le propre d’une société vicieuse ou d’une société imparfaite et primitive ; elle est inhérente à la vie dont elle constitue une fonction primordiale ; elle découle très exactement de la volonté de puissance, qui est la volonté de la vie. À supposer que cette théorie soit nouvelle, cette réalité est le fait premier de toute l’histoire : ayons donc l’honnêteté de le reconnaître.\nF. Nietzsche, Par-delà bien et mal.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Rédige l’explication du texte en suivant la consigne.",
+       "corrige": [
+        "Analyse du sujet : L’objet du texte est la morale du respect réciproque. La thèse : ce respect peut valoir entre égaux d’un même groupe, mais on ne doit pas en faire la loi de toute société, car la vie est domination et exploitation. Le texte avance en trois temps. D’abord une concession : entre individus de force comparable, ne pas se nuire donne de bonnes mœurs. Ensuite le refus de généraliser ce principe, qui mènerait à la décadence. Enfin la justification : l’exploitation vient de la vie elle-même, c’est-à-dire de la volonté de puissance, la tendance de tout vivant à accroître sa force.",
+        "Problématique : Le respect égal de tous est-il le fondement de la vie en société, ou contredit-il la nature même de la vie ?",
+        "Première partie : expliquer. Ne pas offenser, ne pas violenter, ne pas exploiter, accorder à autrui les mêmes droits qu’à soi : c’est ce que demande la morale courante. Nietzsche ne la rejette pas entièrement : il la limite à ceux qui sont semblables en énergie et en valeurs et qui forment un même corps. Exemple : des chefs de force égale ont intérêt à se ménager. Étendre ce principe à tous reviendrait selon lui à empêcher les forts de grandir.",
+        "Deuxième partie : montrer l’argumentation. Nietzsche passe de la biologie à la morale : puisque vivre, c’est prendre, transformer et dominer, une morale qui interdit toute domination dit non à la vie. Il met le mot exploitation entre guillemets pour le détacher du blâme moral : il n’y voit pas un vice d’une société mal faite mais une fonction de tout organisme. Il invoque enfin l’histoire et appelle à l’honnêteté contre les illusions sentimentales.",
+        "Troisième partie : apprécier. Intérêt : le texte oblige à regarder en face les rapports de force et à soupçonner les beaux discours qui les cachent. Limites : de ce qui est, on ne peut pas tirer ce qui doit être ; que des êtres vivants en dévorent d’autres n’autorise pas un homme à en opprimer un autre. La vie est aussi coopération et entraide. Rousseau montre que la force ne fait pas le droit, et Kant que toute personne doit être traitée comme une fin et jamais seulement comme un moyen. Des idées tirées de ce type de texte ont été détournées pour justifier des dominations : il faut le lire de façon critique.",
+        "Introduction rédigée : On considère d’ordinaire que la morale commence avec le respect d’autrui. Dans ce passage de Par-delà bien et mal, Nietzsche conteste cette évidence : ce respect est utile entre égaux, mais en faire le principe de la société serait nier la vie, qui est volonté de puissance. La morale doit-elle donc contenir la domination ou l’accepter ? Nous expliquerons la thèse, nous suivrons les étapes de l’argumentation, puis nous en apprécierons la portée et les limites.",
+        "Conclusion rédigée : Nietzsche montre que la morale de l’égalité n’a rien d’évident et qu’elle peut masquer des rapports de force. Mais en faisant de l’exploitation une loi de la vie, il risque de prendre un fait pour une norme. La société humaine se distingue justement par sa capacité à opposer le droit à la force. On peut reconnaître la violence dans l’histoire sans renoncer à la combattre."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

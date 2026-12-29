@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Avis, Chargement, EnTete, Icone, Tiroir } from '@/ui'
-import { ETATS, Refus, ROLES, type Etat, type EtatRessource, type Personne } from './regles'
+import { ETATS, PERMISSIONS, Refus, ROLES, type Etat, type EtatRessource, type Personne } from './regles'
 import { choisirActeur, useEquipe } from './store'
 
 export interface Contexte { etat: Etat; moi: Personne }
 export const dateCourte = (t: number) => new Date(t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 export const dateHeure = (t: number) => new Date(t).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' })
 export const nomDe = (e: Etat, id?: string) => e.personnes.find((p) => p.id === id)?.nom ?? 'Compte inconnu'
-export const nomsRoles = (p: Personne) => p.roles.map((r) => ROLES[r]).join(', ') || 'Aucun rôle'
+export const resume = (p: Personne) => p.role !== 'contributor' ? ROLES[p.role] : `Contributeur. ${p.permissions.map((x) => PERMISSIONS[x]).join(', ') || 'Aucune permission'}`
 export const tonEtat = (e: EtatRessource) => (e === 'published' ? 'ok' as const : e === 'rejected' || e === 'withdrawn' ? 'at' as const : undefined)
 export { ETATS }
 
@@ -22,7 +22,7 @@ export function Page({ titre, sous, racine, retour, action, children }: { titre:
         <label className="champ"><span>Compte utilisé pour l’essai</span>
           <select className="saisie" value={donnees.moi.id} onChange={(e) => void choisirActeur(e.target.value)}>
             {donnees.etat.personnes.map((p) => <option key={p.id} value={p.id}>{p.nom}</option>)}
-          </select><small>{nomsRoles(donnees.moi)}</small></label>
+          </select><small>{resume(donnees.moi)}</small></label>
       </div>
       {children(donnees)}
     </>}

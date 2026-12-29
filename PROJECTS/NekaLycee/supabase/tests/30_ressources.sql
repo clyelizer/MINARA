@@ -1,5 +1,5 @@
 -- Création, relectures et publication
-reset role; insert into auth.users values('00000000-0000-0000-0000-000000000009'); insert into user_roles(user_id,role_code) values('00000000-0000-0000-0000-000000000009','super_admin'); set role authenticated;
+reset role; insert into auth.users values('00000000-0000-0000-0000-000000000009'); insert into user_roles(user_id,role_code) values('00000000-0000-0000-0000-000000000009','admin'); set role authenticated;
 set t.uid='00000000-0000-0000-0000-000000000002'; set t.aal='aal1';
 select tests.refuser('contributeur sans MFA', 'row-level security', $q$ insert into resources(country_code,kind,title,source_id,external_url,created_by) values('ML','exam','S','50000000-0000-0000-0000-000000000001','https://exemple.test',auth.uid()) $q$);
 set t.aal='aal2';

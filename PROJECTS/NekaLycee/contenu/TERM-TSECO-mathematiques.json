@@ -4835,6 +4835,998 @@
      "formule": "R(p) = 100\\,p\\,e^{-0{,}2p}"
     }
    ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2020",
+   "titre": "Bac 2020 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2020,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/tsecoba2020.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (6 points chacun) et un problème (8 points), session de septembre 2020."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Trois capitaux, en progression arithmétique, ont pour somme 81 000 000 F CFA.",
+     "questions": [
+      {
+       "enonce": "1. Calcule ces capitaux sachant que le troisième capital est le double du premier.",
+       "corrige": [
+        "Notons-les $a-r$, $a$, $a+r$. La somme $3a=81\\,000\\,000$ donne $a=27\\,000\\,000$.",
+        "$a+r=2(a-r)$ donne $a=3r$, donc $r=9\\,000\\,000$.",
+        "Les capitaux sont 18 000 000 F, 27 000 000 F et 36 000 000 F."
+       ]
+      },
+      {
+       "enonce": "2. On place ces capitaux dans les conditions suivantes : 18 000 000 F CFA à 6% pendant 90 jours ; 27 000 000 F CFA à 4,5% pendant 60 jours ; 36 000 000 F CFA à t% pendant 30 jours. Le taux moyen de ces placements est 5,735%. Calcule le taux du troisième capital.",
+       "corrige": [
+        "Le taux moyen $T$ donne le même intérêt total : $T=\\dfrac{\\sum C\\,t\\,n}{\\sum C\\,n}$.",
+        "En millions de francs-jours : $C_1n_1=1\\,620$, $C_2n_2=1\\,620$, $C_3n_3=1\\,080$. Total : 4 320.",
+        "$1\\,620\\times 6+1\\,620\\times 4{,}5+1\\,080\\,t=5{,}735\\times 4\\,320$.",
+        "$17\\,010+1\\,080\\,t=24\\,775{,}2$, donc $t=7{,}19$.",
+        "Le taux du troisième capital est 7,19 %."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "On considère la suite numérique $(u_n)_{n\\in\\mathbb{N}}$ définie par $u_0=\\dfrac35$ et, pour tout $n\\in\\mathbb{N}$, $u_{n+1}=\\dfrac{u_n-3}{6}$.\nSoit $(v_n)_{n\\in\\mathbb{N}}$ la suite définie par : pour tout $n\\in\\mathbb{N}$, $v_n=5u_n+3$.",
+     "questions": [
+      {
+       "enonce": "1. Démontre que $(v_n)$ est une suite géométrique. En déduis une expression de $u_n$ en fonction de $n$.",
+       "corrige": [
+        "$v_{n+1}=5u_{n+1}+3=\\dfrac{5u_n-15}{6}+3=\\dfrac{5u_n+3}{6}=\\dfrac{v_n}{6}$.",
+        "$(v_n)$ est géométrique de raison $\\dfrac16$ et de premier terme $v_0=6$.",
+        "$v_n=6\\times\\left(\\dfrac16\\right)^n$.",
+        "$u_n=\\dfrac{v_n-3}{5}=\\dfrac{6\\times(1/6)^n-3}{5}$."
+       ]
+      },
+      {
+       "enonce": "2. Démontre que $(u_n)$ est une suite décroissante.",
+       "corrige": [
+        "$u_{n+1}-u_n=\\dfrac{v_{n+1}-v_n}{5}=\\dfrac{-\\frac56 v_n}{5}=-\\dfrac{v_n}{6}$.",
+        "Or $v_n>0$, donc $u_{n+1}-u_n<0$ : la suite est décroissante."
+       ]
+      },
+      {
+       "enonce": "3. a. Calcule $S_n=v_0+v_1+\\dots+v_{n-1}$ et $S'_n=u_0+u_1+\\dots+u_{n-1}$.",
+       "corrige": [
+        "$S_n=6\\times\\dfrac{1-(1/6)^n}{1-1/6}=\\dfrac{36}{5}\\left(1-\\dfrac{1}{6^n}\\right)$.",
+        "Comme $u_k=\\dfrac{v_k-3}{5}$, $S'_n=\\dfrac{S_n-3n}{5}=\\dfrac{36}{25}\\left(1-\\dfrac{1}{6^n}\\right)-\\dfrac{3n}{5}$."
+       ]
+      },
+      {
+       "enonce": "3. b. Détermine les limites de $S_n$ et $S'_n$ quand $n\\to+\\infty$.",
+       "corrige": [
+        "$\\dfrac{1}{6^n}$ tend vers 0, donc $S_n$ tend vers $\\dfrac{36}{5}$.",
+        "Le terme $-\\dfrac{3n}{5}$ tend vers $-\\infty$, donc $S'_n$ tend vers $-\\infty$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "Le plan est muni d’un repère orthonormal $(O\\,;I,J)$. Soit $f$ la fonction définie par $f:x\\mapsto(\\ln x)^2-1$ et $(C)$ sa courbe représentative.",
+     "tableaux": [
+      {
+       "entetes": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "lignes": [
+        [
+         "$e^{-1}$",
+         ""
+        ],
+        [
+         "1",
+         ""
+        ],
+        [
+         "2",
+         ""
+        ],
+        [
+         "$e$",
+         ""
+        ],
+        [
+         "3",
+         ""
+        ],
+        [
+         "4",
+         ""
+        ],
+        [
+         "5",
+         ""
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "enonce": "1. a. Détermine l’ensemble de définition de $f$.",
+       "corrige": [
+        "$\\ln x$ existe pour $x>0$ : $D_f=]0\\,;+\\infty[$."
+       ]
+      },
+      {
+       "enonce": "1. b. Calcule les limites de $f$ aux bornes de son ensemble de définition.",
+       "corrige": [
+        "Quand $x$ tend vers 0 par valeurs positives, $\\ln x$ tend vers $-\\infty$, son carré vers $+\\infty$ : $\\lim f=+\\infty$.",
+        "Quand $x$ tend vers $+\\infty$, $\\ln x$ tend vers $+\\infty$ : $\\lim f=+\\infty$.",
+        "La droite $x=0$ est asymptote verticale."
+       ]
+      },
+      {
+       "enonce": "2. a. Calcule la fonction dérivée $f'$ de $f$.",
+       "corrige": [
+        "$f'(x)=2\\ln x\\times\\dfrac1x=\\dfrac{2\\ln x}{x}$."
+       ]
+      },
+      {
+       "enonce": "2. b. Étudie le signe de $f'(x)$.",
+       "corrige": [
+        "$x>0$, donc $f'(x)$ a le signe de $\\ln x$.",
+        "Négative sur $]0\\,;1[$, nulle en 1, positive sur $]1\\,;+\\infty[$."
+       ]
+      },
+      {
+       "enonce": "2. c. Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f$ décroît de $+\\infty$ à $f(1)=-1$ sur $]0\\,;1]$, puis croît de $-1$ à $+\\infty$ sur $[1\\,;+\\infty[$."
+       ]
+      },
+      {
+       "enonce": "3. a. Reproduis et complète le tableau : $x$ prend les valeurs $e^{-1}$, 1, 2, $e$, 3, 4, 5.",
+       "corrige": [
+        "$f(e^{-1})=0$ ; $f(1)=-1$ ; $f(2)\\approx -0{,}52$.",
+        "$f(e)=0$ ; $f(3)\\approx 0{,}21$.",
+        "$f(4)\\approx 0{,}92$ ; $f(5)\\approx 1{,}59$."
+       ]
+      },
+      {
+       "enonce": "3. b. Construis la courbe représentative $(C)$ de $f$.",
+       "corrige": [
+        "Trace l’asymptote $x=0$ (l’axe des ordonnées), puis place les points du tableau.",
+        "La courbe descend très vite près de l’axe, coupe l’axe des abscisses en $e^{-1}\\approx 0{,}37$, atteint son minimum $(1\\,;-1)$, remonte, recoupe l’axe en $e\\approx 2{,}72$ et continue de monter lentement.",
+        "Au point $(1\\,;-1)$, la tangente est horizontale."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2021",
+   "titre": "Bac 2021 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2021,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/tsecoba2021.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices et un problème (session d’août 2021)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1",
+     "enonce": "Intérêts simples.",
+     "questions": [
+      {
+       "enonce": "1) Une personne place une somme C à intérêt simple à t %. Le revenu annuel de ce placement est de 400 FCFA. Exprime C en fonction de t.",
+       "corrige": [
+        "Intérêt d’un an : $\\dfrac{C\\times t}{100}=400$.",
+        "Donc $C=\\dfrac{40\\,000}{t}$."
+       ]
+      },
+      {
+       "enonce": "2) Au bout de 18 mois, la personne retire la valeur acquise, elle garde 5000 CFA pour ses besoins personnels et place le reste à un taux supérieur de 0,5 % au précédent. Le revenu annuel de ce nouveau placement est alors 252 FCFA. Calcule t et C.",
+       "corrige": [
+        "En 18 mois (1,5 an), l’intérêt vaut $1{,}5\\times 400=600$ F. Valeur acquise : $C+600$.",
+        "Somme replacée : $C+600-5\\,000=C-4\\,400$.",
+        "On a $(C-4\\,400)\\times\\dfrac{t+0{,}5}{100}=252$, avec $C=\\dfrac{40\\,000}{t}$.",
+        "Après calcul : $22t^2-63t-100=0$.",
+        "Discriminant : $63^2+4\\times 22\\times 100=12\\,769=113^2$.",
+        "La racine positive est $t=\\dfrac{63+113}{44}=4$.",
+        "Donc $t=4\\,\\%$ et $C=10\\,000$ F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2",
+     "enonce": "Une entreprise recrute trois ingénieurs en informatique pour tester et valider leur nouveau système de sécurité.\nLeurs frais de séjour (à la charge de l’entreprise) sont proportionnels à leur nombre d’enfants 2 ; 3 et 4 et à la durée de leur séjour 22 ; 26 et 15 jours et s’élèvent à 1 820 000 FCFA.",
+     "questions": [
+      {
+       "enonce": "1) Détermine les frais supportés pour chaque ingénieur.",
+       "corrige": [
+        "Proportionnel à deux grandeurs : on utilise les produits $2\\times 22=44$, $3\\times 26=78$ et $4\\times 15=60$.",
+        "Somme : 182. Une part unité vaut $\\dfrac{1\\,820\\,000}{182}=10\\,000$.",
+        "Frais : 440 000 F, 780 000 F et 600 000 F."
+       ]
+      },
+      {
+       "enonce": "2) A la fin du travail le Chef de l’entreprise, satisfait du travail effectué, demande à son comptable de leur partager une prime directement proportionnelle à leurs âges 45 ; 36 et 27 et inversement proportionnelle au nombre de jours supplémentaires passés à leur compagnie 3 ; 6 et 9.\nLe comptable fait une erreur en oubliant la première condition, ainsi la première personne atteste avoir perdu la somme de 350 000 FCFA. a) Détermine le montant de la prime.",
+       "corrige": [
+        "Partage correct : $\\dfrac{45}{3}=15$, $\\dfrac{36}{6}=6$, $\\dfrac{27}{9}=3$, soit les nombres 5, 2 et 1. La première personne reçoit $\\dfrac58$ de la prime $P$.",
+        "Partage faux (inverses des jours seulement) : $\\dfrac13$, $\\dfrac16$, $\\dfrac19$, soit 6, 3 et 2. Elle reçoit $\\dfrac{6}{11}P$.",
+        "Perte : $\\dfrac58P-\\dfrac{6}{11}P=\\dfrac{7}{88}P=350\\,000$.",
+        "Donc $P=4\\,400\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "2) b) Effectue normalement le partage.",
+       "corrige": [
+        "Une part unité : $\\dfrac{4\\,400\\,000}{8}=550\\,000$ F.",
+        "Les parts sont 2 750 000 F, 1 100 000 F et 550 000 F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème",
+     "enonce": "Dans un centre de prise en charge des malades de la Covid-19, les infectiologues ont modélisé la quantité de chloroquine (en mg) administrée à un patient suivant l’évolution de la maladie, par la fonction $g$ définie par $g(t)=-t^3+6t^2+9$ où $t$ désigne le nombre de jours d’hospitalisation.",
+     "questions": [
+      {
+       "enonce": "1) Calcule la quantité de chloroquine reçue par un patient admis au centre de prise en charge au : 2ième, 4ième ; 5ième et 6ième jour.",
+       "corrige": [
+        "Attention : c’est un modèle inventé pour un exercice de maths. Il ne décrit pas un traitement et ne doit jamais servir à prendre un médicament.",
+        "$g(2)=25$ mg, $g(4)=41$ mg, $g(5)=34$ mg et $g(6)=9$ mg."
+       ]
+      },
+      {
+       "enonce": "2) Dresse le tableau de variation de la fonction $g$ sur $[0\\,;6]$. Quelle est la quantité maximale de chloroquine que l’on pourra administrer à un patient pendant son hospitalisation ?",
+       "corrige": [
+        "$g'(t)=-3t^2+12t=3t(4-t)$.",
+        "$g'$ est positive sur $]0\\,;4[$ et négative sur $]4\\,;6]$.",
+        "$g$ monte de $g(0)=9$ à $g(4)=41$, puis descend à $g(6)=9$.",
+        "La quantité maximale est 41 mg, au 4e jour."
+       ]
+      },
+      {
+       "enonce": "3) Trace dans le plan muni d’un repère la courbe représentant la quantité de chloroquine. Unité : 1 cm pour 1 jour sur l’axe $(Ox)$, 1 cm pour 10 mg sur l’axe $(Oy)$.",
+       "corrige": [
+        "Points : $(0\\,;9)$, $(1\\,;14)$, $(2\\,;25)$, $(3\\,;36)$, $(4\\,;41)$, $(5\\,;34)$, $(6\\,;9)$.",
+        "L’axe des jours mesure 6 cm et l’axe des mg un peu plus de 4 cm.",
+        "Relie les points par une courbe lisse, avec des tangentes horizontales en $t=0$ et $t=4$."
+       ]
+      },
+      {
+       "enonce": "4) Détermine graphiquement le nombre de jours qui correspond à une dose de 36 mg de chloroquine.",
+       "corrige": [
+        "On trace la droite $y=36$ et on lit les abscisses des points d’intersection.",
+        "On lit $t=3$ et $t\\approx 4{,}85$.",
+        "Contrôle par le calcul : $g(t)-36=-(t-3)(t^2-3t-9)$. La réponse attendue est le 3e jour, puis de nouveau au cours du 5e jour."
+       ]
+      },
+      {
+       "enonce": "5) Un patient est déclaré guéri lorsque la quantité de chloroquine reçue par jour n’atteint plus 10 mg. Détermine graphiquement à partir du combientième jour un patient soumis à ce traitement sera déclaré guéri.",
+       "corrige": [
+        "On trace la droite $y=10$. Après le maximum, la courbe passe sous cette droite pour $t\\approx 5{,}97$.",
+        "Le patient est déclaré guéri à partir du 6e jour ($g(6)=9$).",
+        "Au tout début, $g(0)=9$ est aussi sous 10, mais il s’agit du début du traitement."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2022",
+   "titre": "Bac 2022 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2022,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/TSEco-BAC-2022.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (6 points et 5 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Partages et pourcentages.",
+     "questions": [
+      {
+       "enonce": "1. Trois employés ont respectivement 18 ; 12 et 9 années de service. Leurs salaires hebdomadaires respectifs sont 21 600 F ; 14 400 F et 9 600 F. Ils doivent se partager une somme de 14 400 F proportionnellement à leur nombre d’années de service et proportionnellement aux inverses de leurs salaires. Détermine les parts.",
+       "corrige": [
+        "Chaque part est proportionnelle au quotient des années par le salaire.",
+        "$\\dfrac{18}{21\\,600}=\\dfrac{1}{1\\,200}$, $\\dfrac{12}{14\\,400}=\\dfrac{1}{1\\,200}$ et $\\dfrac{9}{9\\,600}=\\dfrac{3}{3\\,200}$.",
+        "En multipliant par 9 600, on obtient les nombres 8, 8 et 9. Leur somme est 25.",
+        "Une part unité vaut $\\dfrac{14\\,400}{25}=576$ F.",
+        "Les parts sont 4 608 F, 4 608 F et 5 184 F."
+       ]
+      },
+      {
+       "enonce": "2. Dans un bus scolaire, 20% des passagers portent un chapeau chacun, 60% des passagers sont des dames et 20% des hommes portent un chapeau chacun. Calcule le pourcentage de dames qui portent un chapeau chacune.",
+       "corrige": [
+        "Prenons 100 passagers : 60 dames et 40 hommes. En tout, 20 portent un chapeau.",
+        "Hommes avec chapeau : $20\\,\\%$ de $40=8$.",
+        "Dames avec chapeau : $20-8=12$.",
+        "Parmi les dames : $\\dfrac{12}{60}=20\\,\\%$. Elles représentent 12 % de tous les passagers."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (5 points)",
+     "enonce": "Puissances et racines.",
+     "questions": [
+      {
+       "enonce": "1. a. Développe $a=(2+\\sqrt{2})^3$ et $b=(2-\\sqrt{2})^3$.",
+       "corrige": [
+        "$(u+v)^3=u^3+3u^2v+3uv^2+v^3$.",
+        "$a=8+12\\sqrt2+12+2\\sqrt2=20+14\\sqrt2$.",
+        "$b=8-12\\sqrt2+12-2\\sqrt2=20-14\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "1. b. Déduis-en la valeur exacte de $c=\\sqrt[3]{20+14\\sqrt{2}}-\\sqrt[3]{20-14\\sqrt{2}}$.",
+       "corrige": [
+        "D’après a., $\\sqrt[3]{20+14\\sqrt2}=2+\\sqrt2$ et $\\sqrt[3]{20-14\\sqrt2}=2-\\sqrt2$.",
+        "$c=(2+\\sqrt2)-(2-\\sqrt2)=2\\sqrt2$."
+       ]
+      },
+      {
+       "enonce": "2. Résous, dans $\\mathbb{R}$, l’équation $\\sqrt[3]{2x-9}=3$.",
+       "corrige": [
+        "On élève au cube : $2x-9=27$.",
+        "Donc $x=18$."
+       ]
+      },
+      {
+       "enonce": "3. Soit $a$ un réel strictement positif. Simplifie : $d=\\dfrac{\\sqrt[3]{a^5}\\times(\\sqrt[4]{a^7})^2}{(a^2)^2\\times\\sqrt[5]{a^5}\\times\\sqrt[5]{a^3}}$.",
+       "corrige": [
+        "Numérateur : $a^{\\frac53}\\times a^{\\frac72}=a^{\\frac{31}{6}}$.",
+        "Dénominateur : $a^4\\times a\\times a^{\\frac35}=a^{\\frac{28}{5}}$.",
+        "$d=a^{\\frac{31}{6}-\\frac{28}{5}}=a^{-\\frac{13}{30}}$."
+       ]
+      },
+      {
+       "enonce": "4. Résous, dans $\\mathbb{N}\\times\\mathbb{N}$, les systèmes suivants : premier système $(2^6)^{-x}\\times\\dfrac{1}{16^y}=4$ et $13^{-x}\\times\\dfrac{1}{169^y}=4$ ; second système $\\left(\\dfrac{1}{125}\\right)^{-x}=\\dfrac{1}{(5^{-7})^y}\\times25^{-5}$ et $\\dfrac{1}{(6^{-2})^x}\\times6^y=6^5$.",
+       "corrige": [
+        "Attention : tels qu’ils sont écrits, ces deux systèmes n’ont aucune solution dans $\\mathbb{N}\\times\\mathbb{N}$. L’énoncé d’origine contient sans doute une erreur.",
+        "Premier système : la première équation donne $2^{-6x-4y}=2^2$, soit $-6x-4y=2$. Avec $x$ et $y$ positifs ou nuls, le membre de gauche n’est jamais égal à 2.",
+        "La seconde s’écrit $13^{-x-2y}=4$, impossible aussi avec des entiers. Ensemble des solutions : vide.",
+        "Second système : $5^{3x}=5^{7y-10}$ donne $3x=7y-10$, et $6^{2x+y}=6^5$ donne $2x+y=5$.",
+        "On remplace $y=5-2x$ : $3x=25-14x$, donc $x=\\dfrac{25}{17}$ et $y=\\dfrac{35}{17}$.",
+        "Ces nombres ne sont pas des entiers : l’ensemble des solutions dans $\\mathbb{N}\\times\\mathbb{N}$ est vide."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points)",
+     "enonce": "Une entreprise produit et vend un modèle de pièce pour automobiles. Pour des raisons techniques et de stockage, sa production mensuelle est comprise entre 100 et 600 pièces. Elle vend tout ce qui est produit.\nOn considère la fonction $f$ définie sur l’intervalle $[1\\,;6]$ par : $f(x)=-x^2+10x-9-8\\ln x$ ; $f(x)$ représente le bénéfice mensuel, exprimé en dizaines de milliers de francs, obtenu pour la vente de $x$ centaines de pièces. La fonction $f$ est dérivable sur l’intervalle $[1\\,;6]$. On note $f'$ la fonction dérivée de la fonction $f$.",
+     "questions": [
+      {
+       "enonce": "1. a. Calcule $f'(x)$.",
+       "corrige": [
+        "$f'(x)=-2x+10-\\dfrac{8}{x}$."
+       ]
+      },
+      {
+       "enonce": "1. b. Étudie le signe de $f'(x)$ sur l’intervalle $[1\\,;6]$.",
+       "corrige": [
+        "$f'(x)=\\dfrac{-2x^2+10x-8}{x}=\\dfrac{-2(x-1)(x-4)}{x}$.",
+        "Comme $x>0$ : $f'(x)$ est nulle en 1 et en 4, positive sur $]1\\,;4[$, négative sur $]4\\,;6]$."
+       ]
+      },
+      {
+       "enonce": "1. c. Dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f(1)=0$, $f(4)=15-8\\ln 4\\approx 3{,}91$ et $f(6)=15-8\\ln 6\\approx 0{,}67$.",
+        "$f$ monte de 0 à environ 3,91 sur $[1\\,;4]$, puis descend jusqu’à environ 0,67 sur $[4\\,;6]$."
+       ]
+      },
+      {
+       "enonce": "1. d. Quelle est la quantité de pièces à produire pour obtenir un bénéfice mensuel maximal ? Calcule ce bénéfice au franc près.",
+       "corrige": [
+        "Le maximum est en $x=4$ : il faut produire 400 pièces.",
+        "$f(4)\\times 10\\,000=(15-8\\ln 4)\\times 10\\,000\\approx 39\\,096$ F."
+       ]
+      },
+      {
+       "enonce": "2. On considère la fonction $g$ définie sur $]0\\,;+\\infty[$ par $g : x\\mapsto g(x)-x+x\\ln x$. a. Prouve que $g$ est une primitive de la fonction $x\\mapsto\\ln x$ sur $]0\\,;+\\infty[$.",
+       "corrige": [
+        "Attention, l’énoncé d’origine est mal écrit : il faut lire $g(x)=-x+x\\ln x$.",
+        "$g'(x)=-1+\\ln x+x\\times\\dfrac1x=\\ln x$.",
+        "Donc $g$ est bien une primitive de $\\ln$."
+       ]
+      },
+      {
+       "enonce": "2. b. Déduis-en une primitive $F$ de la fonction $f$ sur $[1\\,;6]$.",
+       "corrige": [
+        "$F(x)=-\\dfrac{x^3}{3}+5x^2-9x-8(x\\ln x-x)$.",
+        "$F(x)=-\\dfrac{x^3}{3}+5x^2-x-8x\\ln x$."
+       ]
+      },
+      {
+       "enonce": "2. c. Calcule la valeur moyenne de la fonction $f$ sur $[1\\,;6]$. On donnera une valeur décimale arrondie au dixième.",
+       "corrige": [
+        "Valeur moyenne : $m=\\dfrac{1}{6-1}\\displaystyle\\int_1^6 f(x)\\,dx=\\dfrac{F(6)-F(1)}{5}$.",
+        "$F(6)=102-48\\ln 6$ et $F(1)=\\dfrac{11}{3}$.",
+        "$m\\approx 2{,}5$, soit un bénéfice moyen d’environ 25 000 F."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2023",
+   "titre": "Bac 2023 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2023,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BAC-TSEco-2023.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (6 points chacun) et un problème (8 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Escompte et placements.",
+     "questions": [
+      {
+       "enonce": "1) Le 16 mars, on veut remplacer trois payements de 680 000 F échéant le 31 mars, 460 000 F échéant le 30 avril et 810 000 F échéant le 15 mai, par un payement unique de 2 000 000 F, au taux d’escompte de 6%. Détermine la date de ce payement.",
+       "corrige": [
+        "Durées à partir du 16 mars : 15 jours, 45 jours et 60 jours.",
+        "Escompte à 6 % sur 360 jours : $E=\\dfrac{V\\times n}{6\\,000}$.",
+        "Escomptes : $1\\,700$ F, $3\\,450$ F et $8\\,100$ F, soit 13 250 F.",
+        "Valeur actuelle totale : $1\\,950\\,000-13\\,250=1\\,936\\,750$ F.",
+        "Équivalence : $2\\,000\\,000-\\dfrac{2\\,000\\,000\\times n}{6\\,000}=1\\,936\\,750$.",
+        "$\\dfrac{2\\,000\\,000\\times n}{6\\,000}=63\\,250$, donc $n=189{,}75$, soit 190 jours.",
+        "On compte 190 jours après le 16 mars : 15 en mars, 30 en avril, 31 en mai, 30 en juin, 31 en juillet, 31 en août, ce qui fait 168. Il reste 22 jours.",
+        "La date du paiement est le 22 septembre."
+       ]
+      },
+      {
+       "enonce": "2) Aly dispose de 500 000 F CFA d’économie. Trouve-lui le placement le plus avantageux entre : 200 000 F CFA à 9% et 300 000 F CFA à 11% ou 500 000 F CFA à 10%.",
+       "corrige": [
+        "On compare les intérêts d’une année.",
+        "Premier choix : $200\\,000\\times 9\\,\\%+300\\,000\\times 11\\,\\%=18\\,000+33\\,000=51\\,000$ F.",
+        "Second choix : $500\\,000\\times 10\\,\\%=50\\,000$ F.",
+        "Le premier placement est le plus avantageux : il rapporte 1 000 F de plus par an (taux moyen 10,2 %)."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "Amadou et Moussa sont deux amis, chacun à son niveau décide de placer la somme de 100 000 F au taux annuel de 10%. Ainsi Amadou choisit de placer son capital à intérêt simple tandis que Moussa choisit de placer à intérêt composé avec capitalisation annuelle des intérêts. On note respectivement par $U_n$ et $V_n$ les valeurs acquises respectives des placements de ces deux amis, après $n$ années.",
+     "questions": [
+      {
+       "enonce": "1) Précise la différence entre un placement à intérêt simple et un placement à intérêt composé.",
+       "corrige": [
+        "À intérêt simple, les intérêts de chaque année sont calculés sur le capital de départ seulement.",
+        "À intérêt composé, les intérêts de chaque année s’ajoutent au capital et produisent à leur tour des intérêts."
+       ]
+      },
+      {
+       "enonce": "2) Calcule $U_1$, $U_2$ et $U_3$ puis déduis-en la nature de la suite $(U_n)$.",
+       "corrige": [
+        "$U_1=110\\,000$, $U_2=120\\,000$, $U_3=130\\,000$.",
+        "On ajoute toujours 10 000 : $(U_n)$ est arithmétique de raison 10 000."
+       ]
+      },
+      {
+       "enonce": "3) Calcule $V_1$, $V_2$ et $V_3$ puis déduis-en la nature de la suite $(V_n)$.",
+       "corrige": [
+        "$V_1=110\\,000$, $V_2=121\\,000$, $V_3=133\\,100$.",
+        "On multiplie toujours par 1,1 : $(V_n)$ est géométrique de raison 1,1."
+       ]
+      },
+      {
+       "enonce": "4) Exprime $U_n$ et $V_n$ en fonction de $n$.",
+       "corrige": [
+        "$U_n=100\\,000+10\\,000n$.",
+        "$V_n=100\\,000\\times 1{,}1^n$."
+       ]
+      },
+      {
+       "enonce": "5) En cinq (5) ans, chacun obtiendra combien ? Qui a effectué le meilleur placement ?",
+       "corrige": [
+        "Amadou : $U_5=150\\,000$ F.",
+        "Moussa : $V_5=100\\,000\\times 1{,}1^5=161\\,051$ F.",
+        "Moussa a fait le meilleur placement."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "La production d’oignons d’une coopérative agricole, en fonction de la durée $t$ exprimée en jours est modélisée par la fonction $f$, définie par $f(t)=20t^3-60t$ sur $[0\\,;30]$, jours de production.",
+     "questions": [
+      {
+       "enonce": "1) Trouve le domaine de définition $D_f$ de $f$.",
+       "corrige": [
+        "$f$ est un polynôme, et l’énoncé la définit sur $[0\\,;30]$.",
+        "Donc $D_f=[0\\,;30]$."
+       ]
+      },
+      {
+       "enonce": "2) Calcule $f'(t)$ et dresse le tableau de variations de $f$.",
+       "corrige": [
+        "$f'(t)=60t^2-60=60(t-1)(t+1)$.",
+        "Sur $[0\\,;30]$, $f'(t)$ est négative avant 1, nulle en 1, positive après 1.",
+        "$f(0)=0$, $f(1)=-40$ et $f(30)=538\\,200$.",
+        "Ligne $t$ : 0, 1, 30. Ligne $f'(t)$ : moins, zéro, plus.",
+        "Ligne $f(t)$ : descend de 0 à $-40$, puis monte jusqu’à 538 200."
+       ]
+      },
+      {
+       "enonce": "3) Trouve la date de production assurant une perte minimale ; que vaut cette perte ?",
+       "corrige": [
+        "Attention : $f$ a un minimum négatif. Il correspond en fait à la perte la plus grande. L’énoncé écrit « perte minimale » à tort, ou veut parler du minimum de $f$.",
+        "Le minimum est atteint pour $t=1$ jour.",
+        "$f(1)=20-60=-40$ : la perte vaut 40 kg."
+       ]
+      },
+      {
+       "enonce": "4) Calcule la production pour $t=30$ jours.",
+       "corrige": [
+        "$f(30)=20\\times 27\\,000-60\\times 30=540\\,000-1\\,800=538\\,200$ kg."
+       ]
+      },
+      {
+       "enonce": "5) Trace dans un repère orthonormé, la courbe exprimant la production d’oignons pendant 30 jours. On prendra : un (1) cm pour deux (2) jours en abscisse ; un (1) cm pour cent mille (100000) kg en ordonnée.",
+       "corrige": [
+        "Remarque : avec deux unités différentes, le repère est orthogonal et non orthonormé.",
+        "L’axe des abscisses mesure 15 cm. En ordonnée, il faut un peu plus de 5,4 cm.",
+        "Points à placer : $(0\\,;0)$, $(1\\,;-40)$, $(5\\,;2\\,200)$, $(10\\,;19\\,400)$, $(15\\,;66\\,600)$.",
+        "Puis : $(20\\,;158\\,800)$, $(25\\,;311\\,000)$ et $(30\\,;538\\,200)$.",
+        "La courbe reste presque sur l’axe au début (le creux à $t=1$ ne se voit pas), puis monte de plus en plus vite. Relie les points par une courbe lisse, avec une tangente horizontale en $t=1$."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2024",
+   "titre": "Bac 2024 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATH-TSECO-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (6 points chacun) et un problème (8 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (6 points)",
+     "enonce": "Deux capitaux, dont leur somme s’élève à 500 000 F, sont directement proportionnels aux nombres 4 et 6.",
+     "questions": [
+      {
+       "enonce": "1. Détermine ces deux capitaux.",
+       "corrige": [
+        "$\\dfrac{C_1}{4}=\\dfrac{C_2}{6}=\\dfrac{C_1+C_2}{10}=\\dfrac{500\\,000}{10}=50\\,000$.",
+        "Donc $C_1=200\\,000$ F et $C_2=300\\,000$ F."
+       ]
+      },
+      {
+       "enonce": "2. On place les capitaux 200 000 F au taux de 6% et 300 000 F au taux de 4%. Calcule les intérêts produits en fonction de la durée $n$ (en mois). Déduis-en les valeurs acquises respectives en fonction de $n$.",
+       "corrige": [
+        "Intérêt simple avec $n$ en mois : $I=\\dfrac{C\\times t\\times n}{1\\,200}$.",
+        "$I_1=\\dfrac{200\\,000\\times 6\\times n}{1\\,200}=1\\,000n$ et $I_2=\\dfrac{300\\,000\\times 4\\times n}{1\\,200}=1\\,000n$.",
+        "Valeurs acquises : $A_1=200\\,000+1\\,000n$ et $A_2=300\\,000+1\\,000n$."
+       ]
+      },
+      {
+       "enonce": "3. a. Détermine la durée $n$ de placement si la somme des valeurs acquises s’élève à 524 000 F.",
+       "corrige": [
+        "$500\\,000+2\\,000n=524\\,000$, donc $2\\,000n=24\\,000$ et $n=12$ mois."
+       ]
+      },
+      {
+       "enonce": "3. b. Détermine la durée $n$ de placement si le rapport des valeurs acquises s’élève à $\\dfrac{21}{31}$.",
+       "corrige": [
+        "$\\dfrac{200\\,000+1\\,000n}{300\\,000+1\\,000n}=\\dfrac{21}{31}$, soit $\\dfrac{200+n}{300+n}=\\dfrac{21}{31}$.",
+        "$31(200+n)=21(300+n)$, donc $6\\,200+31n=6\\,300+21n$.",
+        "$10n=100$, donc $n=10$ mois."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "Au niveau de l’entreprise GOURMA-SA, les employés ont le choix entre deux propositions : le salaire initial est toujours de 100 000 F par mois, puis une augmentation de 1000 F tous les mois pour la proposition A, et une augmentation de 0,5% tous les mois pour la proposition B.\nOn appelle $a_n$, le salaire mensuel d’un employé au bout de $n$ mois avec la proposition A et $b_n$ le salaire mensuel d’un employé au bout de $n$ mois avec la proposition B.",
+     "questions": [
+      {
+       "enonce": "a. Calcule les salaires des trois premiers mois pour chaque proposition.",
+       "corrige": [
+        "On prend le salaire du premier mois égal à 100 000 F, noté $a_0$ et $b_0$ : l’augmentation commence le mois suivant.",
+        "Proposition A : 100 000 F, 101 000 F, 102 000 F.",
+        "Proposition B : on multiplie par $1{,}005$ chaque mois : 100 000 F, 100 500 F, environ 101 003 F."
+       ]
+      },
+      {
+       "enonce": "b. Précise la nature de chaque suite. Exprime alors chacune des suites en fonction de $n$.",
+       "corrige": [
+        "$(a_n)$ est arithmétique de raison 1 000 : $a_n=100\\,000+1\\,000n$.",
+        "$(b_n)$ est géométrique de raison 1,005 : $b_n=100\\,000\\times 1{,}005^n$."
+       ]
+      },
+      {
+       "enonce": "c. Calcule le salaire avec chacune des deux propositions au bout de 40 ans dans l’entreprise.",
+       "corrige": [
+        "40 ans font $40\\times 12=480$ mois.",
+        "$a_{480}=100\\,000+480\\,000=580\\,000$ F.",
+        "$b_{480}=100\\,000\\times 1{,}005^{480}\\approx 1\\,095\\,745$ F."
+       ]
+      },
+      {
+       "enonce": "d. M. TOURE et M. HAIDARA ont passé 40 ans dans l’entreprise. M. TOURE avait opté pour la proposition A alors que M. HAIDARA avait opté pour la proposition B. Quelle est la somme d’argent gagné par chacun des deux employés ?",
+       "corrige": [
+        "On additionne les 480 salaires mensuels, de l’indice 0 à l’indice 479.",
+        "TOURE : $S_A=480\\times\\dfrac{a_0+a_{479}}{2}=480\\times\\dfrac{100\\,000+579\\,000}{2}=162\\,960\\,000$ F.",
+        "HAIDARA : $S_B=100\\,000\\times\\dfrac{1{,}005^{480}-1}{0{,}005}\\approx 199\\,149\\,073$ F.",
+        "La proposition B rapporte environ 36 millions de plus."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "Une usine fabrique et vend des boîtes de jeu pour enfants. Après la fabrication et la vente de $q$ centaines de boîtes de jeu, le bénéfice net réalisé en un mois s’exprime, en milliers de FCFA, par : $B(x)=-q^2+90q-261$ pour $q$ compris entre 3 et 60.",
+     "questions": [
+      {
+       "enonce": "1. Calcule $B'(q)$ puis étudie son signe sur $[3\\,;60]$.",
+       "corrige": [
+        "Attention : l’énoncé écrit $B(x)$, mais la variable est $q$. Il faut lire $B(q)$.",
+        "$B'(q)=-2q+90$.",
+        "$B'(q)=0$ pour $q=45$. $B'(q)>0$ sur $[3\\,;45[$ et $B'(q)<0$ sur $]45\\,;60]$."
+       ]
+      },
+      {
+       "enonce": "2. Déduis-en les variations de la fonction $B$ sur $[3\\,;60]$.",
+       "corrige": [
+        "$B$ est croissante sur $[3\\,;45]$ et décroissante sur $[45\\,;60]$."
+       ]
+      },
+      {
+       "enonce": "3. Dresse le tableau de variations de $B$ sur $[3\\,;60]$.",
+       "corrige": [
+        "Valeurs : $B(3)=0$, $B(45)=1\\,764$ et $B(60)=1\\,539$.",
+        "Ligne $q$ : 3, puis 45, puis 60.",
+        "Ligne $B'(q)$ : signe plus entre 3 et 45, zéro en 45, signe moins entre 45 et 60.",
+        "Ligne $B(q)$ : monte de 0 à 1 764, puis descend de 1 764 à 1 539."
+       ]
+      },
+      {
+       "enonce": "4. Pour quel nombre de boîtes de jeu fabriquées et vendues, le bénéfice réalisé par cette usine est-il maximal ?",
+       "corrige": [
+        "Le maximum est atteint pour $q=45$ centaines, soit 4 500 boîtes.",
+        "Le bénéfice maximal vaut alors 1 764 milliers de francs, soit 1 764 000 F."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2025",
+   "titre": "Bac 2025 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2025,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-TSECO-2025.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (5 points et 6 points) et un problème (9 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "Intérêts composés.",
+     "questions": [
+      {
+       "enonce": "1. Quelle est la valeur acquise par un capital de 125 000 F placé à intérêt composé au taux trimestriel de 3,5% pendant 12 ans ?",
+       "corrige": [
+        "Formule des intérêts composés : $C_n=C_0(1+t)^n$, où $n$ est le nombre de périodes.",
+        "La période est le trimestre : $12\\times 4=48$ trimestres.",
+        "$C_{48}=125\\,000\\times 1{,}035^{48}\\approx 651\\,699$ F."
+       ]
+      },
+      {
+       "enonce": "2. À quel taux doit-on placer un capital de 250 000 F pour obtenir en 6 ans 9 mois une valeur acquise de 420 291,259 ?",
+       "corrige": [
+        "6 ans 9 mois font $6{,}75$ années. On cherche le taux annuel $t$.",
+        "$250\\,000\\times(1+t)^{6{,}75}=420\\,291{,}259$.",
+        "$(1+t)^{6{,}75}\\approx 1{,}681165$.",
+        "$1+t=1{,}681165^{\\frac{1}{6{,}75}}\\approx 1{,}08$.",
+        "Le taux annuel est de 8 %."
+       ]
+      },
+      {
+       "enonce": "3. On considère deux placements à intérêts composés annuellement, l’un de 30 000 F à 9% et l’autre de 70 000 F à 5%. Au bout de combien de temps auront-ils la même valeur acquise ? Que sera alors cette valeur acquise ?",
+       "corrige": [
+        "On résout $30\\,000\\times 1{,}09^n=70\\,000\\times 1{,}05^n$.",
+        "$\\left(\\dfrac{1{,}09}{1{,}05}\\right)^n=\\dfrac{7}{3}$.",
+        "$n=\\dfrac{\\ln(7/3)}{\\ln(1{,}09/1{,}05)}\\approx 22{,}66$ années, soit environ 22 ans et 8 mois.",
+        "Valeur acquise commune : $30\\,000\\times 1{,}09^{22{,}66}\\approx 211\\,496$ F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (6 points)",
+     "enonce": "Le Delta Central est une zone d’agriculture par excellence. Une invasion de criquets pèlerins a attiré l’attention de la Direction de la Protection des Végétaux (DPV). À cet effet la DPV a mis un système en place qui permet de diminuer chaque jour la surface infestée de 8%. Cette dernière était au départ de 2000 hectares.",
+     "questions": [
+      {
+       "enonce": "1. a. Estime les surfaces infestées restantes au premier jour et au deuxième jour.",
+       "corrige": [
+        "Diminuer de 8 %, c’est multiplier par $0{,}92$. La surface restante est $S_n=2\\,000\\times 0{,}92^n$.",
+        "Premier jour : $2\\,000\\times 0{,}92=1\\,840$ ha.",
+        "Deuxième jour : $1\\,840\\times 0{,}92=1\\,692{,}8$ ha."
+       ]
+      },
+      {
+       "enonce": "1. b. Calcule le nombre de jours nécessaires pour traiter la moitié de la surface infestée.",
+       "corrige": [
+        "On veut $S_n\\leq 1\\,000$, soit $0{,}92^n\\leq 0{,}5$.",
+        "$n\\ln 0{,}92\\leq\\ln 0{,}5$. Comme $\\ln 0{,}92<0$, l’inégalité change de sens : $n\\geq\\dfrac{\\ln 0{,}5}{\\ln 0{,}92}\\approx 8{,}31$.",
+        "Il faut 9 jours."
+       ]
+      },
+      {
+       "enonce": "2. Pour faire face à l’urgence la DPV a utilisé des pesticides de haute qualité pour la lutte. Ainsi elle a utilisé le premier jour de lutte 1000 litres de pesticides et décide d’ajouter chaque jour 400 litres de plus que le jour précédent. a. Calcule les quantités de pesticides utilisées respectivement au deuxième jour et au troisième jour de lutte.",
+       "corrige": [
+        "Les quantités forment une suite arithmétique : premier terme 1 000, raison 400.",
+        "Deuxième jour : 1 400 litres. Troisième jour : 1 800 litres."
+       ]
+      },
+      {
+       "enonce": "2. b. Quelle est la quantité de pesticide utilisée après 20 jours de traitements ?",
+       "corrige": [
+        "On comprend : la quantité totale utilisée pendant les 20 jours.",
+        "Vingtième jour : $u_{20}=1\\,000+19\\times 400=8\\,600$ litres.",
+        "Somme : $S_{20}=20\\times\\dfrac{1\\,000+8\\,600}{2}=96\\,000$ litres."
+       ]
+      },
+      {
+       "enonce": "2. c. Sachant que le litre de pesticide coûte 18 000 F, à combien s’élève la somme dépensée en pesticide durant les 20 jours de lutte ?",
+       "corrige": [
+        "$96\\,000\\times 18\\,000=1\\,728\\,000\\,000$ F."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie A",
+     "enonce": "La société SIDI-SOLAR produit et distribue l’énergie à partir d’une installation de panneaux. Elle désire étudier la satisfaction clientèle à partir d’une fonction de satisfaction définie sur $[1\\,;30]$ par : $f(t)=0{,}02t^3-1{,}4t^2+22t+640$ kilowatts où $t$ désigne la durée en jours de consommation.\nOn appelle $f'$, la fonction dérivée de la fonction $f$ comme fonction « Besoin ». On dit qu’il y a « Besoin » si $f'$ est positive, sinon il y a « Rejet ».",
+     "questions": [
+      {
+       "enonce": "A. 1. Quelle est la consommation d’un client en kilowatt du 1er juin au 21 juin ?",
+       "corrige": [
+        "Du 1er au 21 juin, la durée de consommation est de 21 jours. On comprend qu’il faut calculer $f(21)$.",
+        "$f(21)=0{,}02\\times 9\\,261-1{,}4\\times 441+22\\times 21+640$.",
+        "$f(21)=185{,}22-617{,}4+462+640=669{,}82$ kilowatts."
+       ]
+      },
+      {
+       "enonce": "A. 2. Détermine les intervalles de besoin et de rejet.",
+       "corrige": [
+        "$f'(t)=0{,}06t^2-2{,}8t+22$.",
+        "Discriminant : $2{,}8^2-4\\times 0{,}06\\times 22=2{,}56$. Les racines sont $t=10$ et $t=\\dfrac{110}{3}\\approx 36{,}7$.",
+        "Le coefficient de $t^2$ est positif : $f'$ est positive avant 10 et négative entre les racines.",
+        "Besoin sur $[1\\,;10[$ et rejet sur $]10\\,;30]$. En $t=10$, $f'$ est nulle."
+       ]
+      },
+      {
+       "enonce": "A. 3. On désigne par $S=\\int_{10}^{15}f(t)\\,dt$ l’aire de la zone éclairée pendant la nuit. Détermine, en $\\text{cm}^2$ puis en $\\text{m}^2$, cette aire.",
+       "corrige": [
+        "Attention, l’énoncé d’origine ne donne pas l’unité graphique : on ne peut pas vraiment convertir en $\\text{cm}^2$.",
+        "Primitive : $F(t)=0{,}005t^4-\\dfrac{1{,}4}{3}t^3+11t^2+640t$.",
+        "$S=F(15)-F(10)=\\dfrac{88\\,075}{24}\\approx 3\\,669{,}79$ unités d’aire.",
+        "Si on suppose qu’une unité d’aire représente $1\\ \\text{cm}^2$ (hypothèse de notre part), alors $S\\approx 3\\,669{,}79\\ \\text{cm}^2\\approx 0{,}367\\ \\text{m}^2$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (9 points), partie B",
+     "enonce": "Dans une grande ville, 78 000 personnes sont inscrites sur les listes électorales. Lors d’une élection, 57% des personnes inscrites se sont abstenues et 90% des personnes qui ont voté (votants) se sont exprimées (suffrages exprimés).\nLe candidat favori est en tête avec exactement 54% des suffrages exprimés parmi la totalité des inscrits.",
+     "questions": [
+      {
+       "enonce": "B. a. Calcule de deux manières différentes la proportion des suffrages exprimés parmi la totalité des inscrits.",
+       "corrige": [
+        "Première manière, avec les proportions : les votants sont $100-57=43\\,\\%$ des inscrits. Les exprimés sont $0{,}90\\times 0{,}43=0{,}387$, soit 38,7 % des inscrits.",
+        "Deuxième manière, avec les effectifs : votants $78\\,000\\times 0{,}43=33\\,540$ ; exprimés $33\\,540\\times 0{,}90=30\\,186$.",
+        "$\\dfrac{30\\,186}{78\\,000}=0{,}387$, soit encore 38,7 %."
+       ]
+      },
+      {
+       "enonce": "B. b. Calcule la proportion, en pourcentage, de bulletins pour le candidat favori parmi les votants, puis parmi les inscrits.",
+       "corrige": [
+        "Attention : la phrase de l’énoncé est mal écrite. On comprend que le candidat a 54 % des suffrages exprimés.",
+        "Parmi les votants : $0{,}54\\times 0{,}90=0{,}486$, soit 48,6 %.",
+        "Parmi les inscrits : $0{,}54\\times 0{,}387=0{,}20898$, soit environ 20,9 %.",
+        "Remarque : $0{,}54\\times 30\\,186=16\\,300{,}44$ n’est pas un nombre entier. Le « exactement 54 % » de l’énoncé est donc en réalité une valeur arrondie."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSECO-mathematiques--s-bac-2026",
+   "titre": "Bac 2026 : mathématiques",
+   "type": "Sujet du bac",
+   "annee": 2026,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/mathematiques/12-SCIENCES-ECONOMIQUES-TSECO/BAC/BK_BAC-MATHS-TSECO-2026.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le sujet comprend deux exercices (5 points et 7 points) et un problème (8 points)."
+   ],
+   "exercices": [
+    {
+     "titre": "Exercice 1 (5 points)",
+     "enonce": "Un commerçant détient trois effets de commerce dont les montants sont en progression arithmétique de somme 420 000 F et le montant du troisième effet est inférieur à celui du premier de 80 000 F.",
+     "questions": [
+      {
+       "enonce": "1. Détermine le montant de chaque effet.",
+       "corrige": [
+        "Trois termes en progression arithmétique peuvent s’écrire $a-r$, $a$ et $a+r$, où $a$ est le terme du milieu et $r$ la raison.",
+        "La somme vaut $3a=420\\,000$, donc $a=140\\,000$.",
+        "Le troisième est inférieur au premier de 80 000 F : $(a+r)-(a-r)=2r=-80\\,000$, donc $r=-40\\,000$.",
+        "Les effets valent 180 000 F, 140 000 F et 100 000 F.",
+        "Contrôle : $180\\,000+140\\,000+100\\,000=420\\,000$."
+       ]
+      },
+      {
+       "enonce": "2. Ces trois effets sont escomptés le 20 juin à 15% : le premier au 30 juillet, le deuxième au 14 août et le troisième au 19 septembre.\nLe jour de la négociation, ces trois effets sont remplacés par un effet unique.\nDétermine la date d’échéance de cet effet unique, si sa valeur nominale est égale à 400 000 F.",
+       "corrige": [
+        "Attention, l’énoncé d’origine contient une erreur : avec une valeur nominale de 400 000 F, aucune date d’échéance n’est possible. Voici pourquoi.",
+        "Durées à partir du 20 juin : jusqu’au 30 juillet, $10+30=40$ jours ; jusqu’au 14 août, $10+31+14=55$ jours ; jusqu’au 19 septembre, $10+31+31+19=91$ jours.",
+        "Escompte à 15 % sur 360 jours : $E=\\dfrac{V\\times n}{2\\,400}$.",
+        "Premier effet : $\\dfrac{180\\,000\\times 40}{2\\,400}=3\\,000$ F.",
+        "Deuxième effet : $\\dfrac{140\\,000\\times 55}{2\\,400}\\approx 3\\,208{,}33$ F.",
+        "Troisième effet : $\\dfrac{100\\,000\\times 91}{2\\,400}\\approx 3\\,791{,}67$ F.",
+        "Escompte total : 10 000 F. Valeur actuelle des trois effets : $420\\,000-10\\,000=410\\,000$ F.",
+        "Équivalence : $400\\,000-\\dfrac{400\\,000\\times n}{2\\,400}=410\\,000$, ce qui donne $n=-60$. Une durée négative n’a pas de sens : la valeur actuelle d’un effet ne peut pas dépasser sa valeur nominale.",
+        "Pour t’entraîner, prenons une valeur nominale égale à la somme des trois effets, 420 000 F (c’est un choix de notre part, pas l’énoncé). Alors $\\dfrac{420\\,000\\times n}{2\\,400}=10\\,000$, donc $n=\\dfrac{400}{7}\\approx 57$ jours.",
+        "57 jours après le 20 juin : 10 jours en juin, 31 en juillet, puis 16 en août. L’échéance serait le 16 août."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (7 points), partie A",
+     "enonce": "Partages proportionnels.",
+     "questions": [
+      {
+       "enonce": "A. 1. Un capital de 230 000 F est partagé en trois parts : le rapport de la seconde part à la première est égal à $\\dfrac{3}{2}$ ; celui de la troisième à la seconde est égal à $\\dfrac{7}{5}$.\nDétermine la valeur de chacune des trois parts.",
+       "corrige": [
+        "Soit $p$ la première part. La seconde vaut $\\dfrac{3}{2}p=1{,}5p$.",
+        "La troisième vaut $\\dfrac{7}{5}\\times 1{,}5p=2{,}1p$.",
+        "Donc $p+1{,}5p+2{,}1p=4{,}6p=230\\,000$, d’où $p=50\\,000$.",
+        "Les parts sont 50 000 F, 75 000 F et 105 000 F. Leur somme fait bien 230 000 F."
+       ]
+      },
+      {
+       "enonce": "A. 2. Trouve trois nombres $x$ ; $y$ et $z$ sachant qu’ils sont inversement proportionnels à $\\dfrac{1}{2}$ ; $\\dfrac{2}{3}$ et $\\dfrac{4}{5}$. D’autre part on a : $5x+y-2z=324$.",
+       "corrige": [
+        "Inversement proportionnels à des nombres veut dire proportionnels à leurs inverses : $x=2k$, $y=\\dfrac{3}{2}k$, $z=\\dfrac{5}{4}k$.",
+        "On remplace : $5\\times 2k+\\dfrac{3}{2}k-2\\times\\dfrac{5}{4}k=10k+1{,}5k-2{,}5k=9k$.",
+        "Donc $9k=324$ et $k=36$.",
+        "$x=72$, $y=54$ et $z=45$.",
+        "Contrôle : $360+54-90=324$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Exercice 2 (7 points), partie B",
+     "enonce": "La production mensuelle du journal « L’ŒIL DU PEUPLE » est en progression arithmétique de raison 500. Au cours du premier mois, 1500 exemplaires ont été produits, on désigne par $s_n$ la production du journal le $n^{\\text{ième}}$ mois avec $s_1=1500$.\nUn autre journal « LE PATRIOTE » a commencé sa production mensuelle par 1500 exemplaires. Cette production augmente de 10% chaque mois. On désigne par $w_n$ la production du journal le $n^{\\text{ième}}$ mois avec $w_1=1500$.",
+     "questions": [
+      {
+       "enonce": "B. 1. Au bout de combien de mois, la production mensuelle du journal « L’ŒIL DU PEUPLE » aura-t-elle dépassé 20000 exemplaires pour la première fois ?",
+       "corrige": [
+        "Suite arithmétique : $s_n=1\\,500+500(n-1)$.",
+        "On veut $s_n>20\\,000$ : $500(n-1)>18\\,500$, donc $n-1>37$ et $n>38$.",
+        "C’est au 39e mois, avec $s_{39}=20\\,500$. Au 38e mois, on a exactement 20 000 : ce n’est pas encore dépassé."
+       ]
+      },
+      {
+       "enonce": "B. 2. Au bout de combien de mois la production mensuelle du journal « LE PATRIOTE » dépassera-t-elle le triple de sa production initiale pour la première fois ?",
+       "corrige": [
+        "Augmenter de 10 %, c’est multiplier par 1,1 : suite géométrique $w_n=1\\,500\\times 1{,}1^{\\,n-1}$.",
+        "Le triple de la production initiale vaut 4 500. On veut $1{,}1^{\\,n-1}>3$.",
+        "Le logarithme est croissant : $(n-1)\\ln 1{,}1>\\ln 3$, donc $n-1>\\dfrac{\\ln 3}{\\ln 1{,}1}\\approx 11{,}53$.",
+        "Donc $n-1=12$ et $n=13$ : c’est au 13e mois.",
+        "Contrôle : $w_{12}\\approx 4\\,280$ et $w_{13}\\approx 4\\,708$."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Problème (8 points)",
+     "enonce": "Le coût total de fabrication exprimé en FCFA de $x$ objets est donné par la fonction :\n$C_T(x)=200+100x-0{,}01x^2$.",
+     "questions": [
+      {
+       "enonce": "1. a. Calcule le coût total pour 10000 objets, puis 1001 objets.",
+       "corrige": [
+        "Attention : l’énoncé écrit 10000, mais la suite (« cet objet supplémentaire ») montre qu’il faut lire 1000 puis 1001.",
+        "Avec la valeur écrite : $C_T(10\\,000)=200+1\\,000\\,000-1\\,000\\,000=200$ F, ce qui n’est pas réaliste.",
+        "Avec 1000 objets : $C_T(1\\,000)=200+100\\,000-10\\,000=90\\,200$ F.",
+        "Avec 1001 objets : $C_T(1\\,001)=200+100\\,100-10\\,020{,}01=90\\,279{,}99$ F."
+       ]
+      },
+      {
+       "enonce": "1. b. En déduis l’augmentation du coût entraîné par la fabrication de cet objet supplémentaire au centième près.",
+       "corrige": [
+        "$C_T(1\\,001)-C_T(1\\,000)=90\\,279{,}99-90\\,200=79{,}99$ F."
+       ]
+      },
+      {
+       "enonce": "2. a. Exprime en fonction de $x$ la différence entre $C_T(x+1)$ et $C_T(x)$, représentant l’augmentation du coût total de fabrication d’un objet supplémentaire, sachant que l’on a fabriqué $x$ objets.",
+       "corrige": [
+        "$C_T(x+1)=200+100(x+1)-0{,}01(x+1)^2$.",
+        "$C_T(x+1)-C_T(x)=100-0{,}01(2x+1)$.",
+        "$C_T(x+1)-C_T(x)=99{,}99-0{,}02x$.",
+        "Pour $x=1\\,000$, on retrouve 79,99."
+       ]
+      },
+      {
+       "enonce": "2. b. Calcule la dérivée $C'_T(x)$ de $C_T(x)$.",
+       "corrige": [
+        "$C'_T(x)=100-0{,}02x$."
+       ]
+      },
+      {
+       "enonce": "3. On pose $C_m(x)=C'_T(x)$. Calcule l’erreur commise $E(x)$ tel que : $E(x)=C'_T(x)-C_m(x)$.",
+       "corrige": [
+        "Attention, erreur dans l’énoncé : si on pose $C_m=C'_T$, alors $E(x)=0$, et la question n’a pas d’intérêt.",
+        "On a sûrement voulu prendre pour $C_m(x)$ le coût marginal exact, $C_T(x+1)-C_T(x)=99{,}99-0{,}02x$.",
+        "Alors $E(x)=(100-0{,}02x)-(99{,}99-0{,}02x)=0{,}01$ F.",
+        "L’erreur est très petite : la dérivée donne une bonne valeur approchée du coût marginal."
+       ]
+      },
+      {
+       "enonce": "4. Le prix unitaire d’un objet est estimé à 200. a. Exprime la recette $R(x)$ en fonction de $x$.",
+       "corrige": [
+        "Recette = prix unitaire × quantité : $R(x)=200x$."
+       ]
+      },
+      {
+       "enonce": "4. b. Étudie les variations du bénéfice $B(x)$.",
+       "corrige": [
+        "$B(x)=R(x)-C_T(x)=0{,}01x^2+100x-200$, pour $x\\geq 0$.",
+        "Dérivée : $B'(x)=0{,}02x+100$, strictement positive pour $x\\geq 0$.",
+        "Le bénéfice est donc strictement croissant sur $[0\\,;+\\infty[$, de $B(0)=-200$ vers $+\\infty$.",
+        "Il devient positif à partir de 2 objets : $B(1)=-99{,}99$ et $B(2)=0{,}04$.",
+        "Remarque : ce modèle de coût n’a de sens que pour $x\\leq 5\\,000$, car au-delà le coût total diminuerait."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { Refus, actionsPossibles, agir, changerRole, creer, deciderImport, deposerImport, erreursSaisie, etatInitial, journaliser, modifier, peut, traiterSignalement, verifierJournal, type Etat, type Saisie } from '@/features/equipe/regles'
+import { Refus, actionsPossibles, agir, changerPermission, changerRole, creer, deciderImport, deposerImport, erreursSaisie, etatInitial, journaliser, modifier, peut, traiterSignalement, verifierJournal, type Etat, type Saisie } from '@/features/equipe/regles'
 import { analyser, echantillon, lireCsv, lireFichier } from '@/features/equipe/importer'
 
 const S: Saisie = { titre: 'Devoir de maths', type: 'assignment', classe: '10E-COM', matiere: '10E-COM-mathematiques', sourceTitre: 'Page', organisme: 'Exemple', sourceClasse: 'community', url: 'https://exemple.test/d', diffusion: 'lien', droits: 'link_only', preuve: '' }
-const cree = (qui = 'contrib') => creer(etatInitial(), qui, 'r', S, 1)
+/** Deux administrateurs, pour vérifier que personne ne valide son propre travail. */
+const duo = (): Etat => { const e = etatInitial(); return { ...e, personnes: [...e.personnes, { id: 'admin2', nom: 'B', role: 'admin', permissions: [] }] } }
+const cree = (qui = 'contrib') => creer(duo(), qui, 'r', S, 1)
 const suite = (e: Etat, ...l: [string, Parameters<typeof agir>[3], string?][]) => l.reduce((x, [q, a, m], i) => agir(x, q, 'r', a, i + 2, m), e)
 const etat = (e: Etat) => e.ressources[0].etat
 
@@ -18,11 +20,11 @@ describe('ressources', () => {
     expect(() => suite(cree(), ['publication', 'publier'])).toThrow(Refus)
     expect(() => suite(cree(), ['contrib', 'envoyer'], ['contenu', 'approuver_contenu'])).toThrow(Refus)
   })
-  it('l’auteur ne relit pas et ne publie pas, même super-administrateur', () => {
-    const e = suite(cree('super'), ['super', 'envoyer'])
-    expect(() => suite(e, ['super', 'commencer'])).toThrow(/auteur ne relit pas/)
+  it('l’auteur ne relit pas et ne publie pas, même administrateur', () => {
+    const e = suite(cree('admin2'), ['admin2', 'envoyer'])
+    expect(() => suite(e, ['admin2', 'commencer'])).toThrow(/auteur ne relit pas/)
     const pret = suite(e, ['admin', 'commencer'], ['admin', 'approuver_contenu'], ['droits', 'approuver_droits'])
-    expect(() => suite(pret, ['super', 'publier'])).toThrow(/auteur ne publie pas/)
+    expect(() => suite(pret, ['admin2', 'publier'])).toThrow(/auteur ne publie pas/)
     expect(etat(suite(pret, ['admin', 'publier']))).toBe('published')
   })
   it('exige deux relectures valables même si l’état est forcé', () => {
@@ -53,14 +55,31 @@ describe('ressources', () => {
 })
 describe('rôles et journal', () => {
   const p = (id: string) => etatInitial().personnes.find((x) => x.id === id)
-  it('permissions', () => {
-    expect(peut(p('contrib'), 'resource.publish')).toBe(false); expect(peut(p('admin'), 'role.assign')).toBe(false); expect(peut(p('super'), 'role.assign')).toBe(true); expect(peut(p('droits'), 'claim.handle')).toBe(true)
+  it('un étudiant n’a aucune permission, un administrateur les a toutes', () => {
+    expect(peut(p('eleve'), 'course.create')).toBe(false); expect(peut(p('admin'), 'role.assign')).toBe(true)
+    expect(peut({ id: 'x', nom: 'x', role: 'student', permissions: ['course.create'] }, 'course.create')).toBe(false)
   })
-  it('personne ne s’attribue un rôle', () => {
-    expect(() => changerRole(etatInitial(), 'super', 'super', 'publisher', true, 1)).toThrow(/propres rôles/)
-    expect(() => changerRole(etatInitial(), 'admin', 'contrib', 'publisher', true, 1)).toThrow(/Permission/)
-    const e = changerRole(etatInitial(), 'super', 'contrib', 'publisher', true, 1)
-    expect(e.personnes[0].roles).toEqual(['contributor', 'publisher']); expect(e.journal).toHaveLength(1)
+  it('chaque permission de créer vaut pour son type de contenu', () => {
+    expect(() => creer(etatInitial(), 'contrib', 'r', { ...S, type: 'exam' }, 1)).toThrow(/créer des examens/)
+    expect(() => creer(etatInitial(), 'examens', 'r', S, 1)).toThrow(/créer des exercices/)
+    expect(() => modifier(cree(), 'contrib', 'r', { ...S, type: 'exam' }, 2)).toThrow(/créer des examens/)
+    expect(etat(creer(etatInitial(), 'examens', 'r', { ...S, type: 'exam' }, 1))).toBe('draft')
+  })
+  it('l’administrateur donne puis retire une permission', () => {
+    let e = changerRole(etatInitial(), 'admin', 'eleve', 'contributor', 1)
+    const eleve = () => e.personnes.find((x) => x.id === 'eleve')!
+    expect(eleve()).toMatchObject({ role: 'contributor', permissions: [] })
+    e = changerPermission(e, 'admin', 'eleve', 'exam.create', true, 2); expect(peut(eleve(), 'exam.create')).toBe(true)
+    e = changerPermission(e, 'admin', 'eleve', 'exam.create', false, 3); expect(peut(eleve(), 'exam.create')).toBe(false)
+    e = changerPermission(e, 'admin', 'eleve', 'exam.create', true, 4); e = changerRole(e, 'admin', 'eleve', 'student', 5)
+    expect(eleve().permissions).toEqual([]); expect(e.journal).toHaveLength(5)
+  })
+  it('refuse les attributions interdites', () => {
+    expect(() => changerRole(etatInitial(), 'admin', 'admin', 'student', 1)).toThrow(/propre rôle/)
+    expect(() => changerRole(etatInitial(), 'contrib', 'eleve', 'admin', 1)).toThrow(/Permission/)
+    expect(() => changerPermission(etatInitial(), 'contrib', 'contrib', 'resource.publish', true, 1)).toThrow(/Permission/)
+    expect(() => changerPermission(etatInitial(), 'admin', 'eleve', 'exam.create', true, 1)).toThrow(/contributeur/)
+    expect(() => changerPermission(etatInitial(), 'admin', 'contrib', 'role.assign', true, 1)).toThrow(/réservée/)
   })
   it('journal en ajout seul', () => {
     const j = cree().journal
@@ -97,9 +116,9 @@ describe('import du palmarès', () => {
   it('échantillon de 5 %, au moins un', () => { expect(echantillon([1, 2, 3])).toHaveLength(1); expect(new Set(echantillon(Array.from({ length: 101 }, (_, i) => i))).size).toBe(6) })
   it('la saisie et la publication restent séparées', () => {
     const i = { id: 'i', session: 2026, document: 'Liste', url: 'https://exemple.test', total: 6, libres: 1, lycees: [{ code: 'A', admis: 5, series: { TSE: 5 }, mentions: null }] }
-    expect(() => deposerImport(etatInitial(), 'super', { ...i, total: 7 }, 1)).toThrow(/total/)
-    const e = deposerImport(etatInitial(), 'super', i, 1)
-    expect(() => deciderImport(e, 'super', 'i', { publier: true, echantillonRelu: true }, 2)).toThrow(/ne peut pas les publier/)
+    expect(() => deposerImport(duo(), 'admin2', { ...i, total: 7 }, 1)).toThrow(/total/)
+    const e = deposerImport(duo(), 'admin2', i, 1)
+    expect(() => deciderImport(e, 'admin2', 'i', { publier: true, echantillonRelu: true }, 2)).toThrow(/ne peut pas les publier/)
     expect(() => deciderImport(e, 'palmares', 'i', { publier: true, echantillonRelu: true }, 2)).toThrow(/Permission/)
     expect(() => deciderImport(e, 'publication', 'i', { publier: true }, 2)).toThrow(/échantillon/)
     const f = deciderImport(e, 'publication', 'i', { publier: true, echantillonRelu: true }, 2)

@@ -11841,6 +11841,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "TERM-TSS-sociologie--s-bac-2024",
+   "titre": "Bac 2024 : sociologie",
+   "type": "Sujet du bac",
+   "annee": 2024,
+   "source": {
+    "nom": "BKalan",
+    "url": "https://www.bkalan.ml/api/files/sociologie/12-SCIENCES-SOCIALES-TSS/BAC/BK_BAC-SOCIOLOGIE-TSS-2024.pdf"
+   },
+   "consignes": [
+    "Durée et coefficient écrits sur le document : 3 heures, coefficient 3.",
+    "Le candidat traitera l’un des trois sujets au choix."
+   ],
+   "exercices": [
+    {
+     "titre": "Sujet 1",
+     "enonce": "La famille a une responsabilité particulière dans la formation du futur citoyen. Elle lui inculque des valeurs sociales.",
+     "questions": [
+      {
+       "enonce": "À l’aide d’exemples précis de la vie quotidienne, explique cette affirmation en insistant sur le rôle de la famille dans la formation du citoyen : « C’est dans sa famille que l’enfant prend conscience des façons de vivre, des manières de s’exprimer et qu’il apprend ; à se connaître ; à interagir avec différentes personnes ; à recevoir et à exprimer l’affection, l’amour, l’empathie. »",
+       "corrige": [
+        "Analyse du sujet : la socialisation est l’apprentissage des règles et des valeurs d’une société. La famille en est le premier lieu. Un citoyen est un membre de la communauté politique, avec des droits et des devoirs.",
+        "Problématique : comment la famille prépare-t-elle l’enfant à devenir un bon citoyen, et peut-elle le faire seule ?",
+        "Introduction rédigée : « Avant d’aller à l’école, l’enfant vit dans une famille. Il y apprend à parler, à saluer, à partager et à obéir à des règles. C’est pourquoi on dit que la famille a une responsabilité particulière dans la formation du futur citoyen. Comment joue-t-elle ce rôle, et quelles en sont les limites ? »",
+        "I. La famille, premier lieu de socialisation. Elle transmet la langue, les façons de vivre, l’identité ; elle donne l’affection qui permet la confiance et l’empathie. Exemple : l’enfant apprend à saluer les aînés.",
+        "II. La famille forme aux valeurs du citoyen. Respect et politesse ; solidarité (partager le repas, aider un voisin) ; responsabilité (les tâches à la maison) ; honnêteté (rendre un objet trouvé) ; respect du bien commun (ne pas jeter les ordures dans la rue) ; dialogue et respect des différences. Elle transmet par l’exemple, les conseils, les contes, les récompenses et les sanctions.",
+        "III. Ses limites et ses partenaires. Toutes les familles n’ont pas les mêmes moyens ; certaines valeurs transmises peuvent être inégalitaires ; l’école, les pairs, les médias, les associations et l’État complètent ou contredisent la famille.",
+        "Conclusion rédigée : « La famille pose les bases de la citoyenneté en transmettant des valeurs et des habitudes. Mais elle n’agit pas seule : l’école et la société doivent poursuivre son œuvre. Former un citoyen est donc une responsabilité partagée, dont la famille est le premier maillon. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 2",
+     "enonce": "Procède à l’analyse de ce texte relatif aux conséquences néfastes de l’outillage industriel en passant par l’argumentation de sa thèse et sa mise en question.\n« Certes, rien n’est émouvant et grandiose comme de voir, dans une de ces usines, les marteaux-pilons de cent tonnes, les pièces hydrauliques qui forgent les épaisses cuirasses de notre flotte de guerre, les cornues pleines d’acier en fusion, les grues qui soulèvent d’énormes fardeaux, en un mot toutes ces machines si puissantes, obéir docilement à la moindre impulsion de leur conducteur, à la manœuvre d’un levier, d’une manivelle, à la simple pression du doigt sur le bouton. Devant ces engins ainsi tenus en laisse, on est frappé d’admiration pour le génie de l’homme en même temps que pour l’œuvre d’affranchissement accomplie à son profit par l’essor de l’outillage industriel. Mais comme ils étaient irrités de leur soumission ordinaire, ces outils ont leur moment de révolte : tels les fauves qui se jettent sur leur dompteur. Voici que, tout à coup ces chaudières font explosion, ces laves se répandent, ces forces comprimées se détendent et prennent leur revanche, en semant autour d’elles les ruines et la mort ; les bâtiments sont effondrés et sous leurs décombres s’entassent des victimes mutilées et méconnaissables. Hélas ! J’ai assisté souvent dans ma carrière d’industriel et d’ingénieur à ces douloureux spectacles que l’on ne peut oublier quand on les a vus, et c’est là, sur ce sanglant champ de bataille, que j’ai puisé mes convictions en matière d’accidents du travail. »\nE. Cheysson : Les accidents de travail.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.",
+     "questions": [
+      {
+       "enonce": "Analyse ce texte : dégage et argumente sa thèse, puis mets-la en question.",
+       "corrige": [
+        "Thème : les accidents du travail liés aux machines. Thèse : l’outillage industriel libère l’homme et montre son génie, mais il peut aussi se retourner contre lui et tuer ou mutiler.",
+        "Problème : le progrès technique est-il une libération ou un danger pour le travailleur, et qui doit répondre des accidents ?",
+        "Introduction rédigée : « L’industrialisation a donné à l’homme des machines d’une puissance inconnue jusque-là. Dans ce texte, E. Cheysson, à partir de son expérience d’industriel et d’ingénieur, admire ces machines mais rappelle les accidents qu’elles provoquent. Le progrès technique se paie-t-il nécessairement de victimes ? Nous expliquerons sa thèse, puis nous la discuterons. »",
+        "Structure du texte : d’abord un éloge (« Certes ») des machines obéissantes ; puis un retournement (« Mais ») avec l’image des fauves qui attaquent leur dompteur ; enfin le témoignage personnel qui fonde sa conviction.",
+        "Argumentation : la machine multiplie la force et soulage l’effort humain ; mais sa puissance rend les accidents très graves (explosions, métal en fusion, effondrements). Les exemples d’aujourd’hui : accidents dans les mines, sur les chantiers, avec les machines agricoles.",
+        "Mise en question : la machine n’est pas un fauve, elle n’a pas de volonté. Les accidents viennent souvent de causes humaines et sociales : entretien insuffisant, absence de protection, manque de formation, cadences élevées, fatigue, recherche du profit.",
+        "Le progrès permet aussi de protéger : dispositifs de sécurité, automatisation des tâches dangereuses. La prévention, la loi et l’assurance contre les accidents du travail répondent à ce problème.",
+        "Conclusion rédigée : « Cheysson a raison de montrer que la puissance des machines a un prix humain. Mais ce prix n’est pas une fatalité : il dépend de l’organisation du travail et des règles de sécurité. Le vrai progrès est celui qui augmente la production sans sacrifier le travailleur. »"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Sujet 3 : Étude de cas",
+     "enonce": "Texte : Les contradictions des valeurs scolaires. Texte de Jacques Natanson, « L’école, facteur d’intégration ou d’exclusion ? », à lire sur le document d’origine.\nLa connaissance de la doctrine de l’auteur n’est pas requise. Il faut et il suffit que l’explication rende compte, par la compréhension précise du texte, du problème dont il est question.\nNB : présentation (2 points).",
+     "questions": [
+      {
+       "enonce": "1. Que signifient les expressions suivantes : l’insertion professionnelle, l’intégration sociale, l’échec scolaire. (6 points)",
+       "corrige": [
+        "Insertion professionnelle : le processus par lequel une personne, souvent un jeune sorti de l’école, trouve un emploi et s’y stabilise.",
+        "Intégration sociale : le fait d’être reconnu comme membre de la société, d’en partager les règles et les valeurs, et d’y avoir une place et des liens.",
+        "Échec scolaire : situation d’un élève qui n’acquiert pas les savoirs attendus, redouble ou quitte l’école sans diplôme ni qualification."
+       ]
+      },
+      {
+       "enonce": "2. Explique le rôle de l’école dans l’insertion professionnelle. (6 points)",
+       "corrige": [
+        "L’école donne les savoirs de base (lire, écrire, compter) nécessaires à presque tout métier.",
+        "Elle forme à des compétences et à des métiers, et délivre des diplômes qui servent de repères aux employeurs.",
+        "Elle apprend des attitudes utiles au travail : ponctualité, effort, travail en groupe, respect des règles.",
+        "Limites : un diplôme ne garantit pas un emploi, surtout quand les formations ne correspondent pas aux besoins ; mais sans formation, les difficultés sont bien plus grandes."
+       ]
+      },
+      {
+       "enonce": "3. Explique le passage souligné. (6 points) Ce passage, à lire sur le document d’origine, porte sur une contradiction de l’école entre une efficacité fondée sur la compétitivité et une éthique de la citoyenneté et de la solidarité.",
+       "corrige": [
+        "Compétitivité : chercher à être meilleur que les autres pour réussir, obtenir les places et les emplois. Éthique de la citoyenneté et de la solidarité : des valeurs qui demandent de coopérer, d’aider et de respecter les autres.",
+        "La contradiction : l’école classe les élèves, les met en concurrence et sélectionne ; en même temps, elle enseigne l’entraide et le vivre ensemble. Si l’on pousse chacun à gagner à tout prix, on risque de former des personnes qui écrasent les autres et de favoriser l’exclusion des plus faibles.",
+        "Exemple : un élève qui refuse d’expliquer une leçon à son camarade pour rester premier.",
+        "Discussion : l’émulation peut aussi motiver. L’école peut concilier les deux, par le travail en groupe, le tutorat entre élèves et une évaluation qui encourage les progrès de chacun."
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
