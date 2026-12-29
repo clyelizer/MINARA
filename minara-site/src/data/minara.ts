@@ -7,8 +7,21 @@ export const contact = {
   whatsappUrl: 'https://wa.me/212781584248',
 };
 
-// À REMPLIR quand Sirakoura sera en ligne (laisser vide = « Lien bientôt disponible »).
-export const sirakouraUrl = '';
+// Cartes « Produits ». Remplir `url` quand le produit sera en ligne (vide = « Lien bientôt disponible »).
+export const produits = [
+  {
+    id: 'sirakoura', nom: 'Sirakoura', url: '',
+    resume: "Découvrir et suivre les admissions parallèles et les poursuites d'études au Maroc.",
+    points: ["Calendrier des échéances d'admission", 'Catalogue des écoles et des formations', 'Espace personnel pour chaque étudiant', 'Chaque information publiée cite sa source'],
+    etat: 'En cours de développement.',
+  },
+  {
+    id: 'nekalycee', nom: 'NekaLycee', url: '',
+    resume: 'Les cours, les exercices et les sujets du lycée malien, sur le téléphone, même sans connexion.',
+    points: ['De la 10e à la Terminale, par matière et par chapitre', 'Cours, exercices, quiz et sujets avec corrigés', 'Gratuit, et utilisable sans compte', 'Fonctionne hors connexion une fois téléchargé'],
+    etat: 'En cours de développement : les contenus rédigés ne sont pas encore relus par un enseignant.',
+  },
+];
 
 export const piliers = [
   { id: 'mission', label: 'Mission', text: "Concevoir des initiatives, des services et des solutions qui facilitent l'apprentissage, l'accompagnement des parcours et la résolution de problèmes concrets." },

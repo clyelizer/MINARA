@@ -16,7 +16,7 @@ Node 22.12 ou plus récent.
 
 ## Où modifier quoi
 
-- `src/data/minara.ts` : **tout le texte** (piliers, valeurs, pôles, publics, canaux, contact, lien Sirakoura).
+- `src/data/minara.ts` : **tout le texte** (piliers, valeurs, pôles, publics, canaux, contact, cartes des produits).
 - `src/pages/index.astro` : les sections de la page et leurs scripts.
 - `src/components/Hero.astro` : l'illustration animée « Une idée → des possibilités ».
 - `src/components/Header.astro` : en-tête, menu mobile, emplacement du logo.
@@ -40,7 +40,7 @@ Node 22.12 ou plus récent.
 | Élément | Où | État |
 | --- | --- | --- |
 | Adresse du site | `astro.config.mjs` (`site`), `Base.astro` | À définir |
-| Lien Sirakoura | `sirakouraUrl` dans `src/data/minara.ts` | Vide = « Lien bientôt disponible » |
+| Liens Sirakoura et NekaLycee | `url` dans `produits`, `src/data/minara.ts` | Vide = « Lien bientôt disponible » |
 | Liens WhatsApp communauté / TikTok | `canaux` dans `src/data/minara.ts` | Vides |
 
 munauté / TikTok | `canaux` dans `minara.ts` | Vides |

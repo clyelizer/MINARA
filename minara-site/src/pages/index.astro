@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
-import { contact, sirakouraUrl, piliers, valeurs, poles, publics, canaux, canauxAVenir } from '../data/minara';
+import { contact, produits, piliers, valeurs, poles, publics, canaux, canauxAVenir } from '../data/minara';
 
 const icones: Record<string, string> = {
   former: 'M4 9l8-4 8 4-8 4-8-4zm3 2v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4',
@@ -108,21 +108,26 @@ const mailto = `mailto:${contact.email}?subject=${encodeURIComponent("Contact de
         <p class="kicker dark">Produits et initiatives</p>
         <h2 id="t-prod" class="rv">Chaque produit a son identité, tous restent liés à Minara.</h2>
         <div class="prod-grid">
-          <article class="prod main rv">
-            <svg class="prod-wave" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220C150 160 280 280 420 220C500 186 560 150 600 160"/><path class="o" d="M0 260C160 210 300 300 440 250C520 222 570 200 600 205"/></svg>
-            <p class="prod-tag">Produit Minara</p>
-            <h3>Sirakoura</h3>
-            <p>Découvrir et suivre les admissions parallèles et les poursuites d'études au Maroc.</p>
-            {sirakouraUrl
-              ? <a class="btn btn-white" href={sirakouraUrl}>Découvrir Sirakoura</a>
-              : <span class="pill-soon">Lien bientôt disponible</span>}
-          </article>
-          <article class="prod next rv">
-            <p class="prod-tag">À venir</p>
-            <h3>D'autres initiatives</h3>
-            <p>De futurs produits rejoindront Minara, chacun avec son nom et son public.</p>
-          </article>
+          {produits.map((p) => (
+            <details class={`prod ${p.id} rv`}>
+              <summary>
+                <svg class="prod-wave" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220C150 160 280 280 420 220C500 186 560 150 600 160"/><path class="o" d="M0 260C160 210 300 300 440 250C520 222 570 200 600 205"/></svg>
+                <span class="prod-tag">Produit Minara</span>
+                <h3>{p.nom}</h3>
+                <p>{p.resume}</p>
+                <span class="prod-more"><span class="o">Voir le descriptif</span><span class="f">Fermer</span></span>
+              </summary>
+              <div class="prod-body">
+                <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
+                <p>{p.etat}</p>
+                {p.url
+                  ? <a class="btn btn-white" href={p.url}>Découvrir {p.nom}</a>
+                  : <span class="pill-soon">Lien bientôt disponible</span>}
+              </div>
+            </details>
+          ))}
         </div>
+        <p class="note">D'autres initiatives rejoindront Minara, chacune avec son nom et son public.</p>
       </div>
     </section>
 
