@@ -99,7 +99,7 @@ Une photo devient une page nette, puis un PDF. Les coins de la feuille sont dét
 | Administrateur | Donne et retire les permissions. |
 
 > [!NOTE]
-> L'espace équipe est une **démonstration locale** : il n'y a pas encore de vraie connexion.
+> L'espace équipe demande un compte et la double authentification. La personne qui écrit un contenu ne peut ni le relire ni le publier.
 
 ## Le contenu en chiffres
 
@@ -141,10 +141,11 @@ npm run dev
 |---|---|
 | `npm run dev` | Serveur de développement |
 | `npm test` | Tests unitaires |
-| `npm run contenu` | Contrôle `contenu/` et `recherche/`, met à jour les index |
+| `npm run recherche` | Met à jour le catalogue des liens à partir de `recherche/` |
 | `npm run build` | Version installable, dans `dist/` |
 | `npm run preview` | Sert la version construite |
 | `node tests/e2e/parcours.mjs` | Essais dans Chrome sur `dist/` (`CHROME=/chemin/vers/chrome` si besoin) |
+| `node tests/e2e/contenus.mjs` | Ajout, relecture et publication, sur une copie locale de la base seulement |
 | `bash supabase/tests/executer.sh` | Schéma et règles d'accès, sur un PostgreSQL 16 local |
 | `VITE_ROUTER=memoire npx vite build` | Aperçu en trois fichiers, sans serveur, dans `dist-apercu/` |
 
@@ -152,14 +153,13 @@ npm run dev
 
 ```mermaid
 flowchart LR
-  R["recherche/<br>liens relevés et preuves"] --> S["npm run contenu<br>contrôle et index"]
-  C["contenu/<br>fiches, quiz, sujets"] --> S
+  R["recherche/<br>liens relevés et preuves"] --> S["npm run recherche"]
   S --> D["src/data<br>catalogue"]
   D --> F["src/features<br>un dossier par module"]
   U["src/ui<br>composants communs"] --> F
   F <--> L[("IndexedDB<br>sur le téléphone")]
   F --> B["PWA<br>installable, hors connexion"]
-  P[("supabase/<br>schéma prêt, non branché")] -.-> F
+  P[("Base PostgreSQL<br>leçons, exercices, quiz,<br>devoirs, sujets, images")] <--> F
 ```
 
 | Dossier | Contenu |
@@ -168,7 +168,6 @@ flowchart LR
 | `src/features` | Un dossier par module, sans dépendance entre modules. |
 | `src/store` | Données de l'élève, sur l'appareil (IndexedDB). |
 | `src/ui` | Composants communs. |
-| `contenu` | Un fichier JSON par matière, brouillons à relire. |
 | `recherche` | Liens relevés, avec leur preuve. |
 | [`supabase`](supabase/README.md) | Migration, données de départ et tests. |
 
@@ -176,14 +175,20 @@ Bâti avec React, TypeScript, Vite, KaTeX pour les formules et un service worker
 
 ## Ajouter du contenu
 
-1. Modifier ou créer le fichier de la matière dans `contenu/` (la méthode de rédaction est dans [`docs/prompt-contenu`](docs/prompt-contenu/PROMPT.md)).
-2. Lancer `npm run contenu` : un fichier mal formé ou une formule illisible est refusé.
-3. Vérifier avec `npm test`, puis `npm run dev`.
+Aucun contenu n'est écrit dans le code. Tout passe par `/equipe`, rubrique **Contenus** :
+
+1. Choisir le type : leçon, exercices, quiz, devoir ou sujet d'examen.
+2. Coller le texte en markdown, ou déposer un `.md` ou un `.zip` avec ses images.
+3. Remplir la fiche : classes, matières, source, droit de diffuser.
+4. Relire, couper ou joindre les exercices, choisir leurs chapitres, puis envoyer en relecture.
+5. Une autre personne approuve le contenu et les droits, puis publie.
+
+Un quiz s'écrit avec `- [ ]` devant un choix et `- [x]` devant la bonne réponse. `scripts/importer-documents.mjs` importe un lot entier en brouillon.
 
 **Vous êtes enseignant ?** La relecture des brouillons est l'aide la plus utile aujourd'hui.
 
 ## Règles
 
 - Aucun chiffre, coefficient ou programme sans source. Ce qui est inconnu s'affiche « à vérifier ».
-- Tout contenu rédigé et non relu porte `demo: true` et la mention « Brouillon, à relire par un enseignant ».
+- Aucune leçon ni aucun corrigé fabriqué : un chapitre vide affiche « Pas encore de cours ».
 - Les lycées du palmarès sont fictifs tant qu'aucune donnée officielle n'est importée.

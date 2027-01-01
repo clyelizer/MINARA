@@ -126,3 +126,7 @@ dialog.tiroir[open]{display:flex;flex-direction:column}dialog::backdrop{backgrou
 .bib-grille .bib-carte>a{min-block-size:0;gap:8px;padding:12px 14px}
 .bib-haut,.bib-bas{display:flex;gap:8px;align-items:center;font-size:.875rem;color:var(--encre-2)}.bib-haut .icone,.bib-bas .icone{inline-size:20px;block-size:20px;flex:none}.bib-titre{font-size:1.125rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;align-self:start}
 .exa-figure{overflow-x:auto}.exa-figure img{max-inline-size:100%;block-size:auto;background:#fff;border:1px solid var(--reglure);border-radius:var(--r-s);padding:6px}
+/* Documents venus de la base, écrits en markdown. */
+.md{display:grid;gap:12px;line-height:1.65;min-inline-size:0}.md>*{min-inline-size:0}.md-p,.md li{overflow-x:auto;overflow-y:hidden;overflow-wrap:break-word}.md-titre{margin:8px 0 0;font-size:1.0625rem}.md .puces{margin:0}
+.md-image{display:block;margin-block:6px;background:var(--fond);border-radius:var(--r-s,6px);text-align:center}.md-image img{display:block;max-inline-size:100%;block-size:auto;background:#fff;border-radius:inherit}
+.md-faux{color:var(--erreur);font-weight:600}.md-page{display:grid;gap:24px;min-inline-size:0;background:var(--surface);border:1px solid var(--reglure);border-radius:var(--r-m);padding:20px 16px}.md-exercice{content-visibility:auto;contain-intrinsic-size:auto 420px;scroll-margin-block-start:16px}

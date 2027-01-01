@@ -5,8 +5,9 @@ import { nouvelId } from '@/store/db'
 import { Avis, Etiquette, Icone, Vide } from '@/ui'
 import { Champ, LienExterne, Page, TiroirMotif, dateCourte, nomDe, useOperation } from './commun'
 import { COLONNES, ORDRE_MENTIONS, analyser, echantillon, lireFichier, type Lecture } from './importer'
-import { deciderImport, deposerImport, peut, type ImportPalmares, type LigneLycee } from './regles'
-import { executer } from './store'
+import { peut, type ImportPalmares, type LigneLycee } from './regles'
+import { SERVEUR } from '@/store/serveur'
+import { importer, trancherImport } from './store'
 
 const ETAT = { submitted: 'À publier', published: 'Publié', rejected: 'Refusé' } as const
 const SERIES = CLASSES.filter((c) => c.niveau === 'TERM').map((c) => c.code)
@@ -25,7 +26,7 @@ function Lycees({ l }: { l: LigneLycee[] }) {
     {l.length > n && <div><button type="button" className="btn" onClick={() => setN(n + 20)}>Afficher 20 lycées de plus</button></div>}</div>
 }
 
-export const NouvelImport = () => <Page titre="Importer une liste" retour={RETOUR}>{({ moi }) => peut(moi, 'ranking.edit') ? <Import key={moi.id} moi={moi.id} /> : <Vide>Ce compte ne peut pas importer de résultats. Choisissez le Compte Palmarès.</Vide>}</Page>
+export const NouvelImport = () => <Page titre="Importer une liste" retour={RETOUR}>{({ moi }) => peut(moi, 'ranking.edit') ? <Import key={moi.id} moi={moi.id} /> : <Vide>Ce compte ne peut pas importer de résultats.{!SERVEUR && ' Choisissez le Compte Palmarès.'}</Vide>}</Page>
 function Import({ moi }: { moi: string }) {
   const [v, set] = useState({ session: '2026', document: '', url: '', total: '' })
   const [texte, setTexte] = useState('')
@@ -56,7 +57,7 @@ function Import({ moi }: { moi: string }) {
     if (!lu?.ok) return
     if (!urlOk || !v.document.trim() || !/^20\d\d$/.test(v.session) || !(total > 0)) { requestAnimationFrame(() => f.querySelector<HTMLElement>('[aria-invalid=true]')?.focus()); return }
     const id = nouvelId()
-    if (await lancer(() => executer((e) => deposerImport(e, moi, { id, session, document: v.document.trim(), url: v.url, total, libres: lu.libres, lycees: lu.lycees }, Date.now())))) aller(`/equipe/palmares/${id}`, { replace: true })
+    if (await lancer(() => importer(moi, { id, session, document: v.document.trim(), url: v.url, total, libres: lu.libres, lycees: lu.lycees }))) aller(`/equipe/palmares/${id}`, { replace: true })
   }
   const champ = (k: keyof typeof v, p?: object) => <input className="saisie" {...p} value={v[k]} aria-invalid={!!err[k]} onChange={(e) => set({ ...v, [k]: e.target.value })} />
   return (
@@ -97,8 +98,8 @@ export const FicheImport = () => {
       <dl className="eq-infos lecture"><dt>État</dt><dd><Etiquette ton={i.etat === 'published' ? 'ok' : i.etat === 'rejected' ? 'at' : undefined}>{ETAT[i.etat]}</Etiquette></dd><dt>Document</dt><dd>{i.document}, session {i.session}</dd><dt>Page officielle</dt><dd><LienExterne url={i.url} /></dd>
         <dt>Saisi par</dt><dd>{nomDe(etat, i.saisiPar)}, {dateCourte(i.le)}</dd><dt>Contrôle</dt><dd>{i.total} lignes, dont {pluriel(i.libres, 'candidat libre exclu', 'candidats libres exclus')}</dd>
         {i.decidePar && <><dt>{i.etat === 'published' ? 'Publié par' : 'Refusé par'}</dt><dd>{nomDe(etat, i.decidePar)}{i.motif && ` : ${i.motif}`}</dd></>}</dl>
-      {i.etat === 'submitted' && (!peut(moi, 'ranking.publish') ? <Avis>La publication revient à une autre personne : Compte Publication, par exemple.</Avis> : i.saisiPar === moi.id ? <Avis icone="lock-simple">Ce compte a saisi ces résultats. Une autre personne doit les publier.</Avis> : <Decision key={moi.id} i={i} moi={moi.id} />)}
-      {i.etat === 'published' && <Avis icone="check-circle">Publié dans cette démonstration. Le palmarès montré aux élèves ne change pas.</Avis>}
+      {i.etat === 'submitted' && (!peut(moi, 'ranking.publish') ? <Avis>La publication revient à une autre personne{!SERVEUR && ' : Compte Publication, par exemple'}.</Avis> : i.saisiPar === moi.id ? <Avis icone="lock-simple">Ce compte a saisi ces résultats. Une autre personne doit les publier.</Avis> : <Decision key={moi.id} i={i} moi={moi.id} />)}
+      {i.etat === 'published' && <Avis icone="check-circle">{SERVEUR ? 'Approuvé et gardé dans la base. Les élèves le verront quand chaque code sera relié à un lycée confirmé.' : 'Publié dans cette démonstration. Le palmarès montré aux élèves ne change pas.'}</Avis>}
       <section className="pile"><h2>Effectifs par lycée</h2><p className="second">Un code reste invisible du public tant qu’il n’est pas relié à un lycée confirmé.</p><Lycees l={i.lycees} /></section>
     </div>
   }}</Page>
@@ -112,7 +113,7 @@ function Decision({ i, moi }: { i: ImportPalmares; moi: string }) {
     <p>Comparez {ech.length > 1 ? 'ces lycées' : 'ce lycée'} au document officiel : <strong>{ech.map((x) => `${x.code} (${x.admis} admis)`).join(', ')}</strong>.</p>
     <label className="choix"><input type="checkbox" checked={relu} onChange={(e) => setRelu(e.target.checked)} /><strong>Les chiffres correspondent au document</strong></label>
     {retour}
-    <div className="rangee"><button type="button" className="btn principal" disabled={occupe || !relu} onClick={() => void lancer(() => executer((e) => deciderImport(e, moi, i.id, { publier: true, echantillonRelu: relu }, Date.now())))}>Publier</button><button type="button" className="btn danger" onClick={() => setRefus(true)}>Refuser</button></div>
-    <TiroirMotif ouvert={refus} fermer={() => setRefus(false)} titre="Refuser l’import" bouton="Refuser" aide="La personne qui a saisi les résultats verra ce texte." valider={(m) => lancer(() => executer((e) => deciderImport(e, moi, i.id, { publier: false, motif: m }, Date.now())))} />
+    <div className="rangee"><button type="button" className="btn principal" disabled={occupe || !relu} onClick={() => void lancer(() => trancherImport(moi, i.id, { publier: true, echantillonRelu: relu }))}>Publier</button><button type="button" className="btn danger" onClick={() => setRefus(true)}>Refuser</button></div>
+    <TiroirMotif ouvert={refus} fermer={() => setRefus(false)} titre="Refuser l’import" bouton="Refuser" aide="La personne qui a saisi les résultats verra ce texte." valider={(m) => lancer(() => trancherImport(moi, i.id, { publier: false, motif: m }))} />
   </section>
 }

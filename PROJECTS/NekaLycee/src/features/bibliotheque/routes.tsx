@@ -1,30 +1,31 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Route, Routes, useParams, useSearchParams } from 'react-router-dom'
-import { classe, matiere, matieresDe, normaliser, pluriel, ressource, TYPES, type Bloc, type Fiche, type Ressource } from '@/data'
-import { chargerFiche } from '@/data/fiches'
-import { RESSOURCES } from '@/data/ressources'
-import { db } from '@/store/db'
+import { Link, Navigate, Route, Routes, useLocation, useParams, useSearchParams } from 'react-router-dom'
+import { classe, matiere, matieresDe, normaliser, pluriel, ressource, TYPES, type Ressource } from '@/data'
+import { GENRES, versionDocuments } from '@/data/documents'
+import { useContenus, useDocument } from '@/store/contenus'
+import { useClasse } from '@/store/profil'
 import { useTelechargements } from '@/store/telechargements'
 import { Avis, Chargement, EnTete, Icone, iconeSure, ProvenanceRessource, Rail, Tiroir, Vide } from '@/ui'
 import { ChampNote } from '@/ui/Note'
 import { ACCES, BoutonFavori, LANGUES, Ouvrir } from '@/ui/Ressource'
 import { Telecharger } from '@/ui/Telecharger'
-import { FormuleBloc, Texte } from '@/ui/Texte'
+import { ExerciceLu } from '@/ui/Exercice'
+import { Markdown } from '@/ui/Markdown'
 import { useClasseVue, VoirClasse } from '@/ui/VoirClasse'
 import { alterner } from '../examens/Liste'
-import { CorpsExercice, Paragraphes } from '../examens/Enonce'
 import { useAjouts } from './equipe'
 import { depuisUrl, rayons, RAYONS, trier, versUrl, type Element, type Filtres, type Rayon } from './recherche'
 
 const ANCIENS: Record<string, Rayon> = { video: 'videos', course: 'cours', exam: 'bac', platform: 'sites' }
 function Liste() {
   const c = useClasseVue()
+  const phase = useContenus(c.id), recu = versionDocuments()
   const [p, set] = useSearchParams()
   const f = depuisUrl(p)
   const { donnees } = useTelechargements()
   const dl = useMemo(() => new Set(donnees?.map((t) => t.ressource)), [donnees])
   const [brouillon, setBrouillon] = useState<Filtres | null>(null)
-  const tout = useMemo(() => rayons(c.id), [c.id])
+  const tout = useMemo(() => rayons(c.id), [c.id, recu]) // eslint-disable-line react-hooks/exhaustive-deps
   const rayon = (f.type in RAYONS ? f.type : ANCIENS[f.type]) as Rayon | undefined
   const [n, setN] = useState(12)
   const adresse = (x: Partial<Filtres>) => `/bibliotheque?${versUrl(p, { ...f, ...x })}`
@@ -45,7 +46,9 @@ function Liste() {
       {f.hors && <div><button type="button" className="btn" aria-label="Retirer le filtre Sans connexion" onClick={() => appliquer({ hors: false })}>Sans connexion<Icone nom="x" /></button></div>}
     </div>
     {ajouts.length > 0 && <Rail titre="Ajoutés par l’équipe" sous="Relus avant publication, sur le site d’origine" quoi="Ajouts">{ajouts.map((x) => <CarteElement key={x.id} x={{ ...x, icone: x.genre === 'video' ? 'play' : 'arrow-square-out', ids: [] }} />)}</Rail>}
-    {!vus.length ? !ajouts.length && <Vide action={<button type="button" className="btn" onClick={() => appliquer(effacer)}>Effacer la recherche et les filtres</button>}>Rien ne correspond{f.q ? ` à « ${f.q} »` : ''} pour {c.nom}.</Vide>
+    {phase === 'injoignable' && <Avis icone="wifi-slash">Les documents de NekaLycee n’ont pas pu être chargés. Ils arriveront dès le retour de la connexion.</Avis>}
+    {phase === 'charge' && <Chargement n={1} />}
+    {!vus.length ? !ajouts.length && phase !== 'charge' && <Vide action={<button type="button" className="btn" onClick={() => appliquer(effacer)}>Effacer la recherche et les filtres</button>}>Rien ne correspond{f.q ? ` à « ${f.q} »` : ''} pour {c.nom}.</Vide>
       : rayon ? vus.map(({ k, l }) => <section key={k} className="pile" aria-labelledby="res"><h2 id="res" role="status">{pluriel(l.length, 'résultat')}</h2><ul className="bib-grille">{l.slice(0, n).map((x) => <CarteElement key={x.id} x={x} />)}</ul>
         {l.length > n && <button type="button" className="btn" onClick={() => setN(n + 12)}>Voir plus, {l.length - n} restants</button>}</section>)
         : vus.map(({ k, l }) => <Rail key={k} titre={RAYONS[k].titre} sous={RAYONS[k].sous} quoi={RAYONS[k].quoi} tout={l.length > 3 ? { vers: adresse({ type: k }), texte: `Voir plus (${l.length})` } : undefined}>{melange(l).slice(0, 12).map((x) => <CarteElement key={x.id} x={x} />)}</Rail>)}
@@ -67,7 +70,9 @@ const Choisir = ({ nom, valeur, changer, options, tous }: { nom: string; valeur:
 
 const CORRIGE = { non: 'Non', oui: 'Oui', origine_non_verifiee: 'Oui, origine non vérifiée' }
 function UneRessource() {
-  const r = ressource(useParams().id)
+  const { id } = useParams()
+  const r = ressource(id)
+  if (r?.interne || /^[0-9a-f-]{36}$/.test(id ?? '')) return <Navigate to={`/bibliotheque/lire/${id}`} replace />
   if (!r) return <Introuvable />
   const lignes: [string, string][] = [['Type', TYPES[r.type]], ['Auteur', r.auteur], ['Années', r.annees ?? 'Non précisées'], ['Classes', r.classes.length ? r.classes.map((x) => classe(x)?.court).join(', ') : 'Toutes'], ...(r.duree ? [['Durée', r.duree] as [string, string]] : []), ...(r.langue ? [['Langue', LANGUES[r.langue] ?? r.langue] as [string, string]] : []), ...(r.pays ? [['Programme', r.pays] as [string, string]] : []), ['Accès', ACCES[r.acces]], ['Corrigé', CORRIGE[r.corrige]], ['Page contrôlée le', new Date(r.controle).toLocaleDateString('fr-FR', { dateStyle: 'long' })]]
   return <><EnTete titre={r.titre} retour={{ vers: '/bibliotheque', texte: 'Bibliothèque' }} /><div className="pile-l">
@@ -78,45 +83,29 @@ function UneRessource() {
   </div></>
 }
 
+/** Lit un document de la base : leçon, série d'exercices ou sujet. */
 function Lecteur() {
-  const { fiche: id } = useParams()
-  const [f, set] = useState<Fiche | null | undefined>()
-  useEffect(() => { // La copie téléchargée passe en premier.
-    const r = RESSOURCES.find((x) => x.interne === id)
-    const directe = () => chargerFiche(id).then((x) => set(x ?? null), () => set(null))
-    db().then((b) => b.get('telechargements', r?.id ?? '')).then((t) => (t ? set(JSON.parse(t.contenu as string)) : directe()), directe)
-  }, [id])
+  const { fiche: id } = useParams(), { hash } = useLocation()
+  const f = useDocument(id), mienne = useClasse()
+  const cible = f && f !== 'erreur' && hash.startsWith('#ex-') ? hash.slice(4) : '', rang = cible && f && f !== 'erreur' ? f.exercices.findIndex((e) => e.id === cible) : -1
+  const [n, setN] = useState(PAS)
+  useEffect(() => { if (rang >= 0) { setN(Math.ceil((rang + 1) / PAS) * PAS); setTimeout(() => document.getElementById(`ex-${cible}`)?.scrollIntoView(), 50) } }, [rang, cible])
   if (f === undefined) return <Chargement />
-  const r = f && ressource(f.ressource)
+  if (f === 'erreur') return <><EnTete titre="Document non chargé" retour={{ vers: '/bibliotheque', texte: 'Bibliothèque' }} /><Avis ton="erreur" icone="wifi-slash">Ce document n’est pas encore sur ce téléphone. Connecte-toi à Internet pour l’ouvrir une première fois.</Avis></>
+  const r = f && ressource(f.id)
+  if (f?.genre === 'quiz') return <Navigate to={`/cours/quiz/${f.id}`} replace />
   if (!f || !r) return <Introuvable />
-  const ch = r.chapitres[0]
-  const suite = RESSOURCES.filter((x) => x.interne && x.groupe && x.groupe === r.groupe && x.matieres[0] === r.matieres[0])
-  const suivante = suite[suite.findIndex((x) => x.id === r.id) + 1]
-  let n = 0
-  return <><EnTete titre={f.titre} retour={ch && r.chapitres.length === 1 ? { vers: `/cours/chapitre/${ch}`, texte: 'Chapitre' } : r.groupe ? { vers: `/cours/${r.matieres[0]}`, texte: 'Matière' } : { vers: `/bibliotheque/${r.id}`, texte: 'Fiche du document' }} />
-    <div className="lecteur"><div className="pile" style={{ marginBlockEnd: 20 }}><ProvenanceRessource r={r} /><div className="rangee"><Telecharger ressources={[r]} /><BoutonFavori r={r} /></div></div>
-      <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}
-        {f.a_verifier && <details className="doutes"><summary>Faits de ce chapitre encore à vérifier ({f.a_verifier.length})</summary><p>Ils sont écrits de mémoire, sans source lue. Un enseignant doit les confirmer.</p><ul className="puces">{f.a_verifier.map((t) => <li key={t}>{t}</li>)}</ul></details>}
-        {suivante && <p><Link className="btn principal" to={`/bibliotheque/lire/${suivante.interne}`}>{/^(Exercices|Série d’exercices)/.test(suivante.titre) ? 'Passer aux exercices' : 'Leçon suivante'}<Icone nom="caret-right" /></Link></p>}</article>
+  const m = f.matieres.find((x) => x.startsWith(`${mienne?.id}-`)) ?? f.matieres[0]
+  const seul = f.exercices.length === 1
+  return <><EnTete titre={f.titre} sous={[GENRES[f.genre], matiere(m)?.nom, f.annee].filter(Boolean).join(', ')} retour={m ? { vers: `/cours/${m}`, texte: matiere(m)?.nom ?? 'Matière' } : { vers: '/bibliotheque', texte: 'Bibliothèque' }} />
+    <div className="lecteur"><div className="pile" style={{ marginBlockEnd: 20 }}><ProvenanceRessource r={r} /><div className="rangee"><Telecharger ressources={[r]} /><BoutonFavori r={r} />{(f.genre === 'examen' || f.genre === 'devoir') && <Link className="btn" to={`/examens/${f.id}`}><Icone nom="play" />Composer ce sujet</Link>}</div>
+      {!seul && f.exercices.length > 5 && <details className="exa-voir"><summary>Aller à un exercice ({f.exercices.length})</summary><ul className="puces">{f.exercices.map((e, i) => <li key={e.id}><Link to={`#ex-${e.id}`} replace>{e.titre || `Exercice ${i + 1}`}</Link></li>)}</ul></details>}</div>
+      <article className="md-page">{f.consignes && <Markdown images={f.images}>{f.consignes}</Markdown>}
+        {f.exercices.slice(0, n).map((e, i) => f.genre === 'lecon' && seul ? <Markdown key={e.id} images={f.images}>{e.markdown}</Markdown> : <ExerciceLu key={e.id} e={e} n={i + 1} images={f.images} />)}
+        {f.exercices.length > n && <button type="button" className="btn" onClick={() => setN(n + PAS)}>Voir la suite, {f.exercices.length - n} de plus</button>}</article>
       <aside className="notes-marge"><ChampNote lien={{ ressource: r.id }} aide="Visibles par toi seul, sur cet appareil." /></aside></div></>
 }
-const NIVEAUX = { 1: 'Application directe', 2: 'Pour consolider', 3: 'Pour approfondir' }
-const Etapes = ({ l }: { l: string | string[] }) => <div className="pile">{(typeof l === 'string' ? [l] : l).map((t) => <p key={t}><Texte>{t}</Texte></p>)}</div>
-function UnBloc({ b, n }: { b: Bloc; n: number }) {
-  switch (b.t) {
-    case 'titre': return <h2><Texte>{b.texte}</Texte></h2>
-    case 'p': return <p><Texte>{b.texte}</Texte></p>
-    case 'formule': return <FormuleBloc tex={b.texte} />
-    case 'retenir': return <div className="retenir"><strong>À retenir</strong><p><Texte>{b.texte}</Texte></p></div>
-    case 'definition': return <div className="retenir def"><strong>Définition</strong><p><Texte>{b.texte}</Texte></p></div>
-    case 'attention': return <div className="retenir piege"><strong>Attention</strong><p><Texte>{b.texte}</Texte></p></div>
-    case 'methode': return <div className="retenir"><strong><Texte>{`Méthode : ${b.titre}`}</Texte></strong><ol className="etapes">{b.etapes.map((t) => <li key={t}><Texte>{t}</Texte></li>)}</ol></div>
-    case 'exemple': return <section className="exemple"><h3>Exemple</h3><p><Texte>{b.enonce}</Texte></p><Etapes l={b.corrige} /></section>
-    case 'tableau': return <div className="tableau" tabIndex={0} role="group" aria-label="Tableau"><table><thead><tr>{b.entetes.map((t, i) => <th key={i} scope="col">{t && <Texte>{t}</Texte>}</th>)}</tr></thead><tbody>{b.lignes.map((l, i) => <tr key={i}>{l.map((t, j) => (j ? <td key={j}><Texte>{t}</Texte></td> : <th key={j} scope="row"><Texte>{t}</Texte></th>))}</tr>)}</tbody></table></div>
-    case 'liste': return <ul className="puces">{b.items.map((t) => <li key={t}><Texte>{t}</Texte></li>)}</ul>
-    case 'exercice': return <section className="exo"><span className="num" aria-hidden="true">Ex. {n}</span><h3 className="sr">Exercice {n}</h3>{b.niveau && <p className="petit second">{NIVEAUX[b.niveau]}</p>}{b.titre && <p><strong><Texte>{b.titre}</Texte></strong></p>}<CorpsExercice e={b} />{b.questions?.map((q, i) => <Paragraphes key={i} t={q} />)}{b.doute && <p className="petit second">Énoncé à vérifier : <Texte>{b.doute}</Texte></p>}{b.corrige ? <details><summary>Voir le corrigé</summary><Etapes l={b.corrige} /></details> : <p className="petit second">Corrigé à venir</p>}</section>
-  }
-}
+const PAS = 15
 const Introuvable = () => <><EnTete titre="Document introuvable" retour={{ vers: '/bibliotheque', texte: 'Bibliothèque' }} /><Vide action={<Link className="btn" to="/bibliotheque">Ouvrir la bibliothèque</Link>}>Ce document n’existe pas ou a été retiré.</Vide></>
 export type { Ressource }
 export default function Bibliotheque() {

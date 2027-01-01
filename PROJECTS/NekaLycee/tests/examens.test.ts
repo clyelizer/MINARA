@@ -2,8 +2,8 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { duree, ecoule, echeanceDe, horloge, palier, restant } from '@/features/examens/chrono'
 import { commencer, ecrireSecours, enregistrer, evaluer, rendre, reprendre } from '@/features/examens/tentatives'
-import { SUJETS, chargerSujet, etapes } from '@/features/examens/sujets.demo'
-import { classe } from '@/data'
+import { etapes, memeSujet, sujet, sujetsDe } from '@/features/examens/sujets'
+import { poserClasse, type DocumentRef } from '@/data/documents'
 import { db } from '@/store/db'
 
 const memoire = new Map<string, string>()
@@ -66,14 +66,9 @@ describe('tentatives', () => {
   })
 })
 
-it('les sujets sont complets, texte compris', async () => {
-  for (const plan of SUJETS) {
-    const s = (await chargerSujet(plan.id))!
-    expect(etapes(s).map((e) => e.question.id)).toEqual(etapes(plan).map((e) => e.question.id))
-    expect(s.exercices.length).toBeGreaterThan(1)
-    s.classes.forEach((c) => expect(classe(c)).toBeDefined())
-    const ids = etapes(s).map((e) => e.question.id)
-    expect(new Set(ids).size).toBe(ids.length)
-    etapes(s).forEach((e) => { expect(e.question.corrige.length).toBeGreaterThan(0); for (const x of [e.question.enonce, ...e.question.corrige]) expect(x.split('$').length % 2).toBe(1) })
-  }
+it('un sujet se retrouve par son ancienne adresse, et une leçon n’est pas un sujet', () => {
+  const base = { classes: ['TERM-TSE'], matieres: [], chapitres: [], exercices: [{ id: 'e1', titre: 'Exercice 1', chapitres: [], corrige: false }, { id: 'e2', titre: 'Exercice 2', chapitres: [], corrige: false }] }
+  poserClasse('TERM-TSE', [{ ...base, id: 'd1', genre: 'examen', titre: 'Sujet', anciens: ['vieux'] }, { ...base, id: 'd2', genre: 'lecon', titre: 'Leçon', anciens: [] }] as unknown as DocumentRef[])
+  expect(sujetsDe('TERM-TSE').map((d) => d.id)).toEqual(['d1']); expect(sujet('d2')).toBeUndefined()
+  const d = sujet('vieux')!; expect(d.id).toBe('d1'); expect(memeSujet('vieux', d)).toBe(true); expect(etapes(d).map((e) => e.numero)).toEqual([1, 2])
 })

@@ -7,12 +7,12 @@ import { ETATS_SIGNALEMENT, GROUPES, PERMISSIONS, ROLES, peut, type EtatSignalem
 import { SERVEUR } from '@/store/serveur'
 import { decider, donnerPermission, donnerRole, useSignalements } from './store'
 
-export const Signalements = () => <Page titre="Signalements" sous="Accusé de réception sous 2 jours ouvrés, décision sous 10">{({ moi }) => peut(moi, 'claim.handle') ? <ListeSignalements moi={moi.id} /> : <Vide>Ce compte ne lit pas les signalements. Choisissez le Compte Droits ou le Compte Palmarès.</Vide>}</Page>
+export const Signalements = () => <Page titre="Signalements" sous="Accusé de réception sous 2 jours ouvrés, décision sous 10">{({ moi }) => peut(moi, 'claim.handle') ? <ListeSignalements moi={moi.id} /> : <Vide>Ce compte ne lit pas les signalements.{!SERVEUR && ' Choisissez le Compte Droits ou le Compte Palmarès.'}</Vide>}</Page>
 function ListeSignalements({ moi }: { moi: string }) {
   const { donnees, erreur } = useSignalements()
   if (erreur) return <Avis ton="erreur">Les signalements n’ont pas pu être lus.</Avis>
   if (!donnees) return <Chargement />
-  if (!donnees.length) return <Vide>Aucun signalement. Ceux envoyés depuis une fiche du palmarès sur ce navigateur arrivent ici.</Vide>
+  if (!donnees.length) return <Vide>Aucun signalement. Ceux envoyés depuis une fiche du palmarès{SERVEUR ? '' : ' sur ce navigateur'} arrivent ici.</Vide>
   const ouverts = donnees.filter((s) => s.etat === 'received' || s.etat === 'under_review'), clos = donnees.filter((s) => !ouverts.includes(s))
   return <div className="pile-l">{([['À traiter', ouverts], ['Traités', clos]] as const).map(([t, l]) => l.length > 0 && <section key={t} className="pile"><h2>{t}</h2>{l.map((s) => <Un key={s.reference} s={s} moi={moi} />)}</section>)}</div>
 }

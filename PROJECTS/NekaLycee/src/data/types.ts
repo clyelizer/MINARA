@@ -22,11 +22,7 @@ export interface Ressource {
   controle: string
   /** Lien externe, ou contenu interne identifié par `interne`. Jamais les deux. */
   url?: string; interne?: string
-  /** Contenu écrit pour essayer l'application : ni relu, ni publié. */
-  demo?: boolean
   duree?: string
-  /** Cours rédigé : le titre sous lequel ranger ses leçons. */
-  groupe?: string
   /** Langue du document, si ce n'est pas le français. */
   langue?: string
   /** Corrigé publié à part, par le même site ou un autre. */
@@ -36,22 +32,3 @@ export interface Ressource {
 }
 
 export interface Epreuve { epreuve: string; matiere: string; coefficient: number; minutes: number }
-
-/** Texte : $...$ délimite une formule en ligne. */
-export type Bloc =
-  | { t: 'titre' | 'p' | 'formule' | 'retenir' | 'definition' | 'attention'; texte: string }
-  | { t: 'liste'; items: string[] }
-  | { t: 'methode'; titre: string; etapes: string[] }
-  | { t: 'tableau'; entetes: string[]; lignes: string[][] }
-  | { t: 'exemple'; enonce: string; corrige: string[] }
-  /** niveau : 1 application, 2 consolidation, 3 approfondissement. Sans corrigé : seulement dans une série recopiée de feuilles de TD ; doc : son numéro dans OCR_RESULTATS. */
-  | { t: 'exercice'; niveau?: 1 | 2 | 3; titre?: string; enonce: string; questions?: string[]; figures?: Figure[]; doute?: string; doc?: string; corrige?: string | string[] }
-export interface QuestionQuiz { q: string; choix: string[]; bonne: number; explication: string }
-export interface Quiz { id: string; titre: string; chapitre?: string; questions: QuestionQuiz[] }
-/** Un fichier de contenu/ : tout ce que l'équipe a rédigé pour une matière. */
-export interface Lot { matiere: string; fiches: Fiche[]; quiz: Quiz[]; sujets?: SujetRedige[] }
-export interface Figure { src: string; alt: string }
-export interface TableauSujet { entetes: string[]; lignes: string[][] }
-/** Sujet tel qu'écrit dans contenu/. Pour un sujet du bac : `source` dit d'où vient l'énoncé recopié. */
-export interface SujetRedige { id: string; consignes?: string[]; annee?: number; source?: { nom: string; url: string }; exercices: { titre: string; enonce: string; formule?: string; figures?: Figure[]; tableaux?: TableauSujet[]; questions: { enonce: string; corrige: string[] }[] }[] }
-export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[]; a_verifier?: string[]; serie?: boolean }

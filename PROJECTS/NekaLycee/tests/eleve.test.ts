@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { CLASSES, MATIERES, TEXTE_BAC, chapitre, epreuvesDe, matiere, matieresDe, QUIZ, normaliser, ressource } from '@/data'
-import { chargerFiche, lot } from '@/data/fiches'
+import { CLASSES, MATIERES, TEXTE_BAC, chapitre, epreuvesDe, matiere, matieresDe, normaliser, ressource } from '@/data'
 import { planifier } from '@/store/quiz'
 import { RESSOURCES } from '@/data/ressources'
+import { lireQuestion } from '@/data/documents'
+import { formulesDe, imagesDe, lireBloc, lireTableau } from '@/ui/lireMarkdown'
 import { chapitresTravailles } from '@/store/eleve'
 import { chercher, depuisUrl, versUrl } from '@/features/bibliotheque/recherche'
 
@@ -21,8 +22,8 @@ describe('référentiel et catalogue', () => {
       expect(Boolean(r.url) !== Boolean(r.interne), r.id).toBe(true)
     }
   })
-  it('ne présente jamais une copie comme officielle, et marque tout contenu interne comme démonstration', () => {
-    for (const r of RESSOURCES) { if (r.copie) expect(r.source).not.toBe('official'); if (r.interne) expect(r.demo).toBe(true) }
+  it('ne présente jamais une copie comme officielle, et ne garde aucun contenu interne dans le code', () => {
+    for (const r of RESSOURCES) { if (r.copie) expect(r.source).not.toBe('official'); expect(r.interne).toBeUndefined() }
   })
   it('tire chaque coefficient de l’arrêté de 2014, avec les totaux du texte : 16 et 17 h', () => {
     expect(JSON.stringify(MATIERES)).not.toMatch(/coef/i)
@@ -65,12 +66,14 @@ describe('progression', () => {
   })
 })
 
-describe('contenu rédigé', () => {
-  it('chaque fiche annoncée s’ouvre et correspond à sa ressource', async () => {
-    for (const r of RESSOURCES.filter((x) => x.interne)) expect((await chargerFiche(r.interne))?.ressource).toBe(r.id)
+describe('texte des documents', () => {
+  it('lit une question à choix, et refuse zéro ou deux bonnes réponses', () => {
+    expect(lireQuestion('Capitale ?\n- [ ] Ségou\n- [x] Bamako')).toEqual({ q: 'Capitale ?', choix: ['Ségou', 'Bamako'], bonne: 1 })
+    expect(lireQuestion('Capitale ?\n- [ ] Ségou\n- [ ] Bamako')).toBeNull(); expect(lireQuestion('Capitale ?\n- [x] Ségou\n- [x] Bamako')).toBeNull(); expect(lireQuestion('Texte seul')).toBeNull()
   })
-  it('chaque quiz annoncé s’ouvre avec le bon nombre de questions', async () => {
-    for (const q of QUIZ) expect((await lot(q.matiere))?.quiz.find((x) => x.id === q.id)?.questions.length).toBe(q.questions)
+  it('trouve formules, images et tableaux', () => {
+    expect(formulesDe('Soit $x^2$ et\n\n$$y=1$$').map((x) => x.trim())).toEqual(['x^2', 'y=1']); expect(imagesDe('![a](images/f.png) ![b](images/f.png)')).toEqual(['f.png'])
+    expect(lireTableau('<table><tr><td>a</td><td colspan="2">b</td></tr></table>')[0]).toMatchObject([{ texte: 'a', large: 1 }, { texte: 'b', large: 2 }]); expect(lireBloc('- un\n- deux')).toEqual([{ t: 'liste', items: ['un', 'deux'] }])
   })
 })
 describe('révisions planifiées', () => {

@@ -1,4 +1,3 @@
-import contenu from './contenu.index.json'
 import imports from './imports.json'
 import type { Ressource } from './types'
 
@@ -40,15 +39,6 @@ export const RESSOURCES: Ressource[] = [
   { id: 'bkalan', titre: 'BKalan : cours et annales', type: 'platform', classes: [], matieres: [], chapitres: [], auteur: 'Collectif BKalan', source: 'community', acces: 'free', corrige: 'origine_non_verifiee', controle: C, url: 'https://bkalan.ml/' },
   { id: 'demecours', titre: 'Dèmè-Cours : cours du lycée', type: 'platform', classes: [], matieres: [], chapitres: [], auteur: 'Dèmè-Cours', source: 'independent_educational', acces: 'free', corrige: 'non', controle: C, url: 'https://www.demecours.com/classes?cycle=Lyc%C3%A9e' },
   { id: 'edumali', titre: 'Bibliothèque EduMali', type: 'platform', classes: [], matieres: [], chapitres: [], auteur: 'EduMali', source: 'independent_educational', acces: 'freemium', corrige: 'non', controle: C, url: 'https://edumali.ml/' },
-  // Contenus de démonstration
-  { id: 'demo-vecteurs', titre: 'Vecteurs du plan : l’essentiel', type: 'course', classes: ['10E-COM'], matieres: ['10E-COM-mathematiques'], chapitres: ['10E-COM-mathematiques-m1-vecteurs-du-plan'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-vecteurs', demo: true },
-  { id: 'demo-suites', titre: 'Suites arithmétiques et géométriques : l’essentiel', type: 'course', classes: ['11E-S'], matieres: ['11E-S-mathematiques'], chapitres: ['11E-S-mathematiques-m1-suites-arithmetiques-suites-geometriques'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-suites', demo: true },
-  { id: 'demo-pourcentages', titre: 'Pourcentages : l’essentiel', type: 'course', classes: ['11E-SES'], matieres: ['11E-SES-mathematiques'], chapitres: ['11E-SES-mathematiques-m1-pourcentages'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-pourcentages', demo: true },
-  { id: 'demo-complexes', titre: 'Nombres complexes : l’essentiel', type: 'course', classes: ['TERM-TSE', 'TERM-TSEXP'], matieres: ['TERM-TSE-mathematiques', 'TERM-TSEXP-mathematiques'], chapitres: ['TERM-TSE-mathematiques-m1-nombres-complexes', 'TERM-TSEXP-mathematiques-m1-nombres-complexes'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-complexes', demo: true },
-  // Brouillons rédigés pour NekaLycee (contenu/), puis liens relevés par la recherche (recherche/).
-  ...(contenu.fiches as [string, string, number, string | 0, string, number, 1?][]).map(([interne, titre, g, ch, controle, octets, serie]): Ressource => {
-    const m = interne.split('--')[0]
-    return { id: `r-${interne}`, titre, ...(contenu.groupes[g] && { groupe: contenu.groupes[g] }), type: serie ? 'exercise' : 'course', classes: [m.match(/^[^-]+-[^-]+/)![0]], matieres: [m], chapitres: ch ? [`${m}-${ch}`] : [], auteur: serie ? 'Feuilles de TD, reprises par NekaLycee' : 'NekaLycee', source: serie ? 'community' : 'independent_educational', acces: 'free', corrige: serie ? 'non' : 'oui', controle, interne, demo: true, octets }
-  }),
+  // Liens relevés par la recherche (recherche/).
   ...(imports as Ressource[]),
 ]

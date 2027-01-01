@@ -27,7 +27,7 @@ export const Chargement = ({ n = 3 }: { n?: number }) => <div className="pile" r
 export const Etiquette = ({ ton, children }: { ton?: 'at' | 'ok'; children: ReactNode }) => <span className={`etiq ${ton ?? ''}`}>{children}</span>
 
 export function ProvenanceRessource({ r }: { r: Ressource }) {
-  if (r.demo) return <span className="prov at"><Icone nom="warning-circle" />Brouillon NekaLycee, à relire par un enseignant</span>
+  if (r.interne) return <span className="prov"><Icone nom="info" />Document recopié{r.auteur ? `, origine : ${r.auteur}` : ''}</span>
   const ok = r.source === 'official' && !r.copie
   return <span className={`prov ${ok ? 'ok' : 'at'}`}><Icone nom={ok ? 'seal-check' : 'warning-circle'} />{r.copie ? 'Copie d’un programme, non authentifiée' : ok ? SOURCES.official : `${SOURCES[r.source]}, contenu non relu`}</span>
 }

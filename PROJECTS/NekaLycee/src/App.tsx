@@ -1,5 +1,6 @@
 import { Component, Suspense, lazy, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
+import { useContenus } from '@/store/contenus'
 import { useClasse } from '@/store/profil'
 import { Avis, Chargement, EnTete, Icone, Tiroir, Vide, type NomIcone } from '@/ui'
 import { ChoixClasse } from '@/features/classe/ChoixClasse'
@@ -42,6 +43,7 @@ export function App() {
   const { pathname } = useLocation()
   const type = useRef(useNavigationType())
   type.current = useNavigationType()
+  useContenus(c?.id)
   const [menu, setMenu] = useState(false)
   const enLigne = useEnLigne()
   const contenu = useRef<HTMLElement>(null)

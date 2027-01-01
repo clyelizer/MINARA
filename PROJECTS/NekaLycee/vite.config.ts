@@ -14,7 +14,7 @@ const pageApercu = { name: 'page-apercu', transformIndexHtml: (h: string) => (ap
 export default defineConfig({
   base: apercu ? './' : '/',
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
-  build: { outDir: apercu ? 'dist-apercu' : 'dist', target: 'es2022', ...(!apercu && { rolldownOptions: { output: { chunkFileNames: (c) => (c.facadeModuleId?.includes('/contenu/') ? 'assets/lot-[name]-[hash].js' : 'assets/[name]-[hash].js') } } }), ...(apercu && { assetsInlineLimit: 200_000, cssCodeSplit: false, copyPublicDir: false, rolldownOptions: { output: { codeSplitting: false } } }) },
+  build: { outDir: apercu ? 'dist-apercu' : 'dist', target: 'es2022', ...(apercu && { assetsInlineLimit: 200_000, cssCodeSplit: false, copyPublicDir: false, rolldownOptions: { output: { codeSplitting: false } } }) },
   plugins: [
     woff2Seulement,
     pageApercu,
@@ -37,12 +37,8 @@ export default defineConfig({
       workbox: {
         // Les formules (KaTeX) sont mises en cache avec l'application : sans elles, un cours de maths est illisible hors connexion.
         globPatterns: ['**/*.{js,css,html,png,svg}', '**/radio-canada-latin*-wght-normal*.woff2', '**/KaTeX*.woff2'],
-        // Chaque matière rédigée est un fichier à part : chargé et gardé à l'ouverture ou au téléchargement, jamais à l'installation.
-        globIgnores: ['**/lot-*.js'],
-        runtimeCaching: [{ urlPattern: /\/assets\/lot-.*\.js$/, handler: 'CacheFirst', options: { cacheName: 'lots', expiration: { maxEntries: 120 } } },
-          // Les schémas des énoncés déjà vus restent lisibles hors connexion.
-          { urlPattern: /\/annales\/.*\.webp$/, handler: 'CacheFirst', options: { cacheName: 'figures', expiration: { maxEntries: 300 } } }],
-        navigateFallback: '/index.html',
+        // Les textes et les images de la base sont gardés par l'application (IndexedDB), jamais par ce cache.
+        navigateFallback: '/index.html', navigateFallbackDenylist: [/^\/(auth|rest)\//],
       },
     }),
   ],

@@ -65,7 +65,7 @@ try {
   await v.goto(`${U}/bibliotheque`); await v.waitForFunction(() => !document.body.innerText.includes('Essai de liaison'), { timeout: 15000 }); dire(true, 'contenu retiré, disparu de la bibliothèque')
   dire(!r.err.length && !v.err.length, 'relecteur et élève sans erreur de page', [...r.err, ...v.err].join())
   await a.goto(`${U}/equipe/journal`); await a.lit('Essai de liaison'); dire(true, 'journal lu depuis la base'); await a.vue('journal')
-  await a.goto(`${U}/equipe/signalements`); await a.lit('pas encore reliée')
+  await a.goto(`${U}/equipe/signalements`); await a.lit('Aucun signalement')
   dire(!a.err.length, 'administrateur sans erreur de page', a.err.join())
 
   await e.goto(`${U}/compte`); await e.clic('Supprimer mon compte'); await e.lit('définitive'); await e.clic('Supprimer mon compte', '[role=alert] button'); await e.lit('Créer un compte'); dire(true, 'compte étudiant supprimé')

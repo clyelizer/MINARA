@@ -1,3 +1,5 @@
+import { client, ok } from '@/store/compte'
+import { SERVEUR } from '@/store/serveur'
 import { useRef, useState, type FormEvent } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { change, db, useLecture } from '@/store/db'
@@ -61,8 +63,9 @@ export function Signaler() {
     if (occupe.current) return
     occupe.current = true
     try {
-      const ref = nouvelleReference()
-      await (await db()).add('signalements', { reference: ref, lycee: l.lycee.slug, objet: v('objet'), message: v('message'), nom: v('nom'), fonction: v('fonction'), contact: v('contact'), etat: 'received', le: Date.now() })
+      const saisi = { lycee: l.lycee.slug, objet: v('objet'), message: v('message'), nom: v('nom'), fonction: v('fonction'), contact: v('contact') }
+      const ref = SERVEUR ? await (async () => ok((await client()).rpc('submit_claim', { p: { ...saisi, lycee: l.lycee.nom } })) as Promise<string>)() : nouvelleReference()
+      await (await db()).add('signalements', { reference: ref, ...saisi, etat: 'received', le: Date.now() })
       change('signalements'); setEchec(false); setReference(ref); scrollTo(0, 0)
     } catch { setEchec(true) } finally { occupe.current = false }
   }
@@ -71,13 +74,13 @@ export function Signaler() {
     return <label className="champ"><span>{titre}</span>{aide && <small>{aide}</small>}{k === 'message' ? <textarea {...attr} /> : <input {...attr} />}{fautes[k] && <span className="faute" id={`f-${k}`}>{fautes[k]}</span>}</label>
   }
   return <><EnTete titre="Signaler une erreur" sous={l.lycee.nom} retour={{ vers: c.lien(`/lycee/${l.lycee.slug}`), texte: 'Fiche du lycée' }} /><Demo c={c} />
-    {reference ? <div className="pal" role="status"><Avis icone="check-circle">Dossier enregistré sous la référence <strong>{reference}</strong>.</Avis><p className="lecture">C’est une démonstration : votre signalement est resté sur cet appareil. Il n’a été envoyé à personne.</p><div className="rangee"><Link className="btn principal" to={c.lien(`/lycee/${l.lycee.slug}`)}>Revenir à la fiche</Link><button type="button" className="btn" onClick={() => setReference(null)}>Faire un autre signalement</button></div></div>
+    {reference ? <div className="pal" role="status"><Avis icone="check-circle">Dossier enregistré sous la référence <strong>{reference}</strong>.</Avis><p className="lecture">{SERVEUR ? 'L’équipe l’a reçu. Gardez cette référence.' : 'C’est une démonstration : votre signalement est resté sur cet appareil. Il n’a été envoyé à personne.'}</p><div className="rangee"><Link className="btn principal" to={c.lien(`/lycee/${l.lycee.slug}`)}>Revenir à la fiche</Link><button type="button" className="btn" onClick={() => setReference(null)}>Faire un autre signalement</button></div></div>
       : <form className="pal-form" noValidate onSubmit={envoyer}>
-        <Avis>C’est une démonstration : ce formulaire enregistre votre signalement sur cet appareil et ne l’envoie à personne.</Avis>
+        <Avis>{SERVEUR ? 'Votre signalement est envoyé à l’équipe. Votre nom et votre contact ne sont pas publiés.' : 'C’est une démonstration : ce formulaire enregistre votre signalement sur cet appareil et ne l’envoie à personne.'}</Avis>
         <label className="champ"><span>Erreur constatée</span><select className="saisie" name="objet">{OBJETS.map((o) => <option key={o}>{o}</option>)}</select></label>
         {champ('message', 'Description', 'Précisez le chiffre concerné et la valeur attendue.')}{champ('nom', 'Votre nom')}{champ('fonction', 'Votre fonction', 'Par exemple : proviseur, enseignant, parent, élève.')}{champ('contact', 'E-mail ou téléphone')}
-        {echec && <Avis ton="erreur">Le signalement n’a pas pu être enregistré sur cet appareil. Vérifiez l’espace disponible, puis réessayez.</Avis>}
-        <button className="btn principal" style={{ justifySelf: 'start' }}><Icone nom="flag" />Enregistrer le signalement</button></form>}
-    {!!dossiers.donnees?.length && <section className="pile" style={{ marginBlockStart: 32 }}><h2>Dossiers enregistrés sur cet appareil</h2><ul className="lignes">{dossiers.donnees.map((d) => <li key={d.reference} style={{ padding: '10px 14px' }}><strong>{d.reference}</strong><p className="second petit">{d.objet}. {ETATS[d.etat]}.{d.decision && ` ${d.decision}`}</p></li>)}</ul></section>}
+        {echec && <Avis ton="erreur">{SERVEUR ? 'Le signalement n’a pas pu être envoyé. Vérifiez la connexion, puis réessayez.' : 'Le signalement n’a pas pu être enregistré sur cet appareil. Vérifiez l’espace disponible, puis réessayez.'}</Avis>}
+        <button className="btn principal" style={{ justifySelf: 'start' }}><Icone nom="flag" />{SERVEUR ? 'Envoyer' : 'Enregistrer'} le signalement</button></form>}
+    {!!dossiers.donnees?.length && <section className="pile" style={{ marginBlockStart: 32 }}><h2>Dossiers {SERVEUR ? 'envoyés depuis' : 'enregistrés sur'} cet appareil</h2><ul className="lignes">{dossiers.donnees.map((d) => <li key={d.reference} style={{ padding: '10px 14px' }}><strong>{d.reference}</strong><p className="second petit">{d.objet}. {SERVEUR ? 'Envoyé' : ETATS[d.etat]}.{d.decision && ` ${d.decision}`}</p></li>)}</ul></section>}
   </>
 }

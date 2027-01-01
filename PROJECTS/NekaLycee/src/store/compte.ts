@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { ADRESSE, CLE_PUBLIQUE } from './serveur'
+import { ADRESSE, CLE_PUBLIQUE, LOCALE } from './serveur'
 
 // Le compte est facultatif : ce code et la bibliothèque Supabase ne sont chargés qu'en ouvrant Mon compte ou l'espace de l'équipe.
 export type RoleCompte = 'student' | 'contributor' | 'admin'
@@ -41,7 +41,7 @@ const poser = (e: EtatCompte) => { etat = e; abonnes.forEach((f) => f()) }
 
 let promesse: Promise<SupabaseClient> | undefined
 export const client = () => (promesse ??= import('@supabase/supabase-js').then(({ createClient }) => {
-  const c = createClient(ADRESSE, CLE_PUBLIQUE, { auth: { storageKey: 'nekalycee.session' } })
+  const c = createClient(ADRESSE, CLE_PUBLIQUE, { auth: { storageKey: LOCALE ? 'nekalycee.session.locale' : 'nekalycee.session' } })
   // Appeler Supabase dans cette fonction bloquerait sa session : la lecture est remise au tour suivant.
   c.auth.onAuthStateChange((ev) => { if (ev === 'PASSWORD_RECOVERY') recuperation = true; if (ev !== 'TOKEN_REFRESHED') setTimeout(() => void actualiser()) })
   return c

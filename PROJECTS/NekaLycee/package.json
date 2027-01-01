@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "contenu": "node scripts/importer-recherche.mjs && node scripts/contenu.mjs",
-    "build": "npm run contenu && tsc -b && vite build",
+    "recherche": "node scripts/importer-recherche.mjs",
+    "build": "npm run recherche && tsc -b && vite build",
     "typecheck": "tsc -b",
     "test": "vitest run",
     "preview": "vite preview"

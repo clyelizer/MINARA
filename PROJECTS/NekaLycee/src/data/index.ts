@@ -1,6 +1,6 @@
 import brut from './referentiel.json'
 import bac from './epreuves.json'
-import contenu from './contenu.index.json'
+import { documentRef, documentsConnus, ressourcesDocuments } from './documents'
 import { RESSOURCES } from './ressources'
 import type { Chapitre, Classe, Epreuve, Matiere, Module, Niveau, Ressource, SourceClasse, TypeRessource } from './types'
 
@@ -19,23 +19,24 @@ const parRessource = new Map(RESSOURCES.map((r) => [r.id, r]))
 export const classe = (id: string | null | undefined) => (id ? parClasse.get(id) : undefined)
 export const matiere = (id: string | undefined) => (id ? parMatiere.get(id) : undefined)
 export const chapitre = (id: string | undefined) => (id ? parChapitre.get(id) : undefined)
-export const ressource = (id: string | undefined) => (id ? parRessource.get(id) : undefined)
+export const ressource = (id: string | undefined) => (id ? parRessource.get(id) ?? ressourcesDocuments().find((r) => r.id === documentRef(id)?.id) : undefined)
+/** Les liens du catalogue, et les documents reçus de la base. */
+export const toutesRessources = (): Ressource[] => [...ressourcesDocuments(), ...RESSOURCES]
 export const matieresDe = (classeId: string) => MATIERES.filter((m) => m.classe === classeId)
 export const chapitresDe = (m: Matiere) => m.modules.flatMap((x) => x.chapitres)
-export const ressourcesDeClasse = (classeId: string): Ressource[] => RESSOURCES.filter((r) => r.classes.length === 0 || r.classes.includes(classeId))
-export const ressourcesDeMatiere = (id: string) => RESSOURCES.filter((r) => r.matieres.includes(id))
-export const ressourcesDeChapitre = (id: string) => RESSOURCES.filter((r) => r.chapitres.includes(id))
+export const ressourcesDeClasse = (classeId: string): Ressource[] => toutesRessources().filter((r) => r.classes.length === 0 || r.classes.includes(classeId))
+export const ressourcesDeMatiere = (id: string) => toutesRessources().filter((r) => r.matieres.includes(id))
+export const ressourcesDeChapitre = (id: string) => toutesRessources().filter((r) => r.chapitres.includes(id))
 
 /** Cours, sujets et vidéos qui concernent toute la classe, sans matière précise. Les sites restent dans la bibliothèque. */
-export const ressourcesCommunes = (classeId: string) => RESSOURCES.filter((r) => !r.matieres.length && r.type !== 'platform' && r.classes.includes(classeId))
+export const ressourcesCommunes = (classeId: string) => toutesRessources().filter((r) => !r.matieres.length && r.type !== 'platform' && r.classes.includes(classeId))
 /** Épreuves écrites du bac, selon l'arrêté de 2014. Vide en 10e et en 11e. */
 export const TEXTE_BAC = bac.texte
 export const epreuvesDe = (classeId: string): Epreuve[] => (bac.series as Record<string, Epreuve[]>)[classeId] ?? []
 export const epreuvesDeMatiere = (m: Matiere) => epreuvesDe(m.classe).filter((e) => e.matiere === m.id)
 
-export interface QuizRef { id: string; titre: string; matiere: string; chapitre?: string; questions: number }
-export const QUIZ = contenu.quiz as QuizRef[]
-export const quiz = (id: string | undefined) => QUIZ.find((q) => q.id === id)
+export interface QuizRef { id: string; titre: string; matieres: string[]; chapitres: string[]; questions: number }
+export const lesQuiz = (): QuizRef[] => documentsConnus().filter((d) => d.genre === 'quiz').map((d) => ({ id: d.id, titre: d.titre, matieres: d.matieres, chapitres: d.chapitres, questions: d.exercices.length }))
 
 export const TYPES: Record<TypeRessource, string> = {
   programme: 'Programme', course: 'Cours', exercise: 'Exercices', assignment: 'Devoir ou composition',
