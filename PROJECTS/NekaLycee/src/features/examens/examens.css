@@ -33,7 +33,7 @@
 .exa-carte{block-size:100%;min-block-size:264px}.exa-carte .corps{grid-template-rows:auto auto auto auto 1fr}.exa-carte h3{font-size:1.125rem;line-height:1.35}.exa-carte h3 a{color:inherit;text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.exa-carte h3 a:hover{color:var(--action)}
 .exa-carte .exa-plan{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.exa-carte .btn{align-self:end;justify-self:start}
 .exa-filtres{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;max-inline-size:480px}
-.exa-lire{max-inline-size:800px}.exa-figure{overflow-x:auto}.exa-figure img{max-inline-size:100%;block-size:auto;background:#fff;border:1px solid var(--reglure);border-radius:var(--r-s);padding:6px}
+.exa-lire{max-inline-size:800px}
 .exa-voir summary,.exa-liens summary{min-block-size:44px;display:flex;align-items:center;color:var(--action);font-weight:600;cursor:pointer}
 :is(.exa-enonce,.exa-copie) p{overflow-x:auto;overflow-y:hidden}
 :is(.exa-enonce,.exa-copie) p .katex{white-space:normal}

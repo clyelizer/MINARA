@@ -46,9 +46,9 @@ export const RESSOURCES: Ressource[] = [
   { id: 'demo-pourcentages', titre: 'Pourcentages : l’essentiel', type: 'course', classes: ['11E-SES'], matieres: ['11E-SES-mathematiques'], chapitres: ['11E-SES-mathematiques-m1-pourcentages'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-pourcentages', demo: true },
   { id: 'demo-complexes', titre: 'Nombres complexes : l’essentiel', type: 'course', classes: ['TERM-TSE', 'TERM-TSEXP'], matieres: ['TERM-TSE-mathematiques', 'TERM-TSEXP-mathematiques'], chapitres: ['TERM-TSE-mathematiques-m1-nombres-complexes', 'TERM-TSEXP-mathematiques-m1-nombres-complexes'], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle: C, interne: 'fiche-complexes', demo: true },
   // Brouillons rédigés pour NekaLycee (contenu/), puis liens relevés par la recherche (recherche/).
-  ...(contenu.fiches as [string, string, number, string | 0, string, number][]).map(([interne, titre, g, ch, controle, octets]): Ressource => {
+  ...(contenu.fiches as [string, string, number, string | 0, string, number, 1?][]).map(([interne, titre, g, ch, controle, octets, serie]): Ressource => {
     const m = interne.split('--')[0]
-    return { id: `r-${interne}`, titre, ...(contenu.groupes[g] && { groupe: contenu.groupes[g] }), type: 'course', classes: [m.match(/^[^-]+-[^-]+/)![0]], matieres: [m], chapitres: ch ? [`${m}-${ch}`] : [], auteur: 'NekaLycee', source: 'independent_educational', acces: 'free', corrige: 'oui', controle, interne, demo: true, octets }
+    return { id: `r-${interne}`, titre, ...(contenu.groupes[g] && { groupe: contenu.groupes[g] }), type: serie ? 'exercise' : 'course', classes: [m.match(/^[^-]+-[^-]+/)![0]], matieres: [m], chapitres: ch ? [`${m}-${ch}`] : [], auteur: serie ? 'Feuilles de TD, reprises par NekaLycee' : 'NekaLycee', source: serie ? 'community' : 'independent_educational', acces: 'free', corrige: serie ? 'non' : 'oui', controle, interne, demo: true, octets }
   }),
   ...(imports as Ressource[]),
 ]

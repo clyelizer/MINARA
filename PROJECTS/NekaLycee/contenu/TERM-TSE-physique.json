@@ -690,6 +690,278 @@
    ]
   },
   {
+   "id": "TERM-TSE-physique--f-serie-projectiles-satellites",
+   "chapitre": "TERM-TSE-physique-m1-mecanique-et-thermodynamique",
+   "titre": "Série d’exercices : projectiles et satellites",
+   "redige_le": "2026-12-31",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Fais toujours un repère avant de calculer. Écris les conditions initiales, puis projette la deuxième loi de Newton sur chaque axe."
+    },
+    {
+     "t": "retenir",
+     "texte": "Projectile sans frottement, lancé du point de hauteur $h$ : $x = v_0\\cos\\alpha \\, t$ et $y = -\\frac{1}{2}gt^2 + v_0\\sin\\alpha \\, t + h$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Sol horizontal et départ au niveau du sol : portée $P = \\frac{v_0^2\\sin 2\\alpha}{g}$ et flèche $H = \\frac{v_0^2\\sin^2\\alpha}{2g}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Satellite sur une orbite circulaire de rayon $r = R+h$ : $v = \\sqrt{\\frac{GM}{r}}$, $T = \\frac{2\\pi r}{v}$ et $GM = g_0R^2$."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Une bille quitte horizontalement le bord d’une terrasse située à $20\\,\\text{m}$ au-dessus du sol. Sa vitesse de départ est $v_0 = 15\\,\\text{m.s}^{-1}$. On néglige l’action de l’air et on prend $g = 10\\,\\text{m.s}^{-2}$. Calcule la durée de la chute, la distance horizontale parcourue et la vitesse de la bille à l’arrivée au sol.",
+     "corrige": [
+      "Repère : origine au sol, à la verticale du départ, axe vertical vers le haut. Alors $x = 15t$ et $y = -5t^2 + 20$.",
+      "La bille touche le sol quand $y = 0$ : $5t^2 = 20$, donc $t = 2{,}0\\,\\text{s}$.",
+      "Distance horizontale : $x = 15 \\times 2{,}0 = 30\\,\\text{m}$.",
+      "Composantes de la vitesse : $v_x = 15\\,\\text{m.s}^{-1}$ et $v_y = -10t = -20\\,\\text{m.s}^{-1}$.",
+      "Vitesse : $v = \\sqrt{15^2 + 20^2} = 25\\,\\text{m.s}^{-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un joueur frappe un ballon posé sur un terrain horizontal. Le ballon part avec la vitesse $v_0 = 20\\,\\text{m.s}^{-1}$, sous un angle $\\alpha = 30^\\circ$ avec le sol. On néglige l’action de l’air et on prend $g = 10\\,\\text{m.s}^{-2}$. Calcule la hauteur maximale atteinte, la durée du vol et la portée.",
+     "corrige": [
+      "Composantes initiales : $v_{0x} = 20\\cos 30^\\circ = 17{,}3\\,\\text{m.s}^{-1}$ et $v_{0y} = 20\\sin 30^\\circ = 10\\,\\text{m.s}^{-1}$.",
+      "Au sommet, $v_y = 10 - 10t = 0$, donc $t = 1{,}0\\,\\text{s}$.",
+      "Hauteur maximale : $H = -5 \\times 1{,}0^2 + 10 \\times 1{,}0 = 5{,}0\\,\\text{m}$.",
+      "Retour au sol : $y = -5t^2 + 10t = 0$ avec $t \\neq 0$, donc $t = 2{,}0\\,\\text{s}$.",
+      "Portée : $P = 17{,}3 \\times 2{,}0 = 34{,}6\\,\\text{m}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un satellite décrit une orbite circulaire autour de la Terre à l’altitude $h = 600\\,\\text{km}$. On donne le rayon de la Terre $R = 6400\\,\\text{km}$ et la pesanteur au sol $g_0 = 9{,}8\\,\\text{m.s}^{-2}$. Le satellite n’est soumis qu’à l’attraction de la Terre. Calcule sa vitesse puis sa période de révolution.",
+     "corrige": [
+      "Rayon de l’orbite : $r = R + h = 7{,}0 \\times 10^6\\,\\text{m}$.",
+      "Deuxième loi de Newton selon la normale : $\\frac{GMm}{r^2} = \\frac{mv^2}{r}$, donc $v = \\sqrt{\\frac{GM}{r}}$.",
+      "Au sol, $g_0 = \\frac{GM}{R^2}$, donc $GM = g_0R^2$ et $v = R\\sqrt{\\frac{g_0}{r}}$.",
+      "Vitesse : $v = 6{,}4 \\times 10^6 \\times \\sqrt{\\frac{9{,}8}{7{,}0 \\times 10^6}} = 7{,}57 \\times 10^3\\,\\text{m.s}^{-1}$.",
+      "Période : $T = \\frac{2\\pi r}{v} = 5{,}81 \\times 10^3\\,\\text{s}$, soit environ $97$ minutes."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : entraînement"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une basketteuse lance le ballon depuis un point situé à $2{,}0\\,\\text{m}$ du sol, sous un angle de $45^\\circ$ avec l’horizontale. Le centre du panier est à $3{,}0\\,\\text{m}$ du sol et à $5{,}0\\,\\text{m}$ du point de lancer, mesurés horizontalement. On assimile le ballon à un point. On prend $g = 10\\,\\text{m.s}^{-2}$ et on néglige l’air. 1) Quelle vitesse initiale $v_0$ faut-il pour que le ballon passe au centre du panier ? 2) Combien de temps dure le trajet ? 3) Une adversaire placée à $1{,}0\\,\\text{m}$ de la tireuse, entre elle et le panier, lève les mains jusqu’à $2{,}70\\,\\text{m}$. Peut-elle toucher le ballon avec le bout des doigts ?",
+     "corrige": [
+      "Avec l’origine au sol sous le point de lancer : $y = -\\frac{gx^2}{2v_0^2\\cos^2 45^\\circ} + x\\tan 45^\\circ + 2$, soit $y = -\\frac{10x^2}{v_0^2} + x + 2$.",
+      "Le ballon passe par $x = 5{,}0$ et $y = 3{,}0$ : $3 = -\\frac{250}{v_0^2} + 7$, donc $v_0^2 = 62{,}5$ et $v_0 = 7{,}91\\,\\text{m.s}^{-1}$.",
+      "Durée : $t = \\frac{x}{v_0\\cos 45^\\circ} = \\frac{5{,}0}{5{,}59} = 0{,}89\\,\\text{s}$.",
+      "En $x = 1{,}0\\,\\text{m}$ : $y = -\\frac{10}{62{,}5} + 1 + 2 = 2{,}84\\,\\text{m}$.",
+      "Le ballon passe $14\\,\\text{cm}$ au-dessus des mains : elle ne peut pas le toucher."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un satellite géostationnaire reste toujours à la verticale du même point de l’équateur. On donne la durée d’un jour sidéral $T = 86164\\,\\text{s}$, la constante de gravitation $G = 6{,}67 \\times 10^{-11}\\,\\text{N.m}^2\\text{.kg}^{-2}$, la masse de la Terre $M = 5{,}97 \\times 10^{24}\\,\\text{kg}$ et son rayon $R = 6370\\,\\text{km}$. 1) Établis la relation entre la période $T$ et le rayon $r$ de l’orbite. 2) Calcule l’altitude du satellite. 3) Calcule sa vitesse.",
+     "corrige": [
+      "Newton donne $\\frac{GMm}{r^2} = \\frac{mv^2}{r}$, donc $v^2 = \\frac{GM}{r}$.",
+      "Comme $T = \\frac{2\\pi r}{v}$, on obtient $T^2 = \\frac{4\\pi^2 r^3}{GM}$.",
+      "Le satellite tourne avec la même période que la Terre, donc $r = \\sqrt[3]{\\frac{GMT^2}{4\\pi^2}} = 4{,}22 \\times 10^7\\,\\text{m}$.",
+      "Altitude : $h = r - R = 42150 - 6370 = 35780\\,\\text{km}$, soit environ $3{,}58 \\times 10^4\\,\\text{km}$.",
+      "Vitesse : $v = \\frac{2\\pi r}{T} = 3{,}07 \\times 10^3\\,\\text{m.s}^{-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un jet d’eau sort d’une lance au niveau d’un sol horizontal avec la vitesse $v_0 = 25\\,\\text{m.s}^{-1}$. On veut arroser un point situé à $50\\,\\text{m}$. On néglige l’air et on prend $g = 10\\,\\text{m.s}^{-2}$. 1) Montre que deux angles de tir conviennent et calcule-les. 2) Pour chaque angle, calcule la durée du vol d’une goutte et la hauteur maximale. 3) Quelle est la plus grande portée possible ?",
+     "corrige": [
+      "Portée : $P = \\frac{v_0^2\\sin 2\\alpha}{g}$, donc $\\sin 2\\alpha = \\frac{10 \\times 50}{25^2} = 0{,}80$.",
+      "Deux solutions : $2\\alpha = 53{,}13^\\circ$ ou $2\\alpha = 126{,}87^\\circ$, soit $\\alpha_1 = 26{,}6^\\circ$ et $\\alpha_2 = 63{,}4^\\circ$.",
+      "Durée du vol : $t = \\frac{2v_0\\sin\\alpha}{g}$, soit $t_1 = 2{,}24\\,\\text{s}$ et $t_2 = 4{,}47\\,\\text{s}$.",
+      "Hauteur maximale : $H = \\frac{v_0^2\\sin^2\\alpha}{2g}$, soit $H_1 = 6{,}25\\,\\text{m}$ et $H_2 = 25\\,\\text{m}$.",
+      "La portée est maximale quand $\\sin 2\\alpha = 1$, donc pour $\\alpha = 45^\\circ$ : $P_{max} = \\frac{625}{10} = 62{,}5\\,\\text{m}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : comme au concours"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Du haut d’une terrasse, à $10\\,\\text{m}$ du sol, un enfant lance une pierre avec la vitesse $v_0 = 20\\,\\text{m.s}^{-1}$, dirigée vers le haut à $30^\\circ$ de l’horizontale. On néglige l’air et on prend $g = 10\\,\\text{m.s}^{-2}$. L’origine du repère est au sol, à la verticale du point de lancer. 1) Écris les équations horaires et l’équation de la trajectoire. 2) Calcule l’altitude maximale. 3) Un mur vertical de $12\\,\\text{m}$ de haut se trouve à $30\\,\\text{m}$ horizontalement. La pierre passe-t-elle au-dessus ? 4) Calcule la date et l’abscisse de l’arrivée au sol, de l’autre côté du mur. 5) Calcule la vitesse à l’arrivée et l’angle qu’elle fait avec l’horizontale.",
+     "corrige": [
+      "Équations horaires : $x = 20\\cos 30^\\circ \\, t = 10\\sqrt{3}\\, t$ et $y = -5t^2 + 10t + 10$.",
+      "On remplace $t = \\frac{x}{10\\sqrt{3}}$ : $y = -\\frac{x^2}{60} + \\frac{x}{\\sqrt{3}} + 10$.",
+      "Au sommet, $v_y = -10t + 10 = 0$, donc $t = 1{,}0\\,\\text{s}$ et $y_{max} = 15\\,\\text{m}$.",
+      "En $x = 30\\,\\text{m}$ : $y = -15 + 17{,}32 + 10 = 12{,}32\\,\\text{m}$. C’est plus que $12\\,\\text{m}$ : la pierre passe au-dessus du mur.",
+      "Au sol, $-5t^2 + 10t + 10 = 0$, soit $t^2 - 2t - 2 = 0$. La racine positive est $t = 1 + \\sqrt{3} = 2{,}73\\,\\text{s}$.",
+      "Abscisse : $x = 10\\sqrt{3} \\times 2{,}732 = 47{,}3\\,\\text{m}$.",
+      "Vitesse : $v_x = 17{,}3\\,\\text{m.s}^{-1}$ et $v_y = 10 - 27{,}3 = -17{,}3\\,\\text{m.s}^{-1}$, donc $v = 24{,}5\\,\\text{m.s}^{-1}$.",
+      "Angle : $\\tan\\theta = \\frac{17{,}3}{17{,}3} = 1$, donc la vitesse pointe à $45^\\circ$ sous l’horizontale."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un satellite de masse $m = 800\\,\\text{kg}$ tourne sur une orbite circulaire à l’altitude $400\\,\\text{km}$. On donne $R = 6400\\,\\text{km}$ et $g_0 = 9{,}8\\,\\text{m.s}^{-2}$. L’énergie potentielle de gravitation, nulle à l’infini, vaut $E_p = -\\frac{GMm}{r}$. 1) Calcule la vitesse et la période. 2) Montre que l’énergie mécanique vaut $E_m = -\\frac{GMm}{2r}$ et calcule-la. 3) On fait passer le satellite sur une orbite circulaire à l’altitude $1600\\,\\text{km}$. Calcule l’énergie à lui fournir. 4) Calcule la nouvelle vitesse et la nouvelle période. Commente.",
+     "corrige": [
+      "On a $GM = g_0R^2 = 9{,}8 \\times (6{,}4 \\times 10^6)^2 = 4{,}01 \\times 10^{14}\\,\\text{m}^3\\text{.s}^{-2}$ et $r_1 = 6{,}8 \\times 10^6\\,\\text{m}$.",
+      "Vitesse : $v_1 = \\sqrt{\\frac{GM}{r_1}} = 7{,}68 \\times 10^3\\,\\text{m.s}^{-1}$. Période : $T_1 = \\frac{2\\pi r_1}{v_1} = 5{,}56 \\times 10^3\\,\\text{s}$.",
+      "On a $E_c = \\frac{1}{2}mv^2 = \\frac{GMm}{2r}$, donc $E_m = E_c + E_p = -\\frac{GMm}{2r}$.",
+      "Sur la première orbite : $E_{m1} = -2{,}36 \\times 10^{10}\\,\\text{J}$.",
+      "Sur la seconde, $r_2 = 8{,}0 \\times 10^6\\,\\text{m}$ et $E_{m2} = -2{,}01 \\times 10^{10}\\,\\text{J}$.",
+      "Énergie à fournir : $\\Delta E = E_{m2} - E_{m1} = 3{,}54 \\times 10^9\\,\\text{J}$.",
+      "Nouvelle vitesse : $v_2 = 7{,}08 \\times 10^3\\,\\text{m.s}^{-1}$. Nouvelle période : $T_2 = 7{,}10 \\times 10^3\\,\\text{s}$.",
+      "Plus l’orbite est haute, plus le satellite va lentement et plus sa période est longue, même si on lui a fourni de l’énergie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--f-serie-particules-champ-electrique",
+   "chapitre": "TERM-TSE-physique-m1-mecanique-et-thermodynamique",
+   "titre": "Série d’exercices : particules chargées dans un champ électrique",
+   "redige_le": "2026-12-31",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Détermine d’abord le signe de la charge. Il donne le sens de la force. Le poids d’une particule est toujours négligeable ici."
+    },
+    {
+     "t": "retenir",
+     "texte": "Entre deux plaques planes parallèles : $E = \\frac{U}{d}$. Le champ va vers le potentiel le plus faible et $\\vec{F} = q\\vec{E}$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Accélération depuis le repos : théorème de l’énergie cinétique, $\\frac{1}{2}mv^2 = |q|U$."
+    },
+    {
+     "t": "retenir",
+     "texte": "Entrée perpendiculaire au champ : mouvement uniforme selon $x$, uniformément varié selon $y$ avec $a = \\frac{|q|E}{m}$. La trajectoire est une parabole."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un électron part sans vitesse d’une plaque C et est accéléré jusqu’à une plaque A parallèle, distante de $d = 5{,}0\\,\\text{cm}$. La tension est $U_{AC} = 500\\,\\text{V}$. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et $m = 9{,}1 \\times 10^{-31}\\,\\text{kg}$. On néglige le poids. Calcule la valeur du champ, la valeur de la force, l’énergie cinétique en A (en eV puis en joules) et la vitesse en A.",
+     "corrige": [
+      "Champ uniforme : $E = \\frac{U}{d} = \\frac{500}{0{,}050} = 1{,}0 \\times 10^4\\,\\text{V.m}^{-1}$. Il est dirigé de A vers C.",
+      "Force : $F = eE = 1{,}6 \\times 10^{-15}\\,\\text{N}$, dirigée de C vers A car l’électron est négatif.",
+      "Théorème de l’énergie cinétique : $E_{cA} = eU = 500\\,\\text{eV} = 8{,}0 \\times 10^{-17}\\,\\text{J}$.",
+      "Vitesse : $v = \\sqrt{\\frac{2E_{cA}}{m}} = 1{,}33 \\times 10^7\\,\\text{m.s}^{-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un proton, pratiquement immobile près d’une plaque P, est accéléré vers une plaque N parallèle. La différence de potentiel entre les deux plaques a pour valeur absolue $U = 2000\\,\\text{V}$. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et la masse du proton $m = 1{,}67 \\times 10^{-27}\\,\\text{kg}$. 1) Quelle plaque est au potentiel le plus élevé ? 2) Calcule la vitesse du proton à son arrivée sur N.",
+     "corrige": [
+      "Le proton est positif : la force $\\vec{F} = e\\vec{E}$ a le sens du champ. Elle va de P vers N.",
+      "Le champ va vers les potentiels décroissants, donc $V_P > V_N$.",
+      "Théorème de l’énergie cinétique : $\\frac{1}{2}mv^2 = eU$.",
+      "Vitesse : $v = \\sqrt{\\frac{2 \\times 1{,}6 \\times 10^{-19} \\times 2000}{1{,}67 \\times 10^{-27}}} = 6{,}19 \\times 10^5\\,\\text{m.s}^{-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Deux plaques horizontales distantes de $d = 3{,}0\\,\\text{cm}$ sont soumises à une tension $U = 300\\,\\text{V}$. Un électron se trouve entre elles. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$, $m = 9{,}1 \\times 10^{-31}\\,\\text{kg}$ et $g = 9{,}8\\,\\text{m.s}^{-2}$. Compare la force électrique au poids de l’électron et conclus.",
+     "corrige": [
+      "Champ : $E = \\frac{U}{d} = \\frac{300}{0{,}030} = 1{,}0 \\times 10^4\\,\\text{V.m}^{-1}$.",
+      "Force électrique : $F = eE = 1{,}6 \\times 10^{-15}\\,\\text{N}$.",
+      "Poids : $P = mg = 8{,}9 \\times 10^{-30}\\,\\text{N}$.",
+      "Rapport : $\\frac{F}{P} = 1{,}8 \\times 10^{14}$. Le poids est donc totalement négligeable devant la force électrique."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : entraînement"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un électron entre en O, à égale distance de deux plaques horizontales, avec une vitesse horizontale $v_0 = 2{,}0 \\times 10^7\\,\\text{m.s}^{-1}$. Les plaques ont une longueur $l = 10\\,\\text{cm}$ et sont séparées de $d = 4{,}0\\,\\text{cm}$. La plaque du haut est au potentiel le plus élevé, avec une tension $U = 200\\,\\text{V}$. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et $m = 9{,}1 \\times 10^{-31}\\,\\text{kg}$. On néglige le poids. 1) Établis l’équation de la trajectoire, avec l’axe $y$ vers le haut. 2) Calcule la déviation à la sortie des plaques. 3) Calcule l’angle entre la vitesse de sortie et l’horizontale.",
+     "corrige": [
+      "Le champ est dirigé vers le bas. L’électron est négatif, donc la force est vers le haut : $a_x = 0$ et $a_y = \\frac{eU}{md}$.",
+      "On a $x = v_0t$ et $y = \\frac{1}{2}a_yt^2$, donc $y = \\frac{eU}{2mdv_0^2}x^2$. C’est un arc de parabole.",
+      "Accélération : $a_y = 8{,}79 \\times 10^{14}\\,\\text{m.s}^{-2}$. Temps de traversée : $t = \\frac{l}{v_0} = 5{,}0 \\times 10^{-9}\\,\\text{s}$.",
+      "Déviation : $y_S = \\frac{1}{2}a_yt^2 = 1{,}10 \\times 10^{-2}\\,\\text{m}$, soit $1{,}10\\,\\text{cm}$. C’est moins que $2{,}0\\,\\text{cm}$ : l’électron sort bien.",
+      "Angle : $\\tan\\theta = \\frac{a_yt}{v_0} = 0{,}220$, donc $\\theta = 12{,}4^\\circ$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Des électrons entrent à mi-distance entre deux plaques horizontales avec une vitesse horizontale $v_0 = 1{,}5 \\times 10^7\\,\\text{m.s}^{-1}$. Les plaques ont une longueur $l = 8{,}0\\,\\text{cm}$ et sont séparées de $d = 2{,}0\\,\\text{cm}$. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et $m = 9{,}1 \\times 10^{-31}\\,\\text{kg}$. On néglige le poids. Quelle tension maximale peut-on appliquer pour que les électrons sortent sans toucher une plaque ?",
+     "corrige": [
+      "La déviation à l’abscisse $x$ vaut $y = \\frac{eU}{2mdv_0^2}x^2$.",
+      "Elle est la plus grande à la sortie, en $x = l$. Il faut $y(l) < \\frac{d}{2}$.",
+      "Cela donne $U < \\frac{md^2v_0^2}{el^2}$.",
+      "Valeur : $U_{max} = \\frac{9{,}1 \\times 10^{-31} \\times 0{,}020^2 \\times (1{,}5 \\times 10^7)^2}{1{,}6 \\times 10^{-19} \\times 0{,}080^2} = 80\\,\\text{V}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Des ions lithium ${}^{6}\\text{Li}^+$ et ${}^{7}\\text{Li}^+$ partent sans vitesse et sont accélérés par la même tension $U = 5000\\,\\text{V}$. Ils parcourent ensuite $L = 1{,}0\\,\\text{m}$ en ligne droite dans le vide, sans aucune force. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et l’unité de masse atomique $u = 1{,}66 \\times 10^{-27}\\,\\text{kg}$. On prend $6u$ et $7u$ pour les masses. 1) Compare leurs énergies cinétiques. 2) Calcule leurs vitesses. 3) Quel ion arrive le premier, et avec quelle avance ?",
+     "corrige": [
+      "Chaque ion a la charge $e$, donc $E_c = eU = 8{,}0 \\times 10^{-16}\\,\\text{J}$ pour les deux.",
+      "Vitesse : $v = \\sqrt{\\frac{2eU}{m}}$.",
+      "On trouve $v_6 = 4{,}01 \\times 10^5\\,\\text{m.s}^{-1}$ et $v_7 = 3{,}71 \\times 10^5\\,\\text{m.s}^{-1}$.",
+      "Durées : $t = \\frac{L}{v}$, soit $t_6 = 2{,}50\\,\\mu\\text{s}$ et $t_7 = 2{,}69\\,\\mu\\text{s}$.",
+      "L’ion ${}^{6}\\text{Li}^+$, plus léger, arrive le premier. Son avance est d’environ $0{,}20\\,\\mu\\text{s}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : comme au concours"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dans un oscilloscope, des électrons partent sans vitesse et sont accélérés par une tension $U_0 = 1000\\,\\text{V}$. Ils entrent ensuite, horizontalement et à mi-distance, entre deux plaques horizontales de longueur $l = 6{,}0\\,\\text{cm}$, séparées de $d = 2{,}0\\,\\text{cm}$ et soumises à une tension $U = 80\\,\\text{V}$. Un écran vertical est placé à $D = 25\\,\\text{cm}$ du milieu des plaques. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et $m = 9{,}1 \\times 10^{-31}\\,\\text{kg}$. On néglige le poids. 1) Calcule la vitesse à l’entrée des plaques. 2) Montre que la déviation à la sortie vaut $y_S = \\frac{Ul^2}{4dU_0}$ et calcule-la. 3) Montre que la tangente à la trajectoire à la sortie passe par le milieu des plaques. 4) Calcule la déviation $Y$ du spot sur l’écran. 5) Quelle tension $U$ donne une déviation de $4{,}5\\,\\text{cm}$ ? Vérifie que l’électron sort encore des plaques.",
+     "corrige": [
+      "On a $\\frac{1}{2}mv_0^2 = eU_0$, donc $v_0 = \\sqrt{\\frac{2eU_0}{m}} = 1{,}88 \\times 10^7\\,\\text{m.s}^{-1}$.",
+      "Entre les plaques, $y = \\frac{eU}{2mdv_0^2}x^2$. Comme $mv_0^2 = 2eU_0$, on obtient $y = \\frac{U}{4dU_0}x^2$.",
+      "En $x = l$ : $y_S = \\frac{Ul^2}{4dU_0} = 3{,}6 \\times 10^{-3}\\,\\text{m}$, soit $3{,}6\\,\\text{mm}$.",
+      "La pente en S vaut $\\tan\\theta = \\frac{Ul}{2dU_0} = \\frac{2y_S}{l}$. La tangente descend donc de $y_S$ sur une longueur $\\frac{l}{2}$ : elle coupe l’axe au milieu des plaques.",
+      "Après la sortie, il n’y a plus de force : le mouvement est rectiligne uniforme. Donc $Y = D\\tan\\theta$.",
+      "On a $\\tan\\theta = 0{,}12$, donc $Y = 25 \\times 0{,}12 = 3{,}0\\,\\text{cm}$.",
+      "$Y$ est proportionnelle à $U$ : pour $4{,}5\\,\\text{cm}$, il faut $U = 80 \\times \\frac{4{,}5}{3{,}0} = 120\\,\\text{V}$.",
+      "Alors $y_S = 5{,}4\\,\\text{mm}$, moins que $\\frac{d}{2} = 10\\,\\text{mm}$ : l’électron sort bien."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Des protons partent sans vitesse et sont accélérés par une tension $U = 2000\\,\\text{V}$. Ils entrent en O, par un petit trou de la plaque du bas d’un condensateur, avec une vitesse faisant l’angle $\\alpha = 30^\\circ$ avec cette plaque. Les deux plaques sont horizontales et séparées de $d = 5{,}0\\,\\text{cm}$. On veut que les protons ressortent par un second trou O’ de la plaque du bas, à la distance $L = 20\\,\\text{cm}$ de O. On donne $e = 1{,}6 \\times 10^{-19}\\,\\text{C}$ et $m = 1{,}67 \\times 10^{-27}\\,\\text{kg}$. On néglige le poids. 1) Calcule la vitesse en O. 2) Quelle plaque doit avoir le potentiel le plus élevé ? 3) Établis l’équation de la trajectoire en fonction de $U$, de la tension $U’$ entre les plaques, de $d$ et de $\\alpha$. 4) Calcule $U’$. 5) À quelle distance minimale de la plaque du haut passent les protons ?",
+     "corrige": [
+      "Vitesse : $v_0 = \\sqrt{\\frac{2eU}{m}} = 6{,}19 \\times 10^5\\,\\text{m.s}^{-1}$.",
+      "Les protons montent puis doivent redescendre : la force est vers le bas. Le champ aussi, car la charge est positive. La plaque du haut a le potentiel le plus élevé.",
+      "Équations : $x = v_0\\cos\\alpha \\, t$ et $y = -\\frac{eU’}{2md}t^2 + v_0\\sin\\alpha \\, t$.",
+      "On élimine $t$ avec $mv_0^2 = 2eU$ : $y = -\\frac{U’}{4dU\\cos^2\\alpha}x^2 + x\\tan\\alpha$.",
+      "On impose $y = 0$ pour $x = L$ : $U’ = \\frac{4dU\\sin\\alpha\\cos\\alpha}{L}$.",
+      "Valeur : $U’ = \\frac{2 \\times 0{,}050 \\times 2000 \\times \\sin 60^\\circ}{0{,}20} = 866\\,\\text{V}$.",
+      "Le sommet est en $x = \\frac{L}{2}$ : $y_{max} = \\frac{L\\tan\\alpha}{4} = 2{,}89 \\times 10^{-2}\\,\\text{m}$.",
+      "Distance à la plaque du haut : $5{,}0 - 2{,}89 = 2{,}11\\,\\text{cm}$."
+     ]
+    }
+   ]
+  },
+  {
    "id": "TERM-TSE-physique--f-induction-1",
    "chapitre": "TERM-TSE-physique-m1-induction-electromagnetique-et-auto-induction",
    "titre": "Leçon 1 : flux magnétique, lois de Faraday et de Lenz",
@@ -2236,6 +2508,130 @@
    ]
   },
   {
+   "id": "TERM-TSE-physique--f-serie-oscillateurs-libres",
+   "chapitre": "TERM-TSE-physique-m1-oscillateurs-libres",
+   "titre": "Série d’exercices : oscillateurs libres",
+   "redige_le": "2026-12-31",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Avant de calculer, convertis tout en unités SI. Mets ta calculatrice en radians."
+    },
+    {
+     "t": "retenir",
+     "texte": "Pendule élastique : $\\ddot{x}+\\frac{k}{m}x=0$. Pendule simple (petits angles) : $\\ddot{\\theta}+\\frac{g}{L}\\theta=0$. Circuit LC : $\\ddot{q}+\\frac{1}{LC}q=0$. Dans les trois cas, $T_0=\\frac{2\\pi}{\\omega_0}$."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un solide de masse $m=250\\,\\text{g}$ est accroché à un ressort horizontal de raideur $k=25\\,\\text{N.m}^{-1}$. Il glisse sans frottement. Calcule la pulsation propre, la période propre et la fréquence propre de cet oscillateur.",
+     "corrige": [
+      "La pulsation propre d’un pendule élastique est $\\omega_0=\\sqrt{\\frac{k}{m}}$ avec $m=0{,}250\\,\\text{kg}$. Donc $\\omega_0=\\sqrt{\\frac{25}{0{,}250}}=10\\,\\text{rad.s}^{-1}$.",
+      "La période est $T_0=\\frac{2\\pi}{\\omega_0}=\\frac{2\\pi}{10}\\approx 0{,}63\\,\\text{s}$.",
+      "La fréquence est $N_0=\\frac{1}{T_0}=\\frac{\\omega_0}{2\\pi}\\approx 1{,}6\\,\\text{Hz}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un pendule simple a une longueur $L=0{,}90\\,\\text{m}$. On prend $g=9{,}8\\,\\text{m.s}^{-2}$. Il oscille avec une faible amplitude, sans frottement. 1) Écris l’équation différentielle vérifiée par l’angle $\\theta$. 2) Calcule la période propre. 3) Quelle longueur faut-il pour obtenir une période de $2{,}0\\,\\text{s}$ ?",
+     "corrige": [
+      "Pour les petits angles, $\\sin\\theta\\approx\\theta$. On a alors $\\ddot{\\theta}+\\frac{g}{L}\\theta=0$, avec $\\frac{g}{L}=\\frac{9{,}8}{0{,}90}\\approx 10{,}9\\,\\text{s}^{-2}$.",
+      "La période est $T_0=2\\pi\\sqrt{\\frac{L}{g}}=2\\pi\\sqrt{\\frac{0{,}90}{9{,}8}}\\approx 1{,}90\\,\\text{s}$.",
+      "On isole la longueur : $L’=\\frac{gT^2}{4\\pi^2}=\\frac{9{,}8\\times 2{,}0^2}{4\\pi^2}\\approx 0{,}99\\,\\text{m}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un condensateur de capacité $C=2{,}0\\,\\mu\\text{F}$ est chargé sous une tension $U_0=12\\,\\text{V}$. On le branche ensuite aux bornes d’une bobine d’inductance $L=50\\,\\text{mH}$ et de résistance négligeable. Calcule la charge maximale, la période propre et l’intensité maximale.",
+     "corrige": [
+      "Au départ, le condensateur porte la charge maximale : $Q_m=CU_0=2{,}0\\times10^{-6}\\times 12=2{,}4\\times10^{-5}\\,\\text{C}$.",
+      "La pulsation propre est $\\omega_0=\\frac{1}{\\sqrt{LC}}=\\frac{1}{\\sqrt{0{,}050\\times 2{,}0\\times10^{-6}}}\\approx 3{,}16\\times10^{3}\\,\\text{rad.s}^{-1}$.",
+      "La période propre est $T_0=\\frac{2\\pi}{\\omega_0}\\approx 1{,}99\\times10^{-3}\\,\\text{s}$, soit environ $2{,}0\\,\\text{ms}$.",
+      "L’intensité maximale est $I_m=\\omega_0 Q_m\\approx 3{,}16\\times10^{3}\\times 2{,}4\\times10^{-5}\\approx 7{,}6\\times10^{-2}\\,\\text{A}$, soit environ $76\\,\\text{mA}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : entraînement"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un ressort vertical a une longueur à vide de $20{,}0\\,\\text{cm}$. Quand on y suspend un solide de masse $m=150\\,\\text{g}$, sa longueur à l’équilibre devient $23{,}0\\,\\text{cm}$. On prend $g=10\\,\\text{m.s}^{-2}$. On tire le solide de $2{,}0\\,\\text{cm}$ vers le bas, puis on le lâche sans vitesse à $t=0$. L’axe est vertical, orienté vers le bas, et son origine est la position d’équilibre. Les frottements sont négligés. 1) Calcule la raideur $k$. 2) Donne l’équation horaire $x(t)$. 3) Calcule la période et la vitesse maximale.",
+     "corrige": [
+      "À l’équilibre, le poids et la tension du ressort se compensent : $mg=k\\Delta L$ avec $\\Delta L=0{,}030\\,\\text{m}$. Donc $k=\\frac{0{,}150\\times 10}{0{,}030}=50\\,\\text{N.m}^{-1}$.",
+      "Le mouvement vérifie $\\ddot{x}+\\frac{k}{m}x=0$. La pulsation est $\\omega_0=\\sqrt{\\frac{50}{0{,}150}}\\approx 18{,}3\\,\\text{rad.s}^{-1}$.",
+      "À $t=0$, $x=+0{,}020\\,\\text{m}$ et la vitesse est nulle. L’amplitude vaut donc $0{,}020\\,\\text{m}$ et la phase est nulle : $x(t)=0{,}020\\cos(18{,}3\\,t)$, en mètres.",
+      "La période est $T_0=\\frac{2\\pi}{\\omega_0}\\approx 0{,}34\\,\\text{s}$.",
+      "La vitesse maximale est $V_m=\\omega_0X_m\\approx 18{,}3\\times 0{,}020\\approx 0{,}37\\,\\text{m.s}^{-1}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un circuit est formé d’un condensateur de capacité $C=5{,}0\\,\\mu\\text{F}$ et d’une bobine d’inductance $L=20\\,\\text{mH}$, sans résistance. À $t=0$, la tension du condensateur vaut $U_0=10\\,\\text{V}$ et le courant est nul. 1) Donne l’expression de la charge $q(t)$. 2) Calcule l’énergie totale du circuit. 3) Calcule l’intensité maximale. 4) Quelle est la valeur absolue de la tension du condensateur quand l’intensité vaut la moitié de son maximum, en valeur absolue ?",
+     "corrige": [
+      "La charge initiale est $Q_m=CU_0=5{,}0\\times10^{-5}\\,\\text{C}$. La pulsation est $\\omega_0=\\frac{1}{\\sqrt{LC}}\\approx 3{,}16\\times10^{3}\\,\\text{rad.s}^{-1}$.",
+      "Le courant est nul à $t=0$, donc la charge est maximale : $q(t)=5{,}0\\times10^{-5}\\cos(3{,}16\\times10^{3}\\,t)$, en coulombs.",
+      "L’énergie totale est celle du condensateur au départ : $E=\\frac12 CU_0^2=\\frac12\\times 5{,}0\\times10^{-6}\\times 10^2=2{,}5\\times10^{-4}\\,\\text{J}$.",
+      "Quand le courant est maximal, toute l’énergie est dans la bobine : $E=\\frac12 LI_m^2$. Donc $I_m=\\sqrt{\\frac{2E}{L}}\\approx 0{,}16\\,\\text{A}$.",
+      "Si $i=\\frac{I_m}{2}$, la bobine contient $\\frac14 E$. Le condensateur contient alors $\\frac34 E$. Donc $u_C^2=\\frac34 U_0^2$ et $|u_C|\\approx 8{,}7\\,\\text{V}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Une bille de masse $m=100\\,\\text{g}$ est suspendue à un fil de longueur $L=0{,}80\\,\\text{m}$. On écarte le fil d’un angle $\\theta_0=60^\\circ$ par rapport à la verticale, puis on lâche la bille sans vitesse. On prend $g=9{,}8\\,\\text{m.s}^{-2}$ et on néglige les frottements. 1) Calcule la vitesse de la bille quand le fil fait un angle de $30^\\circ$ avec la verticale. 2) Calcule la vitesse au point le plus bas. 3) Calcule la tension du fil au point le plus bas.",
+     "corrige": [
+      "L’angle est grand : on n’utilise pas les formules des petites oscillations. L’énergie mécanique se conserve : $\\frac12 mv^2=mgL(\\cos\\theta-\\cos\\theta_0)$.",
+      "Pour $\\theta=30^\\circ$ : $v=\\sqrt{2\\times 9{,}8\\times 0{,}80\\times(\\cos 30^\\circ-\\cos 60^\\circ)}\\approx 2{,}4\\,\\text{m.s}^{-1}$.",
+      "Au point le plus bas, $\\theta=0$ : $v_{m}=\\sqrt{2\\times 9{,}8\\times 0{,}80\\times(1-0{,}5)}=2{,}8\\,\\text{m.s}^{-1}$.",
+      "En ce point, la deuxième loi de Newton projetée vers le haut donne $T-mg=m\\frac{v_m^2}{L}$.",
+      "Donc $T=0{,}100\\times 9{,}8+0{,}100\\times\\frac{2{,}8^2}{0{,}80}\\approx 1{,}96\\,\\text{N}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : comme au concours"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un solide de masse $m=200\\,\\text{g}$, fixé à un ressort horizontal de raideur $k=20\\,\\text{N.m}^{-1}$, glisse sans frottement. L’origine de l’axe est la position d’équilibre. À $t=0$, le solide est à l’abscisse $x_0=+3{,}0\\,\\text{cm}$ avec la vitesse $v_0=-0{,}40\\,\\text{m.s}^{-1}$. 1) Écris l’équation horaire sous la forme $x=X_m\\cos(\\omega_0t+\\varphi)$. 2) Calcule l’énergie mécanique. 3) À quelle date le solide passe-t-il pour la première fois à l’équilibre, et avec quelle vitesse ? 4) Pour quelles abscisses l’énergie cinétique est-elle égale à l’énergie potentielle élastique ?",
+     "corrige": [
+      "La pulsation est $\\omega_0=\\sqrt{\\frac{20}{0{,}200}}=10\\,\\text{rad.s}^{-1}$.",
+      "L’amplitude vérifie $X_m^2=x_0^2+\\left(\\frac{v_0}{\\omega_0}\\right)^2=0{,}030^2+0{,}040^2$. Donc $X_m=0{,}050\\,\\text{m}$.",
+      "À $t=0$ : $\\cos\\varphi=\\frac{x_0}{X_m}=0{,}60$ et $\\sin\\varphi=-\\frac{v_0}{\\omega_0X_m}=0{,}80$. Donc $\\varphi\\approx 0{,}93\\,\\text{rad}$.",
+      "L’équation est $x(t)=0{,}050\\cos(10t+0{,}93)$, en mètres.",
+      "L’énergie mécanique est $E=\\frac12 kX_m^2=\\frac12\\times 20\\times 0{,}050^2=2{,}5\\times10^{-2}\\,\\text{J}$.",
+      "Le premier passage à $x=0$ a lieu quand $10t+\\varphi=\\frac{\\pi}{2}$. Donc $t=\\frac{\\pi/2-0{,}927}{10}\\approx 0{,}064\\,\\text{s}$.",
+      "À l’équilibre, la vitesse est maximale en valeur absolue : $v=-\\omega_0X_m=-0{,}50\\,\\text{m.s}^{-1}$.",
+      "Si les deux énergies sont égales, alors $\\frac12 kx^2=\\frac{E}{2}$. Donc $x=\\pm\\frac{X_m}{\\sqrt2}\\approx\\pm 3{,}5\\,\\text{cm}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Dans un circuit LC sans résistance, le condensateur a une capacité $C=0{,}50\\,\\mu\\text{F}$. La tension maximale à ses bornes est $U_m=6{,}0\\,\\text{V}$ et l’intensité maximale est $I_m=30\\,\\text{mA}$. À $t=0$, la tension du condensateur vaut $+U_m$. 1) Calcule l’inductance $L$. 2) Calcule la pulsation et la période propres. 3) Écris $u_C(t)$ et $i(t)$, avec $i=\\frac{dq}{dt}$ et $q=Cu_C$. 4) À quelle date l’énergie est-elle pour la première fois partagée à parts égales entre le condensateur et la bobine ?",
+     "corrige": [
+      "L’énergie totale se conserve : $\\frac12 CU_m^2=\\frac12 LI_m^2$. Donc $L=C\\frac{U_m^2}{I_m^2}=0{,}50\\times10^{-6}\\times\\frac{6{,}0^2}{0{,}030^2}=2{,}0\\times10^{-2}\\,\\text{H}$.",
+      "La pulsation est $\\omega_0=\\frac{1}{\\sqrt{LC}}=1{,}0\\times10^{4}\\,\\text{rad.s}^{-1}$.",
+      "La période est $T_0=\\frac{2\\pi}{\\omega_0}\\approx 6{,}3\\times10^{-4}\\,\\text{s}$, soit $0{,}63\\,\\text{ms}$.",
+      "La tension est maximale à $t=0$ : $u_C(t)=6{,}0\\cos(1{,}0\\times10^{4}\\,t)$, en volts.",
+      "On dérive $q=Cu_C$ : $i(t)=-0{,}030\\sin(1{,}0\\times10^{4}\\,t)$, en ampères.",
+      "Le partage est égal quand $u_C^2=\\frac{U_m^2}{2}$, donc $\\cos(\\omega_0t)=\\frac{\\sqrt2}{2}$ la première fois. Alors $\\omega_0t=\\frac{\\pi}{4}$.",
+      "On obtient $t=\\frac{T_0}{8}\\approx 7{,}9\\times10^{-5}\\,\\text{s}$, soit environ $79\\,\\mu\\text{s}$."
+     ]
+    }
+   ]
+  },
+  {
    "id": "TERM-TSE-physique--f-oscillations-forcees-1",
    "chapitre": "TERM-TSE-physique-m1-oscillations-forcees",
    "titre": "Leçon 1 : oscillations forcées et résonance",
@@ -3064,6 +3460,131 @@
       "Je sais utiliser la construction de Fresnel.",
       "Je sais calculer la fréquence de résonance, le facteur de qualité et la bande passante.",
       "Je sais calculer une puissance moyenne."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TERM-TSE-physique--f-serie-rlc-force",
+   "chapitre": "TERM-TSE-physique-m1-oscillations-forcees",
+   "titre": "Série d’exercices : circuit RLC en régime forcé",
+   "redige_le": "2026-12-31",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Calcule d’abord $L\\omega$ et $\\frac{1}{C\\omega}$. Leur comparaison te donne la nature du circuit."
+    },
+    {
+     "t": "retenir",
+     "texte": "$Z=\\sqrt{R^2+\\left(L\\omega-\\frac{1}{C\\omega}\\right)^2}$, $U=ZI$, $\\tan\\varphi=\\frac{L\\omega-1/(C\\omega)}{R}$ où $\\varphi$ est la phase de $u$ par rapport à $i$. Résonance : $LC\\omega_0^2=1$. Puissance moyenne : $P=UI\\cos\\varphi=RI^2$ (avec $R$ la résistance totale)."
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 1 : application"
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "Un circuit série comprend une résistance $R=100\\,\\Omega$, une bobine sans résistance d’inductance $L=0{,}50\\,\\text{H}$ et un condensateur de capacité $C=40\\,\\mu\\text{F}$. La fréquence du générateur est $N=50\\,\\text{Hz}$. Calcule l’impédance du circuit et précise s’il est inductif ou capacitif.",
+     "corrige": [
+      "La pulsation est $\\omega=2\\pi N=100\\pi\\approx 314\\,\\text{rad.s}^{-1}$.",
+      "On calcule $L\\omega=0{,}50\\times 100\\pi\\approx 157\\,\\Omega$ et $\\frac{1}{C\\omega}=\\frac{1}{40\\times10^{-6}\\times 100\\pi}\\approx 79{,}6\\,\\Omega$.",
+      "L’impédance est $Z=\\sqrt{100^2+(157{,}1-79{,}6)^2}\\approx 127\\,\\Omega$.",
+      "Comme $L\\omega>\\frac{1}{C\\omega}$, la tension est en avance sur le courant. Le circuit est inductif."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On monte en série une résistance $R=20\\,\\Omega$, une bobine sans résistance d’inductance $L=0{,}10\\,\\text{H}$ et un condensateur de capacité $C=10\\,\\mu\\text{F}$. La tension efficace appliquée vaut $U=6{,}0\\,\\text{V}$. 1) À quelle fréquence y a-t-il résonance d’intensité ? 2) Quelle est alors l’intensité efficace ?",
+     "corrige": [
+      "À la résonance, $L\\omega_0=\\frac{1}{C\\omega_0}$. Donc $N_0=\\frac{1}{2\\pi\\sqrt{LC}}=\\frac{1}{2\\pi\\sqrt{0{,}10\\times10\\times10^{-6}}}\\approx 159\\,\\text{Hz}$.",
+      "L’impédance est alors minimale et vaut $Z=R$. Donc $I_0=\\frac{U}{R}=\\frac{6{,}0}{20}=0{,}30\\,\\text{A}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 1,
+     "enonce": "On étudie une bobine de résistance $r$ et d’inductance $L$. Sous une tension continue de $12\\,\\text{V}$, elle est traversée par un courant de $0{,}60\\,\\text{A}$. Sous une tension sinusoïdale de valeur efficace $30\\,\\text{V}$ et de fréquence $50\\,\\text{Hz}$, l’intensité efficace vaut $0{,}50\\,\\text{A}$. Calcule $r$ et $L$.",
+     "corrige": [
+      "En courant continu, l’inductance n’intervient pas en régime établi. Donc $r=\\frac{12}{0{,}60}=20\\,\\Omega$.",
+      "En sinusoïdal, l’impédance de la bobine est $Z=\\frac{U}{I}=\\frac{30}{0{,}50}=60\\,\\Omega$.",
+      "Or $Z=\\sqrt{r^2+(L\\omega)^2}$. Donc $L\\omega=\\sqrt{60^2-20^2}\\approx 56{,}6\\,\\Omega$.",
+      "Avec $\\omega=100\\pi\\,\\text{rad.s}^{-1}$, on obtient $L=\\frac{56{,}6}{100\\pi}\\approx 0{,}18\\,\\text{H}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 2 : entraînement"
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un circuit série comprend $R=50\\,\\Omega$, une bobine sans résistance d’inductance $L=0{,}30\\,\\text{H}$ et un condensateur de capacité $C=20\\,\\mu\\text{F}$. La tension appliquée est $u(t)=60\\sqrt2\\cos(100\\pi t)$, en volts. 1) Calcule l’impédance. 2) Calcule l’intensité efficace. 3) Calcule la phase de $u$ par rapport à $i$. 4) Écris $i(t)$.",
+     "corrige": [
+      "Avec $\\omega=100\\pi\\,\\text{rad.s}^{-1}$ : $L\\omega\\approx 94{,}2\\,\\Omega$ et $\\frac{1}{C\\omega}\\approx 159{,}2\\,\\Omega$.",
+      "L’impédance est $Z=\\sqrt{50^2+(94{,}2-159{,}2)^2}\\approx 81{,}9\\,\\Omega$.",
+      "L’intensité efficace est $I=\\frac{U}{Z}=\\frac{60}{81{,}9}\\approx 0{,}73\\,\\text{A}$.",
+      "La phase vérifie $\\tan\\varphi=\\frac{94{,}2-159{,}2}{50}\\approx -1{,}30$. Donc $\\varphi\\approx -0{,}91\\,\\text{rad}$ : la tension est en retard sur le courant.",
+      "Le courant a pour phase $-\\varphi$ : $i(t)=0{,}73\\sqrt2\\cos(100\\pi t+0{,}91)$, en ampères."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un circuit série est formé d’une résistance $R=40\\,\\Omega$, d’une bobine sans résistance et d’un condensateur. L’intensité efficace vaut $I=0{,}50\\,\\text{A}$. La tension efficace est de $65\\,\\text{V}$ aux bornes de la bobine et de $35\\,\\text{V}$ aux bornes du condensateur. 1) Calcule la tension efficace aux bornes de la résistance. 2) Calcule la tension efficace aux bornes de tout le circuit. 3) Calcule la phase de la tension totale par rapport au courant. 4) Calcule l’impédance et la puissance moyenne consommée.",
+     "corrige": [
+      "Aux bornes de la résistance : $U_R=RI=40\\times 0{,}50=20\\,\\text{V}$.",
+      "Les tensions efficaces ne s’ajoutent pas directement. Avec le diagramme de Fresnel : $U=\\sqrt{U_R^2+(U_L-U_C)^2}=\\sqrt{20^2+30^2}\\approx 36\\,\\text{V}$.",
+      "La phase vérifie $\\tan\\varphi=\\frac{U_L-U_C}{U_R}=1{,}5$. Donc $\\varphi\\approx 0{,}98\\,\\text{rad}$, soit environ $56^\\circ$. La tension est en avance.",
+      "L’impédance est $Z=\\frac{U}{I}=\\frac{36{,}1}{0{,}50}\\approx 72\\,\\Omega$.",
+      "Seule la résistance consomme de la puissance en moyenne : $P=RI^2=40\\times 0{,}50^2=10\\,\\text{W}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 2,
+     "enonce": "Un circuit série comprend $R=60\\,\\Omega$, une bobine sans résistance d’inductance $L=0{,}40\\,\\text{H}$ et un condensateur de capacité $C=70\\,\\mu\\text{F}$. Il est alimenté sous $U=120\\,\\text{V}$ efficaces, à $50\\,\\text{Hz}$. 1) Calcule le facteur de puissance et la puissance moyenne. 2) On remplace le condensateur pour que le facteur de puissance soit égal à $1$. Quelle capacité faut-il ? Quelle est alors la puissance moyenne ?",
+     "corrige": [
+      "Avec $\\omega=100\\pi\\,\\text{rad.s}^{-1}$ : $L\\omega\\approx 125{,}7\\,\\Omega$ et $\\frac{1}{C\\omega}\\approx 45{,}5\\,\\Omega$.",
+      "L’impédance est $Z=\\sqrt{60^2+(125{,}7-45{,}5)^2}\\approx 100\\,\\Omega$.",
+      "Le facteur de puissance est $\\cos\\varphi=\\frac{R}{Z}\\approx 0{,}60$.",
+      "L’intensité est $I=\\frac{U}{Z}\\approx 1{,}20\\,\\text{A}$. La puissance est $P=RI^2\\approx 86\\,\\text{W}$.",
+      "On a $\\cos\\varphi=1$ à la résonance : $C’=\\frac{1}{L\\omega^2}=\\frac{1}{0{,}40\\times(100\\pi)^2}\\approx 2{,}5\\times10^{-5}\\,\\text{F}$, soit $25\\,\\mu\\text{F}$.",
+      "Alors $Z=R$, donc $P’=\\frac{U^2}{R}=\\frac{120^2}{60}=240\\,\\text{W}$."
+     ]
+    },
+    {
+     "t": "titre",
+     "texte": "Niveau 3 : comme au concours"
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un circuit RLC série, de résistance totale $R$, est alimenté sous une tension efficace constante $U=10\\,\\text{V}$. On fait varier la fréquence. L’intensité efficace passe par un maximum $I_0=200\\,\\text{mA}$ pour $N_0=500\\,\\text{Hz}$. La largeur de la bande passante vaut $\\Delta N=80\\,\\text{Hz}$. 1) Calcule $R$. 2) Calcule le facteur de qualité. 3) Calcule $L$ et $C$. 4) Calcule la tension efficace aux bornes du condensateur à la résonance. 5) Quelle puissance moyenne est consommée à la résonance, puis aux limites de la bande passante ?",
+     "corrige": [
+      "À la résonance, $Z=R$. Donc $R=\\frac{U}{I_0}=\\frac{10}{0{,}200}=50\\,\\Omega$.",
+      "Le facteur de qualité est $Q=\\frac{N_0}{\\Delta N}=\\frac{500}{80}=6{,}25$.",
+      "La largeur de bande vérifie $\\Delta N=\\frac{R}{2\\pi L}$. Donc $L=\\frac{50}{2\\pi\\times 80}\\approx 9{,}9\\times10^{-2}\\,\\text{H}$.",
+      "De $LC(2\\pi N_0)^2=1$, on tire $C=\\frac{1}{L(2\\pi N_0)^2}\\approx 1{,}0\\times10^{-6}\\,\\text{F}$, soit environ $1{,}0\\,\\mu\\text{F}$.",
+      "À la résonance, la tension du condensateur est $U_C=QU=6{,}25\\times 10=62{,}5\\,\\text{V}$.",
+      "À la résonance, $P_0=RI_0^2=50\\times 0{,}200^2=2{,}0\\,\\text{W}$.",
+      "Aux limites de la bande, $I=\\frac{I_0}{\\sqrt2}$. La puissance est donc divisée par deux : $P=1{,}0\\,\\text{W}$."
+     ]
+    },
+    {
+     "t": "exercice",
+     "niveau": 3,
+     "enonce": "Un circuit série comprend $R=80\\,\\Omega$, une bobine sans résistance d’inductance $L=0{,}50\\,\\text{H}$ et un condensateur de capacité $C=8{,}0\\,\\mu\\text{F}$. La tension est $u(t)=100\\sqrt2\\cos(\\omega t)$, en volts, et $\\omega$ est réglable. 1) Calcule la pulsation de résonance, l’intensité efficace correspondante et le facteur de qualité. 2) Calcule la tension efficace aux bornes du condensateur à la résonance. Commente. 3) Trouve les deux pulsations $\\omega_1<\\omega_2$ pour lesquelles le déphasage entre $u$ et $i$ vaut $\\frac{\\pi}{4}$ en valeur absolue. 4) Écris $i(t)$ pour $\\omega=\\omega_1$.",
+     "corrige": [
+      "La résonance vérifie $LC\\omega_0^2=1$. Donc $\\omega_0=\\frac{1}{\\sqrt{0{,}50\\times 8{,}0\\times10^{-6}}}=500\\,\\text{rad.s}^{-1}$.",
+      "L’intensité est alors $I_0=\\frac{U}{R}=\\frac{100}{80}=1{,}25\\,\\text{A}$.",
+      "Le facteur de qualité est $Q=\\frac{L\\omega_0}{R}=\\frac{0{,}50\\times 500}{80}\\approx 3{,}1$.",
+      "Aux bornes du condensateur : $U_C=\\frac{I_0}{C\\omega_0}\\approx 3{,}1\\times 10^{2}\\,\\text{V}$. Elle dépasse largement les $100\\,\\text{V}$ du générateur : c’est une surtension.",
+      "Un déphasage de $\\frac{\\pi}{4}$ en valeur absolue impose $\\tan\\varphi=\\pm1$, donc $L\\omega-\\frac{1}{C\\omega}=\\pm R$.",
+      "Les solutions positives sont $\\omega=\\frac{\\pm R+\\sqrt{R^2+4L/C}}{2L}$. On trouve $\\omega_1\\approx 426\\,\\text{rad.s}^{-1}$ et $\\omega_2\\approx 586\\,\\text{rad.s}^{-1}$. On vérifie que $\\omega_2-\\omega_1=\\frac{R}{L}=160\\,\\text{rad.s}^{-1}$.",
+      "Pour $\\omega_1$, le circuit est capacitif : $\\varphi=-\\frac{\\pi}{4}$ et le courant est en avance. L’intensité efficace est $\\frac{I_0}{\\sqrt2}$, donc l’amplitude vaut $I_0=1{,}25\\,\\text{A}$.",
+      "On obtient $i(t)=1{,}25\\cos\\left(426\\,t+\\frac{\\pi}{4}\\right)$, en ampères."
      ]
     }
    ]

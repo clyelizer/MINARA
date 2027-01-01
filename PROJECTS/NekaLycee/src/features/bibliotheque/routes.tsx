@@ -12,6 +12,7 @@ import { Telecharger } from '@/ui/Telecharger'
 import { FormuleBloc, Texte } from '@/ui/Texte'
 import { useClasseVue, VoirClasse } from '@/ui/VoirClasse'
 import { alterner } from '../examens/Liste'
+import { CorpsExercice, Paragraphes } from '../examens/Enonce'
 import { useAjouts } from './equipe'
 import { depuisUrl, rayons, RAYONS, trier, versUrl, type Element, type Filtres, type Rayon } from './recherche'
 
@@ -96,7 +97,7 @@ function Lecteur() {
     <div className="lecteur"><div className="pile" style={{ marginBlockEnd: 20 }}><ProvenanceRessource r={r} /><div className="rangee"><Telecharger ressources={[r]} /><BoutonFavori r={r} /></div></div>
       <article className="cahier">{f.blocs.map((b, i) => <UnBloc key={i} b={b} n={b.t === 'exercice' ? ++n : 0} />)}
         {f.a_verifier && <details className="doutes"><summary>Faits de ce chapitre encore à vérifier ({f.a_verifier.length})</summary><p>Ils sont écrits de mémoire, sans source lue. Un enseignant doit les confirmer.</p><ul className="puces">{f.a_verifier.map((t) => <li key={t}>{t}</li>)}</ul></details>}
-        {suivante && <p><Link className="btn principal" to={`/bibliotheque/lire/${suivante.interne}`}>{/^Exercices/.test(suivante.titre) ? 'Passer aux exercices' : 'Leçon suivante'}<Icone nom="caret-right" /></Link></p>}</article>
+        {suivante && <p><Link className="btn principal" to={`/bibliotheque/lire/${suivante.interne}`}>{/^(Exercices|Série d’exercices)/.test(suivante.titre) ? 'Passer aux exercices' : 'Leçon suivante'}<Icone nom="caret-right" /></Link></p>}</article>
       <aside className="notes-marge"><ChampNote lien={{ ressource: r.id }} aide="Visibles par toi seul, sur cet appareil." /></aside></div></>
 }
 const NIVEAUX = { 1: 'Application directe', 2: 'Pour consolider', 3: 'Pour approfondir' }
@@ -113,7 +114,7 @@ function UnBloc({ b, n }: { b: Bloc; n: number }) {
     case 'exemple': return <section className="exemple"><h3>Exemple</h3><p><Texte>{b.enonce}</Texte></p><Etapes l={b.corrige} /></section>
     case 'tableau': return <div className="tableau" tabIndex={0} role="group" aria-label="Tableau"><table><thead><tr>{b.entetes.map((t, i) => <th key={i} scope="col">{t && <Texte>{t}</Texte>}</th>)}</tr></thead><tbody>{b.lignes.map((l, i) => <tr key={i}>{l.map((t, j) => (j ? <td key={j}><Texte>{t}</Texte></td> : <th key={j} scope="row"><Texte>{t}</Texte></th>))}</tr>)}</tbody></table></div>
     case 'liste': return <ul className="puces">{b.items.map((t) => <li key={t}><Texte>{t}</Texte></li>)}</ul>
-    case 'exercice': return <section className="exo"><span className="num" aria-hidden="true">Ex. {n}</span><h3 className="sr">Exercice {n}</h3>{b.niveau && <p className="petit second">{NIVEAUX[b.niveau]}</p>}<p><Texte>{b.enonce}</Texte></p><details><summary>Voir le corrigé</summary><Etapes l={b.corrige} /></details></section>
+    case 'exercice': return <section className="exo"><span className="num" aria-hidden="true">Ex. {n}</span><h3 className="sr">Exercice {n}</h3>{b.niveau && <p className="petit second">{NIVEAUX[b.niveau]}</p>}{b.titre && <p><strong><Texte>{b.titre}</Texte></strong></p>}<CorpsExercice e={b} />{b.questions?.map((q, i) => <Paragraphes key={i} t={q} />)}{b.doute && <p className="petit second">Énoncé à vérifier : <Texte>{b.doute}</Texte></p>}{b.corrige ? <details><summary>Voir le corrigé</summary><Etapes l={b.corrige} /></details> : <p className="petit second">Corrigé à venir</p>}</section>
   }
 }
 const Introuvable = () => <><EnTete titre="Document introuvable" retour={{ vers: '/bibliotheque', texte: 'Bibliothèque' }} /><Vide action={<Link className="btn" to="/bibliotheque">Ouvrir la bibliothèque</Link>}>Ce document n’existe pas ou a été retiré.</Vide></>

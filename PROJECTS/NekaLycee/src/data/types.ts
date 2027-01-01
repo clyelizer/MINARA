@@ -44,8 +44,8 @@ export type Bloc =
   | { t: 'methode'; titre: string; etapes: string[] }
   | { t: 'tableau'; entetes: string[]; lignes: string[][] }
   | { t: 'exemple'; enonce: string; corrige: string[] }
-  /** niveau : 1 application, 2 consolidation, 3 approfondissement. */
-  | { t: 'exercice'; niveau?: 1 | 2 | 3; enonce: string; corrige: string | string[] }
+  /** niveau : 1 application, 2 consolidation, 3 approfondissement. Sans corrigé : seulement dans une série recopiée de feuilles de TD ; doc : son numéro dans OCR_RESULTATS. */
+  | { t: 'exercice'; niveau?: 1 | 2 | 3; titre?: string; enonce: string; questions?: string[]; figures?: Figure[]; doute?: string; doc?: string; corrige?: string | string[] }
 export interface QuestionQuiz { q: string; choix: string[]; bonne: number; explication: string }
 export interface Quiz { id: string; titre: string; chapitre?: string; questions: QuestionQuiz[] }
 /** Un fichier de contenu/ : tout ce que l'équipe a rédigé pour une matière. */
@@ -54,4 +54,4 @@ export interface Figure { src: string; alt: string }
 export interface TableauSujet { entetes: string[]; lignes: string[][] }
 /** Sujet tel qu'écrit dans contenu/. Pour un sujet du bac : `source` dit d'où vient l'énoncé recopié. */
 export interface SujetRedige { id: string; consignes?: string[]; annee?: number; source?: { nom: string; url: string }; exercices: { titre: string; enonce: string; formule?: string; figures?: Figure[]; tableaux?: TableauSujet[]; questions: { enonce: string; corrige: string[] }[] }[] }
-export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[]; a_verifier?: string[] }
+export interface Fiche { id: string; ressource: string; titre: string; blocs: Bloc[]; a_verifier?: string[]; serie?: boolean }

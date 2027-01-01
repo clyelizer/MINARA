@@ -51,12 +51,12 @@ function Lecons({ liste, titres }: { liste: Ressource[]; titres?: boolean }) {
   const { donnees: dl } = useTelechargements()
   const groupes = [...new Set(liste.map((r) => r.groupe ?? ''))]
   return <div className="pile-l">{groupes.map((g) => <section key={g} className="pile">{titres && g && <h2>{g}</h2>}
-    <ul className="lignes">{liste.filter((r) => (r.groupe ?? '') === g).map((r) => <li key={r.id} className="ligne"><Link to={`/bibliotheque/lire/${r.interne}`}><Icone nom={/^Exercices/.test(r.titre) ? 'pencil-simple' : 'book-open'} /><span className="txt"><strong>{r.titre}</strong>{dl?.some((t) => t.ressource === r.id) && <span>Disponible sans connexion</span>}</span><Icone nom="caret-right" /></Link></li>)}</ul></section>)}
-    <p className="prov at"><Icone nom="warning-circle" />Brouillons NekaLycee, à relire par un enseignant</p></div>
+    <ul className="lignes">{liste.filter((r) => (r.groupe ?? '') === g).map((r) => <li key={r.id} className="ligne"><Link to={`/bibliotheque/lire/${r.interne}`}><Icone nom={(r.type === 'exercise' || /^(Exercices|Série d’exercices)/.test(r.titre)) ? 'pencil-simple' : 'book-open'} /><span className="txt"><strong>{r.titre}</strong>{dl?.some((t) => t.ressource === r.id) && <span>Disponible sans connexion</span>}</span><Icone nom="caret-right" /></Link></li>)}</ul></section>)}
+    <p className="prov at"><Icone nom="warning-circle" />{liste.every((r) => r.type === 'exercise') ? 'Exercices repris de feuilles de TD, à relire par un enseignant. Les corrigés viendront plus tard.' : 'Brouillons NekaLycee, à relire par un enseignant'}</p></div>
 }
 const nosSujets = (m: Matiere) => SUJETS.filter((s) => s.matiere === m.nom && s.classes.includes(m.classe))
 const ListeSujets = ({ liste }: { liste: ReturnType<typeof nosSujets> }) => <section className="pile"><h2>À faire dans l’application</h2><ul className="lignes">{liste.map((s) => <li key={s.id} className="ligne"><Link to={`/examens/${s.id}`}><Icone nom="exam" /><span className="txt"><strong>{s.titre}</strong><span>{s.type}, {pluriel(etapes(s).length, 'question')} avec corrigé</span></span><Icone nom="caret-right" /></Link></li>)}</ul></section>
-const redige = (r: Ressource) => r.type === 'course' && !!r.interne
+const redige = (r: Ressource) => (r.type === 'course' || r.type === 'exercise') && !!r.interne
 function Contenus({ liste, vide, titres }: { liste: Ressource[]; vide?: string; titres?: boolean }) {
   const a = liste.filter(redige), b = liste.filter((r) => !redige(r))
   if (!a.length) return <Cartes liste={b} vide={vide} />
@@ -86,8 +86,8 @@ function DetailMatiere({ m }: { m: Matiere }) {
         {m.modules.map((mo) => <section key={mo.id} aria-labelledby={mo.id}><h2 id={mo.id} style={{ marginBlockEnd: 12 }}>{mo.titre}</h2>
           <ul className="lignes">{mo.chapitres.map((ch) => {
             const r = ressourcesDeChapitre(ch.id); const hors = r.some((x) => dl?.some((t) => t.ressource === x.id)); const v = r.filter((x) => x.type === 'video').length
-            const l = r.filter(redige).length
-            const d = [l && pluriel(l, 'leçon'), r.length - v - l && pluriel(r.length - v - l, 'document'), v && pluriel(v, 'vidéo'), faits?.has(ch.id) && 'travaillé', hors && 'sans connexion'].filter(Boolean).join(', ')
+            const l = r.filter((x) => redige(x) && x.type === 'course').length, s = r.filter((x) => redige(x) && x.type === 'exercise').length
+            const d = [l && pluriel(l, 'leçon'), s && `${s} ${s > 1 ? 'séries' : 'série'} d’exercices`, r.length - v - l - s && pluriel(r.length - v - l - s, 'document'), v && pluriel(v, 'vidéo'), faits?.has(ch.id) && 'travaillé', hors && 'sans connexion'].filter(Boolean).join(', ')
             return <li key={ch.id} className="ligne"><Link to={`/cours/chapitre/${ch.id}`}><Icone nom={faits?.has(ch.id) ? 'check-circle' : 'circle'} plein={faits?.has(ch.id)} /><span className="txt"><strong>{ch.titre}</strong>{d && <span>{d}</span>}</span><Icone nom="caret-right" /></Link></li>
           })}</ul></section>)}
         {!m.modules.length && !onglets.length && <Link className="btn" style={{ justifySelf: 'start' }} to={`/bibliotheque?classe=${m.classe}`}>Voir la bibliothèque</Link>}</div>}
