@@ -1,0 +1,635 @@
+/* ==========================================================================
+   NekaLycée — Thème « Atelier Cahier » (CSS Tokens & Couche de style)
+   --------------------------------------------------------------------------
+   • Compatible à 100 % avec les variables et classes existantes de NekaLycée
+     (index-*.css et routes-*.css).
+   • Conserve la palette d'origine (clair #F5F7FC & sombre #16201C), la police
+     Radio Canada et la navigation épurée à 4 onglets + Menu.
+   • S'importe en dernier (après index.css / routes.css) pour surcharger
+     proprement le relief, la hiérarchie éditoriale et les micro-interactions.
+   • Animations légères 60 ips uniquement (transform & opacity), avec prise
+     en charge de prefers-reduced-motion.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. TOKENS DE DESIGN (Clair & Sombre)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Palette d'origine préservée */
+  --fond: #f5f7fc;
+  --surface: #ffffff;
+  --surface-2: #e9eefa;
+  --reglure: #d8e1f2;      /* légèrement adouci par rapport à #cbd5ee */
+  --bord: #b8c4de;
+  --encre: #1c1e25;
+  --encre-2: #4a5063;
+  --action: #2857ec;
+  --sur-action: #ffffff;
+  --marge: #f06647;
+  --ok: #1b6e45;
+  --ok-f: #ddf1e5;
+  --at: #7a4f00;
+  --at-f: #fbebc8;
+  --erreur: #b3261e;
+
+  /* Nouveaux tokens « Atelier Cahier » */
+  --action-doux: rgba(40, 87, 236, 0.1);
+  --marge-doux: rgba(240, 102, 71, 0.12);
+  --verre: rgba(255, 255, 255, 0.86);
+
+  /* Rayons adoucis */
+  --r-s: 8px;
+  --r-m: 14px;
+  --r-l: 20px;
+  --r-pill: 999px;
+
+  /* Relief & ombres diffuses */
+  --ombre-sm: 0 2px 8px rgba(28, 30, 37, 0.045), 0 1px 2px rgba(28, 30, 37, 0.035);
+  --ombre-md: 0 10px 26px rgba(28, 30, 37, 0.085), 0 2px 6px rgba(28, 30, 37, 0.045);
+  --ombre: 0 18px 44px rgba(28, 30, 37, 0.16);
+
+  /* Épaisseur de la marge de cahier */
+  --trait-marge: 3px;
+
+  /* Courbes & durées d'animation */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.35, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-slow: 480ms;
+
+  /* Navigation */
+  --nav: 68px;
+}
+
+[data-apparence="sombre"] {
+  --fond: #16201c;
+  --surface: #1e2a25;
+  --surface-2: #28362f;
+  --reglure: #34453d;
+  --bord: #4e6359;
+  --encre: #eef2ec;
+  --encre-2: #b7c4bc;
+  --action: #a9bbff;
+  --sur-action: #16201c;
+  --marge: #f58b70;
+  --ok: #8fd6ae;
+  --ok-f: #1f3b2d;
+  --at: #f0cb7a;
+  --at-f: #3b3117;
+  --erreur: #ffb1a6;
+
+  --action-doux: rgba(169, 187, 255, 0.14);
+  --marge-doux: rgba(245, 139, 112, 0.14);
+  --verre: rgba(30, 42, 37, 0.88);
+
+  --ombre-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --ombre-md: 0 12px 30px rgba(0, 0, 0, 0.42);
+  --ombre: 0 20px 48px rgba(0, 0, 0, 0.56);
+}
+
+/* --------------------------------------------------------------------------
+   2. FONDATIONS & TYPOGRAPHIE
+   -------------------------------------------------------------------------- */
+body {
+  background: var(--fond);
+  color: var(--encre);
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--dur-base) var(--ease-out), color var(--dur-base) var(--ease-out);
+}
+
+h1 {
+  font-size: clamp(1.55rem, 1.35rem + 0.8vw, 2rem);
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+
+h2 {
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.tete {
+  gap: 8px;
+  margin-block-end: 24px;
+}
+
+/* Bandeau hors connexion adouci */
+.cadre > .bandeau {
+  background: var(--at-f);
+  color: var(--at);
+  border-block-end: 1px solid rgba(122, 79, 0, 0.12);
+  padding: 8px 16px;
+  font-size: 0.84rem;
+}
+
+/* --------------------------------------------------------------------------
+   3. NAVIGATION (Colonne desktop & barre mobile)
+   -------------------------------------------------------------------------- */
+.colonne {
+  background: var(--surface);
+  border-inline-end: 1px solid var(--reglure);
+  box-shadow: 2px 0 18px rgba(28, 30, 37, 0.03);
+}
+
+.colonne .logo {
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+
+.colonne nav a {
+  border-radius: var(--r-m);
+  padding-inline: 12px;
+  transition: background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out);
+}
+
+.colonne nav a[aria-current="page"] {
+  background: var(--action-doux);
+  color: var(--action);
+  font-weight: 700;
+}
+
+@media (hover: hover) {
+  .colonne nav a:hover {
+    background: var(--surface-2);
+    transform: translateX(2px);
+  }
+}
+
+/* Barre inférieure mobile façon verre dépoli */
+.barre {
+  background: var(--verre);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-block-start: 1px solid var(--reglure);
+  box-shadow: 0 -6px 24px rgba(28, 30, 37, 0.06);
+}
+
+.barre a,
+.barre button {
+  position: relative;
+  border-radius: var(--r-m);
+  transition: color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+
+.barre a::after,
+.barre button::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 4px;
+  inline-size: 28px;
+  block-size: 3px;
+  border-radius: var(--r-pill);
+  background: var(--action);
+  transform: scaleX(0);
+  opacity: 0;
+  transition: transform var(--dur-base) var(--ease-out), opacity var(--dur-fast) ease;
+}
+
+.barre [aria-current]::after,
+.barre .actif::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.barre a:active,
+.barre button:active {
+  transform: scale(0.94);
+}
+
+/* --------------------------------------------------------------------------
+   4. BOUTONS, SAISIES & ONGLETS EN PILULES
+   -------------------------------------------------------------------------- */
+.btn {
+  border-radius: var(--r-pill);
+  border: 1px solid var(--reglure);
+  background: var(--surface);
+  box-shadow: var(--ombre-sm);
+  padding: 10px 18px;
+  transition: transform var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+}
+
+.btn.principal {
+  background: var(--action);
+  color: var(--sur-action);
+  border-color: var(--action);
+  box-shadow: 0 4px 14px rgba(40, 87, 236, 0.25);
+}
+
+[data-apparence="sombre"] .btn.principal {
+  box-shadow: 0 4px 16px rgba(169, 187, 255, 0.2);
+}
+
+.btn.discret {
+  box-shadow: none;
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) {
+  .btn:not(.discret):not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: var(--ombre-md);
+  }
+  .btn.principal:not(:disabled):hover {
+    filter: brightness(1.04);
+  }
+}
+
+.saisie {
+  border-radius: var(--r-m);
+  border: 1px solid var(--reglure);
+  background: var(--surface);
+  box-shadow: inset 0 1px 2px rgba(28, 30, 37, 0.03);
+  transition: border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease;
+}
+
+.saisie:focus {
+  outline: none;
+  border-color: var(--action);
+  box-shadow: 0 0 0 3px var(--action-doux);
+}
+
+/* Onglets & puces de filtre */
+.onglets {
+  background: var(--surface-2);
+  border: 1px solid var(--reglure);
+  border-radius: var(--r-pill);
+  padding: 4px;
+  gap: 4px;
+}
+
+.onglets a,
+.onglets button {
+  border-radius: var(--r-pill);
+  transition: background var(--dur-base) var(--ease-out),
+              color var(--dur-fast) ease,
+              box-shadow var(--dur-base) var(--ease-out);
+}
+
+.onglets [aria-selected="true"],
+.onglets [aria-current] {
+  background: var(--surface);
+  color: var(--action);
+  box-shadow: var(--ombre-sm);
+}
+
+.puces > *,
+.puces-mat > * {
+  border-radius: var(--r-pill);
+  transition: transform var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) ease,
+              border-color var(--dur-fast) ease;
+}
+
+.puces > *:hover,
+.puces-mat > *:hover {
+  transform: translateY(-1px);
+}
+
+/* --------------------------------------------------------------------------
+   5. CARTES « ATELIER CAHIER » & MARGE CORAIL ACTIVE
+   -------------------------------------------------------------------------- */
+.lignes,
+.bib-carte,
+.pal-carte,
+.exa-carte,
+.exa-enonce,
+.scan-page,
+.scan-vue {
+  background: var(--surface);
+  border: 1px solid var(--reglure);
+  border-radius: var(--r-l);
+  box-shadow: var(--ombre-sm);
+  transition: transform var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+}
+
+.lignes > li + li {
+  border-block-start: 1px solid var(--reglure);
+}
+
+.ligne > a,
+.ligne > button.zone {
+  min-block-size: 64px;
+  padding: 12px 16px;
+  transition: background var(--dur-fast) var(--ease-out), padding-inline-start var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .bib-carte:hover,
+  .pal-carte:hover,
+  .exa-carte:hover,
+  .scan-page:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ombre-md);
+    border-color: var(--bord);
+  }
+  .ligne > a:hover,
+  .ligne > button.zone:hover {
+    background: var(--surface-2);
+  }
+}
+
+/* Signature éditoriale : marge verticale corail fine & vivante */
+.a-marge {
+  position: relative;
+  border-radius: var(--r-l);
+  background: var(--surface);
+  border: 1px solid var(--reglure);
+  box-shadow: var(--ombre-sm);
+  overflow: hidden;
+  transition: transform var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out);
+}
+
+.a-marge > .marge {
+  border-inline-end: 0;
+  position: relative;
+}
+
+.a-marge::before {
+  content: "";
+  position: absolute;
+  inset-block: 14px;
+  inset-inline-start: 0;
+  inline-size: var(--trait-marge);
+  border-radius: 0 var(--r-pill) var(--r-pill) 0;
+  background: var(--marge);
+  opacity: 0.85;
+  transform: scaleY(0.86);
+  transition: transform var(--dur-base) var(--ease-out), opacity var(--dur-fast) ease;
+}
+
+@media (hover: hover) {
+  .a-marge:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--ombre-md);
+  }
+  .a-marge:hover::before {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. CONTENU PÉDAGOGIQUE (Cours, Fiches, Quiz, Formules)
+   -------------------------------------------------------------------------- */
+.cahier,
+.fiche {
+  background: var(--surface);
+  border: 1px solid var(--reglure);
+  border-radius: var(--r-l);
+  box-shadow: var(--ombre-sm);
+}
+
+.retenir,
+.def,
+.exemple,
+.piege,
+.formule {
+  border-radius: var(--r-m);
+  border: 1px solid var(--reglure);
+  border-inline-start-width: var(--trait-marge);
+  box-shadow: var(--ombre-sm);
+}
+
+.retenir {
+  border-inline-start-color: var(--marge);
+  background: var(--marge-doux);
+}
+
+.def {
+  border-inline-start-color: var(--action);
+  background: var(--action-doux);
+}
+
+.formule {
+  background: var(--fond);
+  border-inline-start-color: var(--action);
+  padding: 16px 18px;
+}
+
+.quiz-choix {
+  border-radius: var(--r-m);
+  border: 1px solid var(--reglure);
+  background: var(--surface);
+  box-shadow: var(--ombre-sm);
+  transition: transform var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) ease,
+              background var(--dur-fast) ease;
+}
+
+.quiz-choix:hover {
+  transform: translateY(-1px);
+  border-color: var(--action);
+}
+
+.quiz-choix.ok {
+  background: var(--ok-f);
+  border-color: var(--ok);
+  animation: popBadge 320ms var(--ease-spring) both;
+}
+
+/* --------------------------------------------------------------------------
+   7. EXAMENS, PALMARÈS & TIROIR MENU
+   -------------------------------------------------------------------------- */
+.exa-temps {
+  background: var(--verre);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-block-end: 1px solid var(--reglure);
+  box-shadow: 0 4px 16px rgba(28, 30, 37, 0.05);
+}
+
+.exa-chrono strong {
+  background: var(--surface-2);
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  font-variant-numeric: tabular-nums;
+}
+
+.exa-alerte:not(:empty) {
+  border-radius: var(--r-m);
+  animation: pulseDoux 1.8s ease-in-out infinite;
+}
+
+.pal-marge {
+  border-inline-end: 2px solid var(--marge);
+  background: linear-gradient(180deg, var(--marge-doux) 0%, transparent 100%);
+}
+
+.pal-rang {
+  color: var(--marge);
+  letter-spacing: -0.03em;
+}
+
+/* Tiroir mobile fluide */
+.tiroir {
+  border-radius: 24px 24px 0 0;
+  box-shadow: var(--ombre);
+  border-block-start: 1px solid var(--reglure);
+  animation: monterTiroir 320ms var(--ease-out) both;
+}
+
+/* --------------------------------------------------------------------------
+   8. ANIMATIONS LÉGÈRES (GPU : transform & opacity uniquement)
+   -------------------------------------------------------------------------- */
+@keyframes entreeDouce {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes monterTiroir {
+  from {
+    opacity: 0.4;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popBadge {
+  0% { transform: scale(0.96); }
+  55% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes pulseDoux {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.78; }
+}
+
+/* Révélation douce des pages et des listes */
+main#contenu > * {
+  animation: entreeDouce var(--dur-base) var(--ease-out) backwards;
+}
+
+.bib-grille > *,
+.pal-liste > *,
+.exa-cartes > * {
+  animation: entreeDouce var(--dur-slow) var(--ease-out) backwards;
+}
+
+.bib-grille > *:nth-child(2),
+.pal-liste > *:nth-child(2),
+.exa-cartes > *:nth-child(2) { animation-delay: 45ms; }
+
+.bib-grille > *:nth-child(3),
+.pal-liste > *:nth-child(3),
+.exa-cartes > *:nth-child(3) { animation-delay: 90ms; }
+
+.bib-grille > *:nth-child(4),
+.pal-liste > *:nth-child(4),
+.exa-cartes > *:nth-child(4) { animation-delay: 135ms; }
+
+/* Respect strict de l'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* === ATELIER CAHIER APPLIED === */
+/* Garantit la priorité visuelle même après le chargement dynamique de routes-*.css */
+html body {
+  background: var(--fond);
+  color: var(--encre);
+}
+
+html body .btn {
+  border-radius: var(--r-pill);
+  box-shadow: var(--ombre-sm);
+}
+
+html body .btn.principal {
+  background: var(--action);
+  color: var(--sur-action);
+  border-color: var(--action);
+}
+
+html body .lignes,
+html body .bib-carte,
+html body .pal-carte,
+html body .exa-carte,
+html body .exa-enonce,
+html body .scan-page,
+html body .scan-vue,
+html body .a-marge,
+html body .cahier,
+html body .fiche {
+  border-radius: var(--r-l);
+  border-color: var(--reglure);
+  box-shadow: var(--ombre-sm);
+}
+
+html body .exa-temps {
+  background: var(--verre);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+html body .pal-marge {
+  border-inline-end: 2px solid var(--marge);
+  background: linear-gradient(180deg, var(--marge-doux) 0%, transparent 100%);
+}
+
+html body .barre {
+  background: var(--verre);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 -6px 24px rgba(28, 30, 37, 0.06);
+}
+
+html body .colonne {
+  background: var(--surface);
+  box-shadow: 2px 0 18px rgba(28, 30, 37, 0.03);
+}
+
+html body .onglets {
+  background: var(--surface-2);
+  border: 1px solid var(--reglure);
+  border-radius: var(--r-pill);
+  padding: 4px;
+}
+
+html body .onglets [aria-selected="true"],
+html body .onglets [aria-current] {
+  background: var(--surface);
+  color: var(--action);
+  box-shadow: var(--ombre-sm);
+}
+
+html body .tiroir {
+  border-radius: 24px 24px 0 0;
+  box-shadow: var(--ombre);
+}
