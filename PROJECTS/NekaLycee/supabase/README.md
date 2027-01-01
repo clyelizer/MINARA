@@ -36,7 +36,8 @@ Pour un autre projet : `npx supabase link --project-ref <référence>`, `npx sup
 ## Pas encore fait
 
 - Envoi d'e-mails à tous : confirmation d'adresse et mot de passe oublié n'ont pas été essayés avec une vraie boîte.
-- Palmarès et signalements de l'espace de l'équipe : encore locaux, donc masqués quand le serveur est branché.
-- Dépôt de fichier, antivirus, signalement public, synchronisation de la progression.
+- Palmarès montré aux élèves : encore fictif. Les imports publiés restent dans la base tant que les codes ne sont pas reliés à de vrais lycées.
+- Migrations `20261231…` (contenus, palmarès, signalements) : pas encore passées sur le projet en ligne.
+- Synchronisation de la progression.
 - Performances et restauration d'une sauvegarde.
 - Compte d'un mineur : règle d'âge et accord des parents à fixer par le porteur du projet.

@@ -13,7 +13,7 @@ psql() { command psql -X -q -At -v ON_ERROR_STOP=1 -h "$dossier" -p "$port" -U p
 base() { psql -d postgres -c "set client_min_messages=error" -c "drop database if exists $1" -c "create database $1"; psql -d "$1" -f "$ici/00_imitation_auth.sql"; for m in "$racine"/migrations/*.sql; do psql -1 -d "$1" -f "$m"; done; psql -d "$1" -f "$ici/01_outils.sql"; }
 
 base regles
-psql -d regles -f "$ici/10_donnees_fictives.sql" -f "$ici/20_palmares_public.sql" -f "$ici/30_ressources.sql" -f "$ici/40_palmares_equipe.sql" -f "$ici/60_roles.sql" -f "$ici/50_eleve_journal.sql" | grep . | tee "$dossier/resultat"
+psql -d regles -f "$ici/10_donnees_fictives.sql" -f "$ici/20_palmares_public.sql" -f "$ici/30_ressources.sql" -f "$ici/40_palmares_equipe.sql" -f "$ici/60_roles.sql" -f "$ici/70_documents.sql" -f "$ici/80_palmares_signalements.sql" -f "$ici/50_eleve_journal.sql" | grep . | tee "$dossier/resultat"
 base referentiel
 psql -d referentiel -f "$racine/seed.sql" -f "$racine/seed.sql" -f "$ici/90_referentiel.sql" | tee -a "$dossier/resultat"
 echo "Tous les contrôles passent : $(grep -c '^OK' "$dossier/resultat") vérifications, $(grep -c '^REFUSÉ' "$dossier/resultat") opérations refusées."

@@ -33,6 +33,6 @@ reset role;
 select tests.verifier('compte étudiant supprimé avec ses données', not exists(select 1 from auth.users where id='00000000-0000-0000-0000-0000000000a3') and not exists(select 1 from notes where user_id='00000000-0000-0000-0000-0000000000a3'));
 select tests.verifier('attributions au journal', count(*)>=2) from audit_log where entity='user_permissions' and actor='00000000-0000-0000-0000-000000000009';
 set role anon; select tests.refuser('anonyme appelle une fonction de l’équipe', 'permission denied', $q$ select set_role('00000000-0000-0000-0000-0000000000a1','admin') $q$); reset role;
-select tests.verifier('fonctions ouvertes au public : une seule', array_agg(p.proname::text)=array['has_permission']) from pg_proc p where p.pronamespace='public'::regnamespace and has_function_privilege('anon',p.oid,'execute');
+select tests.verifier('fonctions ouvertes au public : trois seulement', array_agg(p.proname::text order by p.proname::text)=array['document_image','has_permission','submit_claim']) from pg_proc p where p.pronamespace='public'::regnamespace and has_function_privilege('anon',p.oid,'execute');
 select tests.verifier('aucune table modifiable par le public', count(*)=0) from pg_class c where c.relnamespace='public'::regnamespace and c.relkind in ('r','v') and (has_table_privilege('anon',c.oid,'insert') or has_table_privilege('anon',c.oid,'update') or has_table_privilege('anon',c.oid,'delete') or has_table_privilege('anon',c.oid,'truncate'));
 set role authenticated;

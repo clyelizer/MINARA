@@ -1,0 +1,21 @@
+-- Imports du palmarès et signalements
+set role anon; set t.uid=''; set t.aal='';
+create temp table sig(r text); grant all on sig to public;
+insert into sig select submit_claim('{"lycee":"Lycée X","objet":"Effectif","message":"Le nombre de candidats est inexact.","nom":"N","fonction":"Proviseur","contact":"c@exemple.test"}');
+select tests.refuser('signalement trop court','entre 20',$q$ select submit_claim('{"lycee":"X","objet":"o","message":"court","nom":"N","fonction":"P","contact":"c"}') $q$);
+select tests.refuser('signalements illisibles du public','permission denied',$q$ select * from ranking_claims $q$);
+select tests.refuser('imports illisibles du public','permission denied',$q$ select * from ranking_imports $q$);
+select submit_claim(jsonb_build_object('lycee','X','objet','o','message',repeat('x',30),'nom','N','fonction','P','contact','c@exemple.test')) from generate_series(1,4);
+select tests.refuser('avalanche refusée','Trop de signalements',$q$ select submit_claim(jsonb_build_object('lycee','X','objet','o','message',repeat('x',30),'nom','N','fonction','P','contact','c@exemple.test')) $q$);
+set role authenticated; set t.aal='aal2'; set t.uid='00000000-0000-0000-0000-0000000000b1';
+select tests.refuser('étape sautée','Action impossible',$q$ select handle_claim((select r from sig),'accepted','Réponse motivée') $q$);
+select handle_claim(r,'under_review') from sig; select tests.refuser('décision sans motif','10 caractères',$q$ select handle_claim((select r from sig),'rejected','non') $q$);
+select handle_claim(r,'accepted','Chiffre corrigé avec le document.') from sig;
+select tests.verifier('signalement traité', status='accepted' and handled_by=auth.uid()) from ranking_claims where reference=(select r from sig);
+select submit_ranking_import('91000000-0000-0000-0000-000000000001','{"session":2026,"document":"Liste","url":"https://exemple.test","total":8,"libres":1,"lycees":[{"code":"LX","admis":7,"series":{"TSE":7},"mentions":{"Passable":7}}]}');
+select tests.refuser('total faux','total',$q$ select submit_ranking_import(gen_random_uuid(),'{"session":2026,"document":"Liste","url":"https://exemple.test","total":9,"libres":1,"lycees":[{"code":"LX","admis":7,"series":{"TSE":7},"mentions":null}]}') $q$);
+select tests.refuser('nom glissé dans l’import','colonne non prévue',$q$ select submit_ranking_import(gen_random_uuid(),'{"session":2026,"document":"Liste","url":"https://exemple.test","total":8,"libres":1,"lycees":[{"code":"LX","admis":7,"series":{"TSE":7},"mentions":null,"nom":"A"}]}') $q$);
+select tests.refuser('mentions d’un petit effectif','moins de 5',$q$ select submit_ranking_import(gen_random_uuid(),'{"session":2026,"document":"Liste","url":"https://exemple.test","total":2,"libres":0,"lycees":[{"code":"LX","admis":2,"series":{"TSE":2},"mentions":{"Bien":2}}]}') $q$);
+select tests.refuser('publier sa propre saisie','ne peut pas les publier',$q$ select decide_ranking_import('91000000-0000-0000-0000-000000000001',true) $q$);
+set t.uid='00000000-0000-0000-0000-0000000000b2'; select decide_ranking_import('91000000-0000-0000-0000-000000000001',true);
+select tests.verifier('import publié par une autre personne', status='published') from ranking_imports where id='91000000-0000-0000-0000-000000000001';
